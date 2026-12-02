@@ -5,7 +5,7 @@
 - `scripts/check_pmids.py` ne trouve plus aucun lien PubMed dans les pages publiées : tout passe par les fiches. Le contrôle a donc porté sur `_sources/` : 488 fiches, 457 avec PMID.
 - Comparaison avec les notices PubMed (titre, DOI, année, rétractation) : un seul écart, l'année de `hoy-2022` (2022 ici, 2010 dans PubMed, qui date la série). PMID 36630549 : le titre correspond. Aucun titre discordant, aucun DOI discordant, aucune publication marquée rétractée.
 - 30 fiches n'ont ni PMID ni DOI (textes légaux, rapports, pages web, livres) : non contrôlables ainsi. Une fiche a un DOI sans PMID : non contrôlée.
-- `_currents/` : neuf DOI, contrôlés dans Crossref. **Un faux** : `_currents/vienna-declaration-nutritional-care.md`, ligne 63, attribue 10.1002/ncp.10852 à Cárdenas (« Nutritional care is a human right ») ; ce DOI est « Energy requirements for critically ill patients with COVID-19 ». Le bon DOI n'a pas été cherché : à corriger.
+- `_currents/` : neuf DOI, contrôlés dans Crossref. **Un faux** : `_currents/vienna-declaration-nutritional-care.md`, ligne 63, attribue 10.1002/ncp.10852 à Cárdenas (« Nutritional care is a human right ») ; ce DOI est « Energy requirements for critically ill patients with COVID-19 ». Corrigé : 10.1002/ncp.10864 (*Nutr Clin Pract* 2022;37(4):743-751), confirmé par PubMed (35599586) et Crossref, qui datent la parution en ligne du 23 mai 2022 (la page disait janvier). Publié aussi dans *Clinical Nutrition* (10.1016/j.clnu.2022.03.021).
 - `_inbox/`, `notes/`, `facts/` contiennent des liens non contrôlés (hors collections publiées).
 
 ## 2. Branche `audit/references-2026-11`

@@ -4,7 +4,7 @@ Aucune page modifiée. Présence des termes vérifiée par recherche dans chaque
 
 | Fiche | Ce qui est dit | Manque | Source lue |
 |---|---|---|---|
-| **potassium** | pertes, sodium | hyperkaliémie, insuffisance rénale, IEC/ARA2 et épargneurs : aucun de ces mots | conférence KDIGO, Clase 2020 (PMID 31706619) : potassium dans la maladie rénale, hyperkaliémie aiguë et chronique ; Lindner 2020 (32852924), urgences |
+| **potassium** | pertes, sodium | hyperkaliémie, insuffisance rénale, IEC/ARA2 et épargneurs : aucun de ces mots | conférence KDIGO, Clase 2020 (PMID 31706619) : potassium dans la maladie rénale, hyperkaliémie aiguë et chronique ; Lindner 2020 (32852924), urgences : repéré, résumé non lu en entier |
 | **magnesium** | rien | hypermagnésémie | Yamaguchi 2019 (30136128) : quatre patients âgés, insuffisance rénale, un décès ; Bokhari 2018 (29661354) : un décès avec fonction rénale normale sous laxatifs au magnésium |
 | **iron** | CRP, inflammation | surcharge, hémochromatose, toxicité : aucun | EASL 2022 (35662478) : seuils 200/300 µg/L et saturation 45/50 % chez C282Y homozygotes ; cible des saignées < 50 puis < 100 (au-dessous des seuils fonctionnels défendus par la fiche, à exposer) |
 | **omega-3** | « safe », 2 à 4 g/j | fibrillation auriculaire, saignement | Gencer 2021 (34612056) : HR 1,25, et 1,49 au-delà de 1 g/j ; la fiche `ods-omega3` du site mentionne un allongement du temps de saignement que la page ne dit pas |
