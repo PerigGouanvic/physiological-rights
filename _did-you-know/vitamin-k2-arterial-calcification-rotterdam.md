@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Vitamin K2 intake predicts arterial calcification and cardiac mortality. K1 does not."
-short_form: "The Rotterdam Study of 4,807 subjects free of cardiovascular disease at baseline showed that dietary vitamin K2 intake was inversely associated with aortic calcification and with cardiovascular mortality. Vitamin K1 was not linked with any of these outcomes. Yet the K1 form is what fortification programs and standard supplementation address."
+short_form: "The Rotterdam Study of 4,807 subjects with no history of myocardial infarction at baseline showed that dietary vitamin K2 intake was inversely associated with aortic calcification and with cardiovascular mortality. Vitamin K1 was not linked with any of these outcomes. Yet the K1 form is what fortification programs and standard supplementation address."
 tags:
   - vitamin-k2
   - menaquinone
@@ -9,22 +9,22 @@ tags:
   - matrix-gla-protein
   - rotterdam-study
 date: 2026-09-09
-description: "The Rotterdam Study (2004) of 4,807 subjects free of cardiovascular disease at baseline demonstrated that higher dietary vitamin K2 intake was linked to a 52% reduction in severe aortic calcification and a 41% lower cardiovascular mortality over seven years. Vitamin K1 showed no such association. K2 activates Matrix Gla Protein, the endogenous inhibitor of vascular calcification."
+description: "The Rotterdam Study (2004) of 4,807 subjects with no history of myocardial infarction at baseline found that higher dietary vitamin K2 intake was linked to 52% lower odds of severe aortic calcification and a 57% lower coronary mortality over seven to ten years. Vitamin K1 showed no such association. K2 activates Matrix Gla Protein, the endogenous inhibitor of vascular calcification."
 ---
 
 # Did you know…
 
-**In the Rotterdam Study, higher dietary vitamin K2 intake was linked to a 52% reduction in severe aortic calcification and a 41% lower cardiovascular mortality over seven years.** Vitamin K1, the form present in green leafy vegetables and the target of most fortification and supplementation, showed no such association. The two forms of vitamin K are not interchangeable for cardiovascular biology.
+**In the Rotterdam Study, higher dietary vitamin K2 intake was linked to 52% lower odds of severe aortic calcification and a 57% lower coronary mortality over seven to ten years.**{% include cite.html id="geleijnse-2004" ex="abstract" %} Vitamin K1, the form present in green leafy vegetables and the target of most fortification and supplementation, showed no such association. The two forms of vitamin K are not interchangeable for cardiovascular biology.
 
 ## The claim, in the reference of population cardiology
 
-The Rotterdam Study is one of the most-cited prospective cohorts on cardiovascular epidemiology. Its 2004 analysis of vitamin K intake in 4,807 subjects free of CVD at baseline established the association that has anchored the K2 field ever since:
+The Rotterdam Study is one of the most-cited prospective cohorts on cardiovascular epidemiology. Its 2004 analysis of vitamin K intake in 4,807 subjects with no history of myocardial infarction at baseline established the association that has anchored the K2 field ever since:
 
-> *"Dietary intake of vitamin K2 was inversely associated with aortic calcification, all-cause, and CAD mortality, whereas K1 was not linked with any of these outcomes."*
+> *"Intake of menaquinone was also inversely related to all-cause mortality [...] and severe aortic calcification [...]. Phylloquinone intake was not related to any of the outcomes."*
 >
-> — Rotterdam Study analysis, 2004
+> — Geleijnse et al., *Journal of Nutrition*, 2004{% include cite.html id="geleijnse-2004" ex="abstract" %}
 
-The specific magnitudes: **-52% severe aortic calcification, -41% coronary heart disease mortality**, in the highest tertile of dietary K2 intake compared to the lowest, over seven years of follow-up.
+The specific magnitudes: **odds ratio 0.48 for severe aortic calcification, relative risk 0.43 for coronary mortality, 0.74 for all-cause mortality**, in the highest tertile of dietary K2 intake compared to the lowest.
 
 ## The mechanism, in one sentence
 

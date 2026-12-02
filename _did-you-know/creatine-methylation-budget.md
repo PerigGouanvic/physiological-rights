@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Creatine supplementation frees roughly half of your body's methyl budget"
-short_form: "Making creatine in your own body consumes 40 to 50 percent of the methyl groups your metabolism produces each day. Taking 3 to 5 grams of creatine as a supplement lets that budget go elsewhere: to DNA methylation, to phosphatidylcholine synthesis, to neurotransmitter production."
+title: "Creatine synthesis takes about 40 percent of your body's methyl budget"
+short_form: "Making creatine in your own body consumes about 40 percent of the labile methyl groups your metabolism provides each day. Taking 3 to 5 grams of creatine as a supplement lets that budget go elsewhere: to DNA methylation, to phosphatidylcholine synthesis, to neurotransmitter production."
 tags:
   - methylation
   - creatine
@@ -10,16 +10,16 @@ tags:
   - choline
   - amino-acids
 date: 2026-08-14
-description: "Endogenous creatine synthesis (via GAMT) is one of the two largest consumers of methyl groups in the human body, alongside hepatic phosphatidylcholine synthesis via PEMT. Supplementing creatine spares methionine, indirectly spares betaine and choline, and reduces the load on the folate/B12 remethylation cycle."
+description: "Endogenous creatine synthesis (via GAMT) is one of the largest consumers of methyl groups in the human body, alongside hepatic phosphatidylcholine synthesis via PEMT. Supplementing creatine spares methionine, indirectly spares betaine and choline, and reduces the load on the folate/B12 remethylation cycle."
 ---
 
 # Did you know…
 
-**Making creatine in your own body consumes 40 to 50 percent of the methyl groups your metabolism produces each day.** Taking 3 to 5 grams of creatine as a supplement lets that budget go elsewhere: to DNA methylation, to phosphatidylcholine synthesis, to neurotransmitter production.
+**Making creatine in your own body consumes about 40 percent of the labile methyl groups your metabolism provides each day.**{% include cite.html id="brosnan-2011" ex="abstract" %} Taking 3 to 5 grams of creatine as a supplement lets that budget go elsewhere: to DNA methylation, to phosphatidylcholine synthesis, to neurotransmitter production.
 
 ## The biochemistry in one paragraph
 
-The final step of endogenous creatine synthesis is catalyzed by GAMT (guanidinoacetate N-methyltransferase). Each molecule of creatine produced consumes one S-adenosylmethionine (SAM), the universal methyl donor. Estimates from Brosnan & Brosnan (2010) and McBreairty & Bertolo (2016) converge: this single reaction accounts for roughly 40 to 50 percent of the total daily transmethylation load in a healthy adult, and the corresponding methionine cost is about 1.5 to 1.7 grams per day.
+The final step of endogenous creatine synthesis is catalyzed by GAMT (guanidinoacetate N-methyltransferase). Each molecule of creatine produced consumes one S-adenosylmethionine (SAM), the universal methyl donor. Brosnan and colleagues (2011) put this single reaction at approximately 40 percent of the labile methyl groups provided by SAM;{% include cite.html id="brosnan-2011" ex="abstract" %} Mudd and colleagues name it among the three quantitatively most important transmethylations, with the syntheses of phosphatidylcholine and of sarcosine.{% include cite.html id="mudd-2007" ex="abstract" %}
 
 ## What this means downstream
 

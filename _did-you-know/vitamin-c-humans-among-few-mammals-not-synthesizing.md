@@ -9,7 +9,7 @@ tags:
   - kidney-stones-myth
   - dietary-reference
 date: 2026-09-09
-description: "Only humans, other primates, guinea pigs, and one fruit bat among mammals cannot synthesize vitamin C. The enzyme L-gulonolactone oxidase is inactivated by a mutation. Nishikimi and Yagi identified the missing step in Nature in 1957. A goat produces roughly 13 g of vitamin C per day. The human RDA of 90 mg is calibrated to prevent scurvy, not to match endogenous production."
+description: "Only humans, other primates, guinea pigs, and one fruit bat among mammals cannot synthesize vitamin C. The enzyme L-gulonolactone oxidase is inactivated by a mutation. J. J. Burns identified the missing step in Nature in 1957. A goat produces roughly 13 g of vitamin C per day. The human RDA of 90 mg is calibrated to prevent scurvy, not to match endogenous production."
 ---
 
 # Did you know…
@@ -18,11 +18,7 @@ description: "Only humans, other primates, guinea pigs, and one fruit bat among 
 
 ## The claim, in the reference of comparative physiology
 
-The enzyme that makes vitamin C from glucose in the liver of most mammals is L-gulonolactone oxidase (GLO). In humans, other primates, guinea pigs, and one fruit bat, the gene coding for this enzyme carries a mutation that inactivates it. Nishikimi and Yagi, in their 1957 paper in *Nature*, identified the missing step. The finding has been reiterated across decades of comparative biochemistry:
-
-> *"Man, other primates and guinea pig are the only mammals that are known to be unable to synthesize L-ascorbic acid; thus they require vitamin C in their diet to prevent scurvy."*
->
-> — Nishikimi & Yagi, and subsequent comparative-biochemistry literature
+The enzyme that makes vitamin C from glucose in the liver of most mammals is L-gulonolactone oxidase (GLO). In humans, other primates, guinea pigs, and one fruit bat, the enzyme is missing. J. J. Burns identified the missing step in *Nature* in 1957,{% include cite.html id="burns-1957" %} and Nishikimi and colleagues later described the human gene, so altered that it can no longer code for an enzyme.{% include cite.html id="nishikimi-1994" ex="abstract" %}
 
 The reference for what a mammalian liver produces when GLO is intact is not obscure. Rat synthesis at 26-58 mg/kg/day, extrapolated to a 70 kg human, gives an estimate of 2 to 3 grams per day.
 

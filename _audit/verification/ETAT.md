@@ -38,4 +38,5 @@
 - **Masse musculaire faite.**
 - **Vitamine C faite.**
 - **Recopies faites.**
-- **Suite : `_did-you-know/`, puis `_critique/`, `_editorials/`, `_definitions/`, puis les tâches de réserve.**
+- **`_did-you-know/` faite** (25 fiches, dossier `did-you-know.md`, dix décisions).
+- **Suite : `_critique/`, `_editorials/`, `_definitions/`, puis les tâches de réserve.**

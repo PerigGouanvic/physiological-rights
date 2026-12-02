@@ -9,7 +9,7 @@ tags:
   - dexa
   - primary-care
 date: 2026-09-08
-description: "Muscle mass loss is the strongest single predictor of frailty in aging. Irwin Rosenberg, who coined the term sarcopenia in 1988, wrote in the Journal of Nutrition in 1997 that no decline was more dramatic. Almost forty years later, primary care still does not measure it, though the DEXA scan used for bone density already produces the reading for free."
+description: "Muscle mass loss is the strongest single predictor of frailty in aging. Irwin Rosenberg, who coined the term sarcopenia in 1988, is credited with writing that no decline was more dramatic. Almost forty years later, primary care still does not measure it, though the DEXA scan used for bone density already produces the reading for free."
 ---
 
 # Did you know…
@@ -18,11 +18,11 @@ description: "Muscle mass loss is the strongest single predictor of frailty in a
 
 ## The claim, in the words of the man who introduced the term
 
-The physician-scientist who named the progressive loss of muscle mass with aging is **Irwin H. Rosenberg**, then director of the USDA Human Nutrition Research Center on Aging at Tufts University. He introduced the term *sarcopenia* at a conference on Health and Aging in 1988, and it was published the following year in the proceedings of the *American Journal of Clinical Nutrition*. His 1997 paper in the *Journal of Nutrition* remains the founding statement of the field:
+The physician-scientist who named the progressive loss of muscle mass with aging is **Irwin H. Rosenberg**, then director of the USDA Human Nutrition Research Center on Aging at Tufts University. He introduced the term *sarcopenia* at a conference on Health and Aging in 1988, and it was published the following year in the proceedings of the *American Journal of Clinical Nutrition*. His 1997 paper in the *Journal of Nutrition* looks back on the origin of the term.{% include cite.html id="rosenberg-1997" ex="abstract" %} The sentence attributed to him reads:
 
 > *"There is probably no decline in structure and function more dramatic than the decline in lean body mass or muscle mass over the decades of life. And yet there is no more common denominator to problems of impaired mobility, altered energy balance, and even loss of vitality than the loss of muscle mass."*
 >
-> — Irwin H. Rosenberg, *Journal of Nutrition*, 1997
+> — attributed to Irwin H. Rosenberg
 
 ## Nearly forty years, one instrument, no reading
 

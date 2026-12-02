@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "The dietary assessment methods nutritionists rely on under-report intake by roughly 25%"
-short_form: "24-hour recalls and food diaries, the two instruments most nutrition research relies on, under-report actual energy intake by 22 to 25% when validated against doubly labelled water. No known self-report instrument is unbiased. Yet the same instruments guide dietary policy, individual counseling, and clinical nutrient assessment."
+short_form: "24-hour recalls and food diaries, the two instruments most nutrition research relies on, under-report actual energy intake, by 15 to 28% on average in a pooled analysis, when validated against doubly labelled water. No known self-report instrument is unbiased. Yet the same instruments guide dietary policy, individual counseling, and clinical nutrient assessment."
 tags:
   - dietary-assessment
   - food-diary
@@ -9,12 +9,12 @@ tags:
   - freedman
   - doubly-labelled-water
 date: 2026-09-09
-description: "Validation studies of dietary self-report against doubly labelled water show that participants under-report energy intake by 22 to 25% in 24-hour recalls. Freedman and colleagues at the National Cancer Institute have documented that no known self-report dietary instrument is unbiased. NHANES uses the very method whose bias is best documented, and nutrient adequacy of populations is estimated on it."
+description: "Validation studies of dietary self-report against doubly labelled water show that participants under-report energy intake, by 15% with a single 24-hour recall and 28% with a food-frequency questionnaire in a pooled analysis. Freedman and colleagues at the National Cancer Institute have documented that no known self-report dietary instrument is unbiased. NHANES uses the very method whose bias is best documented, and nutrient adequacy of populations is estimated on it."
 ---
 
 # Did you know…
 
-**The dietary assessment methods that nutritionists and clinicians rely on to estimate a patient's nutrient intake under-report actual intake by roughly one quarter.** 24-hour recalls under-report energy intake by 22 to 25% when validated against doubly labelled water, the biological gold standard. Food diaries are similarly biased. No known self-report instrument is unbiased. Yet these instruments guide dietary policy, population surveillance, and individual clinical assessment.
+**The dietary assessment methods that nutritionists and clinicians rely on to estimate a patient's nutrient intake under-report actual intake by roughly one quarter.** Self-reported energy intake, validated against doubly labelled water, the biological gold standard, falls short by 15% with a single 24-hour recall and 28% with a food-frequency questionnaire in a pooled analysis of five studies.{% include cite.html id="freedman-2014" ex="abstract" %} Food diaries are similarly biased. No known self-report instrument is unbiased. Yet these instruments guide dietary policy, population surveillance, and individual clinical assessment.
 
 ## The claim, in the reference of measurement-error research
 
@@ -24,11 +24,15 @@ Freedman and colleagues at the National Cancer Institute have anchored the field
 >
 > — Freedman et al., National Cancer Institute methodological reviews (2011-2015)
 
-In a validation study of Danish adults comparing multiple recalls against doubly labelled water:
+In a validation of an online recall in ninety-eight UK adults against doubly labelled water:
 
-> *"Compared with TEE, participants under-reported EI by 25% in the first recall, 22% for average of first two, and 25% for first three recalls."*
+> *"Compared with TEE, participants under-reported EI by 25 % [...] in the first recall, 22 % [...] for average of first two, and 25 % [...] for first three recalls."*
+>
+> — Foster et al., *Journal of Nutritional Science*, 2019{% include cite.html id="foster-2019" ex="abstract" %}
 
-That under-report is not a marginal correction. It is 500 to 700 kcal per day systematically absent from the record.
+The size of the error varies with the method. In Danish adults, a seven-day food diary fell short of measured expenditure (9.5 against 11.5 MJ a day), while two interviewer-style 24-hour recalls matched it on average.{% include cite.html id="biltoft-jensen-2023" ex="abstract" %}
+
+Where it occurs, that under-report is not a marginal correction: in the Danish diaries, 2 MJ, almost 500 kcal per day, were absent from the record.
 
 ## What the instrument was originally designed for
 

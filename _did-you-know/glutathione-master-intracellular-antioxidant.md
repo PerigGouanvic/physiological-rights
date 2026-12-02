@@ -18,11 +18,7 @@ description: "Glutathione (GSH) is the most abundant intracellular antioxidant, 
 
 ## The claim, in the reference of redox biology
 
-The consensus across the peer-reviewed literature places glutathione (GSH) at the centre of intracellular antioxidant defence:
-
-> *"Glutathione (GSH), a tripeptide and the most abundant intracellular antioxidant, plays a central role in maintaining redox balance, regulating cellular proliferation, and influencing drug resistance in cancer."*
->
-> — Recent reviews on GSH in cellular physiology
+The peer-reviewed literature places glutathione (GSH), a tripeptide, at the centre of intracellular antioxidant defence.
 
 Its functions extend to drug detoxification (phase II conjugation), clearance of reactive oxygen species, protection against peroxides and xenobiotics, and modulation of immune cell function.
 

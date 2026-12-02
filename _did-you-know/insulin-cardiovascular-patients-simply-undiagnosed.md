@@ -26,7 +26,7 @@ Joseph R. Kraft was chief of the department of clinical pathology and nuclear me
 
 ## The instrument that would see it, and does not
 
-Fasting insulin is a routine assay in research laboratories. It has been the gold standard for insulin sensitivity assessment since Ralph A. DeFronzo published his hyperinsulinemic-euglycemic clamp in 1979. It costs a few dollars and requires the same blood draw as a glucose test. In 2026, four decades and five researchers of first rank later, the standard laboratory panel in most jurisdictions still does not contain a fasting insulin as a default line.
+Fasting insulin is a routine assay in research laboratories. The gold standard for insulin sensitivity itself is the hyperinsulinemic-euglycemic clamp published by Ralph A. DeFronzo in 1979;{% include cite.html id="defronzo-1979" ex="abstract" %} fasting insulin is the simple proxy. It costs a few dollars and requires the same blood draw as a glucose test. In 2026, four decades and five researchers of first rank later, the standard laboratory panel in most jurisdictions still does not contain a fasting insulin as a default line.
 
 ## Why the continuous glucose monitor cannot rescue this
 

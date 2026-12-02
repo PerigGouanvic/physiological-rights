@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "NAD+ declines with age, but not uniformly across tissues"
-short_form: "Human skin loses more than 50% of its NAD+ across adult life. Skeletal muscle drops roughly 10% per decade. Brain NAD+ shows a modest 10-25% decline from young adulthood to old age, with some recent studies finding no significant difference. The popular '50% decline' figure is accurate for skin. Extended to every tissue, it overstates what the measurements support."
+short_form: "Human skin appears to lose at least 50% of its NAD+ across adult life. Brain NAD+ shows a modest 10-25% decline from young adulthood to old age, with some recent studies finding no significant difference. The popular '50% decline' figure is accurate for skin. Extended to every tissue, it overstates what the measurements support."
 tags:
   - nad
   - aging
@@ -9,23 +9,23 @@ tags:
   - skin
   - tissue-specific
 date: 2026-09-09
-description: "NAD+ decline with age is tissue-specific rather than uniform. Human skin loses more than 50% of its NAD+ across adult life. Skeletal muscle drops roughly 10% per decade. Brain NAD+ shows only 10-25% decline, with some recent measurements finding no significant difference between young and old subjects. The dramatic 'plummet to half' figure applies to skin, not to every tissue."
+description: "NAD+ decline with age is tissue-specific rather than uniform. Human skin appears to lose at least 50% of its NAD+ across adult life. Brain NAD+ shows only 10-25% decline, with some recent measurements finding no significant difference between young and old subjects. The dramatic 'plummet to half' figure applies to skin, not to every tissue."
 ---
 
 # Did you know…
 
-**Human skin loses more than 50% of its NAD+ across adult life.** But NAD+ decline is not uniform across tissues. Skeletal muscle drops roughly 10% per decade. Brain NAD+ shows a more modest 10 to 25% decline from young adulthood to old age, with some recent measurements finding no statistically significant difference between young and older subjects. The dramatic "our NAD+ plummets to half by middle age" figure applies to skin, not to every tissue of the body.
+**Human skin appears to lose at least 50% of its NAD+ across adult life.**{% include cite.html id="mcreynolds-2020" ex="human" %}{% include cite.html id="massudi-2012" ex="abstract" %} But NAD+ decline is not uniform across tissues. Brain NAD+ shows a more modest 10 to 25% decline from young adulthood to old age, with some recent measurements finding no statistically significant difference between young and older subjects. The dramatic "our NAD+ plummets to half by middle age" figure applies to skin, not to every tissue of the body.
 
 ## The claim, in the reference of NAD+ biology
 
-The most comprehensive tissue-by-tissue picture comes from a growing consensus across multiple laboratories, summarized recently in the *Annual Review of Nutrition* and in reviews such as those from David Sinclair's group at Harvard and Eric Verdin's at the Buck Institute. The picture is nuanced:
+The most comprehensive tissue-by-tissue picture comes from a growing consensus across multiple laboratories, summarized in a 2020 review by McReynolds and colleagues. The picture is nuanced:
 
-- **Skin**: accelerated NAD+ loss beginning in the fifth decade, cumulative loss above 50% across adult life.
-- **Skeletal muscle**: approximately 10% decrease per decade in older adults.
-- **Brain**: 10 to 25% drop from young adulthood to old age, with substantial inter-individual variance and at least one recent study finding no significant difference between subjects averaging 21 years and 69 years.
-- **Liver**: slower decline with greater inter-individual variance.
+- **Skin**: cumulative loss of at least 50% across adult life, read from averages; the original study did not calculate the degree of decline.{% include cite.html id="massudi-2012" ex="abstract" %}{% include cite.html id="mcreynolds-2020" ex="human" %}
+- **Brain**: about 10 to 25% drop from young adulthood to old age in two magnetic-resonance studies,{% include cite.html id="zhu-2015" ex="abstract" %} and no consistent difference in a third.{% include cite.html id="mcreynolds-2020" ex="human" %}
+- **Liver**: about 30% lower in patients over 60 than in patients under 45.{% include cite.html id="mcreynolds-2020" ex="human" %}
+- **Skeletal muscle**: human data remain scarce.{% include cite.html id="elhassan-2019" ex="abstract" %}
 
-The generalization that NAD+ "plummets to half of youth levels by middle age" oversimplifies. The specific tissue matters. Skin is where the dramatic decline is real. Brain and muscle are where the picture is more mixed.
+The generalization that NAD+ "plummets to half of youth levels by middle age" oversimplifies. The specific tissue matters. Skin is where the dramatic decline has been reported. Brain and muscle are where the picture is more mixed.
 
 ## Why this still matters clinically
 

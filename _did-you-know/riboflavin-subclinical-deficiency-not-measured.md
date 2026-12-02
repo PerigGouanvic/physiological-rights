@@ -22,9 +22,9 @@ The 2023 *Annual Review of Nutrition* stated the situation with unusual candour 
 
 > *"Subclinical deficiency may be much more widespread, including in high-income countries, but typically goes undetected because riboflavin biomarkers are rarely measured in human studies. There are adverse health consequences of low and deficient riboflavin status throughout the life cycle, including anemia and hypertension, that could contribute substantially to the global burden of disease."*
 >
-> — *Annual Review of Nutrition*, 2023
+> — *Annual Review of Nutrition*, 2023{% include cite.html id="mcnulty-2023" ex="abstract" %}
 
-A Canadian survey has already shown what actual measurement produces: **40% biochemical deficiency in young women with theoretically adequate dietary intake**.
+A study in Metro Vancouver has already shown what actual measurement produces: **40% biochemical deficiency in young women with theoretically adequate dietary intake**.{% include cite.html id="aljaadi-2021" ex="results" %}
 
 ## The MTHFR interaction that changes the argument
 
@@ -40,7 +40,7 @@ There is a further level. As the National Organization for Rare Disorders descri
 
 > *"When a variant occurs in any of these three [riboflavin transporter] genes, the resulting transporter protein may be abnormal, inefficient or entirely absent. This defect prevents riboflavin from crossing cell membranes, so even if blood levels of vitamin B2 appear normal, cells become starved of this vital nutrient."*
 >
-> — National Organization for Rare Disorders (NORD)
+> — National Organization for Rare Disorders (NORD){% include cite.html id="nord-rtd" ex="cells" %}
 
 ---
 

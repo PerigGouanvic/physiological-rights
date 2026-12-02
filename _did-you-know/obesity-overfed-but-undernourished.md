@@ -9,7 +9,7 @@ tags:
   - folate
   - bariatric
 date: 2026-09-09
-description: "Obese patients are simultaneously overfed in calories and undernourished in essential micronutrients. In bariatric surgery candidates, vitamin D deficiency reaches 42-74% and selenium 34%, along with substantial deficits in folate (33%), iron (32%), and B12 (10%). The 2018 International Journal of Obesity review titled 'Overfed but undernourished' names the paradox directly."
+description: "Obese patients are simultaneously overfed in calories and undernourished in essential micronutrients. In bariatric surgery candidates, vitamin D deficiency reaches 42-74% and selenium 34%, along with substantial deficits in folate (33%), iron (32%), and B12 (10%). The International Journal of Obesity review titled 'Overfed but undernourished' names the paradox directly."
 ---
 
 # Did you know…
@@ -18,7 +18,7 @@ description: "Obese patients are simultaneously overfed in calories and undernou
 
 ## The claim, in the words of the field
 
-The 2018 review published in *International Journal of Obesity* is titled with the paradox: *"Overfed but undernourished: recognizing nutritional inadequacies/deficiencies in patients with overweight or obesity."* The premise the authors defend is that obesity, in the modern nutritional environment, is systematically accompanied by micronutrient inadequacy that ordinary primary care does not detect.
+The review published in *International Journal of Obesity* (online 2018, in print 2019) is titled with the paradox: *"Overfed but undernourished: recognizing nutritional inadequacies/deficiencies in patients with overweight or obesity."* The premise the authors defend is that obesity, in the modern nutritional environment, is systematically accompanied by micronutrient inadequacy that ordinary primary care does not detect. The authors list inadequate intakes of iron, calcium, magnesium, zinc, copper, folate and vitamins A and B12.{% include cite.html id="astrup-bugel-2019" ex="abstract" %}
 
 In pre-bariatric assessment (the population studied because the intervention forces the workup), the specific magnitudes are striking:
 

@@ -23,15 +23,15 @@ description: "The chemical imbalance you were told causes depression was a hoax.
 
 Joanna Moncrieff, Ruth E. Cooper, Tom Stockmann, Simone Amendola, Michael P. Hengartner, and Mark A. Horowitz published in *Molecular Psychiatry* in July 2022 the systematic umbrella review that closed the file on the serotonin theory of depression. Their conclusion is direct:
 
-> *"The major strands of research on serotonin shows there is no convincing evidence that depression is associated with, or caused by, lower serotonin concentrations or activity."*
+> *"Our comprehensive review of the major strands of research on serotonin shows there is no convincing evidence that depression is associated with, or caused by, lower serotonin concentrations or activity."*
 >
-> — Moncrieff, Cooper, Stockmann, Amendola, Hengartner & Horowitz, *Molecular Psychiatry*, 2022
+> — Moncrieff, Cooper, Stockmann, Amendola, Hengartner & Horowitz, *Molecular Psychiatry*, 2022{% include cite.html id="moncrieff-2023" ex="finding" %}
 
 And more comprehensively:
 
-> *"No consistent international evidence of an association between serotonin and depression, and consequently no convincing evidence of a biochemical basis of depression."*
+> *"This review suggests that the huge research effort based on the serotonin hypothesis has not produced convincing evidence of a biochemical basis to depression."*
 >
-> — Moncrieff et al., 2022
+> — Moncrieff et al., 2022{% include cite.html id="moncrieff-2023" ex="basis" %}
 
 The review examined every major line of serotonin research (receptor binding studies, receptor gene studies, tryptophan depletion studies, animal studies, and cerebrospinal fluid serotonin metabolite studies) and found none of them supported the causal claim that had, for four decades, justified prescribing tens of millions of doses per day of medications named for the neurotransmitter.
 
@@ -39,9 +39,9 @@ The review examined every major line of serotonin research (receptor binding stu
 
 Patients with depression, anxiety, and bipolar disorder show a high prevalence of specific nutritional deficits that are directly relevant to mood regulation and are measurable in an ordinary blood draw:
 
-- **Omega-3 fatty acids**: EPA-dominant supplementation produces the strongest and most consistent effect on unipolar and bipolar depression across randomized trials.
-- **Folate (0.8 mg/day) and vitamin B12 (0.4 mg/day)**: reduce depressive symptoms via effects on one-carbon metabolism, monoamine turnover, and GABA synthesis.
-- **Magnesium**: in one case series, 125 to 300 mg per meal produced rapid recovery from major depression in under seven days in most patients. A 1990 study of rapid-cycling bipolar patients found magnesium as effective as lithium in approximately half the subjects.
+- **Omega-3 fatty acids**: EPA-dominant supplementation produces the strongest and most consistent effect on depression across randomized trials.{% include cite.html id="sublette-2011" ex="abstract" %}
+- **Folate (0.8 mg/day) and vitamin B12 (1 mg/day)**: proposed doses to improve treatment outcome in depression, by way of one-carbon metabolism.{% include cite.html id="coppen-2005" ex="abstract" %}
+- **Magnesium**: in published case histories, 125 to 300 mg with each meal and at bedtime was followed by rapid recovery from major depression, in under seven days.{% include cite.html id="eby-2006" ex="abstract" %} A 1990 open pilot study of nine rapid-cycling bipolar patients found magnesium at least equivalent to lithium in about half of them.{% include cite.html id="chouinard-1990" ex="abstract" %}
 - **Vitamin D**: chronically deficient in the majority of psychiatric inpatients, with documented effect on mood.
 
 ## What the psychiatric visit currently produces

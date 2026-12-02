@@ -9,24 +9,20 @@ tags:
   - antioxidant
   - biomarkers
 date: 2026-09-09
-description: "F2-isoprostanes are considered the most reliable biomarker for monitoring oxidative stress in vivo. 8-OHdG measures DNA damage. Malondialdehyde is the most-studied lipid peroxidation product. Each has been validated in disease progression studies for decades. None appears in the routine clinical panel. Ferritin and CRP, both routinely measured, give indirect indications of the same underlying process."
+description: "F2-isoprostanes mark lipid peroxidation in vivo. 8-OHdG measures DNA damage. Malondialdehyde is the most-studied lipid peroxidation product. Each has been validated in disease progression studies for decades. None appears in the routine clinical panel. Ferritin and CRP, both routinely measured, give indirect indications of the same underlying process."
 ---
 
 # Did you know…
 
-**Validated biomarkers of oxidative stress, the "rust" of biological ageing, have existed in research laboratories for decades.** None of them appears in the standard clinical panel. F2-isoprostanes are considered the most reliable in-vivo marker of lipid peroxidation. 8-hydroxy-2-deoxyguanosine (8-OHdG) measures DNA oxidative damage. Malondialdehyde has been studied for lipid peroxidation for half a century. And each of them, in disease-progression studies, correlates with the trajectory of cardiovascular disease, diabetes, and neurodegeneration.
+**Validated biomarkers of oxidative stress, the "rust" of biological ageing, have existed in research laboratories for decades.** None of them appears in the standard clinical panel. F2-isoprostanes are widely used as an in-vivo marker of lipid peroxidation. 8-hydroxy-2-deoxyguanosine (8-OHdG) measures DNA oxidative damage. Malondialdehyde has been studied for lipid peroxidation for half a century. And each of them, in disease-progression studies, correlates with the trajectory of cardiovascular disease, diabetes, and neurodegeneration.
 
 ## The claim, in the reference of oxidative stress research
 
 The 2025 review in *Frontiers in Molecular Biosciences* summarizes the consensus:
 
-> *"Clinically validated biomarkers of oxidative stress, such as F2-isoprostanes (which indicate lipid peroxidation), 8-OHdG (which indicates DNA damage), and the activities of redox enzymes like superoxide dismutase (SOD) and glutathione peroxidase (GPx), show strong correlations with disease progression and end-organ complications."*
+> *"Clinically validated biomarkers of OS, such as F2-isoprostanes (which indicate lipid peroxidation), 8-OHdG (which indicates DNA damage), and the activities of redox enzymes like superoxide dismutase (SOD) and glutathione peroxidase (GPx), show strong correlations with disease progression and end-organ complications."*
 >
-> — *Frontiers in Molecular Biosciences*, 2025
-
-The technical status:
-
-> *"F2-isoprostanes better reflect oxidative stress because this marker is more specific and is not influenced by dietary intake. F2-isoprostanes are frequently viewed as the most reliable biomarkers for monitoring oxidative stress in vivo."*
+> — Nuñez-Selles et al., *Frontiers in Molecular Biosciences*, 2025{% include cite.html id="nunez-selles-2025" ex="markers" %}
 
 ## Why they are not in the clinical panel
 

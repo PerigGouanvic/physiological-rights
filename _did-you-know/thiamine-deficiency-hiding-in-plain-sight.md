@@ -18,17 +18,17 @@ description: "A 2021 review in the journal Nutrients titled 'Hiding in Plain Sig
 
 ## The claim, in the words of a Nutrients review
 
-A 2021 review in the journal *Nutrients* carries a title that names the situation directly: *"Hiding in Plain Sight: Modern Thiamine Deficiency."* Its opening premise is the sentence that a public-health apparatus should read carefully:
+A 2021 review by Chandler Marrs and Derrick Lonsdale carries a title that names the situation directly: *"Hiding in Plain Sight: Modern Thiamine Deficiency."* Its opening premise is the sentence that a public-health apparatus should read carefully:
 
 > *"TD is believed to be rare in developed, food-secure countries. [...] As a result of this perception, thiamine is not consistently assessed in healthcare practice or in the nutritional surveys that guide policy."*
 >
-> — *Nutrients*, 2021
+> — Marrs & Lonsdale, 2021{% include cite.html id="marrs-lonsdale-2021" ex="rare" %}
 
-The same review, having examined the case literature, concluded on the population question:
+Another review of the same year (Gomes and colleagues), having examined the case literature, concluded on the population question:
 
 > *"The number and variety of symptomatic thiamine-deficient adults identified in this review demonstrates that thiamine deficiency is not exclusive to LMICs and, in high-income settings, is not exclusive to alcoholic patients."*
 >
-> — *Nutrients*, 2021
+> — Gomes et al., 2021{% include cite.html id="gomes-2021" ex="abstract" %}
 
 ## The carbohydrate paradox
 

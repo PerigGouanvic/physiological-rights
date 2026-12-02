@@ -18,7 +18,7 @@ description: "The Vienna Declaration on the Human Right to Nutritional Care, sig
 
 ## The signing
 
-The Vienna Declaration on the Human Right to Nutritional Care was signed on 5 September 2022 in Vienna by six continental federations of clinical nutrition (North America, Europe, Latin America, Asia, plus a European federation of dietitians and a European patient forum) and by more than seventy national learned societies from every inhabited continent. Its central operative sentence reads: *access to nutritional care is a human right intrinsically linked to the right to food and the right to health*.
+The Vienna Declaration on the Human Right to Nutritional Care was signed on 5 September 2022 in Vienna by the four continental societies of clinical nutrition (North America, Europe, Latin America, Asia), a European federation of dietitians and a European patients' forum, and by more than seventy national learned societies from every inhabited continent. Its central operative sentence reads: *access to nutritional care is a human right intrinsically linked to the right to food and the right to health*.{% include cite.html id="cardenas-2023" ex="abstract" %}
 
 ## The scope, and its limit
 

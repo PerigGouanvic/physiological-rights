@@ -14,15 +14,15 @@ description: "In 1991, Berry, Banu, and Larsen showed in Nature that type I iodo
 
 # Did you know…
 
-**The enzymes that convert the thyroid prohormone T4 into active T3 are selenium-dependent.** They cannot function without selenium. This means that a patient with adequate iodine, adequate T4 production, and a normal TSH can still be functionally hypothyroid at the tissue level if selenium is depleted. In ordinary thyroid workup, selenium status is almost never assessed.
+**The enzymes that convert the thyroid prohormone T4 into active T3 are selenium-dependent.** They lose most of their activity without selenium. This means that a patient with adequate iodine, adequate T4 production, and a normal TSH can still be functionally hypothyroid at the tissue level if selenium is depleted. In ordinary thyroid workup, selenium status is almost never assessed.
 
 ## The claim, in the reference of thyroid molecular biology
 
 In 1991, Michael Berry, Zaman Banu, and P. Reed Larsen published in *Nature* the finding that the type I iodothyronine deiodinase, the enzyme responsible for most of the peripheral conversion of T4 to T3, is a selenoprotein. The paper opens the modern understanding of the selenium-thyroid axis:
 
-> *"The mRNA for type I deiodinase contains a UGA codon for selenocysteine which is necessary for maximal enzyme activity."*
+> *"[...] the mRNA for this enzyme contains a UGA codon for selenocysteine which is necessary for maximal enzyme activity."*
 >
-> — Berry, Banu & Larsen, *Nature*, 1991
+> — Berry, Banu & Larsen, *Nature*, 1991{% include cite.html id="berry-1991" ex="abstract" %}
 
 The biochemistry that follows from this finding is quantitatively striking. The higher nucleophilicity of selenium compared to the sulfur of cysteine makes the selenocysteine version of the enzyme roughly **100-fold more efficient** at catalyzing the deiodination of iodothyronines than a cysteine-substituted version would be. Selenium is not a minor cofactor. It is the catalytic centre.
 

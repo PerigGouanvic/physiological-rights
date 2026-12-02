@@ -1,0 +1,33 @@
+---
+sid: "cardenas-2023"
+title: "The international declaration on the human right to nutritional care: A global commitment to recognize nutritional care as a human right"
+short: "Cardenas et al., 2023"
+authors:
+  - "Cardenas D"
+  - "Correia MITD"
+  - "Hardy G"
+  - "Gramlich L"
+  - "Cederholm T"
+  - "Van Ginkel-Res A"
+  - "Remijnse W"
+  - "Barrocas A"
+  - "Ochoa Gautier JB"
+  - "Ljungqvist O"
+  - "Ungpinitpong W"
+  - "Barazzoni R"
+container: "Clinical nutrition (Edinburgh, Scotland)"
+year: "2023"
+volume: "42"
+issue: "6"
+pages: "909-918"
+doi: "10.1016/j.clnu.2023.04.009"
+pmid: "37087830"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
+verified: "2026-12-02"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    paras:
+      - "Access to nutritional care is frequently limited or denied to patients with disease-related malnutrition (DRM), to those with the inability to adequately feed themselves or to maintain their optimal healthy nutritional status which goes against the fundamental human right to food and health care. That is why the International Working Group for Patient's Right to nutritional care is committed to promote a human rights based approach (HRBA) in the field of clinical nutrition. Our group proposed to unite efforts by launching a global call to action against disease-related malnutrition through The International Declaration on the Human Right to Nutritional Care signed in the city of Vienna during the 44th ESPEN congress on September 5th 2022. The Vienna Declaration is a non-legally binding document that sets a shared vision and five principles for implementation of actions that would promote the access to nutritional care. Implementation programs of the Vienna Declaration should be promoted, based on international normative frameworks as The United Nations (UN) 2030 Agenda for Sustainable Development, the Rome Declaration of the Second International Conference on Nutrition and the Working Plan of the Decade of Action on Nutrition 2016-2025. In this paper, we present the general background of the Vienna Declaration, we set out an international normative framework for implementation programs, and shed a light on the progress made by some clinical nutrition societies. Through the Vienna Declaration, the global clinical nutrition network is highly motivated to appeal to public authorities, international governmental and non-governmental organizations and other scientific healthcare societies on the importance of optimal nutritional care for all patients."
+---
