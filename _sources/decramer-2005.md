@@ -1,0 +1,35 @@
+---
+sid: "decramer-2005"
+title: "Effects of N-acetylcysteine on outcomes in chronic obstructive pulmonary disease (Bronchitis Randomized on NAC Cost-Utility Study, BRONCUS): a randomised placebo-controlled trial"
+short: "Decramer et al., 2005 (BRONCUS)"
+authors:
+  - "Decramer M"
+  - "Rutten-van Mölken M"
+  - "Dekhuijzen PN"
+  - "Troosters T"
+  - "van Herwaarden C"
+  - "Pellegrino R"
+  - "van Schayck CP"
+  - "Olivieri D"
+  - "Del Donno M"
+  - "De Backer W"
+  - "Lankhorst I"
+  - "Ardia A"
+container: "Lancet (London, England)"
+year: "2005"
+volume: "365"
+issue: "9470"
+pages: "1552-60"
+doi: "10.1016/S0140-6736(05)66456-2"
+pmid: "15866309"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
+verified: "2026-12-02"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "N-acetylcysteine is ineffective at prevention of deterioration in lung function and prevention of exacerbations"
+    paras:
+      - "BACKGROUND: Increased oxidative stress is important in the pathogenesis of chronic obstructive pulmonary disease (COPD). We postulated that treatment with the antioxidant N-acetylcysteine would reduce the rate of lung-function decline, reduce yearly exacerbation rate, and improve outcomes. METHODS: In a randomised placebo-controlled study in 50 centres, 523 patients with COPD were randomly assigned to 600 mg daily N-acetylcysteine or placebo. Patients were followed for 3 years. Primary outcomes were yearly reduction in forced expiratory volume in 1 s (FEV1) and the number of exacerbations per year. Analysis was by intention to treat. FINDINGS: The yearly rate of decline in FEV1 did not differ between patients assigned N-acetylcysteine and those assigned placebo (54 mL [SE 6] vs 47 mL [6]; difference in slope between groups 8 mL [9]; 95% CI -25 to 10). The number of exacerbations per year did not differ between groups (1.25 [SD 1.35] vs 1.29 [SD 1.46]; hazard ratio 0.99 [95% CI 0.89-1.10, p=0.85]). Subgroup analysis suggested that the exacerbation rate might be reduced with N acetylcysteine in patients not treated with inhaled corticosteroids and secondary analysis was suggestive of an effect on hyperinflation. INTERPRETATION: N-acetylcysteine is ineffective at prevention of deterioration in lung function and prevention of exacerbations in patients with COPD."
+---

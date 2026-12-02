@@ -21,7 +21,7 @@
 
 ## Suite, dans l'ordre
 1. `_rights/folate.md` : fait le 2 décembre 2026 (voir `folate.md`, neuf décisions pour Perig).
-2. `_rights/optimal-hormonal-levels.md` : fait le 2 décembre 2026 (huit décisions). `insulin` : fait le 2 décembre 2026 (sept décisions). `coenzyme-q10` : fait le 2 décembre 2026 (sept décisions). Reste : `glutathione`, `muscle-mass`, `vitamin-c` (sans références formelles).
+2. `_rights/optimal-hormonal-levels.md` : fait le 2 décembre 2026 (huit décisions). `insulin` : fait le 2 décembre 2026 (sept décisions). `coenzyme-q10` : fait le 2 décembre 2026 (sept décisions). `glutathione` : fait le 2 décembre 2026 (six décisions). Reste : `muscle-mass`, `vitamin-c` (sans références formelles).
 3. Autres `_rights/` : vitamin-c, insulin, coenzyme-q10, glutathione, muscle-mass, optimal-hormonal-levels (folate : voir 1 ; thiamine, riboflavine et fer : faits).
 3. Recopies : `_critique/the-hunger-we-dont-see.md`, `behind-every-test-an-industry.md`, `what-the-label-cannot-say.md` (Liebscher 2004, Costello 2016 déjà en fiches).
 4. Puis `_did-you-know/`, `_critique/`, `_editorials/`, `_definitions/`.
@@ -34,4 +34,5 @@
 - **Hormones faites** (37 marqueurs).
 - **Insuline faite.**
 - **Coenzyme Q10 faite.**
-- **Suite : `glutathione`, `muscle-mass`, `vitamin-c`.**
+- **Glutathion fait.**
+- **Suite : `muscle-mass`, `vitamin-c`.**
