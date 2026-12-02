@@ -41,4 +41,5 @@
 - **`_did-you-know/` faite** (25 fiches, dossier `did-you-know.md`, dix décisions).
 - **`_critique/` faite** (dossier `critique.md`, sept décisions ; les pages argumentatives n'ont pas été modifiées).
 - **`_editorials/` et `_definitions/` faites** (dossier `editorials-definitions.md`, neuf décisions ; lecture intégrale de dix pages seulement, les autres par repérage).
-- **Suite : tâches de réserve 1 à 5.**
+- **Tâches de réserve 1 à 5 : rapports rendus** (`reserve-1-2-identifiants-branche.md`, `reserve-3-chiffres.md`, `reserve-4-charte.md`, `reserve-5-securite.md`), avec leurs limites écrites. Plus urgent : sécurité du potassium et de `interventions-that-show-themselves` ; un DOI faux dans `_currents/vienna-declaration-nutritional-care`.
+- **Travail de nuit terminé. À lire par Perig : ce fichier, puis les listes de décisions de chaque dossier.**
