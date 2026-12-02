@@ -3,7 +3,7 @@ description: A fill-in-the-blanks reconstruction of the nutrition news article, 
   slot by slot. Every rule of the genre has a job. Together they turn decades of accumulating
   evidence into a story that never moves, and send the reader back to a doctor who
   has no test for the thing the article says matters.
-last_revised: November 2026
+last_revised: December 2026
 layout: default
 related:
 - title: The Ambiguities of "Balanced Diet"
@@ -54,7 +54,7 @@ Amnesia here is structural. Each article resets the count to zero, and a count t
 
 ### ② The press office byline
 
-The name, the title, the department, the university, the journal. This is the press release surviving into print, often nearly verbatim. University press offices write these releases to promote the institution, and the exaggerations they introduce travel into the news coverage that follows (Sumner and colleagues documented the pattern in the *BMJ* in 2014). The reader gets an affiliation where a context should be. Who funded the study, what earlier work it confirms, how long the field has known this: none of it fits in the slot.
+The name, the title, the department, the university, the journal. This is the press release surviving into print, often nearly verbatim. University press offices write these releases to promote the institution, and the exaggerations they introduce travel into the news coverage that follows (Sumner and colleagues documented the pattern in the *BMJ* in 2014{% include cite.html id="sumner-2014" ex="abstract" %}). The reader gets an affiliation where a context should be. Who funded the study, what earlier work it confirms, how long the field has known this: none of it fits in the slot.
 
 ### ③ The quintile ritual
 

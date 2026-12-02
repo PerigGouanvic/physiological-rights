@@ -39,4 +39,5 @@
 - **Vitamine C faite.**
 - **Recopies faites.**
 - **`_did-you-know/` faite** (25 fiches, dossier `did-you-know.md`, dix décisions).
-- **Suite : `_critique/`, `_editorials/`, `_definitions/`, puis les tâches de réserve.**
+- **`_critique/` faite** (dossier `critique.md`, sept décisions ; les pages argumentatives n'ont pas été modifiées).
+- **Suite : `_editorials/`, `_definitions/`, puis les tâches de réserve.**
