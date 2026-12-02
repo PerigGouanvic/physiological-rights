@@ -1,0 +1,17 @@
+{
+ "sid": "who-vad",
+ "short": "WHO, vitamin A deficiency",
+ "title": "Vitamin A deficiency",
+ "authors": [
+  "World Health Organization"
+ ],
+ "container": "Nutrition Landscape Information System",
+ "excerpts": [
+  {
+   "key": "blind",
+   "where": "Consequences and implications",
+   "anchor": "An estimated 250",
+   "marks": []
+  }
+ ]
+}

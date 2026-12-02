@@ -1,0 +1,17 @@
+{
+ "sid": "fao-who-calcium",
+ "short": "FAO/WHO, calcium chapter",
+ "title": "Human Vitamin and Mineral Requirements. Chapter 11: Calcium",
+ "authors": [
+  "FAO/WHO"
+ ],
+ "container": "FAO/WHO expert consultation, Bangkok",
+ "excerpts": [
+  {
+   "key": "adult",
+   "where": "Adults",
+   "anchor": "This reasoning forms the basis of our recommended intake for adults of 1000 mg",
+   "marks": []
+  }
+ ]
+}

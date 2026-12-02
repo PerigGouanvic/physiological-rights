@@ -1,11 +1,11 @@
 ---
-description: The bottle cannot tell you what the Cochrane review already says. A tour
+description: The bottle cannot tell you what the meta-analysis already says. A tour
   of the labeling regime that manufactures the phrase 'insufficient evidence for supplementation'
   by criminalizing the citation of the evidence that has, despite everything, been
   generated. DSHEA, EFSA, Canadian NHPR, Australian TGA, Japanese FOSHU and FFC, and
   the Codex Alimentarius floor. What this resource can say, because it has nothing
   to sell.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: Rights-Based Medicine vs Evidence-Based Medicine
@@ -22,13 +22,13 @@ title: What the Label Cannot Say
 
 # What the Label Cannot Say
 
-*The bottle cannot tell you what the Cochrane review already says. Around every nutrient, three legal categories operate in nearly every industrial-market jurisdiction (structure-function claim, health claim, therapeutic claim) to guarantee that the seller is barred from citing evidence that would take the product out of its commercial box. A tour of the regulatory landscape, and of the manufactured silence it produces.*
+*The bottle cannot tell you what the meta-analysis already says. Around every nutrient, three legal categories operate in nearly every industrial-market jurisdiction (structure-function claim, health claim, therapeutic claim) to guarantee that the seller is barred from citing evidence that would take the product out of its commercial box. A tour of the regulatory landscape, and of the manufactured silence it produces.*
 
 ---
 
 ## The empty label problem
 
-Take riboflavin. High-dose riboflavin, 400 mg per day, for migraine prophylaxis has been in the Cochrane database for two decades. The randomized-trial evidence is not marginal. Yet the bottle of B2 sold in North America or in Europe cannot say that. The label will say "supports energy metabolism", or "supports normal function of the nervous system", or, in the North American case, will carry the mandatory disclaimer that the product "is not intended to diagnose, treat, cure, or prevent any disease". The migraine is not on the bottle. The trial that named the migraine is not on the bottle. The customer is not told.
+Take riboflavin. High-dose riboflavin, 400 mg per day, for migraine prophylaxis has had a positive randomized trial since 1998{% include cite.html id="schoenen-1998" ex="abstract" %} and a meta-analysis of nine trials{% include cite.html id="chen-2022" ex="abstract" %}. The evidence is not marginal. Yet the bottle of B2 sold in North America or in Europe cannot say that. The label will say "supports energy metabolism", or "supports normal function of the nervous system", or, in the North American case, will carry the mandatory disclaimer that the product "is not intended to diagnose, treat, cure, or prevent any disease". The migraine is not on the bottle. The trial that named the migraine is not on the bottle. The customer is not told.
 
 This is not an accident. It is a structure. In every industrial-market jurisdiction, the same three-tier architecture governs what a supplement label may say: a permissive tier of vague physiological claims, a restricted tier of nutrient-condition claims requiring pre-approval, and a prohibited tier of therapeutic claims reserved for medicines. The three tiers differ in name across jurisdictions but not in function. They exist to guarantee that any specific therapeutic use documented by clinical research remains, on the label, unsayable.
 
@@ -120,9 +120,9 @@ The physiological-rights argument does not ask that the labeling regime be disma
 
 This resource sits in that space. It is not a bottle. It has nothing to sell. It has no incentive to overstate an indication, and no incentive to withhold a documented one. What it can say, that the bottle cannot:
 
-- That [riboflavin](/rights/riboflavin-b2/) at 400 mg per day has Cochrane-database evidence for migraine prophylaxis.
-- That [coenzyme Q10](/rights/coenzyme-q10/) has Q-SYMBIO trial evidence for symptomatic heart failure, and that the mevalonate pathway means statin therapy depletes it by construction.
-- That [magnesium](/rights/magnesium/) has evidence for pre-eclampsia and for migraine, that the reference range for serum magnesium has been challenged for two decades, from Liebscher and Liebscher (2004) to the MaGNet international network (2022), and that intracellular magnesium is what actually matters.
+- That [riboflavin](/rights/riboflavin-b2/) at 400 mg per day has randomized-trial and meta-analytic evidence for migraine prophylaxis{% include cite.html id="schoenen-1998" ex="abstract" %}{% include cite.html id="chen-2022" ex="abstract" %}.
+- That [coenzyme Q10](/rights/coenzyme-q10/) has Q-SYMBIO trial evidence for chronic heart failure{% include cite.html id="mortensen-2014" ex="abstract" %}, and that the mevalonate pathway means statin therapy lowers its plasma level by construction{% include cite.html id="banach-2015" ex="abstract" %}.
+- That [magnesium](/rights/magnesium/) has evidence for pre-eclampsia and for migraine, that the reference range for serum magnesium has been challenged for two decades, from Liebscher and Liebscher (2004){% include cite.html id="liebscher-2004" ex="abstract" %} to the MaGNet international network (2022){% include cite.html id="rosanoff-2022" ex="conclusion" %}, and that intracellular magnesium is what actually matters.
 - That [potassium](/rights/potassium/) has intervention-trial evidence for blood pressure and stroke risk, and that no routine assessment of dietary potassium adequacy exists in the standard workup.
 - That vitamin B12 in the elderly is masked by [folic acid fortification](/rights/folate/), that the functional markers (holotranscobalamin, methylmalonic acid) reveal deficiencies that serum B12 does not, and that neither is routinely ordered.
 

@@ -21,9 +21,9 @@
 
 ## Suite, dans l'ordre
 1. `_rights/folate.md` : fait le 2 décembre 2026 (voir `folate.md`, neuf décisions pour Perig).
-2. `_rights/optimal-hormonal-levels.md` : fait le 2 décembre 2026 (huit décisions). `insulin` : fait le 2 décembre 2026 (sept décisions). `coenzyme-q10` : fait le 2 décembre 2026 (sept décisions). `glutathione` : fait le 2 décembre 2026 (six décisions). `muscle-mass` : fait le 2 décembre 2026 (six décisions). Reste : `vitamin-c` (sans références formelles).
+2. `_rights/optimal-hormonal-levels.md` : fait le 2 décembre 2026 (huit décisions). `insulin` : fait le 2 décembre 2026 (sept décisions). `coenzyme-q10` : fait le 2 décembre 2026 (sept décisions). `glutathione` : fait le 2 décembre 2026 (six décisions). `muscle-mass` : fait le 2 décembre 2026 (six décisions).
 3. `_rights/vitamin-c.md` : fait le 2 décembre 2026 (huit décisions ; page toujours en draft).
-3. Recopies : `_critique/the-hunger-we-dont-see.md`, `behind-every-test-an-industry.md`, `what-the-label-cannot-say.md` (Liebscher 2004, Costello 2016 déjà en fiches).
+3. Recopies (trois pages de `_critique/`) : faites le 2 décembre 2026, dossier `recopies.md` (cinq décisions).
 4. Puis `_did-you-know/`, `_critique/`, `_editorials/`, `_definitions/`.
 
 ## Reprise sur le portable (2 décembre 2026)
@@ -37,4 +37,5 @@
 - **Glutathion fait.**
 - **Masse musculaire faite.**
 - **Vitamine C faite.**
-- **Suite : les recopies (point « Recopies »).**
+- **Recopies faites.**
+- **Suite : `_did-you-know/`, puis `_critique/`, `_editorials/`, `_definitions/`, puis les tâches de réserve.**

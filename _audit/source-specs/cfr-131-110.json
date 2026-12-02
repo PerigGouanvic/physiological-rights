@@ -1,0 +1,18 @@
+{
+ "sid": "cfr-131-110",
+ "short": "US Code of Federal Regulations, 21 CFR 131.110",
+ "title": "21 CFR 131.110, Milk",
+ "authors": [
+  "U.S. Food and Drug Administration"
+ ],
+ "container": "Code of Federal Regulations",
+ "excerpts": [
+  {
+   "key": "vit",
+   "where": "Paragraph (b)",
+   "anchor": "(b) Vitamin addition (Optional)",
+   "until": "limits of good manufacturing practice",
+   "marks": []
+  }
+ ]
+}
