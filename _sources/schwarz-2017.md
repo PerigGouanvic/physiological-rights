@@ -1,0 +1,38 @@
+---
+sid: "schwarz-2017"
+title: "Effects of Dietary Fructose Restriction on Liver Fat, De Novo Lipogenesis, and Insulin Kinetics in Children With Obesity"
+short: "Schwarz et al., 2017"
+authors:
+  - "Schwarz JM"
+  - "Noworolski SM"
+  - "Erkin-Cakmak A"
+  - "Korn NJ"
+  - "Wen MJ"
+  - "Tai VW"
+  - "Jones GM"
+  - "Palii SP"
+  - "Velasco-Alin M"
+  - "Pan K"
+  - "Patterson BW"
+  - "Gugliucci A"
+  - "Lustig RH"
+  - "Mulligan K"
+container: "Gastroenterology"
+year: "2017"
+volume: "153"
+issue: "3"
+pages: "743-752"
+doi: "10.1053/j.gastro.2017.05.043"
+pmid: "28579536"
+note: "Lustig is a co-author. Children with obesity; no control group."
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
+verified: "2026-12-02"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "improved insulin kinetics in children with obesity"
+    paras:
+      - "BACKGROUND & AIMS: Consumption of sugar is associated with obesity, type 2 diabetes mellitus, nonalcoholic fatty liver disease, and cardiovascular disease. The conversion of fructose to fat in liver (de novo lipogenesis [DNL]) may be a modifiable pathogenetic pathway. We determined the effect of 9 days of isocaloric fructose restriction on DNL, liver fat, visceral fat (VAT), subcutaneous fat, and insulin kinetics in obese Latino and African American children with habitual high sugar consumption (fructose intake >50 g/d). METHODS: Children (9-18 years old; n = 41) had all meals provided for 9 days with the same energy and macronutrient composition as their standard diet, but with starch substituted for sugar, yielding a final fructose content of 4% of total kilocalories. Metabolic assessments were performed before and after fructose restriction. Liver fat, VAT, and subcutaneous fat were determined by magnetic resonance spectroscopy and imaging. The fractional DNL area under the curve value was measured using stable isotope tracers and gas chromatography/mass spectrometry. Insulin kinetics were calculated from oral glucose tolerance tests. Paired analyses compared change from day 0 to day 10 within each child. RESULTS: Compared with baseline, on day 10, liver fat decreased from a median of 7.2% (interquartile range [IQR], 2.5%-14.8%) to 3.8% (IQR, 1.7%-15.5%) (P < .001) and VAT decreased from 123 cm3 (IQR, 85-145 cm3) to 110 cm3 (IQR, 84-134 cm3) (P < .001). The DNL area under the curve decreased from 68% (IQR, 46%-83%) to 26% (IQR, 16%-37%) (P < .001). Insulin kinetics improved (P < .001). These changes occurred irrespective of baseline liver fat. CONCLUSIONS: Short-term (9 days) isocaloric fructose restriction decreased liver fat, VAT, and DNL, and improved insulin kinetics in children with obesity. These findings support efforts to reduce sugar consumption. ClinicalTrials.gov Number: NCT01200043."
+---

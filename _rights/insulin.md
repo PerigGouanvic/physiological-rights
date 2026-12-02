@@ -4,7 +4,7 @@ description: 'The right to know one''s insulin: recognition that the hormone at 
   centre of modern metabolic disease is routinely unmeasured, that the standard laboratory
   panel is calibrated to see its late consequences and not its dynamic derangement,
   and that the technical means to measure it are cheap, mature, and structurally withheld.'
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 name: Insulin
 related:
@@ -24,37 +24,31 @@ title: Right to Measure Insulin
 
 # Right to Measure Insulin
 
-> *"Those with cardiovascular disease not identified with diabetes are simply undiagnosed."*
-> — Joseph R. Kraft, *Diabetes Epidemic and You*, 2008
-{: translate="no" class="notranslate"}
-
----
-
 ## The hormone medicine looks past
 
 Insulin is the master anabolic hormone of the human body. It gates the entry of glucose into cells, directs the storage of fat, restrains the breakdown of adipose tissue, activates the mTOR pathway that governs cellular growth, modulates sodium retention in the kidney, and shapes the endothelial biology of every artery. When its signalling is deranged, the derangement does not stay in one organ. It shows up as hypertension, dyslipidemia, central adiposity, non-alcoholic fatty liver disease, polycystic ovary syndrome, reactive hypoglycemia, cognitive dysfunction, and eventually type 2 diabetes. The list is not a coincidence. It is the clinical signature of a single upstream event: **chronic hyperinsulinemia**.
 
 For a hormone with this reach, medical routine measures insulin astonishingly little. A person can accumulate a full complement of insulin-resistance markers over twenty years, be treated in parallel for hypertension, high triglycerides, and abdominal weight, and never have their insulin measured once. The variable at the centre of the pathology is, in the ordinary clinical encounter, invisible.
 
-This is not a knowledge gap in the research literature. Kraft published in **1975**. Reaven named the syndrome in **1988**. DeFronzo formalised the clamp technique in **1979** and gave the ADA's Banting Lecture on insulin resistance in **1988**. The mechanistic work of Shulman and Petersen at Yale on intramyocellular lipid and mitochondrial dysfunction dates from the late 1990s. The pathophysiology has been mapped in detail for four decades. What has not caught up is the clinic.
+This is not a knowledge gap in the research literature. Kraft published in **1975**. Reaven named the syndrome in **1988**{% include cite.html id="reaven-1988" ex="abstract" %}. DeFronzo formalised the clamp technique in **1979**{% include cite.html id="defronzo-1979" ex="abstract" %} and gave the ADA's Lilly Lecture on the pathogenesis of type 2 diabetes in **1987**{% include cite.html id="defronzo-1988" %}. The mechanistic work of Shulman and Petersen at Yale on intramyocellular lipid and mitochondrial dysfunction dates from the late 1990s. The pathophysiology has been mapped in detail for four decades. What has not caught up is the clinic.
 
 ---
 
 ## A history that never became routine
 
-**Joseph R. Kraft** (1933–2017), a pathologist at St. Joseph Hospital in Chicago, spent thirty years performing what would eventually total over **15 000 oral glucose tolerance tests with simultaneous insulin measurement at 0, 1, 2, and 3 hours**. Where the standard OGTT reads only glucose and delivers a binary verdict of "normal" or "diabetic," Kraft's five patterns read the insulin dynamic. Pattern I is the physiological response: modest rise, timely fall. Patterns II, III, and IV are progressive hyperinsulinemic responses in which glucose still looks acceptable while insulin secretion is escalating catastrophically. Pattern V is frank insulin deficiency.
+**Joseph R. Kraft**, a pathologist at St. Joseph Hospital in Chicago, performed, from the 1970s to the 1990s, **thousands of oral glucose tolerance tests with concurrent insulin measurement**{% include cite.html id="crofts-2016" ex="abstract" %}. Where the standard OGTT reads only glucose and delivers a binary verdict of "normal" or "diabetic," Kraft's five patterns read the insulin dynamic. Pattern I is the physiological response: modest rise, timely fall. Patterns II, III, and IV are progressive hyperinsulinemic responses in which glucose still looks acceptable while insulin secretion is escalating catastrophically. Pattern V is frank insulin deficiency.
 
-Kraft's finding was blunt: in the population he tested, roughly **75% of people with "normal" glucose curves already had a pathological insulin curve**. In his own formulation, cardiovascular disease without a diabetes diagnosis is not the absence of diabetes. It is undiagnosed diabetes, caught on the glucose axis alone, missed on the insulin axis where the dysfunction had been visible for years.
+The finding is blunt: in a re-analysis of his data of which Kraft is a co-author, **about half of the people with normal glucose tolerance (2 079 of 4 185) already had hyperinsulinaemia**{% include cite.html id="crofts-2016" ex="abstract" %}. In his own formulation, cardiovascular disease without a diabetes diagnosis is not the absence of diabetes. It is undiagnosed diabetes, caught on the glucose axis alone, missed on the insulin axis where the dysfunction had been visible for years.
 
-**Gerald M. Reaven** (1928–2018), of Stanford, delivered the **Banting Lecture** in **1988** and introduced the concept of **Syndrome X**: the clustering of insulin resistance, compensatory hyperinsulinemia, glucose intolerance, elevated VLDL triglycerides, reduced HDL cholesterol, and hypertension. He argued, correctly and decades ahead of guidelines, that these were not five diseases but one, and that insulin resistance was the shared upstream driver.
+**Gerald M. Reaven** (1928–2018), of Stanford, delivered the **Banting Lecture** in **1988** and introduced the concept of **Syndrome X**: the clustering of insulin resistance, compensatory hyperinsulinemia, glucose intolerance, elevated VLDL triglycerides, reduced HDL cholesterol, and hypertension{% include cite.html id="reaven-1988" ex="abstract" %}. He argued, correctly and decades ahead of guidelines, that these were not five diseases but one, and that insulin resistance was the shared upstream driver.
 
-**Ralph A. DeFronzo**, of the University of Texas Health Science Center at San Antonio, developed the **hyperinsulinemic-euglycemic clamp** in **1979**, still the gold standard for quantifying insulin sensitivity in research. His **1988 Banting Lecture**, published as *"Lilly Lecture 1987: The Triumvirate: β-Cell, Muscle, Liver. A Collusion Responsible for NIDDM"*, laid out the three-organ pathophysiology that remains foundational.
+**Ralph A. DeFronzo**, of the University of Texas Health Science Center at San Antonio, developed the **hyperinsulinemic-euglycemic clamp** in **1979**{% include cite.html id="defronzo-1979" ex="abstract" %}, still the gold standard for quantifying insulin sensitivity in research. His Lilly Lecture, published in 1988 as *"Lilly Lecture 1987: The Triumvirate: β-Cell, Muscle, Liver. A Collusion Responsible for NIDDM"*, laid out the three-organ pathophysiology that remains foundational{% include cite.html id="defronzo-1988" %} ; his Banting Lecture, twenty years later, extended it to eight{% include cite.html id="defronzo-2009" %}.
 
-**Gerald I. Shulman** and **Kitt F. Petersen**, at Yale, produced from the late 1990s onward the mechanistic account of muscle insulin resistance in terms of intramyocellular lipid accumulation and mitochondrial dysfunction, using magnetic resonance spectroscopy to see inside human muscle in vivo. Their work established that reduced mitochondrial density in skeletal muscle is a causal contributor to insulin resistance, not merely a correlate.
+**Gerald I. Shulman** and **Kitt F. Petersen**, at Yale, produced from the late 1990s onward the mechanistic account of muscle insulin resistance in terms of intramyocellular lipid accumulation and mitochondrial dysfunction, using magnetic resonance spectroscopy to see inside human muscle in vivo. In the elderly, insulin resistance went with more fat in muscle and liver and about 40 % less mitochondrial activity{% include cite.html id="petersen-2003" ex="abstract" %} ; in lean insulin-resistant offspring of diabetic patients, with about 80 % more intramyocellular lipid and 30 % less mitochondrial phosphorylation{% include cite.html id="petersen-2004" ex="abstract" %}. Their authors presented both as support for the hypothesis of a mitochondrial contribution.
 
 **Benjamin Bikman**, of Brigham Young University, has synthesised this literature for a broader audience in *Why We Get Sick* (2020) and in an extensive video corpus, defending the position that hyperinsulinemia is not the consequence of insulin resistance but its co-driver, and that both can and should be measured directly rather than inferred from downstream markers.
 
-**Robert H. Lustig**, of UCSF, has developed the case for fructose-driven hepatic insulin resistance and, since the 2010s, has become one of the most persistent public voices arguing that metabolic syndrome is a mislabel for hyperinsulinemia and that measurement should follow suit.
+**Robert H. Lustig**, of UCSF, has developed the case for fructose-driven hepatic insulin resistance (nine days of isocaloric fructose restriction in children with obesity lowered liver fat and improved insulin kinetics{% include cite.html id="schwarz-2017" ex="abstract" %}) and, since the 2010s, has become one of the most persistent public voices arguing that metabolic syndrome is a mislabel for hyperinsulinemia and that measurement should follow suit.
 
 **Ivor Cummins**, an engineer turned public science communicator, has popularised the **triglyceride-to-HDL ratio** as the most accessible proxy for insulin resistance available on a routine lipid panel, and has documented in detail the gap between what the research literature knows and what the ordinary clinical encounter delivers.
 
@@ -78,8 +72,8 @@ The routine laboratory panel offered in ordinary primary care includes fasting g
 
 Each of these omissions has a specific consequence:
 
-- **No fasting insulin** means the compensatory hyperinsulinemia that precedes diabetes by ten to twenty years is not seen.
-- **No HOMA-IR** means the standard research proxy for insulin resistance, calculable from fasting glucose and fasting insulin with no additional test, is not calculated.
+- **No fasting insulin** means the compensatory hyperinsulinemia that precedes diabetes, by one to two decades in the offspring of diabetic parents{% include cite.html id="warram-1990" ex="abstract" %}, is not seen.
+- **No HOMA-IR** means the standard research proxy for insulin resistance{% include cite.html id="matthews-1985" ex="abstract" %}, calculable from fasting glucose and fasting insulin with no additional test, is not calculated.
 - **No post-load insulin** means Kraft's patterns cannot be identified even in a person who is given an OGTT for glucose alone.
 - **No C-peptide** means the distinction between endogenous insulin production and injected insulin cannot be made in ambiguous cases.
 
@@ -87,7 +81,7 @@ The clinical consequence is that insulin resistance is diagnosed, when it is dia
 
 ### What triglycerides and HDL can tell in the meantime
 
-For a person whose ordinary panel does not include insulin, the **triglyceride-to-HDL ratio** provides the most practical available proxy. Elevated triglycerides in the absence of a compensatory rise in HDL cholesterol is one of the more specific lipid signatures of insulin resistance. Ratios above **2.0** (in conventional US units, mg/dL) or **1.0** (in SI units, mmol/L) begin to suggest metabolic dysfunction; ratios above 3.5 or 4 are strongly suggestive. This is not a substitute for a fasting insulin. It is what a person can extract from the panel they are already given.
+For a person whose ordinary panel does not include insulin, the **triglyceride-to-HDL ratio** provides the most practical available proxy. In overweight adults without diabetes, the optimal cut-point was **3.0** in conventional US units (mg/dL), given as **1.8** in SI units, with a sensitivity of 64 % and a specificity of 68 %{% include cite.html id="mclaughlin-2003" ex="abstract" %}. The proxy is not universal: in African Americans the ratio did not identify insulin resistance, where fasting insulin did{% include cite.html id="sumner-2005" ex="abstract" %}. This is not a substitute for a fasting insulin. It is what a person can extract from the panel they are already given.
 
 ---
 
@@ -138,9 +132,9 @@ This is a critical parallel of *[Behind Every Test, an Industry](/critique/behin
 
 ## The measurement exists, and the obstacle is not technical
 
-Insulin is measured by enzyme-linked immunosorbent assay (ELISA), a mature laboratory technique available in essentially every clinical biochemistry laboratory in the world. The reagent cost per assay, at wholesale, is on the order of one dollar. The analytical procedure is standardised, quality-controlled by international reference materials, and validated for use in venous serum.
+Insulin is measured by enzyme-linked immunosorbent assay (ELISA), a mature laboratory technique available in essentially every clinical biochemistry laboratory in the world. The first immunoassay of insulin in man, a radioimmunoassay, dates from 1960{% include cite.html id="yalow-1960" %}. What is missing is harmonisation: an American Diabetes Association workgroup found that commercial methods still disagree with one another, by a median of 24 %, and that a common reference preparation did not correct it{% include cite.html id="marcovina-2007" ex="abstract" %}.
 
-**Dried blood spot (DBS)** collection, in use since the 1960s for newborn screening (the Guthrie test for phenylketonuria, congenital hypothyroidism, and other conditions), has been validated for insulin in multiple research settings. Correlation with venous serum insulin is workable, with the standard caveats on hemolysis and stability that any DBS analyte carries. **Capillary micro-sampling devices** (Tasso, Mitra, and their generation) are already in use in telemedicine for a range of analytes and could be adapted to insulin with no fundamental technical innovation required.
+**Dried blood spot (DBS)** collection, in use since the 1960s for newborn screening (the Guthrie test for phenylketonuria, congenital hypothyroidism, and other conditions), has been validated for insulin: in a study that went on to test some 13 000 children, agreement between paired blood spots and serum was 0.90, and the insulin in the spots was stable for a week at 30 °C{% include cite.html id="martin-2012" ex="abstract" %}. **Capillary micro-sampling devices** (Tasso, Mitra, and their generation) are already in use in telemedicine for a range of analytes and could be adapted to insulin with no fundamental technical innovation required.
 
 A ten-sample home-collected insulin panel, mailed to a central laboratory, is realisable with the technology of the 1990s. It is not offered as a routine consumer product in essentially any jurisdiction. The blockage is not physical. It is:
 
@@ -154,7 +148,7 @@ The measurement that would change the clinical picture is not the one that requi
 
 ## The CGM precedent
 
-Continuous glucose monitoring provides the operative precedent. Developed in research settings in the 1990s, prescribed for insulin-dependent diabetes from the 2000s, gated behind a physician order in most jurisdictions through the early 2020s, and released **over-the-counter in the United States in 2024** under the Stelo (Dexcom) and Lingo (Abbott) product lines, the CGM traces the arc of a metabolic measurement moving from research through prescription to direct availability.
+Continuous glucose monitoring provides the operative precedent. Developed in research settings in the 1990s, prescribed for insulin-dependent diabetes from the 2000s, gated behind a physician order in most jurisdictions through the early 2020s, and released **over-the-counter in the United States in 2024** under the Stelo (Dexcom{% include cite.html id="fda-stelo-2024" ex="otc" %}) and Lingo (Abbott) product lines, the CGM traces the arc of a metabolic measurement moving from research through prescription to direct availability.
 
 The public health case for OTC CGM was clear once someone made it: the tool improves the metabolic self-knowledge of any user, not only the insulin-dependent patient. The regulatory shift acknowledged that the paternalism of prescription gating had held back a mature, safe, and clinically valuable measurement from the population that could benefit from it. There is no principled reason for a home-collected fasting insulin panel to sit twenty more years in the same antechamber. The path is traced.
 
@@ -180,7 +174,7 @@ The right to health, codified in Article 12 of the **International Covenant on E
 
 A laboratory measurement that is inexpensive, technically mature, mechanistically central to the leading pathology of the industrialised world, and withheld from ordinary clinical use is a paradigmatic case of the gap between the right on paper and the entitlement in practice. See *[The Instruments Already Exist](/definitions/the-instruments-already-exist/)* for the fuller reading of GC14 and the antiretroviral precedent, and *[A Litigation Brief](/definitions/a-litigation-brief/)* for the standing and remedies analysis.
 
-The **1978 Alma-Ata Declaration** names, among the components of primary health care, "appropriate diagnostic and treatment of common diseases and injuries". Type 2 diabetes and its precursor hyperinsulinemic states are the definitional common diseases of the 21st century. A primary care system that cannot detect the upstream state of the leading modern pathology has not delivered on Alma-Ata's promise.
+The **1978 Alma-Ata Declaration** names, among the components of primary health care, "appropriate treatment of common diseases and injuries". Type 2 diabetes and its precursor hyperinsulinemic states are the definitional common diseases of the 21st century. A primary care system that cannot detect the upstream state of the leading modern pathology has not delivered on Alma-Ata's promise.
 
 ---
 
@@ -197,32 +191,31 @@ Naming a pathology whose central variable is not measured is possible in medicin
 ## Timeline
 
 - **1922** — Banting, Best, Macleod, Collip: isolation of insulin, University of Toronto.
-- **1959** — Rosalyn Yalow and Solomon Berson: radioimmunoassay for insulin (Nobel Prize to Yalow, 1977).
+- **1960** — Rosalyn Yalow and Solomon Berson: radioimmunoassay for insulin in man{% include cite.html id="yalow-1960" %} (Nobel Prize to Yalow, 1977).
 - **1975** — Joseph R. Kraft: first publications on the five-pattern OGTT with insulin.
-- **1979** — Ralph DeFronzo: hyperinsulinemic-euglycemic clamp technique.
-- **1988** — Gerald Reaven: Banting Lecture, introduction of Syndrome X.
-- **1988** — Ralph DeFronzo: Banting Lecture, "The Triumvirate".
-- **1997** — First modern ELISA insulin assays widely commercialised for clinical laboratories.
+- **1979** — Ralph DeFronzo: hyperinsulinemic-euglycemic clamp technique{% include cite.html id="defronzo-1979" ex="abstract" %}.
+- **1987**: Ralph DeFronzo, Lilly Lecture, "The Triumvirate"{% include cite.html id="defronzo-1988" %}.
+- **1988** — Gerald Reaven: Banting Lecture, introduction of Syndrome X{% include cite.html id="reaven-1988" ex="abstract" %}.
 - **Late 1990s** — Shulman and Petersen at Yale: MR spectroscopy work on intramyocellular lipid and mitochondrial dysfunction.
 - **2000** — CESCR General Comment 14 on the right to health.
 - **2008** — Joseph R. Kraft: *Diabetes Epidemic and You*, popular summary of thirty years of data.
 - **2020** — Benjamin Bikman: *Why We Get Sick*, mainstream synthesis.
-- **2024** — Continuous glucose monitors released over-the-counter in the United States (Stelo, Lingo).
+- **2024** — Continuous glucose monitors released over-the-counter in the United States (Stelo, Lingo){% include cite.html id="fda-stelo-2024" ex="otc" %}.
 - **2026** — Fasting insulin remains outside the default primary-care panel in essentially all jurisdictions.
 
 ---
 
-## Selected bibliography
+## Books and historical sources
 
 - Banting FG, Best CH. *The internal secretion of the pancreas.* J Lab Clin Med. 1922;7:251–266.
 - Kraft JR. *Detection of Diabetes Mellitus In Situ (Occult Diabetes).* Lab Med. 1975;6(2):10–22.
-- DeFronzo RA, Tobin JD, Andres R. *Glucose clamp technique: a method for quantifying insulin secretion and resistance.* Am J Physiol. 1979;237(3):E214–E223.
-- Reaven GM. *Banting Lecture 1988. Role of insulin resistance in human disease.* Diabetes. 1988;37(12):1595–1607.
-- DeFronzo RA. *Lilly Lecture 1987. The triumvirate: β-cell, muscle, liver. A collusion responsible for NIDDM.* Diabetes. 1988;37(6):667–687.
-- Petersen KF, Befroy D, Dufour S, et al. *Mitochondrial dysfunction in the elderly: possible role in insulin resistance.* Science. 2003;300(5622):1140–1142.
 - Kraft JR. *Diabetes Epidemic and You.* Trafford Publishing, 2008.
 - Crofts C, Zinn C, Wheldon M, Schofield G. *Hyperinsulinemia: a unifying theory of chronic disease?* Diabesity. 2015;1(4):34–43.
 - Bikman B. *Why We Get Sick: The Hidden Epidemic at the Root of Most Chronic Disease.* BenBella Books, 2020.
 - Lustig RH. *Metabolical: The Lure and the Lies of Processed Food, Nutrition, and Modern Medicine.* Harper Wave, 2021.
 - Committee on Economic, Social and Cultural Rights. *General Comment No. 14: The Right to the Highest Attainable Standard of Health.* E/C.12/2000/4. 2000.
 - World Health Organization. *Declaration of Alma-Ata, International Conference on Primary Health Care.* 1978.
+
+---
+
+*Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*
