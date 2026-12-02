@@ -31,6 +31,16 @@ Ne commence la tâche qu'après ce compte rendu.
 
 Reprends la suite dans l'ordre d'`ETAT.md`, en commençant par `_rights/folate.md`. La page a 73 notes, et ses références suspectes sont déjà signalées dans `ETAT.md`. Applique la même méthode que pour les fiches terminées : pop-ups de sources avec extraits mot pour mot, corrections tirées des sources primaires, et retrait de ce qui ne peut pas être vérifié. Quand le folate est fini, passe à la page suivante de la liste, et ainsi de suite.
 
+## Si tu finis la liste d'ETAT.md avant le matin
+
+La liste couvre tout le site (`_did-you-know/`, `_critique/`, `_editorials/`, `_definitions/`) et devrait suffire. Si tu l'épuises, ou si toutes les pages qui restent sont bloquées, enchaîne sur les tâches suivantes, dans cet ordre. Chacune donne un rapport dans `_audit/verification/` et ne modifie pas le sens des pages.
+
+1. **Liens PubMed et DOI sur tout le site.** Lance `scripts/check_pmids.py` sur l'ensemble des collections. Corrige les identifiants qui pointent vers une autre publication quand la bonne se retrouve sans ambiguïté, et liste les autres.
+2. **Rapprochement avec la branche `audit/references-2026-11`** (la tentative du 13 novembre, faite avec Perplexity, jamais fusionnée). Compare son registre `_audit/references/pages.md`, ses dossiers `pages/` et `bibliography.csl.json` avec ce qui a été fait sur `main` depuis. Liste ce qu'elle contient d'utile qui manque à `main`, sans la fusionner.
+3. **Chiffres sans source.** Dans les pages déjà vérifiées et dans `where-to-start/`, `faq/` et `index.md`, relève tout chiffre de prévalence, de dose ou de seuil qui n'ouvre pas de source, ainsi que les écarts entre pages pour un même chiffre. Exemple déjà connu : Vitamin E donne 84 % dans le résumé et 93 % dans le tableau.
+4. **Sections 2 et 3 de `AUDIT-CHARTER.md`.** Fais l'inventaire par grep et lecture : tirets longs, « this site », statut et dates incohérents dans les en-têtes des pages, pages de `_rights/` qui ne renvoient pas à `_definitions/physiological-rights.md`, et glissements de l'association vers la causalité dans les tableaux de conditions associées. C'est un inventaire seulement : pas de correction.
+5. **Sécurité des fiches de `_rights/`.** Pour chaque fiche, vérifie si les contre-indications, les interactions et les seuils de toxicité sont mentionnés et sourcés (par exemple l'hyperkaliémie et l'insuffisance rénale pour le potassium). Liste les manques avec des sources lues, sans réécrire les pages.
+
 ## Règles
 
 - Une page à la fois. Après chaque page, fais un commit et un push sur `main`, puis mets à jour `ETAT.md` (ce qui est fait, ce qui reste, les blocages) pour qu'une autre séance puisse reprendre sans toi.
