@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-02 10:01 UTC
+# Generated: 2026-12-02 10:04 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -3271,7 +3271,7 @@ description: How the claim is filed. Standing, justiciability, remedies, and the
   68) and on the doctrinal ground of The Instruments Already Exist. A working document
   for jurists, to be adapted by counsel with the jurisdictional expertise the resource
   does not claim.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: 'Ferritin 24: A Model Case'
@@ -3430,11 +3430,11 @@ The following precedents form the architecture on which the physiological rights
 
 **Urgenda v. Netherlands (Dutch Supreme Court, 2019).** Not a health case, but the leading decision on judicial enforcement of positive obligations against systemic State underperformance. The Court held that the State's failure to reduce emissions violated its obligations under Articles 2 and 8 of the European Convention on Human Rights. The methodology, in which a court orders a State to remedy systemic underperformance where the science is clear and the political response is inadequate, is directly transferable to a physiological rights claim before the European Court of Human Rights on Article 8 grounds.
 
-**Chaoulli v. Québec (Canada, 2005).** The Supreme Court of Canada held that Québec's prohibition on private health insurance violated Section 7 of the Charter (life, liberty, security of the person) in the context of unreasonable delays in the public system. Opened, without fully realising, the doctrinal possibility of positive-rights review under Section 7 in specific circumstances. The doctrinal ground for a Canadian physiological rights claim is prepared but not settled.
+**Chaoulli v. Québec (Canada, 2005).** The Supreme Court of Canada held, four to three, that Québec's prohibition on private health insurance violated the Québec Charter of Human Rights and Freedoms in the context of unreasonable delays in the public system. Three of the four majority judges also found a violation of Section 7 of the Canadian Charter (life, liberty, security of the person); the fourth found it unnecessary to rule on it. Opened, without fully realising, the doctrinal possibility of positive-rights review under Section 7 in specific circumstances. The doctrinal ground for a Canadian physiological rights claim is prepared but not settled.
 
 **General Comment 14 (CESCR, 2000).** The interpretative instrument that operationalises Article 12 of the ICESCR. AAAQ, core obligations, and the specific enumeration in paragraph 43. The starting point for the doctrinal argument in every jurisdiction that has ratified the Covenant.
 
-**General Comment 12 (CESCR, 1999).** The interpretative instrument for Article 11 on the right to food. Paragraph 8 defines adequacy in terms of the nutrient needs of the individual. The doctrinal source for the argument that population-level averages fail the specificity the right requires.
+**General Comment 12 (CESCR, 1999).** The interpretative instrument for Article 11 on the right to food. Paragraph 8 defines adequacy in terms of "the dietary needs of individuals". The doctrinal source for the argument that population-level averages fail the specificity the right requires.
 
 ---
 
@@ -3904,7 +3904,7 @@ description: Why 'there is no evidence' is not a scientific verdict but a discre
   refusal. The COVID demonstration of the fracture line, the funding loop that makes
   the demand for evidence self-fulfilling, and the two questions rights-based medicine
   hands back to those who invoke it.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: 'John, 68: A Model Case'
@@ -3947,7 +3947,7 @@ The pandemic offered the clearest instance in living memory of the frame at work
 
 Two responses formed side by side.
 
-At the government level in the United Kingdom, the Department of Health began delivering 400 IU of vitamin D to about 2.5 million clinically extremely vulnerable people and care-home residents for the winter of 2020-2021. The gesture was modest, the dose was calibrated to bone-health baselines rather than to the actual replacement needs of pigmented or obese populations, and the programme was opt-in. It nonetheless recognised in principle that a physiological deficit is a matter for institutional response.
+At the government level in England, the Department of Health and Social Care offered 400 IU a day of vitamin D to more than 2.5 million clinically extremely vulnerable people and care-home residents for the winter of 2020-2021. The gesture was modest, the dose was calibrated to bone-health baselines rather than to the actual replacement needs of pigmented or obese populations, and the programme was opt-in for the clinically vulnerable at home. It nonetheless recognised in principle that a physiological deficit is a matter for institutional response.
 
 At the community level, organisations closer to affected populations went further. The Caribbean and African Health Network distributed 2000 IU tablets to African-Caribbean communities in the United Kingdom, on the biologically correct premise that darker pigmented skin blocks the ultraviolet-B synthesis on which the RDA calculations rest. The dose was five times the government's; the target was calibrated to physiology, not to a population-averaged floor.
 
@@ -4107,7 +4107,7 @@ description: 'Physiological rights within the WHO Constitution, the ICESCR, and 
   from international health and humanitarian law: antiretrovirals for HIV and nutritional
   thresholds in emergency response. The doctrinal work required is not the invention
   of new rights but the extension of instruments that were written to be extended.'
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: Physiological Rights
@@ -4146,13 +4146,13 @@ The 2000 General Comment 14 of the Committee on Economic, Social and Cultural Ri
 
 The **AAAQ framework** requires that health facilities, goods, and services be *available* in sufficient quantity, *accessible* to everyone without discrimination, *acceptable* to those who need them, and of adequate *quality*. Availability and accessibility are the familiar systemic requirements. Acceptability and quality open the door to individual specificity. Quality, as GC14 elaborates, includes the safety, appropriateness, and scientific adequacy of goods and services *for the person receiving them*. What is of quality for one body is calibrated to what that body needs. The AAAQ framework, taken seriously, is a framework that has to become physiologically specific in order to be meaningful.
 
-The **core obligations**, in paragraph 43 of General Comment 14, are those a State cannot fail to meet regardless of resource constraints. They include the provision of essential drugs as defined by the WHO Model List, equitable distribution of health facilities, adoption of a national public health strategy, and immunisation against major infectious diseases. The Model List of Essential Medicines is a WHO instrument that already operationalises the abstract right into specific molecules. The mechanism this resource's argument seeks already exists as a template. What has been done for antibiotics, insulin, and antimalarials could be done for magnesium, potassium, cyanocobalamin, calcitriol, and bioidentical hormones.
+The **core obligations**, in paragraph 43 of General Comment 14, are those a State cannot fail to meet regardless of resource constraints. They include the provision of essential drugs as defined by the WHO Model List, equitable distribution of health facilities, and adoption of a national public health strategy; paragraph 44 adds, as obligations of comparable priority, others such as immunisation against major infectious diseases. The Model List of Essential Medicines is a WHO instrument that already operationalises the abstract right into specific molecules. The mechanism this resource's argument seeks already exists as a template. What has been done for antibiotics, insulin, and antimalarials could be done for magnesium, potassium, cyanocobalamin, calcitriol, and bioidentical hormones.
 
 ---
 
 ## General Comment 12: adequacy of food
 
-The 1999 General Comment 12 on ICESCR Article 11 (right to food) makes a distinction directly applicable. Adequacy of food, the Comment specifies at paragraph 8, is not calorific sufficiency. It requires food to provide *"the nutrient needs of the individual, free from adverse substances, and acceptable within a given culture"*, over an active healthy life *"in a way that is compatible with the maintenance of physical and mental health"*. The instrument was written to name that population-level averages fail the specificity the right requires.
+The 1999 General Comment 12 on ICESCR Article 11 (right to food) makes a distinction directly applicable. Adequacy of food, the Comment specifies at paragraph 8, is not calorific sufficiency. It requires food *"in a quantity and quality sufficient to satisfy the dietary needs of individuals, free from adverse substances, and acceptable within a given culture"*, and paragraph 9 reads those needs as *"a mix of nutrients for physical and mental growth, development and maintenance, and physical activity that are in compliance with human physiological needs at all stages throughout the life cycle and according to gender and occupation"*. The instrument was written to name that population-level averages fail the specificity the right requires.
 
 This resource's argument is that the same specificity General Comment 12 named for food remains to be named for the substances a body needs but does not obtain from food alone. That is a movement inside the existing framework.
 
@@ -4681,7 +4681,7 @@ The null personal trial is evidence of one thing, and it is not the biological u
 description: Chronic tissue potassium depletion masked by a homeostatically defended
   serum value — analysis of a diagnostic tool used against its own physiology under
   the physiological rights framework.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: Right to Adequate Potassium Status
@@ -4702,11 +4702,15 @@ title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
 
 **Problem**: Serum potassium is homeostatically defended within a narrow band by renal, endocrine, and cellular mechanisms. The body will mobilise potassium from cells and bone to keep the serum value normal long after tissue stocks are meaningfully depleted. The test therefore does not measure what the clinician is trying to know. In the face of a symptomatic patient, a "normal" serum potassium is not a reassuring finding: it is a **systematic false negative** for the question of tissue depletion. Yet standard care treats the value as an authoritative rule-out and closes the file with generic dietary advice.
 
-**Physiological rights analysis**: The failure is structural, not marginal. It is not that a threshold is poorly calibrated, nor that patients simply fail to eat enough fruit. It is that a diagnostic tool measuring a defended compartment is being used to answer a question about a different compartment, and used with the force of a definitive rule-out. The right at stake is not merely to the Adequate Intake; it is to a clinical approach that recognises the mismatch between serum and tissue and does not deny care on the strength of a test that cannot, by construction, detect the state in question. Population-level intake data (USDA/NHANES: median around 2500 mg per day for decades against AIs of 3400 mg for men and 2600 mg for women) illustrate the entry-side deficit at scale, but they leave uncovered the many individuals whose intake is adequate and whose tissue stock is nonetheless depleted by ongoing losses or by co-nutrient deficits. The physiological-rights argument holds at both scales: population and individual.
+**Physiological rights analysis**: The failure is structural, not marginal. It is not that a threshold is poorly calibrated, nor that patients simply fail to eat enough fruit. It is that a diagnostic tool measuring a defended compartment is being used to answer a question about a different compartment, and used with the force of a definitive rule-out. The right at stake is not merely to the Adequate Intake; it is to a clinical approach that recognises the mismatch between serum and tissue and does not deny care on the strength of a test that cannot, by construction, detect the state in question. Population-level intake data (USDA/NHANES: average around 2500 mg per day{% include cite.html id="hoy-2022" ex="average" %}, little changed since the mid-1990s{% include cite.html id="hoy-2012" ex="trend" %}, against AIs of 3400 mg for men and 2600 mg for women) illustrate the entry-side deficit at scale, but they leave uncovered the many individuals whose intake is adequate and whose tissue stock is nonetheless depleted by ongoing losses or by co-nutrient deficits. The physiological-rights argument holds at both scales: population and individual.
 
-**Consequences**: Randomised trials establish that increasing potassium intake lowers blood pressure in a dose-dependent manner. Meta-analyses of prospective cohorts link a higher sodium-to-potassium ratio linearly to stroke incidence and cardiovascular mortality. Chronic tissue depletion is further associated with kidney stone formation and accelerated bone mineral loss. The invisibility of the deficit at the individual level (normal serum K, generic advice, no follow-up) allows preventable disease to accumulate silently across decades and across entire populations, without the diagnostic system ever registering that anything is wrong.
+**Consequences**: Randomised trials establish that increasing potassium intake lowers blood pressure, most in hypertensive people, along a U-shaped dose-response{% include cite.html id="filippini-2020" ex="results" %}. Meta-analyses of prospective cohorts link a higher sodium-to-potassium ratio linearly to stroke incidence and cardiovascular mortality. Chronic tissue depletion is further associated with kidney stone formation and accelerated bone mineral loss. The invisibility of the deficit at the individual level (normal serum K, generic advice, no follow-up) allows preventable disease to accumulate silently across decades and across entire populations, without the diagnostic system ever registering that anything is wrong.
 
 **Proposed solution**: Move from single-lab triage to a **composite clinical assessment**: symptoms, dietary intake, ongoing losses (heat, physical load, medications, stimulants, GI history), co-nutrient status (magnesium in particular), and a therapeutic trial of increased potassium intake where the picture is compatible. Alternative markers exist and should be used where relevant: red-blood-cell potassium, spot or 24-hour urinary potassium, and functional response to repletion. At population level, structural reformulation of the food environment (lowering the sodium-to-potassium ratio of processed foods, on the model of universal iodisation) remains a rights-based public-health lever. Supplementation with medical supervision is warranted where clinically justified and where dietary reach is insufficient. The core principle: the physiological right is to a *stock* that the body can draw on, not to the maintenance of a laboratory value that the body defends by depleting that stock.
+
+---
+
+*Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*
 ====END: _critique/false-negative-serum-potassium.md====
 
 ====FILE: _critique/ferritin-24-a-model-case.md====
@@ -4714,7 +4718,7 @@ title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
 description: A composite patient, drawn from documented practice. What she was owed,
   what she received, what she would plead, and where she would win. A working brief
   for jurists reading this resource.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: A Litigation Brief for Physiological Rights
@@ -4809,7 +4813,7 @@ The prognosis on Jane's claim varies with the jurisdiction.
 
 **Council of Europe.** The European Convention does not codify a right to health as such, but Article 8 (private life, physical integrity) and Article 2 (life, positive obligations) have been read expansively by the Strasbourg Court. A claim on Jane's facts would be an exploratory case rather than a settled one. The door is not closed.
 
-**Canada.** Section 7 of the Charter (life, liberty, security of the person) has been read to include positive obligations in specific cases, most notably *Chaoulli v. Québec* (2005). Jane's claim would need to establish that the failure to test and correct her ferritin engages her security of person to a degree sufficient to trigger Section 7 review. Difficult, not impossible.
+**Canada.** Section 7 of the Charter (life, liberty, security of the person) has been engaged by delay in the public system, in the reasons of three judges in *Chaoulli v. Québec* (2005), which was decided on the Québec Charter. Jane's claim would need to establish that the failure to test and correct her ferritin engages her security of person to a degree sufficient to trigger Section 7 review. Difficult, not impossible.
 
 **France.** The Preamble of 1946 grounds a right to health protection. The Conseil constitutionnel has activated it in specific cases. A claim of Jane's type would need to argue that the acceptability and quality dimensions of AAAQ are enforceable through domestic constitutional review, which would be an extension of existing jurisprudence rather than an application of it.
 
@@ -6372,7 +6376,7 @@ description: From Pauling's orthomolecular hypothesis through Ames's triage theo
   to the podcast economy that carried the intuition and depoliticised it. Ivan Illich's
   frame extended to the expropriation of the physiological substrate, and the return
   of that substrate to the person it belongs to.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: All Medicine Is Preventive
@@ -6401,7 +6405,7 @@ One of those chapters is the expropriation of the physiological substrate.
 
 ## The Pauling opening
 
-In 1968 Linus Pauling published, in *Science*, a paper titled "Orthomolecular Psychiatry". The proposition was that mental illness could in part be understood as a departure from optimal concentrations of substances normally present in the body. The word he chose, orthomolecular, means the correct molecule at the correct concentration. It is a claim about substrate. It says: the mind rides on a biochemistry, that biochemistry has a functional target, and departures from the target produce mental effects that are visible in the clinic.
+In 1968 Linus Pauling published, in *Science*, a paper titled "Orthomolecular Psychiatry"{% include cite.html id="pauling-1968" ex="abstract" %}. The proposition was that mental illness could in part be understood as a departure from optimal concentrations of substances normally present in the body. The word he chose, orthomolecular, means the correct molecule at the correct concentration. It is a claim about substrate. It says: the mind rides on a biochemistry, that biochemistry has a functional target, and departures from the target produce mental effects that are visible in the clinic.
 
 Pauling was a Nobel laureate twice over. His paper was not received well. The psychiatric profession dismissed the argument as the eccentricity of an aging chemist. A generation of nutritional psychiatry was thereby foreclosed at the institutional level. Pauling continued, wrote about vitamin C and cancer, wrote about heart disease, was met with derision. When he died in 1994, the orthomolecular argument sat outside the mainstream, though it had never been refuted at the level of its central intuition.
 
@@ -6411,7 +6415,7 @@ The intuition was that optimal concentrations exist, that they differ from stati
 
 ## The Ames continuation
 
-The intuition did not die. It was carried forward inside the institution by a researcher with access to the apparatus Pauling was denied. Bruce Ames, biochemist at Berkeley, member of the National Academy of Sciences, developer of the Ames test for mutagenicity, published in *PNAS* in 2006 a paper titled "Low micronutrient intake may accelerate the degenerative diseases of aging through allocation of scarce micronutrients by triage". He named the argument the triage theory.
+The intuition did not die. It was carried forward inside the institution by a researcher with access to the apparatus Pauling was denied. Bruce Ames, biochemist at Berkeley, member of the National Academy of Sciences, developer of the Ames test for mutagenicity, published in *PNAS* in 2006 a paper titled "Low micronutrient intake may accelerate the degenerative diseases of aging through allocation of scarce micronutrients by triage"{% include cite.html id="ames-2006" ex="abstract" %}. He named the argument the triage theory.
 
 The triage theory reads: under marginal deficiency of a required cofactor, the body allocates the limited supply to functions with immediate survival value, and starves functions whose failure produces harm only over decades. The DNA repair machinery is starved. The mitochondrial membrane is compromised over years. The immune response degrades slowly. The body triages exactly as any resource-constrained system triages, and it does so silently, without producing the acute symptoms the deficiency textbook would recognise. The person walks around apparently well. The damage accumulates. The disease of aging is the arrival, decades later, of the bill.
 
@@ -6490,6 +6494,10 @@ The escape from the second nemesis is not another podcast. It is the recognition
 Pauling opened the register. Ames legitimised the register inside the discipline. The podcast economy carried the register to a scale the discipline had refused. The register does not belong on a podcast. It belongs in a courtroom, in a constitution, in a general comment, in a structural order compelling a health system to measure and correct what a body needs.
 
 The chapter Illich did not write, because his epoch could not yet write it, ends there.
+
+---
+
+*Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*
 ====END: _editorials/a-second-medical-nemesis.md====
 
 ====FILE: _editorials/deficiency-as-rights-violation.md====
@@ -6933,7 +6941,7 @@ description: The test iron medicine got right, and the number that unmakes it. W
   the routine reading of ferritin at the bottom of the population distribution defeats
   the very tool 'Behind Every Test, an Industry' names as the field's honest case,
   and why that failure mode is a physiological rights question.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: Right to Adequate Iron Status
@@ -6962,7 +6970,7 @@ The tool is honest. Its routine institutional use is not.
 
 The World Health Organization's cutoff for iron deficiency in non-pregnant adult women is a serum ferritin of **15 µg/L**. Many clinical laboratories print reference ranges that start below this: 10, 12 µg/L, depending on the platform and the population that generated the interval. In routine primary care, ferritin is often the only marker of the panel actually ordered. Transferrin saturation, soluble transferrin receptor, CRP to correct for the inflammatory rise of ferritin, reticulocyte haemoglobin. These are technically available; they are also, in most non-specialist settings, not requested.
 
-The scientific literature has been arguing for higher functional thresholds for over a decade. Mei and colleagues at the US CDC (*American Journal of Clinical Nutrition*, 2017) proposed **25 µg/L** as the healthy-adult floor, on the basis of the value at which iron-dependent haematological markers begin to shift. Pasricha and coauthors, in the *Lancet* 2021 seminar on iron deficiency, argue for **30 µg/L** as the diagnostic threshold, and several national gastroenterology and haematology guidelines have quietly adopted this figure. Auerbach and colleagues, from the clinical practice of intravenous iron therapy, have argued that symptomatic iron deficiency without anaemia often requires treatment at ferritin values up to **50 µg/L**, sometimes higher in athletes and menstruating women whose functional demand is elevated. In restless legs syndrome, the treatment threshold favoured by International Restless Legs Study Group consensus documents is around **75 µg/L**. In cognitive and mood symptoms, several smaller studies point to functional improvement above **100 µg/L**.
+The scientific literature has been arguing for higher functional thresholds for over a decade. Mei and colleagues at the US CDC (*Lancet Haematology*, 2021) proposed **25 µg/L** for non-pregnant women, on the basis of the value at which haemoglobin and soluble transferrin receptor begin to shift{% include cite.html id="mei-2021" ex="abstract" %}. Pasricha and coauthors, in the *Lancet* 2021 seminar on iron deficiency, argue for **30 µg/L** as the diagnostic threshold, and several national gastroenterology and haematology guidelines have quietly adopted this figure. Auerbach and colleagues, from the clinical practice of intravenous iron therapy, have argued that symptomatic iron deficiency without anaemia often requires treatment at ferritin values up to **50 µg/L**, sometimes higher in athletes and menstruating women whose functional demand is elevated. In restless legs syndrome, the International Restless Legs Study Group task force considers oral iron at ferritin up to **75 µg/L**, and intravenous iron below 300{% include cite.html id="allen-rls-2018" ex="abstract" %}. In cognitive and mood symptoms, several smaller studies point to functional improvement above **100 µg/L**.
 
 The distance between the routine cutoff (10–15) and the functional thresholds proposed by the specialty literature (30–100) is where the failure of the test lives. It is not a failure of biochemistry. It is a failure of interpretation.
 
@@ -7005,6 +7013,10 @@ Every person has the right to have their iron status assessed against **the valu
 The distinction is not academic. It determines whether five years of unexplained fatigue in a thirty-five-year-old woman are absorbed into her personality, treated with an SSRI, or reversed by a course of iron. It determines whether a teenager's declining school performance is read as adolescence, or as the visible face of a deficiency a single reinterpreted test could have caught. It determines whether the hair loss, the cold extremities, the restless legs, the tachycardia at rest are named as iron insufficiency or dispersed across four specialties none of whom will look at ferritin again.
 
 The right to a threshold that reflects biological need is a physiological right in the same sense as the right to be measured at all. The most honest test in the field, read at the wrong number, is functionally equivalent to no test. Even the best test in modern medicine can be defeated by the value chosen to interpret it.
+
+---
+
+*Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*
 ====END: _editorials/the-ferritin-threshold.md====
 
 ====FILE: _editorials/the-invisible-medical-emergency.md====
@@ -7046,7 +7058,7 @@ description: A composite of shortfalls that most Western adults carry — and mi
   slippage we accept as ordinary life are the phenotypic expression of a nutritional
   network in failure, and how the same underlying deficit expresses itself differently
   in each person.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: The Hunger We Don't See
@@ -7077,13 +7089,13 @@ The thesis of this piece is that **an enormous fraction of what we describe as "
 
 The Western baseline diet (refined grain, industrial seed oil, low fatty-fish intake, low leaf and pulse density, high processed-food density, moderate to high alcohol, ubiquitous caffeine), combined with the modern medication baseline (proton-pump inhibitors, metformin, statins, diuretics, hormonal contraceptives, SSRIs), produces predictable losses in a small number of nutrients.
 
-- **[Magnesium](/rights/magnesium/).** Approximately 50 % of the US population fails to meet the RDA on NHANES analyses; the MaGNet consortium argues that current serum thresholds themselves are set too low, meaning true functional inadequacy is probably higher. Refined grain retains roughly 15 % of the magnesium of whole grain; soft municipal water contributes little; chronic sympathetic activation (stress) increases renal magnesium loss; loop and thiazide diuretics deplete; proton-pump inhibitors reduce absorption.
-- **[Potassium](/rights/potassium/).** Median Western intake is around 2 500 mg per day against a physiological adequacy in the range of 3 500–4 700 mg. The dominant sources (fresh fruits, vegetables, tubers, legumes) are the ones the industrial food economy has fragmented and marginalised. Loop diuretics, corticoid use, chronic diarrhoea, endurance sweating, and vomiting all deplete further.
-- **Vitamin D.** Roughly 40 % of the US population is below 50 nmol/L on NHANES; the fraction rises to 60–80 % if the functional threshold is set at 75 nmol/L, as many endocrine researchers argue it should be. Latitude, indoor work, sunscreen use, and adipose sequestration in overweight and obese individuals all contribute. In northern Canada and Northern Europe, functional deficiency is close to universal in winter.
-- **Omega-3 (EPA + DHA).** Population studies of the RBC Omega-3 Index (the accepted functional marker) find that the median Western adult sits around 4 %, against a target of 8 % or above associated with lower cardiovascular and cognitive risk (see [Omega-3](/rights/omega-3/)). The scarcity of fatty fish in the diet is only half of the story; the other half is the *displacement* by industrial seed oil, which supplies omega-6 in quantities that compete with omega-3 for the enzymatic conversion steps.
+- **[Magnesium](/rights/magnesium/).** About half of the US population falls below the estimated average requirement on NHANES analyses{% include cite.html id="ods-magnesium" ex="intake" %}; the MaGNet consortium argues that current serum thresholds themselves are set too low, meaning true functional inadequacy is probably higher. Refined grain retains roughly 15 % of the magnesium of whole grain; soft municipal water contributes little; chronic sympathetic activation (stress) increases renal magnesium loss; loop and thiazide diuretics deplete; proton-pump inhibitors reduce absorption.
+- **[Potassium](/rights/potassium/).** Average US intake is around 2 500 mg per day{% include cite.html id="hoy-2022" ex="average" %} against a physiological adequacy in the range of 3 500–4 700 mg. The dominant sources (fresh fruits, vegetables, tubers, legumes) are the ones the industrial food economy has fragmented and marginalised. Loop diuretics, corticoid use, chronic diarrhoea, endurance sweating, and vomiting all deplete further.
+- **Vitamin D.** About one in four of the US population is below 50 nmol/L on NHANES{% include cite.html id="herrick-2019" ex="abstract" %}; the fraction rises to about three in four if the functional threshold is set at 75 nmol/L, as many endocrine researchers argue it should be{% include cite.html id="ginde-2009" ex="abstract" %}. Latitude, indoor work, sunscreen use, and adipose sequestration in overweight and obese individuals all contribute. In northern Canada and Northern Europe, functional deficiency is close to universal in winter.
+- **Omega-3 (EPA + DHA).** Population studies of the RBC Omega-3 Index (the accepted functional marker) find that the average US adult sits around 4 %{% include cite.html id="powers-2026" ex="results" %}, against a target of 8 % or above associated with lower cardiovascular and cognitive risk (see [Omega-3](/rights/omega-3/)). The scarcity of fatty fish in the diet is only half of the story; the other half is the *displacement* by industrial seed oil, which supplies omega-6 in quantities that compete with omega-3 for the enzymatic conversion steps.
 - **Vitamin B12 (functional).** Serum B12 misses much of the true insufficiency. Functional markers (holotranscobalamin, methylmalonic acid, homocysteine) reveal deficiency rates around 15–20 % after age 70, and rising in younger populations exposed to proton-pump inhibitors, metformin, or plant-only diets. The fortificant folic acid corrects the anaemia while the neurological damage advances (see [Folate](/rights/folate/)).
 - **Iodine.** The shift from iodised table salt to gourmet sea salt in the last two decades, combined with reduced consumption of iodine-rich foods (seaweed, dairy in some regions), has produced a resurgence of mild-to-moderate iodine insufficiency in Western populations. Pregnant and lactating women are the most exposed, with documented effects on fetal neurodevelopment.
-- **Choline.** Approximately 90 % of the US population falls below the Adequate Intake for choline. Sources (egg yolks, liver, cruciferous vegetables) are those cultural norms have discouraged or that industrial processing does not deliver.
+- **Choline.** Approximately 90 % of the US population falls below the Adequate Intake for choline{% include cite.html id="wallace-fulgoni-2016" ex="abstract" %}. Sources (egg yolks, liver, cruciferous vegetables) are those cultural norms have discouraged or that industrial processing does not deliver.
 - **Vitamin K2 (MK-4, MK-7).** Not routinely measured. Estimated functional insufficiency is close to universal in populations where fermented foods and grass-fed animal fats are scarce. The consequence is unactivated osteocalcin and unactivated matrix Gla protein, leading, at the population scale, to a paradoxical combination of undermineralised bone and calcified vasculature.
 - **Iron.** In menstruating women and adolescents, ferritin below 30 μg/L (a threshold most clinicians ignore because reference ranges start at 10–15) captures a substantial fraction of the female adult population. Endurance athletes and vegetarians add further layers.
 - **Zinc, selenium, boron, taurine, glycine, magnesium's cofactors.** Second-tier but consistently under-supplied, and each with distinct effects on the systems already stressed by the first-tier deficiencies.
@@ -7105,7 +7117,7 @@ The nutritional profile is not a set of independent variables. It is a **linked 
 Deficiencies do not sit in parallel. They **feed each other**. A handful of the most consequential interactions:
 
 - **Magnesium is required to activate vitamin D.** The two hydroxylations of vitamin D (25-hydroxylation in the liver and 1-α-hydroxylation in the kidney) are magnesium-dependent. A person deficient in magnesium supplements vitamin D and sees no clinical response, because the substrate cannot be converted. The reverse is also true: correcting vitamin D in a magnesium-depleted patient can precipitate symptomatic hypocalcaemia by driving substrate demand a system without cofactor cannot meet.
-- **Vitamin K2 directs calcium toward bone rather than vasculature.** Osteocalcin (in bone) and matrix Gla protein (in the arterial wall) must be carboxylated by a K2-dependent step to bind calcium correctly. Without K2, dietary and supplemental calcium accumulates preferentially in soft tissue, including coronary arteries and heart valves. The vascular calcification signal in calcium-supplementation trials (Bolland 2010, 2011) is legible in this frame.
+- **Vitamin K2 directs calcium toward bone rather than vasculature.** Osteocalcin (in bone) and matrix Gla protein (in the arterial wall) must be carboxylated by a K2-dependent step to bind calcium correctly. Without K2, dietary and supplemental calcium accumulates preferentially in soft tissue, including coronary arteries and heart valves. The myocardial-infarction signal in trials of calcium given without vitamin D{% include cite.html id="bolland-2010" ex="abstract" %} is legible in this frame.
 - **B12 and folate mask each other.** Both are required for methyl-cycle turnover. Anaemia can be corrected by folate alone even in the presence of severe B12 deficiency, allowing the neurological syndrome of B12 deficiency (subacute combined degeneration, peripheral neuropathy, cognitive decline) to progress silently for years. Mandatory folic acid fortification (see [Folate](/rights/folate/)) has systematised this masking at the population scale.
 - **Omega-3 and omega-6 compete for the same enzymes.** The desaturases and elongases that convert alpha-linolenic acid to EPA and DHA are the same as those that convert linoleic acid to arachidonic acid. When the diet is flooded with omega-6 from industrial seed oils, the enzymatic pathway is monopolised, and even adequate ALA intake fails to yield sufficient EPA and DHA. The ratio, not the absolute intake of omega-3, is often the limiting variable.
 - **Iron and copper are coupled.** Ceruloplasmin, the copper-dependent ferroxidase, is required to mobilise iron from hepatic stores. Hypocupraemia can produce an iron-deficiency anaemia that does not respond to iron supplementation. This is systematically missed because copper is essentially never on the panel.
@@ -7172,6 +7184,10 @@ First, the ordinary suffering that most people accept as the price of being aliv
 Second, the framework that responds to this ordinary suffering (a specialty for the fatigue, a prescription for the sleep, another prescription for the mood, another for the blood pressure, another for the cholesterol, an anti-inflammatory for the joints, an antacid for the reflux which then produces a new set of deficiencies) is not addressing the underlying arithmetic. It is treating the phenotype while the composite deficit continues, and often worsening it through the cofactor costs of the medications themselves. **The map that would fix this begins with tests that no one is ordering**, and with the recognition that the "normal" against which patients are measured is itself the deficit.
 
 The physiological rights framework holds that everyone (not the person who can afford a private laboratory panel, not the person who has stumbled onto a functional-medicine practitioner, but everyone) has the right to be assessed against the biological parameters that actually determine function, and to have the deficits corrected. Until that becomes ordinary, the life we call normal will continue to be the life of the composite shortfall, mistaken for the human condition.
+
+---
+
+*Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*
 ====END: _editorials/the-life-we-call-normal.md====
 
 ====FILE: _editorials/the-physiological-rights-dispensary.md====
@@ -7262,7 +7278,7 @@ The dispensary can exist tomorrow. The pieces are all in the room. What is missi
 description: An uchronia of physiological medicine, following three small hinges through
   the institutions we did not build.
 genre: Perspective
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: All Medicine Is Preventive
@@ -7357,7 +7373,7 @@ By 2015 the intracellular mineral question is no longer a matter of specialist k
 
 ## Molecules from the cold
 
-Lithium had been described in three American epidemiological studies by 1990. Dawson had shown in 1970 that Texas counties with higher lithium in the drinking water had lower rates of mental hospital admission.[^dawson-1970] Schrauzer and Shrestha had shown in 1990 that twenty-seven Texas counties displayed inverse correlations between drinking water lithium and rates of homicide, suicide, and rape.[^schrauzer-1990] The methodology was ecological, the effect sizes were substantial, and the mechanism was consistent with the known role of lithium in serotonergic and glutamatergic modulation at doses far below the pharmaceutical range used for bipolar disorder.
+Lithium had been described in three American epidemiological studies by 1990. Dawson had shown in 1970 that Texas counties with higher lithium in the drinking water had lower rates of mental hospital admission.[^dawson-1970] Schrauzer and Shrestha had shown in 1990 that twenty-seven Texas counties displayed inverse correlations between drinking water lithium and rates of homicide, suicide, and rape{% include cite.html id="schrauzer-shrestha-1990" ex="abstract" %}. The methodology was ecological, the effect sizes were substantial, and the mechanism was consistent with the known role of lithium in serotonergic and glutamatergic modulation at doses far below the pharmaceutical range used for bipolar disorder.
 
 Nothing was done with the finding in our timeline. Low-dose lithium was not patentable. It was associated in the medical imagination with the high-dose bipolar drug, whose therapeutic window is narrow and whose side-effect profile is severe. The two dose ranges are separated by two orders of magnitude and are pharmacologically distinct, but the association was strong enough that the low-dose literature stayed in the specialist journals.
 
@@ -7367,7 +7383,7 @@ Lithium is one molecule. In the same period, taurine is rehabilitated on the bas
 
 ## The Seventeen Years Task Force
 
-In 2000, Balas and Boren had published in the *Yearbook of Medical Informatics* a synthesis of translational research showing that the average time between the publication of a clinical finding and its incorporation into routine practice was seventeen years.[^balas-boren-2000] In 2011, Morris, Wooding, and Grant published in the *Journal of the Royal Society of Medicine* a review that confirmed the figure across seventeen further studies.[^morris-2011] The number was cited widely in translational medicine circles. It did not become the name of an institution.
+In 2000, Balas and Boren had published in the *Yearbook of Medical Informatics* a synthesis of translational research showing that the average time between the publication of a clinical finding and its incorporation into routine practice was seventeen years.[^balas-boren-2000] In 2011, Morris, Wooding, and Grant published in the *Journal of the Royal Society of Medicine* a review of twenty-three papers which found the same figure recurring, from estimates that measured different points of the process and were hard to compare{% include cite.html id="morris-2011" ex="abstract" %}. The number was cited widely in translational medicine circles. It did not become the name of an institution.
 
 In the uchronic timeline it does. In 2014, following a series of reports from the Institute for Post-Approval Physiology on specific translational failures, the United States Congress creates, over the objection of the pharmaceutical trade associations, an executive body called the Seventeen Years Task Force. Its mandate is to identify clinical findings whose translation into routine practice has been delayed by more than the mean, to publish annual lists, and to recommend remedial action. Its budget is small. Its convening authority is large.
 
@@ -7379,7 +7395,7 @@ The Task Force is not universally popular. It is understood within a year of its
 
 Within two years of the Seventeen Years Task Force publishing its lists, an obvious pattern has emerged. The translational lag for pharmaceutical findings clusters around the reported mean. The translational lag for findings involving non-patentable physiological molecules is much longer, and does not cluster around any single figure.
 
-In 1956, E. B. Flink published in the *Journal of the American Medical Association* the first coherent clinical description of magnesium deficiency in humans.[^flink-1956] The syndrome was mapped. The unreliability of the serum measurement for its detection was already flagged. In the timeline the reader inhabits, the finding has not been operationalized in the seventy years since. The routine hospital admission panel still uses serum magnesium as its operative test. The routine primary care panel does not measure magnesium at all.
+In 1956, E. B. Flink published in the *Journal of the American Medical Association* the first coherent clinical description of magnesium deficiency in humans{% include cite.html id="flink-1956" %}. The syndrome was mapped. The unreliability of the serum measurement for its detection was already flagged. In the timeline the reader inhabits, the finding has not been operationalized in the seventy years since. The routine hospital admission panel still uses serum magnesium as its operative test. The routine primary care panel does not measure magnesium at all.
 
 Similar histories can be told about protein, whose recommended dietary allowance was set at approximately 0.8 grams per kilogram per day in the 1940s on the basis of nitrogen balance studies in young men and has not been revised despite the coherent literature from Rand, Wolfe, and Volpi establishing its insufficiency for older adults and for populations recovering from illness. And about iodine, whose extra-thyroidal roles have been documented since the 1960s. In each case the delay is measured in generations.
 
@@ -7449,13 +7465,7 @@ The claim is more modest. The hinges existed. They were small. The counterfactua
 
 [^dawson-1970]: E. B. Dawson, T. D. Moore, and W. J. McGanity, "The mathematical relationship of drinking water lithium and rainfall to mental hospital admission," *Diseases of the Nervous System* 31 (1970): 811–820.
 
-[^schrauzer-1990]: G. N. Schrauzer and K. P. Shrestha, "[Lithium in drinking water and the incidences of crimes, suicides, and arrests related to drug addictions](https://link.springer.com/article/10.1007/BF02990271)," *Biological Trace Element Research* 25, no. 2 (1990): 105–113.
-
 [^balas-boren-2000]: E. A. Balas and S. A. Boren, "[Managing clinical knowledge for health care improvement](https://www.thieme-connect.com/products/ejournals/pdf/10.1055/s-0038-1637943.pdf)," in *Yearbook of Medical Informatics 2000: Patient-Centered Systems* (Stuttgart: Schattauer, 2000), 65–70.
-
-[^morris-2011]: Z. S. Morris, S. Wooding, and J. Grant, "[The answer is 17 years, what is the question: understanding time lags in translational research](https://journals.sagepub.com/doi/abs/10.1258/jrsm.2011.110180)," *Journal of the Royal Society of Medicine* 104, no. 12 (2011): 510–520.
-
-[^flink-1956]: E. B. Flink, "[Magnesium deficiency syndrome in man](https://pubmed.ncbi.nlm.nih.gov/13306568/)," *Journal of the American Medical Association* 160, no. 16 (21 April 1956): 1406–1409.
 
 The point of departure is April 2005. It is twenty-one years ago. The distance between the two timelines is smaller than it looks.
 ====END: _editorials/the-seventy-years-task-force.md====
@@ -7952,7 +7962,7 @@ title: You Are Not the Exception
 
 # You Are Not the Exception
 
-The pieces on this resource describe deficiencies. Magnesium in roughly a third of the population. Potassium in nearly all of it. Vitamin D below the functional threshold in the majority of adults at temperate latitudes. Ferritin under thirty in about a third of menstruating women. Omega-3 Index below the target of eight in the great majority of Westerners. Folate masked by fortification. Functional B12 unmeasured. You read these numbers, and a quiet arithmetic happens somewhere at the back of your attention. *Those people*, you think. The ones being missed. The undertested. The unlucky.
+The pieces on this resource describe deficiencies. Magnesium in roughly half of the population. Potassium in nearly all of it. Vitamin D below the functional threshold in the majority of adults at temperate latitudes. Ferritin under thirty in about a third of menstruating women. Omega-3 Index below the target of eight in the great majority of Westerners. Folate masked by fortification. Functional B12 unmeasured. You read these numbers, and a quiet arithmetic happens somewhere at the back of your attention. *Those people*, you think. The ones being missed. The undertested. The unlucky.
 
 It does not, quite, occur to you that you are one of them.
 
@@ -7960,9 +7970,9 @@ It does not, quite, occur to you that you are one of them.
 
 ## The math no one does out loud
 
-Take the numbers this resource documents. The probability that any single adult in an industrialised population is adequate on magnesium is around seventy percent by intake surveys; by tissue tests it is lower. On potassium (the four thousand seven hundred milligrams that international guidelines set as adequate), the probability of meeting the intake is under five percent. On vitamin D above the functional threshold most researchers now defend (roughly seventy-five nanomoles per litre, thirty nanograms per millilitre), the probability is under a third. On Omega-3 Index at or above eight, roughly one in ten Western adults. On ferritin above thirty micrograms per litre in a menstruating woman, about two out of three. On functional B12 with a normal methylmalonic acid past the age of fifty, well under nine in ten.
+Take the numbers this resource documents. The probability that any single adult in an industrialised population is adequate on magnesium is around fifty percent by intake surveys{% include cite.html id="ods-magnesium" ex="intake" %}; by tissue tests it is lower. On potassium (the four thousand seven hundred milligrams that international guidelines set as adequate), the probability of meeting the intake is under five percent. On vitamin D above the functional threshold most researchers now defend (roughly seventy-five nanomoles per litre, thirty nanograms per millilitre), the probability is under a third. On Omega-3 Index at or above eight, roughly one in ten Western adults. On ferritin above thirty micrograms per litre in a menstruating woman, about two out of three. On functional B12 with a normal methylmalonic acid past the age of fifty, well under nine in ten.
 
-Multiplied as if they were independent events, these figures put the probability of being adequate on **all** of them at once at about one in a thousand. The same arithmetic says that the adult with exactly one shortfall, the patient around whom single-nutrient trials and clinical protocols are designed, is about one in thirty. The typical adult carries three.
+Multiplied as if they were independent events, these figures put the probability of being adequate on **all** of them at once at about one in two thousand. The same arithmetic says that the adult with exactly one shortfall, the patient around whom single-nutrient trials and clinical protocols are designed, is about one in sixty. The typical adult carries three.
 
 They are not independent, and the correlation cuts in a specific direction. The exposures compound: the person whose soil, whose refined grain, whose industrial oils, whose water, whose sun, whose stress load, whose prescriptions have depleted them on one has very likely been depleted on the others by the same mechanisms. Correlation of this kind does not shrink the problem. It concentrates it. A small minority (well fed, sun-exposed, unmedicated, attentive, often supplemented) is adequate on more fronts than the independent model predicts, and everyone else carries more shortfalls than it predicts, piled onto the same bodies. If you belong to that minority, you probably know it, because it is rarely reached by accident.
 
@@ -8001,6 +8011,10 @@ You, reading this, are almost certainly among the deficient in at least one of t
 You have the right to know it. You have the right to be tested against thresholds that reflect tissue function rather than the bottom of your local population's distribution. And you have the right to be told, plainly, that the quiet assumption of adequacy (the certainty that the missed cases are the other ones) is the assumption this resource is asking you to give up.
 
 The pieces on this resource are not written about someone else.
+
+---
+
+*Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*
 ====END: _editorials/you-are-not-the-exception.md====
 
 ========================================================================
