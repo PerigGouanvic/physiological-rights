@@ -1,0 +1,24 @@
+---
+sid: "buettner-1993"
+title: "The pecking order of free radicals and antioxidants: lipid peroxidation, alpha-tocopherol, and ascorbate"
+short: "Buettner, 1993"
+authors:
+  - "Buettner GR"
+container: "Archives of biochemistry and biophysics"
+year: "1993"
+volume: "300"
+issue: "2"
+pages: "535-43"
+doi: "10.1006/abbi.1993.1074"
+pmid: "8434935"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
+verified: "2026-12-02"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "vitamin C is able to recycle vitamin E"
+    paras:
+      - "Free radicals vary widely in their thermodynamic properties, ranging from very oxidizing to very reducing. These thermodynamic properties can be used to predict a pecking order, or hierarchy, for free radical reactions. Using one-electron reduction potentials, the predicted pecking order is in agreement with experimentally observed free radical electron (hydrogen atom) transfer reactions. These potentials are also in agreement with experimental data that suggest that vitamin E, the primary lipid soluble small molecule antioxidant, and vitamin C, the terminal water soluble small molecule antioxidant, cooperate to protect lipids and lipid structures against peroxidation. Although vitamin E is located in membranes and vitamin C is located in aqueous phases, vitamin C is able to recycle vitamin E; i.e., vitamin C repairs the tocopheroxyl (chromanoxyl) radical of vitamin E, thereby permitting vitamin E to function again as a free radical chain-breaking antioxidant. This review discusses: (i) the thermodynamics of free radical reactions that are of interest to the health sciences; (ii) the fundamental thermodynamic and kinetic properties that are associated with chain-breaking antioxidants; (iii) the unique interfacial nature of the apparent reaction of the tocopherol free radical (vitamin E radical) and vitamin C; and (iv) presents a hierarchy, or pecking order, for free radical electron (hydrogen atom) transfer reactions."
+---

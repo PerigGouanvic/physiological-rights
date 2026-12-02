@@ -22,7 +22,7 @@
 ## Suite, dans l'ordre
 1. `_rights/folate.md` : fait le 2 décembre 2026 (voir `folate.md`, neuf décisions pour Perig).
 2. `_rights/optimal-hormonal-levels.md` : fait le 2 décembre 2026 (huit décisions). `insulin` : fait le 2 décembre 2026 (sept décisions). `coenzyme-q10` : fait le 2 décembre 2026 (sept décisions). `glutathione` : fait le 2 décembre 2026 (six décisions). `muscle-mass` : fait le 2 décembre 2026 (six décisions). Reste : `vitamin-c` (sans références formelles).
-3. Autres `_rights/` : vitamin-c, insulin, coenzyme-q10, glutathione, muscle-mass, optimal-hormonal-levels (folate : voir 1 ; thiamine, riboflavine et fer : faits).
+3. `_rights/vitamin-c.md` : fait le 2 décembre 2026 (huit décisions ; page toujours en draft).
 3. Recopies : `_critique/the-hunger-we-dont-see.md`, `behind-every-test-an-industry.md`, `what-the-label-cannot-say.md` (Liebscher 2004, Costello 2016 déjà en fiches).
 4. Puis `_did-you-know/`, `_critique/`, `_editorials/`, `_definitions/`.
 
@@ -35,5 +35,6 @@
 - **Insuline faite.**
 - **Coenzyme Q10 faite.**
 - **Glutathion fait.**
-- **Masse musculaire faite. Arrêt : limite d'usage.**
-- **Suite : `vitamin-c`.**
+- **Masse musculaire faite.**
+- **Vitamine C faite.**
+- **Suite : les recopies (point « Recopies »).**
