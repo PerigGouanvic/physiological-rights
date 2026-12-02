@@ -1,0 +1,15 @@
+{
+ "sid": "fournier-2008",
+ "short": "Fournier et al., 2008 (E3N)",
+ "note": "Erratum: Breast Cancer Res Treat 2008;107:307-8.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "the relative risk was 1.00 (0.83-1.22) for estrogen-progesterone"
+   ]
+  }
+ ]
+}

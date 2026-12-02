@@ -21,7 +21,7 @@
 
 ## Suite, dans l'ordre
 1. `_rights/folate.md` : fait le 2 décembre 2026 (voir `folate.md`, neuf décisions pour Perig).
-2. `_rights/optimal-hormonal-levels.md` (23 réfs, liste numérotée ; check_refs ne parse pas bien ce format), `insulin`, `coenzyme-q10`, `glutathione`, `muscle-mass`, `vitamin-c` (sans références formelles).
+2. `_rights/optimal-hormonal-levels.md` : fait le 2 décembre 2026 (huit décisions). Reste : `insulin`, `coenzyme-q10`, `glutathione`, `muscle-mass`, `vitamin-c` (sans références formelles).
 3. Autres `_rights/` : vitamin-c, insulin, coenzyme-q10, glutathione, muscle-mass, optimal-hormonal-levels (folate : voir 1 ; thiamine, riboflavine et fer : faits).
 3. Recopies : `_critique/the-hunger-we-dont-see.md`, `behind-every-test-an-industry.md`, `what-the-label-cannot-say.md` (Liebscher 2004, Costello 2016 déjà en fiches).
 4. Puis `_did-you-know/`, `_critique/`, `_editorials/`, `_definitions/`.
@@ -31,4 +31,5 @@
 - **Folate fait** (environ 90 pop-ups, 45 fiches de sources). Rendu non vérifié. Les textes téléchargés restent dans `kb/sources/texts/` de ce portable (hors Git).
 - Attention : vérifier que `_sources/<sid>.md` n'existe pas déjà avant de créer une fiche (`passarelli-2024` a failli être écrasée, restaurée).
 - Europe PMC est très lent : `FAST=1`, textes intégraux par efetch PMC ou `web.archive.org`.
-- **Suite : `optimal-hormonal-levels`, puis la liste.**
+- **Hormones faites** (37 marqueurs).
+- **Suite : `insulin`, `coenzyme-q10`, `glutathione`, `muscle-mass`, `vitamin-c`.**
