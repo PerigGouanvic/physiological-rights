@@ -18,6 +18,14 @@
    "key": "methods",
    "where": "Abstract, Methods",
    "anchor": "In this modelling analysis, we adopted a novel approach"
+  },
+  {
+   "key": "abstract-findings",
+   "where": "Abstract, Findings (PubMed)",
+   "anchor": "More than 4 billion people do not consume enough iron",
+   "marks": [
+    "More than 4 billion people do not consume enough iron (65%), riboflavin (55%), folate (54%), and vitamin C (53%)."
+   ]
   }
  ]
 }
