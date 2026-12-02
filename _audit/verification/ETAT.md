@@ -20,7 +20,7 @@
 - `scripts/check_pmids.py` : contrôle site entier des liens PubMed (fer : 10/15 faux ; Prior 1990 corrigé dans optimal-hormonal-levels)
 
 ## Suite, dans l'ordre
-1. `_rights/folate.md` : 73 notes ; textes en cours de dépôt (`FAST=1 scripts/auto_cite.py _rights/folate.md --fetch`, journal `~/prbuild/folate-autocite.log`). Suspects : réfs pointant vers soja/cancer du sein (PMID 19403632), psychiatrie (PMID 16927163) ; chiffres « 5 millions de grossesses », « 4 milliards », « 95 % UMFA ».
+1. `_rights/folate.md` : fait le 2 décembre 2026 (voir `folate.md`, neuf décisions pour Perig).
 2. `_rights/optimal-hormonal-levels.md` (23 réfs, liste numérotée ; check_refs ne parse pas bien ce format), `insulin`, `coenzyme-q10`, `glutathione`, `muscle-mass`, `vitamin-c` (sans références formelles).
 3. Autres `_rights/` : vitamin-c, insulin, coenzyme-q10, glutathione, muscle-mass, optimal-hormonal-levels (folate : voir 1 ; thiamine, riboflavine et fer : faits).
 3. Recopies : `_critique/the-hunger-we-dont-see.md`, `behind-every-test-an-industry.md`, `what-the-label-cannot-say.md` (Liebscher 2004, Costello 2016 déjà en fiches).
@@ -28,4 +28,7 @@
 
 ## Reprise sur le portable (2 décembre 2026)
 - Étape 0 du `BRIEF-REPRISE.md` faite : clone dans `~/physiological-rights`, réseau et téléchargement de source testés. Pas de build Jekyll local : rendu non vérifié sur ce poste.
-- Aucune page vérifiée encore pendant cette séance.
+- **Folate fait** (environ 90 pop-ups, 45 fiches de sources). Rendu non vérifié. Les textes téléchargés restent dans `kb/sources/texts/` de ce portable (hors Git).
+- Attention : vérifier que `_sources/<sid>.md` n'existe pas déjà avant de créer une fiche (`passarelli-2024` a failli être écrasée, restaurée).
+- Europe PMC est très lent : `FAST=1`, textes intégraux par efetch PMC ou `web.archive.org`.
+- **Suite : `optimal-hormonal-levels`, puis la liste.**

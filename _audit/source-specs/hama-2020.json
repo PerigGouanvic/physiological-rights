@@ -1,0 +1,16 @@
+{
+ "sid": "hama-2020",
+ "short": "Hama et al., 2020",
+ "container": "Nutrients",
+ "note": "45 patients, no control group, 28 to 63 days.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "Enrolled 45 patients",
+   "marks": [
+    "Average MMSE scores also significantly changed from 20.1 ± 4.7 to 22.2 ± 4.3"
+   ]
+  }
+ ]
+}

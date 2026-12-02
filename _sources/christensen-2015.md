@@ -1,0 +1,36 @@
+---
+sid: "christensen-2015"
+title: "High folic acid consumption leads to pseudo-MTHFR deficiency, altered lipid metabolism, and liver injury in mice"
+short: "Christensen et al., 2015"
+authors:
+  - "Christensen KE"
+  - "Mikael LG"
+  - "Leung KY"
+  - "Lévesque N"
+  - "Deng L"
+  - "Wu Q"
+  - "Malysheva OV"
+  - "Best A"
+  - "Caudill MA"
+  - "Greene ND"
+  - "Rozen R"
+container: "The American journal of clinical nutrition"
+year: "2015"
+volume: "101"
+issue: "3"
+pages: "646-58"
+doi: "10.3945/ajcn.114.086603"
+pmid: "25733650"
+note: "Male mice, folic acid at 10 times the recommended level for 6 months."
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
+verified: "2026-12-02"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "High folic acid inhibited MTHFR activity in vitro, and MTHFR protein was reduced in FASD-fed mice."
+      - "We suggest that high folic acid consumption reduces MTHFR protein and activity levels, creating a pseudo-MTHFR deficiency."
+    paras:
+      - "BACKGROUND: Increased consumption of folic acid is prevalent, leading to concerns about negative consequences. The effects of folic acid on the liver, the primary organ for folate metabolism, are largely unknown. Methylenetetrahydrofolate reductase (MTHFR) provides methyl donors for S-adenosylmethionine (SAM) synthesis and methylation reactions. OBJECTIVE: Our goal was to investigate the impact of high folic acid intake on liver disease and methyl metabolism. DESIGN: Folic acid-supplemented diet (FASD, 10-fold higher than recommended) and control diet were fed to male Mthfr(+/+) and Mthfr(+/-) mice for 6 mo to assess gene-nutrient interactions. Liver pathology, folate and choline metabolites, and gene expression in folate and lipid pathways were examined. RESULTS: Liver and spleen weights were higher and hematologic profiles were altered in FASD-fed mice. Liver histology revealed unusually large, degenerating cells in FASD Mthfr(+/-) mice, consistent with nonalcoholic fatty liver disease. High folic acid inhibited MTHFR activity in vitro, and MTHFR protein was reduced in FASD-fed mice. 5-Methyltetrahydrofolate, SAM, and SAM/S-adenosylhomocysteine ratios were lower in FASD and Mthfr(+/-) livers. Choline metabolites, including phosphatidylcholine, were reduced due to genotype and/or diet in an attempt to restore methylation capacity through choline/betaine-dependent SAM synthesis. Expression changes in genes of one-carbon and lipid metabolism were particularly significant in FASD Mthfr(+/-) mice. The latter changes, which included higher nuclear sterol regulatory element-binding protein 1, higher Srepb2 messenger RNA (mRNA), lower farnesoid X receptor (Nr1h4) mRNA, and lower Cyp7a1 mRNA, would lead to greater lipogenesis and reduced cholesterol catabolism into bile. CONCLUSIONS: We suggest that high folic acid consumption reduces MTHFR protein and activity levels, creating a pseudo-MTHFR deficiency. This deficiency results in hepatocyte degeneration, suggesting a 2-hit mechanism whereby mutant hepatocytes cannot accommodate the lipid disturbances and altered membrane integrity arising from changes in phospholipid/lipid metabolism. These preliminary findings may have clinical implications for individuals consuming high-dose folic acid supplements, particularly those who are MTHFR deficient."
+---

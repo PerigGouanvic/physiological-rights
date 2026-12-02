@@ -1,0 +1,21 @@
+{
+ "sid": "bailey-bond-2015",
+ "short": "Bailey et al., 2015 (BOND review)",
+ "excerpts": [
+  {
+   "key": "history",
+   "where": "Table 1",
+   "anchor": "She was not able to identify the specific factor"
+  },
+  {
+   "key": "serum",
+   "where": "Analytical considerations",
+   "anchor": "Measurement of serum folate provides information on the short-term folate status"
+  },
+  {
+   "key": "rbc",
+   "where": "Analytical considerations",
+   "anchor": "RBC folate is a sensitive indicator of long-term folate status"
+  }
+ ]
+}

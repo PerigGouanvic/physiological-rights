@@ -1,0 +1,21 @@
+---
+sid: "burgos-2025-news"
+title: "Folate deficiency drives genetic changes linked to lung cancer"
+short: "Weill Cornell Medicine, 2025"
+authors:
+container: "News-Medical"
+url: "https://www.news-medical.net/news/20251218/Folate-deficiency-drives-genetic-changes-linked-to-lung-cancer.aspx"
+note: "Institutional news report of unpublished or early work; no peer-reviewed paper was located."
+access: "full text (web page)"
+status: "web source; no retraction registry applies"
+verified: "2026-12-02"
+excerpts:
+  - key: "quote"
+    where: "News report"
+    paras:
+      - "\"Researchers have known about these genetic changes for many years, but no one knew what caused them,\" said Dr. Guillermo Burgos-Barragan, instructor in pharmacology at Weill Cornell, who is co-leading this project. \"Our data suggests that folate deficiency is a major contributor to lung cancer development and progression.\""
+  - key: "mice"
+    where: "News report"
+    paras:
+      - "They found that mice fed a folate-deficient diet developed more aggressive, faster-spreading lung tumors and had lower survival rates than those on a normal diet. This provides evidence that dietary folate is a potent modulator of lung cancer progression, affecting both metastasis and survival."
+---

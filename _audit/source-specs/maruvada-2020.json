@@ -1,0 +1,37 @@
+{
+ "sid": "maruvada-2020",
+ "short": "Maruvada et al., 2020",
+ "excerpts": [
+  {
+   "key": "intro",
+   "where": "Introduction",
+   "anchor": "Folate, an essential nutrient integral to the function"
+  },
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "Observations indicating adverse effects from excess folic acid intake",
+   "marks": [
+    "Moreover, strong biological and mechanistic premises connecting elevated folic acid intake, UMFA, and/or high folate status to adverse health outcomes are lacking."
+   ]
+  },
+  {
+   "key": "umfa",
+   "where": "Full text",
+   "anchor": "The health implications, if any, of elevated folate or UMFA exposures are unknown.",
+   "marks": [
+    "The health implications, if any, of elevated folate or UMFA exposures are unknown."
+   ]
+  },
+  {
+   "key": "folr",
+   "where": "Full text",
+   "anchor": "Members of the FOLR family exhibit high binding affinities"
+  },
+  {
+   "key": "ireland",
+   "where": "Full text",
+   "anchor": "older Irish population"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "sid": "williams-2015",
+ "short": "Williams et al., 2015",
+ "container": "MMWR",
+ "excerpts": [
+  {
+   "key": "results",
+   "where": "Results",
+   "anchor": "Overall, a 28% reduction in prevalence",
+   "marks": [
+    "a 28% reduction in prevalence was observed for anencephaly and spina bifida"
+   ]
+  }
+ ]
+}

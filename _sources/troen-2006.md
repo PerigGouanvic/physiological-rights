@@ -1,0 +1,36 @@
+---
+sid: "troen-2006"
+title: "Unmetabolized folic acid in plasma is associated with reduced natural killer cell cytotoxicity among postmenopausal women"
+short: "Troen et al., 2006"
+authors:
+  - "Troen AM"
+  - "Mitchell B"
+  - "Sorensen B"
+  - "Wener MH"
+  - "Johnston A"
+  - "Wood B"
+  - "Selhub J"
+  - "McTiernan A"
+  - "Yasui Y"
+  - "Oral E"
+  - "Potter JD"
+  - "Ulrich CM"
+container: "J Nutr"
+year: "2006"
+volume: "136"
+issue: "1"
+pages: "189-94"
+doi: "10.1093/jn/136.1.189"
+pmid: "16365081"
+note: "105 healthy postmenopausal women."
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
+verified: "2026-12-02"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "NK cytotoxicity was approximately 23% lower among women with detectable folic acid (P = 0.04)."
+    paras:
+      - "Folic acid (FA) supplements and food fortification are used to prevent neural tube defects and to lower plasma homocysteine. Through exposure to food fortification and vitamin supplement use, large populations in the United States and elsewhere have an unprecedented high FA intake. We evaluated dietary and supplemental intakes of folate and FA in relation to an index of immune function, natural killer cell (NK) cytotoxicity, among 105 healthy, postmenopausal women. Among women with a diet low in folate (<233 microg/d), those who used FA-containing supplements had significantly greater NK cytotoxicity (P = 0.01). However, those who consumed a folate-rich diet and in addition used FA supplements > 400 microg/d had reduced NK cytotoxicity compared with those consuming a low-folate diet and no supplements (P = 0.02). Prompted by this observation, we assessed the presence of unmetabolized FA in plasma as a biochemical marker of excess FA. Unmetabolized folic acid was detected in 78% of plasma samples from fasting participants. We found an inverse relation between the presence of unmetabolized FA in plasma and NK cytotoxicity. NK cytotoxicity was approximately 23% lower among women with detectable folic acid (P = 0.04). This inverse relation was stronger among women >or= 60 y old and more pronounced with increasing unmetabolized FA concentrations (P-trend = 0.002). Because of the increased intake of FA in many countries, our findings highlight the need for further studies on the effect of long-term high FA intake on immune function and health."
+---

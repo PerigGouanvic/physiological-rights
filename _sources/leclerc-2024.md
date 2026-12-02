@@ -1,0 +1,35 @@
+---
+sid: "leclerc-2024"
+title: "Folate Deficiency and/or the Genetic Variant Mthfr(677C >T) Can Drive Hepatic Fibrosis or Steatosis in Mice, in a Sex-Specific Manner"
+short: "Leclerc et al., 2024"
+authors:
+  - "Leclerc D"
+  - "Christensen KE"
+  - "Reagan AM"
+  - "Keser V"
+  - "Luan Y"
+  - "Malysheva OV"
+  - "Wasek B"
+  - "Bottiglieri T"
+  - "Caudill MA"
+  - "Howell GR"
+  - "Rozen R"
+container: "Molecular nutrition & food research"
+year: "2024"
+volume: "68"
+issue: "5"
+pages: "e2300355"
+doi: "10.1002/mnfr.202300355"
+pmid: "38327171"
+note: "Mice."
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
+verified: "2026-12-02"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "This study suggests that folate deficiency predisposes males to fibrosis, which is exacerbated by Mthfr677TT, whereas Mthfr677TT predisposes females to steatosis"
+    paras:
+      - "SCOPE: Disturbances in one-carbon metabolism contribute to nonalcoholic fatty liver disease (NAFLD) which encompasses steatosis, steatohepatitis, fibrosis, and cirrhosis. The goal is to examine impact of folate deficiency and the Mthfr677C >T variant on NAFLD. METHODS AND RESULTS: This study uses the new Mthfr677C >T mouse model for the human MTHFR677C >T variant. Mthfr677CC and Mthfr677TT mice were fed control diet (CD) or folate-deficient (FD) diets for 4 months. FD and Mthfr677TT alter choline/methyl metabolites in liver and/or plasma (decreased S-adenosylmethionine (SAM):S-adenosylhomocysteine (SAH) ratio, methyltetrahydrofolate, and betaine; increased homocysteine [Hcy]). FD, with contribution from Mthfr677TT, provokes fibrosis in males. Studies of normal livers reveal alterations in plasma markers and gene expression that suggest an underlying predisposition to fibrosis induced by FD and/or Mthfr677TT in males. These changes are absent or reverse in females, consistent with the sex disparity of fibrosis. Sex-based differences in methylation potential, betaine, sphingomyelin, and trimethylamine-N-oxide (TMAO) levels may prevent fibrogenesis in females. In contrast, Mthfr677TT alters choline metabolism, dysregulates expression of lipid metabolism genes, and promotes steatosis in females. CONCLUSION: This study suggests that folate deficiency predisposes males to fibrosis, which is exacerbated by Mthfr677TT, whereas Mthfr677TT predisposes females to steatosis, and reveal novel contributory mechanisms for these NAFLD-related disorders."
+---

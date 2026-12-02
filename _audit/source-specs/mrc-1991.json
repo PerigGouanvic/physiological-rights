@@ -1,0 +1,18 @@
+{
+ "sid": "mrc-1991",
+ "short": "MRC Vitamin Study, 1991",
+ "note": "Women with a previous affected pregnancy.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "a 72% protective effect (relative risk 0.28, 95% confidence interval 0.12-0.71)"
+   ]
+  }
+ ],
+ "authors": [
+  "MRC Vitamin Study Research Group"
+ ]
+}

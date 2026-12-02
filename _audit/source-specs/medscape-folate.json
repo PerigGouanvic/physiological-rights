@@ -1,0 +1,22 @@
+{
+ "sid": "medscape-folate",
+ "short": "Anastasopoulou, Medscape",
+ "authors": [
+  "Catherine Anastasopoulou"
+ ],
+ "title": "Folate (Folic Acid): Reference Range, Interpretation, Collection and Panels",
+ "container": "Medscape (clinical reference)",
+ "url": "https://emedicine.medscape.com/article/2085523-overview",
+ "excerpts": [
+  {
+   "key": "five",
+   "where": "Interpretation",
+   "anchor": "Approximately 5% of people with normal serum folate levels may have evidence of folate deficiency"
+  },
+  {
+   "key": "meal",
+   "where": "Interpretation",
+   "anchor": "with one folate-rich meal"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+---
+sid: "dewals-2007"
+title: "Reduction in neural-tube defects after folic acid fortification in Canada"
+short: "De Wals et al., 2007"
+authors:
+  - "De Wals P"
+  - "Tairou F"
+  - "Van Allen MI"
+  - "Uh SH"
+  - "Lowry RB"
+  - "Sibbald B"
+  - "Evans JA"
+  - "Van den Hof MC"
+  - "Zimmer P"
+  - "Crowley M"
+  - "Fernandez B"
+  - "Lee NS"
+  - "Niyonsenga T"
+container: "The New England journal of medicine"
+year: "2007"
+volume: "357"
+issue: "2"
+pages: "135-42"
+doi: "10.1056/NEJMoa067103"
+pmid: "17625125"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
+verified: "2026-12-02"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "a 46% reduction (95% confidence interval, 40 to 51)"
+    paras:
+      - "BACKGROUND: In 1998, folic acid fortification of a large variety of cereal products became mandatory in Canada, a country where the prevalence of neural-tube defects was historically higher in the eastern provinces than in the western provinces. We assessed changes in the prevalence of neural-tube defects in Canada before and after food fortification with folic acid was implemented. METHODS: The study population included live births, stillbirths, and terminations of pregnancies because of fetal anomalies among women residing in seven Canadian provinces from 1993 to 2002. On the basis of published results of testing of red-cell folate levels, the study period was divided into prefortification, partial-fortification, and full-fortification periods. We evaluated the relationship between baseline rates of neural-tube defects in each province and the magnitude of the decrease after fortification was implemented. RESULTS: A total of 2446 subjects with neural-tube defects were recorded among 1.9 million births. The prevalence of neural-tube defects decreased from 1.58 per 1000 births before fortification to 0.86 per 1000 births during the full-fortification period, a 46% reduction (95% confidence interval, 40 to 51). The magnitude of the decrease was proportional to the prefortification baseline rate in each province, and geographical differences almost disappeared after fortification began. The observed reduction in rate was greater for spina bifida (a decrease of 53%) than for anencephaly and encephalocele (decreases of 38% and 31%, respectively). CONCLUSIONS: Food fortification with folic acid was associated with a significant reduction in the rate of neural-tube defects in Canada. The decrease was greatest in areas in which the baseline rate was high."
+---

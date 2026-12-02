@@ -1,0 +1,18 @@
+{
+ "sid": "burgos-2025-news",
+ "short": "Weill Cornell Medicine, 2025",
+ "container": "News-Medical",
+ "note": "Institutional news report of unpublished or early work; no peer-reviewed paper was located.",
+ "excerpts": [
+  {
+   "key": "quote",
+   "where": "News report",
+   "anchor": "Researchers have known about these genetic changes for many years"
+  },
+  {
+   "key": "mice",
+   "where": "News report",
+   "anchor": "mice fed a folate-deficient diet"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+---
+sid: "boilson-2012"
+title: "Unmetabolized folic acid prevalence is widespread in the older Irish population despite the lack of a mandatory fortification program"
+short: "Boilson et al., 2012"
+authors:
+  - "Boilson A"
+  - "Staines A"
+  - "Kelleher CC"
+  - "Daly L"
+  - "Shirley I"
+  - "Shrivastava A"
+  - "Bailey SW"
+  - "Alverson PB"
+  - "Ayling JE"
+  - "McDermott AP"
+  - "MacCooey A"
+  - "Scott JM"
+  - "Sweeney MR"
+container: "The American journal of clinical nutrition"
+year: "2012"
+volume: "96"
+issue: "3"
+pages: "613-21"
+doi: "10.3945/ajcn.111.026633"
+pmid: "22854405"
+note: "137 fasting participants aged 60 to 86."
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
+verified: "2026-12-02"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "Unmetabolized folic acid was detected in 94.1% of the cohort with a mean concentration of 0.39 nmol/L"
+    paras:
+      - "BACKGROUND: In 2006 the Food Safety Authority of Ireland recommended mandatory folic acid fortification of flour for the prevention of neural tube defects in addition to the existing extensive voluntary folic acid fortification culture in place there. This recommendation is now suspended until further scientific evidence surrounding safety becomes available. The safety issues include concerns about the masking of vitamin B-12 deficiency and potential cancer acceleration, both of which may be of concern for the elderly population. OBJECTIVE: The aim of this study was to measure the basal (fasted) concentrations of unmetabolized folic acid in the plasma of an elderly population group exposed to this liberal voluntary fortification of foodstuffs in Ireland. DESIGN: We invited participants aged 60-86 y from the Lifeways Cross-Generation Cohort Study to participate in this project. After providing informed consent, the participants were invited to provide fasting blood samples and to complete a standard food-frequency questionnaire and a questionnaire on recent and habitual intakes of folic acid. Samples were assayed for total plasma folate, red blood cell folate, homocysteine, and unmetabolized folic acid. RESULTS: A total of 137 subjects with a mean age of 67.4 y were studied. Unmetabolized folic acid was detected in 94.1% of the cohort with a mean concentration of 0.39 nmol/L (range: 0.07-1.59 nmol/L), accounting for 1.3% of total plasma folate. CONCLUSION: These results indicate unmetabolized folic acid in plasma in most of this elderly Irish cohort, even after an overnight fast. These results should be considered carefully by those legislating in this area."
+---

@@ -1,0 +1,16 @@
+{
+ "sid": "christensen-2015",
+ "short": "Christensen et al., 2015",
+ "note": "Male mice, folic acid at 10 times the recommended level for 6 months.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "High folic acid inhibited MTHFR activity in vitro, and MTHFR protein was reduced in FASD-fed mice.",
+    "We suggest that high folic acid consumption reduces MTHFR protein and activity levels, creating a pseudo-MTHFR deficiency."
+   ]
+  }
+ ]
+}
