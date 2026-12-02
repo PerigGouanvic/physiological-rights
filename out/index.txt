@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-02 05:35 UTC
+# Generated: 2026-12-02 05:36 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -480,7 +480,7 @@ In **1931**, Dr Lucy Wills (1888–1964) identified a severe anaemia of pregnanc
 
 Since 1991, more than **5 million pregnancies** affected by neural tube anomalies could have been prevented, according to the estimate cited by Wald and colleagues{% include cite.html id="wald-2018" ex="tragedy" %}. Mandatory fortification (adopted in Canada and the United States in **1998**, now deployed in approximately 80 countries{% include cite.html id="wald-2022-nd" %}) represents a real but partial success. It reduced NTDs by **46%** in Canada{% include cite.html id="dewals-2007" ex="abstract" %} and by **28%** in the United States (21 to 35% depending on the surveillance method){% include cite.html id="williams-2015" ex="results" %}, but neural tube defects represent only a fraction of conditions linked to folate status. Spina bifida is the visible and quantifiable symptom of a far broader problem, and it is that visibility which led to **reducing folate to an obstetric matter**, at the expense of its systemic implications.
 
-In **2024**, an analysis published in *The Lancet Global Health* estimated that **more than 4 billion people** (54% of the world population) do not consume enough folate from food, fortification and supplements excluded{% include cite.html id="passarelli-2024" ex="findings" %}. In fortified countries, plasma markers appear normal, but *functional* markers tell a different story.
+In **2024**, an analysis published in *The Lancet Global Health* estimated that **more than 4 billion people** (54% of the world population) do not consume enough folate from food, fortification and supplements excluded{% include cite.html id="passarelli-2024" ex="abstract-findings" %}. In fortified countries, plasma markers appear normal, but *functional* markers tell a different story.
 
 ---
 
@@ -704,7 +704,7 @@ Access to the biologically active form (5-MTHF), functional assessment of the me
 | **2020** | Maruvada/Stover/NIH: UMFA detectable in >95% of US serum samples; health effects **unknown**{% include cite.html id="maruvada-2020" ex="umfa" %} |
 | **2022** | Alnabbat et al.: *"Excessive Folic Acid Mimics Folate Deficiency"* in human lymphocytes{% include cite.html id="alnabbat-2022" ex="abstract" %} |
 | **2024** | Leclerc/Rozen (McGill): in mice, folate deficiency → hepatic fibrosis (males); MTHFR 677TT → steatosis (females){% include cite.html id="leclerc-2024" ex="abstract" %} |
-| **2024** | *Lancet Global Health*: more than **4 billion people** do not consume enough folate from food{% include cite.html id="passarelli-2024" ex="findings" %} |
+| **2024** | *Lancet Global Health*: more than **4 billion people** do not consume enough folate from food{% include cite.html id="passarelli-2024" ex="abstract-findings" %} |
 | **2025** | Weill Cornell Medicine: researchers describe folate deficiency as a **major contributor to lung cancer** (mouse data){% include cite.html id="burgos-2025-news" ex="quote" %} |
 
 ---
