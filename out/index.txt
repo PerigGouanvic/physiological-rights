@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-02 05:41 UTC
+# Generated: 2026-12-02 05:44 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -236,7 +236,7 @@ description: 'The right to adequate coenzyme Q10: a lipophilic quinone the body 
   to lower cholesterol depletes it by construction. Recognized as a target for co-supplementation
   in the 1989 Merck patents that were never developed, still not standard of care,
   still called a supplement of unproven benefit.'
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 name: Coenzyme Q10
 related:
@@ -256,16 +256,11 @@ title: Right to Adequate Coenzyme Q10
 
 # Right to Adequate Coenzyme Q10
 
-> *"The demonstration of the ubiquitous distribution of coenzyme Q10 in tissues, and its central role in the mitochondrial respiratory chain, should have made its adequate supply a matter of routine clinical concern decades ago."*
-> — Karl Folkers, *Proceedings of the National Academy of Sciences*, 1985
-
----
-
 ## The case-study of a depletion no one denies
 
-Every drug in the statin class inhibits the same enzyme, 3-hydroxy-3-methylglutaryl-coenzyme A reductase, at the same step of the same pathway. That pathway does not lead only to cholesterol. It leads, through a branch that separates below the point where statins act, to **ubiquinone**, the mobile electron carrier the mitochondrion needs at every second of its life. Blocking the enzyme lowers cholesterol. It also lowers coenzyme Q10. This is not a hypothesis, and it is not disputed. It is the textbook consequence of the drug's mechanism of action.
+Every drug in the statin class inhibits the same enzyme, 3-hydroxy-3-methylglutaryl-coenzyme A reductase, at the same step of the same pathway. That pathway does not lead only to cholesterol. It leads, through a branch that separates below the point where statins act, to **ubiquinone**, the mobile electron carrier the mitochondrion needs at every second of its life. Blocking the enzyme lowers cholesterol. It also lowers coenzyme Q10{% include cite.html id="langsjoen-2003" ex="abstract" %}. This is not a hypothesis, and it is not disputed. It is the textbook consequence of the drug's mechanism of action.
 
-Forty million adults in the United States take a statin. The prescribing information does not mention Q10 depletion. The clinical follow-up does not measure it. The insurance formularies do not cover the substrate that would replace it. When patients report muscle pain, fatigue, exercise intolerance, or cognitive haze, the response is a discussion of whether the symptoms are "real" or "nocebo", not a discussion of the enzyme that was inhibited.
+Forty million adults in the United States take a statin{% include cite.html id="salami-2017" ex="abstract" %}. The prescribing information does not mention Q10 depletion. The clinical follow-up does not measure it. The insurance formularies do not cover the substrate that would replace it. When patients report muscle pain, fatigue, exercise intolerance, or cognitive haze, the response is a discussion of whether the symptoms are "real" or "nocebo", not a discussion of the enzyme that was inhibited.
 
 The right to adequate coenzyme Q10 is the case-study of a depletion no one denies, taking place under a prescription no one questions, monitored by an instrument no one runs, corrected by a substrate no one provides.
 
@@ -273,11 +268,11 @@ The right to adequate coenzyme Q10 is the case-study of a depletion no one denie
 
 ## Folkers and the antecedence
 
-Coenzyme Q10 was isolated in 1957 by two teams working independently: Frederick Crane at the University of Wisconsin, working on beef heart mitochondria, and R. A. Morton in Liverpool, working on rat liver. It was Karl Folkers, then research director at Merck, who elucidated its structure the following year and gave it the name that stuck.
+Coenzyme Q10 was isolated in 1957 by two teams working independently: Frederick Crane at the University of Wisconsin, working on beef heart mitochondria{% include cite.html id="crane-1957" %}, and R. A. Morton in Liverpool, working on rat liver. It was Karl Folkers, then research director at Merck, who elucidated its structure the following year and gave it the name that stuck.
 
-Folkers spent the next four decades arguing that Q10 was not a curiosity of biochemistry but a nutrient whose adequacy was clinically decisive. He treated cardiac patients from the early 1970s and published dozens of papers on Q10 in congestive heart failure, hypertension, periodontal disease, and mitochondrial encephalomyopathies. His last paper, in 1997, was on Q10 and Parkinson's disease. He died in 1997.
+Folkers spent the next four decades arguing that Q10 was not a curiosity of biochemistry but a nutrient whose adequacy was clinically decisive. He treated cardiac patients from the early 1970s and published dozens of papers on Q10 in congestive heart failure, hypertension, periodontal disease, and mitochondrial encephalomyopathies. In biopsies of 43 patients with cardiomyopathy he found a myocardial deficiency that grew with the severity of the disease and receded under therapy{% include cite.html id="folkers-1985" ex="abstract" %}. He died in 1997.
 
-Merck itself understood the co-supplementation logic. In May 1990 the company was issued two US patents (4,929,437 and 4,933,165) covering combination formulations of an HMG-CoA reductase inhibitor with coenzyme Q10, explicitly designed to prevent the depletion the statin would cause. The patents were never developed into commercial products. Lovastatin was marketed alone. Simvastatin was marketed alone. Every statin since has been marketed alone. The depletion was known at the time of approval and was left uncorrected, by choice, at the point of prescription.
+Merck itself understood the co-supplementation logic. In May and June 1990 the company was issued two US patents, filed in early 1989 (4,929,437{% include cite.html id="us-4929437" ex="abstract" %} and 4,933,165), covering the combination of an HMG-CoA reductase inhibitor with coenzyme Q10, the first to counteract the elevation of transaminases and the second to counteract the myopathy associated with the class. The patents were never developed into commercial products. Lovastatin was marketed alone. Simvastatin was marketed alone. Every statin since has been marketed alone. The remedy was patented, and the depletion was left uncorrected at the point of prescription.
 
 ---
 
@@ -291,9 +286,9 @@ Statins block the pathway at HMG-CoA reductase. Every branch downstream of that 
 
 ## What the statins do to the Q10 pool
 
-The plasma coenzyme Q10 depletion under statin therapy has been documented since Ghirlanda's 1993 study, which showed reductions of roughly 40 percent within a month of initiation. Rundek and colleagues in 2004 showed atorvastatin 80 mg/day reducing plasma Q10 by 22 percent within thirty days. A dozen further studies in the following decade replicated the finding across the class: simvastatin, pravastatin, rosuvastatin, atorvastatin. The magnitude varies, the direction does not.
+The plasma coenzyme Q10 depletion under statin therapy has been documented since Ghirlanda's 1993 study, which showed reductions of roughly 40 percent within a month of initiation in healthy volunteers, and of the same extent in patients at three months{% include cite.html id="ghirlanda-1993" ex="abstract" %}. Rundek and colleagues in 2004 showed atorvastatin 80 mg/day reducing blood Q10 by half within thirty days, from 1.26 to 0.62 µg/mL{% include cite.html id="rundek-2004" ex="abstract" %}. A meta-analysis of eight placebo-controlled treatment arms replicated the finding across the class: simvastatin, pravastatin, rosuvastatin, atorvastatin{% include cite.html id="banach-2015" ex="abstract" %}. The magnitude varies, the direction does not.
 
-The muscle Q10 pool is more contested. Some biopsy studies show depletion, others do not. The measurement is technically demanding, the biopsies are painful, the assay is not standardized, and the compartments matter: total muscle Q10, mitochondrial Q10, and the ratio of ubiquinol to ubiquinone are three different quantities that respond differently. What the "muscle Q10 is not depleted" studies often show is that *total* Q10 in a homogenate can be maintained by compensatory mitochondrial biogenesis, even as *functional* Q10 in the respiratory chain per unit of ATP produced is dropping. The debate is a debate about the wrong compartment.
+The muscle Q10 pool is more contested. Some biopsy studies show depletion, others do not{% include cite.html id="marcoff-2007" ex="abstract" %}: in a randomized trial simvastatin 80 mg lowered muscle Q10 by a third and atorvastatin 40 mg did not{% include cite.html id="paiva-2005" ex="abstract" %} ; in patients with statin myopathy the mean did not differ from controls, though three of eighteen were far below normal{% include cite.html id="lamperti-2005" ex="abstract" %}. The measurement is technically demanding, the biopsies are painful, the assay is not standardized, and the compartments matter: total muscle Q10, mitochondrial Q10, and the ratio of ubiquinol to ubiquinone are three different quantities that respond differently. One reading of the "muscle Q10 is not depleted" studies, not tested by them, is that *total* Q10 in a homogenate can be maintained by compensatory mitochondrial biogenesis, even as *functional* Q10 in the respiratory chain per unit of ATP produced is dropping. Against it, in the simvastatin patients with low muscle Q10, citrate synthase, the marker of mitochondrial volume, fell too{% include cite.html id="paiva-2005" ex="abstract" %}. The debate is a debate about the wrong compartment.
 
 ---
 
@@ -319,17 +314,17 @@ The founding case of this resource was a woman whose serum potassium was normal 
 
 The reported incidence of statin-associated muscle symptoms (SAMS) ranges from about 5 percent in blinded randomized trials to 10-30 percent in observational cohorts. The gap between the two is one of the most contested numbers in modern cardiology.
 
-The RCT number is treated by the cardiological establishment as the true one. The observational number is treated as inflated by nocebo. The SAMSON trial, published in 2020, used N-of-1 crossover between statin, placebo, and no pill; it reported that 90 percent of the symptom burden was reproduced on placebo, and the conclusion widely drawn was that SAMS is largely psychological. What that conclusion elides is that patients recruited into SAMSON were patients already convinced they could not tolerate statins, that the crossover periods were short, that the placebo arm still produced measurable symptoms (which the design cannot separate from adaptation or from residual statin effect), and that a chronic buffered deficit is not the class of harm a two-month crossover is calibrated to detect.
+The RCT number is treated by the cardiological establishment as the true one. The observational number is treated as inflated by nocebo. The SAMSON trial, published in 2020{% include cite.html id="wood-2020" %}, used N-of-1 crossover between statin, placebo, and no pill, in twelve one-month periods; it reported that 90 percent of the symptom burden was reproduced on placebo, and the conclusion drawn by its authors was that most of the symptoms were nocebo{% include cite.html id="howard-2021" ex="abstract" %}. What that conclusion elides is that patients recruited into SAMSON were patients already convinced they could not tolerate statins, that the crossover periods were short, that the placebo arm still produced measurable symptoms (which the design cannot separate from adaptation or from residual statin effect), and that a chronic buffered deficit is not the class of harm a crossover of one-month periods is calibrated to detect.
 
 The pattern to notice is the following. Symptoms that are attributed by patients to the drug are re-attributed by trialists to the patient's expectation. The drug's mechanism (which is undisputed) is separated from the drug's effects (which are contested), and the burden of proof is placed on the patient who has to demonstrate their symptoms are "real". The **buffered deficit** framework predicts exactly this pattern. What is measurable is intact. What has changed is a reserve that is not measured. The patient reports the change in reserve. The trial does not detect it. The trial concludes there is no change. The patient is told the symptoms are in their head.
 
-This is not a claim that every reported statin symptom is a true Q10-related deficit. It is a claim that the mechanism predicts exactly the class of harm the current instruments cannot see, and the current instruments' silence is being treated as evidence of the harm's absence.
+This is not a claim that every reported statin symptom is a true Q10-related deficit. It is a claim that the mechanism{% include cite.html id="golomb-2008" ex="abstract" %} predicts exactly the class of harm the current instruments cannot see, and the current instruments' silence is being treated as evidence of the harm's absence.
 
 ---
 
 ## The absurdity at the core
 
-The mainstream cardiological position on coenzyme Q10 co-supplementation with statins is, in essence: we do not have sufficient randomized controlled trial evidence to recommend it. Cochrane reviews find modest benefit for SAMS. Meta-analyses reach mixed conclusions depending on inclusion criteria. Guidelines do not recommend routine co-supplementation. Therefore, forty million people take a drug that depletes a nutrient, and neither the depletion nor the substrate is on their prescription.
+The mainstream cardiological position on coenzyme Q10 co-supplementation with statins is, in essence: we do not have sufficient randomized controlled trial evidence to recommend it. Meta-analyses reach opposite conclusions depending on the trials included: no significant benefit on muscle pain in six trials{% include cite.html id="banach-2015b" ex="abstract" %}, improvement of pain, weakness, cramps, and tiredness in twelve{% include cite.html id="qu-2018" ex="abstract" %}. Guidelines do not recommend routine co-supplementation. Therefore, forty million people take a drug that depletes a nutrient, and neither the depletion nor the substrate is on their prescription.
 
 The absurdity is structural. Consider what would be required for the mainstream to change its position: a large, multi-year, adequately powered RCT of coenzyme Q10 versus placebo in statin-treated patients, with clinically meaningful endpoints, funded by an entity that would benefit from its outcome. No such entity exists. The statin manufacturers have no interest in the trial: the drugs are off-patent, the profits are captured, and the trial could only complicate the label. The CoQ10 supplement industry has no capacity for a phase-III cardiology trial. Public funders do not prioritize nutrient trials in the shadow of an established pharmacological class. The absent trial is not an accident of research priorities. It is the predictable outcome of the funding architecture described in [Behind Every Test, an Industry](/critique/behind-every-test-an-industry/).
 
@@ -345,25 +340,25 @@ This is the argument developed in [All Medicine Is Preventive](/definitions/all-
 
 The statin case is the sharpest, but it is not the only one. Coenzyme Q10 is a mitochondrial cofactor whose adequacy conditions the function of every energy-demanding tissue.
 
-**Congestive heart failure.** The Q-SYMBIO trial, published by Svend Aage Mortensen and colleagues in 2014 in the *Journal of the American College of Cardiology*, randomized 420 patients with NYHA class III-IV heart failure to CoQ10 300 mg/day or placebo on top of standard therapy. Over two years, the CoQ10 arm showed a 43 percent reduction in major adverse cardiovascular events, with reductions in cardiovascular mortality, hospitalization, and all-cause mortality. This is one of the rare nutrient RCTs in cardiology with an unambiguously positive outcome and clinically meaningful magnitude. It has not become standard of care. The reasons offered are that Q-SYMBIO was a single trial, that it was industry-adjacent, that the mechanism is unclear. The reasons offered do not track any principle that would be applied consistently to a pharmaceutical intervention with the same effect size.
+**Congestive heart failure.** The Q-SYMBIO trial, published by Svend Aage Mortensen and colleagues in 2014 in *JACC: Heart Failure*, randomized 420 patients with NYHA class III-IV heart failure to CoQ10 300 mg/day or placebo on top of standard therapy. Over two years, the CoQ10 arm had major adverse cardiovascular events in 15 percent against 26 percent (hazard ratio 0.50), with reductions in cardiovascular mortality, hospitalization for heart failure, and all-cause mortality{% include cite.html id="mortensen-2014" ex="abstract" %}. The Cochrane review of 2021 finds that Q10 probably reduces mortality and hospitalization, and still concludes that the evidence neither supports nor refutes its use{% include cite.html id="al-saadi-2021" ex="abstract" %}. This is one of the rare nutrient RCTs in cardiology with an unambiguously positive outcome and clinically meaningful magnitude. It has not become standard of care. The reasons offered are that Q-SYMBIO was a single trial, that it was industry-adjacent, that the mechanism is unclear. The reasons offered do not track any principle that would be applied consistently to a pharmaceutical intervention with the same effect size.
 
-**Hypertension.** Franklin Rosenfeldt and colleagues in 2007 published a meta-analysis of Q10 in hypertension showing systolic reductions of 11-17 mmHg and diastolic of 8-10 mmHg. The magnitude is comparable to first-line antihypertensives. It is not part of any hypertension guideline.
+**Hypertension.** Franklin Rosenfeldt and colleagues in 2007 published a meta-analysis of Q10 in hypertension showing systolic reductions of 11-17 mmHg and diastolic of 8-10 mmHg, in twelve trials of which eight were open-label{% include cite.html id="rosenfeldt-2007" ex="abstract" %}. A Cochrane review, on two small randomized trials, found no significant effect{% include cite.html id="ho-2016" ex="abstract" %}. It is not part of any hypertension guideline.
 
-**Migraine prophylaxis.** Q10 100 mg three times daily reduced migraine frequency in several placebo-controlled trials, often studied alongside riboflavin and magnesium as a mitochondrial cofactor cocktail. It is listed by the American Academy of Neurology as level C evidence for prevention.
+**Migraine prophylaxis.** Q10 100 mg three times daily reduced migraine frequency in a placebo-controlled trial of 42 patients{% include cite.html id="sandor-2005" ex="abstract" %}, and is often studied alongside riboflavin and magnesium as a mitochondrial cofactor cocktail. The American Academy of Neurology listed it in 2012 as possibly effective (level C){% include cite.html id="holland-2012" ex="abstract" %}.
 
-**Parkinson's disease.** Shults and colleagues in 2002 reported a slowing of progression at high-dose CoQ10 (1200 mg/day), consistent with the complex I deficit documented in the substantia nigra. The larger 2014 QE3 trial did not confirm; the interpretation depends on whether the earlier signal was a Type I error or the later trial recruited too late in disease progression. The mitochondrial deficit in Parkinson's is not in dispute.
+**Parkinson's disease.** Shults and colleagues in 2002 reported a slowing of progression at high-dose CoQ10 (1200 mg/day){% include cite.html id="shults-2002" ex="abstract" %}, consistent with the complex I deficit documented in the substantia nigra. The larger 2014 QE3 trial did not confirm{% include cite.html id="qe3-2014" ex="abstract" %}; the interpretation depends on whether the earlier signal was a Type I error or the later trial recruited too late in disease progression. The mitochondrial deficit in Parkinson's is not in dispute.
 
 **Mitochondrial disorders.** In primary Q10 deficiencies caused by mutations in the biosynthetic pathway (COQ2, COQ4, COQ6, ADCK4 and others), CoQ10 supplementation is life-changing and, in some cases, life-saving. The response of these patients to supplementation is a proof of principle that pool restoration matters, extrapolable at least in principle to the acquired deficits that constitute the ordinary case.
 
-**Aging.** Tissue coenzyme Q10 declines with age in humans, most steeply in cardiac muscle. The decline is one of many strands of what is sometimes called mitochondrial aging. Whether restoring the pool alters trajectory in otherwise-healthy individuals is unresolved. That the pool falls is not.
+**Aging.** Tissue coenzyme Q10 declines with age in humans, from a peak at about 20 years in most organs studied{% include cite.html id="kalen-1989" ex="abstract" %}. The decline is one of many strands of what is sometimes called mitochondrial aging. Whether restoring the pool alters trajectory in otherwise-healthy individuals is unresolved. That the pool falls is not.
 
 ---
 
 ## Sources and forms
 
-Coenzyme Q10 exists in two interconvertible forms: **ubiquinone** (the oxidized, quinone form) and **ubiquinol** (the reduced, quinol form). The two convert within the electron transport chain and within extra-mitochondrial redox systems. Nutritionally they are distinct in one respect only: ubiquinol appears to be better absorbed in older adults, whose intestinal reduction capacity may be limited. In younger adults the two forms produce comparable plasma levels at equivalent doses.
+Coenzyme Q10 exists in two interconvertible forms: **ubiquinone** (the oxidized, quinone form) and **ubiquinol** (the reduced, quinol form). The two convert within the electron transport chain and within extra-mitochondrial redox systems. Nutritionally they are distinct in one respect only: ubiquinol appears to be better absorbed in older adults, as in a trial of ten older men{% include cite.html id="zhang-2018" ex="abstract" %}. In younger adults the two best-absorbed formulations of seven compared were one of each form{% include cite.html id="lopez-lluch-2019" ex="abstract" %}.
 
-Absorption is lipophilic and improves substantially when Q10 is taken with a meal containing fat. Solubilized, emulsified, and lipid-carrier formulations show meaningfully higher bioavailability than crystalline powders. Dosing in the clinical literature ranges from 100 mg/day (general adequacy) to 300 mg/day (Q-SYMBIO heart failure protocol) to 1200 mg/day (Parkinson's trials). There is no established toxicity ceiling; doses to 3000 mg/day have been used without serious adverse effects.
+Absorption is lipophilic and improves substantially when Q10 is taken with a meal containing fat. Solubilized, emulsified, and lipid-carrier formulations show meaningfully higher bioavailability than crystalline powders{% include cite.html id="lopez-lluch-2019" ex="abstract" %}. Dosing in the clinical literature ranges from 100 mg/day (general adequacy) to 300 mg/day (Q-SYMBIO heart failure protocol) to 1200 mg/day (Parkinson's trials). The observed safety level is 1200 mg/day{% include cite.html id="hidaka-2008" ex="abstract" %}, and 2400 mg/day was well tolerated for sixteen months in the QE3 trial{% include cite.html id="qe3-2014" ex="abstract" %}.
 
 Dietary sources are modest. Organ meats (heart, liver), fatty fish (sardines, mackerel), and beef contain measurable amounts; plant sources are lower. The endogenous biosynthesis, when unimpaired, contributes more than the diet in most people. Under a statin, the diet contribution matters more, because the endogenous synthesis is what the drug is blocking.
 
@@ -411,35 +406,7 @@ The right is the [right](/definitions/physiological-rights/) to have the mechani
 
 ---
 
-## References
-
-Crane, F. L., et al. (1957). "Isolation of a quinone from beef heart mitochondria." *Biochimica et Biophysica Acta* 25: 220-221.
-
-Folkers, K., Vadhanavikit, S., Mortensen, S. A. (1985). "Biochemical rationale and myocardial tissue data on the effective therapy of cardiomyopathy with coenzyme Q10." *PNAS* 82(3): 901-904.
-
-Ghirlanda, G., et al. (1993). "Evidence of plasma CoQ10-lowering effect by HMG-CoA reductase inhibitors: a double-blind, placebo-controlled study." *Journal of Clinical Pharmacology* 33(3): 226-229.
-
-Langsjoen, P. H., Langsjoen, A. M. (2003). "The clinical use of HMG CoA-reductase inhibitors and the associated depletion of coenzyme Q10. A review of animal and human publications." *Biofactors* 18(1-4): 101-111.
-
-Rundek, T., et al. (2004). "Atorvastatin decreases the coenzyme Q10 level in the blood of patients at risk for cardiovascular disease and stroke." *Archives of Neurology* 61(6): 889-892.
-
-Marcoff, L., Thompson, P. D. (2007). "The role of coenzyme Q10 in statin-associated myopathy: a systematic review." *Journal of the American College of Cardiology* 49(23): 2231-2237.
-
-Rosenfeldt, F. L., et al. (2007). "Coenzyme Q10 in the treatment of hypertension: a meta-analysis of the clinical trials." *Journal of Human Hypertension* 21(4): 297-306.
-
-Shults, C. W., et al. (2002). "Effects of coenzyme Q10 in early Parkinson disease: evidence of slowing of the functional decline." *Archives of Neurology* 59(10): 1541-1550.
-
-Mortensen, S. A., et al. (2014). "The effect of coenzyme Q10 on morbidity and mortality in chronic heart failure: results from Q-SYMBIO." *JACC: Heart Failure* 2(6): 641-649.
-
-Banach, M., et al. (2015). "Statin therapy and plasma coenzyme Q10 concentrations: a systematic review and meta-analysis of placebo-controlled trials." *Pharmacological Research* 99: 329-336.
-
-Wood, F. A., et al. (2020). "N-of-1 trial of a statin, placebo, or no treatment to assess side effects." *New England Journal of Medicine* 383(22): 2182-2184. (SAMSON)
-
-Golomb, B. A., Evans, M. A. (2008). "Statin adverse effects: a review of the literature and evidence for a mitochondrial mechanism." *American Journal of Cardiovascular Drugs* 8(6): 373-418.
-
-US Patent 4,929,437 (1990). Combined use of HMG-CoA reductase inhibitor and coenzyme Q10.
-
-US Patent 4,933,165 (1990). Combination formulation.
+*Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*
 ====END: _rights/coenzyme-q10.md====
 
 ====FILE: _rights/folate.md====
