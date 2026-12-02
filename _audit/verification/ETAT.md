@@ -22,6 +22,10 @@
 ## Suite, dans l'ordre
 1. `_rights/folate.md` : 73 notes ; textes en cours de dépôt (`FAST=1 scripts/auto_cite.py _rights/folate.md --fetch`, journal `~/prbuild/folate-autocite.log`). Suspects : réfs pointant vers soja/cancer du sein (PMID 19403632), psychiatrie (PMID 16927163) ; chiffres « 5 millions de grossesses », « 4 milliards », « 95 % UMFA ».
 2. `_rights/optimal-hormonal-levels.md` (23 réfs, liste numérotée ; check_refs ne parse pas bien ce format), `insulin`, `coenzyme-q10`, `glutathione`, `muscle-mass`, `vitamin-c` (sans références formelles).
-3. Autres `_rights/` : folate, thiamine-b1, riboflavin-b2, vitamin-c, iron, insulin, coenzyme-q10, glutathione, muscle-mass, optimal-hormonal-levels.
+3. Autres `_rights/` : vitamin-c, insulin, coenzyme-q10, glutathione, muscle-mass, optimal-hormonal-levels (folate : voir 1 ; thiamine, riboflavine et fer : faits).
 3. Recopies : `_critique/the-hunger-we-dont-see.md`, `behind-every-test-an-industry.md`, `what-the-label-cannot-say.md` (Liebscher 2004, Costello 2016 déjà en fiches).
 4. Puis `_did-you-know/`, `_critique/`, `_editorials/`, `_definitions/`.
+
+## Reprise sur le portable (2 décembre 2026)
+- Étape 0 du `BRIEF-REPRISE.md` faite : clone dans `~/physiological-rights`, réseau et téléchargement de source testés. Pas de build Jekyll local : rendu non vérifié sur ce poste.
+- Aucune page vérifiée encore pendant cette séance.
