@@ -1,0 +1,21 @@
+---
+sid: "crane-1957"
+title: "Isolation of a quinone from beef heart mitochondria"
+short: "Crane et al., 1957"
+authors:
+  - "CRANE FL"
+  - "HATEFI Y"
+  - "LESTER RL"
+  - "WIDMER C"
+container: "Biochimica et biophysica acta"
+year: "1957"
+volume: "25"
+issue: "1"
+pages: "220-1"
+doi: "10.1016/0006-3002(57)90457-2"
+pmid: "13445756"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
+verified: "2026-12-02"
+excerpts:
+---

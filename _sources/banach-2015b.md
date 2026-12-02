@@ -1,0 +1,37 @@
+---
+sid: "banach-2015b"
+title: "Effects of coenzyme Q10 on statin-induced myopathy: a meta-analysis of randomized controlled trials"
+short: "Banach et al., 2015 (muscle symptoms)"
+authors:
+  - "Banach M"
+  - "Serban C"
+  - "Sahebkar A"
+  - "Ursoniu S"
+  - "Rysz J"
+  - "Muntner P"
+  - "Toth PP"
+  - "Jones SR"
+  - "Rizzo M"
+  - "Glasser SP"
+  - "Lip GY"
+  - "Dragan S"
+  - "Mikhailidis DP"
+  - "Lipid and Blood Pressure Meta-analysis Collaboration Group"
+container: "Mayo Clinic proceedings"
+year: "2015"
+volume: "90"
+issue: "1"
+pages: "24-34"
+doi: "10.1016/j.mayocp.2014.08.021"
+pmid: "25440725"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
+verified: "2026-12-02"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "do not suggest any significant benefit of CoQ10 supplementation in improving statin-induced myopathy"
+    paras:
+      - "OBJECTIVE: To evaluate the efficacy of coenzyme Q10 (CoQ10) supplementation on statin-induced myopathy. PARTICIPANTS AND METHODS: We searched the MEDLINE, Cochrane Library, Scopus, and EMBASE databases (November 1, 1987, to May 1, 2014) to identify randomized controlled trials investigating the impact of CoQ10 on muscle pain and plasma creatine kinase (CK) activity as 2 measures of statin-induced myalgia. Two independent reviewers extracted data on study characteristics, methods, and outcomes. RESULTS: We included 6 studies with 302 patients receiving statin therapy: 5 studies with 226 participants evaluated the effect of CoQ10 supplementation on plasma CK activity, and 5 studies (4 used in the CK analysis and 1 other study) with 253 participants were included to assess the effect of CoQ10 supplementation on muscle pain. Compared with the control group, plasma CK activity was increased after CoQ10 supplementation, but this change was not significant (mean difference, 11.69 U/L [to convert to μkat/L, multiply by 0.0167]; 95% CI, -14.25 to 37.63 U/L; P=.38). Likewise, CoQ10 supplementation had no significant effect on muscle pain despite a trend toward a decrease (standardized mean difference, -0.53; 95% CI, -1.33 to 0.28; P=.20). No dose-effect association between changes in plasma CK activity (slope, -0.001; 95% CI, -0.004 to 0.001; P=.33) or in the indices of muscle pain (slope, 0.002; 95% CI, -0.005 to 0.010; P=.67) and administered doses of CoQ10 were observed. CONCLUSION: The results of this meta-analysis of available randomized controlled trials do not suggest any significant benefit of CoQ10 supplementation in improving statin-induced myopathy. Larger, well-designed trials are necessary to confirm the findings from this meta-analysis."
+---
