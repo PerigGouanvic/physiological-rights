@@ -2,7 +2,7 @@
 description: A composite patient, drawn from documented practice. What she was owed,
   what she received, what she would plead, and where she would win. A working brief
   for jurists reading this resource.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: A Litigation Brief for Physiological Rights
@@ -97,7 +97,7 @@ The prognosis on Jane's claim varies with the jurisdiction.
 
 **Council of Europe.** The European Convention does not codify a right to health as such, but Article 8 (private life, physical integrity) and Article 2 (life, positive obligations) have been read expansively by the Strasbourg Court. A claim on Jane's facts would be an exploratory case rather than a settled one. The door is not closed.
 
-**Canada.** Section 7 of the Charter (life, liberty, security of the person) has been read to include positive obligations in specific cases, most notably *Chaoulli v. Québec* (2005). Jane's claim would need to establish that the failure to test and correct her ferritin engages her security of person to a degree sufficient to trigger Section 7 review. Difficult, not impossible.
+**Canada.** Section 7 of the Charter (life, liberty, security of the person) has been engaged by delay in the public system, in the reasons of three judges in *Chaoulli v. Québec* (2005), which was decided on the Québec Charter. Jane's claim would need to establish that the failure to test and correct her ferritin engages her security of person to a degree sufficient to trigger Section 7 review. Difficult, not impossible.
 
 **France.** The Preamble of 1946 grounds a right to health protection. The Conseil constitutionnel has activated it in specific cases. A claim of Jane's type would need to argue that the acceptability and quality dimensions of AAAQ are enforceable through domestic constitutional review, which would be an extension of existing jurisprudence rather than an application of it.
 

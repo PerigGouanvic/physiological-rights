@@ -3,7 +3,7 @@ description: The test iron medicine got right, and the number that unmakes it. W
   the routine reading of ferritin at the bottom of the population distribution defeats
   the very tool 'Behind Every Test, an Industry' names as the field's honest case,
   and why that failure mode is a physiological rights question.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: Right to Adequate Iron Status
@@ -32,7 +32,7 @@ The tool is honest. Its routine institutional use is not.
 
 The World Health Organization's cutoff for iron deficiency in non-pregnant adult women is a serum ferritin of **15 µg/L**. Many clinical laboratories print reference ranges that start below this: 10, 12 µg/L, depending on the platform and the population that generated the interval. In routine primary care, ferritin is often the only marker of the panel actually ordered. Transferrin saturation, soluble transferrin receptor, CRP to correct for the inflammatory rise of ferritin, reticulocyte haemoglobin. These are technically available; they are also, in most non-specialist settings, not requested.
 
-The scientific literature has been arguing for higher functional thresholds for over a decade. Mei and colleagues at the US CDC (*American Journal of Clinical Nutrition*, 2017) proposed **25 µg/L** as the healthy-adult floor, on the basis of the value at which iron-dependent haematological markers begin to shift. Pasricha and coauthors, in the *Lancet* 2021 seminar on iron deficiency, argue for **30 µg/L** as the diagnostic threshold, and several national gastroenterology and haematology guidelines have quietly adopted this figure. Auerbach and colleagues, from the clinical practice of intravenous iron therapy, have argued that symptomatic iron deficiency without anaemia often requires treatment at ferritin values up to **50 µg/L**, sometimes higher in athletes and menstruating women whose functional demand is elevated. In restless legs syndrome, the treatment threshold favoured by International Restless Legs Study Group consensus documents is around **75 µg/L**. In cognitive and mood symptoms, several smaller studies point to functional improvement above **100 µg/L**.
+The scientific literature has been arguing for higher functional thresholds for over a decade. Mei and colleagues at the US CDC (*Lancet Haematology*, 2021) proposed **25 µg/L** for non-pregnant women, on the basis of the value at which haemoglobin and soluble transferrin receptor begin to shift{% include cite.html id="mei-2021" ex="abstract" %}. Pasricha and coauthors, in the *Lancet* 2021 seminar on iron deficiency, argue for **30 µg/L** as the diagnostic threshold, and several national gastroenterology and haematology guidelines have quietly adopted this figure. Auerbach and colleagues, from the clinical practice of intravenous iron therapy, have argued that symptomatic iron deficiency without anaemia often requires treatment at ferritin values up to **50 µg/L**, sometimes higher in athletes and menstruating women whose functional demand is elevated. In restless legs syndrome, the International Restless Legs Study Group task force considers oral iron at ferritin up to **75 µg/L**, and intravenous iron below 300{% include cite.html id="allen-rls-2018" ex="abstract" %}. In cognitive and mood symptoms, several smaller studies point to functional improvement above **100 µg/L**.
 
 The distance between the routine cutoff (10–15) and the functional thresholds proposed by the specialty literature (30–100) is where the failure of the test lives. It is not a failure of biochemistry. It is a failure of interpretation.
 
@@ -75,3 +75,7 @@ Every person has the right to have their iron status assessed against **the valu
 The distinction is not academic. It determines whether five years of unexplained fatigue in a thirty-five-year-old woman are absorbed into her personality, treated with an SSRI, or reversed by a course of iron. It determines whether a teenager's declining school performance is read as adolescence, or as the visible face of a deficiency a single reinterpreted test could have caught. It determines whether the hair loss, the cold extremities, the restless legs, the tachycardia at rest are named as iron insufficiency or dispersed across four specialties none of whom will look at ferritin again.
 
 The right to a threshold that reflects biological need is a physiological right in the same sense as the right to be measured at all. The most honest test in the field, read at the wrong number, is functionally equivalent to no test. Even the best test in modern medicine can be defeated by the value chosen to interpret it.
+
+---
+
+*Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*

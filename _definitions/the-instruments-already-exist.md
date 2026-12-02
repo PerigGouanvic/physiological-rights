@@ -4,7 +4,7 @@ description: 'Physiological rights within the WHO Constitution, the ICESCR, and 
   from international health and humanitarian law: antiretrovirals for HIV and nutritional
   thresholds in emergency response. The doctrinal work required is not the invention
   of new rights but the extension of instruments that were written to be extended.'
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: Physiological Rights
@@ -43,13 +43,13 @@ The 2000 General Comment 14 of the Committee on Economic, Social and Cultural Ri
 
 The **AAAQ framework** requires that health facilities, goods, and services be *available* in sufficient quantity, *accessible* to everyone without discrimination, *acceptable* to those who need them, and of adequate *quality*. Availability and accessibility are the familiar systemic requirements. Acceptability and quality open the door to individual specificity. Quality, as GC14 elaborates, includes the safety, appropriateness, and scientific adequacy of goods and services *for the person receiving them*. What is of quality for one body is calibrated to what that body needs. The AAAQ framework, taken seriously, is a framework that has to become physiologically specific in order to be meaningful.
 
-The **core obligations**, in paragraph 43 of General Comment 14, are those a State cannot fail to meet regardless of resource constraints. They include the provision of essential drugs as defined by the WHO Model List, equitable distribution of health facilities, adoption of a national public health strategy, and immunisation against major infectious diseases. The Model List of Essential Medicines is a WHO instrument that already operationalises the abstract right into specific molecules. The mechanism this resource's argument seeks already exists as a template. What has been done for antibiotics, insulin, and antimalarials could be done for magnesium, potassium, cyanocobalamin, calcitriol, and bioidentical hormones.
+The **core obligations**, in paragraph 43 of General Comment 14, are those a State cannot fail to meet regardless of resource constraints. They include the provision of essential drugs as defined by the WHO Model List, equitable distribution of health facilities, and adoption of a national public health strategy; paragraph 44 adds, as obligations of comparable priority, others such as immunisation against major infectious diseases. The Model List of Essential Medicines is a WHO instrument that already operationalises the abstract right into specific molecules. The mechanism this resource's argument seeks already exists as a template. What has been done for antibiotics, insulin, and antimalarials could be done for magnesium, potassium, cyanocobalamin, calcitriol, and bioidentical hormones.
 
 ---
 
 ## General Comment 12: adequacy of food
 
-The 1999 General Comment 12 on ICESCR Article 11 (right to food) makes a distinction directly applicable. Adequacy of food, the Comment specifies at paragraph 8, is not calorific sufficiency. It requires food to provide *"the nutrient needs of the individual, free from adverse substances, and acceptable within a given culture"*, over an active healthy life *"in a way that is compatible with the maintenance of physical and mental health"*. The instrument was written to name that population-level averages fail the specificity the right requires.
+The 1999 General Comment 12 on ICESCR Article 11 (right to food) makes a distinction directly applicable. Adequacy of food, the Comment specifies at paragraph 8, is not calorific sufficiency. It requires food *"in a quantity and quality sufficient to satisfy the dietary needs of individuals, free from adverse substances, and acceptable within a given culture"*, and paragraph 9 reads those needs as *"a mix of nutrients for physical and mental growth, development and maintenance, and physical activity that are in compliance with human physiological needs at all stages throughout the life cycle and according to gender and occupation"*. The instrument was written to name that population-level averages fail the specificity the right requires.
 
 This resource's argument is that the same specificity General Comment 12 named for food remains to be named for the substances a body needs but does not obtain from food alone. That is a movement inside the existing framework.
 

@@ -4,7 +4,7 @@ description: How the claim is filed. Standing, justiciability, remedies, and the
   68) and on the doctrinal ground of The Instruments Already Exist. A working document
   for jurists, to be adapted by counsel with the jurisdictional expertise the resource
   does not claim.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: 'Ferritin 24: A Model Case'
@@ -163,11 +163,11 @@ The following precedents form the architecture on which the physiological rights
 
 **Urgenda v. Netherlands (Dutch Supreme Court, 2019).** Not a health case, but the leading decision on judicial enforcement of positive obligations against systemic State underperformance. The Court held that the State's failure to reduce emissions violated its obligations under Articles 2 and 8 of the European Convention on Human Rights. The methodology, in which a court orders a State to remedy systemic underperformance where the science is clear and the political response is inadequate, is directly transferable to a physiological rights claim before the European Court of Human Rights on Article 8 grounds.
 
-**Chaoulli v. Québec (Canada, 2005).** The Supreme Court of Canada held that Québec's prohibition on private health insurance violated Section 7 of the Charter (life, liberty, security of the person) in the context of unreasonable delays in the public system. Opened, without fully realising, the doctrinal possibility of positive-rights review under Section 7 in specific circumstances. The doctrinal ground for a Canadian physiological rights claim is prepared but not settled.
+**Chaoulli v. Québec (Canada, 2005).** The Supreme Court of Canada held, four to three, that Québec's prohibition on private health insurance violated the Québec Charter of Human Rights and Freedoms in the context of unreasonable delays in the public system. Three of the four majority judges also found a violation of Section 7 of the Canadian Charter (life, liberty, security of the person); the fourth found it unnecessary to rule on it. Opened, without fully realising, the doctrinal possibility of positive-rights review under Section 7 in specific circumstances. The doctrinal ground for a Canadian physiological rights claim is prepared but not settled.
 
 **General Comment 14 (CESCR, 2000).** The interpretative instrument that operationalises Article 12 of the ICESCR. AAAQ, core obligations, and the specific enumeration in paragraph 43. The starting point for the doctrinal argument in every jurisdiction that has ratified the Covenant.
 
-**General Comment 12 (CESCR, 1999).** The interpretative instrument for Article 11 on the right to food. Paragraph 8 defines adequacy in terms of the nutrient needs of the individual. The doctrinal source for the argument that population-level averages fail the specificity the right requires.
+**General Comment 12 (CESCR, 1999).** The interpretative instrument for Article 11 on the right to food. Paragraph 8 defines adequacy in terms of "the dietary needs of individuals". The doctrinal source for the argument that population-level averages fail the specificity the right requires.
 
 ---
 

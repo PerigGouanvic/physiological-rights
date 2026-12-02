@@ -3,7 +3,7 @@ description: Why 'there is no evidence' is not a scientific verdict but a discre
   refusal. The COVID demonstration of the fracture line, the funding loop that makes
   the demand for evidence self-fulfilling, and the two questions rights-based medicine
   hands back to those who invoke it.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: 'John, 68: A Model Case'
@@ -46,7 +46,7 @@ The pandemic offered the clearest instance in living memory of the frame at work
 
 Two responses formed side by side.
 
-At the government level in the United Kingdom, the Department of Health began delivering 400 IU of vitamin D to about 2.5 million clinically extremely vulnerable people and care-home residents for the winter of 2020-2021. The gesture was modest, the dose was calibrated to bone-health baselines rather than to the actual replacement needs of pigmented or obese populations, and the programme was opt-in. It nonetheless recognised in principle that a physiological deficit is a matter for institutional response.
+At the government level in England, the Department of Health and Social Care offered 400 IU a day of vitamin D to more than 2.5 million clinically extremely vulnerable people and care-home residents for the winter of 2020-2021. The gesture was modest, the dose was calibrated to bone-health baselines rather than to the actual replacement needs of pigmented or obese populations, and the programme was opt-in for the clinically vulnerable at home. It nonetheless recognised in principle that a physiological deficit is a matter for institutional response.
 
 At the community level, organisations closer to affected populations went further. The Caribbean and African Health Network distributed 2000 IU tablets to African-Caribbean communities in the United Kingdom, on the biologically correct premise that darker pigmented skin blocks the ultraviolet-B synthesis on which the RDA calculations rest. The dose was five times the government's; the target was calibrated to physiology, not to a population-averaged floor.
 

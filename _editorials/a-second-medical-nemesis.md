@@ -3,7 +3,7 @@ description: From Pauling's orthomolecular hypothesis through Ames's triage theo
   to the podcast economy that carried the intuition and depoliticised it. Ivan Illich's
   frame extended to the expropriation of the physiological substrate, and the return
   of that substrate to the person it belongs to.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: All Medicine Is Preventive
@@ -32,7 +32,7 @@ One of those chapters is the expropriation of the physiological substrate.
 
 ## The Pauling opening
 
-In 1968 Linus Pauling published, in *Science*, a paper titled "Orthomolecular Psychiatry". The proposition was that mental illness could in part be understood as a departure from optimal concentrations of substances normally present in the body. The word he chose, orthomolecular, means the correct molecule at the correct concentration. It is a claim about substrate. It says: the mind rides on a biochemistry, that biochemistry has a functional target, and departures from the target produce mental effects that are visible in the clinic.
+In 1968 Linus Pauling published, in *Science*, a paper titled "Orthomolecular Psychiatry"{% include cite.html id="pauling-1968" ex="abstract" %}. The proposition was that mental illness could in part be understood as a departure from optimal concentrations of substances normally present in the body. The word he chose, orthomolecular, means the correct molecule at the correct concentration. It is a claim about substrate. It says: the mind rides on a biochemistry, that biochemistry has a functional target, and departures from the target produce mental effects that are visible in the clinic.
 
 Pauling was a Nobel laureate twice over. His paper was not received well. The psychiatric profession dismissed the argument as the eccentricity of an aging chemist. A generation of nutritional psychiatry was thereby foreclosed at the institutional level. Pauling continued, wrote about vitamin C and cancer, wrote about heart disease, was met with derision. When he died in 1994, the orthomolecular argument sat outside the mainstream, though it had never been refuted at the level of its central intuition.
 
@@ -42,7 +42,7 @@ The intuition was that optimal concentrations exist, that they differ from stati
 
 ## The Ames continuation
 
-The intuition did not die. It was carried forward inside the institution by a researcher with access to the apparatus Pauling was denied. Bruce Ames, biochemist at Berkeley, member of the National Academy of Sciences, developer of the Ames test for mutagenicity, published in *PNAS* in 2006 a paper titled "Low micronutrient intake may accelerate the degenerative diseases of aging through allocation of scarce micronutrients by triage". He named the argument the triage theory.
+The intuition did not die. It was carried forward inside the institution by a researcher with access to the apparatus Pauling was denied. Bruce Ames, biochemist at Berkeley, member of the National Academy of Sciences, developer of the Ames test for mutagenicity, published in *PNAS* in 2006 a paper titled "Low micronutrient intake may accelerate the degenerative diseases of aging through allocation of scarce micronutrients by triage"{% include cite.html id="ames-2006" ex="abstract" %}. He named the argument the triage theory.
 
 The triage theory reads: under marginal deficiency of a required cofactor, the body allocates the limited supply to functions with immediate survival value, and starves functions whose failure produces harm only over decades. The DNA repair machinery is starved. The mitochondrial membrane is compromised over years. The immune response degrades slowly. The body triages exactly as any resource-constrained system triages, and it does so silently, without producing the acute symptoms the deficiency textbook would recognise. The person walks around apparently well. The damage accumulates. The disease of aging is the arrival, decades later, of the bill.
 
@@ -121,3 +121,7 @@ The escape from the second nemesis is not another podcast. It is the recognition
 Pauling opened the register. Ames legitimised the register inside the discipline. The podcast economy carried the register to a scale the discipline had refused. The register does not belong on a podcast. It belongs in a courtroom, in a constitution, in a general comment, in a structural order compelling a health system to measure and correct what a body needs.
 
 The chapter Illich did not write, because his epoch could not yet write it, ends there.
+
+---
+
+*Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*

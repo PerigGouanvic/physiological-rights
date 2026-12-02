@@ -21,7 +21,7 @@ title: You Are Not the Exception
 
 # You Are Not the Exception
 
-The pieces on this resource describe deficiencies. Magnesium in roughly a third of the population. Potassium in nearly all of it. Vitamin D below the functional threshold in the majority of adults at temperate latitudes. Ferritin under thirty in about a third of menstruating women. Omega-3 Index below the target of eight in the great majority of Westerners. Folate masked by fortification. Functional B12 unmeasured. You read these numbers, and a quiet arithmetic happens somewhere at the back of your attention. *Those people*, you think. The ones being missed. The undertested. The unlucky.
+The pieces on this resource describe deficiencies. Magnesium in roughly half of the population. Potassium in nearly all of it. Vitamin D below the functional threshold in the majority of adults at temperate latitudes. Ferritin under thirty in about a third of menstruating women. Omega-3 Index below the target of eight in the great majority of Westerners. Folate masked by fortification. Functional B12 unmeasured. You read these numbers, and a quiet arithmetic happens somewhere at the back of your attention. *Those people*, you think. The ones being missed. The undertested. The unlucky.
 
 It does not, quite, occur to you that you are one of them.
 
@@ -29,9 +29,9 @@ It does not, quite, occur to you that you are one of them.
 
 ## The math no one does out loud
 
-Take the numbers this resource documents. The probability that any single adult in an industrialised population is adequate on magnesium is around seventy percent by intake surveys; by tissue tests it is lower. On potassium (the four thousand seven hundred milligrams that international guidelines set as adequate), the probability of meeting the intake is under five percent. On vitamin D above the functional threshold most researchers now defend (roughly seventy-five nanomoles per litre, thirty nanograms per millilitre), the probability is under a third. On Omega-3 Index at or above eight, roughly one in ten Western adults. On ferritin above thirty micrograms per litre in a menstruating woman, about two out of three. On functional B12 with a normal methylmalonic acid past the age of fifty, well under nine in ten.
+Take the numbers this resource documents. The probability that any single adult in an industrialised population is adequate on magnesium is around fifty percent by intake surveys{% include cite.html id="ods-magnesium" ex="intake" %}; by tissue tests it is lower. On potassium (the four thousand seven hundred milligrams that international guidelines set as adequate), the probability of meeting the intake is under five percent. On vitamin D above the functional threshold most researchers now defend (roughly seventy-five nanomoles per litre, thirty nanograms per millilitre), the probability is under a third. On Omega-3 Index at or above eight, roughly one in ten Western adults. On ferritin above thirty micrograms per litre in a menstruating woman, about two out of three. On functional B12 with a normal methylmalonic acid past the age of fifty, well under nine in ten.
 
-Multiplied as if they were independent events, these figures put the probability of being adequate on **all** of them at once at about one in a thousand. The same arithmetic says that the adult with exactly one shortfall, the patient around whom single-nutrient trials and clinical protocols are designed, is about one in thirty. The typical adult carries three.
+Multiplied as if they were independent events, these figures put the probability of being adequate on **all** of them at once at about one in two thousand. The same arithmetic says that the adult with exactly one shortfall, the patient around whom single-nutrient trials and clinical protocols are designed, is about one in sixty. The typical adult carries three.
 
 They are not independent, and the correlation cuts in a specific direction. The exposures compound: the person whose soil, whose refined grain, whose industrial oils, whose water, whose sun, whose stress load, whose prescriptions have depleted them on one has very likely been depleted on the others by the same mechanisms. Correlation of this kind does not shrink the problem. It concentrates it. A small minority (well fed, sun-exposed, unmedicated, attentive, often supplemented) is adequate on more fronts than the independent model predicts, and everyone else carries more shortfalls than it predicts, piled onto the same bodies. If you belong to that minority, you probably know it, because it is rarely reached by accident.
 
@@ -70,3 +70,7 @@ You, reading this, are almost certainly among the deficient in at least one of t
 You have the right to know it. You have the right to be tested against thresholds that reflect tissue function rather than the bottom of your local population's distribution. And you have the right to be told, plainly, that the quiet assumption of adequacy (the certainty that the missed cases are the other ones) is the assumption this resource is asking you to give up.
 
 The pieces on this resource are not written about someone else.
+
+---
+
+*Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*

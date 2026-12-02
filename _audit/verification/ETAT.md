@@ -40,4 +40,5 @@
 - **Recopies faites.**
 - **`_did-you-know/` faite** (25 fiches, dossier `did-you-know.md`, dix décisions).
 - **`_critique/` faite** (dossier `critique.md`, sept décisions ; les pages argumentatives n'ont pas été modifiées).
-- **Suite : `_editorials/`, `_definitions/`, puis les tâches de réserve.**
+- **`_editorials/` et `_definitions/` faites** (dossier `editorials-definitions.md`, neuf décisions ; lecture intégrale de dix pages seulement, les autres par repérage).
+- **Suite : tâches de réserve 1 à 5.**

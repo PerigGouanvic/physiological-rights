@@ -2,7 +2,7 @@
 description: An uchronia of physiological medicine, following three small hinges through
   the institutions we did not build.
 genre: Perspective
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: All Medicine Is Preventive
@@ -97,7 +97,7 @@ By 2015 the intracellular mineral question is no longer a matter of specialist k
 
 ## Molecules from the cold
 
-Lithium had been described in three American epidemiological studies by 1990. Dawson had shown in 1970 that Texas counties with higher lithium in the drinking water had lower rates of mental hospital admission.[^dawson-1970] Schrauzer and Shrestha had shown in 1990 that twenty-seven Texas counties displayed inverse correlations between drinking water lithium and rates of homicide, suicide, and rape.[^schrauzer-1990] The methodology was ecological, the effect sizes were substantial, and the mechanism was consistent with the known role of lithium in serotonergic and glutamatergic modulation at doses far below the pharmaceutical range used for bipolar disorder.
+Lithium had been described in three American epidemiological studies by 1990. Dawson had shown in 1970 that Texas counties with higher lithium in the drinking water had lower rates of mental hospital admission.[^dawson-1970] Schrauzer and Shrestha had shown in 1990 that twenty-seven Texas counties displayed inverse correlations between drinking water lithium and rates of homicide, suicide, and rape{% include cite.html id="schrauzer-shrestha-1990" ex="abstract" %}. The methodology was ecological, the effect sizes were substantial, and the mechanism was consistent with the known role of lithium in serotonergic and glutamatergic modulation at doses far below the pharmaceutical range used for bipolar disorder.
 
 Nothing was done with the finding in our timeline. Low-dose lithium was not patentable. It was associated in the medical imagination with the high-dose bipolar drug, whose therapeutic window is narrow and whose side-effect profile is severe. The two dose ranges are separated by two orders of magnitude and are pharmacologically distinct, but the association was strong enough that the low-dose literature stayed in the specialist journals.
 
@@ -107,7 +107,7 @@ Lithium is one molecule. In the same period, taurine is rehabilitated on the bas
 
 ## The Seventeen Years Task Force
 
-In 2000, Balas and Boren had published in the *Yearbook of Medical Informatics* a synthesis of translational research showing that the average time between the publication of a clinical finding and its incorporation into routine practice was seventeen years.[^balas-boren-2000] In 2011, Morris, Wooding, and Grant published in the *Journal of the Royal Society of Medicine* a review that confirmed the figure across seventeen further studies.[^morris-2011] The number was cited widely in translational medicine circles. It did not become the name of an institution.
+In 2000, Balas and Boren had published in the *Yearbook of Medical Informatics* a synthesis of translational research showing that the average time between the publication of a clinical finding and its incorporation into routine practice was seventeen years.[^balas-boren-2000] In 2011, Morris, Wooding, and Grant published in the *Journal of the Royal Society of Medicine* a review of twenty-three papers which found the same figure recurring, from estimates that measured different points of the process and were hard to compare{% include cite.html id="morris-2011" ex="abstract" %}. The number was cited widely in translational medicine circles. It did not become the name of an institution.
 
 In the uchronic timeline it does. In 2014, following a series of reports from the Institute for Post-Approval Physiology on specific translational failures, the United States Congress creates, over the objection of the pharmaceutical trade associations, an executive body called the Seventeen Years Task Force. Its mandate is to identify clinical findings whose translation into routine practice has been delayed by more than the mean, to publish annual lists, and to recommend remedial action. Its budget is small. Its convening authority is large.
 
@@ -119,7 +119,7 @@ The Task Force is not universally popular. It is understood within a year of its
 
 Within two years of the Seventeen Years Task Force publishing its lists, an obvious pattern has emerged. The translational lag for pharmaceutical findings clusters around the reported mean. The translational lag for findings involving non-patentable physiological molecules is much longer, and does not cluster around any single figure.
 
-In 1956, E. B. Flink published in the *Journal of the American Medical Association* the first coherent clinical description of magnesium deficiency in humans.[^flink-1956] The syndrome was mapped. The unreliability of the serum measurement for its detection was already flagged. In the timeline the reader inhabits, the finding has not been operationalized in the seventy years since. The routine hospital admission panel still uses serum magnesium as its operative test. The routine primary care panel does not measure magnesium at all.
+In 1956, E. B. Flink published in the *Journal of the American Medical Association* the first coherent clinical description of magnesium deficiency in humans{% include cite.html id="flink-1956" %}. The syndrome was mapped. The unreliability of the serum measurement for its detection was already flagged. In the timeline the reader inhabits, the finding has not been operationalized in the seventy years since. The routine hospital admission panel still uses serum magnesium as its operative test. The routine primary care panel does not measure magnesium at all.
 
 Similar histories can be told about protein, whose recommended dietary allowance was set at approximately 0.8 grams per kilogram per day in the 1940s on the basis of nitrogen balance studies in young men and has not been revised despite the coherent literature from Rand, Wolfe, and Volpi establishing its insufficiency for older adults and for populations recovering from illness. And about iodine, whose extra-thyroidal roles have been documented since the 1960s. In each case the delay is measured in generations.
 
@@ -189,12 +189,6 @@ The claim is more modest. The hinges existed. They were small. The counterfactua
 
 [^dawson-1970]: E. B. Dawson, T. D. Moore, and W. J. McGanity, "The mathematical relationship of drinking water lithium and rainfall to mental hospital admission," *Diseases of the Nervous System* 31 (1970): 811–820.
 
-[^schrauzer-1990]: G. N. Schrauzer and K. P. Shrestha, "[Lithium in drinking water and the incidences of crimes, suicides, and arrests related to drug addictions](https://link.springer.com/article/10.1007/BF02990271)," *Biological Trace Element Research* 25, no. 2 (1990): 105–113.
-
 [^balas-boren-2000]: E. A. Balas and S. A. Boren, "[Managing clinical knowledge for health care improvement](https://www.thieme-connect.com/products/ejournals/pdf/10.1055/s-0038-1637943.pdf)," in *Yearbook of Medical Informatics 2000: Patient-Centered Systems* (Stuttgart: Schattauer, 2000), 65–70.
-
-[^morris-2011]: Z. S. Morris, S. Wooding, and J. Grant, "[The answer is 17 years, what is the question: understanding time lags in translational research](https://journals.sagepub.com/doi/abs/10.1258/jrsm.2011.110180)," *Journal of the Royal Society of Medicine* 104, no. 12 (2011): 510–520.
-
-[^flink-1956]: E. B. Flink, "[Magnesium deficiency syndrome in man](https://pubmed.ncbi.nlm.nih.gov/13306568/)," *Journal of the American Medical Association* 160, no. 16 (21 April 1956): 1406–1409.
 
 The point of departure is April 2005. It is twenty-one years ago. The distance between the two timelines is smaller than it looks.
