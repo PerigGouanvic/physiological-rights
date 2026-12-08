@@ -1,0 +1,13 @@
+{
+ "sid": "nijenhuis-2005",
+ "short": "Nijenhuis et al., 2005",
+ "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1090474/",
+ "note": "Mechanistic (mouse). Explains thiazide hypomagnesaemia by downregulation of the TRPM6 magnesium channel, and thiazide hypocalciuria by enhanced proximal reabsorption.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "Hypomagnesemia developed during chronic HCTZ administration and in NCC-knockout mice, an animal model of Gitelman syndrome, accompanied by downregulation of the epithelial Mg2+ channel transient receptor potential channel subfamily M, member 6 (Trpm6).",
+    "Trpm6 downregulation may represent a general mechanism involved in the pathogenesis of hypomagnesemia accompanying NCC inhibition or inactivation."
+   ]}
+ ]
+}

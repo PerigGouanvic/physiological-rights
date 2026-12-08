@@ -1,0 +1,13 @@
+{
+ "sid": "hale-2024",
+ "short": "Hale et al., 2024",
+ "container": "J Hypertens",
+ "note": "NHANES 2009-2018. Among US adults on a thiazide, 95% took hydrochlorothiazide and 4.8% chlorthalidone; chlorthalidone users were older and more often had hypokalaemia or hyponatraemia.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "95.2% participants using hydrochlorothiazide and 4.8% using chlorthalidone",
+    "individuals receiving chlorthalidone were more likely to be 65 years or older and to experience hyponatremia or hypokalemia"
+   ]}
+ ]
+}

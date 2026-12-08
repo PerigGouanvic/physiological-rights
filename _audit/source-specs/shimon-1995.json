@@ -1,0 +1,13 @@
+{
+ "sid": "shimon-1995",
+ "short": "Shimon et al., 1995",
+ "note": "Randomized, double-blind inpatient week (IV thiamine vs placebo, n=15 each), then open-label oral thiamine for all. The 22% LVEF rise is the open-label 7-week figure, not the blinded comparison.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "Thirty patients were randomized to 1 week of double-blind inpatient therapy with either i.v. thiamine 200 mg/d or placebo (n = 15 each).",
+    "In the 27 patients completing the full 7-week intervention, LVEF rose by 22%",
+    "Thiamine repletion can improve left ventricular function and biochemical evidence of thiamine deficiency in some patients with moderate-to-severe CHF who are receiving longterm furosemide therapy."
+   ]}
+ ]
+}

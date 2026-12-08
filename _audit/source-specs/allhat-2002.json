@@ -1,0 +1,13 @@
+{
+ "sid": "allhat-2002",
+ "short": "ALLHAT, 2002",
+ "container": "JAMA",
+ "note": "The landmark trial (33 357 participants) that entrenched thiazide-type diuretics as first-line antihypertensive therapy. Cited here for scale of prescribing, not for depletion.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "A total of 33 357 participants aged 55 years or older with hypertension",
+    "Thiazide-type diuretics are superior in preventing 1 or more major forms of CVD and are less expensive. They should be preferred for first-step antihypertensive therapy."
+   ]}
+ ]
+}

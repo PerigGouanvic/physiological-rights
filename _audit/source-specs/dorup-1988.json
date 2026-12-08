@@ -1,0 +1,14 @@
+{
+ "sid": "dorup-1988",
+ "short": "Dørup et al., 1988",
+ "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2545041/",
+ "note": "Muscle-biopsy study, 25 patients on diuretics 2-14 years. Tissue depletion present despite normal serum and despite oral potassium supplements.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "the mean concentrations of potassium, magnesium, and sodium-potassium pumps were measured in skeletal muscle biopsy specimens and were significantly lower than in those from a group of age matched controls",
+    "In 14 patients the mean muscle potassium concentration was below the control range, but only one of those was hypokalaemic (3.4 mmol/l), and 13 were receiving potassium supplements.",
+    "long term treatment with diuretics may lead to potassium and magnesium deficiencies, which are not detectable using the standard methods of serum analysis"
+   ]}
+ ]
+}

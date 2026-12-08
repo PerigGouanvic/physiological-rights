@@ -1,0 +1,23 @@
+{
+ "sid": "bergh-fahlen-2026",
+ "short": "Bergh Fahlén et al., 2026",
+ "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/",
+ "note": "Stockholm Sodium Cohort, 159 080 propensity-matched new users of thiazide vs calcium-channel blocker. Reports absolute risk and number-needed-to-harm by age and sex.",
+ "excerpts": [
+  {"key": "abstract", "where": "Key Points", "anchor": "abstract",
+   "marks": [
+    "among women 80 years or older, use of thiazide diuretics was associated with a statistically and clinically significant risk of hyponatremia",
+    "among women younger than 65 years, the risk of hyponatremia was negligible"
+   ]},
+  {"key": "nnh", "where": "Results", "anchor": "The absolute risk difference (thiazide vs CCB users)",
+   "marks": [
+    "the risk difference was 0.54% (95% CI, 0.03%-0.77%) for women aged 65 to 79 years and was 1.92% (95% CI, 1.38%-2.46%) for those aged 80 years or older",
+    "an NNH of 53 (95% CI, 41-73) for women aged 80 years or older"
+   ]},
+  {"key": "onein33", "where": "Discussion", "anchor": "In a clinical context, to adequately communicate and mitigate",
+   "marks": [
+    "among women 80 years or older, 1 in every 33 women who initiated thiazide treatment developed profound hyponatremia within 2 years of baseline",
+    "using a cutoff serum sodium concentration of less than 135 mEq/L, 1 in every 5 women aged 80 years or older developed hyponatremia"
+   ]}
+ ]
+}

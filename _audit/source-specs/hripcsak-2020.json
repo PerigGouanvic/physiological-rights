@@ -1,0 +1,17 @@
+{
+ "sid": "hripcsak-2020",
+ "short": "Hripcsak et al., 2020",
+ "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489866/",
+ "note": "Large multi-database observational cohort (OHDSI). Chlorthalidone, the thiazide-like agent the guidelines prefer, carried a markedly higher hypokalaemia rate than hydrochlorothiazide at comparable blood-pressure control.",
+ "excerpts": [
+  {"key": "hypokalemia", "where": "Results", "anchor": "Figure 3 shows the comparative safety profile",
+   "marks": [
+    "chlorthalidone was associated with an increased risk for hypokalemia, hyponatremia, acute renal failure, chronic kidney disease, and type 2 diabetes mellitus",
+    "Hypokalemia had an uncalibrated HR of 2.99 (95% CI, 2.58-3.46) and calibrated HR of 2.72 (95% CI, 2.38-3.12)"
+   ]},
+  {"key": "diabetes", "where": "Discussion", "anchor": "Chlorthalidone use was associated with a higher rate of electrolyte and renal disorders",
+   "marks": [
+    "chlorthalidone’s association with an increase in rate of type II diabetes may be associated with potassium depletion or to dehydration"
+   ]}
+ ]
+}

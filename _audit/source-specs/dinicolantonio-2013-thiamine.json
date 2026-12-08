@@ -1,0 +1,11 @@
+{
+ "sid": "dinicolantonio-2013-thiamine",
+ "short": "DiNicolantonio et al., 2013",
+ "note": "Small meta-analysis (2 trials, n=38). Positive LVEF signal; superseded in size by He 2024, which was null for unselected patients. Kept to show the earlier, more optimistic reading.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "thiamine supplementation resulted in a significantly improved net change in left ventricular ejection fraction (LVEF) (3.28%, 95% confidence interval [CI]: 0.64%, 5.93%)"
+   ]}
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "sid": "seligmann-1991",
+ "short": "Seligmann et al., 1991",
+ "note": "Small pilot: 23 furosemide-treated CHF patients, 16 controls; the intravenous-thiamine arm was uncontrolled (n=6).",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "A high thiamine pyrophosphate effect (TPPE), indicating thiamine deficiency, was found in 21 of 23 furosemide-treated patients and in two of 16 controls",
+    "urinary thiamine excretion in the furosemide-treated patients (n = 18) was inappropriately high",
+    "Left ventricular ejection fraction increased in four of five of these patients studied by echocardiography."
+   ]}
+ ]
+}

@@ -1,0 +1,36 @@
+---
+sid: "siscovick-1994"
+title: "Diuretic therapy for hypertension and the risk of primary cardiac arrest"
+short: "Siscovick et al., 1994"
+authors:
+  - "D S Siscovick"
+  - "T E Raghunathan"
+  - "B M Psaty"
+  - "T D Koepsell"
+  - "K G Wicklund"
+  - "X Lin"
+  - "L Cobb"
+  - "P M Rautaharju"
+  - "M K Copass"
+  - "E H Wagner"
+container: "N Engl J Med"
+year: "1994"
+volume: "330"
+issue: "26"
+pages: "1852-1857"
+doi: "10.1056/nejm199406303302603"
+pmid: "8196728"
+note: "Population-based case-control (114 cases). Dose-dependent cardiac-arrest risk with thiazide, and lower risk when a potassium-sparing agent was added."
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-08)"
+verified: "2026-12-08"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "The risk of primary cardiac arrest among patients receiving combined thiazide and potassium-sparing diuretic therapy was lower than that among patients treated with a thiazide without potassium-sparing therapy (odds ratio, 0.3; 95 percent confidence interval, 0.1 to 0.7)."
+      - "high-dose therapy (100 mg daily) was associated with a larger increase in risk (odds ratio, 3.6; 95 percent confidence interval, 1.2 to 10.8) (P value for trend, 0.02)"
+      - "Both the dose of thiazide drugs and the addition of potassium-sparing drugs influence the risk of primary cardiac arrest."
+    paras:
+      - "BACKGROUND: The results of trials of the primary prevention of coronary heart disease have suggested that treating hypertension with high doses of thiazide diuretic drugs might increase the risk of sudden death from cardiac causes. In contrast, treatment with low doses of thiazide reduces the risk of coronary heart disease. METHODS: To examine the association between thiazide treatment for hypertension and the occurrence of primary cardiac arrest, we conducted a population-based case-control study among enrollees of a health maintenance organization. The case patients were 114 persons with hypertension who had a primary cardiac arrest from 1977 through 1990. The control patients were a stratified random sample of 535 persons with hypertension. The patients' treatment was assessed with the use of a computerized pharmacy data base. Records of their ambulatory care were reviewed to determine other clinical characteristics. RESULTS: The risk of primary cardiac arrest among patients receiving combined thiazide and potassium-sparing diuretic therapy was lower than that among patients treated with a thiazide without potassium-sparing therapy (odds ratio, 0.3; 95 percent confidence interval, 0.1 to 0.7). As compared with low-dose thiazide therapy (25 mg daily), moderate-dose therapy (50 mg daily) was associated with a moderate increase in risk (odds ratio, 1.7; 95 percent confidence interval, 0.7 to 4.5), and high-dose therapy (100 mg daily) was associated with a larger increase in risk (odds ratio, 3.6; 95 percent confidence interval, 1.2 to 10.8) (P value for trend, 0.02). The addition of a potassium-sparing drug to low-dose thiazide therapy was associated with a reduced risk of cardiac arrest (odds ratio, 0.4; 95 percent confidence interval, 0.1 to 1.5). CONCLUSIONS: Both the dose of thiazide drugs and the addition of potassium-sparing drugs influence the risk of primary cardiac arrest. These results may explain the differences in the effect of antihypertensive therapy on mortality from coronary heart disease in previous clinical trials."
+---

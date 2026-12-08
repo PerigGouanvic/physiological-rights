@@ -1,0 +1,13 @@
+{
+ "sid": "aung-2011",
+ "short": "Aung & Htay, 2011",
+ "note": "Cochrane review. Thiazides, which retain calcium, are associated with lower hip-fracture risk, but no RCT exists and the authors note fall risk can offset the benefit.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "Thiazides reduce urinary calcium excretion.",
+    "Meta-analysis of cohort studies showed that thiazide use was associated with a reduction in risk of hip fracture by 24%, pooled RR 0.76 (95% CI 0.64-0.89; p = 0.0009).",
+    "Thiazides appear to reduce the risk of hip fracture based on observational studies. Randomized controlled trials are needed to confirm these findings."
+   ]}
+ ]
+}
