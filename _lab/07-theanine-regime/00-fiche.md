@@ -48,3 +48,14 @@ Contre-épreuve à vérifier (de mémoire, NON VÉRIFIÉ) : quand un nutriment d
 - Lévomefolate dans des contraceptifs.
 
 Place : un paragraphe sobre dans la discussion de l'article (Zenodo), version mordante sur le site, en lien avec `/critique/recognised-when-it-hinders/` et `/critique/behind-every-test-an-industry/`.
+
+## Statut physiologique de la théanine (2026-12-08)
+Vérifié :
+- Scheid et al. 2012 (PMID 23096008) : chez l'humain, la théanine « seems to be hydrolyzed to ethylamine and glutamic acid » ; éthylamine et glutamate augmentent dans le plasma et passent dans l'urine.
+- Yokogoshi 1998 (PMID 9566605) : entrée cérébrale par le transporteur préférant la leucine (rat).
+- Kakuda 2008 (PMID 18293419) : inhibe le transport de la glutamine dans les neurones et les astrocytes (rat).
+- Ergothionéine, pour l'analogie : transporteur dédié découvert en 2005 (Gründemann, PNAS, PMID 15795384).
+
+De mémoire, NON VÉRIFIÉ : non synthétisée par l'humain ; sources alimentaires = thé (Camellia sinensis) et un champignon, le bolet bai ; ordre de grandeur 5 à 30 mg par tasse, davantage pour le matcha ; statut GRAS aux États-Unis et additif autorisé au Japon depuis les années 1960.
+
+Idée pour l'article : le « mg/jour » est une unité légitime pour un nutriment qui remplit une réserve (B12, fer, magnésium). Pour une molécule sans réserve, à demi-vie d'une heure, sans besoin ni carence, il n'y a rien à remplir : seule compte l'exposition au moment voulu. La théanine relève de la pharmacologie alimentaire, et devrait être étudiée selon les standards des médicaments.
