@@ -1,0 +1,17 @@
+{
+ "sid": "heidelbaugh-2013",
+ "short": "Heidelbaugh, 2013",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4110863/",
+ "note": "Narrative review. Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "PPIs have been associated with an increased risk of vitamin and mineral deficiencies impacting vitamin B12, vitamin C, calcium, iron and magnesium metabolism.",
+    "No current evidence recommends routine screening or supplementation for these potential vitamin and mineral deficiencies in patients on either short- or long-term PPI therapy."
+   ]
+  }
+ ]
+}

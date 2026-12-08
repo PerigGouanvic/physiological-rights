@@ -1,0 +1,16 @@
+{
+ "sid": "bergin-2023",
+ "short": "Bergin et al., 2023",
+ "note": "NHANES; prescription use in the preceding month only, over-the-counter use not counted. Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Use of prescription PPIs increased from 4.1% of U.S. adults in 1999-2000 to 8.6% in 2017-2018 (p for trend <0.01).",
+    "almost all of it was among those aged 55 or more"
+   ]
+  }
+ ]
+}

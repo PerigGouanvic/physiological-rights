@@ -1,0 +1,17 @@
+{
+ "sid": "heidelbaugh-2012",
+ "short": "Heidelbaugh et al., 2012",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3388523/",
+ "note": "Narrative review. Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "The overutilization of PPIs in ambulatory care settings is often a result of failure to re-evaluate the need for continuation of therapy",
+    "Potential consequences of prolonged PPI therapy include hypergastrinemia, enterochromaffin-like cell hyperplasia, and parietal cell hypertrophy, leading to rebound acid hypersecretion."
+   ]
+  }
+ ]
+}

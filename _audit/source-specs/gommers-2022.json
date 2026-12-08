@@ -1,0 +1,85 @@
+{
+ "sid": "gommers-2022",
+ "short": "Gommers et al., 2022",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9539870/",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "Clinical reports demonstrate that urinary Mg2+ excretion is low",
+   "marks": [
+    "Clinical reports demonstrate that urinary Mg2+ excretion is low in PPI users with hypomagnesemia, suggesting a compensatory mechanism by the kidney for malabsorption of Mg2+ in the intestines."
+   ]
+  },
+  {
+   "key": "use",
+   "where": "Introduction",
+   "anchor": "In the United States alone, PPIs are used by 14.9 million",
+   "marks": [
+    "In the United States alone, PPIs are used by 14.9 million patients receiving almost 160 million prescriptions annually.",
+    "PPI use is underestimated because PPIs are also available by over‐the‐counter sale."
+   ]
+  },
+  {
+   "key": "withdrawal",
+   "where": "Introduction",
+   "anchor": "In general, PPI‐induced hypomagnesemia occurs during long‐term",
+   "marks": [
+    "PPI‐induced hypomagnesemia is associated with clinical complaints including fatigue, muscle cramps, and arrhythmias.",
+    "Upon PPI withdrawal, serum Mg2+ levels rapidly restore within several days to the normal concentration range ([Mg2+] 0.7–1.0 mmol/L) but decrease again after re‐challenge with PPIs."
+   ]
+  },
+  {
+   "key": "dependence",
+   "where": "Proton pump inhibitors",
+   "anchor": "do not respond sufficiently to H2RAs",
+   "marks": [
+    "Consequently, patients are often dependent on the use of PPIs since they do not respond sufficiently to H2RAs."
+   ]
+  },
+  {
+   "key": "missed",
+   "where": "PPI-induced hypomagnesemia",
+   "anchor": "PPI‐induced hypomagnesemia was first reported in 2006.",
+   "marks": [
+    "PPI‐induced hypomagnesemia was first reported in 2006.",
+    "PPI‐induced hypomagnesemia is easily missed because routine serum Mg2+ measurements during PPI therapy are often not performed.",
+    "The reported prevalence is approximately 19% (range: 2%–36%)."
+   ]
+  },
+  {
+   "key": "trpm",
+   "where": "Colonic Mg2+ absorption",
+   "anchor": "TRPM6 and TRPM7 channels are expressed",
+   "marks": [
+    "TRPM6 and TRPM7 channels are expressed on the luminal side"
+   ]
+  },
+  {
+   "key": "ph",
+   "where": "TRPM6",
+   "anchor": "Given that TRPM6 activity is higher at lower pH",
+   "marks": [
+    "the omeprazole‐induced increase in colonic pH might reduce TRPM6‐mediated Mg2+ absorption",
+    "Nevertheless, the mechanisms by which PPIs affect TRPM6 are largely unresolved."
+   ]
+  },
+  {
+   "key": "oral",
+   "where": "Mg2+ supplementation",
+   "anchor": "Oral Mg2+ supplementation does not fully restore",
+   "marks": [
+    "Oral Mg2+ supplementation does not fully restore serum Mg2+ levels in patients with PPI‐induced hypomagnesemia.",
+    "Additionally, intravenous Mg2+ infusions did not correct the Mg2+ deficiency in PPI users as shown by the consistently low levels of Mg2+ in the urine."
+   ]
+  },
+  {
+   "key": "conclusion",
+   "where": "Conclusion",
+   "anchor": "To date, the cornerstone of hypomagnesemia treatment is still PPI withdrawal.",
+   "marks": [
+    "To date, the cornerstone of hypomagnesemia treatment is still PPI withdrawal. However, this is not possible for patients who are dependent on PPIs."
+   ]
+  }
+ ]
+}

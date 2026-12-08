@@ -1,0 +1,16 @@
+{
+ "sid": "henry-2005",
+ "short": "Henry et al., 2005",
+ "note": "Uncontrolled before-after study in 29 volunteers. Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "After 28 days of 40 mg/day of omeprazole the mean plasma vitamin C level had fallen by 12.3% (P = 0.04).",
+    "This decrease in plasma vitamin C is independent of dietary intake of the vitamin and indicates reduced bioavailability."
+   ]
+  }
+ ]
+}

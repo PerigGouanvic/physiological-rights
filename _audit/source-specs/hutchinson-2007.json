@@ -1,0 +1,18 @@
+{
+ "sid": "hutchinson-2007",
+ "short": "Hutchinson et al., 2007",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1954964/",
+ "note": "Case review of seven patients plus a test-meal study in 14. Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "During the long-term treatment of patients with hereditary haemochromatosis (HH) the authors observed that proton pump inhibitors (PPI) reduced the requirement for maintenance phlebotomy.",
+    "Gastric acid plays a crucial role in non-haem iron absorption",
+    "There was a significant reduction (p<0.001) in the volume of blood removed annually before (2.5 (0.25) l) and while taking (0.5 (0.25) l) a PPI."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "sid": "farrell-2017",
+ "short": "Farrell et al., 2017",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5429051/",
+ "note": "Canadian evidence-based deprescribing guideline (GRADE). Abstract only read; the full text could not be retrieved.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "This guideline recommends deprescribing PPIs (reducing dose, stopping, or using \"on-demand\" dosing) in adults who have completed a minimum of 4 weeks of PPI treatment for heartburn or mild to moderate gastroesophageal reflux disease or esophagitis, and whose symptoms are resolved."
+   ]
+  }
+ ]
+}
