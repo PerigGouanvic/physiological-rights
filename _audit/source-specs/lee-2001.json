@@ -1,0 +1,20 @@
+{
+ "sid": "lee-2001",
+ "short": "Lee et al., 2001",
+ "note": "A randomised, double-blind, placebo-controlled trial, but a small one (19 patients, four weeks). The abstract does not mention iron status at entry, and serum iron and ferritin did not change significantly, so the effect is not presented as the correction of a deficiency.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Dry cough is the most common limiting factor of ACE inhibitor (ACEI) use.",
+    "The subjects were 19 patients who had developed ACEI-induced cough.",
+    "randomized to a daily morning dose of either 256-mg ferrous sulfate as a tablet or placebo for a treatment period of 4 weeks",
+    "showing a significant reduction in cough scores with iron supplementation (P<0.01) but not with placebo",
+    "Three subjects in the iron group showed almost complete cough abolition.",
+    "This effect may be related to the decrease of NO generation associated with the inhibition of NO synthase activity in bronchial epithelial cells."
+   ]
+  }
+ ]
+}

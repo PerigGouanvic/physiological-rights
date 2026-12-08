@@ -1,0 +1,17 @@
+{
+ "sid": "golik-1990",
+ "short": "Golik et al., 1990",
+ "note": "Thirteen treated patients in all (six on captopril, seven on enalapril).",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Serum zinc levels were comparable in all groups.",
+    "although both captopril and enalapril produce renal zinc loss, this loss is far greater in patients receiving captopril",
+    "captopril administration over 3 months or more generates RBC zinc depletion"
+   ]
+  }
+ ]
+}

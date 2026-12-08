@@ -1,0 +1,16 @@
+{
+ "sid": "westaway-2015",
+ "short": "Westaway et al., 2015",
+ "note": "A short commentary from the Australian Veterans' MATES programme, not a study.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Medicines may accentuate the risk of dehydration and heat-related illness, especially in elderly people taking multiple medicines, through the following mechanisms: diuresis and electrolyte imbalance, sedation and cognitive impairment, changed thermoregulation, reduced thirst recognition, reduced sweat production, and hypotension and reduced cardiac output.",
+    "Commonly used medicines that may significantly increase the risk include diuretics, especially when combined with an angiotensin converting enzyme (ACE) inhibitor or an angiotensin II receptor blocker (ARB), anticholinergics and psychotropics."
+   ]
+  }
+ ]
+}

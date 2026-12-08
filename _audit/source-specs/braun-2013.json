@@ -1,0 +1,19 @@
+{
+ "sid": "braun-2013",
+ "short": "Braun & Rosenfeldt, 2013",
+ "note": "A systematic review that found only eight eligible studies, most of them small. The thinness is the finding.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Antihypertensive medicines are to known to cause diverse disturbances to electrolyte homeostasis; however, their potential to affect zinc is less well known.",
+    "Eight eligible studies were identified",
+    "Studies reported increased urinary zinc losses for captopril (from 50 mg/day), enalapril (20 mg/day), losartan (50 mg/day)",
+    "Major limitations were that most studies were small and did not report on dietary zinc intake.",
+    "The available evidence suggests that use of ACE inhibitors and angiotensin 2 receptor antagonists or thiazide diuretics have the potential to reduce zinc levels in hypertensive patients."
+   ]
+  }
+ ]
+}
