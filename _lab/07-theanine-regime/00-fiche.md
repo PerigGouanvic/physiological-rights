@@ -33,3 +33,8 @@ La concentration plasmatique n'est pas la concentration cérébrale. La théanin
 
 ## Format envisagé
 Comme l'article 01 : une analyse de cohérence théorique, en anglais, publiable sur Zenodo. Simulation pharmacocinétique, audit d'une douzaine d'essais phares, figure des courbes avec les fenêtres de mesure. Pas de revue systématique complète (format B du dossier : double extraction, PROSPERO, 6 à 9 mois, peu réaliste seul).
+
+## Cinétique cérébrale : pistes (2026-12-08)
+- Yokogoshi et al., *Neurochem Res* 1998 (PMID 9566605) : chez le rat, la théanine entre dans le cerveau par le transporteur des acides aminés neutres (« leucine-preferring transport system »). Pas de chiffre de temps dans le résumé.
+- Zhu et al., *J Chromatogr B* 2022 (PMID 35428008) : pharmacocinétique cerveau et plasma chez le rat, sain et stressé. Le résumé ne donne pas les temps ; il faut le texte intégral.
+- Conséquence déjà sûre : entrée par un transporteur partagé avec la leucine, donc compétition possible avec les protéines du repas. Cela renforce l'item « à jeun ou avec repas » de la grille.
