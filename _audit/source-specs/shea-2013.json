@@ -1,0 +1,17 @@
+{
+ "sid": "shea-2013",
+ "short": "Shea et al., 2013",
+ "note": "Cochrane systematic review, six RCTs, 624 patients.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "reducing patient withdrawal from MTX for any reason (60.8% relative (15.2% absolute) risk reduction",
+    "a significant reduction in discontinuation of MTX treatment for any reason",
+    "Pharmacologically, it is classified as an antimetabolite due to its antagonistic effect on folic acid metabolism."
+   ]
+  }
+ ]
+}

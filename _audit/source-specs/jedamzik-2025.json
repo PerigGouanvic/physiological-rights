@@ -1,0 +1,61 @@
+{
+ "sid": "jedamzik-2025",
+ "short": "Jedamzik & Juckel, 2025",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12274301/",
+ "license": "Open access, CC BY.",
+ "note": "Historical commentary based on narrative sources; the authors say so themselves. Secondary for every primary paper it summarises.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "Thiamine deficiency remains a significant risk for individuals with chronic alcohol use",
+   "marks": [
+    "Among the more unconventional proposals discussed in past decades was the fortification of alcoholic beverages with thiamine.",
+    "Although fortification was ultimately limited to flour and cereals"
+   ]
+  },
+  {
+   "key": "workshop",
+   "where": "Section 2, the 1988 Australian workshop",
+   "anchor": "The Australian debate ultimately culminated in a national workshop",
+   "marks": [
+    "While it was accepted that the monetary benefits would exceed the costs",
+    "with medical disciplines being in support and the group of nutritionists and dietitians arguing against",
+    "Beginning January 1, 1991 bread-making flour in Australia was fortified with thiamine"
+   ]
+  },
+  {
+   "key": "harper",
+   "where": "Section 3, after the decision",
+   "anchor": "In his 2006 review publication, C. Harper suggested",
+   "marks": [
+    "He used the term “disappointing” for the fact that the choice fell against the fortification of beer (Harper, 2006)."
+   ]
+  },
+  {
+   "key": "forbidden",
+   "where": "Section 3, after 2010",
+   "anchor": "Only one article published after 2010 in which the fortification of beer",
+   "marks": [
+    "listed the fact that fortification of alcoholic beverages is forbidden by the Australia New Zealand Food Standards Code as the reason why it was not implemented"
+   ]
+  },
+  {
+   "key": "objections",
+   "where": "Section 4, behavioural objections",
+   "anchor": "Another iteration of this argument was made by Hambidge in 1985",
+   "marks": [
+    "could create a “false sense of security” in both patients and physicians",
+    "This argument—that the fortification of alcohol would result in increased consumption—was repeated at the crucial 1989 workshop"
+   ]
+  },
+  {
+   "key": "conclusion",
+   "where": "Conclusion",
+   "anchor": "Drawing from the reconstruction of events, it becomes evident",
+   "marks": [
+    "This decision was primarily founded on ethical concerns and fears of adverse effects."
+   ]
+  }
+ ]
+}

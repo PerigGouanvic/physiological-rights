@@ -1,0 +1,16 @@
+{
+ "sid": "sconce-2007",
+ "short": "Sconce et al., 2007",
+ "note": "Randomised double-blind trial, 70 patients. The outcomes are measures of INR stability; vitamin K status itself was not an endpoint reported in the abstract.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Patients receiving warfarin who have unstable control of anticoagulation have a significantly lower intake of dietary vitamin K compared with their stable counterparts.",
+    "can significantly improve anticoagulation control in patients with unexplained instability of response to warfarin"
+   ]
+  }
+ ]
+}

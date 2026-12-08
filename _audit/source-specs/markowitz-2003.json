@@ -1,0 +1,16 @@
+{
+ "sid": "markowitz-2003",
+ "short": "Markowitz et al., 2003",
+ "note": "Open-label crossover study in 12 healthy volunteers.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "A 14-day course of St John's wort administration significantly induced the activity of CYP 3A4",
+    "may result in diminished clinical effectiveness or increased dosage requirements for all CYP 3A4 substrates, which represent at least 50% of all marketed medications"
+   ]
+  }
+ ]
+}
