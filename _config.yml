@@ -15,6 +15,9 @@ collections:
   rights:
     output: true
     permalink: /:collection/:name/
+  drugs:
+    output: true
+    permalink: /:collection/:name/
   definitions:
     output: true
     permalink: /:collection/:name/

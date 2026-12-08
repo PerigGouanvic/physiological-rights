@@ -64,6 +64,7 @@
                 <li><a href="{{ '/' | relative_url }}">Home</a></li>
                 <li><a href="{{ '/where-to-start/' | relative_url }}">Start here</a></li>
                 <li><a href="{{ '/rights/' | relative_url }}">Rights</a></li>
+                <li><a href="{{ '/drugs/' | relative_url }}">Drugs</a></li>
                 <li><a href="{{ '/editorials/' | relative_url }}">Editorials</a></li>
                 <li><a href="{{ '/currents/' | relative_url }}">Currents</a></li>
                 <li><a href="{{ '/did-you-know/' | relative_url }}">Did you know…</a></li>
@@ -132,6 +133,7 @@
                         {% when 'reports' %}{% assign section_title = 'Case reports' %}
                         {% when 'editorials' %}{% assign section_title = 'Editorials' %}
                         {% when 'rights' %}{% assign section_title = 'Rights' %}
+                        {% when 'drugs' %}{% assign section_title = 'Drugs' %}
                         {% when 'resources' %}{% assign section_title = 'Resources' %}
                         {% when 'currents' %}{% assign section_title = 'Currents' %}
                         {% when 'did-you-know' %}{% assign section_title = 'Did you know…' %}
