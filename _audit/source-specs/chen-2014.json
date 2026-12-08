@@ -1,0 +1,17 @@
+{
+ "sid": "chen-2014",
+ "short": "Chen et al., 2014",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Organic cation transporter 1, OCT1 (SLC22A1), is the major hepatic uptake transporter for metformin, the most prescribed antidiabetic drug.",
+    "Metabolomic and isotopic uptake methods identified thiamine as a principal endogenous substrate of OCT1.",
+    "Metformin and the biguanide analog, phenformin, competitively inhibited OCT1-mediated thiamine uptake. Acute administration of metformin to wild-type mice reduced intestinal accumulation of thiamine."
+   ]
+  }
+ ],
+ "note": "Mouse and cell work. Shows competition at the transporter and reduced intestinal thiamine accumulation in mice after acute metformin; it does not show thiamine deficiency in patients."
+}

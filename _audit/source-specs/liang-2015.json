@@ -1,0 +1,6 @@
+{"sid":"liang-2015","short":"Liang et al., 2015",
+"note":"In vitro work in transfected cells from the Giacomini laboratory (UCSF); the clinical relevance is the authors' inference from estimated gut concentrations, not a measurement in patients.",
+"excerpts":[
+{"key":"abstract","where":"Abstract","anchor":"The biguanide metformin is widely used as first-line therapy for the treatment of type 2 diabetes. Predominately","marks":["metformin as well as other drugs including phenformin, chloroquine, verapamil, famotidine, and amprolium inhibited hTHTR-2 mediated uptake of both thiamine and metformin","the transporter may be a target for drug–drug and drug–nutrient interactions"]},
+{"key":"gut","where":"Discussion","anchor":"Based on our data showing that THTR-2 exhibited a broader substrate specificity","marks":["The estimated GI concentrations of metformin and phenformin are >10-fold higher than these IC50 values, suggesting that, at therapeutic doses, the drugs may cause clinically relevant transporter-mediated interaction.","Since thiamine deficiency is associated with lactic acidosis,39,40 this observation may suggest an alternate mechanism to mitochondrial complex 1 inhibition for metformin and phenformin associated lactic acidosis."]}
+]}

@@ -1,0 +1,7 @@
+{"sid":"reinstatler-2012","short":"Reinstatler et al., 2012 (NHANES)",
+"note":"Cross-sectional NHANES 1999–2006 analysis, adults aged 50 and over; deficiency defined on serum B12. The authors state the associations are not causal.",
+"excerpts":[
+{"key":"abstract","where":"Abstract, results and conclusions","anchor":"Biochemical B12 deficiency was present in 5.8% of those with diabetes using metformin","until":"Metformin therapy is associated with a higher prevalence of biochemical B12 deficiency.","marks":["Biochemical B12 deficiency was present in 5.8% of those with diabetes using metformin compared with 2.4% of those not using metformin (P = 0.0026) and 3.3% of those without diabetes (P = 0.0002).","The amount of B12 recommended by the Institute of Medicine (IOM) (2.4 μg/day) and the amount available in general multivitamins (6 μg) may not be enough to correct this deficiency among those with diabetes."]},
+{"key":"noformal","where":"Introduction","anchor":"Several researchers have made recommendations to screen those with type 2 diabetes","marks":["However, no formal recommendations have been provided by the medical community or the U.S. Prevention Services Task Force."]},
+{"key":"multivitamin","where":"Discussion","anchor":"Our data demonstrate several important conclusions.","marks":["this same dose is not associated with protection against biochemical B12 deficiency among those with type 2 diabetes taking metformin"]}
+]}

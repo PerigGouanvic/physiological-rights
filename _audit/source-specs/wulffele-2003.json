@@ -1,0 +1,16 @@
+{
+ "sid": "wulffele-2003",
+ "short": "Wulffelé et al., 2003",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "metformin use, as compared with placebo, was associated with an increase in homocysteine of 4% (0.2 to 8; P=0.039) and with decreases in folate [-7% (-1.4 to -13); P=0.024] and vitamin B12 [-14% (-4.2 to -24); P<0.0001]",
+    "the increase in homocysteine could be explained by the decreases in folate and vitamin B12"
+   ]
+  }
+ ],
+ "note": "16-week phase of the HOME trial (see de Jager 2010 for the 4.3-year results)."
+}

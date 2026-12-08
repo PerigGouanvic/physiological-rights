@@ -1,0 +1,6 @@
+{"sid":"xu-2025","short":"Xu et al., 2025","note":"Single case with narrative review (Kidney Medicine). The patient had several other causes of magnesium loss (diarrhoea, proton pump inhibitor, alcohol); the role of metformin is the authors' inference from the response to stopping it alongside the start of an SGLT2 inhibitor.",
+"excerpts":[
+{"key":"abstract","where":"Abstract","anchor":"Hypomagnesemia is defined as a serum magnesium level","marks":["Hypomagnesemia has also been reported with use of metformin and may be because of gastrointestinal wasting and intracellular accumulation."]},
+{"key":"history","where":"Metformin and hypomagnesemia","anchor":"Hypomagnesemia from biguanides was first observed by Mather et al5 in 1979","marks":["Although hypomagnesemia with metformin use has been increasingly recognized, the pathophysiology underlying this phenomenon remains elusive."]},
+{"key":"diarrhoea","where":"Gastrointestinal losses","anchor":"Diarrhea is a common, dose-dependent side effect of metformin.","marks":["Diarrhea is a common, dose-dependent side effect of metformin."]}
+]}

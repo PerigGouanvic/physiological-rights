@@ -1,0 +1,18 @@
+{
+ "sid": "aroda-2016",
+ "short": "Aroda et al., 2016 (DPP/DPPOS)",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Combined low and borderline-low B12 (≤ 298 pg/mL) was more common in MET at 5 years (19.1 vs 9.5%; P < .01) and 13 years (20.3 vs 15.6%; P = .02).",
+    "Years of metformin use were associated with increased risk of B12 deficiency (odds ratio, B12 deficiency/year metformin use, 1.13; 95% confidence interval, 1.06–1.20).",
+    "Neuropathy prevalence was higher in MET with low B12 levels.",
+    "Routine testing of vitamin B12 levels in metformin-treated patients should be considered."
+   ]
+  }
+ ],
+ "note": "Secondary analysis of the Diabetes Prevention Program and its Outcomes Study. Participants had prediabetes, not diabetes, which makes the neuropathy finding harder to attribute to the disease. Serum B12 only."
+}

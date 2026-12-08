@@ -1,0 +1,16 @@
+{
+ "sid": "beulens-2015",
+ "short": "Beulens et al., 2015",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "The prevalence of a cobalamin deficiency was 28.1 %, while a holotranscobalamin deficiency occurred in 3.9 % of the patients.",
+    "A higher daily and cumulative doses of metformin were strongly associated with lower cobalamin and holotranscobalamin concentrations, while duration was not."
+   ]
+  }
+ ],
+ "note": "Cross-sectional, 550 primary care patients in Utrecht. Serum cobalamin and holotranscobalamin disagreed sharply on prevalence."
+}

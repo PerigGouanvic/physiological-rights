@@ -1,0 +1,17 @@
+{
+ "sid": "biemans-2015",
+ "short": "Biemans et al., 2015",
+ "note": "Same Utrecht cohort of 550 metformin users as Beulens et al. 2015; observational. Serum cobalamin, not holotranscobalamin, tracked depression and cognition here, which complicates any simple ranking of the markers.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "A sufficient cobalamin level was independently associated with a decreased risk of depression (OR 0.42; 95 % CI 0.23-0.78) and better cognitive performance",
+    "HoloTCII was not associated with any outcome.",
+    "Physicians should consider a cobalamin deficiency in diabetes patients using metformin with a depression or cognitive decline."
+   ]
+  }
+ ]
+}
