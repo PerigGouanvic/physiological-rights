@@ -1,0 +1,16 @@
+{
+ "sid": "fuhrmeister-2012",
+ "short": "Fuhrmeister et al., 2012",
+ "note": "Cultured muscle cells, from Moosmann's laboratory. Notably, neither selenite nor ubiquinone rescued the cells; only mevalonate did.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Selenite, ebselen, and ubiquinone were unable to prevent the devitalizing effect of statin treatment",
+    "Mevalonic acid, in contrast, entirely prevented the statin-induced decrease in peroxide resistance."
+   ]
+  }
+ ]
+}

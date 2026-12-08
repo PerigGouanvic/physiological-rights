@@ -1,0 +1,16 @@
+{
+ "sid": "moosmann-2004",
+ "short": "Moosmann & Behl, 2004 (Lancet)",
+ "note": "A hypothesis paper (Lancet review/viewpoint). It proposes a mechanism; it does not test it in patients.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "We noted that the pattern of side-effects associated with statins resembles the pathology of selenium deficiency",
+    "A negative effect of statins on selenoprotein synthesis does seem to explain many of the enigmatic effects and side-effects of statins, in particular, statin-induced myopathy."
+   ]
+  }
+ ]
+}

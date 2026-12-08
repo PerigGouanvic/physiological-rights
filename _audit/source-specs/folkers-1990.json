@@ -1,0 +1,16 @@
+{
+ "sid": "folkers-1990",
+ "short": "Folkers et al., 1990 (PNAS)",
+ "note": "Small series: five hospitalized patients and one intensively monitored volunteer, plus a rat protocol reported separately. Langsjoen is a co-author.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "if lovastatin were to reduce levels of CoQ10, this reduction would constitute a new risk of cardiac disease, since it is established that CoQ10 is indispensable for cardiac function",
+    "All data from the three protocols revealed that lovastatin does indeed lower levels of CoQ10."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "sid": "ctt-2022",
+ "short": "Cholesterol Treatment Trialists' Collaboration, 2022",
+ "note": "An erratum was published (10.1016/S0140-6736(22)01891-8). Individual-participant meta-analysis of 23 large double-blind trials, funded by public charities; the trials themselves were largely industry-funded.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "During year 1, statin therapy produced a 7% relative increase in muscle pain or weakness (1·07; 1·04–1·10), corresponding to an absolute excess rate of 11 (6–16) events per 1000 person-years",
+    "Most (>90%) of all reports of muscle symptoms by participants allocated statin therapy were not due to the statin."
+   ]
+  },
+  {
+   "key": "limits",
+   "where": "Discussion, limitations",
+   "anchor": "However, there are some potential limitations to our analyses.",
+   "marks": [
+    "there was considerable heterogeneity in the methods used for the ascertainment of muscle symptoms, and definitions varied from trial to trial"
+   ]
+  }
+ ]
+}

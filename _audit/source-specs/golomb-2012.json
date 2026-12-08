@@ -1,0 +1,24 @@
+{
+ "sid": "golomb-2012",
+ "short": "Golomb et al., 2012",
+ "note": "Research letter; energy and exertional fatigue were tertiary/exploratory outcomes of the UCSD Statin Study, six months, single-item self-ratings.",
+ "excerpts": [
+  {
+   "key": "methods",
+   "where": "Methods",
+   "anchor": "A total of 1016 subjects",
+   "marks": [
+    "randomized equally to 20-mg simvastatin (lipophilic statin), 40-mg pravastatin (hydrophilic statin), or microcrystalline-cellulose placebo"
+   ]
+  },
+  {
+   "key": "comment",
+   "where": "Comment",
+   "anchor": "To our knowledge, this is the first randomized evidence",
+   "marks": [
+    "To our knowledge, this is the first randomized evidence affirming unfavorable statin effects on energy and exertional fatigue.",
+    "Particularly for women, these unfavorable effects were not uncommon."
+   ]
+  }
+ ]
+}

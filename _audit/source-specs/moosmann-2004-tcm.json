@@ -1,0 +1,16 @@
+{
+ "sid": "moosmann-2004-tcm",
+ "short": "Moosmann & Behl, 2004 (Trends Cardiovasc Med)",
+ "note": "Companion review to the Lancet paper of the same year; mechanistic argument, no clinical data.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "The functionally indispensable isopentenylation of Sec-tRNA requires a unique intermediate from the mevalonate pathway, isopentenyl pyrophosphate",
+    "The resultant inhibition of Sec-tRNA isopentenylation profoundly decreases selenoprotein expression."
+   ]
+  }
+ ]
+}
