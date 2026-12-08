@@ -38,3 +38,13 @@ Comme l'article 01 : une analyse de cohérence théorique, en anglais, publiable
 - Yokogoshi et al., *Neurochem Res* 1998 (PMID 9566605) : chez le rat, la théanine entre dans le cerveau par le transporteur des acides aminés neutres (« leucine-preferring transport system »). Pas de chiffre de temps dans le résumé.
 - Zhu et al., *J Chromatogr B* 2022 (PMID 35428008) : pharmacocinétique cerveau et plasma chez le rat, sain et stressé. Le résumé ne donne pas les temps ; il faut le texte intégral.
 - Conséquence déjà sûre : entrée par un transporteur partagé avec la leucine, donc compétition possible avec les protéines du repas. Cela renforce l'item « à jeun ou avec repas » de la grille.
+
+## Argument de Perig (2026-12-08) : à qui profite la négligence du régime
+Les médicaments sont conçus pour agir pendant la durée voulue : dose, intervalle, formes à libération modifiée, études PK/PD obligatoires avant l'autorisation. Les nutriments sont testés en mg/jour, à des heures quelconques. Comparés ou classés côte à côte, le nutriment paraît faible (« evidence is limited ») et le médicament gagne dans les recommandations. Le désavantage est structurel, il n'est pas besoin de prouver une intention.
+
+Contre-épreuve à vérifier (de mémoire, NON VÉRIFIÉ) : quand un nutriment devient un médicament breveté, il reçoit l'ingénierie du régime.
+- Niacine à libération prolongée (Niaspan, années 1990).
+- Oméga-3 sur ordonnance (icosapent éthyl, essai REDUCE-IT, doses bien supérieures aux essais de suppléments).
+- Lévomefolate dans des contraceptifs.
+
+Place : un paragraphe sobre dans la discussion de l'article (Zenodo), version mordante sur le site, en lien avec `/critique/recognised-when-it-hinders/` et `/critique/behind-every-test-an-industry/`.
