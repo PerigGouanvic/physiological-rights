@@ -1,0 +1,19 @@
+{
+ "sid": "he-2024-thiamine",
+ "short": "He et al., 2024",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208296/",
+ "note": "Updated meta-analysis of 7 RCTs (274 patients). Finds no net cardiac benefit of thiamine in unselected CHF, but confirms it corrects deficiency. The trials were mostly not restricted to thiamine-deficient patients, which is the crux.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "did not reveal any significant effect of thiamine treatment compared with placebo on left ventricular ejection fraction",
+    "it effectively improved the status of thiamine deficiency (TD)",
+    "thiamine supplementation does not have a direct therapeutic effect on CHF, except for correcting TD"
+   ]},
+  {"key": "mechanism", "where": "Discussion", "anchor": "A noteworthy phenomenon is the high prevalence of TD among patients with HF",
+   "marks": [
+    "with studies indicating that TD affects 21%–98% of such patients",
+    "furosemide, a type of loop diuretic, can impede thiamine uptake by cardiac cells via its impact on the sodium gradient"
+   ]}
+ ]
+}

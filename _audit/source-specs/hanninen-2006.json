@@ -1,0 +1,12 @@
+{
+ "sid": "hanninen-2006",
+ "short": "Hanninen et al., 2006",
+ "note": "Cross-sectional, 100 CHF patients vs 50 controls. Found urinary thiamine loss predictive of deficiency.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "Thiamin deficiency was more prevalent in CHF patients (33%) compared to control subjects (12%) (p = 0.007).",
+    "Increased urinary thiamin loss (mug/g creatinine) was found to be the only significant positive predictor of thiamin status"
+   ]}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "sid": "chapman-2016",
+ "short": "Chapman et al., 2016",
+ "note": "Systematic review and meta-analysis (Diabetes & Metabolism). The pooled estimate rests on only four short trials (6 weeks to 3 months). The abstract prints the weighted mean difference as \"-0.57\" while stating 57 pmol/L in the text: an apparent slip.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Ten out of 17 observational studies showed statistically significantly lower levels of vitamin B12 in patients on metformin than not on metformin.",
+    "Meta-analysis performed on four trials demonstrated a statistically significant overall mean B12 reducing effect of metformin of 57pmol/L",
+    "This suggests that it is prudent to monitor B12 levels in these patients who are at increased risk of deficiency."
+   ]
+  }
+ ]
+}

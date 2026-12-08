@@ -1,0 +1,33 @@
+{
+ "sid": "popkin-2010",
+ "short": "Popkin et al., 2010",
+ "license": "Open access (PMC).",
+ "excerpts": [
+  {
+   "key": "aging",
+   "where": "Thirst and aging",
+   "anchor": "The thirst and fluid ingestion responses of older persons",
+   "until": "Overall these studies support small changes",
+   "marks": [
+    "When dehydrated older persons are offered a highly palatable selection of drinks, this also failed to result in an increased fluid intake.",
+    "it may be prudent for the elderly to learn to drink regularly when not thirsty"
+   ]
+  },
+  {
+   "key": "intro",
+   "where": "Introduction",
+   "anchor": "Water is essential for life. From the time that primeval species",
+   "marks": [
+    "Water comprises from 75% body weight in infants to 55% in elderly"
+   ]
+  },
+  {
+   "key": "homeostasis",
+   "where": "Water homeostasis",
+   "anchor": "Most of the components of fluid balance are controlled by homeostatic mechanisms",
+   "marks": [
+    "These mechanisms are sensitive and precise, and are activated with deficits or excesses of water amounting to only a few hundred milliliters."
+   ]
+  }
+ ]
+}

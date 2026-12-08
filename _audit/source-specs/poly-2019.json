@@ -1,0 +1,16 @@
+{
+ "sid": "poly-2019",
+ "short": "Poly et al., 2019",
+ "note": "Meta-analysis of 24 observational studies. Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Patients with PPIs had a greater risk of hip fracture than those without PPI therapy (RR 1.20, 95% CI 1.14-1.28, p < 0.0001).",
+    "which is not observed in H2RA exposure"
+   ]
+  }
+ ]
+}

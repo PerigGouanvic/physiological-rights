@@ -1,0 +1,16 @@
+{
+ "sid": "vukadinovic-2019",
+ "short": "Vukadinović et al., 2019",
+ "note": "A meta-analysis of placebo-controlled trials in cardiovascular disease. Trials record cough as reported; the tickle and dryness that patients describe without calling it cough are unlikely to be captured in either arm.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "In total, 65,054 patients from 22 included studies were analyzed.",
+    "Placebo-adjusted ACE-I cough was 37% of 13.5% reported cases on ACE-I, while 8.5% reported cases on placebo were equivalent to 63% of cases on ACE-I"
+   ]
+  }
+ ]
+}

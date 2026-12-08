@@ -1,0 +1,14 @@
+{
+ "sid": "ridker-2012",
+ "short": "Ridker et al., 2012 (JUPITER)",
+ "excerpts": [
+  {
+   "key": "results",
+   "where": "Results",
+   "anchor": "For trial participants with at least one major diabetes risk factor, random allocation to rosuvastatin",
+   "marks": [
+    "a 28 percent increase in diabetes (HR 1.28,95%CI 1.07–1.54, P=0.01)"
+   ]
+  }
+ ]
+}

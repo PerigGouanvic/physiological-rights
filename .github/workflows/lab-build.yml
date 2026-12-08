@@ -1,0 +1,38 @@
+name: Lab build (articles PDF / Word)
+
+on:
+  push:
+    paths:
+      - '_lab/**'
+      - '.github/workflows/lab-build.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lab-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install pandoc
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq pandoc fonts-dejavu
+
+      - name: Build articles
+        run: CHROME=google-chrome bash _lab/_outils/build.sh
+
+      - name: Publish to the "lab-latest" release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release delete lab-latest --yes --cleanup-tag || true
+          gh release create lab-latest _lab/_build/* \
+            --prerelease \
+            --target "$GITHUB_SHA" \
+            --title "Lab — dernières versions" \
+            --notes "Fichiers générés automatiquement depuis \`_lab/\` (branche ${GITHUB_REF_NAME}, commit ${GITHUB_SHA::7}). Brouillons de travail, non publiés."

@@ -1,0 +1,47 @@
+{
+ "sid": "liamis-2016",
+ "short": "Liamis et al., 2016",
+ "license": "Open access (PMC).",
+ "excerpts": [
+  {
+   "key": "intro",
+   "where": "Abstract",
+   "anchor": "Thiazide-induced hyponatremia is one of the main causes",
+   "marks": [
+    "Thiazide-induced hyponatremia is one of the main causes of decreased sodium levels in elderly individuals."
+   ]
+  },
+  {
+   "key": "xerostomia",
+   "where": "Pathogenesis (7)",
+   "anchor": "(7) Increased water intake is a prominent factor",
+   "marks": [
+    "The role of drugs causing xerostomia, such as anticholinergics, SSRIs, tricyclic antidepressants, phenothiazines, is important in many elderly patients."
+   ]
+  },
+  {
+   "key": "thirst",
+   "where": "Pathogenesis (5)",
+   "anchor": "(5) Thiazide–induced extracellular volume depletion",
+   "marks": [
+    "activates thirst–stimulation water intake"
+   ]
+  },
+  {
+   "key": "multidrug",
+   "where": "Pathogenesis (11)",
+   "anchor": "(11) It is important to note that thiazides",
+   "marks": [
+    "angiotensin converting enzyme inhibitors, sartans) impair water excretion"
+   ]
+  },
+  {
+   "key": "baseline",
+   "where": "Risk factors",
+   "anchor": "Low-normal or unmeasured baseline sodium levels",
+   "marks": [
+    "Low-normal or unmeasured baseline sodium levels"
+   ]
+  }
+ ]
+}

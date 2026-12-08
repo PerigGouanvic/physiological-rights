@@ -1,0 +1,16 @@
+{
+ "sid": "golomb-2007",
+ "short": "Golomb et al., 2007",
+ "note": "Self-selected sample of 650 patients reporting statin adverse effects; the doctor-patient exchanges are as patients represented them.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Physicians were reportedly more likely to deny than affirm the possibility of a connection.",
+    "Rejection of a possible connection was reported to occur even for symptoms with strong literature support for a drug connection"
+   ]
+  }
+ ]
+}

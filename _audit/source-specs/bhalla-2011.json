@@ -1,0 +1,18 @@
+{
+ "sid": "bhalla-2011",
+ "short": "Bhalla et al., 2011",
+ "note": "Small groups (11 on iron, 8 on vitamins E and C, 9 on placebo); the abstract does not state whether allocation was randomised or blinded.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Of the 100 patients under investigation, cough occurred in 28 of them with preponderance in females.",
+    "While there were significant decreases in cough scores, NO and MDA levels between these two periods in the iron group, cough scores and MDA level decreased significantly in the anti-oxidant group.",
+    "NO level was found to be increased significantly in patients who developed cough (n = 28) compared with those who did not cough (n = 72).",
+    "These results suggest that iron supplementation suppresses cough in patients on ACE-I therapy through its effect on NO generation."
+   ]
+  }
+ ]
+}

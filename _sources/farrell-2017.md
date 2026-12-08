@@ -1,0 +1,35 @@
+---
+sid: "farrell-2017"
+title: "Deprescribing proton pump inhibitors: Evidence-based clinical practice guideline"
+short: "Farrell et al., 2017"
+authors:
+  - "Barbara Farrell"
+  - "Kevin Pottie"
+  - "Wade Thompson"
+  - "Taline Boghossian"
+  - "Lisa Pizzola"
+  - "Farah Joy Rashid"
+  - "Carlos Rojas-Fernandez"
+  - "Kate Walsh"
+  - "Vivian Welch"
+  - "Paul Moayyedi"
+container: "Canadian family physician Medecin de famille canadien"
+year: "2017"
+volume: "63"
+issue: "5"
+pages: "354-364"
+pmid: "28500192"
+pmcid: "PMC5429051"
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5429051/"
+note: "Canadian evidence-based deprescribing guideline (GRADE). Abstract only read; the full text could not be retrieved."
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-08)"
+verified: "2026-12-08"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "This guideline recommends deprescribing PPIs (reducing dose, stopping, or using \"on-demand\" dosing) in adults who have completed a minimum of 4 weeks of PPI treatment for heartburn or mild to moderate gastroesophageal reflux disease or esophagitis, and whose symptoms are resolved."
+    paras:
+      - "OBJECTIVE: To develop an evidence-based guideline to help clinicians make decisions about when and how to safely taper or stop proton pump inhibitors (PPIs); to focus on the highest level of evidence available and seek input from primary care professionals in the guideline development, review, and endorsement processes. METHODS: Five health professionals (1 family physician, 3 pharmacists, and 1 gastroenterologist) and 5 nonvoting members comprised the overall team; members disclosed conflicts of interest. The guideline process included the GRADE (Grading of Recommendations Assessment, Development and Evaluation) approach, with a detailed evidence review in in-person, telephone, and online meetings. Uniquely, the guideline development process included a systematic review of PPI deprescribing trials and examination of reviews of the harm of continued PPI use. Narrative syntheses of patient preferences and resource-implication literature informed recommendations. The team refined guideline content and recommendation wording through consensus and synthesized clinical considerations to address common front-line clinician questions. The draft guideline was distributed to clinicians and then to health care professional associations for review and revisions made at each stage. A decision-support algorithm was developed in conjunction with the guideline. RECOMMENDATIONS: This guideline recommends deprescribing PPIs (reducing dose, stopping, or using \"on-demand\" dosing) in adults who have completed a minimum of 4 weeks of PPI treatment for heartburn or mild to moderate gastroesophageal reflux disease or esophagitis, and whose symptoms are resolved. The recommendations do not apply to those who have or have had Barrett esophagus, severe esophagitis grade C or D, or documented history of bleeding gastrointestinal ulcers. CONCLUSION: This guideline provides practical recommendations for making decisions about when and how to reduce the dose of or stop PPIs. Recommendations are meant to assist with, not dictate, decision making in conjunction with patients."
+---

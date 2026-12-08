@@ -1,0 +1,16 @@
+{
+ "sid": "cederberg-2015",
+ "short": "Cederberg et al., 2015 (METSIM)",
+ "note": "Observational cohort of Finnish men; statin use was not randomized.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Insulin sensitivity was decreased by 24% and insulin secretion by 12% in individuals on statin treatment",
+    "Decreases in insulin sensitivity and insulin secretion were dose dependent for simvastatin and atorvastatin."
+   ]
+  }
+ ]
+}

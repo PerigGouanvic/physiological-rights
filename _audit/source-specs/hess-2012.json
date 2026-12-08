@@ -1,0 +1,17 @@
+{
+ "sid": "hess-2012",
+ "short": "Hess et al., 2012",
+ "note": "Systematic review of published case reports; an erratum was issued (Aliment Pharmacol Ther 2012;36:1109). Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Proton pump inhibitor-induced hypomagnesaemia PPIH is a drug-class effect and occurred after 5.5 years (median) of PPI use, onset was broad and ranged from 14 days to 13 years.",
+    "Discontinuation of PPIs resulted in fast recovery from PPIH in 4 days and re-challenge led to reoccurrence within 4 days.",
+    "identification of its causation was only possible through withdrawal of the PPI"
+   ]
+  }
+ ]
+}

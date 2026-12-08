@@ -1,0 +1,16 @@
+{
+ "sid": "bruckert-2005",
+ "short": "Bruckert et al., 2005 (PRIMO)",
+ "note": "Observational, unblinded questionnaire survey in French general practice.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Overall, muscular symptoms were reported by 832 patients (10.5%), with a median time of onset of 1 month following initiation of statin therapy.",
+    "Muscular pain prevented even moderate exertion during everyday activities in 315 patients (38%), while 31 (4%) were confined to bed or unable to work."
+   ]
+  }
+ ]
+}

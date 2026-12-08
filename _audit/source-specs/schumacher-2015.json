@@ -1,0 +1,23 @@
+{
+ "sid": "schumacher-2015",
+ "short": "Schumacher et al., 2015 (eLife)",
+ "license": "Open access, CC BY.",
+ "excerpts": [
+  {
+   "key": "ubiad1",
+   "where": "Introduction",
+   "anchor": "In 2007, two groups independently identified",
+   "marks": [
+    "UBIAD1 catalyzes transfer of the 20-carbon geranylgeranyl group from geranylgeranyl pyrophosphate to menadione (vitamin K3) derived from plant-derived phylloquinone (vitamin K1), generating MK-4 (menaquinone-4, vitamin K2)"
+   ]
+  },
+  {
+   "key": "link",
+   "where": "Discussion",
+   "anchor": "In conclusion, the current study has identified UBIAD1",
+   "marks": [
+    "results of this study indicate the existence of a novel link between the synthesis of MK-4 and cholesterol"
+   ]
+  }
+ ]
+}

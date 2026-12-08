@@ -1,0 +1,14 @@
+{
+ "sid": "siscovick-1994",
+ "short": "Siscovick et al., 1994",
+ "container": "N Engl J Med",
+ "note": "Population-based case-control (114 cases). Dose-dependent cardiac-arrest risk with thiazide, and lower risk when a potassium-sparing agent was added.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "The risk of primary cardiac arrest among patients receiving combined thiazide and potassium-sparing diuretic therapy was lower than that among patients treated with a thiazide without potassium-sparing therapy (odds ratio, 0.3; 95 percent confidence interval, 0.1 to 0.7).",
+    "high-dose therapy (100 mg daily) was associated with a larger increase in risk (odds ratio, 3.6; 95 percent confidence interval, 1.2 to 10.8) (P value for trend, 0.02)",
+    "Both the dose of thiazide drugs and the addition of potassium-sparing drugs influence the risk of primary cardiac arrest."
+   ]}
+ ]
+}

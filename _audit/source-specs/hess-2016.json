@@ -1,0 +1,16 @@
+{
+ "sid": "hess-2016",
+ "short": "Hess et al., 2016",
+ "note": "Small uncontrolled-for-placebo trial (11 patients, 10 controls). Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Inulin significantly enhanced serum Mg(2+) levels from 0.60 to 0.68 mmol/L in PPI-induced hypomagnesaemia patients",
+    "Patients continued to use their PPI."
+   ]
+  }
+ ]
+}

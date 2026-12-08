@@ -1,0 +1,17 @@
+{
+ "sid": "lam-2013",
+ "short": "Lam et al., 2013",
+ "note": "Case-control study in Kaiser Permanente Northern California; association only. Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "suppress the production of gastric acid and thus may lead to malabsorption of vitamin B12",
+    "Both a 2 or more years' supply of PPIs (OR, 1.65 [95% CI, 1.58-1.73]) and a 2 or more years' supply of H2RAs (OR, 1.25 [95% CI, 1.17-1.34]) were associated with an increased risk for vitamin B12 deficiency.",
+    "Doses more than 1.5 PPI pills/d were more strongly associated with vitamin B12 deficiency (OR, 1.95 [95% CI, 1.77-2.15])"
+   ]
+  }
+ ]
+}

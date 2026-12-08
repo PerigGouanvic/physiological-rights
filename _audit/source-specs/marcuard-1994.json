@@ -1,0 +1,16 @@
+{
+ "sid": "marcuard-1994",
+ "short": "Marcuard et al., 1994",
+ "note": "Ten healthy volunteers, two weeks of omeprazole. Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "cyanocobalamin absorption decreased from 3.2% to 0.9% (P = 0.031) in participants receiving 20 mg of omeprazole daily",
+    "Omeprazole therapy acutely decreased cyanocobalamin absorption in a dose-dependent manner."
+   ]
+  }
+ ]
+}

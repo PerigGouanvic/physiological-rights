@@ -1,0 +1,15 @@
+{
+ "sid": "kromer-2009",
+ "short": "Kromer & Moosmann, 2009",
+ "note": "Cultured human hepatocytes (HepG2), not patients. From Moosmann's own laboratory.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "The primarily affected selenoprotein was glutathione peroxidase (GPx), whose biosynthesis, steady-state expression level, and catalytic activity were significantly reduced with 10 to 100 nM concentrations of the different compounds."
+   ]
+  }
+ ]
+}

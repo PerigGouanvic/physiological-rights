@@ -1,0 +1,17 @@
+{
+ "sid": "freedberg-2017",
+ "short": "Freedberg et al., 2017",
+ "note": "American Gastroenterological Association clinical practice update; based on expert opinion and a modified GRADE approach. Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Best Practice Advice 2: Patients with uncomplicated GERD who respond to short-term PPIs should subsequently attempt to stop or reduce them.",
+    "Best Practice Advice 8: Long-term PPI users should not routinely raise their intake of calcium, vitamin B12, or magnesium beyond the Recommended Dietary Allowance (RDA).",
+    "Best Practice Advice 9: Long-term PPI users should not routinely screen or monitor bone mineral density, serum creatinine, magnesium, or vitamin B12."
+   ]
+  }
+ ]
+}

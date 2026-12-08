@@ -7,6 +7,8 @@ last_revised: December 2026
 layout: default
 name: Folate / folic acid (B9)
 related:
+- title: 'Drugs: Metformin'
+  url: /drugs/metformin/
 - title: Right to Optimal Vitamin E Status (Full Spectrum)
   url: /rights/vitamin-e/
 - title: Right to Optimal Thiamine (Vitamin B1) Status

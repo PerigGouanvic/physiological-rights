@@ -1,0 +1,17 @@
+{
+ "sid": "reimer-2009",
+ "short": "Reimer et al., 2009",
+ "note": "Randomised, double-blind, placebo-controlled trial in 120 healthy volunteers. Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "If RAHS induces acid-related symptoms, this might lead to PPI dependency and thus have important implications.",
+    "Forty-four percent (26/59) of those randomized to PPI reported > or = 1 relevant, acid-related symptom in weeks 9-12 compared with 15% (9/59; P < .001) in the placebo group.",
+    "PPI therapy for 8 weeks induces acid-related symptoms in healthy volunteers after withdrawal."
+   ]
+  }
+ ]
+}

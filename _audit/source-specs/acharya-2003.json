@@ -1,0 +1,24 @@
+{
+ "sid": "acharya-2003",
+ "short": "Acharya et al., 2003",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7097707/",
+ "excerpts": [
+  {
+   "key": "zinc",
+   "where": "Structure of ACE",
+   "anchor": "Human ACE is a monomeric zinc metalloenzyme",
+   "marks": [
+    "Human ACE is a monomeric zinc metalloenzyme"
+   ]
+  },
+  {
+   "key": "design",
+   "where": "Design of ACE inhibitors",
+   "anchor": "The design of captopril, enalaprilat and lisinopril was later extended by others",
+   "marks": [
+    "a total of 17 ACE inhibitors have been approved for clinical use",
+    "The later compounds are all variations on the original theme, with most of the differences residing in the functionalities that bind the active-site zinc and the S2′ pocket"
+   ]
+  }
+ ]
+}

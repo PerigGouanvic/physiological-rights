@@ -8,6 +8,10 @@ last_revised: November 2026
 layout: default
 name: Potassium
 related:
+- title: 'Drugs: Diuretics'
+  url: /drugs/diuretics/
+- title: 'Drugs: ACE inhibitors'
+  url: /drugs/ace-inhibitors/
 - title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
   url: /critique/false-negative-serum-potassium/
 - title: The Hunger We Don't See

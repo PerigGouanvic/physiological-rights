@@ -8,6 +8,10 @@ last_revised: December 2026
 layout: default
 name: Insulin
 related:
+- title: 'Drugs: Statins'
+  url: /drugs/statins/
+- title: 'Drugs: Metformin'
+  url: /drugs/metformin/
 - title: Right to Optimal Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 - title: The Seventy Years Task Force

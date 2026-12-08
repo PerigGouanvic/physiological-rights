@@ -1,0 +1,16 @@
+{
+ "sid": "wijaya-2026",
+ "short": "Wijaya et al., 2026",
+ "note": "Meta-analysis of 141 studies covering all gastric acid suppressants (PPIs and H2 blockers); very high heterogeneity (I2 = 99.9%). Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "The pooled prevalence of inappropriate prescribing for all continents was 53% (95% confidence interval [CI]: 49% to 57%), prediction interval 15% to 89%",
+    "Across published studies, approximately half of prescribed GASs was classified as inappropriate."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "sid": "miller-2018",
+ "short": "Miller, 2018",
+ "note": "Narrative review (Advances in Nutrition). Calls for randomised trials using multiple analyte testing to settle whether these drugs cause B12 deficiency.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Multiple analyte testing, a strategy in which ≥2 of 4 biomarkers of vitamin B-12 status-serum total vitamin B-12, holotranscobalamin, homocysteine, and methylmalonic acid-are measured, increases sensitivity and specificity for diagnosing vitamin B-12 deficiency.",
+    "a reasonable recommendation for physicians and their patients who are taking these drugs is to monitor vitamin B-12 status and to provide vitamin B-12 supplements if altered blood biomarkers or clinical signs consistent with low or deficient vitamin B-12 status develop"
+   ]
+  }
+ ]
+}

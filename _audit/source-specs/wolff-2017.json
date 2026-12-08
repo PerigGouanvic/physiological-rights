@@ -1,0 +1,17 @@
+{
+ "sid": "wolff-2017",
+ "short": "Wolff et al., 2017",
+ "license": "Open access, CC BY-NC (Drugs R D).",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "Electronic databases were searched for relevant articles published until June 2013",
+   "until": "We compiled a comprehensive list",
+   "marks": [
+    "We found 56 chemical substances with a higher level of evidence and 50 with a moderate level of evidence",
+    "While xerostomia was a commonly reported outcome, objectively measured salivary flow rate was rarely reported."
+   ]
+  }
+ ]
+}

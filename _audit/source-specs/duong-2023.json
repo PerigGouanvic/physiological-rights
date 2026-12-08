@@ -1,0 +1,24 @@
+{
+ "sid": "duong-2023",
+ "short": "Duong et al., 2023",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10333414/",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Most guidelines provided recommendations for sick day management largely based on expert consensus.",
+    "a single randomised trial reported no significant association between sick day protocols and change in kidney function, AKI incidents or risk of hospitalisation"
+   ]
+  },
+  {
+   "key": "guidelines",
+   "where": "Results: guidelines",
+   "anchor": "In addition to the original studies identified above, seven guidelines",
+   "marks": [
+    "None of the guidelines clearly indicated the evidence base that was considered and only four provided a clear rationale for their recommendations."
+   ]
+  }
+ ]
+}

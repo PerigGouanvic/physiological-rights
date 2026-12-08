@@ -1,0 +1,18 @@
+{
+ "sid": "out-2018",
+ "short": "Out et al., 2018 (HOME trial, MMA)",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "whether this reflects tissue B12 deficiency is controversial",
+    "Metformin vs placebo increased MMA at the end of the study (95%CI: 0.019 to 0.055, p=0.001).",
+    "an adverse effect through increasing MMA (0.042 per gram year), resulting in a non-significant net effect",
+    "Metformin not only reduces serum levels of B12, but also progressively increases serum MMA. The increase of MMA in metformin users was associated with significant worsening of the NPS."
+   ]
+  }
+ ],
+ "note": "Post hoc analysis of the HOME trial; the net effect of metformin on the neuropathy score was not significant, because glucose lowering and MMA rise pull in opposite directions."
+}

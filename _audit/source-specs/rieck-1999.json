@@ -1,0 +1,13 @@
+{
+ "sid": "rieck-1999",
+ "short": "Rieck et al., 1999",
+ "note": "Six healthy volunteers, single doses. Confirms the flow-dependent loss seen in rats.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "the thiamine excretion rate doubled from baseline levels",
+    "sustained diuresis of >100 mL/h induces a nonspecific but significant increase in urinary loss of thiamine in human subjects",
+    "Thiamine supplements should be considered in patients undergoing sustained diuresis, when dietary deficiency may be present."
+   ]}
+ ]
+}

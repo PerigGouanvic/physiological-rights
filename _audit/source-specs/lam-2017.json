@@ -1,0 +1,17 @@
+{
+ "sid": "lam-2017",
+ "short": "Lam et al., 2017",
+ "note": "Case-control study in Kaiser Permanente Northern California; association only, patients with known iron-deficiency risk factors excluded. Abstract only read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Both ≥2 years of PPIs (adjusted odds ratio, 2.49; 95% confidence interval, 2.35-2.64)",
+    "decreased after medication discontinuation",
+    "Some of the strongest associations were among persons taking >1.5 pills per day for at least 10 years (odds ratio, 4.27; 95% CI, 2.53-7.21)."
+   ]
+  }
+ ]
+}

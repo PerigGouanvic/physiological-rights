@@ -1,0 +1,16 @@
+{
+ "sid": "leung-2011",
+ "short": "Leung et al., 2011",
+ "note": "Retrospective cohort from two Boston teaching hospitals; the comparison group also developed hyponatraemia at a substantial rate.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "In the exposed group, 66 (30%) developed hyponatremia (sodium ≤130 mmol/L).",
+    "Approximately 3 in 10 patients exposed to thiazides who continue to take them develop hyponatremia."
+   ]
+  }
+ ]
+}

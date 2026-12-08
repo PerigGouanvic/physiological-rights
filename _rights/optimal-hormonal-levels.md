@@ -9,6 +9,8 @@ last_revised: December 2026
 layout: default
 name: Optimal Hormonal Levels
 related:
+- title: 'Drugs: Statins'
+  url: /drugs/statins/
 - title: Right to Measure Insulin
   url: /rights/insulin/
 - title: The Blunder They Called a Refutation

@@ -1,0 +1,11 @@
+{"sid":"wile-2010","short":"Wile & Toth, 2010",
+"note":"Prospective case-control study in a Calgary neuromuscular clinic (59 metformin-exposed vs 63 unexposed patients with diabetic neuropathy); not randomised, and the authors state that a causal relation remains unproven.",
+"excerpts":[
+{"key":"abstract","where":"Abstract","anchor":"Metformin-treated patients had depressed Cbl levels","marks":["Clinical and electrophysiological measures identified more severe peripheral neuropathy in these patients; the cumulative metformin dose correlated strongly with these clinical and paraclinical group differences."]},
+{"key":"conclusion","where":"Abstract, conclusions","anchor":"Metformin exposure may be an iatrogenic cause","marks":["Metformin exposure may be an iatrogenic cause for exacerbation of peripheral neuropathy in patients with type 2 diabetes."]},
+{"key":"mechanism","where":"Introduction","anchor":"Metformin, a biguanide, is perennially reported","marks":["The responsible mechanism has been controversial"]},
+{"key":"unstudied","where":"Introduction","anchor":"Metformin is recommended by the American Diabetes Association","marks":["Despite its wide use and its known effects on Cbl, metformin has not been systematically studied as a potential iatrogenic cause of or contributor to DPN."]},
+{"key":"results","where":"Results","anchor":"Analysis of laboratory testing is summarized in Table 2","marks":["with frank deficiency in 18 patients (31%) compared with 2 (3%) in the non–metformin-treated group"]},
+{"key":"ameliorable","where":"Discussion","anchor":"Metformin-associated Cbl deficiency may contribute to the clinical burden of DPN","marks":["this contribution is both detectable and ameliorable"]},
+{"key":"limits","where":"Discussion","anchor":"The current findings suggest an association among metformin","marks":["further work is needed to prove a direct causal relationship and its mechanism"]}
+]}

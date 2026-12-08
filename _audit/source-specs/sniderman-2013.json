@@ -1,0 +1,32 @@
+{
+ "sid": "sniderman-2013",
+ "short": "Sniderman & Thanassoulis, 2013",
+ "license": "Open access, CC BY.",
+ "note": "Commentary on Schooling et al., 2013.",
+ "excerpts": [
+  {
+   "key": "precursor",
+   "where": "Discussion",
+   "anchor": "Cholesterol is an obligate precursor of sex hormones",
+   "marks": [
+    "Cholesterol is an obligate precursor of sex hormones and statins inhibit HMG CoA reductase, the rate-limiting enzyme in the synthesis of cholesterol."
+   ]
+  },
+  {
+   "key": "rcts",
+   "where": "Background",
+   "anchor": "For so long, statins seemed so simple.",
+   "marks": [
+    "randomized clinical trials (RCTs) are better tests of the benefits than the risks of therapies"
+   ]
+  },
+  {
+   "key": "averages",
+   "where": "Discussion",
+   "anchor": "This meta-analysis is, necessarily, based on the data as originally reported",
+   "marks": [
+    "more extreme changes in plasma testosterone level will occur in an important number of people who take statins"
+   ]
+  }
+ ]
+}

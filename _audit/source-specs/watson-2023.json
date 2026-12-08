@@ -1,0 +1,17 @@
+{
+ "sid": "watson-2023",
+ "short": "Watson et al., 2023 (PAUSE Delphi)",
+ "note": "An expert-consensus (Delphi) exercise, 26 clinicians, mostly Canadian. Consensus, by design, not trial evidence.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Sick day medication guidance (SDMG) involves withholding or adjusting specific medications in the setting of acute illnesses that could contribute to complications such as hypotension, acute kidney injury (AKI), or hypoglycemia.",
+    "There was consensus that renin-angiotensin system inhibitors, diuretics, nonsteroidal anti-inflammatory drugs, sodium/glucose cotransporter 2 inhibitors, and metformin should be temporarily stopped.",
+    "These recommendations may inform the design of future trials of SDMG strategies."
+   ]
+  }
+ ]
+}

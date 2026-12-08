@@ -1,0 +1,13 @@
+{
+ "sid": "rejnmark-2006",
+ "short": "Rejnmark et al., 2006",
+ "note": "RCT of the loop diuretic bumetanide in osteopenic postmenopausal women. Loops, which waste calcium, did the opposite of thiazides: higher bone turnover, lower BMD.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "Compared with placebo, bumetanide decreased BMD by 2% at the total hip and by 1.4% at the whole body.",
+    "Compared with placebo, urinary calcium (+17%) and plasma PTH levels (+9%) increased significantly in response to bumetanide.",
+    "Treatment with loop diuretics affects bone turnover and decreases BMD."
+   ]}
+ ]
+}

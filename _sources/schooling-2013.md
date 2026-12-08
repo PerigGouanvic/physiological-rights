@@ -1,0 +1,37 @@
+---
+sid: "schooling-2013"
+title: "The effect of statins on testosterone in men and women, a systematic review and meta-analysis of randomized controlled trials"
+short: "Schooling et al., 2013"
+authors:
+  - "C Mary Schooling"
+  - "Shiu Lun Au Yeung"
+  - "Guy Freeman"
+  - "Benjamin J Cowling"
+container: "BMC medicine"
+year: "2013"
+volume: "11"
+pages: "57"
+doi: "10.1186/1741-7015-11-57"
+pmid: "23448151"
+pmcid: "PMC3621815"
+license: "Open access, CC BY."
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-08)"
+verified: "2026-12-08"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "In 5 homogenous trials of 501 men, mainly middle aged with hypercholesterolemia, statins lowered testosterone by -0.66 nmol/l"
+      - "Statins may partially operate by lowering testosterone."
+    paras:
+      - "Background"
+      - "Statins are extensively used for cardiovascular disease prevention. Statins reduce mortality rates more than other lipid-modulating drugs, although evidence from randomized controlled trials also suggests that statins unexpectedly increase the risk of diabetes and improve immune function. Physiologically, statins would be expected to lower androgens because statins inhibit production of the substrate for the local synthesis of androgens and statins' pleiotropic effects are somewhat similar to the physiological effects of lowering testosterone, so we hypothesized that statins lower testosterone."
+      - "Methods"
+      - "A meta-analysis of placebo-controlled randomized trials of statins to test the a priori hypothesis that statins lower testosterone. We searched the PubMed, Medline and ISI Web of Science databases until the end of 2011, using '(Testosterone OR androgen) AND (CS-514 OR statin OR simvastatin OR atorvastatin OR fluvastatin OR lovastatin OR rosuvastatin OR pravastatin)' restricted to randomized controlled trials in English, supplemented by a bibliographic search. We included studies with durations of 2+ weeks reporting changes in testosterone. Two reviewers independently searched, selected and assessed study quality. Two statisticians independently abstracted and analyzed data, using random or fixed effects models, as appropriate, with inverse variance weighting."
+      - "Results"
+      - "Of the 29 studies identified 11 were eligible. In 5 homogenous trials of 501 men, mainly middle aged with hypercholesterolemia, statins lowered testosterone by -0.66 nmol/l (95% confidence interval (CI) -0.14 to -1.18). In 6 heterogeneous trials of 368 young women with polycystic ovary syndrome, statins lowered testosterone by -0.40 nmol/l (95% CI -0.05 to -0.75). Overall statins lowered testosterone by -0.44 nmol/l (95% CI -0.75 to -0.13)."
+      - "Conclusions"
+      - "Statins may partially operate by lowering testosterone. Whether this is a detrimental side effect or mode of action warrants investigation given the potential implications for drug development and prevention of non-communicable chronic diseases."
+      - "See commentary article here http://www.biomedcentral.com/1741-7015/11/58"
+---

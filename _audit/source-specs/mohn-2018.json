@@ -1,0 +1,68 @@
+{
+ "sid": "mohn-2018",
+ "short": "Mohn et al., 2018",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5874849/",
+ "license": "Open access, CC BY 4.0.",
+ "note": "Narrative review. Two of the five authors were employed by Nature's Bounty Co., a supplement manufacturer.",
+ "excerpts": [
+  {
+   "key": "b12",
+   "where": "Vitamin B12",
+   "anchor": "Gastric acid is needed to remove B12 from dietary protein",
+   "marks": [
+    "Gastric acid is needed to remove B12 from dietary protein for intestinal absorption.",
+    "The form of vitamin B12 in fortified foods and dietary supplements does not require gastric acid and proteolysis to liberate it from protein binding."
+   ]
+  },
+  {
+   "key": "b12aga",
+   "where": "Vitamin B12",
+   "anchor": "In summary, PPI use has been observed to decrease protein-bound B12",
+   "marks": [
+    "the American Gastroenterological Association’s (AGA) 2017 clinical practice update concluded there is currently insufficient evidence to recommend routine screening of vitamin B12 status or routine supplementation of patients taking PPIs"
+   ]
+  },
+  {
+   "key": "vitc",
+   "where": "Vitamin C",
+   "anchor": "Vitamin C is highly concentrated in gastric juice",
+   "marks": [
+    "Vitamin C is highly concentrated in gastric juice, where it is predominantly found in its biologically active antioxidant form, ascorbic acid (AA)",
+    "In addition to acting as an antioxidant, AA in gastric juice functions to eliminate potentially carcinogenic nitrites from saliva"
+   ]
+  },
+  {
+   "key": "iron",
+   "where": "Iron",
+   "anchor": "Non-heme iron is the predominant form of iron found in plant foods",
+   "marks": [
+    "A few case reports have documented that omeprazole-induced achlorhydria may impair the response to iron supplementation in patients who were previously iron-deficient"
+   ]
+  },
+  {
+   "key": "ironaga",
+   "where": "Iron",
+   "anchor": "In summary, there is some evidence to indicate PPI use may negatively impact iron absorption",
+   "marks": [
+    "the AGA does not currently recommend routine monitoring of iron status"
+   ]
+  },
+  {
+   "key": "calcium",
+   "where": "Calcium",
+   "anchor": "As with the nutrients discussed above, calcium absorption",
+   "marks": [
+    "Recent systematic reviews and meta-analyses of observational studies indicate there may be a modest increased risk of fracture with PPI use, but there is no evidence of a duration or dose–response effect, and the possibility of residual confounding cannot be ruled out"
+   ]
+  },
+  {
+   "key": "zinc",
+   "where": "Zinc",
+   "anchor": "Gastric acid secretion may play a role in intestinal zinc absorption",
+   "until": "Long-term studies are needed to test the effects of chronic PPI use on zinc status",
+   "marks": [
+    "compared with only a 37% increase in those on long-term PPI therapy"
+   ]
+  }
+ ]
+}

@@ -9,6 +9,10 @@ last_revised: November 2026
 layout: default
 name: Iron
 related:
+- title: 'Drugs: Proton pump inhibitors'
+  url: /drugs/proton-pump-inhibitors/
+- title: 'Drugs: ACE inhibitors'
+  url: /drugs/ace-inhibitors/
 - title: The Ferritin Threshold
   url: /editorials/the-ferritin-threshold/
 - title: Behind Every Test, an Industry

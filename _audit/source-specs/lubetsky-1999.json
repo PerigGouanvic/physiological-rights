@@ -1,0 +1,13 @@
+{
+ "sid": "lubetsky-1999",
+ "short": "Lubetsky et al., 1999",
+ "note": "Rat study. Mechanistic: all diuretics tested raised urinary thiamine loss equally, tracking urine flow rather than drug class.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "Urinary thiamine excretion increased in proportion to the incremental doses of diuretic agents",
+    "Urinary flow rate, being the single significant predictor, explained 78% (R2 = 0.78) of the variability in thiamine excretion rates.",
+    "urinary thiamine loss is caused by a nonspecific, flow-dependent mechanism common to all of the diuretics tested"
+   ]}
+ ]
+}

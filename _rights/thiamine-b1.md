@@ -7,6 +7,10 @@ last_revised: November 2026
 layout: default
 name: Vitamin B1 (thiamine)
 related:
+- title: 'Drugs: Diuretics'
+  url: /drugs/diuretics/
+- title: 'Drugs: Metformin'
+  url: /drugs/metformin/
 - title: Right to Adequate Folate Levels
   url: /rights/folate/
 - title: Right to Optimal Vitamin E Status (Full Spectrum)

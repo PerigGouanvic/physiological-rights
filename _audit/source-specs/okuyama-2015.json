@@ -1,0 +1,17 @@
+{
+ "sid": "okuyama-2015",
+ "short": "Okuyama et al., 2015",
+ "note": "A perspective (hypothesis) paper, not a trial; Peter Langsjoen is a co-author. A correction was published in the same journal (2015;8(4):503-5). Its central claim, that statins stimulate atherosclerosis, runs against the conclusions of the large statin outcome trials.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "we present a perspective that statins may be causative in coronary artery calcification",
+    "Statins inhibit the synthesis of vitamin K2, the cofactor for matrix Gla-protein activation, which in turn protects arteries from calcification.",
+    "We propose that current statin treatment guidelines be critically reevaluated."
+   ]
+  }
+ ]
+}

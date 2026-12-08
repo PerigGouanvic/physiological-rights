@@ -1,0 +1,13 @@
+{
+ "sid": "gu-2012",
+ "short": "Gu et al., 2012",
+ "container": "Circulation",
+ "note": "NHANES trend analysis. Cited for the scale and growth of thiazide prescribing in the US.",
+ "excerpts": [
+  {"key": "abstract", "where": "Abstract", "anchor": "abstract",
+   "marks": [
+    "the use of thiazide diuretics, β-blockers, angiotensin-converting enzyme inhibitors, and angiotensin receptor blockers increased by 23%, 57%, 31%, and 100%, respectively",
+    "there was a large increase in the use of multiple antihypertensive agents (from 36.8% to 47.7%, P(trend)<0.01)"
+   ]}
+ ]
+}

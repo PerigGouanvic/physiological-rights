@@ -1,0 +1,42 @@
+{
+ "sid": "el-sharkawy-2015",
+ "short": "El-Sharkawy et al., 2015 (HOOP)",
+ "license": "Open access (PMC).",
+ "note": "Single-centre UK cohort of 200 emergency admissions; dehydration defined by measured serum osmolality above 300 mOsm/kg.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "Results: a total of 200 participants",
+   "marks": [
+    "a total of 200 participants were recruited at admission to hospital, 37% of whom were dehydrated",
+    "Coordinated efforts are necessary to develop comprehensive hydration assessment tools"
+   ],
+   "until": "Conclusions: HD is common"
+  },
+  {
+   "key": "recognised",
+   "where": "Results",
+   "anchor": "At admission, 69 (37%) participants presented with HD",
+   "marks": [
+    "dehydration was reported clinically by the medical team in only 15 (8%)"
+   ]
+  },
+  {
+   "key": "mortality",
+   "where": "Discussion",
+   "anchor": "HD was associated with 6 times greater risk of in-hospital mortality",
+   "marks": [
+    "HD was associated with 6 times greater risk of in-hospital mortality compared with those euhydrated"
+   ]
+  },
+  {
+   "key": "limits",
+   "where": "Limitations",
+   "anchor": "HD may be a manifestation of disease severity",
+   "marks": [
+    "HD may be a manifestation of disease severity, and an increase in mortality would, therefore, be expected."
+   ]
+  }
+ ]
+}

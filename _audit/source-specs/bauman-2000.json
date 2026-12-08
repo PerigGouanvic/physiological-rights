@@ -1,0 +1,17 @@
+{
+ "sid": "bauman-2000",
+ "short": "Bauman et al., 2000",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "B12-intrinsic factor complex uptake by ileal cell surface receptors is known to be a process dependent on calcium availability",
+    "Oral calcium supplementation reversed the metformin-induced serum holoTCII depression.",
+    "because of a calcium-dependent ileal membrane antagonism, an effect reversed with supplemental calcium"
+   ]
+  }
+ ],
+ "note": "Small study: 14 patients switched from a sulfonylurea to metformin, 7 controls. The calcium reversal has, to this resource's knowledge, not been replicated in a large trial."
+}

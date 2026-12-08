@@ -1,0 +1,16 @@
+{
+ "sid": "ting-2006",
+ "short": "Ting et al., 2006",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Each 1-g/d metformin dose increment conferred an odds ratio of 2.88 (95% confidence interval, 2.15-3.87) for developing vitamin B(12) deficiency (P<.001).",
+    "Among those using metformin for 3 years or more, the adjusted odds ratio was 2.39 (95% confidence interval, 1.46-3.91) (P = .001) compared with those receiving metformin for less than 3 years."
+   ]
+  }
+ ],
+ "note": "Nested case-control study, Hong Kong; deficiency defined on serum B12 alone."
+}

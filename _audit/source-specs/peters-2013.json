@@ -1,0 +1,7 @@
+{"sid":"peters-2013","short":"Peters et al., 2013 (Fremantle Diabetes Study)","note":"Observational cohort, 940 non-insulin-treated patients, single baseline serum magnesium. Metformin monotherapy was of borderline significance after adjustment; the authors note evidence that intracellular magnesium may rise on metformin.",
+"excerpts":[
+{"key":"abstract","where":"Abstract","anchor":"We studied 940 non-insulin-treated patients","marks":["19% of patients were hypomagnesemic (serum magnesium <0.70 mmol/L). Patients on metformin, alone or combined with a sulfonylurea, had lower serum magnesium concentrations than those on diet alone (P<0.05)."]},
+{"key":"complex","where":"Introduction","anchor":"Metformin is widely recommended as first-line treatment for type 2 diabetes from the time of diagnosis","marks":["The influence of metformin on magnesium homoeostasis is, however, complex, with evidence of an increase in intracellular magnesium"]},
+{"key":"adjusted","where":"Results","anchor":"In the most parsimonious multivariate model, serum magnesium as a continuous variable","marks":["After adjusting for these variables, metformin monotherapy was of borderline significance (P = 0.052)"]},
+{"key":"discussion","where":"Discussion","anchor":"The present study shows that hypomagnesemia occurs in 1 in 5","marks":["A relatively low FEMg in the metformin-treated patients suggests renal conservation in the presence of reduced gastrointestinal absorption and/or increased intracellular accumulation."]}
+]}
