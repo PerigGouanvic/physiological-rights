@@ -1,0 +1,26 @@
+{
+ "sid": "leth-moller-2016",
+ "short": "Leth-Møller et al., 2016",
+ "license": "Open access, CC BY-NC (BMJ Open).",
+ "note": "Danish register study, 638,352 people; an observational association, with sodium measured only when someone ordered it.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract, results",
+   "anchor": "An event of hyponatremia occurred in 72 509 individuals and 11.36%",
+   "until": "All antidepressants except mianserin",
+   "marks": [
+    "citalopram 7.8 (CI 7.42 to 8.20)",
+    "All antidepressants except mianserin are associated with hyponatremia."
+   ]
+  },
+  {
+   "key": "measured",
+   "where": "Results",
+   "anchor": "During follow-up, 60.28%",
+   "marks": [
+    "only 31% had p-sodium measured within the first 6 months after initiation of treatment"
+   ]
+  }
+ ]
+}

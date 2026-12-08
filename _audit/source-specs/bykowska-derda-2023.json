@@ -1,0 +1,24 @@
+{
+ "sid": "bykowska-derda-2023",
+ "short": "Bykowska-Derda et al., 2023",
+ "license": "Open access, CC BY 4.0 (Foods, MDPI).",
+ "excerpts": [
+  {
+   "key": "bioavailable",
+   "where": "Introduction",
+   "anchor": "There have also been some reports suggesting that the mineral content of water",
+   "marks": [
+    "Thanks to their ionized forms, both calcium (Ca2+) and magnesium (Mg2+) may be more bio-available than some of the forms of these elements in food"
+   ]
+  },
+  {
+   "key": "conclusion",
+   "where": "Conclusions",
+   "anchor": "In conclusion, hard water seems to have a protective effect",
+   "marks": [
+    "According to WHO, the recommended drinking-water hardness is between 50 and 500 mg/L CaCO3",
+    "due to numerous confounding factors in the studies, this information should be taken with caution"
+   ]
+  }
+ ]
+}

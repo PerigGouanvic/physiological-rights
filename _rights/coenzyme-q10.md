@@ -9,6 +9,8 @@ last_revised: December 2026
 layout: default
 name: Coenzyme Q10
 related:
+- title: 'Drugs: Statins'
+  url: /drugs/statins/
 - title: 'John, 68: A Model Case'
   url: /critique/john-68-a-model-case/
 - title: Right to Adequate Glutathione

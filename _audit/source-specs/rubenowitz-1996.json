@@ -1,0 +1,15 @@
+{
+ "sid": "rubenowitz-1996",
+ "short": "Rubenowitz et al., 1996",
+ "note": "Case-control design using death registers; controls were men who died of cancer.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "For the group with the highest levels of magnesium in drinking water, the odds ratio adjusted for age and calcium level was 0.65 (95 percent confidence interval 0.50-0.84). There was no such relation for calcium."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "sid": "nnr-water-2023",
+ "short": "Nordic Nutrition Recommendations, 2023",
+ "license": "Open access, CC BY 4.0 (Food & Nutrition Research).",
+ "note": "A scoping review commissioned for the Nordic Nutrition Recommendations 2023. It reports the EFSA 2010 adequate intakes, whose original opinion could not be fetched from this machine.",
+ "excerpts": [
+  {
+   "key": "efsa",
+   "where": "Guidelines from other bodies",
+   "anchor": "The EFSA set the AI for total water",
+   "marks": [
+    "The EFSA set the AI for total water between 2.0 and 2.5 L per day for adult women and men, respectively"
+   ]
+  },
+  {
+   "key": "nasem",
+   "where": "Guidelines from other bodies",
+   "anchor": "NASEM found that the evidence is insufficient",
+   "marks": [
+    "NASEM found that the evidence is insufficient to establish water intake recommendations as a means to reduce the risk of chronic diseases"
+   ]
+  },
+  {
+   "key": "variance",
+   "where": "Requirements",
+   "anchor": "Large between- and within-subject variances",
+   "marks": [
+    "Most healthy people meet their daily hydration needs by letting thirst be their guide.",
+    "the requirement for fluids shows considerable inter-individual variations"
+   ]
+  },
+  {
+   "key": "thirst",
+   "where": "Thirst",
+   "anchor": "Water intake and fluid balance are regulated by physiological",
+   "marks": [
+    "Several factors influence the onset of thirst, including blood pressure, blood volume, AVP, and angiotensin II",
+    "Older adults (>65 years) experience reduced thirst and water intake"
+   ]
+  },
+  {
+   "key": "vulnerable",
+   "where": "Intake",
+   "anchor": "The data on water intake in Nordic and Baltic countries is lacking",
+   "marks": [
+    "It is likely that the most vulnerable population group are older adults"
+   ]
+  }
+ ]
+}

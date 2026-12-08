@@ -1,0 +1,17 @@
+{
+ "sid": "hooper-2015",
+ "short": "Hooper et al., Cochrane, 2015",
+ "note": "Cochrane diagnostic test accuracy review; 24 studies, most contributed as raw datasets. One co-author (Stookey) declared research funding from Nestle Waters and Danone Waters.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "There was sufficient evidence to suggest that several stand-alone tests often used to assess dehydration in older people (including fluid intake, urine specific gravity, urine colour, urine volume, heart rate, dry mouth, feeling thirsty and BIA assessment of intracellular water or extracellular water) are not useful",
+    "Individual tests should not be used in this population to indicate dehydration; they miss a high proportion of people with dehydration, and wrongly label those who are adequately hydrated.",
+    "We assessed 67 tests"
+   ]
+  }
+ ]
+}

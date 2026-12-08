@@ -1,0 +1,16 @@
+{
+ "sid": "stookey-2005",
+ "short": "Stookey, 2005",
+ "note": "Tonicity is calculated from sodium, potassium and glucose, not measured. The author has received unrestricted research funding from Nestle Waters and Danone Waters (declared in the 2015 Cochrane review); funding for this paper is not stated in the abstract.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Mild and overt hypertonicity were observed in 40% and 20% of the sample, respectively.",
+    "Hypertonicity was associated with greater total water intake in younger adults, but decreased intake in older adults."
+   ]
+  }
+ ]
+}

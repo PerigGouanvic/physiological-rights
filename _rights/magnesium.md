@@ -7,6 +7,10 @@ last_revised: November 2026
 layout: default
 name: Magnesium
 related:
+- title: 'Drugs: Proton pump inhibitors'
+  url: /drugs/proton-pump-inhibitors/
+- title: 'Drugs: Diuretics'
+  url: /drugs/diuretics/
 - title: The Life We Call Normal
   url: /editorials/the-life-we-call-normal/
 - title: The Hunger We Don't See

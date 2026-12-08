@@ -1,0 +1,44 @@
+{
+ "sid": "meier-2014",
+ "short": "Meier et al., 2014",
+ "license": "Open access (PMC author manuscript).",
+ "note": "Quotes General Comment No. 15 (2002) and General Assembly resolution 64/292 (2010) verbatim; the primary UN documents could not be fetched from this machine.",
+ "excerpts": [
+  {
+   "key": "need",
+   "where": "Abstract",
+   "anchor": "On July 28, 2010, the United Nations",
+   "marks": [
+    "768 million people lacking access to improved drinking water"
+   ]
+  },
+  {
+   "key": "gc15",
+   "where": "Human rights for water and sanitation",
+   "anchor": "Identifying water as an independent human right",
+   "until": "to ensure access to the minimum essential amount of water",
+   "marks": [
+    "[t]he human right to water entitles everyone to sufficient, safe, acceptable, physically accessible and affordable water for personal and domestic uses",
+    "to ensure access to the minimum essential amount of water that is sufficient and safe for personal and domestic uses to prevent diseases"
+   ]
+  },
+  {
+   "key": "resolution",
+   "where": "Human rights for water and sanitation",
+   "anchor": "Recognizes the right to safe and clean drinking water and sanitation as a human right",
+   "until": "Calls upon States and international organizations",
+   "marks": [
+    "Recognizes the right to safe and clean drinking water and sanitation as a human right that is essential for the full enjoyment of life and all human rights",
+    "safe, clean, accessible and affordable drinking water and sanitation for all"
+   ]
+  },
+  {
+   "key": "local",
+   "where": "Local practice",
+   "anchor": "Among the interviews in country case studies",
+   "marks": [
+    "local operators and members of water boards almost universally believed that human rights had no concrete effect on the management of water and sanitation systems"
+   ]
+  }
+ ]
+}
