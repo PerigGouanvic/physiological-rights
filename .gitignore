@@ -16,3 +16,6 @@ kb/**/__pycache__/
 kb/**/*.pyc
 .env
 .local-build.yml
+
+# Lab build output
+_lab/_build/
