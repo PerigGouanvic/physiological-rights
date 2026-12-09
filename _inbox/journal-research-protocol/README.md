@@ -107,6 +107,10 @@ pas comme de la preuve : vérifier ensuite sur PubMed (eutils).
 ## À faire
 
 - [ ] Poser les groupes à Kagi, un par un ou par lots selon le plan.
+- [x] Groupe 5 posé et vérifié le 9 déc. → `_lab/08-ascorbate-concentration-tissulaire/`
+      (brut, `01-verification.md`). Le rapport tronque les réserves favorables de ses
+      sources (plateau sans la phrase sur 250 µM, liposomal sans « over that of », Ginter
+      sans sa conclusion) ; la physique de SVCT2 tient, le plafond supposé non.
 - [ ] Verser chaque réponse en brut dans `_lab/` (sous-dossier par thème), horodatée.
 - [ ] Vérifier chaque référence citée par le moteur sur PubMed (eutils) avant de la retenir.
 - [ ] Repérer les groupes mûrs pour devenir un article du journal (9, 4, 5 et 6 semblent

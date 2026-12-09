@@ -83,6 +83,9 @@ Voir le développement dans la conversation. Résumé :
   reste à démêler.
   (b) Un effet d'épargne : un ascorbate plasmatique massif neutralise les oxydants avant
   qu'ils n'atteignent l'organe, ce qui protège sa réserve sans la remplir.
+- **Suite (groupe 5, 9 déc.)** : `_lab/08-ascorbate-concentration-tissulaire/01-verification.md`.
+  Sur la plage orale atteignable (51 → 220–250 µM), le flux SVCT2 (Km 30) gagne ~40 %,
+  pas « presque rien » ; les compartiments sans SVCT2 suivent le plasma (×3).
 
 ## 5. Le DHA comme voie d'urgence (Perig, 9 déc.)
 

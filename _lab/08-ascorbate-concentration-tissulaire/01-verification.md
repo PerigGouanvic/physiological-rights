@@ -1,0 +1,222 @@
+# Vérification : groupe 5, concentration tissulaire, SVCT2, AUC contre Cmax
+
+Matériau : rapport Kagi du 9 déc. 2026, versé tel quel dans
+`brut/kagi-2026-12-09-groupe-05.md`.
+
+Vérification du 9 déc. 2026 (session cloud) : PubMed (eutils), et textes intégraux PMC pour
+trois sources. **Lu en texte intégral (passages ciblés, pas lecture complète)** :
+Lykkesfeldt 2019, Harrison & May 2009, Davis 2016. **Vu au résumé** : Ginter 1979,
+Viscovich 2004, Møller 2004, Schleicher 2009. Le reste n'a été vérifié qu'en existence
+(titre, auteurs, revue). KB et Reddit hors service dans cette session.
+
+Légende : **OK** · **FAUX** · **INEXACT** (vrai en partie, tronqué, mal attribué) ·
+**AJOUT** (absent de la source citée) · **NON VÉRIFIÉ**.
+
+---
+
+## 0. La question de Perig : le rapport est-il orienté par « la supplémentation ne sert à rien » ?
+
+**Pour le rapport, oui, et c'est démontrable référence par référence.** Chaque fois qu'une
+source contient une réserve favorable à la supplémentation, le rapport la perd. Deux fois sur
+cinq, la revue intermédiaire (Lykkesfeldt 2019) penchait déjà dans ce sens, et le moteur a
+accentué la pente (§1).
+
+**Pour les auteurs des sources, en partie seulement.** Ce qu'on peut documenter, c'est le
+vocabulaire (« saturation », « supraphysiological »,
+« benefits have yet to be documented ») et un compte rendu sélectif. Lykkesfeldt rend
+compte d'un essai dont il est coauteur (Viscovich 2004) sans en donner le résultat
+significatif, ni le résultat fonctionnel publié sur le même essai (Møller 2004). L'intention,
+elle, ne se documente pas. L'origine de la conclusion est connue : Levine 1996, une étude
+conçue pour fixer une ANR, conclut que « daily doses above 400 mg have no evident value ». La
+question posée (quelle dose sature un volontaire sain préalablement déplété ?) exclut par
+construction la question de Perig : de quoi a besoin un tissu sous charge oxydante ?
+
+**Deux nuances contre la lecture de Perig** (§4) :
+1. La question 3 du groupe demandait elle-même des données montrant qu'au-delà d'un plancher,
+   monter le plasma n'augmente presque pas la captation. C'était l'hypothèse des notes §4. Le
+   rapport a répondu à la question posée. L'orientation se loge ailleurs : dans le **plafond**
+   supposé.
+2. La section AUC du rapport (§4 du rapport) **soutient** la logique des prises fréquentes :
+   « duration becomes the only lever ». Elle rejoint Hickey et Cathcart sur le régime. Le
+   rapport ne dit pas « inutile », il dit « le bolus est inutile » ; puis il fixe le plancher
+   trop bas (60–100 µM).
+
+Distinction de `CLAUDE.md` : la revue dit « l'évidence est faible » (« yet to be
+documented ») ; le moteur en fait « le mainstream désapprouve » (« no measured benefit »,
+« hard ceiling »).
+
+---
+
+## 1. La chaîne de citation : où le biais entre
+
+| Affirmation du rapport | Ce que dit la revue citée | Ce que dit la source primaire | Verdict |
+|---|---|---|---|
+| « The oral route hits a hard ceiling […] Plasma plateaus at ~70–80 µM » (§3.5) | Lykkesfeldt 2019, même paragraphe : « It may be possible to exceed the homeostatic saturation level of 70–80 µM by several fold through multiple daily gram doses of vitC. […] a dose of 2 g of vitC given three times a day is likely to result in a steady state plasma concentration of about 250 µM » | Padayatty 2004 : 1,25 g oral → pic 134,8 µM ; 3 g toutes les 4 h → 220 µM (modèle). Hickey 2008 : max Biolab 220 µM sur ~15 000 mesures ; creux matinaux 100–150 µM chez deux usagers de longue date | **INEXACT (troncature)**. Le moteur garde le plateau et coupe la phrase suivante de sa propre source |
+| Liposomal 4 g : « no measured benefit on ischemia-reperfusion lipid peroxidation » (§4) | « no beneficial effect on ischemia-reperfusion-induced oxidative stress was observed on lipid peroxidation **over that of the non-encapsulated dose** of vitC » | Davis 2016, texte intégral : « Forearm ischemia–reperfusion […] increased circulating TBARS […] (P < 0.03); **this increase was prevented by all of the vitamin C treatments** and was unaffected by mode of delivery. » Donc 4 g oral ordinaire protège autant que l'IV | **FAUX**. La revue disait « pas mieux que l'oral ordinaire », le moteur en fait « pas de bénéfice ». La source primaire montre un bénéfice des trois formes |
+| Libération prolongée : « no significant difference in exposure or other PK variables » (§4) | Même formule (« neither at study start nor after 4 weeks ») | Viscovich 2004 (résumé) : « The fluctuation of ascorbic acid plasma concentrations decreased significantly (P = 0.003) » avec la forme prolongée. Møller 2004, **même essai** : la forme prolongée réduit davantage et plus durablement les lésions oxydatives de l'ADN des cellules mononucléées ; « differences in plasma vitamin C levels at steady state could not explain the difference » | **INEXACT, déjà dans la revue**. La fluctuation est une variable PK et elle diffère. Le résultat fonctionnel, qui va dans le sens de la thèse « durée plutôt que pic », est omis. Lykkesfeldt est coauteur des deux papiers |
+| Cobaye : régime mélangé > « an alternative (intermittent) regimen » (§4) | (non cité via la revue) | Ginter 1979 (résumé) : régime mélangé > **une prise orale par jour** ; 0,5 % p/p → état « close to maximal tissue steady-state levels » ; à 0,5 %, meilleure transformation du cholestérol en acides biliaires et lipides sériques et hépatiques plus bas qu'à 0,05 % ; « **Maximal tissue steady-state levels of vitamin C are probably optimal for the guinea pigs' health** » | **INEXACT (omission)**. Le moteur garde la comparaison et coupe la conclusion fonctionnelle. 0,5 % p/p = 5 000 mg/kg d'aliment, plus de 3× la dose la plus haute de Hasselholt 2015 (1 500 mg/kg), étude sur laquelle repose la « saturation précoce » du cerveau et des surrénales |
+| « guinea-pig in vivo work shows tissue refilling is governed by sustained plasma status rather than transient peaks [^2] » | Lykkesfeldt dit seulement que cerveau et surrénales sont « the fastest to re-establish homeostasis » (réf. Hasselholt 2015) | — | **AJOUT**. Rien sur pic contre soutenu dans la source. L'ajout va dans le sens de la thèse, il n'est pas pour autant étayé |
+| Cerveau : « at most ~20% », « difficult if not impossible » (§3.4) | Harrison & May 2009, conclusion : citation **exacte**, sans référence à cet endroit | Même phrase : « larger relative increases may occur if significant oxidant stress has caused localized ascorbate deficiency ». Même revue : l'ischémie-reperfusion **augmente l'ARNm de SVCT2** dans les neurones et la glie ; la glie sans SVCT2 dépend du DHA ; malades d'Alzheimer à ascorbate plasmatique et LCR bas « despite adequate nutritional intake » ; déficit striatal des souris Huntington corrigé par injections d'ascorbate | **OK (citation) / sélectif (contexte)**. L'exception, qui est le cas clinique, passe en subordonnée. La régulation à la hausse du transporteur est omise |
+| « above ~500 mg/day the renal excretion coefficient is ~1, so surplus is excreted quantitatively » (§3.5) | « ranges from 0 to 1 depending on the individual's vitC status » | Levine 1996 | **OK** pour le chiffre. La lecture « gaspillé » ignore que l'excrétion suppose le plancher tenu (notes §2) |
+
+**Ce qui se répète.** Dans aucun cas le moteur n'invente une donnée défavorable. Il coupe la
+réserve favorable : plateau sans la phrase sur 250 µM, liposomal sans « over that of »,
+Ginter sans sa conclusion, libération prolongée sans le résultat de Møller. C'est le
+mécanisme de la leçon 2 de `METHODE.md`, mais inversé : ici ce sont les concessions des
+sources qui disparaissent.
+
+---
+
+## 2. Erreurs de raisonnement internes au rapport
+
+a. **Contradiction sur la saturation.** §2 : SVCT2 « already ~50–70% occupied at a normal
+   plasma level ». Bottom line : « intracellular concentrating capacity is saturated at
+   ordinary plasma levels ». Un transporteur occupé à 50–70 % garde 30–50 % de marge sur son
+   Vmax. Harrison & May écrivent eux-mêmes que le Km (20–40 µM) « corresponds well to plasma
+   ascorbate concentrations of 30–60 µM », c'est-à-dire que le système est calé sur la zone
+   où il **répond**.
+
+b. **Glissement du rapport vers la concentration absolue.** « A higher plasma concentration
+   does not raise the achievable intracellular/plasma ratio. » C'est trivialement vrai (le
+   rapport baisse quand le plasma monte), mais la question porte sur la concentration
+   intracellulaire absolue. Si la perte cellulaire (efflux et consommation) est
+   d'ordre 1, la teneur à l'état stationnaire est proportionnelle au flux d'entrée :
+   +26 % de flux donne +26 % de teneur (§3).
+
+c. **Gradient thermodynamique contre cinétique.** « The gradient is set by the Na⁺
+   electrochemical potential » contredit la phrase suivante (« Efflux and consumption set the
+   steady state »). Calcul de Claude, avec des valeurs ioniques de manuel (Na⁺ 145/12 mM,
+   −70 mV, 2 Na⁺ pour 1 ascorbate) : le plafond thermodynamique est d'environ **2 000×**, alors
+   que les rapports observés atteignent au plus ~200×. L'état stationnaire est donc cinétique,
+   et il dépend de l'apport.
+
+d. **Population supposée au plancher.** Le rapport traite 50–80 µM comme l'état par défaut
+   (« sufficiency states do not [respond] »). NHANES 2003–2004 (Schleicher 2009) : moyenne
+   51,4 µM ; fumeurs 35,2 (hommes) et 38,6 µM (femmes) ; carence (< 11,4 µM) 7,1 %. Une
+   large part de la population vit sur la partie raide de la courbe. Même dans le modèle du
+   rapport, atteindre le plancher est déjà une affaire de supplémentation pour elle.
+
+e. **La surrénale, un non sequitur.** De « le pool surrénalien répond à la demande (ACTH) »,
+   le rapport tire « plus qu'à l'apport au-dessus d'un plancher modeste ». Or un pool
+   déplétable et régulé se recharge entre deux sollicitations, et la vitesse de recharge
+   dépend de l'apport (concentration × durée). Sous stress répété, c'est elle qui compte. Le
+   dosage de Sayers prouve que le pool se vide ; il ne dit rien de la vitesse de remplissage.
+
+f. **Le DHA écarté « en conditions normales ».** « plasma DHA is negligible under normal
+   conditions, so it matters mainly in oxidant stress/inflammation ». Ce sont précisément
+   les conditions de la question. Voir notes §5 (auto-ciblage, horloge de l'hydrolyse) et
+   Washko 1993 (14 mM dans le neutrophile activé).
+
+g. **Cible pratique trop basse.** « frequent moderate doses […] that hold plasma at
+   60–100 µM ». C'est sous le **creux** des usagers de longue date chez Hickey 2008
+   (100–150 µM), sous l'estimation de Lykkesfeldt lui-même pour 2 g × 3/j (~250 µM), et sous
+   la moyenne sur 0–4 h après 4 g d'ascorbate de sodium chez Davis 2016 (~108 µM, calcul
+   §3).
+
+---
+
+## 3. Le calcul refait avec les concentrations orales réellement atteignables
+
+Le tableau Michaelis-Menten du rapport est juste, mais il saute de 80 µM à 200 µM puis à 1 mM.
+Le voici refait sur la plage orale établie dans `_inbox/hickey-dynamic-flow/` et
+`_lab/03-…/01-verification.md`. Fraction de Vmax = S/(Km+S). Gain relatif par rapport à
+70 µM (plateau de Levine) et à 51 µM (moyenne NHANES).
+
+| Plasma (µM) | D'où vient le chiffre | Km 30 : fraction | gain /70 | gain /51 | Km 100 : fraction | gain /70 |
+|---|---|---|---|---|---|---|
+| 35–39 | Fumeurs, NHANES 2003–04 | 0,54–0,56 | −23 à −20 % | −15 à −11 % | 0,26–0,28 | −37 à −32 % |
+| 51 | Moyenne NHANES 2003–04 | 0,63 | −10 % | — | 0,34 | −18 % |
+| 70–80 | Plateau stationnaire, Levine 1996 | 0,70–0,73 | — | +11 à +15 % | 0,41–0,44 | — |
+| ~108 | Moyenne 0–4 h après 4 g oral (Davis 2016 ; AUC 7,6 mg/dL·h ÷ 4 h, calcul de Claude) | 0,78 | +12 % | +24 % | 0,52 | +26 % |
+| 100–150 | Creux matinal, usagers de longue date (Hickey 2008, n = 2) | 0,77–0,83 | +10 à +19 % | +22 à +32 % | 0,50–0,60 | +21 à +46 % |
+| 135 | Pic après 1,25 g (Padayatty 2004, mesuré) | 0,82 | +17 % | +30 % | 0,57 | +40 % |
+| 220 | Max Biolab, 15 000 mesures ; modèle Padayatty 3 g/4 h | 0,88 | +26 % | +39 % | 0,69 | +67 % |
+| ~250 | Estimation de Lykkesfeldt 2019, 2 g × 3/j | 0,89 | +28 % | +41 % | 0,71 | +73 % |
+| > 300 | Hunninghake, soutenu (comm. personnelle via Hickey 2008) | 0,91 | +30 % | +44 % | 0,75 | +82 % |
+| ~400 | Pic, 36 g liposomal (Hickey 2008, n = 2) | 0,93 | +33 % | +47 % | 0,80 | +94 % |
+
+Lecture :
+
+1. **Pour un tissu à SVCT2 de haute affinité (Km 30)**, passer de la moyenne de la
+   population (51 µM) à un plancher oral tenu de 220–250 µM augmente le flux d'entrée de
+   ~40 %. Si la perte cellulaire est d'ordre 1, la teneur à l'état stationnaire suit (§2b).
+   C'est modeste, mais ce n'est pas « barely ».
+2. **La colonne Km 100** ne s'applique pas telle quelle au neurone, qui voit le LCR et le
+   liquide interstitiel (200–400 µM), pas le plasma. Elle montre seulement ce qui se passerait
+   pour toute cellule dont le transporteur aurait une affinité plus basse in vivo. Les Km
+   publiés viennent de cellules en culture, et dépendent du Na⁺ et des cations divalents
+   (Godoy 2007, **non vérifié ici**).
+3. **Les compartiments sans SVCT2** suivent le plasma de près : les globules rouges (≈
+   plasma, le meilleur modèle tissulaire selon Hickey 2005), la glie (DHA, 200–400 µM « by
+   analogy to ascorbate content in erythrocytes », Harrison & May). Pour eux, 70 → 220 µM
+   veut dire ×3.
+4. **Sous charge (l'organe est le puits)**, la marge compte plus que la fraction. Si la
+   consommation locale approche le débit maximal de livraison, quelques dizaines de pour cent
+   de livraison en plus peuvent faire la différence entre suivre et se vider. C'est la logique
+   du seuil nernstien de Cathcart (notes §3). **Conjecture**, non testée.
+5. **Le levier « durée » du rapport (§4) joue dans le même sens.** Si le creux reste à
+   100–150 µM au lieu de redescendre à 50, l'intégrale de l'occupation sur 24 h monte,
+   même sans pic.
+
+---
+
+## 4. Ce qui tient dans le rapport, et où Perig doit nuancer
+
+- **La physique de SVCT2 est réelle.** Km 20–40 µM (cultures cellulaires), régulation serrée
+  du cerveau (Harrison & May), saturation précoce chez le cobaye (Hasselholt 2015). Pour les
+  organes concentrateurs sains, le gain marginal d'un plasma plus haut **est** modeste. Les
+  notes §4 l'avaient déjà admis.
+- **Le vrai levier de ces organes est le nombre de transporteurs**, que le rapport cite sans
+  en tirer la suite : il est régulé (à la hausse après ischémie-reperfusion selon Harrison &
+  May ; à la baisse en inflammation, à documenter au groupe 14).
+- **La section AUC converge avec Hickey et Cathcart sur le régime** (fréquence, durée). Le
+  désaccord porte sur la **hauteur du plancher** tenable par voie orale. C'est exactement le
+  litige Levine–Hickey du dossier `hickey-dynamic-flow` : même cinétique, plafond contre flux.
+- **Corrections justes du rapport à garder** : le piège de nomenclature de Sotiriou 2002
+  (titre « Slc23a1 », gène orthologue de SVCT2) ; les érythrocytes comme témoin négatif ; le
+  cerveau en deux étages (plasma → LCR → neurone) ; la mise en garde sur les valeurs en mM
+  anciennes et dépendantes de la méthode.
+
+---
+
+## 5. Inventaire des références du rapport
+
+| Réf. | Identification | Statut |
+|---|---|---|
+| [^1] | May JM, « The SLC23 family of ascorbate transporters… », *Br J Pharmacol* 2011;164:1793–801, PMID 21418192 | **OK (existence)**. Texte non consulté |
+| [^2] | Lykkesfeldt & Tveden-Nyborg, *Nutrients* 2019, PMID 31601028 | **Texte intégral, passages lus.** Voir §1 |
+| [^3] | Patak, Willenberg & Bornstein, *Endocr Res* 2004;30:871–5, PMID 15666839 | **OK (existence)** |
+| [^4] | Harrison & May, *Free Radic Biol Med* 2009, PMID 19162177 (PMC2649700) | **Texte intégral, passages lus.** Citations exactes ; voir §1 |
+| [^5] | Ito et al., *Sci Rep* 2019;9:372, PMID 30674957 (humeur aqueuse) | **OK (existence)**. Valeur non vérifiée |
+| [^6] | Du, Cullen & Buettner, *BBA* 2012;1826:443–57, PMID 22728050 | **OK (existence)**. Valeurs leucocytaires non vérifiées |
+| [^7] | May JM, *Subcell Biochem* 2012;56:85–103, PMID 22116696 | **OK (existence)**. Valeur plaquettaire non vérifiée |
+| [^8] [^12] | Bürzle et al., *Mol Aspects Med* 2013;34:436–54, PMID 23506882 | **OK (existence)**. Km SVCT1 ~70 µM non vérifié |
+| [^9] | Tsukaguchi et al., *Nature* 1999;399:70–5, PMID 10331392 | **OK (existence)** |
+| [^10] [^11] | Sotiriou et al., *Nat Med* 2002;8:514–7, PMID 11984597 | **OK.** Titre « Slc23a1 » confirmé ; cohérent avec les notes §5 |
+| [^13] | Ginter, Bobek & Vargová, *Nutr Metab* 1979;23:217–26, PMID 424088 | **Résumé lu.** Conclusion omise par le rapport (§1) |
+| [^14] | Sayers, Sayers & Woodbury, *Endocrinology* 1948;42:379–93, PMID 18863962 | **OK (existence)** |
+| [^15] | Thèse de doctorat, McGill (Clayman) | **NON VÉRIFIÉ** (littérature grise). Le « 0,15–2,5 µg/100 g » en dépend |
+| (via [^2]) | Davis et al., *Nutr Metab Insights* 2016;9:25–30, PMID 27375360 | **Texte intégral, passages lus.** Financement : Empirical Labs (fournisseur des liposomes) ; un auteur vend de la vitamine C liposomale. Le résultat fonctionnel (liposomal pas meilleur que l'oral ordinaire) va **contre** l'intérêt du financeur |
+| (via [^2]) | Viscovich, Lykkesfeldt & Poulsen, *Clin Nutr* 2004;23:1043–50, PMID 15380894 | **Résumé lu.** 2 × 250 mg/j, fumeurs, 4 sem. |
+| (ajout) | Møller et al., *Eur J Nutr* 2004;43:267–74, PMID 15309445 | **Résumé lu.** Même essai que Viscovich ; absent du rapport et de la revue |
+| (ajout) | Schleicher et al., *Am J Clin Nutr* 2009;90:1252–63, PMID 19675106 | **Résumé lu.** NHANES 2003–04 |
+
+Non revérifiés dans le rapport : valeurs du corps jaune, de l'hypophyse et de l'humeur
+aqueuse ; Km SVCT1 de 70 µM ; le « rectilinear » du dosage de Sayers.
+
+---
+
+## 6. Reste à faire
+
+- [ ] **Perig** : dire si l'hypothèse de `00-fiche.md` est la bonne formulation.
+- [ ] Lire Hasselholt 2015 en entier (doses, tissus autres que cerveau et surrénales,
+      courbes de Hill) et confronter à Ginter 1979 (0,5 % p/p, plus de 3× plus haut).
+      Ginter 1979 : texte intégral à demander (Karger) si Perig l'a.
+- [ ] Lire Møller 2004 et Viscovich 2004 en entier : amplitude de la fluctuation, effet sur
+      l'ADN, et ce que Lykkesfeldt en dit ailleurs.
+- [ ] Chercher des données de **vitesse de recharge** tissulaire selon le niveau plasmatique
+      soutenu (cobaye, souris Gulo-/-). C'est la donnée qui manque pour trancher le §2e.
+- [ ] Régulation de SVCT2 : hausse après ischémie-reperfusion (réf. 91 de Harrison & May, à
+      tracer) ; baisse en inflammation (groupe 14).
+- [ ] Godoy 2007 (dépendance du Km de SVCT2 au Na⁺ et aux cations divalents) : à vérifier.
+- [ ] Recoupements KB et Reddit sur la machine de Perig (hors service en session cloud).
