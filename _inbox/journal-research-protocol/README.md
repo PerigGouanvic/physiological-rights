@@ -1,0 +1,65 @@
+# Protocole de recherche — base documentaire du Journal of Ascorbate Research
+
+> Statut : **protocole de recherche**, établi le 9 déc. 2026.
+> Treize groupes de questions longues et multi-aspects, destinées à être posées à un
+> moteur de recherche assisté (Kagi), puis versées en brut dans `_lab/` et passées à la
+> vérification PubMed, selon la méthode de `_lab/METHODE.md`.
+>
+> Objectif large : ces groupes couvrent les mécanismes abordés dans la session du 9 déc.
+> et peuvent servir d'ossature au journal. Plusieurs touchent à des mécanismes
+> remarquables (livraison locale par le DHA, auto-ciblage sur le lieu de l'oxydation,
+> ouverture du CFTR par l'ascorbate) que le journal entend faire ressortir.
+>
+> Les questions complètes (en anglais, pour une meilleure couverture de la littérature)
+> ont été produites dans la conversation. Ce fichier en garde le plan et les références
+> d'ancrage, pour ne pas perdre le travail si la session se ferme.
+
+## Consigne commune à tous les groupes
+
+Chaque question demande : sources primaires avec DOI/PMID ; distinction entre établi,
+contesté et seulement affirmé ; et, là où c'est pertinent, de distinguer un effet aigu
+(minutes-heures) d'un effet lent (jours). Traiter les résultats du moteur comme des leads,
+pas comme de la preuve : vérifier ensuite sur PubMed (eutils).
+
+## Les treize groupes
+
+1. **Pharmacocinétique : flux contre concentration.** Demi-vies 8-40 j / 30 min, seuil
+   ~70 µM, recalcul NIH par Hickey, réponses de Levine hors PLoS. (Levine 1996 PNAS ;
+   Padayatty 2004 ; Hickey & Roberts 2005, 2008.)
+2. **Absorption, tolérance intestinale, seuil 10 g vs 30 g.** Biodisponibilité par dose,
+   fractionnement, hausse ×10 de la tolérance en maladie, diarrhée osmotique, argument
+   nernstien de Cathcart 1991.
+3. **Donneur d'électrons non limité en débit.** Plafond NADPH (voie des pentoses, G6PD),
+   comparaison en moles livrables avec NAC/GSH/lipoïque, radical ascorbyle, recyclage du
+   tocophérol.
+4. **Le DHA : recyclage, transport GLUT, hydrolyse, livraison locale.** Vera 1993, May
+   1997, Washko 1993 (14 mM dans le neutrophile), Agus 1997 (BHE), Bode 1990 (hydrolyse).
+   Faire ressortir l'auto-ciblage.
+5. **Concentration tissulaire : SVCT2, cerveau, surrénale, AUC vs Cmax.** Gradients mM,
+   Km de SVCT2, saturation précoce, repletion par la durée, Sotiriou 2002.
+6. **Voies respiratoires : CFTR, liquide de surface, fumée.** Fischer 2004, Sloane 2012,
+   dosages dans le lavage broncho-alvéolaire, Hemilä (bronchoconstriction).
+7. **Cofacteurs du recyclage.** Sélénium (thiorédoxine réductase, May 1997), B2 (FAD),
+   B3 (NAD, PARP), acide lipoïque (navette NADH), NAC/whey, re-réduction de l'ascorbyle.
+8. **Oxalate et sécurité.** Fraction convertie en oxalate, calculs rénaux (cohortes),
+   G6PD, surcharge en fer, interférences de laboratoire.
+9. **Histoire, archives, débat Levine-Hickey et indexation.** Refus d'indexation du
+   J Orthomol Med, titres grand public indexés, débat web 2000-2010, livres de Hickey,
+   Donaldson 2007. (Voir aussi `_inbox/hickey-dynamic-flow/indexation-medline-temoignage.md`.)
+10. **Surrénale, cortisol, axe du stress.** Dosage de Sayers, co-sécrétion sous ACTH,
+    réponse au stress, et distinction nette d'avec la notion profane d'« adrenal fatigue ».
+11. **Ascorbate liposomal et les hautes valeurs plasmatiques.** 220 / 318 / 400 µM : ce
+    qui est mesuré, projeté, ou communication personnelle ; Hickey-Roberts-Miller 2008.
+12. **Klenner, Riordan, usage antiviral et clinique à hautes doses.** Klenner (séries de
+    cas), mécanisme pro-oxydant IV (Chen 2005), sepsis (CITRIS-ALI, Marik, LOVIT 2022),
+    distinction stricte IV pic pro-oxydant / oral soutenu réducteur.
+13. **Globules rouges et réseau de recyclage dans le modèle de Hickey.** Cytochrome b561,
+    réduction extracellulaire (May), argument GR plutôt que GB comme modèle tissulaire.
+
+## À faire
+
+- [ ] Poser les groupes à Kagi, un par un ou par lots selon le plan.
+- [ ] Verser chaque réponse en brut dans `_lab/` (sous-dossier par thème), horodatée.
+- [ ] Vérifier chaque référence citée par le moteur sur PubMed (eutils) avant de la retenir.
+- [ ] Repérer les groupes mûrs pour devenir un article du journal (9, 4, 5 et 6 semblent
+      les plus avancés).
