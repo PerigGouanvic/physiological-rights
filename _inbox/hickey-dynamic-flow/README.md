@@ -80,6 +80,11 @@ est donc de première main, sauf mention « secondaire ».
 
 Cette asymétrie se raconte **sans endosser ni l'un ni l'autre modèle**. C'est le sujet.
 
+- **Ne pas** opposer « Cathcart indexé » et « Hickey non indexé ». *Medical Hypotheses*
+  (Cathcart 1985, 1991) était à l'époque une revue sans relecture externe par construction,
+  et son indexation ne prouve aucun examen critique. Le refus d'indexer le *J Orthomol Med*
+  est l'épisode à documenter : voir `indexation-medline-temoignage.md`.
+
 ## Le point qui sert la thèse de Perig : « avec de la patience, on monte plus haut »
 
 Le souvenir de Perig est cohérent avec le modèle. Logique du dynamic flow : **au-dessus
@@ -157,6 +162,8 @@ pas la trancher.
 
 ## Témoignage de Perig (à documenter)
 
+- Souvenir sur le refus d'indexation MEDLINE du *J Orthomol Med*, consigné le 9 déc. avec
+  des pistes de recherche : `indexation-medline-temoignage.md`.
 - Perig a suivi le débat Levine / Hickey **sur les sites web de l'époque** (avant les
   blogs). Témoin direct d'une controverse qui s'est largement jouée hors des revues.
 - À recueillir et dater : quels sites (Vitamin C Foundation ? listes de diffusion ?),
@@ -190,6 +197,13 @@ pas la trancher.
       → fait le 9 déc. (PDF fournis par Perig). Fiches `_sources/hickey-roberts-cathcart-2005.md`
       et `_sources/hickey-roberts-miller-2008.md` créées.
 - [ ] Recueillir et dater le témoignage de Perig sur le débat web (sites, arguments, refus).
+      Premier jet consigné le 9 déc. : `indexation-medline-temoignage.md`. Pistes : OMNS,
+      Wayback Machine, LSTRC, NLM Catalog.
+- [x] ~~Lire Cathcart 1985 et 1991~~ : faits le 9 déc. Fiches `_sources/cathcart-1985.md`
+      et `_sources/cathcart-1991.md` créées.
+- [ ] Raisonnements de la session (pesée « nonrate-limited », seuil 10/30 g, AUC des
+      organes, tension SVCT2) : `notes-raisonnement-2026-12.md`. La tension du §4 reste ouverte.
+- [ ] Lire Agus 1997 en entier (DHA, GLUT1, barrière hémato-encéphalique) : PMC508490, accessible.
 - [ ] Créer les fiches `_sources/` manquantes : Hickey-Roberts 2005 (PLOS, PMID 16173838)
       et la réponse Hemilä-Douglas 2005 (e309).
 - [ ] Décider la forme de la pièce JAR (voir ci-dessous) et la rédiger.
