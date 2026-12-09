@@ -313,6 +313,42 @@ posent la vraie question ouverte — le chargement tissulaire sous plasma oral s
 
 ## 6. Reste à faire
 
+**Prioritaire — erreur dans une page publiée.**
+- [ ] `_rights/vitamin-c.md` cite Hasselholt à l'appui d'un « scurvy of the brain » : **lecture à
+      l'envers**. Le cerveau est l'organe le **plus protégé** de Hasselholt (garde ¼–½ quand les
+      autres tombent à 1/6) — c'est le **contre-exemple**, pas l'exemple. À corriger : sortir le
+      cerveau de la liste des exemples de scorbut localisé, le poser comme le témoin de l'asymétrie,
+      et déplacer le poids du « scorbut localisé » vers les tissus **non tamponnés** qui, eux,
+      tombent (muqueuse gastrique, tissus collagène-dépendants, retard leucocytaire). La phrase de
+      fond (« le sérum est aveugle au tissu ») reste juste ; c'est le cerveau comme vedette qui est
+      faux. Discuté en session du 9 déc.
+
+**Fils ouverts en conversation (9 déc.), à verser au dépôt la prochaine session.**
+- [ ] Note candidate `_lab/` : **« ce qu'on mesure vraiment in vivo chez l'humain »**. Trois niveaux :
+      (1) vraiment in vivo répétable — plasma/sérum, leucocytes, plaquettes, érythrocytes, **LCR**
+      (Reiber & Ruff 1993, PMID 8261625, **vérifié** : médiane 163 µM, rapport LCR/sérum ~4:1 non
+      linéaire, CV 21 vs 43 % = homéostasie cérébrale) ; (2) in vivo mais chirurgie/biopsie —
+      **cerveau par ¹H-MRS** (Emir/Terpstra 2011, PMID 21834011, **vérifié** ; valeur mM exacte à
+      tirer), microdialyse cérébrale (traumatisés), humeur aqueuse, suc gastrique, muscle, peau ;
+      (3) **pas in vivo** — la table canonique (surrénale ~10 mM, cerveau, foie, rein) = **autopsie**,
+      matrice probable **Yavorsky, Almaden & King 1934** *J Biol Chem* (**non vérifié**, antérieur à
+      MEDLINE ; Perig le connaît peut-être). Point pour la critique des tests : on mesure l'organe le
+      mieux défendu, on est aveugle à ceux qui lâchent. Fiches sources à créer : Reiber 1993, Emir 2011.
+- [ ] **Histoire naturelle post-crise du pool cérébral** = forme clinique du groupe 21. Le ¼–½ de
+      Hasselholt est un **état stationnaire sous apport bas**, pas une trajectoire. La « remontée
+      rapide » (Lykkesfeldt) s'appuie elle-même sur de l'état stationnaire, pas sur un décours
+      chronométré. Expérience manquante : **vitesse de repletion cérébrale selon le plasma tenu**,
+      surtout pour un cerveau **déplété ou enflammé** (où la saturation précoce du cerveau sain ne
+      s'applique pas : Harrison & May, « larger relative increases… localized deficiency » ; SVCT2
+      régulé à la hausse par le stress oxydatif). Chez l'humain : non mesuré.
+- [ ] Nuance §8 à resserrer : la **surrénale** est lumpée avec le cerveau à tort — son Hill **n'a pas
+      convergé** (contenu monte encore à la dose max). « Saturation précoce » est net pour le cerveau,
+      trouble pour la surrénale. Et pour le cerveau, le fond (pas seulement la rhétorique) penche vers
+      le rapport : en santé, pousser le plasma n'ajoute presque rien au contenu cérébral.
+- [ ] Vérifier la dissociation **suc gastrique bas / plasma correct** en gastrite à H. pylori
+      (Schorah/Sobala) — de mémoire, à documenter avant publication.
+
+**Reste du groupe 5.**
 - [ ] **Perig** : dire si l'hypothèse de `00-fiche.md` est la bonne formulation.
 - [x] ~~Lire Hasselholt 2015 et Ginter 1979 en entier~~ → faits le 9 déc. (PDF fournis par
       Perig). Fiches `_sources/hasselholt-2015.md` et `_sources/ginter-1979.md` montées au texte
