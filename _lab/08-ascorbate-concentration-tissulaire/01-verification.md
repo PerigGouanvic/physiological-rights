@@ -137,10 +137,13 @@ Le voici refait sur la plage orale établie dans `_inbox/hickey-dynamic-flow/` e
 
 Lecture :
 
-1. **Pour un tissu à SVCT2 de haute affinité (Km 30)**, passer de la moyenne de la
-   population (51 µM) à un plancher oral tenu de 220–250 µM augmente le flux d'entrée de
-   ~40 %. Si la perte cellulaire est d'ordre 1, la teneur à l'état stationnaire suit (§2b).
-   C'est modeste, mais ce n'est pas « barely ».
+1. **Pour un tissu à SVCT2 de haute affinité (Km 30)**, le repère honnête est le plateau de
+   Levine (70 µM), pas la moyenne de la population. Passer de **70 µM à 220–250 µM augmente
+   le flux d'entrée de ~26–28 %** (et de ~40 % seulement si l'on part de la moyenne NHANES à
+   51 µM, ce qui flatte le chiffre — voir §7). Si la perte cellulaire est d'ordre 1, la teneur
+   à l'état stationnaire suit (§2b). C'est modeste, mais ce n'est pas « barely » : le rapport
+   annonçait « at most ~45% more uptake rate » pour un facteur 12 sur le plasma, et l'omettait
+   ensuite.
 2. **La colonne Km 100** ne s'applique pas telle quelle au neurone, qui voit le LCR et le
    liquide interstitiel (200–400 µM), pas le plasma. Elle montre seulement ce qui se passerait
    pour toute cellule dont le transporteur aurait une affinité plus basse in vivo. Les Km
@@ -203,6 +206,30 @@ Lecture :
 
 Non revérifiés dans le rapport : valeurs du corps jaune, de l'hypophyse et de l'humeur
 aqueuse ; Km SVCT1 de 70 µM ; le « rectilinear » du dosage de Sayers.
+
+---
+
+## 7. Bilan symétrique — ai-je coupé de l'autre côté ?
+
+> L'erreur du rapport n'est pas factuelle, c'est une **direction** : couper toujours la
+> réserve favorable. Le risque, en le réfutant, est de couper toujours la réserve
+> défavorable — la même erreur, inversée. Ce bilan est le contre-poison : pour chaque
+> endroit où j'ai contredit le rapport, je vérifie si j'ai rogné une réserve qui le
+> soutenait. Test mécanique, qui ne dépend pas de l'humeur.
+
+| Mon point | Réserve défavorable que j'aurais pu couper | Corrigé ? |
+|---|---|---|
+| « +40 % de flux » (§3) | Le repère honnête est 70 µM (plateau de Levine), pas 51 µM (moyenne NHANES, qui grossit le chiffre). À 70 → 220 µM c'est **+26–28 %**, pas +40 % | **Oui** : §3 pt 1 titre désormais sur 70 µM |
+| Plafond thermodynamique ~2 000× (§2c) | C'est mon propre calcul d'ordre de grandeur, pas une mesure ; il sert la conclusion « donc l'apport compte ». À garder comme note technique, pas comme preuve | **Oui** : signalé comme calcul de Claude, valeurs de manuel |
+| Davis 2016 « protège » | La protection est **identique** pour l'oral ordinaire, le liposomal et l'IV. La donnée réfute le rapport, mais elle réfute **aussi** la prime au liposomal/mégadose : 4 g oral ordinaire suffisent ici | **Déjà** dans le tableau §1 ; à ne pas sur-lire côté mégadose |
+| Møller 2004 (ADN) va « dans le sens de la thèse » | n = 48, un seul essai, forme + vitamine E, marqueur intermédiaire (comet), pas un critère clinique | **À porter** si repris dans un article |
+| Gain « +26 % » présenté comme acquis | Il suppose une perte cellulaire d'ordre 1 ; si l'efflux sature ou si le tissu est déjà plein, le gain de teneur est plus faible que le gain de flux | **Ajouté** ici |
+| Organe sain : gain modeste | Le rapport a **raison** sur ce point, et les notes §4 l'avaient admis. Ne pas le noyer sous les cas de charge | **Maintenu** §4 |
+
+Reste une asymétrie que je n'ai pas levée : je lis Lykkesfeldt, Harrison & May et Davis en
+texte intégral (favorables à la nuance), mais Ginter, Viscovich et Møller au résumé seul.
+Trois des sources qui soutiennent la thèse ne sont pas lues en entier. C'est une faiblesse de
+la note, pas une force — voir §6.
 
 ---
 

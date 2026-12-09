@@ -19,6 +19,14 @@ Dire : « groupe N, voici le rapport » + coller le rapport. (N = un des 22 grou
    qui ne se confirme pas. Ne jamais présenter un résumé de moteur comme une lecture.
 3. **Trier.** Séparer, dans une note de vérification : établi / contesté / seulement affirmé ;
    lu en entier / vu au résumé / secondaire ; et ce qui manque encore.
+3 bis. **Bilan symétrique (obligatoire).** Un rapport porte le *sentiment* de ses sources :
+   s'il hérite d'un cadre dismissif (Levine), il coupe les réserves favorables ; s'il hérite
+   d'un cadre militant, il coupe les réserves défavorables. En le vérifiant, on risque la même
+   erreur inversée. Donc : pour chaque point où la note contredit le rapport, vérifier noir sur
+   blanc si elle a rogné une réserve qui le soutenait (choix de ligne de base, calcul maison
+   présenté comme preuve, marqueur intermédiaire lu comme clinique, source favorable lue au
+   seul résumé). Mettre ce bilan dans la note. C'est un test de forme, qui ne dépend pas de
+   l'humeur. Exemple appliqué : `_lab/08-ascorbate-concentration-tissulaire/01-verification.md` §7.
 4. **Fiche source.** Pour chaque référence retenue et lue, créer `_sources/<id>.md` (format
    source-spec, extraits verbatim, `access` et `status` honnêtes).
 5. **Signaler les manques.** Lister ce qu'il faudrait lire en entier, demander à Perig les
