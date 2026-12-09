@@ -60,8 +60,8 @@ bonne qualité, mais il faut en retirer trois couches distinctes :
 | 17 | Néphropathie oxalique orale rapportée à 2 g/j (antécédent grêle), >4 g/j, mégadoses → IRCT | 4 case reports PMC | **OK (existence des 4)** PMID 30276648, 24944785, 23882371, 36914980 — tous des case reports réels, titres conformes | Ce sont des cas, pas une incidence |
 | 18 | Biodisponibilité 50 % à 1,5 g et 16 % à 12 g ; fit Michaelis-Menten Vmax≈2,5 g/bolus, Km≈3,4 g | PDF « BIOFORM A » (labo hôpital FR) | **NON VÉRIFIÉ (source faible)** La source [^2] du 3ᵉ échange est une notice de prélèvement d'hôpital, pas une étude. Le chiffre 16 %@12 g circule (lignée Kübler/Hornig) mais n'est pas tracé ici. Le fit est **interne et cohérent** (voir §4) mais à 2 points | À reconstruire sur source primaire si repris |
 | 19 | Holford 2020 : selles molles rarement < 3 g/j ; tolérance monte en infection virale (cite Cathcart) | Holford 2020, *Nutrients* | **OK (existence)** PMID 33297491, Holford P, Carr AC, Jovic TH, *Nutrients* 2020 | Reprend Cathcart, ne le teste pas |
-| 20 | « Variabilité de biodisponibilité sur 2 ordres de grandeur » selon la méthode de Cathcart | Duconge / revue Riordan (PDF) | **INEXACT / circulaire** La revue existe (Duconge J et al., *P R Health Sci J* 2008, PMID 18450228). Mais la citation exacte et le raisonnement « 2 ordres de grandeur » n'ont **pas** été lus à la source ; le modèle lui-même démonte la circularité (le chiffre est *dérivé de* l'échelle de Cathcart puis cité pour la soutenir) | Bon point méthodologique, à vérifier mot à mot |
-| 21 | Plasma oral record = **318 µM** (patient ~100 g/j, Bio-Centre/Wichita) ; Biolab Londres plafonne à 220 µM ; 36 g liposomal → ~400 µM ; hypothèse de recrutement GLUT4 | Hickey & Roberts, « Pharmacokinetics of oral vitamin C » (PDF altrishop.cz) | **NON VÉRIFIÉ — source non indexée** Recherche PubMed (titre Hickey/Roberts oral vitamin C liposomal) = **0 résultat**. C'est de la littérature grise orthomoléculaire (Hickey & Roberts), non revue par les pairs au sens PubMed | **Crux de l'échange 4.** Toute la phrase « le record est 318 µM » repose sur cette seule source grise. Ironie non relevée par le modèle : il s'appuie sur une source orthomoléculaire pour borner la thèse orthomoléculaire |
+| 20 | « Variabilité de biodisponibilité sur 2 ordres de grandeur » selon la méthode de Cathcart | Duconge / revue Riordan (PDF) | **CIRCULAIRE — source primaire trouvée.** Le passage est de **Hickey, Roberts & Cathcart 2005** (Dynamic Flow, lu en entier) : « Cathcart's bowel tolerance method indicates that individual bioavailability can vary by a factor of at least two orders of magnitude. » Dérivé de l'échelle de Cathcart puis cité pour la soutenir — circularité confirmée, maintenant à la source | Voir `_sources/hickey-roberts-cathcart-2005.md` |
+| 21 | Plasma oral record = **318 µM** (patient ~100 g/j, Bio-Centre/Wichita) ; Biolab Londres plafonne à 220 µM ; 36 g liposomal → ~400 µM ; hypothèse GLUT4 | Hickey, Roberts & Miller, « Pharmacokinetics of oral vitamin C », *J Nutr Environ Med* 2008 | **VÉRIFIÉ À LA SOURCE (texte intégral, 9 déc.), avec réserves.** Le 220 µM est le max de ~15 000 mesures Biolab (solide). Le **318 µM est une communication personnelle de Hunninghake** (réf 18, Bio-Center), pas une mesure publiée. Le 400 µM est **liposomal**, n = 2 (les sujets sont deux des auteurs présumés). Non indexé PubMed (*J Nutr Environ Med*, Taylor & Francis) | Voir `_sources/hickey-roberts-miller-2008.md`. **Renversement de sens** : chez Hickey ces chiffres **réfutent** le plafond ; la conversation Kagi s'en servait comme d'un plafond d'absorption |
 | 22 | Liposomal 10 g : Cmax 180 µM / AUC 776 ; forme liposomale 303 µM / AUC 1360 ; 8× la dose (1,25→10 g) ne monte le pic que 1,33× | Scoping review liposomal | **OK (existence)** PMID 40506693, Carr AC, *Basic Clin Pharmacol Toxicol* 2025 (le modèle le date 2025, PMC12163105). Chiffres = texte non lu | Source récente et pertinente |
 
 ---
@@ -152,12 +152,13 @@ sur des sources faibles ou grises, pas les opérations.
 
 ## 6. Reste à faire à la main
 
+- [x] ~~Lire Hickey & Roberts « Pharmacokinetics of oral vitamin C » et vérifier le 318 µM~~
+      → fait le 9 déc. (PDF fourni par Perig) ; voir `_sources/hickey-roberts-miller-2008.md`
+      et le dossier `_inbox/hickey-dynamic-flow/`. Le 318 µM est une comm. personnelle.
+- [x] ~~Tracer la source du « 2 ordres de grandeur »~~ → Hickey, Roberts & Cathcart 2005.
 - [ ] Lire le texte intégral de Cathcart 1981 (échelle de doses, mécanisme osmotique,
-      observation IV) — PDF orthomolecular.org déjà repéré dans `brut/`.
+      observation IV). PDF orthomolecular.org — hôte hors réseau ; Perig peut le fournir.
 - [ ] Tracer la source primaire du « 16 % à 12 g » (lignée Hornig/Kübler), pas la notice
       de labo.
-- [ ] Localiser et lire Hickey & Roberts « Pharmacokinetics of oral vitamin C » : statut
-      éditorial exact, méthode des archives Biolab/Bio-Centre, et vérifier le 318 µM.
-- [ ] Lire Duconge 2008 (PMID 18450228) pour la citation « 2 ordres de grandeur » mot à mot.
 - [ ] Confirmer, textes intégraux, les Km (200 µM BBMV ; 83 µM recombinant) et les chiffres
       Caco-2/cobaye de Lindblad.

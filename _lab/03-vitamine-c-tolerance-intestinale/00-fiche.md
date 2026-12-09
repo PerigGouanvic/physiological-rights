@@ -37,10 +37,12 @@ La croyance selon laquelle 2 g de vitamine C seraient une dose « astronomique �
   `07` et collagène `04` : le total quotidien masque le régime).
 - **Correction factuelle** : le DHA intestinal passe par **GLUT2/GLUT8** (Corpe 2013),
   pas « GLUT2/GLUT3 ».
-- **Crux méthodologique** : la donnée la plus spectaculaire de l'échange (plasma oral
-  record = 318 µM) vient d'une source orthomoléculaire **non indexée** (Hickey &
-  Roberts), que le modèle utilise sans le relever *contre* la position orthomoléculaire.
-  Pièce idéale pour le *Journal of Ascorbate Research* (fil Levine–Hickey).
+- **Crux méthodologique** (mis à jour le 9 déc., papiers lus) : le 318 µM vient de Hickey,
+  Roberts & Miller 2008 (*J Nutr Environ Med*, non indexé), et c'est une **communication
+  personnelle de Hunninghake** ; le chiffre solide est le 220 µM (max de ~15 000 mesures
+  Biolab). La conversation Kagi s'en servait comme d'un **plafond** d'absorption, alors que
+  Hickey l'oppose justement à l'idée de plafond. Dossier complet : `_inbox/hickey-dynamic-flow/`.
+  Pièce pour le *Journal of Ascorbate Research* (fil Levine–Hickey).
 
 ## Pistes de mémoire (NON VÉRIFIÉES)
 

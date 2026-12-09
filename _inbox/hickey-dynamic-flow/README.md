@@ -26,7 +26,18 @@ Le modèle s'appelle **dynamic flow**. Sa cinétique est décrite comme **dual-p
 (« dual phase ») est juste. Les deux mots vont ensemble : *le modèle dynamic flow décrit
 une pharmacocinétique à deux phases.*
 
-## Ce qui est attesté (vérifié le 9 déc. 2026, résumés et textes en ligne)
+## Statut de lecture (9 déc. 2026)
+
+**Les deux papiers-clés ont été lus EN ENTIER** (PDF fournis par Perig) :
+- Hickey, Roberts & Cathcart, « Dynamic Flow », *J Orthomol Med* 2005;20(4):237–244.
+  Excerpts vérifiés dans `_sources/hickey-roberts-cathcart-2005.md`.
+- Hickey, Roberts & Miller, « Pharmacokinetics of oral vitamin C », *J Nutr Environ
+  Med* 2008;17(3):169–177. Excerpts vérifiés dans `_sources/hickey-roberts-miller-2008.md`.
+
+La lettre PLOS 2005 (e307) et la réponse e309 ont aussi été lues en entier. Ce qui suit
+est donc de première main, sauf mention « secondaire ».
+
+## Ce qui est attesté (vérifié le 9 déc. 2026, textes intégraux)
 
 ### Les trois publications et leur statut d'indexation
 
@@ -79,22 +90,70 @@ ou élever — le plateau dynamique. Là où Levine lit un plafond (« tightly c
 Hickey lit un flux qu'on peut soutenir par la fréquence. C'est une divergence
 d'**interprétation d'une même cinétique**, pas forcément un désaccord sur les mesures.
 
-## Ce qui N'EST PAS encore vérifié à la source (textes intégraux requis)
+## Le papier de 2008 (*J Nutr Environ Med*) — maintenant lu en entier
 
-Tout ceci vient du papier de 2008 (*J Nutr Environ Med*), dont le texte intégral n'a pas
-pu être lu dans cette session (hôtes `altrishop.cz` et `cdn.shopify.com` hors des
-domaines réseau autorisés) :
+Design : étude simple insu, **n = 2** (F52, M55), tous deux usagers de longue date
+(≥6 g/j, moyenne >10 g/j pendant 12 mois), prélèvements demi-horaires/horaires sur 6 h,
+confrontés aux archives Biolab (~15 000 mesures depuis 1984 ; un auteur, N.J. Miller, EST
+Biolab) et aux données de Hunninghake (Bio-Center, Wichita). Faits vérifiés mot à mot :
 
-- **Plasma oral record 318 µmol/L** (Bio-Centre, Wichita ; patient ~100 g/j) et
-  **220 µmol/L** (Biolab, Londres). NON VÉRIFIÉ à la source.
-- **Liposomal 36 g → ~400 µmol/L** ; sujets habitués à ≥6 g/j. NON VÉRIFIÉ.
-- **Hypothèse de recrutement de GLUT4** (adaptation physiologique à l'apport). NON
-  VÉRIFIÉ ; à distinguer : c'est une hypothèse des auteurs, pas une mesure.
-- **« tolérable si étalé dans la journée »** (soutien humain au point « bolus vs total »).
-  NON VÉRIFIÉ à la source.
+- **Plafond Biolab 220 µmol/L** : « the highest recorded serum value in a subject not
+  receiving intravenous vitamin C was 220 μM L−1 » — sur ~15 000 mesures. **Solide.**
+- **318 µmol/L** : c'est le maximum du **Bio-Center** (patient cancéreux, ~100 g/j oral),
+  cité en **communication personnelle de Hunninghake** (réf 18, avant une présentation à
+  l'ISOM, Vancouver mai 2008). Donc : vrai que le papier le rapporte, mais **le chiffre
+  lui-même est une communication personnelle**, pas une mesure publiée. À pondérer.
+- **Liposomal 36 g → ~400 µmol/L** (Fig 3, les deux sujets) ; les deux **dépassent leur
+  tolérance intestinale → diarrhée** (attribuée au phospholipide à jeun, pas à l'ascorbate).
+- **Lignes de base après washout 12 h : 132–149 µmol/L** — environ le double des sujets
+  déplétés de la NIH. Point fort et vérifié.
+- **Hypothèse GLUT4** (verbatim) : « Physiological adaptation to ascorbate intake may
+  involve recruitment of glucose transporters (GLUT4) signalled by insulin, cellular
+  contraction or reactive oxygen species » (réfs Lund 1995 PNAS ; Sandström 2006 J Physiol).
+  C'est une **hypothèse**, pas une mesure.
+- **Prises fréquentes → plus haut** (le souvenir de Perig, verbatim) : « plasma levels of
+  500–600 μM L−1 or more could be sustained indefinitely with smaller, but repeated, oral
+  intakes ». Et la réplication Hunninghake : >300 µmol/L **soutenus** (pas en pic) avec
+  10 g standard + 12–18 g liposomal répartis dans la journée.
+- **« tolérable si étalé »** (verbatim) : « daily intakes of this magnitude are tolerable
+  without bowel effects, as long as the dose is spread throughout the day ».
 
-Ces chiffres sont le cœur empirique de la « résurrection » : à lire mot à mot avant tout
-usage public.
+Réserves honnêtes à porter dans la pièce : n = 2, sujets = deux des auteurs présumés,
+formulation liposomale (le 400 µmol/L est liposomal, pas standard), le 318 est une comm.
+personnelle, et les auteurs eux-mêmes écrivent « clarification awaits suitable
+pharmacokinetic studies in diseased patients ».
+
+## Synthèse : ce que le face-à-face Levine / Hickey dit vraiment (à démêler)
+
+Après lecture des deux papiers de Hickey et de l'échange PLOS, les trois fils à tenir :
+
+1. **Même donnée, interprétation opposée.** Hickey et Levine s'accordent sur l'essentiel
+   de la cinétique : une seule grosse dose quotidienne ne fait qu'un pic transitoire (2–3 h),
+   et il faut des prises rapprochées pour tenir un plateau. Leur désaccord porte sur le
+   **mot « saturation »** et sur la **hauteur du plateau atteignable**. Le papier 2005
+   montre que le 70 µM de la NIH est un **minimum protégé par le rein** (phase 1), pas un
+   plafond ; le papier 2008 montre que des usagers de longue date ont des lignes de base à
+   ~140 µM et dépassent 220 µM. Point fort et vérifié.
+
+2. **Le modèle du globule rouge vs globule blanc.** Argument de fond du papier 2005, peu
+   relevé ailleurs : la NIH a bâti la « saturation » sur les **globules blancs** (saturés à
+   100 mg/j) — or ceux-ci concentrent l'ascorbate même à bas niveau externe, donc ne
+   modélisent pas les tissus ordinaires. Les **globules rouges** (interne ≈ plasma) sont un
+   meilleur proxy. Si c'est juste, la cible pertinente est le **plasma moyen/minimum**, pas
+   la saturation leucocytaire. C'est une critique méthodologique sérieuse de Levine 1996,
+   à reprendre.
+
+3. **Convergence sur la masse, divergence sur la concentration — lien direct avec lab 03.**
+   Même en prenant les chiffres les plus hauts de Hickey, le bilan de masse rénal tient :
+   400 µmol/L × GFR 180 L/j ≈ 72 mmol ≈ 13 g/j filtrés ; le patient à 318 µmol/L sous
+   100 g/j ≈ 10 g/j filtrés. Donc la **masse** réellement retenue reste ~10–18 g/j — ce que
+   la conversation Kagi (lab 03) finit par concéder. Le vrai litige n'est pas « combien de
+   grammes » mais « quelle concentration plasmatique et quel chargement tissulaire ». Nuance
+   que la conversation Kagi avait brouillée en présentant le 318 µM comme un **plafond
+   d'absorption** : chez Hickey c'est l'inverse, une **réfutation du plafond**.
+
+Tout cela se raconte sans endosser le modèle : exposer la tension (posture CLAUDE.md),
+pas la trancher.
 
 ## Témoignage de Perig (à documenter)
 
@@ -105,14 +164,16 @@ usage public.
   archivistique** pour le *Journal* — exactement sa mission (« controversies closed by
   social means rather than scientific ones », « expiring websites »).
 
-## Ce qui réfuterait / trancherait
+## Ce qui réfuterait / trancherait (reste ouvert)
 
-- Lire le *J Nutr Environ Med* 2008 : les 318/220/400 µmol/L tiennent-ils, et avec quelle
-  méthode d'archive (sélection, n, conditions) ?
-- Lire le *J Orthomol Med* 2005 : les équations du dynamic flow, et si le seuil 70 µM et
-  les demi-vies 8–40 j / 30 min y sont dérivés ou postulés.
-- La réponse de Levine lui-même (hors PLOS) : où, quand, quel argument ?
+- Les 318/400 µmol/L : refaits par un tiers indépendant, sur plus de 2 sujets, avec
+  formulation standard (pas seulement liposomale) ? Le 318 n'est qu'une comm. personnelle.
+- La réponse de **Levine lui-même** (hors PLOS, sur le web de l'époque) : où, quand, quel
+  argument ? **Perig en a été témoin** — à documenter.
 - Donaldson 2007 et l'échange associé (repéré en recherche, non lu).
+- Le seuil 70 µM et la demi-vie 30 min : Hickey les **calcule à partir de la pente de
+  décroissance IV de la NIH** (dit explicitement). Vérifier ce recalcul sur les données
+  NIH d'origine serait décisif.
 
 ## Liens internes
 
@@ -125,9 +186,11 @@ usage public.
 
 ## À faire
 
-- [ ] Obtenir et lire les textes intégraux 2005 (*J Orthomol Med*) et 2008 (*J Nutr
-      Environ Med*). Perig peut fournir les PDF, ou autoriser les hôtes au réseau.
-- [ ] Recueillir et dater le témoignage de Perig sur le débat web.
-- [ ] Créer les fiches `_sources/` : Hickey-Roberts 2005 (PLOS), Hemilä-Douglas 2005
-      (réponse), et, si publiables, les deux papiers non indexés (avec statut signalé).
+- [x] ~~Lire les textes intégraux 2005 (*J Orthomol Med*) et 2008 (*J Nutr Environ Med*)~~
+      → fait le 9 déc. (PDF fournis par Perig). Fiches `_sources/hickey-roberts-cathcart-2005.md`
+      et `_sources/hickey-roberts-miller-2008.md` créées.
+- [ ] Recueillir et dater le témoignage de Perig sur le débat web (sites, arguments, refus).
+- [ ] Créer les fiches `_sources/` manquantes : Hickey-Roberts 2005 (PLOS, PMID 16173838)
+      et la réponse Hemilä-Douglas 2005 (e309).
+- [ ] Décider la forme de la pièce JAR (voir ci-dessous) et la rédiger.
 - [ ] Vérifier l'auteur/volume/pages exacts du papier 2008 (J Nutr Environ Med 17(3)?).
