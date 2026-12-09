@@ -75,6 +75,22 @@ pas comme de la preuve : vérifier ensuite sur PubMed (eutils).
     lysyl-hydroxylases, biosynthèse de la carnitine, dopamine-bêta-hydroxylase et PAM,
     prolyl-hydroxylases de HIF, déméthylases TET et Jumonji-C. Montrer que la demande est
     continue, ce qui soutient la logique d'apport soutenu plutôt que de bolus.
+19. **Interaction glucose-ascorbate.** Compétition DHA/glucose sur les GLUT, hypothèse
+    GAIT d'Ely, Cunningham 1988 (PMID 3050388), hyperglycémie de stress et du diabète,
+    compensation éventuelle par SVCT.
+20. **Statut du fumeur et sous stress.** Turnover accru chez le fumeur (Kallner 1981, PMID
+    7258125), charge oxydante de la fumée et du vapotage, base de la RDA majorée, cortisol
+    et libération surrénalienne, tabagisme passif. Ne pas confondre avec le signal négatif
+    du bêta-carotène (ATBC).
+21. **Peptides cérébraux, ascorbate régional, cerveau comme compartiment lent et protégé.**
+    Amidation par la PAM (ocytocine, substance P, vasopressine, NPY, CCK, alpha-MSH, VIP ;
+    Eipper & Mains) ; architecture d'entrée DHA/GLUT1 puis SVCT2 du plexus choroïde (Agus
+    1997, Spector, Rice 2000) ; hétérogénéité régionale, matière blanche plus basse
+    (Mefford 1981, PMID 7225858) ; cinétique de repletion du cerveau **non mesurée** (le
+    « lent à remplir » est une inférence à tester) ; régulation à la baisse de SVCT2 en
+    inflammation/ischémie ; conséquences d'un déficit régional persistant. Instance
+    cérébrale du groupe 14. La formule « condition humaine » est une rhétorique assumée,
+    pas un fait.
 
 ## À faire
 
