@@ -229,3 +229,16 @@ I am researching ascorbate in the brain: neuropeptide biosynthesis, why the brai
 6. Cerebral-scurvy animal models: SVCT2 KO (Sotiriou 2002, PMID 11984597; brain hemorrhage); Gulo-/- mice under restriction and F. E. Harrison's work on brain ascorbate and cognition; guinea pig brain retention; ODS rat. Regional pathology, order, and reversibility on repletion?
 
 Bears on whether a deep, persistent, test-invisible regional brain ascorbate deficit is biologically plausible. Separate established fact from inference and conjecture.
+
+## Group 22 — Evolutionary / natural ascorbate intake: great apes, endogenous synthesis, Paleolithic diet
+
+I am researching estimates of the "natural" (evolutionary) vitamin C intake of humans, using wild great-ape diets, the synthesis rate of mammals that still make ascorbate, and Paleolithic diet reconstructions — as a reference point distinct from the anti-scorbutic RDA.
+
+1. Wild great-ape dietary vitamin C: Katharine Milton's estimates (Nutrition 1999, PMID 10378206; Milton & Jenness, Experientia 1987, PMID 3104078). What daily ascorbate intake is estimated for wild gorillas and other apes, by what method (food-composition values × ingested volume), and what is the per-body-weight figure? Verify the exact numbers in the full text.
+2. Endogenous-synthesis analogy: Pauling, "Evolution and the need for ascorbic acid" (PNAS 1970, PMID 5275366), and Irwin Stone. What daily synthesis rate do ascorbate-synthesizing mammals achieve, scaled to 70 kg, at rest and under stress? Original measured synthesis rates (rat, goat) and the scaling assumptions.
+3. Paleolithic human estimate: Eaton & Konner (NEJM 1985, PMID 2981409), ~390 mg/day. How was it derived, and why is it lower than the ape estimate?
+4. The GULO pseudogene: Nishikimi (loss of L-gulonolactone oxidase) and Chatterjee — when and why the synthesis pathway was lost, and what it implies for a "natural" requirement.
+5. Reconciling the three benchmarks (ape ~2–4.5 g/day; synthesis analogy ~a few g, more under stress; Paleolithic ~400 mg) against the current RDA (~75–90 mg). What accounts for the spread, and which is the right reference for a physiological (not merely anti-scorbutic) intake?
+6. Whole-food attainability: to reach ~2–4 g/day from food, what dietary volume and which concentrated sources (acerola, camu-camu, amla, guava, blackcurrant, bell peppers, leafy greens)? Include the amla true-ascorbate question (HPLC vs titration, tannin interference, stability) as a sub-problem.
+
+Separate established measurement from estimate and from extrapolation. DOI/PMID throughout.

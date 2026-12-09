@@ -96,6 +96,13 @@ pas comme de la preuve : vérifier ensuite sur PubMed (eutils).
     tester). **Modèles de scorbut cérébral** : KO SVCT2 (Sotiriou 2002, PMID 11984597),
     Gulo-/- + restriction (travaux de F. E. Harrison), rétention cérébrale chez le cobaye,
     rat ODS. La formule « condition humaine » est une rhétorique assumée, pas un fait.
+22. **Apport naturel/évolutif en ascorbate.** Repère du grand singe sauvage (Milton 1999,
+    PMID 10378206 ; Milton & Jenness 1987, PMID 3104078 : ~2-4,5 g/j), analogie de synthèse
+    endogène (Pauling 1970, PMID 5275366 ; Stone : quelques g/j, plus sous stress), estimation
+    paléolithique (Eaton & Konner 1985, PMID 2981409 : ~390 mg/j), pseudogène GULO (Chatterjee,
+    Nishikimi). Réconcilier les trois repères face à l'ANR ~75-90 mg. Atteignabilité par
+    l'aliment (acérola, camu-camu, amla — avec la question HPLC vs titration des tannins).
+    C'est le repère visé : le régime d'un primate proche, non la mégadose clinique.
 
 ## À faire
 
