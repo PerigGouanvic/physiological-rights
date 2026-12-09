@@ -209,36 +209,114 @@ aqueuse ; Km SVCT1 de 70 µM ; le « rectilinear » du dosage de Sayers.
 
 ---
 
-## 7. Bilan symétrique — ai-je coupé de l'autre côté ?
+## 7. Peser, pas équilibrer — contrôle de la note elle-même
 
-> L'erreur du rapport n'est pas factuelle, c'est une **direction** : couper toujours la
-> réserve favorable. Le risque, en le réfutant, est de couper toujours la réserve
-> défavorable — la même erreur, inversée. Ce bilan est le contre-poison : pour chaque
-> endroit où j'ai contredit le rapport, je vérifie si j'ai rogné une réserve qui le
-> soutenait. Test mécanique, qui ne dépend pas de l'humeur.
+> Correction du 9 déc. (objection de Perig, juste). La version précédente de cette section
+> s'intitulait « ai-je coupé de l'autre côté ? » et se donnait pour règle d'ajouter une réserve
+> défavorable en face de chaque point favorable. **C'est du both-sideism**, c'est-à-dire la
+> même erreur que le rapport, retournée : fabriquer un contrepoids pour *paraître* équilibré.
+> L'erreur du rapport n'est pas d'avoir « penché » ; c'est d'avoir **mal pesé** — rogné des
+> données vraies et lu « l'évidence est faible » comme « le mainstream désapprouve » (distinction
+> de `CLAUDE.md`). Le correctif n'est donc pas de pencher moins vers la thèse : c'est de donner à
+> chaque donnée **son poids exact, quel qu'en soit le sens**, et de nommer le non-mesuré comme
+> non-mesuré. Le mainstream n'est pas le pôle neutre autour duquel on s'équilibre. Une thèse
+> « réellement documentée » (le but de Perig) exige cette pesée, pas une politique anti-flatterie.
 
-| Mon point | Réserve défavorable que j'aurais pu couper | Corrigé ? |
-|---|---|---|
-| « +40 % de flux » (§3) | Le repère honnête est 70 µM (plateau de Levine), pas 51 µM (moyenne NHANES, qui grossit le chiffre). À 70 → 220 µM c'est **+26–28 %**, pas +40 % | **Oui** : §3 pt 1 titre désormais sur 70 µM |
-| Plafond thermodynamique ~2 000× (§2c) | C'est mon propre calcul d'ordre de grandeur, pas une mesure ; il sert la conclusion « donc l'apport compte ». À garder comme note technique, pas comme preuve | **Oui** : signalé comme calcul de Claude, valeurs de manuel |
-| Davis 2016 « protège » | La protection est **identique** pour l'oral ordinaire, le liposomal et l'IV. La donnée réfute le rapport, mais elle réfute **aussi** la prime au liposomal/mégadose : 4 g oral ordinaire suffisent ici | **Déjà** dans le tableau §1 ; à ne pas sur-lire côté mégadose |
-| Møller 2004 (ADN) va « dans le sens de la thèse » | n = 48, un seul essai, forme + vitamine E, marqueur intermédiaire (comet), pas un critère clinique | **À porter** si repris dans un article |
-| Gain « +26 % » présenté comme acquis | Il suppose une perte cellulaire d'ordre 1 ; si l'efflux sature ou si le tissu est déjà plein, le gain de teneur est plus faible que le gain de flux | **Ajouté** ici |
-| Organe sain : gain modeste | Le rapport a **raison** sur ce point, et les notes §4 l'avaient admis. Ne pas le noyer sous les cas de charge | **Maintenu** §4 |
+Reclassé selon ce principe :
 
-Reste une asymétrie que je n'ai pas levée : je lis Lykkesfeldt, Harrison & May et Davis en
-texte intégral (favorables à la nuance), mais Ginter, Viscovich et Møller au résumé seul.
-Trois des sources qui soutiennent la thèse ne sont pas lues en entier. C'est une faiblesse de
-la note, pas une force — voir §6.
+**a. Corrections factuelles — elles rendent la thèse mieux documentée, ce ne sont pas des concessions.**
+- **+40 % → +26–28 %.** J'avais pris la moyenne NHANES (51 µM) comme ligne de base, ce qui gonfle
+  le chiffre *en faveur de la thèse*. Le repère honnête est le plateau de Levine (70 µM). Une thèse
+  documentée veut le vrai chiffre : +26–28 % à Km 30. Corrigé en §3. (Ce n'est pas « pencher moins » :
+  c'est arrêter de tricher dans le bon sens.)
+- **Plafond thermodynamique ~2 000×** : mon propre calcul d'ordre de grandeur, pas une mesure.
+  Étiqueté comme tel en §2c. Vrai et utile, mais ce n'est pas une donnée externe.
+- Le gain de flux suppose une perte cellulaire d'ordre 1 ; si le tissu est déjà plein, le gain de
+  *teneur* est plus faible que le gain de *flux*. Dit en §3.
+
+**b. Faits que j'avais mal rangés « contre la thèse » — ils n'y sont pas.**
+- **Le plafond de Ginter** (0,5 % optimum, 8,6 % nuit à la croissance) ne contredit pas la thèse de
+  Perig : la fiche vise le **niveau tissulaire de saturation / le repère du régime naturel** (groupe
+  22), pas la mégadose. Ginter *soutient* ce repère. Il ne s'oppose qu'à un homme de paille mégadose
+  que Perig ne défend pas. Je l'avais filé sous « prudence contre Perig » : c'était l'erreur même
+  qu'il pointe.
+- **Davis 2016** : « toutes les formes protègent à égalité » s'oppose à une **prime au liposomal/
+  mégadose**, pas à la thèse. À ne pas présenter comme une réserve contre Perig.
+
+**c. Non-mesuré — à nommer comme tel, ni preuve pour ni preuve contre.**
+- Hasselholt plafonne le plasma à 78,5 µM et **ne teste jamais** 150–250 µM soutenus ; les auteurs :
+  « remains to be clarified » (§8). Le chargement tissulaire des organes concentrateurs sous plasma
+  oral soutenu et haut est donc une **inférence ouverte**. Ce n'est pas un point contre la thèse ;
+  c'est la frontière du mesuré, et l'article doit la tracer là.
+- Møller 2004 (ADN) soutient le levier « durée » : n = 48, forme + vitamine E, marqueur intermédiaire.
+  Limitation d'une étude favorable, énoncée comme telle — pas un contrepoids inventé.
+
+Asymétrie de lecture (PDF fournis le 9 déc.) : Ginter 1979 et Hasselholt 2015 lus **en entier** (§8).
+Restent au résumé seul : Viscovich 2004 et Møller 2004.
+
+---
+
+## 8. Lecture des deux textes intégraux (Ginter 1979, Hasselholt 2015)
+
+Les deux PDF ont été fournis par Perig et lus en entier le 9 déc. Ils **resserrent** la
+conclusion dans les deux sens à la fois — c'est précisément ce qu'on attend d'une lecture qui
+n'est pas orientée.
+
+**Ce qu'ils confirment contre le rapport.**
+- **La continuité bat le bolus, à dose égale.** Ginter, Table I : même dose quotidienne (6 g/100 g
+  de régime), mélangée à l'aliment contre une prise unique par sonde. Foie 39,0 vs 13,5 ; surrénales
+  162 vs 67 ; cerveau 26,3 vs 18,3 (mg/100 g). C'est la démonstration première du levier « durée /
+  plancher tenu » qui sous-tend Hickey et Cathcart — et le rapport l'avait citée ([^13]) en coupant
+  la conclusion.
+- **La durée, pas la mégadose.** Mécanisme donné par Ginter : le bolus dépasse le seuil rénal (perte
+  urinaire). Exactement la cinétique de Hickey (demi-vie courte au-dessus de ~70 µM → prises
+  rapprochées). Le levier est la fréquence, pas la taille de la dose.
+
+**Ce qu'ils confirment en faveur du rapport (et que je dois porter).**
+- **Saturation précoce des organes concentrateurs, de première main.** Hasselholt, D50 de Hill ≈
+  109–149 mg/kg pour les régions cérébrales ; cerveau et surrénales ne corrèlent que modérément au
+  plasma (ρ 0,46–0,64) contre foie/rein (0,83–0,91). Ginter : surrénales, rate, rein, cerveau, sang
+  saturent dès ~0,1 % alimentaire. **La physique SVCT2 du rapport est juste** : pour ces organes
+  sains, au-dessus d'un plancher bas, monter le plasma n'ajoute presque rien. Les notes §4 l'avaient
+  anticipé ; c'est maintenant mesuré.
+- **Ginter n'est pas un partisan de la mégadose.** Son optimum (0,5 % = 5 000 mg/kg) correspond au
+  **régime végétal naturel** ou à ce que fabrique un rongeur synthétiseur, et il **avertit** que
+  plus haut est « superfluous… untoward effects » (8,6 % ralentit la croissance). Ginter sert donc
+  le repère du groupe 22 (niveau endogène/grand singe), pas le bras mégadose. À ne pas sur-citer.
+
+**Ce qu'ils laissent ouvert — et qui discipline mon propre versant.**
+- Hasselholt plafonne le plasma à **78,5 µM** à la dose la plus forte : la voie alimentaire ne
+  dépasse pas le plafond physiologique. L'étude **ne teste jamais** un plasma soutenu à 150–250 µM.
+  Les auteurs le disent : il serait possible d'y aller par de plus fortes doses, « however, it is
+  questionable how valuable an extended plasma concentration curve would be as several potential
+  target tissues are already saturated… Whether this reflects the situation in humans **remains to
+  be clarified** ».
+- Conséquence nette : **ces deux études ne prouvent pas** que tenir 220 µM charge davantage les
+  organes concentrateurs sains (le plasma n'y est jamais monté si haut) — mais **elles ne prouvent
+  pas non plus** le « hard ceiling → inutile » du rapport, puisqu'elles n'ont pas tenté l'expérience
+  et que les auteurs la déclarent non tranchée. La question du groupe 5 pour le **régime oral soutenu
+  et haut** reste donc une **inférence à tester**, pas un fait acquis — ni dans un sens, ni dans
+  l'autre. C'est le constat le plus honnête, et il recoupe « cinétique de repletion non mesurée »
+  (protocole, groupe 21).
+- Nuance de méthode à porter : chez Ginter, l'écart régime/bolus est aussi gonflé par le protocole
+  (24 h sans ascorbate avant le sacrifice → le foie perd ~50 %). Le gain réel de la continuité est
+  donc un peu inférieur à l'écart brut du Table I.
+- Non saturés dans la plage testée : **foie** (ratio ×8,9) et rein — tous les tissus ne saturent pas
+  tôt. La « saturation précoce » vaut pour cerveau et surrénales, pas pour le foie.
+
+Bilan : les textes intégraux renforcent **à la fois** la physique du rapport (saturation précoce
+des concentrateurs) et la critique de sa clôture rhétorique (« plafond », « inutile »), et ils
+posent la vraie question ouverte — le chargement tissulaire sous plasma oral soutenu et haut — comme
+**non mesurée**. C'est là que se logera l'article, pas dans un « qui a raison ».
 
 ---
 
 ## 6. Reste à faire
 
 - [ ] **Perig** : dire si l'hypothèse de `00-fiche.md` est la bonne formulation.
-- [ ] Lire Hasselholt 2015 en entier (doses, tissus autres que cerveau et surrénales,
-      courbes de Hill) et confronter à Ginter 1979 (0,5 % p/p, plus de 3× plus haut).
-      Ginter 1979 : texte intégral à demander (Karger) si Perig l'a.
+- [x] ~~Lire Hasselholt 2015 et Ginter 1979 en entier~~ → faits le 9 déc. (PDF fournis par
+      Perig). Fiches `_sources/hasselholt-2015.md` et `_sources/ginter-1979.md` montées au texte
+      intégral ; synthèse en §8.
 - [ ] Lire Møller 2004 et Viscovich 2004 en entier : amplitude de la fluctuation, effet sur
       l'ADN, et ce que Lykkesfeldt en dit ailleurs.
 - [ ] Chercher des données de **vitesse de recharge** tissulaire selon le niveau plasmatique

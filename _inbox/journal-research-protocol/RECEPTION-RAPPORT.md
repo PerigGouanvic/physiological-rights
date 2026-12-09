@@ -19,14 +19,20 @@ Dire : « groupe N, voici le rapport » + coller le rapport. (N = un des 22 grou
    qui ne se confirme pas. Ne jamais présenter un résumé de moteur comme une lecture.
 3. **Trier.** Séparer, dans une note de vérification : établi / contesté / seulement affirmé ;
    lu en entier / vu au résumé / secondaire ; et ce qui manque encore.
-3 bis. **Bilan symétrique (obligatoire).** Un rapport porte le *sentiment* de ses sources :
-   s'il hérite d'un cadre dismissif (Levine), il coupe les réserves favorables ; s'il hérite
-   d'un cadre militant, il coupe les réserves défavorables. En le vérifiant, on risque la même
-   erreur inversée. Donc : pour chaque point où la note contredit le rapport, vérifier noir sur
-   blanc si elle a rogné une réserve qui le soutenait (choix de ligne de base, calcul maison
-   présenté comme preuve, marqueur intermédiaire lu comme clinique, source favorable lue au
-   seul résumé). Mettre ce bilan dans la note. C'est un test de forme, qui ne dépend pas de
-   l'humeur. Exemple appliqué : `_lab/08-ascorbate-concentration-tissulaire/01-verification.md` §7.
+3 bis. **Peser, pas équilibrer (obligatoire).** Un rapport porte le *sentiment* de ses sources :
+   s'il hérite d'un cadre dismissif (Levine), il coupe les réserves favorables. L'erreur n'est pas
+   d'avoir penché, c'est d'avoir **mal pesé** : rogner une donnée vraie, lire « l'évidence est
+   faible » comme « le mainstream désapprouve ». Le correctif **n'est pas** d'ajouter un contrepoids
+   en face de chaque point favorable à la thèse — ce both-sideism est la même erreur retournée, et
+   il traite à tort le mainstream comme le pôle neutre. Le correctif est de donner à chaque donnée
+   **son poids exact, quel qu'en soit le sens**, et de **nommer le non-mesuré comme non-mesuré**
+   (ni preuve pour, ni preuve contre). Contrôles concrets à faire dans la note : une ligne de base
+   choisie pour gonfler un chiffre (même en faveur de la thèse) ; un calcul maison présenté comme
+   une donnée externe ; un fait rangé « contre la thèse » qui ne s'oppose en fait qu'à un homme de
+   paille (p. ex. la mégadose, que Perig ne défend pas) ; un marqueur intermédiaire lu comme
+   clinique ; une source lue au seul résumé. But : une thèse **réellement documentée**, pas une
+   note d'apparence prudente. Exemple appliqué (et sa correction after coup) :
+   `_lab/08-ascorbate-concentration-tissulaire/01-verification.md` §7.
 4. **Fiche source.** Pour chaque référence retenue et lue, créer `_sources/<id>.md` (format
    source-spec, extraits verbatim, `access` et `status` honnêtes).
 5. **Signaler les manques.** Lister ce qu'il faudrait lire en entier, demander à Perig les
