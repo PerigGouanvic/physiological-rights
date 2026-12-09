@@ -83,3 +83,76 @@ Voir le développement dans la conversation. Résumé :
   reste à démêler.
   (b) Un effet d'épargne : un ascorbate plasmatique massif neutralise les oxydants avant
   qu'ils n'atteignent l'organe, ce qui protège sa réserve sans la remplir.
+
+## 5. Le DHA comme voie d'urgence (Perig, 9 déc.)
+
+> Lu au niveau des **résumés seulement** (PubMed, 9 déc.) ; aucun texte intégral.
+
+- **Cathcart ne le voit pas.** Chez lui, le DHA n'est qu'un déchet ou un toxique. En 1985,
+  il le dit toxique « when there is a low AA/DHA ratio » (p. 67), avec trois références sur
+  son effet diabétogène. En 1991, le DHA est « excreted rapidly in the urine or metabolized
+  further » (p. 35).
+- **Hickey 2005 en décrit la moitié.** Selon lui, les GLUT retirent du plasma le DHA,
+  « relatively toxic », pour que les cellules le re-réduisent. C'est une lecture en termes
+  d'épuration, pas d'approvisionnement.
+- **Le mécanisme est documenté, et notamment par le laboratoire de Levine** :
+  - Vera et al. 1993, *Nature*, PMID 8316303 : les GLUT transportent le DHA.
+  - Washko, Wang & Levine 1993, *J Biol Chem*, PMID 8340380 : le neutrophile activé oxyde
+    l'ascorbate extérieur, capte le DHA, le re-réduit en quelques minutes et multiplie
+    jusqu'à ×10 sa concentration interne, jusqu'à 14 mM, à partir d'une concentration
+    externe physiologique.
+  - Agus et al. 1997, *J Clin Invest*, PMID 9389750 : au cerveau, c'est le DHA qui traverse
+    la barrière hémato-encéphalique, par GLUT1, dans leur modèle.
+  - Sotiriou et al. 2002, *Nat Med*, PMID 11984597 : sans SVCT2 (gène appelé Slc23a1 dans
+    l'article), l'ascorbate tissulaire s'effondre et les souris meurent à la naissance,
+    alors même qu'elles synthétisent la vitamine C. La voie du DHA ne remplace donc pas
+    l'approvisionnement de base : c'est une voie **d'appoint ou d'urgence**.
+
+### Pourquoi c'est local : l'horloge de l'hydrolyse
+
+- Le DHA est une lactone. L'eau ouvre le cycle et donne l'acide 2,3-dicétogulonique, de
+  façon **irréversible** : la molécule est alors perdue comme vitamine. La dégradation se
+  poursuit ensuite, notamment en oxalate.
+- Bode et al. 1990 (*Clin Chem*, PMID 2208658, résumé) : la décroissance est beaucoup plus
+  rapide à pH 7–8 et à 37 °C qu'à pH acide ou à froid. Le chiffre souvent cité, de
+  l'ordre de quelques minutes, n'est **pas vérifié ici**.
+- Longueur de diffusion avant destruction, L ≈ √(D·τ), estimation de Claude : avec D de
+  l'ordre de 5×10⁻⁶ cm²/s dans un tissu et une demi-vie de 6 à 30 min, on obtient
+  **environ 0,5 à 1 mm**. La racine carrée rend l'ordre de grandeur peu sensible à la
+  demi-vie exacte. Le DHA ne voyage donc pas : il sert là où il naît.
+- **Le sang fait exception.** La convection y transporte le DHA, mais les globules rouges
+  le recyclent. Plusieurs travaux de J. M. May vont dans ce sens (titres seulement : PMID
+  14752116, 11687303, 10623584, 17068337 ; ce dernier sur un cytochrome b561 membranaire
+  qui pourrait réduire le radical ascorbyle extracellulaire). Le lien avec la place que
+  Hickey donne aux globules rouges reste à faire.
+- Pour le site : c'est un cas concret où **la quantité qui arrive au bon endroit ne se lit
+  pas dans le plasma**.
+
+### Le coût du recyclage : qu'est-ce qui peut l'alléger ?
+
+La logique (mécaniste, non testée chez l'humain dans ces combinaisons) est de distinguer ce
+qui limite : la **taille d'un pool**, le **débit** de régénération, ou l'existence d'une
+**autre source d'électrons**.
+
+- **Le pool de GSH.** La cystéine limite souvent sa synthèse : NAC et whey (piste Bounous à
+  vérifier) agrandissent la réserve, mais n'augmentent pas le débit de recharge en NADPH.
+- **Le pool de NAD(P).** B3 compte surtout si le pool s'effondre, par exemple sous l'effet
+  de la PARP activée par les dommages de l'ADN en stress oxydatif (connaissance générale, à
+  sourcer). Cathcart 1991 (p. 34) nomme lui-même B3 (NAD(P)H) et B2 (FAD), mais juge que
+  ces nutriments n'ajoutent pas grand-chose hors carence (p. 35).
+- **B2.** La glutathion réductase dépend du FAD.
+- **Le sélénium.** May et al. 1997 (*J Biol Chem*, PMID 9278416, résumé) : la thiorédoxine
+  réductase, une sélénoenzyme, réduit le DHA avec un Km élevé (2,5 mM, 0,7 mM avec la
+  thiorédoxine), donc surtout quand le DHA abonde. Chez le rat carencé en sélénium,
+  l'activité tombe de 88 % et l'ascorbate hépatique de 33 %. C'est un **profil d'enzyme
+  d'urgence**.
+- **Le débit de NADPH.** Il dépend de la voie des pentoses phosphates (G6PD), avec B1 pour
+  la transcétolase de la branche non oxydative (à vérifier).
+- **Une autre source d'électrons : l'acide lipoïque.** Le DHLA réduit le DHA directement.
+  L'acide lipoïque peut être réduit par la dihydrolipoamide déshydrogénase, qui puise dans
+  le NADH plutôt que dans le NADPH cytosolique. Ce serait donc une navette depuis un autre
+  pool (réseau antioxydant de Packer, à sourcer).
+- **Recycler plus tôt.** Le radical ascorbyle peut être re-réduit *avant* de devenir DHA,
+  par des réductases dépendantes du NADH. On évite ainsi l'horloge de l'hydrolyse.
+- Conjecture liée : un meilleur recyclage voudrait dire moins de DHA hydrolysé, donc moins
+  d'oxalate. À relier à la question des calculs rénaux.
