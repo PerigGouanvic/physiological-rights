@@ -55,6 +55,26 @@ pas comme de la preuve : vérifier ensuite sur PubMed (eutils).
     distinction stricte IV pic pro-oxydant / oral soutenu réducteur.
 13. **Globules rouges et réseau de recyclage dans le modèle de Hickey.** Cytochrome b561,
     réduction extracellulaire (May), argument GR plutôt que GB comme modèle tissulaire.
+14. **Scorbut local et chronique (central pour la critique des tests).** Un tissu peut-il
+    rester bas des années alors que plasma et leucocytes paraissent normaux ? Hétérogénéité
+    de la déplétion (Hodges 1969, PMID 4977512), scorbut artériel localisé (Willis 1955,
+    PMID 14364385), hypothèse Rath-Pauling sur la Lp(a) et le scorbut chronique de la paroi
+    artérielle (PNAS 1990, PMID 2143582 et 2147514), régulation à la baisse de SVCT2 par
+    l'inflammation, invisibilité aux tests standards, théorie du triage d'Ames (PMID
+    21402715). C'est le versant chronique du « acute induced scurvy » de Cathcart.
+15. **Cameron & Pauling, cancer, controverse de la Mayo Clinic.** Études du Vale of Leven
+    (PNAS 1976, 1978), essais de la Mayo (Moertel 1979, 1985), la question de la voie
+    (IV puis oral vs oral seul) comme nœud, réévaluations modernes de la VC IV en oncologie.
+16. **Effet rebond à l'arrêt (« rebound scurvy »).** Catabolisme conditionné, cas néonataux,
+    études animales, adaptation des transporteurs, cinétique de retour à la base. Fait,
+    crainte théorique ou anecdote ?
+17. **Formes minérales et tampon.** Biodisponibilité des ascorbates de sodium, potassium,
+    magnésium, calcium vs acide ascorbique ; tolérance digestive ; charge minérale par
+    gramme ; Ester-C ; effet du contre-ion sur la stabilité.
+18. **Collagène et rôles de cofacteur des hydroxylases/dioxygénases.** Prolyl- et
+    lysyl-hydroxylases, biosynthèse de la carnitine, dopamine-bêta-hydroxylase et PAM,
+    prolyl-hydroxylases de HIF, déméthylases TET et Jumonji-C. Montrer que la demande est
+    continue, ce qui soutient la logique d'apport soutenu plutôt que de bolus.
 
 ## À faire
 
@@ -62,4 +82,4 @@ pas comme de la preuve : vérifier ensuite sur PubMed (eutils).
 - [ ] Verser chaque réponse en brut dans `_lab/` (sous-dossier par thème), horodatée.
 - [ ] Vérifier chaque référence citée par le moteur sur PubMed (eutils) avant de la retenir.
 - [ ] Repérer les groupes mûrs pour devenir un article du journal (9, 4, 5 et 6 semblent
-      les plus avancés).
+      les plus avancés ; le 14 est le plus original et sert directement la critique des tests).
