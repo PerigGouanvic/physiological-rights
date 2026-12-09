@@ -55,13 +55,16 @@ pas comme de la preuve : vérifier ensuite sur PubMed (eutils).
     distinction stricte IV pic pro-oxydant / oral soutenu réducteur.
 13. **Globules rouges et réseau de recyclage dans le modèle de Hickey.** Cytochrome b561,
     réduction extracellulaire (May), argument GR plutôt que GB comme modèle tissulaire.
-14. **Scorbut local et chronique (central pour la critique des tests).** Un tissu peut-il
-    rester bas des années alors que plasma et leucocytes paraissent normaux ? Hétérogénéité
-    de la déplétion (Hodges 1969, PMID 4977512), scorbut artériel localisé (Willis 1955,
-    PMID 14364385), hypothèse Rath-Pauling sur la Lp(a) et le scorbut chronique de la paroi
-    artérielle (PNAS 1990, PMID 2143582 et 2147514), régulation à la baisse de SVCT2 par
-    l'inflammation, invisibilité aux tests standards, théorie du triage d'Ames (PMID
-    21402715). C'est le versant chronique du « acute induced scurvy » de Cathcart.
+14. **Scorbut local et chronique, avec modèles animaux par organe (central pour la
+    critique des tests).** Un tissu peut-il rester bas des années alors que plasma et
+    leucocytes paraissent normaux ? Hétérogénéité de la déplétion (Hodges 1969, PMID
+    4977512), scorbut artériel localisé (Willis 1955, PMID 14364385), hypothèse Rath-Pauling
+    sur la Lp(a) (PNAS 1990, PMID 2143582 et 2147514). **Modèles animaux** : cobaye, souris
+    Gulo-/- (Maeda 2000), rat ODS, souris SMP30-KO (Kondo/Ishigami 2006, PMID 16585534) ;
+    et surtout KO conditionnels/tissu-spécifiques de SVCT2 (Slc23a2, floxé/Cre) pour un
+    scorbut restreint à un organe — le modèle idéal du scorbut localisé. Régulation à la
+    baisse de SVCT2 en inflammation, invisibilité aux tests, triage d'Ames (PMID 21402715).
+    Versant chronique du « acute induced scurvy » de Cathcart.
 15. **Cameron & Pauling, cancer, controverse de la Mayo Clinic.** Études du Vale of Leven
     (PNAS 1976, 1978), essais de la Mayo (Moertel 1979, 1985), la question de la voie
     (IV puis oral vs oral seul) comme nœud, réévaluations modernes de la VC IV en oncologie.
@@ -82,15 +85,17 @@ pas comme de la preuve : vérifier ensuite sur PubMed (eutils).
     7258125), charge oxydante de la fumée et du vapotage, base de la RDA majorée, cortisol
     et libération surrénalienne, tabagisme passif. Ne pas confondre avec le signal négatif
     du bêta-carotène (ATBC).
-21. **Peptides cérébraux, ascorbate régional, cerveau comme compartiment lent et protégé.**
-    Amidation par la PAM (ocytocine, substance P, vasopressine, NPY, CCK, alpha-MSH, VIP ;
-    Eipper & Mains) ; architecture d'entrée DHA/GLUT1 puis SVCT2 du plexus choroïde (Agus
-    1997, Spector, Rice 2000) ; hétérogénéité régionale, matière blanche plus basse
-    (Mefford 1981, PMID 7225858) ; cinétique de repletion du cerveau **non mesurée** (le
-    « lent à remplir » est une inférence à tester) ; régulation à la baisse de SVCT2 en
-    inflammation/ischémie ; conséquences d'un déficit régional persistant. Instance
-    cérébrale du groupe 14. La formule « condition humaine » est une rhétorique assumée,
-    pas un fait.
+21. **Cerveau : peptides, gating redox, et modèles de scorbut cérébral.** Amidation par la
+    PAM (ocytocine, substance P, vasopressine, NPY, CCK, alpha-MSH, VIP ; Eipper & Mains).
+    **Hypothèse du gating redox** : le cerveau limiterait l'entrée d'ascorbate pour protéger
+    une signalisation redox-modulée (site redox du NMDA, Aizenman/Lipton 1989, PMID 2696504)
+    des tempêtes antioxydantes — l'exclusion à la BHE (Agus 1997) comme fonction, non comme
+    accident. Aucun mammifère ne synthétise la VC dans le cerveau : compartiment de transport
+    « comme le nôtre » chez tous. Hétérogénéité régionale, matière blanche plus basse
+    (Mefford 1981, PMID 7225858). Cinétique de repletion **non mesurée** (inférence à
+    tester). **Modèles de scorbut cérébral** : KO SVCT2 (Sotiriou 2002, PMID 11984597),
+    Gulo-/- + restriction (travaux de F. E. Harrison), rétention cérébrale chez le cobaye,
+    rat ODS. La formule « condition humaine » est une rhétorique assumée, pas un fait.
 
 ## À faire
 
