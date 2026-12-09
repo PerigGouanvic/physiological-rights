@@ -58,4 +58,13 @@ It is not a vehicle for primary research. It is a vehicle for the *rehabilitatio
 
 ---
 
+## Working materials
+
+*Draft research materials, not finished articles. Offered for transparency and reuse; verify before citing.*
+
+- **Ascorbate research dossier** (ZIP): the <a href="{{ '/journal-of-ascorbate-research/downloads/ascorbate-research-dossier.zip' | relative_url }}">full bundle</a> — twenty-one grouped research questions, source cards for the papers read in full, and the reasoning trail. See the manifest inside for verification status.
+- **The twenty-one research questions** alone (Markdown): <a href="{{ '/journal-of-ascorbate-research/downloads/ascorbate-research-questions.md' | relative_url }}">ascorbate-research-questions.md</a>.
+
+---
+
 *The Journal is published as part of the <a href="{{ '/' | relative_url }}">Physiological Rights</a> resource. It is a documentary and critical undertaking, and makes no claim to constitute primary clinical research. For individual clinical decisions, see a qualified clinician.*

@@ -53,6 +53,16 @@ En travaillant sur ce dépôt :
 - Le **scoring d'autorité** des sources dans la KB est assigné manuellement par Perig au moment de l'ingestion, pas dérivé d'une hiérarchie de journaux.
 - Perig lit la recherche primaire depuis longtemps — **éviter les explications de base** en biochimie, statistiques, méthodologie.
 
+## Demander plutôt que contourner (règle de collaboration)
+
+Quand une source ou une information manque pour faire le travail correctement, **demander à Perig et attendre** — il l'a peut-être (PDF, souvenir de première main, témoignage, accès). Ne pas :
+
+- écrire une prose qui dépasse ce qui a été réellement lu, ni présenter une connaissance de seconde main (résumé, résultat de recherche) comme une lecture de première main ;
+- traiter un document comme inexistant parce qu'on ne l'a pas sous la main (« non trouvé » ≠ « n'existe pas ») ;
+- contourner le manque par une approximation quand une demande le lèverait.
+
+Dire explicitement ce qui est lu en entier, ce qui est vérifié au résumé, ce qui est secondaire, et ce qui manque encore. Cette règle prime sur l'envie de « rendre une réponse complète » tout de suite.
+
 ## Priorités cliniques
 
 Quand Perig pose une question qui concerne sa santé, il est prioritaire de :
