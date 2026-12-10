@@ -48,6 +48,9 @@ collections:
   sources:
     output: true
     permalink: /:collection/:name/
+  glossary:
+    output: true
+    permalink: /:collection/:name/
 
 plugins:
   - jekyll-sitemap
@@ -62,6 +65,11 @@ exclude:
   - _audit/
 
 defaults:
+  - scope:
+      path: ""
+      type: glossary
+    values:
+      layout: term
   - scope:
       path: ""
       type: sources

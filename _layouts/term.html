@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<article class="term-card" data-term="{{ page.slug }}">
+  <p class="tc-kicker">{{ page.kicker | default: "Glossary" }}</p>
+  <h1 class="tc-title">{{ page.title }}</h1>
+  {%- if page.short %}
+  <p class="tc-short">{{ page.short }}</p>
+  {%- endif %}
+  <div class="tc-body">
+{{ content }}
+  </div>
+  <p class="tc-links"><a class="tc-record" href="{{ page.url | relative_url }}">Open this entry on its own page</a> · <a href="{{ '/glossary/' | relative_url }}">All glossary entries</a></p>
+</article>

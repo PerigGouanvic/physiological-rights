@@ -29,20 +29,7 @@ title: Right to Adequate Vitamin D Status
 
 Heaney wrote this in a paper that proposes five rules for any trial of a nutrient and six for any meta-analysis of such trials. Vitamin D runs through his examples, and it is the nutrient on which some of the largest nutrient trials of the past decade were run. This page documents the physiology, the history, the tests, the trials and the policies, and reads each against those rules.
 
----
-
-## Note on the state of this page
-
-Every numbered marker on this page says how much of its source was read; a large share of the clinical literature cited here was read at abstract level only, and nothing below goes beyond the passages quoted in those markers.
-
-What is not here yet:
-
-- **Primary historical texts.** Śniadecki, Huldschinsky, Hess and Unger, Steenbock: the history below follows the review by Wacker and Holick (2013), read in full, and none of the original papers.
-- **Funding and industry relationships** of the researchers on every side of the dose debate. They will be documented together, for all sides, or not at all.
-- **French regulatory texts** on the dose permitted in food supplements, and the final published version of the 2014 framework that restricts reimbursement of the 25(OH)D test. The HAS documents cited below were read in full.
-- **Cofactors beyond magnesium** (vitamin K2, calcium, boron) are named in the literature on this subject and are not yet sourced on this page.
-
-**Vitamin D and COVID-19.** The COVID-19 record on vitamin D is large, contested and politically charged. It will be treated on its own page, with the time it requires. Nothing on this page depends on it.
+<p class="sheet-links">{% include sheet-link.html id="state" text="State of this page" %} {% include term.html id="vitamin-d-blood-levels" text="Blood levels: reference table" class="sheet-link" %}</p>
 
 ---
 
@@ -98,13 +85,13 @@ Luxwolda and colleagues measured, by liquid chromatography and mass spectrometry
 
 ### Activation in the tissues
 
-Vitamin D from skin or food is converted in the liver to 25-hydroxyvitamin D, the storage form that the blood test measures, then to the hormone 1,25-dihydroxyvitamin D. Hollis and Wagner stress that **"many tissues participate in this activation process-be it endocrine or autocrine"**, and that **"Circulating vitamin D, the parent compound, likely plays an important physiological role"** as a substrate in those tissues. The consequence they draw concerns trial design directly: **"significant vitamin D should be available on a daily basis to ensure stable circulating concentrations, implying that variation in vitamin D dosing schedules could have profound effects on the outcomes of clinical trials because of the short circulating half-life of intact vitamin D."**{% include cite.html id="hollis-wagner-2013" ex="abstract" %}
+Vitamin D from skin or food is converted in the liver to {% include term.html id="25-hydroxyvitamin-d" text="25-hydroxyvitamin D" %}, the storage form that the blood test measures, then to the hormone 1,25-dihydroxyvitamin D. Hollis and Wagner stress that **"many tissues participate in this activation process-be it endocrine or autocrine"**, and that **"Circulating vitamin D, the parent compound, likely plays an important physiological role"** as a substrate in those tissues. The consequence they draw concerns trial design directly: **"significant vitamin D should be available on a daily basis to ensure stable circulating concentrations, implying that variation in vitamin D dosing schedules could have profound effects on the outcomes of clinical trials because of the short circulating half-life of intact vitamin D."**{% include cite.html id="hollis-wagner-2013" ex="abstract" %}
 
 Vieth arrived at a related point from another direction. Asking only which 25(OH)D concentration is desirable **"ignores the evidence that fluctuating concentrations of 25(OH)D may in themselves be a problem"**; at temperate latitudes, higher summer levels are followed by sharper falls. His hypothesis: **"desirable 25(OH)D concentrations are ones that are both high and stable"**.{% include cite.html id="vieth-2009" ex="abstract" %}
 
 ### Innate immunity
 
-In 2006, Liu and colleagues showed in *Science* that activating the Toll-like receptors of human macrophages **"up-regulated expression of the vitamin D receptor and the vitamin D-1-hydroxylase genes, leading to induction of the antimicrobial peptide cathelicidin and killing of intracellular *Mycobacterium tuberculosis*"**. Sera from African-American donors, with lower 25(OH)D, **"were inefficient in supporting cathelicidin messenger RNA induction"**.{% include cite.html id="liu-2006" ex="abstract" %} The macrophage makes its own active hormone, from whatever substrate the blood provides.
+In 2006, Liu and colleagues showed in *Science* that activating the {% include term.html id="toll-like-receptors" text="Toll-like receptors" %} of human macrophages **"up-regulated expression of the vitamin D receptor and the vitamin D-1-hydroxylase genes, leading to induction of the antimicrobial peptide cathelicidin and killing of intracellular *Mycobacterium tuberculosis*"**. Sera from African-American donors, with lower 25(OH)D, **"were inefficient in supporting cathelicidin messenger RNA induction"**.{% include cite.html id="liu-2006" ex="abstract" %} The macrophage makes its own active hormone, from whatever substrate the blood provides.
 
 The same year, Cannell and colleagues proposed that vitamin D might be the **"seasonal stimulus"** that R. Edgar Hope-Simpson had invoked in 1981 to explain why epidemic influenza follows the seasons.{% include cite.html id="cannell-2006" ex="abstract" %} It is a hypothesis paper, and is cited here as such.
 
@@ -124,7 +111,7 @@ The first "normal" ranges were set by sampling apparently healthy people and tak
 
 Heaney placed the whole physiological range of vitamin D, expressed as serum 25(OH)D, **"from about 25 to 225 nmol/L (10 to 90 ng/mL)"**.{% include cite.html id="heaney-2014" ex="range" %} One of his examples of a functional threshold: in a large cohort with a broad range of status, the transition from higher to lower insulin resistance **"was found to occur in the 25(OH)D range between 40 and 90 nmol/L (16 and 36 ng/mL)"**.{% include cite.html id="heaney-2014" ex="threshold" %}
 
-Three thresholds have been proposed: 50 nmol/L (20 ng/mL) for the Institute of Medicine, 75 nmol/L (30 ng/mL) for the Endocrine Society's 2011 guideline, 100 nmol/L (40 ng/mL) for the GrassrootsHealth group.{% include cite.html id="heaney-2015" ex="letter" %} The French health authority wrote in 2013 that a minimum of **60 nmol/L** must be reached for fracture prevention, while noting that this value **"est issue d’une seule étude observationnelle"** (comes from a single observational study).{% include cite.html id="has-2013" ex="fracture,results" %} The same result reads "normal" under one threshold and "deficient" under the next.
+Three thresholds have been proposed: 50 nmol/L (20 ng/mL) for the Institute of Medicine, 75 nmol/L (30 ng/mL) for the Endocrine Society's 2011 guideline, 100 nmol/L (40 ng/mL) for the GrassrootsHealth group.{% include cite.html id="heaney-2015" ex="letter" %} The French health authority wrote in 2013 that a minimum of **60 nmol/L** must be reached for fracture prevention, while noting that this value **"est issue d’une seule étude observationnelle"** (comes from a single observational study).{% include cite.html id="has-2013" ex="fracture,results" %} The same result reads "normal" under one threshold and "deficient" under the next. The {% include term.html id="vitamin-d-blood-levels" text="reference table of blood levels" %} puts these thresholds and the levels measured in the studies on one scale.
 
 ### Which laboratory draws it
 
@@ -168,11 +155,11 @@ Against Heaney's rules:
 - **Rule 2 and the control arm.** Participants in both arms **"were required to agree to limit vitamin D from all supplemental sources, including multivitamins, to 800 IU/day"**{% include cite.html id="manson-2019" ex="outside" %}: the placebo group was allowed up to 800 IU a day, more than the RDA for adults under 71.
 - **Rule 3.** Status was measured again in a subset of 1,644 participants: mean 25(OH)D rose from **29.8 to 41.8 ng/mL** at one year in the vitamin D group.{% include cite.html id="manson-2019" ex="baseline" %}
 
-Within those limits, VITAL's secondary results are not empty. Cancer deaths: hazard ratio **0.83 (0.67 to 1.02)**. In an analysis excluding the first one and two years, which the authors flag as not specified in the protocol, cancer mortality was significantly reduced (**HR 0.79** and **0.75**).{% include cite.html id="manson-2019" ex="abstract,cancerdeath" %} In an ancillary study, confirmed autoimmune disease was reduced in the vitamin D arm: **HR 0.78 (0.61 to 0.99)**.{% include cite.html id="hahn-2022" ex="abstract" %} A null primary result in a largely replete population is a statement about that change in status, in those people, on those endpoints.
+Within those limits, VITAL's secondary results are not empty. Cancer deaths: {% include term.html id="reading-a-ratio" text="hazard ratio" %} **0.83 (0.67 to 1.02)**. In an analysis excluding the first one and two years, which the authors flag as not specified in the protocol, cancer mortality was significantly reduced (**HR 0.79** and **0.75**).{% include cite.html id="manson-2019" ex="abstract,cancerdeath" %} In an ancillary study, confirmed autoimmune disease was reduced in the vitamin D arm: **HR 0.78 (0.61 to 0.99)**.{% include cite.html id="hahn-2022" ex="abstract" %} A null primary result in a largely replete population is a statement about that change in status, in those people, on those endpoints.
 
 ### D-Health (2022): monthly bolus, replete placebo group
 
-D-Health gave **60,000 IU once a month** or placebo for five years to **21,315** unscreened Australians aged 60 and over. In sampled participants, mean 25(OH)D was **77 nmol/L in the placebo group** and 115 nmol/L in the vitamin D group. All-cause mortality: **HR 1.04**. The authors themselves write that the regimen **"might not be appropriate in people who are vitamin D-replete"**, and report point estimates **"consistent with an increased risk of death from cancer"** in exploratory analyses.{% include cite.html id="neale-2022" ex="abstract" %} This deserves to be stated plainly: a monthly bolus in replete older people did not help, and may not be neutral.
+D-Health gave **60,000 IU once a month**, a {% include term.html id="bolus-dose" text="bolus" %}, or placebo for five years to **21,315** unscreened Australians aged 60 and over. In sampled participants, mean 25(OH)D was **77 nmol/L in the placebo group** and 115 nmol/L in the vitamin D group. All-cause mortality: **HR 1.04**. The authors themselves write that the regimen **"might not be appropriate in people who are vitamin D-replete"**, and report point estimates **"consistent with an increased risk of death from cancer"** in exploratory analyses.{% include cite.html id="neale-2022" ex="abstract" %} This deserves to be stated plainly: a monthly bolus in replete older people did not help, and may not be neutral.
 
 ### ViDA (2017) and the annual bolus (2010)
 
@@ -334,4 +321,18 @@ A cure for rickets found around 1920, a fortification ban built on a misreading 
 
 *Every numbered marker on this page opens its source: the full reference, passages in the authors' own words with the relevant sentence highlighted, and a note on how much of the text was read.*
 
-*Sections to be added: primary historical sources; funding and industry relationships across the dose debate; vitamin K2, calcium and other cofactors; vitamin D and COVID-19 (separate page).*
+<section class="page-sheet" id="sheet-state" data-title="State of this page" markdown="1">
+<p class="sheet-kicker">State of this page</p>
+
+Every numbered marker on this page says how much of its source was read; a large share of the clinical literature cited here was read at abstract level only, and nothing on the page goes beyond the passages quoted in those markers.
+
+What is not here yet:
+
+- **Primary historical texts.** Śniadecki, Huldschinsky, Hess and Unger, Steenbock: the history below follows the review by Wacker and Holick (2013), read in full, and none of the original papers.
+- **Funding and industry relationships** of the researchers on every side of the dose debate. They will be documented together, for all sides, or not at all.
+- **French regulatory texts** on the dose permitted in food supplements, and the final published version of the 2014 framework that restricts reimbursement of the 25(OH)D test. The HAS documents cited on the page were read in full.
+- **Cofactors beyond magnesium** (vitamin K2, calcium, boron) are named in the literature on this subject and are not yet sourced on this page.
+
+**Vitamin D and COVID-19.** The COVID-19 record on vitamin D is large, contested and politically charged. It will be treated on its own page, with the time it requires. Nothing on this page depends on it.
+
+</section>

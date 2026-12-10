@@ -1,8 +1,8 @@
 // Source pop-ups: a.cite[data-sid] opens the source record in a dialog.
 // Without JavaScript the link simply leads to /sources/<sid>/.
 (function () {
-  var links = document.querySelectorAll('a.cite[data-sid]');
-  if (!links.length || typeof HTMLDialogElement === 'undefined') return;
+  // Delegated, so markers inside glossary sheets (loaded later) open too.
+  if (typeof HTMLDialogElement === 'undefined') return;
 
   var cache = {};
   function load(url) {
@@ -20,24 +20,26 @@
     return cache[url];
   }
 
-  var dlg = document.createElement('dialog');
-  dlg.className = 'cite-dialog';
-  dlg.setAttribute('aria-labelledby', 'cite-dialog-title');
-  dlg.innerHTML =
-    '<div class="cd-bar"><span class="cd-num" id="cite-dialog-title"></span>' +
-    '<button type="button" class="cd-close" aria-label="Close">×</button></div>' +
-    '<div class="cd-body"></div>';
-  document.body.appendChild(dlg);
-  var body = dlg.querySelector('.cd-body');
-  var num = dlg.querySelector('.cd-num');
-  var opener = null;
-
-  dlg.querySelector('.cd-close').addEventListener('click', function () { dlg.close(); });
-  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
-  dlg.addEventListener('close', function () {
-    document.documentElement.classList.remove('cite-open');
-    if (opener) opener.focus();
-  });
+  var dlg = null, body = null, num = null, opener = null;
+  function ensureDialog() {
+    if (dlg) return;
+    dlg = document.createElement('dialog');
+    dlg.className = 'cite-dialog';
+    dlg.setAttribute('aria-labelledby', 'cite-dialog-title');
+    dlg.innerHTML =
+      '<div class="cd-bar"><span class="cd-num" id="cite-dialog-title"></span>' +
+      '<button type="button" class="cd-close" aria-label="Close">×</button></div>' +
+      '<div class="cd-body"></div>';
+    document.body.appendChild(dlg);
+    body = dlg.querySelector('.cd-body');
+    num = dlg.querySelector('.cd-num');
+    dlg.querySelector('.cd-close').addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('close', function () {
+      if (!document.querySelector('dialog[open]')) document.documentElement.classList.remove('cite-open');
+      if (opener) opener.focus();
+    });
+  }
 
   function render(card, link) {
     var c = card.cloneNode(true);
@@ -69,6 +71,7 @@
   }
 
   function open(link) {
+    ensureDialog();
     opener = link;
     num.textContent = 'Source ' + link.textContent.trim();
     body.innerHTML = '<p class="cd-loading">Loading the source…</p>';
@@ -80,14 +83,19 @@
     });
   }
 
-  Array.prototype.forEach.call(links, function (a) {
-    a.addEventListener('click', function (e) {
-      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
-      e.preventDefault();
-      open(a);
-    });
-    var pre = function () { load(a.href.split('#')[0]).catch(function () {}); };
-    a.addEventListener('pointerenter', pre, { once: true });
-    a.addEventListener('focus', pre, { once: true });
+  function marker(e) {
+    return e.target && e.target.closest ? e.target.closest('a.cite[data-sid]') : null;
+  }
+  document.addEventListener('click', function (e) {
+    var a = marker(e);
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+    e.preventDefault();
+    open(a);
   });
+  var pre = function (e) {
+    var a = marker(e);
+    if (a) load(a.href.split('#')[0]).catch(function () {});
+  };
+  document.addEventListener('pointerover', pre);
+  document.addEventListener('focusin', pre);
 })();
