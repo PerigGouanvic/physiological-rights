@@ -86,6 +86,52 @@
     return true;
   }
 
+  // Concentration values. A page that names a reference entry in its front
+  // matter (levels: <glossary id>) gets every value in that entry's units
+  // linked to it, so no value can be left out by hand. Headings, links, code,
+  // diagrams and anything inside .no-level are left alone.
+  (function linkLevels() {
+    var data = document.getElementById('levels-data');
+    var root = document.querySelector('main.content');
+    if (!data || !root) return;
+    var cfg;
+    try { cfg = JSON.parse(data.textContent); } catch (e) { return; }
+    if (!cfg || !cfg.units || !cfg.units.length) return;
+    var esc = function (t) { return t.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&'); };
+    var NUM = '\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?';
+    var re = new RegExp('(^|[^\\w.,])((?:' + NUM + ')(?:\\s?(?:–|-|±|to|and)\\s?(?:' + NUM + '))?\\s?(?:' +
+      cfg.units.map(esc).join('|') + '))(?![A-Za-z])', 'gi');
+    var SKIP = 'a, h1, h2, h3, h4, h5, h6, code, pre, script, style, svg, button, .no-level';
+    var nodes = [];
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+    while (w.nextNode()) {
+      var n = w.currentNode;
+      if (/\d/.test(n.nodeValue) && !n.parentElement.closest(SKIP)) nodes.push(n);
+    }
+    nodes.forEach(function (n) {
+      var s = n.nodeValue, last = 0, m, frag = null;
+      re.lastIndex = 0;
+      while ((m = re.exec(s))) {
+        frag = frag || document.createDocumentFragment();
+        var start = m.index + m[1].length;
+        frag.appendChild(document.createTextNode(s.slice(last, start)));
+        var a = document.createElement('a');
+        a.className = 'term level';
+        a.href = cfg.url;
+        a.setAttribute('data-term', cfg.id);
+        a.setAttribute('aria-haspopup', 'dialog');
+        a.title = cfg.title;
+        a.textContent = m[2];
+        frag.appendChild(a);
+        last = start + m[2].length;
+      }
+      if (frag) {
+        frag.appendChild(document.createTextNode(s.slice(last)));
+        n.parentNode.replaceChild(frag, n);
+      }
+    });
+  })();
+
   document.addEventListener('click', function (e) {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1 || !e.target.closest) return;
     var t = e.target.closest('a.term[data-term]');

@@ -32,6 +32,7 @@ Contenu publié (versionné) :
 - `_resources/` `resources/` — ressources (bibliographie thématique, textes légaux, recommandations internationales)
 - `_inbox/` — brouillons en cours de maturation
 - `_legal/` — mentions légales
+- `_glossary/` `glossary/` — glossaire : entrées courtes sur les termes difficiles, avec schémas SVG. Elles s'ouvrent dans un tiroir qui glisse du bas, comme les sources : `{% include term.html id="..." %}` dans le texte. Une note propre à une page se met dans une `<section class="page-sheet">`, ouverte par `{% include sheet-link.html %}`.
 
 Toutes les collections sont déclarées dans `_config.yml` — s'y référer comme source d'autorité, la présente liste peut prendre du retard.
 
@@ -40,6 +41,12 @@ Non-publié (gitignoré) :
 - `kb/scripts/` reste versionné : c'est le pipeline lui-même.
 
 Le contexte clinique personnel de Perig n'est pas stocké dans le dépôt : il vit dans la mémoire persistante de Claude (`~/.claude/projects/…/memory/`). Voir la note de collaboration correspondante.
+
+### Règle : chaque concentration ouvre son tableau de référence
+
+Toute valeur de concentration sanguine citée sur le site doit ouvrir l'entrée de glossaire qui situe ce marqueur sur une échelle (populations, saisons, seuils, sources). Le lien ne se pose pas à la main : la page déclare `levels: <id de l'entrée>` dans son en-tête, l'entrée liste ses unités (`units:`), et `assets/js/sheet.js` relie chaque valeur. Une valeur à exclure se met dans `<span class="no-level">`.
+
+Appliqué pour l'instant à la seule fiche vitamine D (`levels: vitamin-d-blood-levels`). L'extension au reste du site (ferritine, magnésium, folates, B12, etc.) est notée dans `_audit/glossaire-a-faire.md`.
 
 ## Posture épistémique
 

@@ -1425,6 +1425,7 @@ html.cite-open { overflow: hidden; }
   text-underline-offset: 0.22em;
   cursor: help;
 }
+.content a.term.level { white-space: nowrap; }
 .content a.term:hover,
 .content a.term:focus-visible { color: var(--accent); text-decoration-style: solid; outline: none; }
 

@@ -2,6 +2,7 @@
 category: vitamin
 description: 'The right to adequate vitamin D status: access to the test, thresholds set by physiological function, a supply that does not stop with the vitamin D winter, and trials judged by the change in status they actually produced.'
 last_revised: December 2026
+levels: vitamin-d-blood-levels
 layout: default
 name: Vitamin D
 related:

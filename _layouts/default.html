@@ -638,6 +638,12 @@ if (mobCloseBtn) mobCloseBtn.addEventListener('click', closeMobSidebar);
     }
 })();
 </script>
+{%- if page.levels -%}
+{%- assign _lv = site.glossary | where: "slug", page.levels | first -%}
+{%- if _lv and _lv.units %}
+<script type="application/json" id="levels-data">{"id": {{ page.levels | jsonify }}, "url": {{ _lv.url | relative_url | jsonify }}, "units": {{ _lv.units | jsonify }}, "title": {{ _lv.title | jsonify }}}</script>
+{%- endif -%}
+{%- endif %}
 <script src="{{ '/assets/js/cite.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 <script src="{{ '/assets/js/sheet.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 
