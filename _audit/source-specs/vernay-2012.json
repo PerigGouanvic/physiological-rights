@@ -1,0 +1,29 @@
+{
+ "sid": "vernay-2012",
+ "short": "Vernay et al., 2012 (ENNS)",
+ "note": "Thresholds used by the authors: insufficiency <30 ng/ml, moderate to severe deficiency <20 ng/ml, severe deficiency <10 ng/ml (multiply by 2.5 for nmol/L). Both abstracts are the authors' own, in French and in English.",
+ "excerpts": [
+  {
+   "key": "resume",
+   "where": "Résumé (French abstract)",
+   "anchor": "Méthodes – L’Étude",
+   "until": "Conclusion – En France",
+   "marks": [
+    "80,1% [77,0-82,8] des adultes présentant une insuffisance (<30 ng/ml), 42,5% [39,1-45,9] un déficit modéré à sévère, et 4,8% [3,6-6,3] un déficit sévère",
+    "d’être né hors d’Europe (ORa=10,7, p<10-3)",
+    "notamment l’augmentation de l’activité physique"
+   ]
+  },
+  {
+   "key": "abstract",
+   "where": "Abstract (English, by the authors)",
+   "anchor": "Results – A total of 1,587",
+   "until": "Conclusion – The most severe form",
+   "marks": [
+    "the overall rate of insufficiency in 25(OH)D was 80.1% [77.0-82.8], including 42.5% [39.1-45.9] with moderate to severe deficiency and 4.8% [3.6-6.3] with severe deficiency",
+    "birthplace outside Europe (ORa=10.7, p<10-3)",
+    "improvements in lifestyle behaviours, such as physical activity, should contribute to reduce its prevalence"
+   ]
+  }
+ ]
+}
