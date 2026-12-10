@@ -1,0 +1,76 @@
+{
+ "sid": "has-2013",
+ "short": "HAS, 2013",
+ "note": "Technology assessment report adopted by decision no. 2013.0120/DC/SEAP of 9 October 2013 of the HAS college. Excerpts are transcribed from the PDF; words split at line ends are rejoined. Reference numbers in parentheses are the report's own.",
+ "excerpts": [
+  {
+   "key": "volume",
+   "where": "Introduction",
+   "anchor": "De très nombreuses publications",
+   "marks": [
+    "Entre 2007 et 2009, le volume de ces dosages a augmenté de 250 % et il a été multiplié par 10 depuis 2005",
+    "en 2012, il s’élevait à 8,1 millions, soit un montant remboursable de 144 M€",
+    "ont souhaité que la HAS précise les indications de ce dosage"
+   ]
+  },
+  {
+   "key": "results",
+   "where": "Summary, results",
+   "anchor": "En réponse à la première question",
+   "until": "Pour le risque de fracture, une étude observationnelle",
+   "marks": [
+    "ni les données de la littérature ni la position du GT ne permettent de définir une cible thérapeutique",
+    "maladies auto-immunes",
+    "maladies infectieuses",
+    "cette valeur de 60 nmol/L est issue d’une seule étude observationnelle"
+   ]
+  },
+  {
+   "key": "conclusion",
+   "where": "Summary, conclusions",
+   "anchor": "Dans l’ensemble des situations analysées",
+   "marks": [
+    "les données analysées ne permettent pas de démontrer l’utilité clinique du dosage de vitamine D"
+   ]
+  },
+  {
+   "key": "toxicity",
+   "where": "1.4.3 Toxicité de la vitamine D",
+   "anchor": "La vitamine D peut être toxique à hautes doses.",
+   "until": "Selon l’Académie nationale de médecine",
+   "marks": [
+    "L’intoxication à la vitamine D est rare",
+    "il est peu probable d’observer des signes de toxicité avec des apports journaliers inférieurs à 10000 UI",
+    "l’intoxication à la vitamine D ne serait pas associée à des concentrations de 25(OH)D inférieures à 250 nmol/L"
+   ]
+  },
+  {
+   "key": "nodata",
+   "where": "3.2.4 Conclusions de l’analyse de littérature (fractures)",
+   "anchor": "Aucune donnée comparant",
+   "marks": [
+    "Aucune donnée comparant la supplémentation sans dosage initial de 25(OH)D par rapport à une supplémentation effectuée après dosage n’a été identifiée",
+    "reposent sur des études où cette supplémentation a été réalisée sans dosage préalable"
+   ]
+  },
+  {
+   "key": "fracture",
+   "where": "3.2.5 Conclusions du groupe de travail (fractures)",
+   "anchor": "Le GT considère qu’il est utile de doser",
+   "marks": [
+    "le seuil minimum de 60 nmol/L doit être atteint"
+   ]
+  },
+  {
+   "key": "falls",
+   "where": "3.4.5 Conclusions du groupe de travail (chutes)",
+   "anchor": "Les données de littérature montrent que la supplémentation",
+   "until": "En population gériatrique",
+   "marks": [
+    "réduit significativement le risque de chute chez le patient âgé de plus de 60 ans indépendamment de la concentration initiale",
+    "Le GT ne recommande pas le dosage systématique de vitamine D pour débuter une supplémentation en vitamine D dans la prévention des chutes",
+    "En institution, cette supplémentation doit se faire de manière pragmatique, sans dosage préalable de 25(OH)D"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sid": "heaney-2015",
+ "short": "Heaney, Garland, Baggerly, French & Gorham, 2015",
+ "excerpts": [
+  {
+   "key": "letter",
+   "where": "Text",
+   "anchor": "Recently Veugelers and Ekwaru published data",
+   "until": "Thus, we confirm the findings",
+   "marks": [
+    "the Recommended Dietary Allowance (RDA) for vitamin D had been underestimated by an order of magnitude",
+    "Figure 1 plots the 25(OH)D values for 3657 individuals",
+    "These three values represent, respectively, the recommended values of the IOM, the Endocrine Society [4], and GrassrootsHealth.",
+    "The precise inputs corresponding to these serum 25(OH)D values are 3875, 6201, and 9122 IU/day.",
+    "a value of approximately 7000 IU per day from all sources"
+   ]
+  },
+  {
+   "key": "safety",
+   "where": "Text",
+   "anchor": "With regard to possible safety concerns",
+   "marks": [
+    "well within the safe range delineated by Hathcock et al."
+   ]
+  }
+ ]
+}

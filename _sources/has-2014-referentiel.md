@@ -1,0 +1,47 @@
+---
+sid: "has-2014-referentiel"
+title: "Avis n° 2014.0056/AC/SEAP du 2 juillet 2014 relatif au projet de référentiel de la CNAMTS « Dosage de la vitamine D. Conditions de prise en charge par l’Assurance maladie »"
+short: "HAS, 2014"
+authors:
+  - "Haute Autorité de santé (HAS)"
+  - "Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS)"
+container: "Haute Autorité de santé, Saint-Denis La Plaine"
+year: "2014"
+url: "https://www.has-sante.fr/upload/docs/application/pdf/2014-07/a2014_0056_refentiel_vitamine_d.pdf"
+note: "The annex is the CNAMTS draft référentiel (April 2014) as annexed to the HAS opinion. It carries the changes requested by the HAS as revision marks (insertions underlined in blue, deletions struck through). The annex paragraphs below are transcribed from the rendered page with the HAS changes accepted, and superscript note markers are omitted. The sentence on starting and following supplementation without testing is an HAS insertion; the sentence on 10 000 UI is the CNAMTS text, left unchanged by the HAS. The final référentiel as distributed by the Assurance maladie has not been consulted."
+access: "full text (PDF, 2 pages)"
+status: "web source; no retraction registry applies"
+verified: "2026-12-10"
+excerpts:
+  - key: "opinion"
+    where: "Opinion of the HAS college"
+    marks:
+      - "La HAS donne un avis favorable à ce projet de référentiel, sous réserve de la prise en compte des modifications de forme indiquées dans l’annexe jointe"
+    paras:
+      - "Avis n°2014.0056/AC/SEAP du 2 juillet 2014 du collège de la Haute Autorité de santé relatif au projet de référentiel proposé par la Caisse nationale d’assurance maladie des travailleurs salariés le 15 mai 2014 et portant sur les conditions de prise en charge financière par l’Assurance maladie du dosage sanguin de la vitamine D"
+      - "Le projet de référentiel consiste d’abord à rappeler quelques données générales sur la vitamine D, puis à présenter les conclusions du rapport d’évaluation de la HAS d’octobre 2013 suscité. Il informe ensuite les professionnels de santé (médecins prescripteurs et biologistes médicaux) des indications du dosage sanguin de la vitamine D, prises en charge financièrement par l’Assurance maladie, c’est-à-dire des indications mentionnées à la Liste des actes et prestations suscitée. Pour finir, il indique à ces professionnels la marche à suivre pour être conforme à cette Liste."
+      - "La HAS donne un avis favorable à ce projet de référentiel, sous réserve de la prise en compte des modifications de forme indiquées dans l’annexe jointe."
+  - key: "annex"
+    where: "Annex, CNAMTS référentiel with the HAS changes accepted (transcribed from the page)"
+    marks:
+      - "ne sont pas encore complètement consensuelles"
+      - "il semble peu probable d’observer des signes de toxicité avec des apports journaliers inférieurs à 10 000 UI"
+      - "il n’y a pas d’utilité prouvée à doser la vitamine D"
+      - "Une supplémentation en vitamine D peut ainsi être instaurée et suivie sans dosage de la vitamine D"
+      - "comme condition limitative de prise en charge"
+    paras:
+      - "Annexe. Dosage de la vitamine D. Conditions de prise en charge par l’Assurance Maladie, après avis de la HAS"
+      - "La vitamine D existe sous deux formes (D2 et D3) et peut être apportée à l’organisme selon trois modes : la peau, l’alimentation et la supplémentation."
+      - "La détermination des valeurs de référence pour la concentration en vitamine D dans le sang reste encore aujourd’hui un sujet de débat; en conséquence les définitions d’une carence, d’une insuffisance et du taux optimal à atteindre sur la seule base d’une concentration sanguine ne sont pas encore complètement consensuelles."
+      - "De plus, il n’existe pas de protocole validé d’adaptation posologique de supplémentation de vitamine D en fonction de sa concentration et d’après les données disponibles, il semble peu probable d’observer des signes de toxicité avec des apports journaliers inférieurs à 10 000 UI."
+      - "Récemment, la HAS a évalué l’utilité clinique du dosage sanguin de la vitamine D et a conclu à l’absence d’utilité démontrée de ce dosage dans un grand nombre de situations cliniques. La HAS rappelle que le dosage de la vitamine D est par ailleurs préconisé dans les 6 situations cliniques suivantes :"
+      - "lors d’une démarche diagnostique visant à confirmer ou infirmer un rachitisme (suspicion de rachitisme) ;"
+      - "lors d’une démarche diagnostique visant à confirmer ou infirmer une ostéomalacie (suspicion d’ostéomalacie) ;"
+      - "au cours d’un suivi ambulatoire de l’adulte transplanté rénal au-delà de trois mois après transplantation ;"
+      - "avant et après une chirurgie bariatrique ;"
+      - "lors de l’évaluation et de la prise en charge des personnes âgées sujettes aux chutes répétées ;"
+      - "pour respecter les résumés des caractéristiques du produit (RCP) des médicaments préconisant la réalisation du dosage de vitamine D."
+      - "Ainsi, dans le cadre de l’évaluation réalisée par la HAS et en dehors de ces six situations, il n’y a pas d’utilité prouvée à doser la vitamine D."
+      - "Une supplémentation en vitamine D peut ainsi être instaurée et suivie sans dosage de la vitamine D."
+      - "La version actualisée de la nomenclature des actes de biologie médicale (NABM) reprend ces 6 situations cliniques comme condition limitative de prise en charge. Celle-ci est donc opposable aux prescripteurs et aux biologistes médicaux."
+---

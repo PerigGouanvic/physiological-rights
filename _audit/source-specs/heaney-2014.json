@@ -1,0 +1,161 @@
+{
+ "sid": "heaney-2014",
+ "short": "Heaney, 2014",
+ "note": "Full text read from the publisher PDF (Nutrition Reviews 72(1):48-54). Excerpts are transcribed from it: superscript reference numbers are omitted, ligatures are expanded, and words split at line ends are rejoined (the hyphen is kept in meta-analysis and nutrition-related).",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "Presented here is a system",
+   "marks": [
+    "a system to standardize clinical studies of nutrient effects, using nutrient-specific physiological criteria",
+    "based mainly on analysis of the typical sigmoid curve of biological response to nutrients",
+    "Five rules have been articulated for individual studies of nutrients, and six for systematic reviews and/or meta-analyses"
+   ]
+  },
+  {
+   "key": "evidence",
+   "where": "Introduction",
+   "anchor": "Nutrition can be an emotionally charged topic",
+   "until": "In this article just such a set of guidance criteria",
+   "marks": [
+    "the flaw may reside in the studies that constitute the evidence",
+    "the EBM guidelines, developed specifically for drugs, have been applied to nutrients without apparent attention to important differences between them"
+   ]
+  },
+  {
+   "key": "basal",
+   "where": "The nutrient response curve",
+   "anchor": "This point is so obvious",
+   "until": "In brief, the nutrient dose-response curve",
+   "marks": [
+    "literally hundreds of studies of nutrient effects have reported null, or even adverse outcomes of nutrient interventions, almost always without reference to the basal status that prevailed in the study sample",
+    "systematic reviews and meta-analyses have commonly pooled studies using different doses and different starting values",
+    "seemingly overlooked in the design and interpretation of many, and perhaps most, clinical trials of nutrient effects"
+   ]
+  },
+  {
+   "key": "range",
+   "where": "The nutrient response curve",
+   "anchor": "For most biochemical reactions and drug effects",
+   "marks": [
+    "With nutrients, however, the entirety of the sigmoid is typically encompassed within an intake range spanning a single order of magnitude",
+    "the physiological range [expressed as serum 25(OH)D] is estimated to extend from about 25 to 225 nmol/L (10 to 90 ng/mL)"
+   ]
+  },
+  {
+   "key": "whi",
+   "where": "The nutrient response curve",
+   "anchor": "At the opposite (low) end of the response curve",
+   "until": "This is not to criticize the design",
+   "marks": [
+    "too small a dose to change vitamin D nutritional status appreciably",
+    "the errors they contained flowed, in part, from lack of needed knowledge when the studies were planned"
+   ]
+  },
+  {
+   "key": "threshold",
+   "where": "The nutrient response curve",
+   "anchor": "As the transition from inadequate to adequate status",
+   "marks": [
+    "the transition from higher to lower resistance was found to occur in the 25(OH)D range between 40 and 90 nmol/L (16 and 36 ng/mL)",
+    "studies performed entirely within that intake range would (as with the WHI calcium arm) have found no effect"
+   ]
+  },
+  {
+   "key": "box1",
+   "where": "Study design guidance, Box 1",
+   "anchor": "Box 1 Rules for individual clinical studies",
+   "until": "5. Conutrient status must be optimized",
+   "marks": [
+    "Basal nutrient status must be measured, used as an inclusion criterion for entry into study",
+    "must be large enough to change nutrient status",
+    "The change in nutrient status produced in those enrolled in the trials must be measured",
+    "a change in nutrient status (not just a change in diet) produces the sought-for effect",
+    "Conutrient status must be optimized"
+   ]
+  },
+  {
+   "key": "status",
+   "where": "Study design guidance",
+   "anchor": "As the underlying hypothesis for most nutrients",
+   "marks": [
+    "the analytical focus needs to be not on the intervention but on the actual, i.e., measured, change in status which it produced"
+   ]
+  },
+  {
+   "key": "conutrients",
+   "where": "Study design guidance",
+   "anchor": "Rule 5 highlights another distinction",
+   "until": "It is puzzling and, indeed, surprising",
+   "to": "simply not understood.",
+   "marks": [
+    "Calcium effects usually need vitamin D for their expression",
+    "Parathyroid hormone response to vitamin D depends upon magnesium status",
+    "It is puzzling and, indeed, surprising how often this rule is ignored or overlooked"
+   ]
+  },
+  {
+   "key": "wording",
+   "where": "Study design guidance",
+   "anchor": "As is apparent, these five rules imply knowledge",
+   "marks": [
+    "should be described not as “nutrient X had no effect on system Y,” but, instead as, “change in status of nutrient X from level A to level B had no effect on outcome Y.”",
+    "often with a finality suggesting that the case is closed"
+   ]
+  },
+  {
+   "key": "averaging",
+   "where": "Study design guidance",
+   "anchor": "An additional consequence of the response curve",
+   "marks": [
+    "averaging results across an intervention group will often blur, if not totally obscure, an underlying real effect"
+   ]
+  },
+  {
+   "key": "box2",
+   "where": "Study design guidance, Box 2",
+   "anchor": "Box 2 Rules for study inclusion",
+   "until": "6. All included studies must have had approximately",
+   "marks": [
+    "must themselves have met the criteria listed in Box 1",
+    "All included studies must have started from the same or similar basal nutrient status values",
+    "All included studies must use the same or closely similar doses",
+    "All included studies must have used the same chemical form of the nutrient",
+    "All included studies must have the same conutrient",
+    "approximately equal periods of exposure to the altered intake"
+   ]
+  },
+  {
+   "key": "pooling",
+   "where": "Study design guidance",
+   "anchor": "These considerations lead, then, to a second set",
+   "until": "Systematic reviews of nutrients that disregard",
+   "marks": [
+    "now usually done primarily using methodologic rather than biologic criteria",
+    "Basically, they boil down to “pool like with like.”",
+    "Rule 5 is not followed in any systematic review or meta-analysis known to the author at the time of manuscript preparation",
+    "Systematic reviews of nutrients that disregard one or more of these rules are legion"
+   ]
+  },
+  {
+   "key": "null",
+   "where": "Conclusion",
+   "anchor": "In any case, failure to observe these sets of rules",
+   "to": "That much is certainly true.",
+   "marks": [
+    "will inevitably bias the results toward the null"
+   ]
+  },
+  {
+   "key": "purposes",
+   "where": "Conclusion",
+   "anchor": "Nutrients are a heterogeneous lot.",
+   "marks": [
+    "They allow us to understand why studies of actually efficacious agents might turn out to be null",
+    "That mistake was a conspicuous feature of the systematic reviews relied upon by the IOM and the U.S. Preventive Services Task Force",
+    "the findings of such reviews must be acknowledged as tentative"
+   ]
+  }
+ ]
+}

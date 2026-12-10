@@ -1,0 +1,19 @@
+{
+ "sid": "neale-2022",
+ "short": "Neale et al., 2022 (D-Health)",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "oral vitamin D3 supplementation (60 000 IU per month)",
+    "mean serum 25-hydroxy-vitamin D concentrations were 77 (SD 25) in the placebo group and 115 (SD 30) nmol/L in the vitamin D group",
+    "The HR of vitamin D3 effect on all-cause mortality was 1.04",
+    "Administering vitamin D3 monthly to unscreened older people did not reduce all-cause mortality.",
+    "Point estimates and exploratory analyses excluding the early follow-up period were consistent with an increased risk of death from cancer.",
+    "this dosing regimen might not be appropriate in people who are vitamin D-replete"
+   ]
+  }
+ ]
+}

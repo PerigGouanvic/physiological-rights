@@ -1,0 +1,18 @@
+{
+ "sid": "munger-2006",
+ "short": "Munger et al., 2006",
+ "note": "Nested case-control study in US military personnel; the association is significant among white participants only.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Among whites (148 cases, 296 controls), the risk of multiple sclerosis significantly decreased with increasing levels of 25-hydroxyvitamin D",
+    "Only the OR for the highest quintile, corresponding to 25-hydroxyvitamin D levels higher than 99.1 nmol/L, was significantly different from 1.00 (OR, 0.38",
+    "The inverse relation with multiple sclerosis risk was particularly strong for 25-hydroxyvitamin D levels measured before age 20 years.",
+    "Among blacks and Hispanics (109 cases, 218 controls), who had lower 25-hydroxyvitamin D levels than whites, no significant associations between vitamin D and multiple sclerosis risk were found."
+   ]
+  }
+ ]
+}

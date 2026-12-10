@@ -1,0 +1,29 @@
+{
+ "sid": "has-2014-referentiel",
+ "short": "HAS, 2014",
+ "note": "The annex is the CNAMTS draft référentiel (April 2014) as annexed to the HAS opinion. It carries the changes requested by the HAS as revision marks (insertions underlined in blue, deletions struck through). The annex paragraphs below are transcribed from the rendered page with the HAS changes accepted, and superscript note markers are omitted. The sentence on starting and following supplementation without testing is an HAS insertion; the sentence on 10 000 UI is the CNAMTS text, left unchanged by the HAS. The final référentiel as distributed by the Assurance maladie has not been consulted.",
+ "excerpts": [
+  {
+   "key": "opinion",
+   "where": "Opinion of the HAS college",
+   "anchor": "Avis n°2014.0056",
+   "until": "La HAS donne un avis favorable",
+   "marks": [
+    "La HAS donne un avis favorable à ce projet de référentiel, sous réserve de la prise en compte des modifications de forme indiquées dans l’annexe jointe"
+   ]
+  },
+  {
+   "key": "annex",
+   "where": "Annex, CNAMTS référentiel with the HAS changes accepted (transcribed from the page)",
+   "anchor": "Annexe. Dosage de la vitamine D",
+   "until": "La version actualisée de la nomenclature",
+   "marks": [
+    "ne sont pas encore complètement consensuelles",
+    "il semble peu probable d’observer des signes de toxicité avec des apports journaliers inférieurs à 10 000 UI",
+    "il n’y a pas d’utilité prouvée à doser la vitamine D",
+    "Une supplémentation en vitamine D peut ainsi être instaurée et suivie sans dosage de la vitamine D",
+    "comme condition limitative de prise en charge"
+   ]
+  }
+ ]
+}

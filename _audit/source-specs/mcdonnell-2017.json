@@ -1,0 +1,18 @@
+{
+ "sid": "mcdonnell-2017",
+ "short": "McDonnell et al., 2017",
+ "note": "Observational analysis of a hospital quality-improvement programme with a 40 ng/mL treatment goal.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Free vitamin D supplements were offered and the treatment goal was ≥40 ng/mL.",
+    "Women with 25(OH)D ≥40 ng/mL had a 62% lower risk of PTB compared to those <20 ng/mL (p<0.0001).",
+    "After adjusting for socioeconomic variables, this lower risk remained (OR = 0.41, p = 0.002).",
+    "Among women with initial 25(OH)D <40 ng/mL, PTB rates were 60% lower for those with ≥40 vs. <40 ng/mL on a follow-up test (p = 0.006)"
+   ]
+  }
+ ]
+}

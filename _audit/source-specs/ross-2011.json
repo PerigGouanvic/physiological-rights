@@ -1,0 +1,30 @@
+{
+ "sid": "ross-2011",
+ "short": "Ross et al., 2011 (Institute of Medicine)",
+ "excerpts": [
+  {
+   "key": "rda",
+   "where": "Abstract",
+   "anchor": "For vitamin D, RDAs of 600 IU/d for ages 1–70 yr",
+   "marks": [
+    "RDAs of 600 IU/d for ages 1–70 yr and 800 IU/d for ages 71 yr and older, corresponding to a serum 25-hydroxyvitamin D level of at least 20 ng/ml (50 nmol/liter)"
+   ]
+  },
+  {
+   "key": "ai1997",
+   "where": "Text",
+   "anchor": "In 1997, the AIs for vitamin D were 200 IU/d through age 50",
+   "marks": [
+    "In 1997, the AIs for vitamin D were 200 IU/d through age 50, 400 IU/d for ages 51–70, and 600 IU/d for ages 71 and older"
+   ]
+  },
+  {
+   "key": "ul",
+   "where": "Text",
+   "anchor": "For vitamin D, the ULs are now 4000 IU/d for ages 9 and older",
+   "marks": [
+    "For vitamin D, the ULs are now 4000 IU/d for ages 9 and older"
+   ]
+  }
+ ]
+}

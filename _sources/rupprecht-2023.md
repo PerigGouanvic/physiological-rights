@@ -1,0 +1,35 @@
+---
+sid: "rupprecht-2023"
+title: "Meta-Analysis of European Clinical Trials Characterizing the Healthy-Adult Serum 25-hydroxyvitamin D Response to Vitamin D Supplementation"
+short: "Rupprecht et al., 2023"
+authors:
+  - "Manuel Rupprecht"
+  - "Stefan Wagenpfeil"
+  - "Jakob Schöpe"
+  - "Reinhold Vieth"
+  - "Thomas Vogt"
+  - "Jörg Reichrath"
+container: "Nutrients"
+year: "2023"
+volume: "15"
+issue: "18"
+pages: "3986"
+doi: "10.3390/nu15183986"
+pmid: "37764770"
+pmcid: "PMC10537880"
+license: "cc by"
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-10)"
+verified: "2026-12-10"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "49 primary studies (7320 subjects, 73 study arms)"
+      - "decreasing with increasing vitamin D doses and with increasing baseline serum levels"
+      - "supplementation in all healthy adults in Europe with appr. 25 μg of vitamin D (1000 IU) daily would raise serum 25(OH)D levels in 95% of the population to ≥50 nmol/L"
+    paras:
+      - "Abstract"
+      - "To obtain reliable data that allow health authorities to re-evaluate recommendations for oral vitamin D uptake, we conducted a meta-analysis to investigate the impact of supplementation on serum 25-hydroxyvitamin D (25(OH)D) levels in healthy adults in Europe. Of the publications identified (n = 4005) in our literature search (PUBMED, through 2 January 2022), 49 primary studies (7320 subjects, 73 study arms) were eligible for inclusion in our meta-analysis. The risk of bias was assessed using the Cochrane RoB tool based on seven categories, according to which each study is rated using three grades, and overall was rated as rather low. The median duration of intervention was 136.78 days (range, 1088 days); the mean weighted baseline 25(OH)D concentration and mean age were 33.01 vs. 33.84 nmol/L and 46.8 vs. 44.8 years in the vitamin D and placebo groups, respectively. Using random-effects models, 25(OH)D levels were increased by 36.28 nmol/L (95% CI 31.97–40.59) in the vitamin D group compared to the placebo, with a relative serum increment of 1.77 nmol/L per 2.5 μg of vitamin D daily. Notably, the relative serum 25(OH)D increment was affected by various factors, including the dosage and baseline serum 25(OH)D concentration, decreasing with increasing vitamin D doses and with increasing baseline serum levels. We estimate that supplementation in all healthy adults in Europe with appr. 25 μg of vitamin D (1000 IU) daily would raise serum 25(OH)D levels in 95% of the population to ≥50 nmol/L. Our work provides health authorities with reliable data that can help to re-evaluate recommendations for oral vitamin D supplementation."
+      - "Keywords: vitamin D, supplementation, Europe, vitamin D deficiency, adults, healthy"
+---
