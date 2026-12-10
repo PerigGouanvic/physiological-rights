@@ -1,0 +1,32 @@
+---
+title: "Drug-nutrient depletion"
+short: "The lowering of a nutrient's level by a medicine taken over the long term: by blocking the body's own synthesis, reducing absorption, or increasing losses."
+match: ["drug[- ]nutrient depletions?", "drug–nutrient depletions?", "drug[- ]induced depletions?", "drug[- ]induced nutrient depletions?"]
+---
+<figure class="tc-fig">
+<svg class="dg" viewBox="0 0 340 262" role="img" aria-labelledby="dg-drug-nutrient-depletion-t"><title id="dg-drug-nutrient-depletion-t">Four drug classes, how each lowers a nutrient, and which</title><defs><marker id="ah-drug-nutrient-depletion" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="dg-head"/></marker></defs><text x="55" y="16" text-anchor="middle" class="dg-muted">drug</text><text x="174" y="16" text-anchor="middle" class="dg-muted">how</text><text x="290" y="16" text-anchor="middle" class="dg-muted">what falls</text><rect x="10" y="26" width="90" height="44" rx="7" class="dg-box"/><text x="55" y="53" text-anchor="middle" class="dg-strong">Statins</text><text x="174" y="41" text-anchor="middle" class="dg-muted">block the pathway that</text><line x1="104" y1="48" x2="246" y2="48" class="dg-arrow" marker-end="url(#ah-drug-nutrient-depletion)"/><text x="174" y="64" text-anchor="middle" class="dg-muted">also makes CoQ10</text><rect x="250" y="26" width="80" height="44" rx="7" class="dg-box dg-accent"/><text x="290" y="53" text-anchor="middle" class="dg-strong">CoQ10</text><rect x="10" y="84" width="90" height="44" rx="7" class="dg-box"/><text x="55" y="111" text-anchor="middle" class="dg-strong">PPIs</text><text x="174" y="99" text-anchor="middle" class="dg-muted">less stomach acid,</text><line x1="104" y1="106" x2="246" y2="106" class="dg-arrow" marker-end="url(#ah-drug-nutrient-depletion)"/><text x="174" y="122" text-anchor="middle" class="dg-muted">less absorbed</text><rect x="250" y="84" width="80" height="44" rx="7" class="dg-box dg-accent"/><text x="290" y="111" text-anchor="middle" class="dg-strong">B12, Mg</text><rect x="10" y="142" width="90" height="44" rx="7" class="dg-box"/><text x="55" y="169" text-anchor="middle" class="dg-strong">Metformin</text><text x="174" y="157" text-anchor="middle" class="dg-muted">lower B12 uptake</text><line x1="104" y1="164" x2="246" y2="164" class="dg-arrow" marker-end="url(#ah-drug-nutrient-depletion)"/><text x="174" y="180" text-anchor="middle" class="dg-muted">in the gut</text><rect x="250" y="142" width="80" height="44" rx="7" class="dg-box dg-accent"/><text x="290" y="169" text-anchor="middle" class="dg-strong">B12</text><rect x="10" y="200" width="90" height="44" rx="7" class="dg-box"/><text x="55" y="227" text-anchor="middle" class="dg-strong">Diuretics</text><text x="174" y="215" text-anchor="middle" class="dg-muted">more lost</text><line x1="104" y1="222" x2="246" y2="222" class="dg-arrow" marker-end="url(#ah-drug-nutrient-depletion)"/><text x="174" y="238" text-anchor="middle" class="dg-muted">in the urine</text><rect x="250" y="200" width="80" height="44" rx="7" class="dg-box dg-accent"/><text x="290" y="227" text-anchor="middle" class="dg-strong">K, Mg</text></svg>
+<figcaption>Four common cases, simplified. PPIs: proton pump inhibitors. K: potassium. Mg: magnesium. Each drug page of this resource gives the evidence and its limits.</figcaption>
+</figure>
+
+A medicine taken for years can lower the level of a nutrient. There are three main ways.
+
+**Blocking a synthesis.** Statins block the first committed step of the mevalonate pathway, which makes cholesterol and also coenzyme Q10 (see [mevalonate pathway](/glossary/mevalonate-pathway/)). Folkers and colleagues reported in 1990 that **"lovastatin does indeed lower levels of CoQ10"**.{% include cite.html id="folkers-1990" ex="abstract" %} The consequence for muscle is debated: a 2007 systematic review found that **"the effect of statin therapy on intramuscular levels of CoQ10 is not clear"**.{% include cite.html id="marcoff-2007" ex="abstract" %}
+
+**Reducing absorption.** Proton pump inhibitors (PPIs) **"suppress the production of gastric acid and thus may lead to malabsorption of vitamin B12"**; a 2 or more years' supply was associated with B12 deficiency (odds ratio 1.65).{% include cite.html id="lam-2013" ex="abstract" %} PPIs can also cause low magnesium: in one systematic review, it resolved in 4 days after the drug was stopped and returned within 4 days when it was restarted.{% include cite.html id="hess-2012" ex="abstract" %} How PPIs do this is **"largely unresolved"**.{% include cite.html id="gommers-2022" ex="ph" %} In a randomised trial, **"long term treatment with metformin increases the risk of vitamin B-12 deficiency"**.{% include cite.html id="de-jager-2010" ex="abstract" %} Bauman and colleagues trace the malabsorption to **"a calcium-dependent ileal membrane antagonism"** at the end of the small intestine.{% include cite.html id="bauman-2000" ex="abstract" %}
+
+**Increasing losses.** **"The effects of diuretics on renal handling of potassium and magnesium can result in depletion of these electrolytes."**{% include cite.html id="ryan-1987" ex="abstract" %}
+
+### Slow and seldom checked
+
+These depletions often build slowly, and the blood test may not see them (see {% include term.html id="homeostasis" text="homeostasis" %}). PPI-induced low magnesium **"is easily missed because routine serum Mg2+ measurements during PPI therapy are often not performed"**.{% include cite.html id="gommers-2022" ex="missed" %} Guidance differs: the American Diabetes Association recommends considering periodic B12 assessment in long-term metformin users,{% include cite.html id="infante-2021" ex="ada2021" %} while the American Gastroenterological Association advises that long-term PPI users **"should not routinely screen or monitor"** magnesium or B12.{% include cite.html id="freedberg-2017" ex="abstract" %}
+
+The [drug pages](/drugs/) of this resource take each class in turn: what it lowers, by what mechanism, and which tests would show it.
+
+### See also
+
+- [Statins](/drugs/statins/)
+- [Proton pump inhibitors](/drugs/proton-pump-inhibitors/)
+- [Metformin](/drugs/metformin/)
+- [Diuretics](/drugs/diuretics/)
+- [Statins deplete coenzyme Q10 by the same mechanism that lowers cholesterol](/did-you-know/statins-deplete-coenzyme-q10/)
+- [Absorption and bioavailability](/glossary/absorption-and-bioavailability/), [Electrolytes](/glossary/electrolytes/), [Iatrogenic](/glossary/iatrogenic/)

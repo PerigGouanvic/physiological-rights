@@ -1,0 +1,26 @@
+---
+title: "Baseline status"
+short: "How much of a nutrient participants already have when a trial begins. Someone who starts deficient can gain a great deal from the same dose that does little for someone already replete."
+levels: vitamin-d-blood-levels
+match: ["baseline (nutrient )?status", "baseline (levels?|values?|concentrations?)", "basal (nutrient )?status", "starting status", "starting values?"]
+---
+<figure class="tc-fig">
+<svg class="dg" viewBox="0 0 340 238" role="img" aria-labelledby="dg-baseline-status-t"><title id="dg-baseline-status-t">Schematic: the same step in nutrient status from a low start and from a high start on an S-shaped response curve</title><defs><marker id="ah-baseline-status" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="dg-head"/></marker></defs><line x1="40" y1="24" x2="40" y2="196" class="dg-grid"/><line x1="40" y1="196" x2="324" y2="196" class="dg-grid"/><text x="46" y="18" class="dg-muted">response</text><path d="M40,189.0 L45,188.7 L50,188.4 L55,188.0 L60,187.5 L65,186.9 L70,186.1 L75,185.2 L80,184.0 L85,182.6 L90,180.8 L95,178.6 L100,176.0 L105,172.8 L110,169.1 L115,164.6 L120,159.5 L125,153.6 L130,146.9 L135,139.6 L140,131.8 L145,123.5 L150,115.0 L155,106.5 L160,98.2 L165,90.4 L170,83.1 L175,76.4 L180,70.5 L185,65.4 L190,60.9 L195,57.2 L200,54.0 L205,51.4 L210,49.2 L215,47.4 L220,46.0 L225,44.8 L230,43.9 L235,43.1 L240,42.5 L245,42.0 L250,41.6 L255,41.3 L260,41.0 L265,40.8 L270,40.6 L275,40.5 L280,40.4 L285,40.3 L290,40.3 L295,40.2 L300,40.2 L305,40.1 L310,40.1 L315,40.1 L320,40.1" class="dg-line"/><line x1="95" y1="178.6" x2="151" y2="178.6" class="dg-arrow" marker-end="url(#ah-baseline-status)"/><line x1="155" y1="178.6" x2="155" y2="106.5" class="dg-ci"/><circle cx="95" cy="178.6" r="5" class="dg-dot"/><circle cx="155" cy="106.5" r="5" class="dg-dot"/><text x="164" y="146" class="dg-small">large gain</text><line x1="230" y1="58" x2="286" y2="58" class="dg-arrow" marker-end="url(#ah-baseline-status)"/><circle cx="230" cy="43.9" r="5" class="dg-dot"/><circle cx="290" cy="40.3" r="5" class="dg-dot"/><text x="260" y="76" text-anchor="middle" class="dg-small">little gain</text><text x="95" y="212" text-anchor="middle" class="dg-muted">deficient start</text><text x="230" y="212" text-anchor="middle" class="dg-muted">replete start</text><text x="320" y="230" text-anchor="end" class="dg-muted">nutrient status</text></svg>
+<figcaption>Schematic, no measured values. The arrows mark the same rise in status. Low on the curve, it brings a large response; on the plateau, almost none.</figcaption>
+</figure>
+
+**Baseline status** is the amount of a nutrient that participants already have when a trial begins. With a new drug, everyone starts at zero. With a nutrient, everyone starts somewhere, and where they start decides how much they can gain.
+
+Heaney built his rules for nutrient trials on **"the typical sigmoid curve of biological response to nutrients"**:{% include cite.html id="heaney-2014" ex="abstract" %} an S-shaped curve, steep at the bottom and flat at the top. For nutrients, he wrote, **"the entirety of the sigmoid is typically encompassed within an intake range spanning a single order of magnitude"**.{% include cite.html id="heaney-2014" ex="range" %} A trial that enrols people already on the plateau cannot find much. One of his rules: **"Basal nutrient status must be measured, used as an inclusion criterion for entry into study"**.{% include cite.html id="heaney-2014" ex="box1" %} His complaint: **"literally hundreds of studies of nutrient effects have reported null, or even adverse outcomes of nutrient interventions, almost always without reference to the basal status that prevailed in the study sample."**{% include cite.html id="heaney-2014" ex="basal" %}
+
+An example the [vitamin D page](/rights/vitamin-d/) examines: in VITAL, **"the mean serum total 25(OH)D level at baseline was 30.8 (SD, 10.0) ng/mL, with 12.7% and 32.2% having levels <20 ng/ml and 20-<30 ng/mL, respectively"**.{% include cite.html id="manson-2019" ex="baseline" %} The page reads its null primary result as a statement about a largely replete population.
+
+### What the data show, and where they disagree
+
+In respiratory infections, an individual-participant meta-analysis found protection **"stronger in those with baseline 25-hydroxyvitamin D levels <25 nmol/L"**.{% include cite.html id="martineau-2017" ex="abstract" %} A later meta-analysis found no significant effect **"for any of the subgroups defined by baseline 25(OH)D concentration"**.{% include cite.html id="jolliffe-2021" ex="abstract" %} The rule follows from the shape of the curve; whether a given dataset shows it depends on how the trials were built (see [subgroup analysis](/glossary/subgroup-analysis/)). The [omega-3 page](/rights/omega-3/) makes the same argument about the Omega-3 Index.
+
+### See also
+- [Vitamin D](/rights/vitamin-d/)
+- [Omega-3](/rights/omega-3/)
+- [Calibrated for Nothing](/critique/calibrated-for-nothing/)
+- [Subgroup analysis](/glossary/subgroup-analysis/), [Meta-analysis](/glossary/meta-analysis/), [Vitamin D blood levels](/glossary/vitamin-d-blood-levels/)
