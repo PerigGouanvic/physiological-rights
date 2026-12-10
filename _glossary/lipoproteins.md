@@ -14,9 +14,9 @@ Lipoproteins are named by their density. The liver packs the fat it sends out in
 
 ### Choline and the fatty liver
 
-To build VLDL, the liver needs **phosphatidylcholine** for the particle's surface, and so it needs choline. The [choline page](/rights/choline/) explains that when choline is lacking, VLDL export fails and fat builds up inside liver cells. In controlled studies, **"when deprived of dietary choline, most men and postmenopausal women developed signs of organ dysfunction (fatty liver or muscle damage)"**.{% include cite.html id="zeisel-2006" ex="abstract" %}
+To build VLDL, the liver needs **phosphatidylcholine** for the particle's surface, and so it needs choline. The [choline page](/rights/choline/) explains that when choline is lacking, VLDL export fails and fat builds up inside liver cells. A 2006 review reports that, **"when deprived of dietary choline, most men and postmenopausal women developed signs of organ dysfunction (fatty liver or muscle damage)"**.{% include cite.html id="zeisel-2006" ex="abstract" %}
 
-The same transport can fail for a vitamin. The [vitamin E page](/rights/vitamin-e/) describes an inherited disorder, AVED, in which the liver cannot load vitamin E into VLDL, so that blood levels stay very low despite a normal intake.{% include cite.html id="ouahchi-1995" ex="abstract" %}
+The same transport can fail for a vitamin. The [vitamin E page](/rights/vitamin-e/) describes an inherited disorder, AVED, in which the liver cannot load vitamin E into VLDL, so that blood levels stay very low despite a normal intake.
 
 ### See also
 - [Right to Adequate Choline](/rights/choline/)
