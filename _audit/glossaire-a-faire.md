@@ -31,3 +31,10 @@ Faire l'inventaire des termes sur toutes les fiches `_rights/` et les autres col
 ## 3. Tableau vitamine D : paires été/hiver
 
 Le corpus n'a qu'une paire (Vieth 2001). Sources candidates, non lues, à chercher sur accord de Perig : Barger-Lux et Heaney 2002 ; Hyppönen et Power 2007 ; maîtres-nageurs (Haddock 1982) ; cabines UV (Tangpricha 2004) ; résidents d'EHPAD ; femmes voilées et immigrés en Europe du Nord ; Inuits ; mères allaitantes et nourrissons (Hollis et Wagner) ; Thacher 1999 (rachitisme nigérian). Format prêt : point plein pour l'hiver, point creux pour l'été (classe `ls-open`).
+
+## Décisions du 2026-12-10 (entrevue)
+
+- Été/hiver : chercher et vérifier les quatre groupes de sources (Barger-Lux et Heaney 2002 ; Hyppönen et Power 2007 ; haut de l'échelle : maîtres-nageurs, cabines UV ; groupes particuliers : EHPAD, femmes voilées et immigrés, Inuits, mères allaitantes et nourrissons, Thacher 1999).
+- Glossaire : lancer l'inventaire des termes difficiles (liste par priorité soumise à Perig, rien d'écrit avant). Menu « Glossary » et tableaux par marqueur : plus tard.
+- Chantiers anciens (textes français bloqués, liens avec l'industrie, cofacteurs, nielson-2016, powe-2013) : remis à plus tard.
+- COVID : reste reporté.
