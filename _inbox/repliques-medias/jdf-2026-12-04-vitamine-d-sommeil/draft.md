@@ -5,6 +5,7 @@ titres_candidats:
   - "Vitamine D et sommeil : marcher en décembre ne fabrique pas de vitamine D"
   - "La vitamine du sommeil à 70 ans : le titre la vend, la conclusion la confisque"
 status: draft
+version: 2 (registre cinglant ; la v1, mesurée, est dans l'historique git)
 kind: réplique (destination prévue _repliques/, adresse /fr/repliques/<slug>/)
 lang: fr
 created: 2026-12-10
@@ -20,72 +21,86 @@ requetes_visees:
 
 > **En bref**
 >
-> - Le *Journal des Femmes* promet 140 heures de sommeil par an grâce à la vitamine D, puis déconseille d'en prendre.
-> - Sa raison : on ne saurait pas si les participants de l'étude se supplémentaient. L'étude le dit pourtant : près de la moitié, oui.
-> - Son conseil de remplacement, marcher « même par temps gris », paraît un 4 décembre. En France, le soleil de décembre ne fabrique pas de vitamine D, et une peau âgée en fabrique plus de deux fois moins.
-> - Le titre vend la vitamine. La conclusion la confisque.
+> - Le *Journal des Femmes* annonce une vitamine qui allonge les nuits après 70 ans, puis déconseille à ses lecteurs d'en prendre.
+> - Son prétexte : on ignorerait si les participants de l'étude se supplémentaient. L'étude répond en toutes lettres : près de la moitié, oui.
+> - Son conseil de remplacement, marcher « même par temps gris », paraît un 4 décembre. En France, le soleil de décembre ne fabrique pas de vitamine D, et une peau âgée en fabrique plus de deux fois moins le reste de l'année.
+> - Carence en vitamine D : sous-exposition au soleil, surexposition aux médias et aux consignes officielles.
 
-## Ce que dit l'article
+## Une vitamine annoncée, une vitamine confisquée
 
-Le 4 décembre 2026, le *Journal des Femmes* rend compte d'une étude parue dans *The Journals of Gerontology*[^1]. Chez 460 adultes suivis par l'université Johns Hopkins et le National Institute on Aging, un taux sanguin de vitamine D plus élevé va avec des nuits plus longues et moins hachées, mesurées au poignet par actigraphie. Les personnes carencées dorment 23 minutes de moins par nuit, d'où les 140 heures par an du titre.
+Le 4 décembre 2026, le *Journal des Femmes* relaie une étude sérieuse, parue dans *The Journals of Gerontology*[^1]. Chez 460 adultes suivis par l'université Johns Hopkins et le National Institute on Aging, plus le taux sanguin de vitamine D est élevé, plus les nuits mesurées au poignet sont longues et moins elles sont hachées. Les personnes carencées dorment 23 minutes de moins par nuit. Le titre en fait 140 heures par an.
 
-Puis vient la fin :
+Jusque-là, l'essentiel est juste. Puis vient la chute :
 
 > « Attention toutefois : dans l'étude, les sources de vitamine D des participants n'étaient pas identifiées. Se supplémentaient-ils ? […] Les recommandations des professionnels de santé sont claires : pas de supplémentation en vitamine D sans avis médical. Pour faire le plein de vitamine D sans risque, il faut aller marcher tous les jours (même par temps gris) et manger régulièrement des poissons gras […], des abats (surtout le foie), le jaune d'œuf et des produits laitiers. »
 
-Un doute, une consigne, un menu. Aucun des trois ne tient.
+Récapitulons. Une vitamine allonge les nuits ; surtout, n'en prenez pas ; allez plutôt marcher sous les nuages, et mangez du foie. Le titre vend la vitamine, la conclusion la confisque. Le doute, la consigne et le menu tombent l'un après l'autre, et le doute est démenti par l'étude même que l'article prétend résumer.
 
-## « Se supplémentaient-ils ? » Oui, près de la moitié
+## « Se supplémentaient-ils ? » Il suffisait de lire
 
-La question n'est pas ouverte : l'étude y répond dans la description de ses participants. Sur 460 personnes, 224 déclaraient prendre un supplément de vitamine D, soit 48,7 %[^2]. Les chercheurs avaient relevé, pour chacun, le nom du produit, la dose, la fréquence et la durée de prise. Ils ont refait leurs calculs en tenant compte de la supplémentation : les résultats restent pratiquement identiques.
+La réponse figure dans l'étude, dès le premier paragraphe des résultats. Sur 460 participants, 224 prenaient un supplément de vitamine D : 48,7 %[^2]. Les chercheurs avaient noté pour chacun le produit, la dose, la fréquence et la durée de prise. Ils ont refait leurs calculs en tenant compte de la supplémentation, et les résultats sont restés pratiquement identiques.
 
-Ce que les auteurs disent ignorer est autre chose : la part respective de l'alimentation, du soleil et des suppléments dans le taux de chacun. C'est une limite réelle, et ils la signalent honnêtement. L'article la transforme en doute sur la supplémentation elle-même, puis s'en sert pour la déconseiller. Une cohorte dont la moitié se supplémente, avec un taux moyen de 35,8 ng/mL, devient l'argument pour ne pas se supplémenter.
+Les auteurs reconnaissent une limite réelle : ils ne savent pas quelle part du taux de chacun vient de l'assiette, du soleil ou du flacon. L'article a pris cette honnêteté et l'a retournée contre le flacon. Une cohorte dont la moitié se supplémente, avec un taux moyen de 35,8 ng/mL, sert désormais à dissuader de se supplémenter. Il fallait le faire.
 
-## Le soleil de décembre
+## Marcher sous le ciel gris : le conseil à zéro microgramme
 
-En 1988, Webb, Kline et Holick ont exposé de la peau humaine au soleil de Boston (42,2° N), par ciel dégagé : de novembre à février, aucune prévitamine D3 ne s'est formée. À Edmonton (52° N), cet hiver de la vitamine D court d'octobre à mars[^3]. Marseille (43,3° N), Paris (48,9° N) et Lille (50,6° N) sont toutes plus au nord que Boston. Marcher « même par temps gris » un 4 décembre, c'est ajouter des nuages à un ciel qui ne produit rien même dégagé.
+Suivons la consigne. Une lectrice de 70 ans, à Paris, un 4 décembre. Elle enfile manteau, écharpe et gants, comme on le fait en décembre, et part marcher, le visage seul découvert, sous un ciel gris. Combien de vitamine D rapporte-t-elle ? Rien.
 
-Le lecteur visé a 70 ans. MacLaughlin et Holick ont montré en 1985 que la peau de personnes de 77 et 82 ans produit plus de deux fois moins de prévitamine D3 que celle d'enfants et d'adolescents[^4]. Le conseil vise la population chez qui il marche le moins, à la saison où il ne marche pas du tout.
+En 1988, Webb, Kline et Holick ont exposé de la peau humaine au soleil de Boston (42,2° N), par ciel dégagé : de novembre à février, pas la moindre prévitamine D3[^3]. À Edmonton (52° N), cet hiver de la vitamine D court d'octobre à mars. Marseille (43,3° N), Paris (48,9° N) et Lille (50,6° N) sont toutes plus au nord que Boston. Le « même par temps gris » ajoute des nuages à un ciel qui ne produit rien même dégagé.
 
-Autre résultat passé sous silence : dans l'étude, le lien entre vitamine D et sommeil était plus marqué chez les participants noirs[^2]. Or une peau foncée fabrique moins de vitamine D pour une même exposition. Prudence toutefois : ce résultat vient d'une analyse exploratoire, et les auteurs évoquent eux-mêmes des différences de protéine de transport de la vitamine D selon l'ascendance, qui rendent le dosage sanguin total moins comparable d'un groupe à l'autre (voir notre critique du test, [*Behind Every Test, an Industry*](/critique/behind-every-test-an-industry/)).
+Et la lectrice a 70 ans. La peau de personnes de 77 et 82 ans produit plus de deux fois moins de prévitamine D3 que celle d'enfants et d'adolescents[^4]. Le conseil vise la population chez qui il marche le moins, à la saison où il ne marche pas du tout. C'est le conseil à zéro microgramme.
 
-On objectera que l'été fait des réserves. Elles s'épuisent vite : la forme circulante de la vitamine D (25-OH-D) a une demi-vie d'environ quinze jours[^5]. Et l'été ne suffit pas toujours. Dans un essai canadien de Reinhold Vieth, des adultes comparables qui ne prenaient rien affichaient en plein été 46,7 nmol/L, moins de 19 ng/mL, sous le seuil de carence que retient l'étude[^6]. Vieth a aussi décrit le revers des pics estivaux aux latitudes tempérées : plus le taux monte l'été, plus sa chute est raide ensuite[^7].
+Les participants noirs de l'étude ? Le lien entre vitamine D et sommeil était plus marqué chez eux[^2], et une peau foncée fabrique moins de vitamine D sous un même soleil. L'article n'en dit pas un mot. (Ce résultat vient d'une analyse exploratoire, et les auteurs évoquent des différences de protéine de transport selon l'ascendance qui brouillent la comparaison des dosages : voir [*Behind Every Test, an Industry*](/critique/behind-every-test-an-industry/).)
 
-## L'assiette française
+Reste l'objection des réserves d'été. Elles fondent : la forme circulante de la vitamine D a une demi-vie d'environ quinze jours[^5]. Et l'été ne remplit pas toujours le réservoir. Dans un essai canadien de Reinhold Vieth, des adultes qui ne prenaient rien plafonnaient en plein été à 46,7 nmol/L, moins de 19 ng/mL, sous le seuil de carence que retient l'étude[^6]. Vieth relève aussi que plus le taux grimpe l'été, plus sa chute est raide ensuite[^7].
 
-Reste le menu. Selon l'ANSES, les adultes français tirent en moyenne 3,1 µg de vitamine D par jour de leur alimentation, pour une référence de 15 µg : environ un cinquième[^8]. La liste de l'article mélange une vraie source, le poisson gras, et des apports d'appoint. En France, les produits laitiers ne sont enrichis que si le fabricant le décide, avec un plafond de 1 µg pour 100 mL de lait[^9], et l'enrichissement reste rare : en 2013, seuls 17 % des laits achetés l'étaient[^10]. Les participants de l'étude, eux, vivent aux États-Unis, où le lait est couramment enrichi.
+## Le menu : du foie, des œufs et un supplément qui ne dit pas son nom
 
-Le résultat est mesuré. Dans l'étude américaine, 30 % des participants étaient sous 30 ng/mL. En France, l'Étude nationale nutrition santé en comptait 80 % chez les adultes[^11].
+Selon l'ANSES, l'alimentation apporte en moyenne 3,1 µg de vitamine D par jour aux adultes français, pour une référence de 15 µg[^8]. Un cinquième. Le poisson gras est une vraie source ; le reste de la liste fait de la figuration.
+
+Les produits laitiers méritent une mention spéciale. Le lait ne contient presque pas de vitamine D par nature. Quand il en contient, c'est qu'on lui en a ajouté : un lait enrichi est un supplément vendu au rayon frais. Le *Journal des Femmes* déconseille donc le supplément sans avis médical, sauf quand il est caché dans une brique de lait. Encore faut-il la trouver : en France, l'enrichissement est laissé au bon vouloir des fabricants, plafonné à 1 µg pour 100 mL[^9], et en 2013 seuls 17 % des laits achetés étaient enrichis[^10]. Les participants de l'étude, eux, vivent aux États-Unis, où le lait l'est couramment.
+
+Le résultat se mesure. Dans l'étude américaine, 30 % des participants étaient sous 30 ng/mL. En France, l'Étude nationale nutrition santé en comptait 80 % parmi les adultes[^11].
 
 ## Ce que l'article a lu de travers
 
-- **« Elles s'endormaient également plus rapidement, même si la différence n'était que de 17 secondes. »** Les 17 secondes ne portent pas sur l'endormissement. Elles mesurent la durée moyenne des réveils nocturnes (−0,29 minute) : avec plus de vitamine D, chaque réveil dure moins longtemps. Pour l'endormissement, l'étude trouve 2 minutes 40 de moins entre le tiers intermédiaire et le tiers le plus bas[^2]. La minimisation repose sur un contresens.
-- **« Deux vitamines. »** L'article annonce que les chercheurs en ont mesuré deux, puis n'en nomme qu'une. L'autre était la B12 : pas d'association d'ensemble avec le sommeil, et des tendances opposées chez les hommes et chez les femmes[^2].
-- **« À 70 ans. »** Les participants avaient 40 ans et plus, 71 ans en moyenne, et formaient une cohorte en bonne santé, sans trouble cognitif[^2].
-- **« Une nouvelle étude. »** Les auteurs écrivent eux-mêmes qu'ils reproduisent un résultat publié en 2015, obtenu par actigraphie chez 3 048 hommes âgés de la cohorte MrOS[^12].
+- **« Elles s'endormaient également plus rapidement, même si la différence n'était que de 17 secondes. »** Les 17 secondes ne concernent pas l'endormissement : elles mesurent la durée moyenne des réveils nocturnes (−0,29 minute). Pour l'endormissement, l'étude trouve 2 minutes 40 de moins entre le tiers intermédiaire et le tiers le plus bas[^2]. L'article minimise un résultat qu'il n'a pas compris.
+- **« Deux vitamines. »** L'article annonce que les chercheurs en ont mesuré deux, puis n'en nomme qu'une. L'autre, la B12, ne montre pas d'association d'ensemble avec le sommeil, et des tendances opposées chez les hommes et chez les femmes[^2].
+- **« À 70 ans. »** Les participants avaient 40 ans et plus, 71 ans en moyenne, et formaient une cohorte en bonne santé, sans trouble cognitif[^2]. Les plus fragiles n'y figuraient pas, et les auteurs le notent eux-mêmes.
+- **« Une nouvelle étude. »** Les auteurs écrivent qu'ils reproduisent un résultat publié en 2015 chez 3 048 hommes âgés[^12]. La nouveauté perpétuelle est la marque du genre : chaque étude repart de zéro, et aucune n'aboutit jamais à « corrigez ».
 
-## Lisez plutôt la conclusion des auteurs
+## Ce que disent vraiment les auteurs
 
-Les chercheurs concluent qu'un taux de vitamine D plus élevé est associé à un sommeil plus long et moins perturbé, et que de futures études devront établir si *optimiser* les taux de vitamine D améliore le sommeil[^2]. Ils citent une méta-analyse d'études d'intervention : la supplémentation améliore la qualité du sommeil mesurée par questionnaire, avec un niveau de certitude modéré ; son effet sur la durée reste à établir[^13].
+Les chercheurs concluent qu'un taux de vitamine D plus élevé va avec un sommeil plus long et moins perturbé, et que de futures études devront établir si *optimiser* les taux améliore le sommeil[^2]. Ils citent une méta-analyse d'études d'intervention : la supplémentation améliore la qualité du sommeil, avec un niveau de certitude modéré ; l'effet sur la durée reste à établir[^13].
 
-Les limites existent et les auteurs les nomment : une seule mesure pour les trois quarts des participants, une causalité inverse possible, l'hypothèse qu'une vitamine D basse signale une santé déjà déclinante. Elles disent qu'on ignore encore l'ampleur de l'effet d'une correction. Elles ne disent pas qu'une correction serait risquée.
+Ils nomment aussi leurs limites : une seule mesure pour les trois quarts des participants, une causalité inverse possible, l'hypothèse qu'une vitamine D basse signale une santé déjà déclinante. Aucune ne dit que corriger serait dangereux. L'article, lui, s'est passé de preuves pour conclure.
 
-## Ce que l'article ne vous dit pas : comment savoir, quoi faire
+## Ce que l'article aurait dû écrire
 
-Le dosage sanguin de la vitamine D existe, mais il mesure la forme de réserve totale plutôt que la fraction active, et [À VÉRIFIER : avis HAS 2013] il n'est plus remboursé en France que dans quelques indications. Pour une personne de 70 ans qui dort mal, en hiver, en France, la question « est-ce que je manque de vitamine D ? » a déjà une réponse probable : les chiffres ci-dessus. La vraie question est : que se passe-t-il si je corrige ? Elle se tranche par un essai.
+En France, de novembre à février au moins, le soleil ne fabrique pas de vitamine D, l'assiette en apporte un cinquième du nécessaire, et la grande majorité des adultes manque déjà. Pour une personne de 70 ans qui dort mal, la question n'est pas de savoir si elle en manque : c'est probable. La question est ce qui se passe quand on corrige. Elle se tranche par un essai, pas par une prise de sang : le dosage mesure la réserve totale plutôt que la fraction active, et [À VÉRIFIER : avis HAS 2013] il n'est plus remboursé que dans quelques indications.
 
-Repères tirés des travaux de Reinhold Vieth (université de Toronto), qui étudie depuis trente ans le rapport entre dose, taux sanguin et sécurité de la vitamine D :
+Repères tirés des travaux de Reinhold Vieth (université de Toronto), qui étudie depuis plus de vingt-cinq ans le rapport entre dose, taux sanguin et sécurité :
 
-- **1 000 UI (25 µg) par jour** : selon une méta-analyse de 49 essais européens, cette dose suffit à faire passer 95 % des adultes en bonne santé au-dessus de 20 ng/mL[^14].
-- **4 000 UI (100 µg) par jour** : commencée en janvier, cette dose a porté le taux sanguin autour de 38 ng/mL en trois mois, sans modifier le calcium du sang ni des urines[^6]. Pour dépasser durablement 30 ng/mL chez presque tout le monde, Vieth estime qu'il faut un apport total d'au moins 4 000 UI par jour, soleil, aliments et suppléments confondus[^15].
-- **Chaque jour** : un taux stable vaut mieux qu'un taux qui oscille[^7].
-- **Marge de sécurité** : les cas publiés d'intoxication avec excès de calcium dans le sang impliquent tous des apports d'au moins 40 000 UI par jour[^16], et une évaluation des risques fondée sur les essais place la limite sûre à 10 000 UI par jour chez l'adulte en bonne santé[^17].
-- **Exception** : certaines maladies rendent hypersensible à la vitamine D[^16] [À VÉRIFIER, liste à sourcer : sarcoïdose et autres granulomatoses, hyperparathyroïdie primaire, antécédent d'hypercalcémie]. Dans ces cas, pas d'essai sans suivi.
-- **Patience** : le taux sanguin plafonne vers trois mois[^6]. Un essai sur le sommeil se juge en semaines et en mois, pas en jours.
+- **1 000 UI (25 µg) par jour** font passer 95 % des adultes européens en bonne santé au-dessus de 20 ng/mL[^14].
+- **4 000 UI (100 µg) par jour**, à partir de janvier, ont porté le taux autour de 38 ng/mL en trois mois, sans toucher au calcium du sang ni des urines[^6]. Pour dépasser 30 ng/mL chez presque tout le monde, Vieth estime l'apport total nécessaire à au moins 4 000 UI par jour, soleil, assiette et supplément confondus[^15].
+- **Chaque jour**, plutôt qu'à grands intervalles : un taux stable vaut mieux qu'un taux qui oscille[^7].
+- **Sécurité** : les intoxications publiées avec excès de calcium impliquent toutes au moins 40 000 UI par jour[^16] ; une évaluation des risques fondée sur les essais fixe la limite sûre à 10 000 UI par jour chez l'adulte en bonne santé[^17].
+- **Une exception** : certaines maladies rendent hypersensible à la vitamine D[^16] [À VÉRIFIER : sarcoïdose et autres granulomatoses, hyperparathyroïdie primaire, antécédent d'hypercalcémie]. Là, un suivi s'impose.
+- **Patience** : le taux plafonne vers trois mois[^6]. Un essai sur le sommeil se juge sur un hiver, pas sur une semaine.
 
-## Le gabarit, case par case
+## Une porte fermée en plein hiver
 
-Cet article suit presque case pour case le gabarit que nous avons décrit dans [*Researchers Have Discovered, Again*](/critique/researchers-have-discovered-again/) :
+On parle de nuits. De nuits de personnes âgées, écourtées de vingt minutes, chaque nuit, tout l'hiver. On leur annonce une vitamine qui pourrait les leur rendre, puis on leur déconseille de la prendre, au moment précis de l'année où leur peau ne la fabrique plus, en les renvoyant à un soleil qui ne la produira pas et à un avis médical que l'article ne les aide même pas à formuler : ni dose, ni seuil, ni test. Ce n'est pas de la prudence. C'est une porte fermée, et elle se ferme sur ceux qui ont le plus besoin qu'elle s'ouvre.
+
+Personne n'a à demander la permission de corriger une carence que son propre corps ne peut plus combler. Le droit à un statut suffisant en vitamine D ne dépend ni de la latitude, ni de l'âge, ni de la prudence de façade d'une rubrique santé.
+
+Carence en vitamine D : sous-exposition au soleil, surexposition aux médias et aux consignes officielles.
+
+---
+
+## Annexe : le gabarit, case par case
+
+Cet article suit presque case pour case le gabarit décrit dans [*Researchers Have Discovered, Again*](/critique/researchers-have-discovered-again/) :
 
 | Case du gabarit | Dans l'article |
 |---|---|

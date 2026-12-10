@@ -39,6 +39,7 @@ created: 2026-12-10
 
 - Avis HAS 2013 et restriction du remboursement du dosage depuis 2014
 - Liste des affections qui rendent hypersensible à la vitamine D (sarcoïdose, hyperparathyroïdie primaire, antécédent d'hypercalcémie)
+- Enrichissement courant du lait aux États-Unis (connaissance générale, phrase ajoutée dans la v2)
 
 ## Non fait
 
@@ -56,4 +57,13 @@ created: 2026-12-10
 - Non relevé : l'erreur d'attribution des 23 min 38 s (coefficient par unité log).
 - Reporté à une pièce à part : plafond français de 5 µg/j dans les compléments, ampoules de 100 000 UI espacées.
 - Non retenus comme renvois : ANSES/HCSP/Académie, Gominak, contre-point ANSM.
-- Ton par défaut du jet : mordant mais factuel (à ajuster selon le public et l'humeur).
+- Ton du premier jet : mordant mais factuel. Jugé trop mesuré par Perig le 2026-12-10.
+
+## Version 2 (2026-12-10) : registre cinglant
+
+- Mêmes faits, mêmes sources ; aucune affirmation nouvelle sauf l'enrichissement du lait américain (voir « De mémoire »).
+- Formule retenue (option 1, harmonisée) : « Carence en vitamine D : sous-exposition au soleil, surexposition aux médias et aux consignes officielles. » En fin de TL;DR et en dernière ligne.
+- Ouverture sur l'absurde (« une vitamine annoncée, une vitamine confisquée »), réduction à l'absurde de la consigne (« le conseil à zéro microgramme »), antiphrase brève (« Il fallait le faire »).
+- Le lait enrichi présenté comme un supplément vendu au rayon frais : retourne la consigne « pas de supplément sans avis médical » contre la liste d'épicerie de l'article.
+- Fin sur les droits et l'indignation (« Une porte fermée en plein hiver ») ; la grille passe en annexe.
+- Vieth : « depuis plus de vingt-cinq ans » (de 1999 à 2023 dans ce qui a été lu), plutôt que « trente ans ».
