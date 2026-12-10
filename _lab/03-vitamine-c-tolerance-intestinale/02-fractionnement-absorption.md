@@ -95,9 +95,9 @@ Aucun n'a testé le régime de Cathcart : des dizaines de grammes, en prises fr�
 
 Hemilä 2017 le dit lui-même : *« Finally, some case reports have proposed that vitamin C doses should be over 15 g/day for the best treatment of colds [88,89]. Thus, it is possible that the doses used in most of the therapeutic studies, up to just 6–8 g/day, have not been sufficiently high to properly test the effects of vitamin C that might be achievable. »*
 
-Ses références 88 et 89 :
-- Bee 1980, *Postgrad Med* 67:64, DOI 10.1080/00325481.1980.11715362 (PMID 7352128), non lu ;
-- Cathcart 1981, lu au résumé seulement.
+Ses références 88 et 89, lues en entier le 10 déc. (PDF fournis par Perig) :
+- **Bee 1980** (`_sources/bee-1980.md`) : une lettre au rédacteur, pas une série de cas. Bee prend 3 à 4 g jusqu'à six fois par jour, soit **10 à 15 g/j**. Il revendique un net soulagement des symptômes « 80% of the time », et ajoute : *« The duration of the illness is seldom shortened. »* Il ne revendique donc pas l'issue que mesurent les essais, la durée.
+- **Cathcart 1981** (`_sources/cathcart-1981.md`), tableau I : 30 à 60 g/24 h en 6 à 10 prises pour un rhume léger ; 60 à 100 g en 8 à 15 prises pour un rhume sévère. Selon lui, il y a peu d'effet sur les symptômes aigus en dessous de 80 à 90 % de la tolérance : *« Studies of lesser amounts are almost useless. »* À ce compte, les 8 g d'Anderson représentaient 13 à 27 % de la tolérance d'un rhume léger.
 
 Les essais disponibles s'arrêtent donc là où ce régime commence.
 
@@ -166,8 +166,7 @@ En quantité absorbée, la seule journée du bras 8 d'Anderson dépasse donc une
 
 - La p. 35 d'Anderson (le mois de mars, les effets indésirables) : une capture de la page suffit.
 - Le fichier supplémentaire 2 de Hemilä 2017 (DOI de l'article : 10.3390/nu9040339), pour confirmer la reconstruction de la figure 2B.
-- Kübler & Gehler 1970, *Int Z Vitaminforsch* 40:442-53, PMID 5484426, sans DOI.
-- Hornig 1980, texte intégral, PMID 7429760, sans DOI.
+- Kübler & Gehler 1970 (PMID 5484426) et Hornig 1980 en texte intégral (PMID 7429760) : **introuvables selon Perig (10 déc.)**. Inscrits dans `_audit/documents-introuvables.md`, à réessayer plus tard.
 - Mayersohn 1972, *Eur J Pharmacol* 19:140-2, DOI 10.1016/0014-2999(72)90092-1 (PMID 5048660), pour le modèle de Michaelis-Menten.
 - Graumlich 1997, DOI 10.1023/A:1012186203165.
 - Aucune étude ne compare le même total quotidien de plusieurs grammes pris en une fois et en prises de 1 g (Kagi : « not found »). Yung reste la seule mesure directe, sur 1 g.
@@ -196,20 +195,32 @@ En quantité absorbée, la seule journée du bras 8 d'Anderson dépasse donc une
 **Contre-argument interne au dossier** (§3 de `01-verification.md`, point 3). Si 30 g/j étaient vraiment absorbés, il faudrait un plasma d'environ 1 mM et des grammes d'ascorbate dans l'urine, ce qui n'est pas rapporté. L'absorption réelle, même à 100 g/j, serait donc de l'ordre de 10 à 18 g. Cathcart prétend que l'absorption augmente avec la maladie : rien de mesuré ne le montre encore.
 
 **Ce qui manque** : aucune mesure de l'absorption et de l'excrétion urinaire chez un malade qui prend des doses fractionnées jusqu'à la tolérance. Ce serait mesurable : il suffit de recueillir les urines pendant un rhume. Question Kagi ci-dessous, et documents :
-- Bee 1980, DOI 10.1080/00325481.1980.11715362 ;
-- Cathcart 1981, DOI 10.1016/0306-9877(81)90126-2 ;
-- Hornig 1980, texte intégral, PMID 7429760 : le devenir du carbone 14.
+- Bee 1980 et Cathcart 1981 : lus le 10 déc. (voir ci-dessous) ;
+- Hornig 1980, texte intégral : introuvable (registre `_audit/documents-introuvables.md`).
 
 ```text
 Answer only from sources you have actually opened. For every item: the exact quotation in the original language, in quotation marks, with the URL and the DOI or PMID. Numerical values exactly as published, with the method, the number of subjects and the dosing schedule. No advice. If you cannot find something, write "not found". Output format: no tables; one record per source, each field on its own line.
 
-Context. The regime in question is oral vitamin C in many grams per day, taken in frequent divided doses up to bowel tolerance, as described by Robert F. Cathcart (Med Hypotheses 1981, doi:10.1016/0306-9877(81)90126-2) and by Steve Hickey and Hilary Roberts ("dynamic flow"). Cathcart reports that bowel tolerance rises with the severity of illness. In healthy people saturated at about 1 g/day, most of an absorbed dose leaves in the urine within 24 hours (Yung et al. 1981, doi:10.1016/0024-3205(81)90592-0), and single doses above about 3 g add little absorbed vitamin C (Hornig et al. 1980, PMID 7429760). I want to know whether this changes during acute illness.
+Context. The regime in question is oral vitamin C in many grams per day, taken in frequent divided doses up to bowel tolerance, as described by Robert F. Cathcart (Med Hypotheses 1981, doi:10.1016/0306-9877(81)90126-2) and by Steve Hickey and Hilary Roberts ("dynamic flow"). Cathcart states, without giving data, that "Ascorbate excreted in the urine drops markedly with stresses of any magnitude unless vitamin C is provided in large amounts", and that bowel tolerance when ill can exceed ten times the tolerance when well (30 to 60 g per 24 hours in a mild cold). In healthy people saturated at about 1 g/day, most of an absorbed dose leaves in the urine within 24 hours (Yung et al. 1981, doi:10.1016/0024-3205(81)90592-0), and single doses above about 3 g add little absorbed vitamin C (Hornig et al. 1980, PMID 7429760). I want measurements, not opinions, on whether this changes during acute illness.
 
 1. Urinary excretion during infection or other acute illness. Studies that measured urinary vitamin C, or the oral dose needed to reach urinary "saturation" (saturation or load tests), in patients with an acute infection (common cold, influenza, pneumonia, tuberculosis, rheumatic fever, sepsis, others), compared with the same people after recovery or with healthy controls. Include the 1930s to 1950s saturation-test literature (for example Faulkner and Taylor, J Clin Invest 1938) as well as recent work. Quote the doses, the urinary amounts and the authors' interpretation.
 
-2. Absorption during illness. Any measurement of oral vitamin C absorption (urinary recovery, plasma AUC, isotope) in people who were ill, compared with the same people when well. Any measurement of plasma and urinary vitamin C in people taking divided doses up to bowel tolerance during an illness.
+2. Absorption and fate during illness. Any measurement of oral vitamin C absorption (urinary recovery, plasma AUC, isotope) in people who were ill, compared with the same people when well. Any measurement of plasma and urinary vitamin C, and of its breakdown products (dehydroascorbic acid, diketogulonic acid, oxalate, threonate, labelled CO2 in breath), in people taking divided doses up to bowel tolerance during an illness. If tens of grams a day are "used", where do they end up?
 
-3. The fate of unabsorbed oral vitamin C in the human gut. Hornig et al. 1980 recovered only 2.8% of a labelled 5 g dose in the faeces, although only 22.2% of it was absorbed. What happens to the rest (bacterial degradation, CO2 in breath, other)? Primary sources on the colonic metabolism of ascorbate and dehydroascorbate in humans, and on any local effect of high luminal concentrations.
+3. The fate of unabsorbed oral vitamin C in the human gut. Hornig et al. 1980 recovered only 2.8% of a labelled 5 g dose in the faeces, although only 22.2% of it was absorbed. Cathcart (1981) wrote that "chemical processes in the gut destroy a percentage of that orally administered". What happens to the rest (bacterial degradation, CO2 in breath, other)? Primary sources on the colonic metabolism of ascorbate and dehydroascorbate in humans, and on any local effect of high luminal concentrations.
 
-4. Bee DM. "The vitamin C controversy." Postgrad Med 1980;67:64 (doi:10.1080/00325481.1980.11715362), cited by Hemilä 2017 for doses over 15 g/day in colds: what does it report? Quote it verbatim. In Cathcart 1981, quote verbatim the table or passage that gives bowel-tolerance doses by condition (well, mild cold, severe cold, influenza, and others).
+4. Full text of Hornig D, Vuilleumier JP, Hartmann D, Int J Vitam Nutr Res 1980;50:309-14 (PMID 7429760) and of Kübler W, Gehler J, Int Z Vitaminforsch 1970;40:442-53 (PMID 5484426): any accessible copy (publisher archive, library repository, scanned copy). If you find one, quote the methods and the results tables.
 ```
+
+### Ajout après lecture de Cathcart 1981 et de Bee 1980 (10 déc. 2026)
+
+Ce que Cathcart répond lui-même à la question des pertes (texte intégral, fiche `_sources/cathcart-1981.md`). **Ce sont des affirmations cliniques : le texte ne montre aucune mesure.**
+- **Urine** : *« Ascorbate excreted in the urine drops markedly with stresses of any magnitude unless vitamin C is provided in large amounts. »* C'est exactement le point 3 ci-dessus. Cathcart l'affirme sans données ; la question Kagi (point 1) cherche les mesures.
+- **Selles** : *« Ascorbate is more efficient intravenously than orally probably because chemical processes in the gut destroy a percentage of that orally administered. »* Cela va dans le sens des 2,8 % de Hornig : la dose non absorbée ne ressort pas telle quelle.
+- **Seuil** : *« very little effect on acute symptoms until doses of 80-90% of bowel tolerance are reached. Perhaps it is only near tolerance doses that the ascorbate is pushed into the primary sites of the disease. »* Pour Cathcart, la question n'est donc pas « pourquoi 15 g plutôt que 8 », mais « pourquoi s'approcher de la tolérance » : 30 à 60 g pour un rhume léger. Selon cette logique, 15 g seraient encore trop peu pour un rhume ; Bee, lui, s'en contente.
+- **Scorbut local** : *« The levels of ascorbate in the nose, throat, eustachian tubes, and bronchial tubes locally infected by a 100 gram cold must be very low indeed. »* C'est la définition par la concentration du labo 08, mais posée par déduction (« must be »), pas mesurée.
+- **Fréquence** : *« increasing the frequency of doses increases tolerance perhaps to half again as much »*. Cela concorde avec Yung : de petites prises s'absorbent mieux, il reste moins de résidu dans le côlon.
+
+**La tension avec le bilan de masse demeure.** Si un malade « utilise » des dizaines de grammes par jour, les produits de dégradation devraient se retrouver quelque part : urine, CO₂ expiré. Rien de mesuré ici. La question Kagi (point 2) le demande.
+
+**Les issues ne sont pas les mêmes.** Bee et Cathcart revendiquent la suppression des symptômes, et Bee écrit que la durée est rarement raccourcie. Les essais (Anderson, Karlowski, Hemilä) mesurent la durée. Un essai pourrait donc être négatif sur la durée sans rien dire de ce que revendiquent les cliniciens. Ce point est à porter dans la fiche publique.

@@ -319,6 +319,12 @@ posent la vraie question ouverte — le chargement tissulaire sous plasma oral s
 
 Le corpus contient déjà cette définition. Cathcart 1981 (`_sources/cathcart-1981.md`) : *« first local tissues involved in the disease, then the blood, and then the body in general becomes deplete of ascorbate (ANASCORBEMIA and ACUTE INDUCED SCURVY) »*. Chez lui, la vidange commence par le tissu qui consomme, pas par le sang.
 
+Texte intégral lu le 10 déc. (fiche `_sources/cathcart-1981.md`). Deux passages de plus, qui posent la même définition :
+- p. 1360 : *« The deficit of ascorbate probably starts in the tissues directly involved in the disease and then spreads to other tissues of the body. A condition of localized and then systemic acute scurvy is produced. »*
+- p. 1363, à propos du rhume : *« The levels of ascorbate in the nose, throat, eustachian tubes, and bronchial tubes locally infected by a 100 gram cold must be very low indeed. With this acute induced scurvy localized in these areas, it is small wonder that healing can be delayed »*.
+
+C'est exactement le scorbut local par la concentration. Mais Cathcart le **déduit** (« must be ») de la tolérance intestinale ; il ne le mesure pas.
+
 ### Le seuil transposé (de mémoire, à vérifier)
 
 Il faut un seuil relatif : un seuil absolu comme les 11 µM du plasma ne se transpose pas à des tissus qui travaillent en millimolaire. De mémoire, dans les études de l'Iowa (Baker 1969, 1971), les signes apparaissent quand la réserve totale tombe sous environ 300 mg, pour environ 1 500 mg à saturation, soit vers 20 % du plein. **Non lu** : documents demandés dans `03-questions-kagi.md`.

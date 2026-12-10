@@ -156,12 +156,15 @@ sur des sources faibles ou grises, pas les opérations.
       → fait le 9 déc. (PDF fourni par Perig) ; voir `_sources/hickey-roberts-miller-2008.md`
       et le dossier `_inbox/hickey-dynamic-flow/`. Le 318 µM est une comm. personnelle.
 - [x] ~~Tracer la source du « 2 ordres de grandeur »~~ → Hickey, Roberts & Cathcart 2005.
-- [ ] Lire le texte intégral de Cathcart 1981 (échelle de doses, mécanisme osmotique,
-      observation IV). PDF orthomolecular.org — hôte hors réseau ; Perig peut le fournir.
+- [x] ~~Lire le texte intégral de Cathcart 1981~~ → lu le 10 déc. (PDF fourni par Perig) :
+      tableau I des doses, diarrhée due au seul excès non absorbé, la perfusion IV augmente la
+      tolérance orale (p. 1362, 1367). Fiche `_sources/cathcart-1981.md` ; synthèse dans
+      `02-fractionnement-absorption.md` §6.
 - [ ] Tracer la source primaire du « 16 % à 12 g » (lignée Hornig/Kübler), pas la notice
       de labo. **Avancé le 10 déc.** : Hornig 1980 (PMID 7429760) vérifié au résumé pour
       1 à 5 g (75 → 20 %, un seul homme, prise au petit-déjeuner). Le 16 % à 12 g vient de
       Kübler & Gehler 1970 (PMID 5484426, sans DOI), non lu : Kagi n'en a vu qu'un extrait
-      de seconde main. Voir `02-fractionnement-absorption.md`.
+      de seconde main. **Introuvable selon Perig (10 déc.)** : registre
+      `_audit/documents-introuvables.md`. Voir `02-fractionnement-absorption.md`.
 - [ ] Confirmer, textes intégraux, les Km (200 µM BBMV ; 83 µM recombinant) et les chiffres
       Caco-2/cobaye de Lindblad.
