@@ -18,7 +18,7 @@ related:
 - title: The Ethical Limits of Randomised Controlled Trials
   url: /editorials/ethical-limits-of-rcts/
 researchers: Robert P. Heaney · Reinhold Vieth · Bruce W. Hollis · Carol L. Wagner · Michael F. Holick · Cedric F. Garland · Frank C. Garland · Paul J. Veugelers
-status: draft
+status: published
 title: Right to Adequate Vitamin D Status
 ---
 
@@ -33,7 +33,7 @@ Heaney wrote this in a paper that proposes five rules for any trial of a nutrien
 
 ## Note on the state of this page
 
-This page is published as a draft. Every numbered marker says how much of its source was read; a large share of the clinical literature cited here was read at abstract level only, and nothing below goes beyond the passages quoted in those markers.
+Every numbered marker on this page says how much of its source was read; a large share of the clinical literature cited here was read at abstract level only, and nothing below goes beyond the passages quoted in those markers.
 
 What is not here yet:
 
