@@ -1,0 +1,23 @@
+---
+title: "Genetic polymorphism, heterozygous, homozygous"
+short: "A common variation in the DNA sequence of a gene, carried by a sizeable share of a population. Some polymorphisms make an enzyme work less well, which can raise a person's need for a nutrient or its cofactor."
+match: ["polymorphisms?", "genetic variants?", "gene variants?", "heterozygous", "homozygous", "heterozygotes?", "homozygotes?", "677C>T", "677TT", "C677T"]
+---
+<figure class="tc-fig">
+<svg class="dg" viewBox="0 0 340 240" role="img" aria-labelledby="dg-genetic-polymorphism-t"><title id="dg-genetic-polymorphism-t">Three genotypes of the MTHFR 677C>T polymorphism and the direction of enzyme activity</title><text x="10" y="18" class="dg-strong">Example: MTHFR 677C&gt;T</text><text x="10" y="38" class="dg-muted">two copies</text><text x="226" y="38" class="dg-muted">enzyme activity</text><rect x="10" y="50" width="28" height="30" rx="5" class="dg-box"/><text x="24" y="70" text-anchor="middle" class="dg-strong">C</text><rect x="44" y="50" width="28" height="30" rx="5" class="dg-box"/><text x="58" y="70" text-anchor="middle" class="dg-strong">C</text><text x="82" y="62" class="dg-strong">CC</text><text x="82" y="77" class="dg-muted">no variant</text><rect x="226" y="54" width="104" height="22" rx="3" class="dg-box dg-accent"/><rect x="10" y="100" width="28" height="30" rx="5" class="dg-box"/><text x="24" y="120" text-anchor="middle" class="dg-strong">C</text><rect x="44" y="100" width="28" height="30" rx="5" class="dg-box dg-accent"/><text x="58" y="120" text-anchor="middle" class="dg-strong">T</text><text x="82" y="112" class="dg-strong">CT</text><text x="82" y="127" class="dg-muted">heterozygous: one copy</text><rect x="226" y="104" width="76" height="22" rx="3" class="dg-box dg-accent"/><rect x="10" y="150" width="28" height="30" rx="5" class="dg-box dg-accent"/><text x="24" y="170" text-anchor="middle" class="dg-strong">T</text><rect x="44" y="150" width="28" height="30" rx="5" class="dg-box dg-accent"/><text x="58" y="170" text-anchor="middle" class="dg-strong">T</text><text x="82" y="162" class="dg-strong">TT</text><text x="82" y="177" class="dg-muted">homozygous: two copies</text><rect x="226" y="154" width="42" height="22" rx="3" class="dg-box dg-accent"/><line x1="10" y1="198" x2="330" y2="198" class="dg-grid"/><text x="10" y="216" class="dg-muted">Activity also depends on the supply of riboflavin (B2),</text><text x="10" y="231" class="dg-muted">which the enzyme needs as its cofactor.</text></svg>
+<figcaption>Schematic. Bar lengths show only the direction of the effect, not measured activity.</figcaption>
+</figure>
+
+Each gene exists in two copies, one inherited from each parent. When a particular change in a gene's DNA sequence is common in a population, it is called a **polymorphism** (or a common variant). This distinguishes it from a rare **mutation**, the kind behind classic inherited diseases, such as the **"loss-of-function SLC19A2 mutation"** found in one family with early-onset diabetes.{% include cite.html id="jungtrakoon-2019" ex="abstract" %} A person who carries the variant on one copy is **heterozygous** for it; on both copies, **homozygous**.
+
+Most polymorphisms have no visible effect. Some change an enzyme so that it works less well, or holds its {% include term.html id="cofactor" text="cofactor" %} less firmly. The person is not ill, but may need more of a nutrient, or of the nutrient that supplies the cofactor, to reach the same result.
+
+The best-known case on this resource is **MTHFR 677C>T**, a variant of the enzyme that makes the active form of folate. A US medical genetics summary estimates that **"more than 25% of Hispanics and around 10-15% of North America Caucasians"** are homozygous.{% include cite.html id="medline-mthfr" ex="abstract" %} The enzyme needs riboflavin. In a trial of riboflavin, homocysteine **"responded only in the TT group"**, and **"markedly so (by 40%) in those with lower riboflavin status"**.{% include cite.html id="mcnulty-2006" ex="abstract" %}
+
+Choline shows the same pattern. In a study of the human choline requirement, **"18 of 23 carriers"** of one common variant developed organ dysfunction,{% include cite.html id="dacosta-2006" ex="abstract" %} and the [choline page](/rights/choline/) argues that a single recommended intake for everyone cannot reflect requirements that vary this much between people.
+
+### See also
+- [Right to Optimal Riboflavin (Vitamin B2) Status](/rights/riboflavin-b2/)
+- [Right to Adequate Folate Levels](/rights/folate/)
+- [Right to Adequate Choline](/rights/choline/)
+- [Folic acid and folate](/glossary/folic-acid-and-folate/), [Methylation](/glossary/methylation/), [Epigenetics](/glossary/epigenetics/)

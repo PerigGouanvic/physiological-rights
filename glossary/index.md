@@ -8,7 +8,7 @@ description: "Short entries that explain the difficult terms used on this resour
 
 Short entries for the difficult terms used on this resource. On any page, a word underlined with dots opens its entry.
 
-<div class="rights-grid">
+<div class="rights-grid no-term">
 {% assign entries = site.glossary | sort: "title" %}
 {% for t in entries %}
 <div class="card">

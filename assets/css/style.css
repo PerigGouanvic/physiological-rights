@@ -1486,7 +1486,7 @@ html.js-sheets .page-sheet { display: none; }
 .ls-axis .ls-tick b { display: block; font-weight: 500; color: var(--ink-mid); }
 .ls-axis .ls-unit { font-size: 0.7rem; color: var(--ink-light); text-align: right; }
 .ls-axis .ls-unit span { display: block; }
-.ls-group { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin: 0.9rem 0 0.15rem; }
+.level-scale .ls-group, .ls-group { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin: 0.9rem 0 0.15rem; }
 @media (max-width: 560px) {
   /* Phone: label above, track over the full width. */
   .ls-axis, .ls-row { grid-template-columns: 1fr; row-gap: 0.2rem; }
