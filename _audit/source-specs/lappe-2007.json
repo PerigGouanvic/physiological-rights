@@ -1,0 +1,17 @@
+{
+ "sid": "lappe-2007",
+ "short": "Lappe et al., 2007",
+ "note": "Cancer incidence was the principal secondary outcome of a fracture trial. The larger follow-up trial by the same group (Lappe et al., JAMA 2017) did not reach statistical significance.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "supplemental calcium plus 1100 IU vitamin D3/d (Ca + D)",
+    "the unadjusted relative risks (RR) of incident cancer in the Ca + D and Ca-only groups were 0.402 (P = 0.01) and 0.532 (P = 0.06), respectively",
+    "When analysis was confined to cancers diagnosed after the first 12 mo, RR for the Ca + D group fell to 0.232"
+   ]
+  }
+ ]
+}

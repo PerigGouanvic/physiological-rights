@@ -1,0 +1,29 @@
+{
+ "sid": "veugelers-2014",
+ "short": "Veugelers & Ekwaru, 2014",
+ "excerpts": [
+  {
+   "key": "error",
+   "where": "Text",
+   "anchor": "The IOM based their RDA for vitamin D on an aggregation of 10 supplementation studies",
+   "until": "The correct interpretation of the lower prediction limit",
+   "marks": [
+    "This conclusion, however, is incorrect.",
+    "This is essentially different from the IOM’s conclusion that 97.5% of individuals will have values exceeding the lower prediction limit.",
+    "600 IU of vitamin D per day achieves that 97.5% of individuals will have serum 25(OH)D values above 26.8 nmol/L rather than above 50 nmol/L which is currently assumed",
+    "8895 IU of vitamin D per day may be needed",
+    "As this dose is far beyond the range of studied doses, caution is warranted when interpreting this estimate."
+   ]
+  },
+  {
+   "key": "implications",
+   "where": "Text",
+   "anchor": "The public health and clinical implications of the miscalculated RDA",
+   "until": "We recommend that the RDA for vitamin D be reconsidered",
+   "marks": [
+    "The public health and clinical implications of the miscalculated RDA for vitamin D are serious.",
+    "We recommend that the RDA for vitamin D be reconsidered to allow for appropriate public health and clinical decision-making."
+   ]
+  }
+ ]
+}

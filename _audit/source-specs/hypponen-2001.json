@@ -1,0 +1,17 @@
+{
+ "sid": "hypponen-2001",
+ "short": "Hyppönen et al., 2001",
+ "note": "Birth cohort, northern Finland, children born in 1966; observational.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "rate ratio [RR] for regular vs no supplementation 0.12, 95% CI 0.03-0.51",
+    "Children who regularly took the recommended dose of vitamin D (2000 IU daily) had a RR of 0.22 (0.05-0.89) compared with those who regularly received less than the recommended amount.",
+    "Children suspected of having rickets during the first year of life had a RR of 3.0 (1.0-9.0)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sid": "jolliffe-2022",
+ "short": "Jolliffe et al., 2022 (CORONAVIT)",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "6200 people aged ≥16 years who were not taking vitamin D supplements at baseline",
+    "lower dose vitamin D (800 IU/day, n=1550) or higher dose vitamin D (3200 IU/day, n=1550) to those with blood 25(OH)D concentration <75 nmol/L",
+    "2674 (86.3%) had 25(OH)D concentrations <75 nmol/L",
+    "implementation of a population level test-and-treat approach to vitamin D supplementation was not associated with a reduction in risk of all cause acute respiratory tract infection or covid-19"
+   ]
+  },
+  {
+   "key": "limits",
+   "where": "Discussion, limitations",
+   "anchor": "Our study also has limitations.",
+   "marks": [
+    "another subset (49.9%) of participants randomised to the no offer of supplementation group reported taking a vitamin D supplement on one or more occasions during follow-up",
+    "That this analysis showed no effect of vitamin D supplementation on all outcomes investigated provides some reassurance that the null result yielded by the intention-to-treat analysis is valid.",
+    "this trial was designed to investigate the effectiveness of a pragmatic test-and-treat approach to boosting population vitamin D status, rather than biological efficacy of vitamin D to prevent acute respiratory tract infections"
+   ]
+  }
+ ]
+}

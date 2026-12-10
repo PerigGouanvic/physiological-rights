@@ -1,0 +1,64 @@
+{
+ "sid": "wacker-holick-2013",
+ "short": "Wacker & Holick, 2013",
+ "excerpts": [
+  {
+   "key": "history",
+   "where": "Historical perspective",
+   "anchor": "As the industrial revolution swept across Northern Europe",
+   "until": "This process was quickly embraced by the dairy processors",
+   "marks": [
+    "children who lived in the inner city of Warsaw had a high incidence of rickets because of their lack of sun exposure",
+    "rachitic children exposed to a mercury arc lamp had dramatic radiologic improvement of their rickets several months later",
+    "exposed rachitic children to sunlight on the roof of their hospital in New York City",
+    "upwards of 80–90% of children living in Northern Europe and in Northeastern United States had evidence of rickets",
+    "Within a few years these interventions essentially eradicated rickets."
+   ]
+  },
+  {
+   "key": "fortified",
+   "where": "Historical perspective",
+   "anchor": "Vitamin D became so popular that in the 1930s and 1940s",
+   "marks": [
+    "soda pop, beer, hot dogs, custard and even soap and shaving cream"
+   ]
+  },
+  {
+   "key": "ban",
+   "where": "Historical perspective",
+   "anchor": "However in the early 1950s an outbreak of hypercalcemia in infants",
+   "marks": [
+    "Legislation quickly followed banning the fortification of any food or personal use products with vitamin D in Great Britain.",
+    "This ban quickly spread across Europe and for the most part remains in effect today",
+    "It is however likely that these children had Williams syndrome",
+    "milk has been fortified with 100 IU vitamin D/8 oz for the past 80+ years without any reports of toxicity in infants"
+   ]
+  },
+  {
+   "key": "misattributed",
+   "where": "Conclusion",
+   "anchor": "Unfortunately in the early 1950s the outbreak of hypercalcemia in British infants",
+   "marks": [
+    "was incorrectly attributed to be over fortification of milk with vitamin D",
+    "This legislation was quickly adopted in most European countries and was used as a reason by other countries not to fortify milk with vitamin D."
+   ]
+  },
+  {
+   "key": "uvb",
+   "where": "Photochemistry of provitamin D3",
+   "anchor": "During exposure to sunlight solar radiation with wavelengths of 290–315 nm",
+   "marks": [
+    "solar radiation with wavelengths of 290–315 nm penetrate into the skin"
+   ]
+  },
+  {
+   "key": "pandemic",
+   "where": "Conclusion",
+   "anchor": "The lack of appreciation of the importance of sensible sun exposure",
+   "marks": [
+    "has led to a worldwide vitamin D deficiency pandemic",
+    "32% of children and adults have a circulating concentration of 25(OH)D < 20 ng/mL"
+   ]
+  }
+ ]
+}

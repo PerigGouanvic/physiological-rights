@@ -1,0 +1,38 @@
+---
+sid: "hollis-2011"
+title: "Vitamin D supplementation during pregnancy: double-blind, randomized clinical trial of safety and effectiveness"
+short: "Hollis et al., 2011"
+authors:
+  - "Bruce W Hollis"
+  - "Donna Johnson"
+  - "Thomas C Hulsey"
+  - "Myla Ebeling"
+  - "Carol L Wagner"
+container: "Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research"
+year: "2011"
+volume: "26"
+issue: "10"
+pages: "2341-2357"
+doi: "10.1002/jbmr.463"
+pmid: "21706518"
+pmcid: "PMC3183324"
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-10)"
+verified: "2026-12-10"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "received 400, 2000 or 4000 IU vitamin D3/day until delivery"
+      - "There were no differences between groups on any safety measure. Not a single adverse event was attributed to vitamin D supplementation or circulating 25(OH)D levels."
+      - "Vitamin D supplementation of 4,000 IU/day for pregnant women was safe and most effective in achieving sufficiency in all women and their neonates regardless of race while the current estimated average requirement was comparatively ineffective"
+    paras:
+      - "Background"
+      - "The need, safety and effectiveness of vitamin D supplementation during pregnancy remain controversial."
+      - "Design"
+      - "In this randomized controlled trial, women with a singleton pregnancy at 12–16 weeks’ gestation received 400, 2000 or 4000 IU vitamin D3/day until delivery. The primary outcome was maternal/neonatal circulating 25(OH)D at delivery, with secondary outcomes 25(OH)D ≥80 nmol/L achieved and 25(OH)D concentration required to achieve maximal 1,25(OH)2D production."
+      - "Results"
+      - "Of the 494 women enrolled, 350 women continued until delivery: Mean 25(OH)D by group at delivery and 1-month before delivery were significantly different (p<0.0001), and percent who achieved sufficiency was significantly different by group, greatest in 4000 IU group (p<0.0001). The relative risk (RR) for achieving ≥80 nmol/L within one month of delivery was significantly different between 2000 vs. 400 IU (RR 1.52 [CI 1.24–1.86]); 4000 vs. 400 (RR 1.60 [CI 1.32–1.95]), but not between 4000 vs. 2000 (RR 1.06 [CI 0.93–1.19]). Circulating 25(OH)D had a direct influence on circulating 1,25(OH)2D concentrations throughout pregnancy (p<0.0001) with maximal production of 1,25(OH)2D in all strata in the 4000 IU group. There were no differences between groups on any safety measure. Not a single adverse event was attributed to vitamin D supplementation or circulating 25(OH)D levels."
+      - "Conclusions"
+      - "Vitamin D supplementation of 4,000 IU/day for pregnant women was safe and most effective in achieving sufficiency in all women and their neonates regardless of race while the current estimated average requirement was comparatively ineffective at achieving adequate circulating 25(OH)D, especially in African Americans."
+---

@@ -1,0 +1,17 @@
+{
+ "sid": "martineau-2017",
+ "short": "Martineau et al., 2017",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "adjusted odds ratio 0.88, 95% confidence interval 0.81 to 0.96",
+    "protective effects were seen in those receiving daily or weekly vitamin D without additional bolus doses (adjusted odds ratio 0.81, 0.72 to 0.91) but not in those receiving one or more bolus doses (adjusted odds ratio 0.97, 0.86 to 1.10",
+    "protective effects were stronger in those with baseline 25-hydroxyvitamin D levels <25 nmol/L (adjusted odds ratio 0.30, 0.17 to 0.53)",
+    "Patients who were very vitamin D deficient and those not receiving bolus doses experienced the most benefit."
+   ]
+  }
+ ]
+}

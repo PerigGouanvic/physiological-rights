@@ -1,0 +1,25 @@
+{
+ "sid": "chen-2026",
+ "short": "Chen et al., 2026",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Higher vitamin D concentration was associated with longer total sleep time (B = 23.63 minutes, 95% CI: 9.62, 37.64)",
+    "Vitamin D deficiency was associated with shorter total sleep time (B=−23.03 minutes, 95% CI: −42.05 −4.01).",
+    "The associations between vitamin D and sleep were stronger among Black participants.",
+    "Higher vitamin D levels are associated with longer and less disturbed sleep in middle-aged and older adults."
+   ]
+  },
+  {
+   "key": "sample",
+   "where": "Results, sample characteristics",
+   "anchor": "Among the 460 participants, 90 (19.6%) had 2 visits",
+   "marks": [
+    "N=224 (48.7%) reported use of a vitamin D supplement"
+   ]
+  }
+ ]
+}

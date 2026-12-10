@@ -1,0 +1,40 @@
+{
+ "sid": "manson-2019",
+ "short": "Manson et al., 2019 (VITAL)",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Vitamin D supplementation did not reduce either of the primary endpoints.",
+    "cancer deaths (n=341, HR 0.83 (0.67–1.02)",
+    "No excess risks of hypercalcemia or other adverse events were identified."
+   ]
+  },
+  {
+   "key": "outside",
+   "where": "Methods",
+   "anchor": "were required to agree to limit vitamin D from all supplemental sources",
+   "marks": [
+    "were required to agree to limit vitamin D from all supplemental sources, including multivitamins, to 800 IU/day"
+   ]
+  },
+  {
+   "key": "baseline",
+   "where": "Results",
+   "anchor": "Among the 15,787 participants with analyzable blood samples",
+   "marks": [
+    "the mean serum total 25(OH)D level at baseline was 30.8 (SD, 10.0) ng/mL, with 12.7% and 32.2% having levels <20 ng/ml and 20-<30 ng/mL, respectively"
+   ]
+  },
+  {
+   "key": "cancerdeath",
+   "where": "Results",
+   "anchor": "In an analysis excluding 1 and 2 years of follow-up, and that was not specified in the protocol",
+   "marks": [
+    "In an analysis excluding 1 and 2 years of follow-up, and that was not specified in the protocol, cancer mortality was significantly reduced in both (HR=0.79 [0.63–0.99] and HR=0.75 [0.59–0.96], respectively)."
+   ]
+  }
+ ]
+}
