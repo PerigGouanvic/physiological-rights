@@ -70,7 +70,9 @@ Le groupe 6 est donc atypique dans un sens, le groupe 4 un peu dans l'autre. Et 
 4. **La comparaison 8 g contre 4 g ne dépend pas du choix du placebo.**
    - Par épisode, le bras 8 fait 10 % de moins que le bras 7.
    - Par sujet, 6 % de moins (tous épisodes) et 11 % de moins (épisodes de 2 à 14 jours).
-   - Avec les erreurs-types du tableau II (0,322 et 0,299 jour par sujet), l'écart par sujet ne serait pas significatif (z ≈ 0,7, mon calcul). Anderson : hors comparaisons avec le groupe 6, aucune différence n'est significative.
+   - Avec les erreurs-types du tableau II (0,322 et 0,299 jour par sujet), l'écart **entre 8 g et 4 g** ne serait pas significatif (z ≈ 0,7, mon calcul). Ce test ne porte que sur cette comparaison : ce n'est pas un verdict sur les fortes doses.
+   - Anderson, groupe par groupe : hors comparaisons avec le groupe 6, aucune différence n'est significative. Hemilä, en tendance sur 0, 4 et 8 g contre le placebo n° 4 : p = 0,013, significatif.
+   - **Puissance** (mon calcul) : avec environ 300 sujets par bras et l'erreur-type de la différence (0,44 jour), il fallait un écart d'environ 0,9 jour par sujet, soit environ 16 % de la durée, pour atteindre p < 0,05. Un effet réel plus petit passe inaperçu. « Non significatif » veut dire ici « test faible », pas « sans effet ».
 5. **Le mois de mars**, après l'arrêt des comprimés : selon Anderson p. 36, il montre « a slight gradient in the opposite direction ». Les données sont p. 35, que je n'ai pas vue.
 
 Lecture d'Anderson lui-même (p. 36) : l'effet dose « may, of course, have been a statistical artefact or the result of poor initial matching of the groups ». Il déconseille au public une prise quotidienne de 1 g ou plus, mais écrit que « short-term heroic doses of vitamin C may prove to be justified during acute infection ».
@@ -83,7 +85,21 @@ D'après la méthode citée par Kagi :
 - en continu : 2 gélules de 500 mg trois fois par jour aux repas, soit 3 g/j ;
 - pendant les cinq premiers jours d'un rhume : 4 gélules trois fois par jour, soit 6 g/j.
 
-C'est donc un schéma peu fractionné (des prises de 1 à 2 g), et pris avec de la nourriture.
+C'est donc un schéma peu fractionné (des prises de 1 à 2 g), et pris avec de la nourriture. Hemilä 2017 : effet significatif à 6 g/j, test de tendance p = 0,018.
+
+### Ce que ces essais n'ont pas testé
+
+Aucun n'a testé le régime de Cathcart : des dizaines de grammes, en prises fréquentes, jusqu'à la tolérance intestinale, pendant toute la maladie.
+- Anderson : 8 g étalés sur 8 h, un seul jour, pour un rhume qui dure une semaine. Ensuite, plus rien.
+- Karlowski : 6 g/j en trois prises pendant cinq jours.
+
+Hemilä 2017 le dit lui-même : *« Finally, some case reports have proposed that vitamin C doses should be over 15 g/day for the best treatment of colds [88,89]. Thus, it is possible that the doses used in most of the therapeutic studies, up to just 6–8 g/day, have not been sufficiently high to properly test the effects of vitamin C that might be achievable. »*
+
+Ses références 88 et 89 :
+- Bee 1980, *Postgrad Med* 67:64, DOI 10.1080/00325481.1980.11715362 (PMID 7352128), non lu ;
+- Cathcart 1981, lu au résumé seulement.
+
+Les essais disponibles s'arrêtent donc là où ce régime commence.
 
 ## 2. L'absorption selon la taille de la prise
 
@@ -155,3 +171,45 @@ En quantité absorbée, la seule journée du bras 8 d'Anderson dépasse donc une
 - Mayersohn 1972, *Eur J Pharmacol* 19:140-2, DOI 10.1016/0014-2999(72)90092-1 (PMID 5048660), pour le modèle de Michaelis-Menten.
 - Graumlich 1997, DOI 10.1023/A:1012186203165.
 - Aucune étude ne compare le même total quotidien de plusieurs grammes pris en une fois et en prises de 1 g (Kagi : « not found »). Yung reste la seule mesure directe, sur 1 g.
+
+## 6. Question de Perig : pourquoi 15 g feraient-ils mieux, si l'on perd tant dans les selles et les urines ? (10 déc. 2026)
+
+Éléments de réponse. Pour chacun, la source est indiquée : corpus, ou mon calcul, ou une conjecture.
+
+1. **Ce qui est perdu, c'est une proportion, pas la quantité absorbée.** En prises fractionnées, la quantité absorbée continue de croître avec le total. 15 × 1 g donneraient environ 6 g absorbés à jeun et 9,6 g avec de la nourriture (Yung, 40 et 64 % ; mon calcul). Le plafond d'environ 1,2 g de Hornig ne vaut que pour une prise unique.
+2. **La perte urinaire est le prix d'un plasma tenu haut, pas la preuve d'une inutilité.** Chez le sujet sain saturé, presque tout ce qui est absorbé ressort en 24 h (Yung : 81 % de l'intraveineuse retrouvés dans l'urine). Le niveau du plasma dépend alors du débit d'entrée, comme une baignoire dont la bonde est ouverte. Le corpus le confirme (labo 08) :
+   - environ 250 µM avec 2 g trois fois par jour (Lykkesfeldt 2019) ;
+   - environ 220 µM avec 3 g toutes les 4 h (modèle de Padayatty 2004) ;
+   - contre 70 à 80 µM à saturation alimentaire.
+
+   Qu'un plasma tenu haut serve à quelque chose reste ouvert : labo 08, §8.
+3. **La maladie change le bilan : c'est le cœur de l'argument de Cathcart.** Hemilä 2017, vérifié :
+   - *« plasma, leukocyte and urinary vitamin C levels decrease in the common cold and in other infections »* ;
+   - Hume & Weyers 1973 : la vitamine C des leucocytes est divisée par deux pendant un rhume ; 0,2 g/j ne la corrige pas, 6 g/j supprime presque la baisse.
+
+   Une vitamine C urinaire plus basse pendant l'infection veut dire que moins de vitamine C est perdue et que davantage est retenue ou consommée. Les pertes mesurées chez des sujets sains saturés ne se transposent donc pas au malade. Cathcart 1981 (résumé) : la tolérance augmente « somewhat proportionately to the stress or toxicity of his disease » ; si l'apport ne couvre pas « this potential draw », ce sont d'abord les tissus touchés qui se vident. C'est le scorbut local du labo 08.
+4. **« Perdu dans les selles » n'est pas littéral.** Hornig 1980 : 22,2 % d'une prise de 5 g absorbés, mais seulement 2,8 % de la radioactivité retrouvés dans les selles. Les trois quarts de la dose ont donc disparu dans l'intestin. Le résumé ne dit pas où ils sont passés. Qu'ils agissent dans la lumière intestinale ou qu'ils soient simplement dégradés par les bactéries : **conjecture**, rien de lu.
+5. **L'indice d'Anderson (conjecture).** Passer de 4 à 8 g n'ajoute que 0,4 à 0,8 g absorbé à jeun, mais multiplie par 3 à 4 le résidu intestinal. Si l'effet du bras 8 g est réel, alors l'une de ces deux choses est vraie, ou les deux :
+   - le malade absorbe ou retient plus que ne le disent les chiffres mesurés chez des sujets sains ;
+   - le résidu intestinal agit.
+
+**Contre-argument interne au dossier** (§3 de `01-verification.md`, point 3). Si 30 g/j étaient vraiment absorbés, il faudrait un plasma d'environ 1 mM et des grammes d'ascorbate dans l'urine, ce qui n'est pas rapporté. L'absorption réelle, même à 100 g/j, serait donc de l'ordre de 10 à 18 g. Cathcart prétend que l'absorption augmente avec la maladie : rien de mesuré ne le montre encore.
+
+**Ce qui manque** : aucune mesure de l'absorption et de l'excrétion urinaire chez un malade qui prend des doses fractionnées jusqu'à la tolérance. Ce serait mesurable : il suffit de recueillir les urines pendant un rhume. Question Kagi ci-dessous, et documents :
+- Bee 1980, DOI 10.1080/00325481.1980.11715362 ;
+- Cathcart 1981, DOI 10.1016/0306-9877(81)90126-2 ;
+- Hornig 1980, texte intégral, PMID 7429760 : le devenir du carbone 14.
+
+```text
+Answer only from sources you have actually opened. For every item: the exact quotation in the original language, in quotation marks, with the URL and the DOI or PMID. Numerical values exactly as published, with the method, the number of subjects and the dosing schedule. No advice. If you cannot find something, write "not found". Output format: no tables; one record per source, each field on its own line.
+
+Context. The regime in question is oral vitamin C in many grams per day, taken in frequent divided doses up to bowel tolerance, as described by Robert F. Cathcart (Med Hypotheses 1981, doi:10.1016/0306-9877(81)90126-2) and by Steve Hickey and Hilary Roberts ("dynamic flow"). Cathcart reports that bowel tolerance rises with the severity of illness. In healthy people saturated at about 1 g/day, most of an absorbed dose leaves in the urine within 24 hours (Yung et al. 1981, doi:10.1016/0024-3205(81)90592-0), and single doses above about 3 g add little absorbed vitamin C (Hornig et al. 1980, PMID 7429760). I want to know whether this changes during acute illness.
+
+1. Urinary excretion during infection or other acute illness. Studies that measured urinary vitamin C, or the oral dose needed to reach urinary "saturation" (saturation or load tests), in patients with an acute infection (common cold, influenza, pneumonia, tuberculosis, rheumatic fever, sepsis, others), compared with the same people after recovery or with healthy controls. Include the 1930s to 1950s saturation-test literature (for example Faulkner and Taylor, J Clin Invest 1938) as well as recent work. Quote the doses, the urinary amounts and the authors' interpretation.
+
+2. Absorption during illness. Any measurement of oral vitamin C absorption (urinary recovery, plasma AUC, isotope) in people who were ill, compared with the same people when well. Any measurement of plasma and urinary vitamin C in people taking divided doses up to bowel tolerance during an illness.
+
+3. The fate of unabsorbed oral vitamin C in the human gut. Hornig et al. 1980 recovered only 2.8% of a labelled 5 g dose in the faeces, although only 22.2% of it was absorbed. What happens to the rest (bacterial degradation, CO2 in breath, other)? Primary sources on the colonic metabolism of ascorbate and dehydroascorbate in humans, and on any local effect of high luminal concentrations.
+
+4. Bee DM. "The vitamin C controversy." Postgrad Med 1980;67:64 (doi:10.1080/00325481.1980.11715362), cited by Hemilä 2017 for doses over 15 g/day in colds: what does it report? Quote it verbatim. In Cathcart 1981, quote verbatim the table or passage that gives bowel-tolerance doses by condition (well, mild cold, severe cold, influenza, and others).
+```
