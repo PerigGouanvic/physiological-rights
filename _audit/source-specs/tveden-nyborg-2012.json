@@ -1,0 +1,24 @@
+{
+ "sid": "tveden-nyborg-2012",
+ "short": "Tveden-Nyborg et al., 2012",
+ "note": "Guinea pigs. Low diet = 100 mg VitC/kg, the same as the lowest arm of Hasselholt 2015. Brain ascorbate was lower in deficient pups (a local brain deficit in concentration terms), the brain repleted preferentially, and the Morris water maze raised the brain ascorbate oxidation ratio several-fold. Hippocampal volume 10-15 % lower after prenatal deficiency, not corrected by postnatal repletion. Table values not extracted.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Prenatal VitC deficiency resulted in a significant reduction in postnatal hippocampal volume (P<0.001) which was not reversed by postnatal repletion."
+   ]
+  },
+  {
+   "key": "brain-ascorbate",
+   "where": "Results, Biochemical Analysis",
+   "anchor": "Plasma VitC concentration reflected the applied dietary regimes",
+   "marks": [
+    "brain ASC was not lower in REPL, demonstrating the preferential repletion of the brain",
+    "MWM animals showed a several-fold higher ASC oxidation ratio compared to non-mazed animals"
+   ]
+  }
+ ]
+}
