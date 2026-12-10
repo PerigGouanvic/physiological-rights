@@ -75,6 +75,12 @@ Priorité : ★ = bloque une phrase déjà écrite ; ☆ = enrichit la fiche.
 **C5 ☆ (EN)**
 > What primary evidence supports co-administering magnesium and vitamin K2 with high-dose vitamin D, both for vitamin D activation and for concerns about calcification? Primary studies and reviews only, with PubMed IDs.
 
+**C6 ★ (EN)**
+> What happened to the website c19early.org (and its sibling ivmmeta.com) between 2020 and 2026: removal or demotion by search engines, suspension of its social media accounts (@CovidAnalysis), Wikipedia blacklisting or characterisation, other forms of exclusion? For each event give the date, the platform, the stated reason, and a primary source (archived page, platform notice, news article). Also say who the authors are, or why they are anonymous, citing the site's own statement.
+
+**C7 ★ (EN)**
+> List the published criticisms of c19early.org's methods (pooling of heterogeneous designs and outcomes, inclusion of preprints and observational studies, anonymity of the authors), naming each critic and source, and the site's published responses to each one. Separately, what do c19early's vitamin D and calcifediol analyses conclude, and how do they treat the Murai et al. trial (JAMA 2021, single 200,000 IU dose in hospitalised patients) and the CORONAVIT trial (BMJ 2022)? Quote the site.
+
 ---
 
 ## D. Témoignages (à la place de `kb_reddit_search`)
