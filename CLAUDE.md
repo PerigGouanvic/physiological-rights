@@ -76,6 +76,7 @@ Dire explicitement ce qui est lu en entier, ce qui est vérifié au résumé, ce
 - **Demander à Kagi sans retenue** des réponses documentées et sourcées : Perig les transmet.
 - **Les questions Kagi s'écrivent entièrement en anglais**, consignes comprises. Aucun mot de français.
 - **Lire les dossiers du dépôt sur le sujet avant d'écrire une question Kagi** (`_inbox/`, `_lab/`, `_sources/`, `_rights/`). La question reprend les définitions et les enjeux du projet, pas ceux de la mémoire générale. Exemple d'échec : une « mégadose » définie comme 2 g/j, alors que le projet entend le régime de Cathcart et de Hickey (de nombreux grammes par jour en prises fréquentes, jusqu'à la tolérance intestinale).
+- **Dans une question Kagi sur des témoignages, faire parler les gens, ne pas les classer.** Ne jamais demander d'étiquette (bénéfice, échec, etc.), de résumé ni de décompte par résultat. Demander le texte intégral du message, cité mot pour mot, et les mises à jour ultérieures de la même personne. Échec du 10 déc. 2026 : un champ « Outcome » à quatre cases et des citations limitées à quatre phrases.
 - **Chaque demande de document donne son DOI** (à défaut, le PMID ou l'URL).
 - **Tout ce que Perig doit copier va dans un bloc de code**, un bloc par élément.
 - **Pas de tableaux** dans les réponses de conversation ni dans le format de sortie demandé à Kagi : ils sont illisibles sur téléphone. Utiliser des listes, ou une fiche par élément avec un champ par ligne. (Les tableaux des pages du site ne sont pas concernés.)
