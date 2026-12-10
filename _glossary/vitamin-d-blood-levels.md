@@ -42,6 +42,78 @@ groups:
         v: 30.2
         sid: plotnikoff-2003
         ex: abstract
+      - label: "Outdoor workers, Omaha, late summer and late winter"
+        detail: "medians 122 nmol/L after summer, 74 after winter (49 and 30 ng/mL); the same 26 men"
+        v: 74
+        v2: 122
+        sid: barger-lux-2002
+        ex: abstract
+      - label: "Inuit adults, North Greenland (70°N)"
+        detail: "44.7 nmol/L in summer, 43.5 in winter (18 and 17 ng/mL)"
+        v: 43.5
+        v2: 44.7
+        sid: andersen-2013
+        ex: abstract
+      - label: "Non-Inuit adults, same towns"
+        detail: "43.2 nmol/L in summer, 32.8 in winter (17 and 13 ng/mL)"
+        v: 32.8
+        v2: 43.2
+        sid: andersen-2013
+        ex: abstract
+  - name: "Little sun on the skin"
+    rows:
+      - label: "Veiled women of Arab origin, Denmark"
+        detail: "7.1 nmol/L (2.8 ng/mL)"
+        v: 7.1
+        sid: glerup-2000
+        ex: abstract
+      - label: "Veiled ethnic Danish Muslim women"
+        detail: "17.5 nmol/L (7 ng/mL)"
+        v: 17.5
+        sid: glerup-2000
+        ex: abstract
+      - label: "Danish women of the same age"
+        detail: "47.1 nmol/L (18.8 ng/mL)"
+        v: 47.1
+        sid: glerup-2000
+        ex: abstract
+      - label: "Adults born in Pakistan, Oslo"
+        detail: "25.0 nmol/L (10 ng/mL)"
+        v: 25
+        sid: meyer-2004
+        ex: abstract
+      - label: "Adults born in Norway, Oslo"
+        detail: "74.8 nmol/L (29.9 ng/mL)"
+        v: 74.8
+        sid: meyer-2004
+        ex: abstract
+      - label: "Elderly people confined to their rooms"
+        detail: "8.0 ng/mL (20 nmol/L)"
+        v: 20
+        sid: weisman-1981
+        ex: abstract
+      - label: "Elderly farm workers"
+        detail: "14.6 ng/mL (36.5 nmol/L)"
+        v: 36.5
+        sid: weisman-1981
+        ex: abstract
+      - label: "Young controls, same study"
+        detail: "21.5 ng/mL (53.8 nmol/L)"
+        v: 53.75
+        sid: weisman-1981
+        ex: abstract
+  - name: "Sun from a tanning bed"
+    rows:
+      - label: "Adults using a tanning bed at least weekly"
+        detail: "115.5 nmol/L (46.2 ng/mL)"
+        v: 115.5
+        sid: tangpricha-2004
+        ex: abstract
+      - label: "Adults who did not"
+        detail: "60.3 nmol/L (24.1 ng/mL)"
+        v: 60.3
+        sid: tangpricha-2004
+        ex: abstract
   - name: "Whole populations, no added vitamin D"
     rows:
       - label: "French adults, 2006–2007 (ENNS)"
@@ -120,10 +192,10 @@ groups:
 {%- for g in page.groups %}
 <p class="ls-group">{{ g.name }}</p>
 {%- for r in g.rows %}
-<div class="ls-row"><div class="ls-label">{{ r.label }}{% include cite.html id=r.sid ex=r.ex %}<small>{{ r.detail }}</small></div><div class="ls-track" title="{{ r.label | escape }}: {{ r.detail | escape }}">{% for t in (1..3) %}<span class="ls-ref" style="left: {{ t | times: 50 | times: 100.0 | divided_by: scale }}%"></span>{% endfor %}{% if r.lo %}<span class="ls-range" style="left: {{ r.lo | times: 100.0 | divided_by: scale }}%; width: {{ r.hi | minus: r.lo | times: 100.0 | divided_by: scale }}%"></span>{% endif %}{% if r.v %}<span class="ls-dot" style="left: {{ r.v | times: 100.0 | divided_by: scale }}%"></span>{% endif %}</div></div>
+<div class="ls-row"><div class="ls-label">{{ r.label }}{% include cite.html id=r.sid ex=r.ex %}<small>{{ r.detail }}</small></div><div class="ls-track" title="{{ r.label | escape }}: {{ r.detail | escape }}">{% for t in (1..3) %}<span class="ls-ref" style="left: {{ t | times: 50 | times: 100.0 | divided_by: scale }}%"></span>{% endfor %}{% if r.lo %}<span class="ls-range" style="left: {{ r.lo | times: 100.0 | divided_by: scale }}%; width: {{ r.hi | minus: r.lo | times: 100.0 | divided_by: scale }}%"></span>{% endif %}{% if r.v2 %}<span class="ls-range" style="left: {{ r.v | times: 100.0 | divided_by: scale }}%; width: {{ r.v2 | minus: r.v | times: 100.0 | divided_by: scale }}%"></span><span class="ls-dot ls-open" style="left: {{ r.v2 | times: 100.0 | divided_by: scale }}%"></span>{% endif %}{% if r.v %}<span class="ls-dot" style="left: {{ r.v | times: 100.0 | divided_by: scale }}%"></span>{% endif %}</div></div>
 {%- endfor %}
 {%- endfor %}
-<figcaption id="ls-note">Dots are group averages (a median for the women at high risk of fracture); a line shows the spread between individuals, or between laboratories. Each comes from a different study, population, season and assay, so the dots are not strictly comparable with one another. Vertical lines mark 50, 100 and 150 nmol/L.</figcaption>
+<figcaption id="ls-note">Dots are group averages (medians for the women at high risk of fracture and the Omaha workers). Where a row has two dots, the hollow one is summer and the filled one winter; a line shows the spread between individuals, or between laboratories. Each comes from a different study, population, season and assay, so the dots are not strictly comparable with one another. Vertical lines mark 50, 100 and 150 nmol/L.</figcaption>
 </figure>
 
 ### What each threshold stands for

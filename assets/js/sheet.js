@@ -132,6 +132,64 @@
     });
   })();
 
+  // Glossary terms. Every entry lists in its front matter how the term is
+  // written (match:). The first occurrence of each term on a page opens the
+  // entry; a term already linked by hand is skipped, and so is the page's own
+  // entry. Headings, links, code, diagrams and .no-term are left alone.
+  (function linkTerms() {
+    var root = document.querySelector('main.content');
+    if (!root || !window.fetch) return;
+    var src = document.querySelector('script[data-glossary]');
+    var url = src ? src.getAttribute('data-glossary') : '/assets/glossary.json';
+    fetch(url, { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
+      var self = root.querySelector('.term-card[data-term]');
+      var skipIds = {};
+      if (self) skipIds[self.getAttribute('data-term')] = true;
+      root.querySelectorAll('a.term[data-term]').forEach(function (a) {
+        if (!a.classList.contains('level')) skipIds[a.getAttribute('data-term')] = true;
+      });
+      var terms = [];
+      list.forEach(function (g) {
+        if (skipIds[g.id] || !g.match || !g.match.length) return;
+        try {
+          terms.push({ g: g, re: new RegExp('(^|[^\\w-])(' + g.match.join('|') + ')(?![\\w-])', 'i') });
+        } catch (e) { /* bad pattern: skip this entry */ }
+      });
+      if (!terms.length) return;
+      var SKIP = 'a, h1, h2, h3, h4, h5, h6, code, pre, script, style, svg, button, th, .no-term, .sheet-links, .tc-links, .page-genre';
+      var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+      var nodes = [];
+      while (w.nextNode()) {
+        var n = w.currentNode;
+        if (n.nodeValue.trim() && !n.parentElement.closest(SKIP)) nodes.push(n);
+      }
+      for (var i = 0; i < nodes.length && terms.length; i++) {
+        var node = nodes[i];
+        var guard = 0;
+        while (node && terms.length && guard++ < 20) {
+          var best = null;
+          for (var j = 0; j < terms.length; j++) {
+            var m = terms[j].re.exec(node.nodeValue);
+            if (m && (!best || m.index + m[1].length < best.at)) best = { j: j, at: m.index + m[1].length, len: m[2].length };
+          }
+          if (!best) break;
+          var t = terms.splice(best.j, 1)[0];
+          var rest = node.splitText(best.at);
+          var after = rest.splitText(best.len);
+          var a = document.createElement('a');
+          a.className = 'term';
+          a.href = t.g.url;
+          a.setAttribute('data-term', t.g.id);
+          a.setAttribute('aria-haspopup', 'dialog');
+          a.title = t.g.title;
+          a.textContent = rest.nodeValue;
+          rest.parentNode.replaceChild(a, rest);
+          node = after;
+        }
+      }
+    }).catch(function () {});
+  })();
+
   document.addEventListener('click', function (e) {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1 || !e.target.closest) return;
     var t = e.target.closest('a.term[data-term]');

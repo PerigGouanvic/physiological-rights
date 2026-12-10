@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /assets/glossary.json
+---
+[{% assign _first = true %}{% for g in site.glossary %}{% if g.match %}{% unless _first %},{% endunless %}{% assign _first = false %}{"id": {{ g.slug | jsonify }}, "url": {{ g.url | relative_url | jsonify }}, "title": {{ g.short | default: g.title | jsonify }}, "match": {{ g.match | jsonify }}}{% endif %}{% endfor %}]
