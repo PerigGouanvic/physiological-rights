@@ -61,4 +61,6 @@ La francophonie ne se réduit pas à la France. Sondage PubMed du 2026-12-10, pa
 - Les politiques canadienne et québécoise : enrichissement obligatoire du lait et de la margarine, recommandations de Santé Canada et de l'INSPQ, statut mesuré par l'Enquête canadienne sur les mesures de la santé.
 - Le paradoxe du soleil au Maghreb et en Afrique de l'Ouest et centrale : rachitisme, vêtements, urbanisation, peau foncée.
 - Les revues francophones africaines.
-- Le déficit des immigrés africains en France (ENNS : ORa 10,7).
+- Le déficit sévère chez les adultes nés hors d'Europe (ENNS : ORa 10,7 ; le résumé ne précise pas les régions de naissance).
+
+Décision de Perig (2026-12-10) : la francophonie, et plus largement la localisation, relèvent d'un plan à plus long terme pour toute la ressource. Rien de cette section n'est à intégrer dans la fiche vitamine D pour l'instant.

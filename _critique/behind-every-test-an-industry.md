@@ -67,7 +67,7 @@ A caveat, not a contradiction: the *panel* exists; the *routine reading* of it i
 
 ## 2. Vitamin D: the degraded version
 
-Vitamin D is where the pattern begins to show its teeth. The biology is real. Deficiency contributes to rickets, osteomalacia, elevated risk of falls and fractures in older adults, immune dysregulation, all-cause mortality in the deficient tail of the distribution. It is not a marketing invention.
+[Vitamin D](/rights/vitamin-d/) is where the pattern begins to show its teeth. The biology is real. Deficiency contributes to rickets, osteomalacia, elevated risk of falls and fractures in older adults, immune dysregulation, all-cause mortality in the deficient tail of the distribution. It is not a marketing invention.
 
 The industrial alignment is intense. The **dairy industry** has carried vitamin D as its principal health-claim vehicle since the fortification of fluid milk with D became widespread in the United States in the 1930s; federal standards still make it optional{% include cite.html id="cfr-131-110" ex="vit" %}. Margarine fortification followed in most of Europe. Breakfast cereals, orange juice, plant milks, infant formulas: the fortification cascade now reaches almost every processed food. **Endocrinology as a specialty** organises itself around bone as an endpoint, and around vitamin D as a treatable lever. Downstream, the **pharmaceutical industry** operates markets for prescription D3, calcitriol, and paricalcitol; the **supplement industry** distributes over-the-counter D at scale.
 

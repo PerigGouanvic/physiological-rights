@@ -113,7 +113,7 @@ Magnesium is involved in insulin signalling and glucose metabolism. An increase 
 
 ### Bone health
 
-Magnesium is a structural component of hydroxyapatite, the primary bone mineral. It is also **essential for the activation of vitamin D**: without sufficient magnesium, vitamin D cannot be converted to its active form, a phenomenon called "magnesium-dependent vitamin D resistance." Children with rickets who did not respond to massive doses of vitamin D have been cured by magnesium supplementation.{% include cite.html id="schwalfenberg-2017" ex="vitd,bone" %}
+Magnesium is a structural component of hydroxyapatite, the primary bone mineral. It is also **essential for the activation of [vitamin D](/rights/vitamin-d/)**: without sufficient magnesium, vitamin D cannot be converted to its active form, a phenomenon called "magnesium-dependent vitamin D resistance." Children with rickets who did not respond to massive doses of vitamin D have been cured by magnesium supplementation.{% include cite.html id="schwalfenberg-2017" ex="vitd,bone" %}
 
 ### Mental health and neurological function
 
