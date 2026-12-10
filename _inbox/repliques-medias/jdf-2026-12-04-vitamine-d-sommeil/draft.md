@@ -1,11 +1,11 @@
 ---
-title: "Vitamine D et sommeil après 70 ans : la moitié des participants de l'étude prenaient un supplément"
-titres_candidats:
-  - "Vitamine D et sommeil après 70 ans : la moitié des participants de l'étude prenaient un supplément"
-  - "Vitamine D et sommeil : marcher en décembre ne fabrique pas de vitamine D"
-  - "La vitamine du sommeil à 70 ans : le titre la vend, la conclusion la confisque"
+title: "Réplique à « Des chercheurs désignent la vitamine du sommeil à 70 ans : elle peut faire gagner 140 heures de sommeil par an » (Journal des Femmes, 4 décembre 2026)"
+sous_titre: "L'article déconseille de prendre de la vitamine D sans avis médical, alors que 49 % des participants de l'étude qu'il cite en prenaient."
+sous_titres_candidats:
+  - "L'article déconseille de prendre de la vitamine D sans avis médical, alors que 49 % des participants de l'étude qu'il cite en prenaient."
+  - "L'article déconseille la vitamine D sans avis médical et propose à la place de marcher tous les jours, « même par temps gris », un 4 décembre."
 status: draft
-version: 2 (registre cinglant ; la v1, mesurée, est dans l'historique git)
+version: 2 (registre cinglant ; la v1, mesurée, est dans l'historique git). Titre selon la convention de _inbox/repliques-medias/README.md
 kind: réplique (destination prévue _repliques/, adresse /fr/repliques/<slug>/)
 lang: fr
 created: 2026-12-10
@@ -17,7 +17,9 @@ requetes_visees:
   - vitamine D 140 heures de sommeil
 ---
 
-# Vitamine D et sommeil après 70 ans : la moitié des participants de l'étude prenaient un supplément
+# Réplique à « Des chercheurs désignent la vitamine du sommeil à 70 ans : elle peut faire gagner 140 heures de sommeil par an » (*Journal des Femmes*, 4 décembre 2026)
+
+*L'article déconseille de prendre de la vitamine D sans avis médical, alors que 49 % des participants de l'étude qu'il cite en prenaient.*
 
 > **En bref**
 >
