@@ -70,6 +70,16 @@ Quand une source ou une information manque pour faire le travail correctement, *
 
 Dire explicitement ce qui est lu en entier, ce qui est vérifié au résumé, ce qui est secondaire, et ce qui manque encore. Cette règle prime sur l'envie de « rendre une réponse complète » tout de suite.
 
+## Questions à Kagi et demandes de documents (consignes de Perig, 10 déc. 2026)
+
+- **Si la KB est indisponible (session cloud), ne pas tenter de l'interroger.** Chaque fois qu'on voudrait la consulter, rédiger à la place une recherche Kagi qui puise dans le même type de contenus : Reddit et autres forums, littérature orthomoléculaire, cliniciens, séries de cas.
+- **Demander à Kagi sans retenue** des réponses documentées et sourcées : Perig les transmet.
+- **Les questions Kagi s'écrivent entièrement en anglais**, consignes comprises. Aucun mot de français.
+- **Lire les dossiers du dépôt sur le sujet avant d'écrire une question Kagi** (`_inbox/`, `_lab/`, `_sources/`, `_rights/`). La question reprend les définitions et les enjeux du projet, pas ceux de la mémoire générale. Exemple d'échec : une « mégadose » définie comme 2 g/j, alors que le projet entend le régime de Cathcart et de Hickey (de nombreux grammes par jour en prises fréquentes, jusqu'à la tolérance intestinale).
+- **Chaque demande de document donne son DOI** (à défaut, le PMID ou l'URL).
+- **Tout ce que Perig doit copier va dans un bloc de code**, un bloc par élément.
+- **Pas de tableaux** dans les réponses de conversation ni dans le format de sortie demandé à Kagi : ils sont illisibles sur téléphone. Utiliser des listes, ou une fiche par élément avec un champ par ligne. (Les tableaux des pages du site ne sont pas concernés.)
+
 ## Priorités cliniques
 
 Quand Perig pose une question qui concerne sa santé, il est prioritaire de :
