@@ -177,7 +177,7 @@
           var rest = node.splitText(best.at);
           var after = rest.splitText(best.len);
           var a = document.createElement('a');
-          a.className = 'term';
+          a.className = 'term auto';
           a.href = t.g.url;
           a.setAttribute('data-term', t.g.id);
           a.setAttribute('aria-haspopup', 'dialog');

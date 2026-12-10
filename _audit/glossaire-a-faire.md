@@ -46,3 +46,19 @@ Le corpus n'a qu'une paire (Vieth 2001). Sources candidates, non lues, à cherch
 - **Tension, « masking »** : le paragraphe de wald-2018 dit que « masking is now a misleading term » pour l'acide folique et la B12 ; plusieurs pages emploient « masking ». À trancher par Perig.
 - **Tension, sarcopénie** : bhasin-2020 et le consensus de 2019 privilégient la force sur la masse maigre ; les pages muscle-mass et sarcopenic-obesity plaident pour la masse. L'entrée body-composition expose le désaccord sans trancher.
 - **Sources sans marques** : pauling-1968, lonsdale-2006, zimmermann-kohrle-2002, workinger-2018, wald-2018 (`mask`) n'ont qu'une ancre. Ajouter des marques pour pouvoir les citer pleinement.
+
+## Lot de 53 entrées (2026-12-10) : ce que les rédacteurs ont écarté faute de source
+
+Chiffres présents sur des pages du site mais sans citation, donc laissés hors du glossaire (à sourcer un jour) :
+- doses hospitalières de réplétion (B12 1000 µg IM, thiamine dans Wernicke, 4 à 6 g de Mg dans l'éclampsie, fer IV, « 400×/1000× l'AJR ») : pages two-doses-one-molecule et all-medicine-is-preventive ;
+- 97 à 98 % de couverture de l'AJR ; état d'équilibre après 4 à 5 demi-vies ; stœchiométrie 3 Na / 2 K ;
+- Mg « 99 % intracellulaire » (absent des marques de dinicolantonio-2018) ;
+- phosphatidylcholine « 40 à 50 % » des phospholipides membranaires (page choline) ;
+- saturation du transporteur de thiamine « vers 5 mg » (page thiamine) ;
+- MTHFR 677C>T « 30 à 60 % de la population » (page riboflavine) ;
+- affinité du récepteur des folates 6 à 10 fois supérieure pour l'acide folique (extrait maruvada-2020 `folr` sans marques) ;
+- effets K2 de Rotterdam (52 % / 57 %) : les marques de geleijnse-2004 ne couvrent que le résultat nul de la K1 ;
+- titration à la tolérance intestinale de Cathcart (extrait cathcart-1981 sans marques) ;
+- les « sept volontaires » de Levine (dans la note de la spec, pas dans les marques).
+
+Motifs de liage automatique retirés parce que trop larges : « micrograms », « repletion » seul, « vitamin K ». Retirés par les rédacteurs : « SAMe » (attrape « same »). Restent larges mais acceptés : « receptor », « intracellular », « prevalence », « incidence », « subgroup ».
