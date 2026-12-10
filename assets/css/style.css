@@ -1306,7 +1306,8 @@ footer {
 @media (max-width: 480px) { .dh-val { font-size: 0.6rem; } .dh-bar { margin: 0 10%; } }
 
 /* ── Sources: inline markers, pop-up, source record ───────────────── */
-.content a.cite {
+.content a.cite,
+.term-card a.cite {
   display: inline-block;
   min-width: 1.45em;
   margin: 0 0.08em 0 0.12em;
@@ -1325,7 +1326,9 @@ footer {
   transition: background 0.15s, color 0.15s;
 }
 .content a.cite:hover,
-.content a.cite:focus-visible { background: var(--accent); color: #fff; outline: none; }
+.content a.cite:focus-visible,
+.term-card a.cite:hover,
+.term-card a.cite:focus-visible { background: var(--accent); color: #fff; outline: none; }
 
 html.cite-open { overflow: hidden; }
 
@@ -1413,3 +1416,102 @@ html.cite-open { overflow: hidden; }
   .cd-body { padding: 1rem 1.1rem 1.6rem; }
   .source-card .sc-title { font-size: 1.3rem; }
 }
+
+/* ── Glossary entries and page sheets (open in the source pop-up) ─── */
+.content a.term {
+  color: inherit;
+  text-decoration: underline dotted rgba(45, 106, 79, 0.7);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.22em;
+  cursor: help;
+}
+.content a.term.level { white-space: nowrap; }
+.content a.term:hover,
+.content a.term:focus-visible { color: var(--accent); text-decoration-style: solid; outline: none; }
+
+.sheet-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.2rem 0 1.6rem; }
+.content a.sheet-link {
+  display: inline-flex; align-items: center; gap: 0.4em;
+  font-family: var(--ui); font-size: 0.82rem; line-height: 1.3;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--rule); border-radius: 999px;
+  background: #fff; color: var(--ink-mid); text-decoration: none;
+}
+.content a.sheet-link::before { content: "↑"; color: var(--accent); font-size: 0.9em; }
+.content a.sheet-link:hover,
+.content a.sheet-link:focus-visible { border-color: var(--accent); color: var(--accent); outline: none; }
+
+/* Without JavaScript the sheets stay readable at the foot of the page. */
+.page-sheet { margin: 2.5rem 0 0; padding: 1.2rem 1.4rem; background: var(--bg-warm); border-radius: 8px; }
+.page-sheet .sheet-kicker { font-family: var(--ui); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.6rem; }
+html.js-sheets .page-sheet { display: none; }
+
+.term-card { font-family: var(--body); }
+.term-card .tc-kicker { font-family: var(--ui); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.4rem; }
+.term-card .tc-title { font-family: var(--serif); font-size: 1.55rem; font-weight: 500; line-height: 1.2; margin: 0 0 0.5rem; color: var(--ink); }
+.term-card .tc-short { font-size: 1.08rem; line-height: 1.5; color: var(--ink-mid); margin: 0 0 1.1rem; }
+.term-card .tc-body { font-size: 1.02rem; line-height: 1.6; }
+.term-card .tc-body > p, .sheet-card > p { margin: 0 0 0.9rem; }
+.term-card .tc-body ul, .sheet-card ul { margin: 0 0 0.9rem; padding-left: 1.2rem; }
+.term-card .tc-body li, .sheet-card li { margin-bottom: 0.35rem; }
+.term-card .tc-body h3 { font-family: var(--ui); font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-mid); margin: 1.4rem 0 0.5rem; }
+.cite-dialog .term-card table { border-collapse: collapse; font-family: var(--ui); font-size: 0.84rem; margin: 1rem 0 1.4rem; width: 100%; }
+.cite-dialog .term-card table th { font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; font-size: 0.68rem; color: var(--ink-light); padding: 0.5rem 0.5rem; border-bottom: 2px solid var(--ink); text-align: left; }
+.cite-dialog .term-card table td { padding: 0.55rem 0.5rem; border-bottom: 1px solid var(--rule); color: var(--ink); line-height: 1.5; vertical-align: top; }
+.cite-dialog .term-card table tr:last-child td { border-bottom: none; }
+.cite-dialog .term-card table td:first-child, .cite-dialog .term-card table td:nth-child(2) { white-space: nowrap; }
+.term-card .tc-links { font-family: var(--ui); font-size: 0.78rem; color: var(--ink-light); margin: 1.4rem 0 0; }
+.cite-dialog .term-card .tc-links { margin-top: 1rem; }
+.term-card figure.tc-fig { margin: 1rem 0 1.3rem; }
+.term-card figure.tc-fig svg { display: block; width: 100%; max-width: 30rem; height: auto; margin: 0 auto; }
+.term-card figure.tc-fig figcaption { font-family: var(--ui); font-size: 0.76rem; line-height: 1.45; color: var(--ink-light); margin-top: 0.45rem; }
+.sheet-card ul { padding-left: 1.2rem; }
+.sheet-card li { margin-bottom: 0.45rem; }
+
+/* Blood-level scale: one row per measured group, one common axis in nmol/L. */
+.level-scale { margin: 0.6rem 0 1.2rem; font-family: var(--ui); }
+.ls-axis, .ls-row { display: grid; grid-template-columns: minmax(8.5rem, 38%) 1fr; column-gap: 0.75rem; align-items: center; }
+.ls-row { padding: 0.32rem 0; border-top: 1px solid rgba(200, 194, 182, 0.55); }
+.ls-label { font-size: 0.78rem; line-height: 1.3; color: var(--ink); }
+.ls-label small { display: block; color: var(--ink-light); font-size: 0.7rem; }
+.ls-track { position: relative; height: 1.5rem; }
+.ls-track .ls-ref { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--rule); }
+.ls-track .ls-range { position: absolute; top: 50%; height: 2px; margin-top: -1px; background: rgba(45, 106, 79, 0.45); border-radius: 2px; }
+.ls-track .ls-dot { position: absolute; top: 50%; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 2px var(--bg); }
+.ls-track .ls-dot.ls-open { background: var(--bg); box-shadow: inset 0 0 0 2px var(--accent), 0 0 0 2px var(--bg); }
+.ls-track .ls-val { position: absolute; top: 50%; transform: translate(9px, -50%); font-size: 0.7rem; color: var(--ink-mid); white-space: nowrap; }
+.ls-track .ls-val.ls-left { transform: translate(calc(-100% - 9px), -50%); }
+.ls-axis .ls-track { height: 2.1rem; }
+.ls-axis .ls-tick { position: absolute; bottom: 0; transform: translateX(-50%); font-size: 0.66rem; line-height: 1.2; text-align: center; color: var(--ink-light); white-space: nowrap; }
+.ls-axis .ls-tick b { display: block; font-weight: 500; color: var(--ink-mid); }
+.ls-axis .ls-unit { font-size: 0.7rem; color: var(--ink-light); text-align: right; }
+.ls-axis .ls-unit span { display: block; }
+.ls-group { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin: 0.9rem 0 0.15rem; }
+@media (max-width: 560px) {
+  /* Phone: label above, track over the full width. */
+  .ls-axis, .ls-row { grid-template-columns: 1fr; row-gap: 0.2rem; }
+  .ls-axis .ls-unit { text-align: left; }
+  .ls-axis .ls-unit span { display: inline; }
+  .ls-axis .ls-unit span + span::before { content: " above, "; }
+  .ls-axis .ls-unit span + span::after { content: " below"; }
+  .ls-track { margin: 0 0.6rem; }
+  .ls-label { font-size: 0.76rem; }
+}
+
+/* Diagrams in glossary entries (inline SVG). */
+svg.dg text { font-family: var(--ui); font-size: 12.5px; fill: var(--ink); }
+svg.dg .dg-strong { font-weight: 500; }
+svg.dg .dg-muted { font-size: 11px; fill: var(--ink-light); }
+svg.dg .dg-small { font-size: 11.5px; }
+svg.dg .dg-box { fill: #fff; stroke: var(--rule); stroke-width: 1; }
+svg.dg .dg-accent { fill: #E9F0EC; stroke: var(--accent); }
+svg.dg .dg-cell { fill: rgba(45, 106, 79, 0.06); stroke: rgba(45, 106, 79, 0.45); stroke-width: 1.5; }
+svg.dg .dg-arrow { stroke: var(--ink-mid); stroke-width: 1.4; fill: none; }
+svg.dg .dg-head { fill: var(--ink-mid); }
+svg.dg .dg-bug { fill: var(--ink-mid); }
+svg.dg .dg-receptor { stroke: var(--accent); stroke-width: 2.5; fill: none; stroke-linecap: round; }
+svg.dg .dg-grid { stroke: var(--rule); stroke-width: 1; }
+svg.dg .dg-one { stroke: var(--ink-mid); stroke-width: 1.2; }
+svg.dg .dg-line { stroke: var(--accent); stroke-width: 2; fill: none; stroke-linejoin: round; }
+svg.dg .dg-ci { stroke: var(--accent); stroke-width: 2; stroke-linecap: round; }
+svg.dg .dg-dot { fill: var(--accent); stroke: var(--bg); stroke-width: 2; }
