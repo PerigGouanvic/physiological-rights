@@ -311,17 +311,99 @@ posent la vraie question ouverte — le chargement tissulaire sous plasma oral s
 
 ---
 
+## 9. Le scorbut local, défini par la concentration (10 déc. 2026)
+
+### La définition de Perig
+
+« Scorbut du cerveau », « du neurone de l'hippocampe », « du pancréas » : ce n'est pas l'effet du scorbut sur ces tissus. C'est la **définition stricte du scorbut, déplacée au niveau du tissu ou de la cellule** : une concentration locale basse. Le §6 du 9 déc. avait lu « scorbut du cerveau » comme une atteinte fonctionnelle, et en avait tiré que le cerveau, « organe le plus protégé », devait sortir de la liste. Cette lecture est corrigée ici.
+
+Le corpus contient déjà cette définition. Cathcart 1981 (`_sources/cathcart-1981.md`) : *« first local tissues involved in the disease, then the blood, and then the body in general becomes deplete of ascorbate (ANASCORBEMIA and ACUTE INDUCED SCURVY) »*. Chez lui, la vidange commence par le tissu qui consomme, pas par le sang.
+
+### Le seuil transposé (de mémoire, à vérifier)
+
+Il faut un seuil relatif : un seuil absolu comme les 11 µM du plasma ne se transpose pas à des tissus qui travaillent en millimolaire. De mémoire, dans les études de l'Iowa (Baker 1969, 1971), les signes apparaissent quand la réserve totale tombe sous environ 300 mg, pour environ 1 500 mg à saturation, soit vers 20 % du plein. **Non lu** : documents demandés dans `03-questions-kagi.md`.
+
+Proposition : **un tissu est en scorbut local sous environ 20 % de sa propre teneur à saturation.**
+
+### Ce que donne Hasselholt 2015 (texte intégral lu le 9 déc.)
+
+Teneur de chaque compartiment au régime de 100 mg/kg, rapportée à sa teneur au régime de 1 500 mg/kg. À 100 mg/kg, les cobayes n'ont aucun signe clinique de scorbut.
+- LCR : 4,5 %
+- plasma : 5 %
+- foie : 11 % au plus
+- rein : 15 à 17 % (notre fiche source donne 109 → 638 nmol/g, soit ×5,9, mais un rapport de 6,4 : écart à revérifier sur le PDF)
+- hippocampe : 23 %
+- surrénales : 25 % au plus
+- cortex frontal : 32 %
+- cervelet : 44 %
+
+Le foie et les surrénales n'étaient pas saturés à 1 500 mg/kg : leur part réelle est encore plus basse.
+
+Avec un seuil de 20 % :
+1. **« Le cerveau » n'est pas un seul compartiment.** Le LCR est le plus déplété de tous, au niveau du plasma, plus bas que le foie. C'est pourtant par lui que l'ascorbate arrive au neurone (plasma → LCR → neurone). Au sens strict, le scorbut cérébral commence donc par le LCR, pas en dernier.
+2. **Ce qui résiste, c'est le stock intracellulaire des neurones, et pas partout** : le cervelet et le cortex restent au-dessus du seuil, l'hippocampe est juste au seuil.
+3. **Quatre compartiments sur huit sont sous le seuil chez un animal sans scorbut clinique**, si le seuil se transpose bien.
+
+### Pourquoi « priorité » est un mot finaliste (objection de Perig, 10 déc.)
+
+Une machinerie de capture exceptionnelle n'implique pas qu'elle comble un besoin exceptionnel. Le raisonnement du 9 déc. a glissé en trois temps :
+- « le cerveau garde la plus grande part de sa vitamine C » ;
+- donc « il est le dernier à souffrir » ;
+- donc « le retirer des exemples ».
+
+Ce dernier pas suppose que chaque tissu a la même marge entre sa teneur pleine et son seuil fonctionnel, autrement dit que la machinerie est calée sur le besoin.
+
+**Calcul d'ordre de grandeur** (le mien) : avec le Km de SVCT2 mesuré en culture cellulaire (20 à 40 µM), quand le LCR passe de 296 à 13 µM, l'entrée dans le neurone ne baisse que de 2,4 à 3,6 fois, parce que le transporteur était saturé. Or la teneur des régions cérébrales baisse de 2,3 fois (cervelet) à 4,4 fois (hippocampe). La teneur suit donc le débit d'entrée : la « rétention » est l'arithmétique d'un transporteur saturé, pas une règle d'allocation. Si la consommation locale augmente, rien dans ce mécanisme ne protège le stock.
+
+Ce que la machinerie prouve :
+- la concentration compte, sinon un gradient entretenu contre la fuite et payé en sodium n'aurait pas été conservé ;
+- elle fixe l'ordre de service quand l'apport manque.
+
+Elle ne dit rien de la couverture du besoin. Être servi en premier ne veut pas dire être servi assez. Hors corpus : SVCT2 est commun aux vertébrés, et ses réglages ont été sélectionnés chez des espèces qui fabriquent leur propre ascorbate (fil du groupe 22).
+
+**La glie.** Selon Harrison & May 2009, la glie in vivo n'exprime pas SVCT2 et dépend du DHA : elle suivrait donc le milieu extracellulaire, c'est-à-dire le LCR. C'est une déduction tirée de leur revue : aucune mesure de concentration gliale in vivo n'est connue ici.
+
+### Limites des données
+
+- **États stationnaires à différents apports, pas une évolution dans le temps.** « Dernier » est un énoncé temporel ; l'ordre de vidange dans le temps n'est pas mesuré par Hasselholt (question A de `03-questions-kagi.md`).
+- **Animaux sains.** Quand un tissu consomme davantage, Cathcart comme Harrison & May le placent en tête de la déplétion. Les cas cérébraux lus (Alzheimer, LCR bas *« despite adequate nutritional intake »*) portent eux aussi sur le compartiment extracellulaire.
+
+### Le même laboratoire, au même régime : Tveden-Nyborg et Hansen
+
+Fiches : `_sources/tveden-nyborg-2009.md` (résumé), `_sources/tveden-nyborg-2012.md` (texte intégral PMC), `_sources/hansen-2016.md` (résumé).
+- **Tveden-Nyborg 2009** : cobayes nouveau-nés en carence non scorbutique pendant 2 mois. Mémoire spatiale altérée, moins de neurones dans l'hippocampe. Le résumé pose l'objection de Perig presque mot pour mot : *« the brain may still be more sensitive to deficiency despite these preventive measures »*.
+- **Tveden-Nyborg 2012** :
+  - Le régime carencé est de **100 mg/kg, le bras le plus bas de Hasselholt**.
+  - L'ascorbate cérébral est plus bas chez les petits carencés (DEF et DEPL contre témoins, P<0,001) : c'est un scorbut cérébral local au sens de la concentration.
+  - Le volume de l'hippocampe est 10 à 15 % plus faible après une carence prénatale, et la réplétion après la naissance ne le rattrape pas.
+  - Le cerveau se recharge en priorité : *« brain ASC was not lower in REPL, demonstrating the preferential repletion of the brain »*. La concentration revient, la structure non.
+  - Le labyrinthe aquatique multiplie le rapport d'oxydation de l'ascorbate cérébral : l'usage consomme.
+- **Hansen 2016** : in utero (jours 45 et 56 de gestation), pas d'effet sur le volume de l'hippocampe. Le déficit apparaît après la naissance.
+
+Toutes ces études portent sur le cerveau en développement. Pour le cerveau adulte en carence non scorbutique, elles ne disent rien.
+
+### Conséquence pour la fiche `_rights/vitamin-c.md`
+
+Le cerveau reste dans la liste des scorbuts localisés, par son LCR et son hippocampe. C'est même l'exemple de l'écart entre ordre de service et suffisance : l'organe qui retient le mieux, dont l'hippocampe en croissance est pourtant lésé sans scorbut clinique. La page n'est pas retouchée tant que Baker 1969/1971 et Tveden-Nyborg 2009 n'ont pas été lus (§6).
+
+---
+
 ## 6. Reste à faire
 
 **Prioritaire — erreur dans une page publiée.**
-- [ ] `_rights/vitamin-c.md` cite Hasselholt à l'appui d'un « scurvy of the brain » : **lecture à
-      l'envers**. Le cerveau est l'organe le **plus protégé** de Hasselholt (garde ¼–½ quand les
-      autres tombent à 1/6) — c'est le **contre-exemple**, pas l'exemple. À corriger : sortir le
-      cerveau de la liste des exemples de scorbut localisé, le poser comme le témoin de l'asymétrie,
-      et déplacer le poids du « scorbut localisé » vers les tissus **non tamponnés** qui, eux,
-      tombent (muqueuse gastrique, tissus collagène-dépendants, retard leucocytaire). La phrase de
-      fond (« le sérum est aveugle au tissu ») reste juste ; c'est le cerveau comme vedette qui est
-      faux. Discuté en session du 9 déc.
+- [ ] `_rights/vitamin-c.md` cite Hasselholt à l'appui d'un « scurvy of the brain ». **Tâche
+      corrigée le 10 déc.** (la version du 9 déc. allait trop loin, voir §9) : **ne pas sortir le
+      cerveau de la liste.** Au sens où Perig l'entend (le scorbut défini par la concentration,
+      transposé au tissu), le cerveau y reste, mais par compartiment :
+      - le **LCR**, le plus déplété de tous les compartiments mesurés (4,5 % du plein) ;
+      - l'**hippocampe**, au seuil (23 %) ;
+      - et non « le cerveau » en bloc : le cervelet et le cortex restent au-dessus du seuil.
+
+      Ce qui était faux, c'est de citer Hasselholt pour un cerveau **en bloc** plus touché que les
+      autres organes. À réécrire avec le §9, sans toucher la page avant d'avoir lu Baker 1969/1971
+      (seuil du corps entier) et Tveden-Nyborg 2009 en texte intégral. Le déplacement vers les tissus
+      non tamponnés (muqueuse gastrique, tissus dépendants du collagène, leucocytes) reste valable,
+      en plus du cerveau, pas à sa place.
 
 **Fils ouverts en conversation (9 déc.), à verser au dépôt la prochaine session.**
 - [ ] Note candidate `_lab/` : **« ce qu'on mesure vraiment in vivo chez l'humain »**. Trois niveaux :

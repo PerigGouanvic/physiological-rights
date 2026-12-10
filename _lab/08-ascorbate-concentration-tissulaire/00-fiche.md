@@ -32,6 +32,9 @@ marge de livraison et la voie du DHA comptent davantage.
 ## Matériau
 
 - `brut/kagi-2026-12-09-groupe-05.md` : rapport Kagi du 9 déc. 2026 (versé tel quel).
-- Vérification : `01-verification.md`.
+- Vérification : `01-verification.md`. Le §9 (10 déc. 2026) définit le scorbut local par la
+  concentration (définition de Perig) et corrige la tâche du §6 : le cerveau reste dans la liste,
+  par son LCR et son hippocampe.
+- Questions Kagi A, B et C, et documents demandés avec leur DOI : `03-questions-kagi.md`.
 - Liens : `_inbox/hickey-dynamic-flow/` (concentrations orales atteignables),
   `_lab/03-vitamine-c-tolerance-intestinale/`, `_inbox/hickey-dynamic-flow/notes-raisonnement-2026-12.md` (§2, §4, §5).
