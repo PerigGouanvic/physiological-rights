@@ -19,7 +19,7 @@ Disorders are named from the Latin or Greek root of the element, with *hypo-* (l
 - calcium: hypocalcaemia, hypercalcaemia
 - magnesium: hypomagnesaemia, hypermagnesaemia
 
-The word describes a concentration in the blood. It says nothing directly about the amount inside the cells, where most potassium and magnesium are held (see {% include term.html id="homeostasis" text="homeostasis" %}).
+The word describes a concentration in the blood. It says nothing directly about the amount held in cells and bone, where most potassium and magnesium are stored (see {% include term.html id="homeostasis" text="homeostasis" %}).
 
 ### The pump
 

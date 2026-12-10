@@ -38,3 +38,11 @@ Le corpus n'a qu'une paire (Vieth 2001). Sources candidates, non lues, à cherch
 - Glossaire : lancer l'inventaire des termes difficiles (liste par priorité soumise à Perig, rien d'écrit avant). Menu « Glossary » et tableaux par marqueur : plus tard.
 - Chantiers anciens (textes français bloqués, liens avec l'industrie, cofacteurs, nielson-2016, powe-2013) : remis à plus tard.
 - COVID : reste reporté.
+
+## Points relevés par les rédacteurs du glossaire (2026-12-10)
+
+- **pasricha-2021** : `_rights/iron.md` et `_editorials/the-ferritin-threshold.md` lui attribuent le seuil de 30 µg/L « en l'absence d'inflammation », mais aucune marque de l'extrait ne le contient. À vérifier (ajouter la marque ou reformuler).
+- **kcl-riboflavin-biomarkers** : `_rights/riboflavin-b2.md` cite l'extrait `egrac` pour les seuils de l'IOM (< 1,2 / 1,2 à 1,4 / > 1,4) ; la marque ne couvre que la G6PD. Même vérification.
+- **Tension, « masking »** : le paragraphe de wald-2018 dit que « masking is now a misleading term » pour l'acide folique et la B12 ; plusieurs pages emploient « masking ». À trancher par Perig.
+- **Tension, sarcopénie** : bhasin-2020 et le consensus de 2019 privilégient la force sur la masse maigre ; les pages muscle-mass et sarcopenic-obesity plaident pour la masse. L'entrée body-composition expose le désaccord sans trancher.
+- **Sources sans marques** : pauling-1968, lonsdale-2006, zimmermann-kohrle-2002, workinger-2018, wald-2018 (`mask`) n'ont qu'une ancre. Ajouter des marques pour pouvoir les citer pleinement.
