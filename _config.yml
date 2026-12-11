@@ -64,7 +64,7 @@ plugins:
 # https://physiological-rights.goatcounter.com the code is "physiological-rights".
 # The script loads only in production builds (GitHub Pages), and the
 # legal notice switches to the matching "Personal data" paragraph.
-goatcounter: ""
+goatcounter: "physiological-rights"
 
 exclude:
   - Gemfile
