@@ -47,6 +47,11 @@
       "datePublished": "{{ page.date | date_to_xmlschema }}"{% endif %}
     }
     </script>
+
+    {% if site.goatcounter != nil and site.goatcounter != "" and jekyll.environment == "production" %}
+    <!-- Visit counter: GoatCounter, no cookies (see /legal/legal-notice/) -->
+    <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+    {% endif %}
 </head>
 <body>
 

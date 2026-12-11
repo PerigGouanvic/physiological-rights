@@ -36,7 +36,7 @@ The resource is not a medical service. It does not provide personalised medical 
 
 ## Personal data
 
-The site collects no personal data. There are no cookies set by the site itself, no tracking scripts, no analytics beyond what GitHub Pages logs at the server level for basic operational purposes (IP addresses in short-lived access logs, retained by GitHub under its own policy). No newsletter, no account creation, no contact form beyond a direct email link.
+{% if site.goatcounter != nil and site.goatcounter != "" %}The site collects no personal data. It sets no cookies. It counts visits with [GoatCounter](https://www.goatcounter.com/), an open-source visit counter that sets no cookies and does not store IP addresses or any identifier that follows a reader from one visit to the next. The counter records which page was viewed and from which page or search engine the reader arrived, so the publisher can know which pages are read and how readers find them. The figures are not sold, shared, or combined with any other data. GitHub Pages also keeps server-level logs for basic operational purposes (IP addresses in short-lived access logs, retained by GitHub under its own policy). No newsletter, no account creation, no contact form beyond a direct email link.{% else %}The site collects no personal data. There are no cookies set by the site itself, no tracking scripts, no analytics beyond what GitHub Pages logs at the server level for basic operational purposes (IP addresses in short-lived access logs, retained by GitHub under its own policy). No newsletter, no account creation, no contact form beyond a direct email link.{% endif %}
 
 Readers who send email to the publisher's address are handled under Gmail's own terms of service and privacy policy.
 

@@ -56,6 +56,13 @@ plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
 
+# Visit counter: GoatCounter (no cookies, no stored IP addresses).
+# Empty = off. To turn it on, put the account code here: for
+# https://physiological-rights.goatcounter.com the code is "physiological-rights".
+# The script loads only in production builds (GitHub Pages), and the
+# legal notice switches to the matching "Personal data" paragraph.
+goatcounter: ""
+
 exclude:
   - Gemfile
   - Gemfile.lock
