@@ -40,3 +40,4 @@ Tirés de « COVID-19 : Au delà de l'eau et du repos » (Perig, Asclepias, mai 
 ## Répliques en cours
 
 - `jdf-2026-12-04-vitamine-d-sommeil/` : *Journal des Femmes*, vitamine D et sommeil (v2, registre polémique).
+- `noovo-2026-12-09-magnesium-sommeil/` : *Noovo* / Associated Press, magnésium, sommeil et anxiété (v1, registre polémique).
