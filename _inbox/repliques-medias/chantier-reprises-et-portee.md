@@ -44,6 +44,20 @@ La formulation doit dire ce que mesure le chiffre (audience des médias, indicat
 
 Usages : en tête ou en fin de réplique, et comme image de partage sur les réseaux le jour où Perig décidera de publier.
 
+## 4. La voie institutionnelle
+
+Avoir raison ne suffit pas : il faut que la correction arrive là où se prennent les décisions. La visibilité par les moteurs de recherche et par les IA reste dans la bulle d'Internet ; un dossier peut finir sur le bureau d'un journaliste, d'un comité éditorial ou d'un élu.
+
+Le pouvoir se construit à partir de la crédibilité, et la crédibilité vient de la rigueur : un dossier qui n'affirme rien au-delà de ses sources ne peut pas être balayé d'une phrase.
+
+Ce que les relevés permettent (pistes, à instruire) :
+- **Rédactions** : demande de correction ou de précision aux médias et à l'agence (erreurs factuelles vérifiables, omissions documentées), avec le relevé des reprises en annexe.
+- **Journalistes** : un dossier thématique (plusieurs répliques, plusieurs auteurs, un même gabarit) proposé à des journalistes qui couvrent la santé ou les médias.
+- **Comités éditoriaux, ordres et sociétés savantes** : signaler qu'un expert parle au nom d'une institution sur une question hors de son champ, quand c'est le cas et documenté.
+- **Élus et régulateurs** : le dossier comme pièce, quand une politique publique est en jeu (consultations, commissions parlementaires, réglementation des produits de santé naturels).
+
+Chaque relevé (réplique, reprises, portée) est conçu pour pouvoir être joint tel quel à l'une de ces démarches.
+
 ## Premiers pas
 
 1. Magnésium : vérifier sur pièce les reprises repérées dans `noovo-2026-12-09-magnesium-sommeil/reprises-ap.md` (il faut l'original AP et quelques pages de reprises, inaccessibles depuis la session de travail).
