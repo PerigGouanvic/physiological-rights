@@ -1,20 +1,22 @@
 ---
+layout: default
 title: "Réplique à « Des chercheurs désignent la vitamine du sommeil à 70 ans : elle peut faire gagner 140 heures de sommeil par an » (Journal des Femmes, 4 décembre 2026)"
-sous_titre: "L'article déconseille de prendre de la vitamine D sans avis médical, alors que 49 % des participants de l'étude qu'il cite en prenaient."
+description: "L'article déconseille de prendre de la vitamine D sans avis médical, alors que 49 % des participants de l'étude qu'il cite en prenaient."
+lang: fr
+date: 2026-12-10
+last_revised: "décembre 2026"
+status: published
+levels: vitamin-d-blood-levels
 sous_titres_candidats:
   - "L'article déconseille de prendre de la vitamine D sans avis médical, alors que 49 % des participants de l'étude qu'il cite en prenaient."
   - "L'article déconseille la vitamine D sans avis médical et propose à la place de marcher tous les jours, « même par temps gris », un 4 décembre."
-status: draft
-version: 2 (registre cinglant ; la v1, mesurée, est dans l'historique git). Titre selon la convention de _inbox/repliques-medias/README.md
-kind: réplique (destination prévue _repliques/, adresse /fr/repliques/<slug>/)
-lang: fr
-created: 2026-12-10
 cible: "Journal des Femmes Santé, 4 décembre 2026, https://sante.journaldesfemmes.fr/id/3284779-vitamine-sommeil-70-ans/"
 etude: "Chen et al., J Gerontol A Biol Sci Med Sci 2026;81(11):glag212, PMID 42696426, PMC13577193"
 requetes_visees:
   - vitamine D sommeil
   - vitamine du sommeil 70 ans
   - vitamine D 140 heures de sommeil
+notes_de_travail: "_inbox/repliques-medias/jdf-2026-12-04-vitamine-d-sommeil/sources.md"
 ---
 
 # Réplique à « Des chercheurs désignent la vitamine du sommeil à 70 ans : elle peut faire gagner 140 heures de sommeil par an » (*Journal des Femmes*, 4 décembre 2026)
@@ -79,7 +81,7 @@ Ils nomment aussi leurs limites : une seule mesure pour les trois quarts des par
 
 ## Ce que l'article aurait dû écrire
 
-En France, de novembre à février au moins, le soleil ne fabrique pas de vitamine D, l'assiette en apporte un cinquième du nécessaire, et la grande majorité des adultes manque déjà. Pour une personne de 70 ans qui dort mal, la question n'est pas de savoir si elle en manque : c'est probable. La question est ce qui se passe quand on corrige. Elle se tranche par un essai, pas par une prise de sang : le dosage mesure la réserve totale plutôt que la fraction active, et [À VÉRIFIER : avis HAS 2013] il n'est plus remboursé que dans quelques indications.
+En France, de novembre à février au moins, le soleil ne fabrique pas de vitamine D, l'assiette en apporte un cinquième du nécessaire, et la grande majorité des adultes manque déjà. Pour une personne de 70 ans qui dort mal, la question n'est pas de savoir si elle en manque : c'est probable. La question est ce qui se passe quand on corrige. Elle se tranche par un essai, pas par une prise de sang : le dosage mesure la réserve totale plutôt que la fraction active, et depuis 2013 la Haute Autorité de santé recommande de le réserver à quelques indications (rachitisme, ostéomalacie, chutes répétées de la personne âgée, entre autres)[^19].
 
 Repères tirés des travaux de Reinhold Vieth (université de Toronto), qui étudie depuis plus de vingt-cinq ans le rapport entre dose, taux sanguin et sécurité :
 
@@ -87,7 +89,7 @@ Repères tirés des travaux de Reinhold Vieth (université de Toronto), qui étu
 - **4 000 UI (100 µg) par jour**, à partir de janvier, ont porté le taux autour de 38 ng/mL en trois mois, sans toucher au calcium du sang ni des urines[^6]. Pour dépasser 30 ng/mL chez presque tout le monde, Vieth estime l'apport total nécessaire à au moins 4 000 UI par jour, soleil, assiette et supplément confondus[^15].
 - **Chaque jour**, plutôt qu'à grands intervalles : un taux stable vaut mieux qu'un taux qui oscille[^7].
 - **Sécurité** : les intoxications publiées avec excès de calcium impliquent toutes au moins 40 000 UI par jour[^16] ; une évaluation des risques fondée sur les essais fixe la limite sûre à 10 000 UI par jour chez l'adulte en bonne santé[^17].
-- **Une exception** : certaines maladies rendent hypersensible à la vitamine D[^16] [À VÉRIFIER : sarcoïdose et autres granulomatoses, hyperparathyroïdie primaire, antécédent d'hypercalcémie]. Là, un suivi s'impose.
+- **Une exception** : certaines maladies rendent hypersensible à la vitamine D : les maladies granulomateuses comme la sarcoïdose ou la tuberculose, certains lymphomes, et une anomalie génétique rare de sa dégradation (gène *CYP24A1*)[^18]. L'hyperparathyroïdie primaire élève aussi le calcium sanguin par elle-même[^18]. Là, un suivi s'impose.
 - **Patience** : le taux plafonne vers trois mois[^6]. Un essai sur le sommeil se juge sur un hiver, pas sur une semaine.
 
 ## Une porte fermée en plein hiver
@@ -125,13 +127,15 @@ Cet article suit presque case pour case le gabarit décrit dans [*Researchers Ha
 [^5]: Jones KS, Assar S, Harnpanich D, et al. 25(OH)D2 half-life is shorter than 25(OH)D3 half-life and is influenced by DBP concentration and genotype. *J Clin Endocrinol Metab*. 2014;99(9):3373-81. PMID 24885631.
 [^6]: Vieth R, Chan PC, MacFarlane GD. Efficacy and safety of vitamin D3 intake exceeding the lowest observed adverse effect level. *Am J Clin Nutr*. 2001;73(2):288-94. PMID 11157326.
 [^7]: Vieth R. How to optimize vitamin D supplementation to prevent cancer, based on cellular adaptation and hydroxylase enzymology. *Anticancer Res*. 2009;29(9):3675-84. PMID 19667164.
-[^8]: ANSES, « Vitamine D : pourquoi et comment assurer un apport suffisant ? » [À LIRE À LA SOURCE]
-[^9]: Arrêté du 11 octobre 2001 relatif à l'emploi de vitamine D dans le lait et les produits laitiers frais de consommation courante, JORF. [À LIRE À LA SOURCE]
-[^10]: « Le "trou" de la vitamine D : pourquoi ne pas supplémenter tous les aliments ? », *Hegel*, 2013. [À LIRE À LA SOURCE]
-[^11]: Vernay M, et al. Statut en vitamine D de la population adulte en France : l'Étude nationale nutrition santé (ENNS, 2006-2007). *BEH*. 2012;16-17:189-94. [À LIRE À LA SOURCE]
-[^12]: Massa J, Stone KL, Wei EK, et al. Vitamin D and actigraphic sleep outcomes in older community-dwelling men: the MrOS Sleep Study. *Sleep*. 2015;38(2):251-7. PMID 25581929. [Cité d'après Chen 2026, non lu]
+[^8]: ANSES, « Vitamine D : pourquoi et comment assurer un apport suffisant ? » (cité d'après une synthèse secondaire ; page non consultée directement).
+[^9]: Arrêté du 11 octobre 2001 relatif à l'emploi de vitamine D dans le lait et les produits laitiers frais de consommation courante, *JORF* (cité d'après une synthèse secondaire ; texte non consulté directement).
+[^10]: « Le "trou" de la vitamine D : pourquoi ne pas supplémenter tous les aliments ? », *Hegel*, 2013 (cité d'après une synthèse secondaire ; article non consulté directement).
+[^11]: Vernay M, et al. Statut en vitamine D de la population adulte en France : l'Étude nationale nutrition santé (ENNS, 2006-2007). *BEH*. 2012;16-17:189-94 (cité d'après une synthèse secondaire ; article non consulté directement).
+[^12]: Massa J, Stone KL, Wei EK, et al. Vitamin D and actigraphic sleep outcomes in older community-dwelling men: the MrOS Sleep Study. *Sleep*. 2015;38(2):251-7. PMID 25581929 (cité d'après Chen 2026 ; article non consulté directement).
 [^13]: Abboud M. Vitamin D supplementation and sleep: a systematic review and meta-analysis of intervention studies. *Nutrients*. 2022;14(5):1076. PMID 35268051.
 [^14]: Rupprecht M, Wagenpfeil S, Schöpe J, Vieth R, et al. Meta-analysis of European clinical trials characterizing the healthy-adult serum 25-hydroxyvitamin D response to vitamin D supplementation. *Nutrients*. 2023;15(18):3986. PMID 37764770.
 [^15]: Vieth R. Critique of public health guidance for vitamin D and sun exposure in the context of cancer and COVID-19. *Anticancer Res*. 2022;42(10):5027-34. PMID 36191997.
 [^16]: Vieth R. Vitamin D supplementation, 25-hydroxyvitamin D concentrations, and safety. *Am J Clin Nutr*. 1999;69(5):842-56. PMID 10232622.
 [^17]: Hathcock JN, Shao A, Vieth R, Heaney R. Risk assessment for vitamin D. *Am J Clin Nutr*. 2007;85(1):6-18. PMID 17209171.
+[^18]: Tebben PJ, Singh RJ, Kumar R. Vitamin D-mediated hypercalcemia: mechanisms, diagnosis, and treatment. *Endocr Rev*. 2016;37(5):521-47. doi:10.1210/er.2016-1070. PMID 27588937.
+[^19]: Haute Autorité de santé. « La HAS ne reconnaît pas d'utilité au dosage de vitamine D en routine », communiqué de presse, 30 octobre 2013 ; rapport d'évaluation « Utilité clinique du dosage de la vitamine D », octobre 2013. https://www.has-sante.fr/jcms/c_1670152/fr/la-has-ne-reconnait-pas-d-utilite-au-dosage-de-vitamine-d-en-routine

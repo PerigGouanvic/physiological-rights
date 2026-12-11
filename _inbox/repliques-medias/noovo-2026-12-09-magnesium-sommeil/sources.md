@@ -68,3 +68,13 @@ created: 2026-12-11
 - **Étiquettes reprises** : « la première fois perpétuelle », « la porte fermée », « l'industrie de la moquerie scientifique ».
 - **Formule récurrente** : deux candidates en frontmatter ; la première est utilisée dans le texte.
 - **Grille** : en annexe, avec l'observation que l'article sceptique est le gabarit amputé de sa nouvelle (cases ④ à ⑥ seules).
+
+# Publication (2026-12-11)
+
+Publié dans `_repliques/magnesium-sommeil-anxiete-noovo.md` (`/fr/repliques/magnesium-sommeil-anxiete-noovo/`), avec le premier sous-titre et la première formule récurrente. Marqueurs levés ainsi :
+
+- **FDA 2022** : crochet retiré ; la phrase reste attribuée aux auteurs d'Argeros 2025 (« Selon les auteurs de 2025 »), ce qu'elle est.
+- **Prévalence du diabète** : phrase chiffrée remplacée par « Le diabète de type 2 se soigne d'abord en cabinet, pas à l'hôpital. »
+- **Diarrhée** : appuyée sur Wakai 2019 (l'oxyde de magnésium est un laxatif).
+- **Antibiotiques** : ramené à ce que dit Workinger 2018 (la ciprofloxacine se lie au magnésium) ; l'intervalle est renvoyé au pharmacien. Tétracyclines retirées (non sourcées ici).
+- Pas de `levels:` : aucune entrée de glossaire pour le magnésium sanguin (voir `_audit/glossaire-a-faire.md`). Les valeurs 1,8 mg/dL, 0,74 et 0,85 mmol/L restent donc sans tiroir.

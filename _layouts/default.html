@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ page.lang | default: site.lang }}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +12,7 @@
     <meta property="og:title" content="{{ page.title }} — {{ site.title }}">
     <meta property="og:description" content="{{ page.description | default: site.description }}">
     <meta property="og:url" content="{{ page.url | absolute_url }}">
-    <meta property="og:locale" content="en_US">
+    <meta property="og:locale" content="{% if page.lang == 'fr' %}fr_FR{% else %}en_US{% endif %}">
 
     {% seo %}
 
@@ -38,7 +38,7 @@
       "name": "{{ page.title | default: site.title }}",
       "headline": "{{ page.title | default: site.title }}",
       "description": "{{ page.description | default: site.description }}",
-      "inLanguage": "en",
+      "inLanguage": "{{ page.lang | default: site.lang }}",
       "publisher": {
         "@type": "Organization",
         "name": "{{ site.title }}",
@@ -78,6 +78,7 @@
                     <ul class="dropdown">
                         <li><a href="{{ '/definitions/' | relative_url }}">Definitions</a></li>
                         <li><a href="{{ '/critique/' | relative_url }}">Critique</a></li>
+                        <li><a href="{{ '/fr/repliques/' | relative_url }}" lang="fr">Répliques (FR)</a></li>
                         <li><a href="{{ '/reports/' | relative_url }}">Case reports</a></li>
                     </ul>
                 </li>
@@ -129,6 +130,7 @@
             {% assign breadcrumb_path = "" %}
             {% for part in url_parts %}
                 {% assign breadcrumb_path = breadcrumb_path | append: '/' | append: part %}
+                {% if part == 'fr' %}{% continue %}{% endif %}
                 {% if forloop.last and page.title %}
                     <li aria-current="page">{{ page.title }}</li>
                 {% else %}
@@ -144,6 +146,7 @@
                         {% when 'did-you-know' %}{% assign section_title = 'Did you know…' %}
                         {% when 'faq' %}{% assign section_title = 'FAQ' %}
                         {% when 'about' %}{% assign section_title = 'About' %}
+                        {% when 'repliques' %}{% assign section_title = 'Répliques' %}
                         {% else %}{% assign section_title = part | replace: '-', ' ' | capitalize %}
                     {% endcase %}
                     <li><a href="{{ breadcrumb_path | relative_url }}">{{ section_title }}</a></li>
@@ -193,6 +196,7 @@
         </div>
         {% endif %}
 
+        {% if page.lang == nil or page.lang == site.lang %}
         {% assign this_url = page.url | absolute_url | url_encode %}
         <div class="aside-section aside-translate">
             <h3>Read in</h3>
@@ -205,6 +209,7 @@
             </p>
             <p class="translate-note">Machine translation via Google. The English version prevails.</p>
         </div>
+        {% endif %}
 
         {% if page.path %}
         <div class="aside-section">
@@ -274,6 +279,7 @@
         </div>
         {% endif %}
 
+        {% if page.lang == nil or page.lang == site.lang %}
         {% assign this_url_mob = page.url | absolute_url | url_encode %}
         <div class="aside-section aside-translate">
             <h3>Read in</h3>
@@ -286,6 +292,7 @@
             </p>
             <p class="translate-note">Machine translation via Google. The English version prevails.</p>
         </div>
+        {% endif %}
 
         {% if page.path %}
         <div class="aside-section">

@@ -67,3 +67,12 @@ created: 2026-12-10
 - Le lait enrichi présenté comme un supplément vendu au rayon frais : retourne la consigne « pas de supplément sans avis médical » contre la liste d'épicerie de l'article.
 - Fin sur les droits et l'indignation (« Une porte fermée en plein hiver ») ; la grille passe en annexe.
 - Vieth : « depuis plus de vingt-cinq ans » (de 1999 à 2023 dans ce qui a été lu), plutôt que « trente ans ».
+
+# Publication (2026-12-11)
+
+Publié dans `_repliques/vitamine-d-sommeil-journal-des-femmes.md` (`/fr/repliques/vitamine-d-sommeil-journal-des-femmes/`). Marqueurs levés ainsi :
+
+- **HAS 2013 : vérifié à la source.** Communiqué du 30 octobre 2013 (« La HAS ne reconnaît pas d'utilité au dosage de vitamine D en routine ») et page du rapport d'évaluation (validé en octobre 2013) : la HAS « recommande de réserver le dosage sanguin de vitamine D au diagnostic de rachitisme et d'ostéomalacie, aux mentions des AMM des médicaments de l'ostéoporose et à certaines situations particulières : personnes âgées faisant des chutes répétées, suivi ambulatoire de l'adulte transplanté rénal au-delà de 3 mois après transplantation, traitement chirurgical de l'obésité chez l'adulte ». La phrase sur le **remboursement** (de mémoire) a été retirée : le communiqué n'en parle pas. Le texte dit désormais ce que recommande la HAS.
+- **Hypersensibilité à la vitamine D : sourcée** par Tebben, Singh & Kumar 2016, *Endocr Rev* (PMID 27588937), lu au résumé : maladies granulomateuses (sarcoïdose, tuberculose), lymphomes, mutations de *CYP24A1* ; l'hyperparathyroïdie primaire y figure parmi les causes d'hypercalcémie. « Antécédent d'hypercalcémie » retiré (non sourcé).
+- **ANSES, arrêté de 2001, *Hegel*, ENNS** : toujours non lus à la source. ANSES (défi CrowdSec) et Légifrance (défi Cloudflare) bloquent les requêtes de la session cloud ; l'URL ENNS de Santé publique France renvoie 404 ; *Hegel* est sur Cairn (hors liste réseau). Les notes le disent en clair : « cité d'après une synthèse secondaire ; non consulté directement ». À lever par Perig s'il a les documents.
+- Ajout de `levels: vitamin-d-blood-levels` (règle du site sur les concentrations), et prise en charge des décimales à la française dans `assets/js/sheet.js`.

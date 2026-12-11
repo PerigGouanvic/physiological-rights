@@ -98,8 +98,10 @@
     try { cfg = JSON.parse(data.textContent); } catch (e) { return; }
     if (!cfg || !cfg.units || !cfg.units.length) return;
     var esc = function (t) { return t.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&'); };
-    var NUM = '\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?';
-    var re = new RegExp('(^|[^\\w.,])((?:' + NUM + ')(?:\\s?(?:–|-|±|to|and)\\s?(?:' + NUM + '))?\\s?(?:' +
+    // French decimals (35,8 ng/mL) are matched too: a comma followed by one or
+    // two digits is a decimal, by three digits a thousands separator.
+    var NUM = '\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+,\\d{1,2}(?!\\d)|\\d+(?:\\.\\d+)?';
+    var re = new RegExp('(^|[^\\w.,])((?:' + NUM + ')(?:\\s?(?:–|-|±|to|and|à|et)\\s?(?:' + NUM + '))?\\s?(?:' +
       cfg.units.map(esc).join('|') + '))(?![A-Za-z])', 'gi');
     var SKIP = 'a, h1, h2, h3, h4, h5, h6, code, pre, script, style, svg, button, .no-level';
     var nodes = [];

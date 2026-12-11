@@ -1,6 +1,11 @@
 ---
+layout: default
 title: "Réplique à « Suppléments de magnésium: est-ce que cela aide vraiment pour le sommeil et l’anxiété? » (Noovo / Associated Press, 9 décembre 2026)"
-sous_titre: "Un spécialiste affirme que le magnésium n'a « aucun effet » sur la tension artérielle ; une méta-analyse de 38 essais, parue en 2025 dans la revue de l'American Heart Association, en trouve un chez les hypertendus et chez les personnes carencées."
+description: "Un spécialiste affirme que le magnésium n'a « aucun effet » sur la tension artérielle ; une méta-analyse de 38 essais, parue en 2025 dans la revue de l'American Heart Association, en trouve un chez les hypertendus et chez les personnes carencées."
+lang: fr
+date: 2026-12-11
+last_revised: "décembre 2026"
+status: published
 sous_titres_candidats:
   - "Un spécialiste affirme que le magnésium n'a « aucun effet » sur la tension artérielle ; une méta-analyse de 38 essais, parue en 2025 dans la revue de l'American Heart Association, en trouve un chez les hypertendus et chez les personnes carencées."
   - "L'article écarte le magnésium faute de preuves solides, puis conseille une tisane de camomille, dont le seul essai contre l'insomnie recensé en 2019 n'a rien trouvé."
@@ -8,11 +13,6 @@ sous_titres_candidats:
 formule_recurrente_candidats:
   - "Carence en magnésium : invisible au dosage, inaudible dans la presse."
   - "Carence en magnésium : trop bas pour la cellule, assez haut pour le laboratoire."
-status: draft
-version: 1 (registre polémique d'emblée). Titre selon la convention de _inbox/repliques-medias/README.md
-kind: réplique (destination prévue _repliques/, adresse /fr/repliques/<slug>/)
-lang: fr
-created: 2026-12-11
 cible: "Noovo Info, 9 décembre 2026, dépêche Associated Press (FR), https://www.noovo.info/nouvelles/sante/article/supplements-de-magnesium-est-ce-que-cela-aide-vraiment-pour-le-sommeil-et-lanxiete/"
 etude_citee_par_l_article: "Lopresti AL, Smith SJ, Drummond PD. J Diet Suppl 2026;23(5):553-581, PMID 42661485 (identification probable : l'article ne la nomme pas)"
 requetes_visees:
@@ -21,6 +21,7 @@ requetes_visees:
   - magnésium tension artérielle
   - suppléments de magnésium utiles
   - magnésium urine coûteuse
+notes_de_travail: "_inbox/repliques-medias/noovo-2026-12-09-magnesium-sommeil/sources.md"
 ---
 
 # Réplique à « Suppléments de magnésium: est-ce que cela aide vraiment pour le sommeil et l’anxiété? » (*Noovo* / Associated Press, 9 décembre 2026)
@@ -56,7 +57,7 @@ Pas d'effet significatif chez ceux dont la tension est normale ; un effet chez c
 
 En 2016, la même revue publiait une méta-analyse de 34 essais en double aveugle contre placebo. Une dose médiane de 368 mg par jour pendant trois mois abaissait la systolique de 2,00 mm Hg et la diastolique de 1,78 mm Hg ; une dose de 300 mg par jour, ou une durée d'un mois, suffisait à relever le magnésium sanguin et à faire baisser la tension. Les auteurs concluaient à « un effet causal »[^3]. L'équipe travaillait à l'école de santé publique Richard M. Fairbanks de l'Université de l'Indiana : l'université où enseigne le Dr Rishi.
 
-Selon les auteurs de 2025, la Food and Drug Administration américaine elle-même a jugé en 2022 « favorables mais non concluantes » les preuves qu'une alimentation suffisante en magnésium réduit l'hypertension[^2]. [À VÉRIFIER À LA SOURCE : document de la FDA, 2022.] Favorables, non concluantes : on est loin d'« aucun ».
+Selon les auteurs de 2025, la Food and Drug Administration américaine elle-même a jugé en 2022 « favorables mais non concluantes » les preuves qu'une alimentation suffisante en magnésium réduit l'hypertension[^2]. Favorables, non concluantes : on est loin d'« aucun ».
 
 ## Anxiété, dépression : « faible » n'est pas « aucun »
 
@@ -113,7 +114,7 @@ C'est même le principe de l'un des tests les plus fiables dont on dispose. Dans
 
 Dans la bouche du Dr Gurevich, la carence est une affaire de malades : la dépendance à l'alcool, le diabète de type 2, les troubles digestifs graves. Le magnésium, lui, se donne à l'hôpital, dans l'asthme grave et la prééclampsie. Conclusion : « Cela est très, très éloigné de la population générale. »
 
-Le diabète de type 2 fait partie de la population générale [À VÉRIFIER : prévalence au Canada et au Québec]. Chez ces patients, l'hypomagnésémie, mesurée dans le sérum et donc sous-estimée, touche de 13,5 % à 47,7 % des malades selon les études[^19].
+Le diabète de type 2 se soigne d'abord en cabinet, pas à l'hôpital. Chez ces patients, l'hypomagnésémie, mesurée dans le sérum et donc sous-estimée, touche de 13,5 % à 47,7 % des malades selon les études[^19].
 
 La liste oublie surtout les médicaments. Les inhibiteurs de la pompe à protons (oméprazole, pantoprazole, ésoméprazole) : 8,6 % des adultes américains en prenaient sur ordonnance en 2017-2018, sans compter la vente libre[^20], et l'hypomagnésémie touche environ 19 % des utilisateurs dans les études de cohorte[^21]. Les diurétiques thiazidiques, prescrits contre l'hypertension : dans l'étude de 1990, les patients qui en prenaient retenaient deux fois plus la dose de magnésium injectée que ceux traités sans diurétique, alors que leur magnésium sérique était plus élevé[^15]. Plus de manque, meilleur dosage : le sérum dit l'inverse de la réalité. (Voir les fiches [inhibiteurs de la pompe à protons](/drugs/proton-pump-inhibitors/) et [diurétiques](/drugs/diuretics/).)
 
@@ -154,9 +155,9 @@ Repères tirés des essais cités plus haut :
 - **Dose** : la plupart des essais donnent entre 300 et 500 mg de magnésium élémentaire par jour[^2], parfois 250 mg[^9]. Contre la tension, une dose de 300 mg par jour, ou une durée d'un mois, suffit à relever le taux sanguin et à faire baisser la pression[^3].
 - **Forme** : les composés organiques (citrate, glycinate, etc.) s'absorbent mieux que les composés inorganiques comme l'oxyde[^2].
 - **Durée** : un essai sur soi se juge sur quatre à huit semaines, la durée des essais sur le sommeil cités ici[^9][^10][^12].
-- **Diarrhée** : signe que la dose dépasse ce que l'intestin absorbe ; on baisse la dose, on la fractionne ou l'on change de forme. [À SOURCER]
+- **Diarrhée** : signe que la dose dépasse ce que l'intestin absorbe (l'oxyde de magnésium sert d'ailleurs de laxatif[^28]) ; on baisse la dose, on la fractionne ou l'on change de forme.
 - **Médicaments contre la tension** : chez les hypertendus déjà traités, le magnésium a fait baisser la systolique de 7,68 mm Hg de plus que le placebo[^2]. On surveille sa tension et on en parle à son médecin.
-- **Antibiotiques** : certains (tétracyclines, fluoroquinolones) se prennent à distance du magnésium. [À SOURCER : délai recommandé]
+- **Antibiotiques** : certains, comme la ciprofloxacine, se lient au magnésium dans l'intestin[^24] ; on les prend à distance l'un de l'autre, en demandant l'intervalle à son pharmacien.
 - **Reins** : en cas d'insuffisance rénale, avis médical d'abord[^27][^28].
 - **Le test** : un magnésium sérique normal n'exclut pas un manque[^13][^15][^16].
 

@@ -54,6 +54,17 @@ Critical analysis of dominant nutritional frameworks and their inadequacy as a b
 
 ---
 
+## Répliques (French)
+
+Replies, in French, to health news articles that dismiss a nutrient. Each one names the article it answers and checks it against the studies it cites.
+
+{% assign repliques = site.repliques | sort: "date" | reverse %}{% for item in repliques %}
+### [{{ item.title }}]({{ item.url | absolute_url }})
+{% if item.description %}- {{ item.description }}{% endif %}
+
+{% endfor %}
+---
+
 ## Case Reports
 
 Documented cases illustrating how physiological rights violations manifest in clinical and institutional contexts.

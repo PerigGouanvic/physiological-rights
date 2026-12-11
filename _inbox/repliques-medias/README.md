@@ -6,7 +6,7 @@ created: 2026-12-10
 
 # Répliques aux médias
 
-Une réplique par article fautif, même quand l'argument se répète : chaque réplique est une porte d'entrée pour qui cherche ce sujet. Collections prévues : `_repliques/` (FR) et `_rebuttals/` (EN), deux publics distincts.
+Une réplique par article fautif, même quand l'argument se répète : chaque réplique est une porte d'entrée pour qui cherche ce sujet. Collections : `_repliques/` (FR, en ligne) et `_rebuttals/` (EN, prévue), deux publics distincts.
 
 ## Titre (convention permanente, décidée le 2026-12-10)
 
@@ -37,7 +37,11 @@ Tirés de « COVID-19 : Au delà de l'eau et du repos » (Perig, Asclepias, mai 
 9. **Finir sur le droit, pas sur un tableau.** La grille d'analyse va en annexe.
 10. **Relire pour les coquilles et les tics** (« Mais ce n'est pas tout », etc.) avant publication.
 
-## Répliques en cours
+## Publication
 
-- `jdf-2026-12-04-vitamine-d-sommeil/` : *Journal des Femmes*, vitamine D et sommeil (v2, registre polémique).
-- `noovo-2026-12-09-magnesium-sommeil/` : *Noovo* / Associated Press, magnésium, sommeil et anxiété (v1, registre polémique).
+La collection `_repliques/` (FR) est en ligne depuis le 2026-12-11, à l'adresse `/fr/repliques/<slug>/`, avec un index à `/fr/repliques/` et un lien « Répliques (FR) » dans le menu Framework. Le slug reprend les mots que cherchent les lecteurs (`vitamine-d-sommeil-journal-des-femmes`), pas la date. Les dossiers ci-dessous gardent les notes de travail (`sources.md`) ; le texte publié vit dans `_repliques/`.
+
+## Répliques publiées
+
+- `_repliques/vitamine-d-sommeil-journal-des-femmes.md` (notes : `jdf-2026-12-04-vitamine-d-sommeil/`) : *Journal des Femmes*, vitamine D et sommeil (v2, registre polémique).
+- `_repliques/magnesium-sommeil-anxiete-noovo.md` (notes : `noovo-2026-12-09-magnesium-sommeil/`) : *Noovo* / Associated Press, magnésium, sommeil et anxiété (v1, registre polémique).
