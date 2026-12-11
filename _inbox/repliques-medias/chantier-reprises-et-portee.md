@@ -37,6 +37,11 @@ Un gabarit graphique réutilisable, chiffre en gros. Exemple de forme (le chiffr
 
 La formulation doit dire ce que mesure le chiffre (audience des médias, indicateur indirect) et non « 4 millions de personnes ont lu l'article ». La fourchette de lecteurs probables peut figurer en second chiffre, plus petit.
 
+**Globe** (idée de Perig) : un globe terrestre qui place chaque média qui a publié l'article, avec un cercle proportionnel à son audience. Points de méthode :
+- la **surface** du cercle est proportionnelle à l'audience, pas le rayon (sinon les gros médias paraissent démesurés) ;
+- sur le site, un globe en projection orthographique (SVG, D3) qu'on peut faire tourner ; pour les réseaux, une image fixe centrée sur la zone principale ;
+- le globe se dessine à partir des mêmes données `reprises:` que le tableau (coordonnées de la ville du média, audience, source).
+
 Usages : en tête ou en fin de réplique, et comme image de partage sur les réseaux le jour où Perig décidera de publier.
 
 ## Premiers pas
