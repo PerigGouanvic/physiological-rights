@@ -7,18 +7,36 @@
 
 Une reprise n'entre dans le tableau public qu'après lecture de la page (crédit AP, texte identique ou retitré, date).
 
-## Original AP
+## Original AP — vérifié sur pièce
 
-| Champ | Valeur | Statut |
-|---|---|---|
-| Titre | *Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype* | KR |
-| Titre de page (onglet) | *Your body needs magnesium. How it affects your sleep* | K |
-| Rubrique | « Be Well » | K |
-| Auteur | **Albert Stumm**, AP | KR |
-| Date | 8 déc. 2026, mise à jour 6 h 38 (heure de l'Est) selon K ; plusieurs reprises ont des URL datées du **7 déc.** (ClickOnDetroit, WSLS, ClickOrlando) : publication initiale probable le 7 au soir | à vérifier |
-| URL | https://apnews.com/article/magnesium-supplement-sleep-disorder-anxiety-3447b7937e7a98da2ab79f824b2d4bc2 | K ; identifiant `3447b…` cohérent avec les URL de WRAL et Audacy |
+Page enregistrée par Perig le 11 déc. 2026 (fichier .mhtml, « Saved by Blink », 19 h 56 UTC). Texte lu en entier dans la session ; il n'est pas versionné ici (droits de l'AP).
 
-**Citation à vérifier en priorité** : selon K, Rishi dit « It's kind of the spell of the year ». Noovo traduit « le mot à la mode de l'année ». « Spell » paraît douteux (peut-être « buzzword ») : ne rien citer en anglais avant lecture de l'original.
+| Champ | Valeur |
+|---|---|
+| Titre | *Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype* |
+| Titre de page (onglet) | *Your body needs magnesium. How it affects your sleep* |
+| Rubrique | AP « Be Well » |
+| Auteur | **Albert Stumm** (« writes about wellness, food and travel ») |
+| Publication | 8 déc. 2026, 11 h 00 UTC (métadonnée `article:published_time`) ; horodatage affiché 11 h 38 UTC, soit 6 h 38 heure de l'Est |
+| Modification | 9 déc. 2026, 17 h 16 UTC |
+| Photo | Carolyn Lessard (AP), Waitsfield (Vermont), 7 déc. 2026 |
+| URL | https://apnews.com/article/magnesium-supplement-sleep-disorder-anxiety-3447b7937e7a98da2ab79f824b2d4bc2 |
+
+Les URL de reprises datées du 7 décembre (ClickOnDetroit, WSLS, ClickOrlando) s'expliquent sans doute par une diffusion aux clients de l'AP avant la mise en ligne sur apnews.com. À confirmer en lisant l'une d'elles.
+
+**Citations vérifiées** (mot pour mot dans l'original) :
+- Rishi : « It's kind of the spell of the year. » Noovo traduit « le mot à la mode de l'année ». L'anglais dit *spell* (sortilège, envoûtement), pas *buzzword*.
+- Rishi : healthy people taking supplements may « just make expensive urine ».
+- Gurevich : « That is far, far removed from the general population. »
+- Gurevich : magnesium supplements don't help memory, blood pressure, depression or anxiety (paraphrase de la dépêche, pas une citation entre guillemets).
+- Rishi : « The level of evidence is such that it does not match the enthusiasm that we find in the public for magnesium and insomnia. »
+- Rishi : « You cannot underestimate the power of the placebo effect. »
+- Gurevich : « If you're going to take a supplement, probably my top things are chamomile and lemon balm. That's the stuff in the sleepy time tea. »
+
+**Précisions absentes ou atténuées dans la traduction Noovo, utiles pour la version anglaise** :
+- Rishi « until recently chaired the public safety committee of the American Academy of Sleep Medicine ».
+- Gurevich est « director of respiratory care at the Cleveland Clinic ».
+- Rishi : « Maybe there is some benefit, but you can't really hang your hat on it. »
 
 ## Reprises sous le titre AP
 
