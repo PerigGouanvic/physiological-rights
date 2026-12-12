@@ -35,4 +35,4 @@ Cocher au fur et à mesure (ou me dire lesquelles sont faites).
 
 ## E. « Expensive urine » : l'article d'origine sur les perfusions
 
-- [ ] `ap-iv-therapy` — https://apnews.com/article/retail-iv-therapy-drip-hydration-e335f09bc013739aa69fa43d92bc4945
+- [ ] `ap-iv-therapy` — adresse exacte inconnue : partir du lien « one doctor » dans l'article de Devi Shastri (déjà enregistré), qui pointe vers la dépêche AP du 30 juin 2025 sur les perfusions de vitamines. Vérifier que le médecin est Sam Torbati (Cedars-Sinai).

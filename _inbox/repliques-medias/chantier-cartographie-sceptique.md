@@ -21,7 +21,7 @@ Prudence stratégique : le principal adversaire public de ce dispositif aux Éta
 - Fondée par la BBC en 2019 (avant la pandémie), élargie en 2020 à la désinformation sur la COVID-19.
 - Membres à vérifier sur les annonces de la BBC : l'AP, l'AFP, la BBC, CBC/Radio-Canada, l'Union européenne de radio-télévision, Reuters, le *Washington Post*, le *Financial Times*, *The Hindu*, des plateformes (Facebook, Google/YouTube, Twitter, Microsoft), First Draft, le Reuters Institute. **Liste de mémoire, à confirmer.**
 - Poursuite antitrust de Children's Health Defense contre la BBC, le *Washington Post*, Reuters et l'AP (déposée en 2023 ; dossier D.D.C. 1:23-cv-02735). Le ministère de la Justice des États-Unis a déposé une déclaration d'intérêt en faveur des plaignants le 11 juillet 2025 (selon Bloomberg Law). État actuel de l'affaire : inconnu.
-- Lien avec le magnésium : **CBC/Radio-Canada** (membre à confirmer) a repris la dépêche via CTV ? Non : CTV et CP24 appartiennent à Bell Média, pas à CBC/Radio-Canada. Noovo appartient à Bell Média aussi. Ne pas confondre.
+- Attention aux confusions au Canada : CTV, CP24 et Noovo, qui ont repris la dépêche sur le magnésium, appartiennent à Bell Média, pas à CBC/Radio-Canada. Leur reprise ne relève donc pas, en soi, de la TNI.
 
 ### Autres candidats à instruire (rien de vérifié)
 - Réseaux de vérification des faits : International Fact-Checking Network (Poynter), AFP Factuel, Les Décrypteurs (Radio-Canada), le Détecteur de rumeurs (Agence Science-Presse).
