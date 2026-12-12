@@ -29,6 +29,26 @@ Prudence stratégique : le principal adversaire public de ce dispositif aux Éta
 - Notation des sources : NewsGuard.
 - Financeurs déclarés des rubriques santé : pour l'AP, le Howard Hughes Medical Institute et la Robert Wood Johnson Foundation (vérifié, voir `auteurs/be-well.md`).
 
+## Résultats Kagi du 12 décembre 2026 (K : réponses de l'Assistant, sources citées mais non relues par nous)
+
+### Trusted News Initiative
+- Fondée le 7 sept. 2019 par la BBC (sommet de juin 2019 présidé par Tony Hall, pas par Tim Davie comme le dit Wikipédia).
+- Membres confirmés par la BBC ou par le membre lui-même : l'AP (depuis juillet 2020), CBC/Radio-Canada et l'AFP (depuis 2019), Reuters, le *Washington Post* (depuis juillet 2020), etc. **CNN n'apparaît sur aucune liste.** Liste BBC de 2023 : 23 membres, dont 8 en Asie-Pacifique.
+- Mandat publié : « only the most serious disinformation, which threatens life or the integrity of the electoral process ».
+- Activité : aucune trace primaire après mars 2023 ; pages BBC figées en août 2023. Verdict K : « dormant ou muet depuis 2023 ».
+- **Aucune production sur les compléments, vitamines ou minéraux trouvée.** L'hypothèse d'une TNI active sur les nutriments n'est pas appuyée par les documents publics.
+
+### Procès Children's Health Defense c. WP Company et al. (D.D.C. 1:23-cv-02735, juge Timothy J. Kelly)
+- Requête en irrecevabilité (Doc. 41) déposée en 2023, **toujours pendante** au dernier relevé (27 août 2026). Le 28 juillet 2026, le juge annonçait une décision « within 30 days » ou une audience. À vérifier sur CourtListener.
+- Déclaration d'intérêt du ministère de la Justice (Doc. 123, 11 juillet 2025, signée Abigail A. Slater) : le droit de la concurrence couvre la qualité de l'information et la diversité des points de vue ; mais le ministère « takes no position » sur les faits ni sur l'issue.
+
+### Organismes et nutriments
+- **McGill OSS** : plusieurs articles qualifiant de fausses ou pseudoscientifiques des allégations sur la vitamine D, le zinc, la vitamine C (COVID) et le magnésium (8 janv. 2025 : *Magnesium is a Necessary Nutrient but It Does Not Perform Miracles*). Selon K, le même article juge les compléments de magnésium « harmless and fine to try for sleep problems or migraines » : à lire, c'est plus nuancé que la dépêche AP.
+- **IFCN** : ne publie pas elle-même ; sa base agrège des vérifications de membres classant « FALSE » des allégations vitamine C/D et zinc contre la COVID (2020, 2023).
+- **Science Media Centre (R.-U.)** : réactions d'experts sur vitamine D et COVID (2020) ; financeurs déclarés incluant des groupes pharmaceutiques et agroalimentaires (Nestlé UK, Food & Drink Federation…).
+- **NewsGuard** : vitamine C citée parmi les fausses allégations COVID dans son décompte de 2020.
+- Constat K : la cible est presque toujours l'allégation de guérison (surtout COVID), pas le nutriment en soi. À vérifier article par article.
+
 ## Questions à instruire
 
 1. Qui en fait partie, depuis quand, et sur quel mandat écrit ?
