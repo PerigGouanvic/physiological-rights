@@ -1,7 +1,8 @@
 ---
 description: A composite patient, drawn from documented practice. What she was owed,
-  what she received, what she would plead, and where she would win. A working brief
-  for jurists reading this resource.
+  what she received, what she would plead, and where she would win. Ferritin is the
+  one parameter on which the threshold has begun to move; her file shows what appears
+  when it does. A working brief for jurists reading this resource.
 last_revised: December 2026
 layout: default
 related:
@@ -19,7 +20,7 @@ title: 'Ferritin 24: A Model Case'
 
 # Ferritin 24: A Model Case
 
-*A composite patient, drawn from documented practice. What she was owed, what she received, what she would plead, and where she would win. A working brief for jurists reading this resource.*
+*A composite patient, drawn from documented practice. What she was owed, what she received, what she would plead, and where she would win. Ferritin is the one parameter on which the threshold has begun to move; her file shows what appears when it does. A working brief for jurists reading this resource.*
 
 Jane is thirty-eight. She teaches. She has two children. For eighteen months she has been fatigued in a way that sleep does not address. She has palpitations at rest. Her thinking has slowed enough that she notices. Her hair is thinner than it was two years ago. She wakes tired. She works. She waits.
 
@@ -107,10 +108,22 @@ The jurisdictional map is not a prediction of outcomes. It is a map of the doctr
 
 ---
 
+## A frame that has begun to give way
+
+Ferritin is the one parameter on which the frame has already started to move. In 2021, scientists at the US CDC, working from NHANES, placed the onset of iron-deficient erythropoiesis in non-pregnant women at a ferritin of about 25 μg/L, and recalled that the WHO threshold of 15 had been "developed on the basis of expert opinion".{% include cite.html id="mei-2021" ex="abstract" %} The same year, the *Lancet* seminar on iron deficiency argued for 30.{% include cite.html id="pasricha-2021" ex="abstract" %} Prevalence studies have since begun to count girls and women against the moved numbers rather than the old ones, among them a 2023 research letter in *JAMA* covering US females aged twelve to twenty-one across NHANES 2003–2020.{% include cite.html id="weyand-2023" %} What appears when the threshold is moved is not a marginal group. It is a large share of the population the old range had declared normal.
+
+This changes what Jane's file is for. Written as the ordinary case, it now also stands as a precedent: the parameter on which the general claim of this resource, that thresholds are set where the absence becomes invisible, has been put to the test once, and held. One threshold moved, and a hidden population appeared.
+
+The resource documents the others. Most of them have not moved. Many have no routine test to move at all: red-cell magnesium, methylmalonic acid, the Omega-3 Index, choline (see [The Workup They Do Not Order](/critique/the-workup-they-do-not-order/)). On those parameters nobody is catching up, and the arithmetic of [The Textbook Body](/editorials/the-textbook-body/) says they rarely fall one at a time. That is the ground of [John, 68](/critique/john-68-a-model-case/).
+
+A note for counsel. At 24 μg/L, Jane sits above the floor of 15 that the [litigation brief](/definitions/a-litigation-brief/) reserves for the first wave of cases, inside the zone where the State will say the parameters are contested. Her file is the demonstration of the frame, and the claim it supports is real; in a first-wave filing, the anchor is better taken from a file that combines an uncontested value with parameters never ordered. John's file has that shape.
+
+---
+
 ## Why this case, and not another
 
 Ferritin 24 was chosen because it is pedestrian. Jane's file is not a rare disease at the frontier of pharmacogenomics. It is not a contested condition with an ambiguous evidence base. It is not a case that turns on interpretation of a disputed guideline. It is the ordinary case: a symptomatic person whose physiological substrate is measurably below the range at which her body works, whose measurement is available, whose correction is available, whose right to that correction sits inside instruments already ratified by the States in which she lives.
 
 If the physiological rights argument cannot carry Jane's case, it cannot carry any case. If it can carry Jane's, the class of cases it carries is vast. There are hundreds of millions of Janes. Their files are open in every clinic in the world. The doctrinal work required to move from one Jane to the population of Janes is the work this resource is written to invite.
 
-Jane is a composite. Every element of her file is drawn from documented clinical practice. Nothing about her is invented except the combination of the details into one person. She could be filed tomorrow. The instruments already exist. The frame within which her claim becomes visible already exists. What is missing is the ally who will file her.
+Jane is a composite. Every element of her file is drawn from documented clinical practice. Nothing about her is invented except the combination of the details into one person. Her claim could be drafted tomorrow. The instruments already exist. The frame within which her claim becomes visible already exists. What is missing is the ally who will file her.

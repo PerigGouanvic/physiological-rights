@@ -1,0 +1,22 @@
+---
+sid: "weyand-2023"
+title: "Prevalence of Iron Deficiency and Iron-Deficiency Anemia in US Females Aged 12-21 Years, 2003-2020"
+short: "Weyand et al., 2023"
+authors:
+  - "Weyand AC"
+  - "Chaitoff A"
+  - "Freed GL"
+  - "Sholzberg M"
+  - "Choi SW"
+  - "McGann PT"
+container: "JAMA"
+year: "2023"
+volume: "329"
+issue: "24"
+pages: "2191-2193"
+doi: "10.1001/jama.2023.8020"
+pmid: "37367984"
+note: "Research letter, NHANES 2003-2020. No abstract on PubMed; the full text is a locked PDF. Prevalence figures and the ferritin threshold used are not yet quoted here, pending a reading of the PDF."
+access: "metadata only (PubMed, PMC record without full text)"
+verified: "2026-12-15"
+---

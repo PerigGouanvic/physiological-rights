@@ -3,7 +3,7 @@ layout: default
 title: Home
 description: "Physiological Rights: the clinical specification of the right to food. The physiological parameters every body needs, the tests that would detect their absence, and the thresholds set to make the absence invisible."
 status: published
-last_revised: "November 2026"
+last_revised: "December 2026"
 ---
 
 <section class="home-manifesto">
@@ -25,7 +25,7 @@ last_revised: "November 2026"
   <article class="home-rubrique">
     <p class="kicker">For jurists</p>
     <h3><a href="{{ '/definitions/a-litigation-brief/' | relative_url }}">A Litigation Brief for Physiological Rights</a></h3>
-    <p class="chapo">Standing, justiciability, remedies, defenses, precedents, strategy. A proto-brief for jurists prepared to file the claim, anchored on the two sample cases developed in these pages (Jane and John).</p>
+    <p class="chapo">Standing, justiciability, remedies, defenses, precedents, strategy. A proto-brief for jurists prepared to file the claim, anchored on the two sample cases developed in these pages (John and Jane).</p>
   </article>
 
   <article class="home-rubrique">
@@ -36,14 +36,14 @@ last_revised: "November 2026"
 
   <article class="home-rubrique">
     <p class="kicker">Model case</p>
-    <h3><a href="{{ '/critique/ferritin-24-a-model-case/' | relative_url }}">Ferritin 24: Jane</a></h3>
-    <p class="chapo">Jane, 38, teacher, fatigued for eighteen months. Three consultations, no ferritin ordered. When the value came back at 24 μg/L, it was flagged normal on a reference range that treats iron depletion as normal by construction. A composite patient, drawn from documented practice, and the claim she would plead.</p>
+    <h3><a href="{{ '/critique/john-68-a-model-case/' | relative_url }}">John, 68: An Alzheimer's Diagnosis</a></h3>
+    <p class="chapo">An early Alzheimer's diagnosis and six parameters no consultation ordered. What the literature says about each in isolation, what the composite correction would produce, and the funding architecture that arranges for the composite evidence to remain thin. For jurists, and for anyone who has been told nothing more can be done.</p>
   </article>
 
   <article class="home-rubrique">
     <p class="kicker">Model case</p>
-    <h3><a href="{{ '/critique/john-68-a-model-case/' | relative_url }}">John, 68: An Alzheimer's Diagnosis</a></h3>
-    <p class="chapo">An early Alzheimer's diagnosis and six parameters no consultation ordered. What the literature says about each in isolation, what the composite correction would produce, and the funding architecture that arranges for the composite evidence to remain thin. For jurists, and for anyone who has been told nothing more can be done.</p>
+    <h3><a href="{{ '/critique/ferritin-24-a-model-case/' | relative_url }}">Ferritin 24: Jane</a></h3>
+    <p class="chapo">Jane, 38, teacher, fatigued for eighteen months. Three consultations, no ferritin ordered; at 24 μg/L, flagged normal. Ferritin is the one parameter on which the threshold has begun to move, and what appeared when it did is the proof of the frame: a hidden population, declared normal by construction. The parameters that have not moved are the rest of this resource.</p>
   </article>
 
   <article class="home-rubrique">
