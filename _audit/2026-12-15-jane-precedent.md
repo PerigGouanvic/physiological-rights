@@ -8,9 +8,11 @@ Suite à la conversation Kagi « LLM Impact on Real World Limitations » et à l
 - `index.md` : John avant Jane ; chapô de Jane réécrit en précédent.
 - `_sources/weyand-2023.md` : métadonnées seules (PubMed vérifié le 2026-12-15).
 
-## Reste à faire (sans urgence)
-- **Weyand 2023** : PDF JAMA verrouillé (403 sur jamanetwork, PMC sans texte intégral, archive refusée en session). Lire le PDF, ajouter extraits et chiffres (seuil de ferritine utilisé, prévalence). La page Jane dit « a large share of the population the old range had declared normal » sans chiffre : à préciser une fois lu. Même source manquante pour « un tiers sous 30 » dans *The Textbook Body*.
-- Le « au moins un tiers » (ou une formule voisine, le chiffre exact n'est pas sûr) vient d'une **couverture médiatique** discutée dans une session antérieure sur les sceptiques (exemple de média qui ne correspond pas au portrait-robot du scepticisme organisé), pas de Weyand 2023. Article non retrouvé dans le dépôt ni dans la mémoire disponible en session cloud. La page Jane n'en dépend pas (aucun chiffre écrit).
+## Mise à jour (même jour) : ASH 2026
+Le « tiers » venait de la dépêche AP (Mike Stobbe, 5 déc. 2026 ; notes de Perig dans `_inbox/repliques-medias/auteurs/be-well.md`, branche `claude/lucid-goldberg-bf1rrk`). Elle rapporte les recommandations ASH 2026, lues ici en texte intégral (PMC13743953) : ≤ 30 µg/L adultes et personnes réglées, contre 15 ; sensibilité regroupée 0,41 à 15, 0,67 à 30, 0,89 à 50 ; 30 préféré à 50 par crainte des faux positifs ; dépistage hors champ. Source `_sources/ash-2026-iron.md`.
+- Conséquence : Jane (24) est désormais **sous** le seuil de la société savante. Page Jane, brief (plancher incontesté 15 → 30 ; zone contestée = 50 et plus), accueil, fiche fer (texte + chronologie) et éditorial *The Ferritin Threshold* mis à jour.
+- Weyand 2023 retiré (inutile, non lu).
+- Non vérifié : le « près d'un tiers des adultes américains » de l'AP (pas trouvé tel quel dans la recommandation ; prévalences mondiales regroupées : 16 % adultes, 27 % personnes réglées, 37 % grossesse, données non publiées du panel). Non repris sur le site.
 
 ## Points de la conversation Kagi non traités ici (décisions de Perig)
 - Cadrage « erreur diagnostique » (OMS, Journée sécurité des patients 2024) : contredit la thèse de la page Jane (« not medical error… the problem is the frame »). Conciliable si l'erreur diagnostique est lue comme produite par le cadre (sens systémique OMS), pas comme faute individuelle.

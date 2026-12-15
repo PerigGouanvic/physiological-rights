@@ -43,7 +43,7 @@ last_revised: "December 2026"
   <article class="home-rubrique">
     <p class="kicker">Model case</p>
     <h3><a href="{{ '/critique/ferritin-24-a-model-case/' | relative_url }}">Ferritin 24: Jane</a></h3>
-    <p class="chapo">Jane, 38, teacher, fatigued for eighteen months. Three consultations, no ferritin ordered; at 24 μg/L, flagged normal. Ferritin is the one parameter on which the threshold has begun to move, and what appeared when it did is the proof of the frame: a hidden population, declared normal by construction. The parameters that have not moved are the rest of this resource.</p>
+    <p class="chapo">Jane, 38, teacher, fatigued for eighteen months. Three consultations, no ferritin ordered; at 24 μg/L, flagged normal. Ferritin is the one parameter on which the threshold has moved: in 2026 the American Society of Hematology raised it to 30, and the old one turned out to have missed most of the deficient. A hidden population, declared normal by construction. The parameters that have not moved are the rest of this resource.</p>
   </article>
 
   <article class="home-rubrique">
