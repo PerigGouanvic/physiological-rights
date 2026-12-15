@@ -8,9 +8,9 @@ Suite à la conversation Kagi « LLM Impact on Real World Limitations » et à l
 - `index.md` : John avant Jane ; chapô de Jane réécrit en précédent.
 - `_sources/weyand-2023.md` : métadonnées seules (PubMed vérifié le 2026-12-15).
 
-## Reste à faire (Perig)
+## Reste à faire (sans urgence)
 - **Weyand 2023** : PDF JAMA verrouillé (403 sur jamanetwork, PMC sans texte intégral, archive refusée en session). Lire le PDF, ajouter extraits et chiffres (seuil de ferritine utilisé, prévalence). La page Jane dit « a large share of the population the old range had declared normal » sans chiffre : à préciser une fois lu. Même source manquante pour « un tiers sous 30 » dans *The Textbook Body*.
-- Retrouver l'article de presse (média « sceptique » ayant relayé l'étude) évoqué dans une session antérieure : candidat pour un exemple de média qui ne correspond pas au portrait-robot du scepticisme organisé.
+- Le « au moins un tiers » vient d'une **couverture médiatique** discutée dans une session antérieure sur les sceptiques (exemple de média qui ne correspond pas au portrait-robot du scepticisme organisé), pas de Weyand 2023. Article non retrouvé dans le dépôt ni dans la mémoire disponible en session cloud. La page Jane n'en dépend pas (aucun chiffre écrit).
 
 ## Points de la conversation Kagi non traités ici (décisions de Perig)
 - Cadrage « erreur diagnostique » (OMS, Journée sécurité des patients 2024) : contredit la thèse de la page Jane (« not medical error… the problem is the frame »). Conciliable si l'erreur diagnostique est lue comme produite par le cadre (sens systémique OMS), pas comme faute individuelle.
