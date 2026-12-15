@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-10 15:50 UTC
+# Generated: 2026-12-15 22:29 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -1103,7 +1103,7 @@ Iron is the oldest recognised nutritional deficiency in Western medicine. The pa
 
 In **1937**, the Czech biochemist Vilém Laufberger isolated **ferritin** from horse spleen, giving science its first molecular grip on iron storage. In the **1970s**, **James D. Cook** and colleagues at the University of Kansas established serum ferritin as a clinical marker of body iron stores: a landmark that made non-invasive assessment of iron status possible for the first time.{% include cite.html id="cook-1974" %} From **2001**, **Tomas Ganz** and **Elizabeta Nemeth**, at UCLA, established **hepcidin** as the master regulatory hormone of systemic iron homeostasis,{% include cite.html id="ganz-nemeth-2012" ex="abstract" %} closing the loop between inflammation and iron availability that had puzzled clinicians for a century.
 
-Each of these advances refined the *tool*. None of them corrected the *interpretation*. In **2016**, **Michael Auerbach**, whose clinical practice with intravenous iron spans four decades, and John Adamson reminded haematologists that in adults iron deficiency causes fatigue in the absence of anaemia, along with restless legs and pica;{% include cite.html id="auerbach-adamson-2016" ex="abstract" %} in practice those symptoms are routinely attributed to depression, anxiety, deconditioning, or the ordinary tiredness of being alive. In **2021**, **Sant-Rayn Pasricha** and colleagues published the *Lancet* seminar on iron deficiency, arguing for a diagnostic threshold of **30 µg/L** for serum ferritin: twice the value still printed on most laboratory reports.{% include cite.html id="pasricha-2021" ex="abstract" %}
+Each of these advances refined the *tool*. None of them corrected the *interpretation*. In **2016**, **Michael Auerbach**, whose clinical practice with intravenous iron spans four decades, and John Adamson reminded haematologists that in adults iron deficiency causes fatigue in the absence of anaemia, along with restless legs and pica;{% include cite.html id="auerbach-adamson-2016" ex="abstract" %} in practice those symptoms are routinely attributed to depression, anxiety, deconditioning, or the ordinary tiredness of being alive. In **2021**, **Sant-Rayn Pasricha** and colleagues published the *Lancet* seminar on iron deficiency, arguing for a diagnostic threshold of **30 µg/L** for serum ferritin: twice the value still printed on most laboratory reports.{% include cite.html id="pasricha-2021" ex="abstract" %} In **2026**, the **American Society of Hematology** made 30 its guideline for adults and menstruating individuals, and recommended against 15;{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} in the diagnostic-accuracy data its panel pooled, the old threshold had detected 41 % of the iron-deficient.{% include cite.html id="ash-2026-iron" ex="accuracy" %}
 
 The tools are honest. The routine reading of them is not.
 
@@ -1271,6 +1271,7 @@ An honest multi-marker panel, read against a threshold set at the bottom of a de
 | 2016 | Auerbach & Adamson: iron deficiency causes fatigue without anaemia{% include cite.html id="auerbach-adamson-2016" ex="abstract" %} | Clinical warning issued |
 | 2021 | Mei et al. (CDC): physiological threshold about 25 µg/L in women{% include cite.html id="mei-2021" ex="abstract" %} | Not adopted by routine laboratories |
 | 2021 | Pasricha *Lancet* seminar: 30 µg/L{% include cite.html id="pasricha-2021" ex="abstract" %} | Adopted by specialty guidelines; not by primary care |
+| 2026 | American Society of Hematology guidelines: ≤30 µg/L for adults and menstruating individuals, against 15{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} | Screening left out of scope; laboratory reports yet to follow |
 | 2022 | Ferric derisomaltose and carboxymaltose consolidate the IV iron market | Downstream cost incentives lock the threshold in place |
 | 2026 | Reference ranges on lab printouts still start at 10–15 µg/L | The honest test remains read at the wrong number |
 
@@ -3859,8 +3860,8 @@ Their programme took the bedside assessment of dehydration apart sign by sign. O
 ====FILE: _definitions/a-litigation-brief.md====
 ---
 description: How the claim is filed. Standing, justiciability, remedies, and the defenses
-  to expect. Anchored on the two sample cases already developed (Ferritin 24, John,
-  68) and on the doctrinal ground of The Instruments Already Exist. A working document
+  to expect. Anchored on the two sample cases already developed (John, 68, and
+  Ferritin 24) and on the doctrinal ground of The Instruments Already Exist. A working document
   for jurists, to be adapted by counsel with the jurisdictional expertise the resource
   does not claim.
 last_revised: December 2026
@@ -3880,11 +3881,11 @@ title: A Litigation Brief for Physiological Rights
 
 # A Litigation Brief for Physiological Rights
 
-*How the claim is filed. Standing, justiciability, remedies, and the defenses to expect. Anchored on the two sample cases (Ferritin 24, John, 68) and on the doctrinal ground of The Instruments Already Exist. A working document for jurists, to be adapted by counsel with the jurisdictional expertise the resource does not claim.*
+*How the claim is filed. Standing, justiciability, remedies, and the defenses to expect. Anchored on the two sample cases (John, 68, and Ferritin 24) and on the doctrinal ground of The Instruments Already Exist. A working document for jurists, to be adapted by counsel with the jurisdictional expertise the resource does not claim.*
 
 This resource is written by a clinician-adjacent researcher, not by a jurist. This document is a proto-brief, offered as material for those who do the doctrinal and litigation work. Nothing here substitutes for the jurisdictional adaptation, procedural drafting, and strategic assessment that only counsel with a live matter can supply. What is offered is a map of the claim, its defensible perimeter, the defenses that will be raised against it, and the precedent architecture already in place to support it.
 
-The two sample cases anchor the argument in patients whose files a jurist can visualise. [Ferritin 24: A Model Case](/critique/ferritin-24-a-model-case/) develops the ordinary iron-insufficiency case in a menstruating woman whose parameter was never ordered. [John, 68: A Model Case](/critique/john-68-a-model-case/) develops the multi-parameter cognitive-decline case in an elderly man whose six substrate deficits were never examined and whose "early Alzheimer's" diagnosis rested on that omission. The doctrinal foundation is developed in [The Instruments Already Exist](/definitions/the-instruments-already-exist/). The polemical position is developed in [Rights-Based Medicine vs Evidence-Based Medicine](/definitions/rights-based-vs-evidence-based/).
+The two sample cases anchor the argument in patients whose files a jurist can visualise. [John, 68: A Model Case](/critique/john-68-a-model-case/) develops the multi-parameter cognitive-decline case in an elderly man whose six substrate deficits were never examined and whose "early Alzheimer's" diagnosis rested on that omission. It is the shape of a first-wave filing. [Ferritin 24: A Model Case](/critique/ferritin-24-a-model-case/) develops the ordinary iron-insufficiency case in a menstruating woman whose parameter was never ordered. Ferritin is the one parameter on which the threshold has moved, and Jane's file is the demonstration of what that movement revealed. The doctrinal foundation is developed in [The Instruments Already Exist](/definitions/the-instruments-already-exist/). The polemical position is developed in [Rights-Based Medicine vs Evidence-Based Medicine](/definitions/rights-based-vs-evidence-based/).
 
 The rest of the piece assumes those pieces have been read.
 
@@ -3936,7 +3937,7 @@ The reply is that the court is not being asked to design the health system. It i
 
 The reply, developed in General Comment 3 (1990) and reinforced in General Comment 14 (2000), is that a **minimum core** of obligations is immediate and not subject to progressive realisation. General Comment 14, at paragraph 43, identifies core obligations including provision of essential drugs (as defined by the WHO Model List) and equitable distribution of health facilities and services. Testing and correcting a documented deficiency in a substance on the Model List, at cost trivial relative to any State health budget, sits inside the minimum core, not inside the progressively-realizable zone. The doctrine has been developed extensively in Colombian, Indian, and Brazilian jurisprudence.
 
-Additional considerations. The claim can be framed at the level where scientific consensus is unambiguous (ferritin below 15, 25-OH-D below 20 ng/mL, homocysteine above 15 μmol/L). The contested-threshold zone can be reserved for later litigation. This scoping choice removes the "the parameters are contested" defense from the first wave of cases.
+Additional considerations. The claim can be framed at the level where scientific consensus is unambiguous (ferritin at or below 30 μg/L since the 2026 guidelines of the American Society of Hematology, 25-OH-D below 20 ng/mL, homocysteine above 15 μmol/L).{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} The contested-threshold zone can be reserved for later litigation. This scoping choice removes the "the parameters are contested" defense from the first wave of cases.
 
 ---
 
@@ -3992,9 +3993,11 @@ The reply is that TAC dismissed this argument directly. The Constitutional Court
 
 **Defense six: the parameters are contested.**
 
-The State will argue that the functional thresholds proposed by the claimant (ferritin 30 rather than 15, 25-OH-D 40 ng/mL rather than 20, homocysteine 8 rather than 15) are contested in the scientific literature, and that a court is not competent to arbitrate the scientific debate.
+The State will argue that the functional thresholds proposed by the claimant (ferritin 50 or more rather than 30, 25-OH-D 40 ng/mL rather than 20, homocysteine 8 rather than 15) are contested in the scientific literature, and that a court is not competent to arbitrate the scientific debate.
 
-The reply is scoping. The claim can be framed at the level where the scientific consensus is unambiguous: ferritin below 15 in a symptomatic menstruating woman, 25-OH-D below 20 ng/mL, homocysteine above 15 μmol/L, Omega-3 Index below 4 %. These thresholds are not contested. The claim, framed in the uncontested zone, is defensible on the scientific merits at every jurisdiction. The contested zone follows the first wave, once the doctrinal architecture has been established.
+The reply is scoping. The claim can be framed at the level where the scientific consensus is unambiguous: ferritin at or below 30 μg/L, the threshold the American Society of Hematology adopted in 2026 for menstruating individuals and adults generally,{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} 25-OH-D below 20 ng/mL, homocysteine above 15 μmol/L, Omega-3 Index below 4 %. These thresholds are not contested. The claim, framed in the uncontested zone, is defensible on the scientific merits at every jurisdiction. The contested zone follows the first wave, once the doctrinal architecture has been established.
+
+The scoping has a cost that the claimant should see clearly. The uncontested zone is, by definition, the zone the system already accepts. On iron, the floor itself has moved: in 2026 the specialty society raised it from 15 to 30. A case that pleads only ferritin at or below 30 pleads what the specialty has already conceded, and what the State can concede by changing the number on the printout and nothing else it does. The floor wins cases. It does not, on its own, name the right. The scoping is therefore a sequencing device, not the object of the litigation. A first-wave file should combine an uncontested anchor with parameters the system does not look at (methylmalonic acid, red-cell magnesium, the Omega-3 Index), so that what the court orders is a change in what is examined, not only the correction of what was already visible. John's file has this shape: a 25-OH-D of 18 ng/mL and a homocysteine of 18 μmol/L sit inside the uncontested zone, the rest of his workup was never ordered. Jane's ferritin of 24 now sits inside the floor; her file is the case the system can concede, which is why it demonstrates the frame rather than carrying the first wave.
 
 **Defense seven: this is a legislative or regulatory matter, not a judicial one.**
 
@@ -4034,11 +4037,11 @@ The following precedents form the architecture on which the physiological rights
 
 **Venue selection.** In the first wave, litigate where the doctrinal ground is prepared. South Africa (TAC methodology directly applicable), Colombia (tutela mechanism, T-760 architecture), Brazil (individual pharmaceutical order jurisprudence), India (PIL tradition). Second wave: European Court of Human Rights on Article 8 grounds building on Urgenda methodology; Council of Europe Committee of Social Rights on Article 11 grounds. Third wave: Canadian Section 7, French constitutional review, other jurisdictions in which the doctrine requires extension of existing lines rather than direct application.
 
-**Class construction.** Individual claims are procedurally lighter and produce narrower jurisprudence. Class claims produce broader precedent but require more organisational infrastructure and evidentiary preparation. Public interest litigation combines the two in jurisdictions that permit it. A first-wave litigation strategy might file one individual case (Jane) and one class or PIL case (a cognitive-decline class on John's model), coordinated so that the individual case establishes the doctrinal foundation and the class case extends it.
+**Class construction.** Individual claims are procedurally lighter and produce narrower jurisprudence. Class claims produce broader precedent but require more organisational infrastructure and evidentiary preparation. Public interest litigation combines the two in jurisdictions that permit it. A first-wave litigation strategy might file one individual case on John's shape (an uncontested anchor together with parameters never ordered) and one class or PIL case on the systematic failure to order ferritin in symptomatic menstruating women, a failure that does not depend on any threshold and on which the specialty literature has already supplied the scientific record. The individual case establishes the doctrinal foundation; the class case extends it.
 
-**Timing.** Litigate after regulatory failure, not before. Courts prefer to see administrative pathways exhausted. Litigate when the scientific consolidation is unambiguous in the frame of the claim (ferritin below 15, D below 20 ng/mL, etc.); the contested-threshold litigation follows. Coordinate with public communication strategy: a well-timed media presence around a filing multiplies its doctrinal impact.
+**Timing.** Litigate after regulatory failure, not before. Courts prefer to see administrative pathways exhausted. Litigate when the scientific consolidation is unambiguous in the frame of the claim (ferritin at or below 30, D below 20 ng/mL, etc.); the contested-threshold litigation follows. The floor is the point of entry, not the destination. Coordinate with public communication strategy: a well-timed media presence around a filing multiplies its doctrinal impact.
 
-**Evidentiary preparation.** Expert affidavits from clinicians who understand the functional-threshold argument and can articulate it to a court unfamiliar with the physiology. Comparative documentation from jurisdictions where the correction is standard practice. Cost-benefit modelling in the form courts of the venue accept. Patient testimony calibrated to the doctrinal question (Jane's file, John's family's account). Documentation of the funding architecture argument, drawing on the RBM piece and its underlying sources.
+**Evidentiary preparation.** Expert affidavits from clinicians who understand the functional-threshold argument and can articulate it to a court unfamiliar with the physiology. Comparative documentation from jurisdictions where the correction is standard practice. Cost-benefit modelling in the form courts of the venue accept. Patient testimony calibrated to the doctrinal question (John's family's account, Jane's file). Documentation of the funding architecture argument, drawing on the RBM piece and its underlying sources.
 
 **Coalition building.** The strongest cases are brought by coalitions: a patient claimant, a public interest organisation, an academic clinical group, a human rights body as amicus, patient advocacy organisations for outreach. The composition of the coalition is a doctrinal signal to the court about the seriousness of the claim.
 
@@ -5308,8 +5311,9 @@ title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
 ====FILE: _critique/ferritin-24-a-model-case.md====
 ---
 description: A composite patient, drawn from documented practice. What she was owed,
-  what she received, what she would plead, and where she would win. A working brief
-  for jurists reading this resource.
+  what she received, what she would plead, and where she would win. Ferritin is the
+  one parameter on which the threshold has moved; her file shows what appeared when
+  it did. A working brief for jurists reading this resource.
 last_revised: December 2026
 layout: default
 related:
@@ -5327,7 +5331,7 @@ title: 'Ferritin 24: A Model Case'
 
 # Ferritin 24: A Model Case
 
-*A composite patient, drawn from documented practice. What she was owed, what she received, what she would plead, and where she would win. A working brief for jurists reading this resource.*
+*A composite patient, drawn from documented practice. What she was owed, what she received, what she would plead, and where she would win. Ferritin is the one parameter on which the threshold has moved; her file shows what appeared when it did. A working brief for jurists reading this resource.*
 
 Jane is thirty-eight. She teaches. She has two children. For eighteen months she has been fatigued in a way that sleep does not address. She has palpitations at rest. Her thinking has slowed enough that she notices. Her hair is thinner than it was two years ago. She wakes tired. She works. She waits.
 
@@ -5415,13 +5419,27 @@ The jurisdictional map is not a prediction of outcomes. It is a map of the doctr
 
 ---
 
+## A threshold that has moved
+
+Ferritin is the one parameter on which the frame has already given way. In 2021, scientists at the US CDC, working from NHANES, placed the onset of iron-deficient erythropoiesis in non-pregnant women at a ferritin of about 25 μg/L, and recalled that the WHO threshold of 15 had been "developed on the basis of expert opinion".{% include cite.html id="mei-2021" ex="abstract" %} The same year, the *Lancet* seminar on iron deficiency argued for 30.{% include cite.html id="pasricha-2021" ex="abstract" %} In 2026 the American Society of Hematology made it a guideline: a ferritin of 30 μg/L or less for the diagnosis of iron deficiency in menstruating individuals and in adults generally, and a recommendation against the threshold of 15.{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} In the diagnostic-accuracy data the panel pooled, the old threshold detected 41 % of iron-deficient adults.{% include cite.html id="ash-2026-iron" ex="accuracy" %} For decades, the number printed on the report missed most of the people it was meant to find.
+
+The panel's own figures leave room above the new line. At 30, the pooled sensitivity was 0.67; at 50, it was 0.89. The panel chose 30 over 50 out of concern for false positives and for the thin data on clinical outcomes, not because 50 failed to detect deficiency.{% include cite.html id="ash-2026-iron" ex="accuracy,fifty" %} The argument of the [iron](/rights/iron/) fiche for functional targets above the diagnostic threshold stands where it stood.
+
+This changes what Jane's file is for. At 24 μg/L, she now sits below the threshold her own specialty society recommends: her diagnosis is no longer an argument, it is the guideline. Written as the ordinary case, her file now also stands as a precedent, the parameter on which the general claim of this resource, that thresholds are set where the absence becomes invisible, has been tested once, and held. One threshold moved, and a hidden population appeared.
+
+It also shows the limit of a case built on a single threshold. The system can concede Jane's diagnosis by changing a number on the printout, and change nothing else it does. The guideline says what to call the value once it is measured; when to measure it was left out of its scope.{% include cite.html id="ash-2026-iron" ex="screening" %} What the right has still to name lies where no threshold has moved, and where many parameters have no routine test to move at all: red-cell magnesium, methylmalonic acid, the Omega-3 Index, choline (see [The Workup They Do Not Order](/critique/the-workup-they-do-not-order/)). On those parameters nobody is catching up, and the arithmetic of [The Textbook Body](/editorials/the-textbook-body/) says they rarely fall one at a time. That is the ground of [John, 68](/critique/john-68-a-model-case/).
+
+A note for counsel. Jane's claim is now the easiest to win and the least transformative to obtain. Its strongest element is the omission (three consultations, no ferritin ordered), which no threshold reaches. The [litigation brief](/definitions/a-litigation-brief/) builds the first wave on John's shape, an uncontested anchor together with parameters never ordered.
+
+---
+
 ## Why this case, and not another
 
 Ferritin 24 was chosen because it is pedestrian. Jane's file is not a rare disease at the frontier of pharmacogenomics. It is not a contested condition with an ambiguous evidence base. It is not a case that turns on interpretation of a disputed guideline. It is the ordinary case: a symptomatic person whose physiological substrate is measurably below the range at which her body works, whose measurement is available, whose correction is available, whose right to that correction sits inside instruments already ratified by the States in which she lives.
 
 If the physiological rights argument cannot carry Jane's case, it cannot carry any case. If it can carry Jane's, the class of cases it carries is vast. There are hundreds of millions of Janes. Their files are open in every clinic in the world. The doctrinal work required to move from one Jane to the population of Janes is the work this resource is written to invite.
 
-Jane is a composite. Every element of her file is drawn from documented clinical practice. Nothing about her is invented except the combination of the details into one person. She could be filed tomorrow. The instruments already exist. The frame within which her claim becomes visible already exists. What is missing is the ally who will file her.
+Jane is a composite. Every element of her file is drawn from documented clinical practice. Nothing about her is invented except the combination of the details into one person. Her claim could be drafted tomorrow. The instruments already exist. The frame within which her claim becomes visible already exists. What is missing is the ally who will file her.
 ====END: _critique/ferritin-24-a-model-case.md====
 
 ====FILE: _critique/if-you-trust-the-matrix-trust-all-of-it.md====
@@ -7727,7 +7745,7 @@ The tool is honest. Its routine institutional use is not.
 
 The World Health Organization's cutoff for iron deficiency in non-pregnant adult women is a serum ferritin of **15 µg/L**. Many clinical laboratories print reference ranges that start below this: 10, 12 µg/L, depending on the platform and the population that generated the interval. In routine primary care, ferritin is often the only marker of the panel actually ordered. Transferrin saturation, soluble transferrin receptor, CRP to correct for the inflammatory rise of ferritin, reticulocyte haemoglobin. These are technically available; they are also, in most non-specialist settings, not requested.
 
-The scientific literature has been arguing for higher functional thresholds for over a decade. Mei and colleagues at the US CDC (*Lancet Haematology*, 2021) proposed **25 µg/L** for non-pregnant women, on the basis of the value at which haemoglobin and soluble transferrin receptor begin to shift{% include cite.html id="mei-2021" ex="abstract" %}. Pasricha and coauthors, in the *Lancet* 2021 seminar on iron deficiency, argue for **30 µg/L** as the diagnostic threshold, and several national gastroenterology and haematology guidelines have quietly adopted this figure. Auerbach and colleagues, from the clinical practice of intravenous iron therapy, have argued that symptomatic iron deficiency without anaemia often requires treatment at ferritin values up to **50 µg/L**, sometimes higher in athletes and menstruating women whose functional demand is elevated. In restless legs syndrome, the International Restless Legs Study Group task force considers oral iron at ferritin up to **75 µg/L**, and intravenous iron below 300{% include cite.html id="allen-rls-2018" ex="abstract" %}. In cognitive and mood symptoms, several smaller studies point to functional improvement above **100 µg/L**.
+The scientific literature has been arguing for higher functional thresholds for over a decade. Mei and colleagues at the US CDC (*Lancet Haematology*, 2021) proposed **25 µg/L** for non-pregnant women, on the basis of the value at which haemoglobin and soluble transferrin receptor begin to shift{% include cite.html id="mei-2021" ex="abstract" %}. Pasricha and coauthors, in the *Lancet* 2021 seminar on iron deficiency, argue for **30 µg/L** as the diagnostic threshold, and several national gastroenterology and haematology guidelines have quietly adopted this figure. In 2026 the American Society of Hematology did so openly, for adults and for menstruating individuals, and recommended against 15.{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} Auerbach and colleagues, from the clinical practice of intravenous iron therapy, have argued that symptomatic iron deficiency without anaemia often requires treatment at ferritin values up to **50 µg/L**, sometimes higher in athletes and menstruating women whose functional demand is elevated. In restless legs syndrome, the International Restless Legs Study Group task force considers oral iron at ferritin up to **75 µg/L**, and intravenous iron below 300{% include cite.html id="allen-rls-2018" ex="abstract" %}. In cognitive and mood symptoms, several smaller studies point to functional improvement above **100 µg/L**.
 
 The distance between the routine cutoff (10–15) and the functional thresholds proposed by the specialty literature (30–100) is where the failure of the test lives. It is not a failure of biochemistry. It is a failure of interpretation.
 
