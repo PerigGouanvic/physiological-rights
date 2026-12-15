@@ -1,0 +1,267 @@
+# Questionnaire de révision
+
+Document évolutif, transmis d'une session à l'autre. Créé le 15 décembre 2026 à partir du plan de révision à la chaîne (`plan-chaine.md`), des journaux de révision (`journal/`), du rapport d'analyse du 24 novembre (`_audit/2026-11-24-analyse-ensemble-du-site.md`) et des chantiers du 15 décembre.
+
+## Mode d'emploi
+
+**Pour Perig.** Les blocs sont dans l'ordre où les réponses déterminent la suite : le bloc A conditionne tout le reste, le bloc B conditionne les révisions de pages, et ainsi de suite. Répondre par petits bouts, dans n'importe quel ordre à l'intérieur d'un bloc. Pour répondre : cocher une case (`[x]`), ou écrire après « Réponse : ». Une phrase suffit. Le document peut être modifié directement sur GitHub, depuis le téléphone.
+
+**Pour Claude, en début de session.** Lire ce seul fichier, pas les journaux en entier. Ouvrir un fichier cité seulement pour la question en cours. Après chaque réponse de Perig :
+1. appliquer la décision (ou noter pourquoi elle ne peut pas encore l'être) ;
+2. passer la question en « ✅ appliqué le <date> (<commit>) » ou « 🕓 décidé, à appliquer » ;
+3. reporter dans `decisions-style.md` toute décision qui vaut pour l'ensemble du site ;
+4. pousser dans `main`.
+
+Ne pas rouvrir une question tranchée. Une seule chose à la fois.
+
+---
+
+## Bloc A. Le cadre (détermine tout le reste)
+
+### A1. Méthode de révision
+Le mode chaîne (27 novembre) : Claude fait seul une passe complète sur une page (anglais, français, vérification des faits, citations dans leur langue officielle), et ne remonte que cinq points au plus qui demandent ton jugement. Tu reçois la page d'une traite et tu valides.
+- [ ] 1. On garde le mode chaîne tel quel.
+- [ ] 2. On le garde, avec moins de points par page (trois au plus).
+- [ ] 3. Autre chose.
+
+Réponse :
+
+### A2. Étendue de la version française (D8)
+Les fiches Rights font 2 000 à 6 500 mots chacune. La version française double le travail de relecture.
+- [ ] 1. Tout le site.
+- [ ] 2. Éditoriaux, définitions et critiques seulement ; les fiches Rights plus tard.
+- [ ] 3. Seulement les pages à la Une et les pages d'entrée.
+- [ ] 4. Pas de version française pour l'instant.
+
+Réponse :
+
+### A3. Emplacement des pages françaises
+Proposé pour Deficiency (PR #12) : fichier `fr/<collection>/<slug>.md`, adresse `/fr/<collection>/<slug>/`, lien croisé entre les deux versions. Les traductions automatiques ES/PT/IT pointent alors vers la version française quand elle existe.
+- [ ] 1. D'accord, on l'inscrit comme règle pour tout le site.
+- [ ] 2. Autre structure.
+
+Réponse :
+
+### A4. La médecine fondée sur les droits (RBM) comme porte d'entrée
+Le rapport du 24 novembre en fait la priorité n° 1 : une page fondatrice de la rights-based medicine (ses trois affirmations, le renversement de la charge de la preuve, ce qu'elle vérifie : l'état du corps), puis la relecture du site à travers elle. Deficiency a déjà été réorientée dans ce sens.
+- [ ] 1. Oui, la page RBM vient avant les autres révisions de fond.
+- [ ] 2. Oui, mais après le lot 1 des éditoriaux.
+- [ ] 3. Non, pas maintenant.
+
+Réponse :
+
+### A5. Sécurité
+Le rapport relève l'angle mort le plus coûteux : rien sur l'hyperkaliémie (potassium), rien sur la surcharge et l'hémochromatose (fer), des doses élevées sans garde-fou (thiamine, B12, hormones), rien sur l'arrêt des antidépresseurs ni sur les troubles alimentaires. Il propose d'intégrer la sécurité à l'argument (« un droit à la réplétion est un droit à une réplétion surveillée ») plutôt que d'ajouter des avertissements génériques.
+- [ ] 1. Un encadré « Limites et sécurité » standard sur chaque fiche Rights (apport maximal, contre-indications, interactions, test de surveillance).
+- [ ] 2. Une page transversale sur la réplétion sûre.
+- [ ] 3. Les deux.
+- [ ] 4. Seulement potassium, fer et hormones pour commencer.
+
+Réponse :
+
+### A6. Les nuances des sources
+Le rapport note que certaines pages durcissent ce que leurs sources disent avec prudence (« relatively insensitive » devient « insensitive », etc.), alors que le site reproche aux autres d'adoucir. Il propose une règle : citer la prudence telle quelle, et en tirer quand même les conséquences.
+- [ ] 1. D'accord, la règle s'applique à toutes les révisions.
+- [ ] 2. D'accord, et on la dit en une phrase dans À propos.
+- [ ] 3. Non.
+
+Réponse :
+
+### A7. Un auteur identifié
+Le rapport : « Un nom et trois lignes de présentation pèsent lourd pour les parcours juriste et clinicien. Si l'anonymat est un choix, l'expliquer en une phrase. » Touche aussi la déclaration sur l'IA (bloc C).
+- [ ] 1. Nom et courte présentation sur la page À propos.
+- [ ] 2. Anonymat, expliqué en une phrase.
+- [ ] 3. Autre.
+
+Réponse :
+
+---
+
+## Bloc B. L'architecture des pages (détermine quelles pages on révise)
+
+### B1. Décisions déjà prises le 27 novembre, jamais appliquées
+- [ ] D1 confirmée : Limits of Healthy Eating et No Universal Good Food fondues en une page ; Balanced Diet Ambiguities reste à part et sera étoffée ; Practical Illustrations retirée ; renvois vers The Physiological Rights Dispensary.
+- [ ] D2 confirmée : Inadequacy of the Right to Health fondue dans Deficiency (avec redirection) ; The Invisible Medical Emergency révisée et renvoyant à Deficiency ; Beyond the Right to Food en révision de fond (le supplément comme cas particulier de l'alimentation, directive 2002/46/CE).
+- [ ] Claude peut les appliquer.
+
+Réponse :
+
+### B2. The Ferritin Threshold (D3)
+Recommandation de Claude (27 novembre, renforcée par les recommandations ASH 2026) : la fondre dans la fiche Iron, en gardant ses deux apports propres (ce que les patients savent déjà, la catégorie que le bilan ne nomme pas), avec une redirection.
+- [ ] 1. Fondre dans Iron.
+- [ ] 2. Garder à part.
+
+Réponse :
+
+### B3. The False Negative of Serum Potassium (D4)
+- [ ] 1. Fondre dans la fiche Potassium.
+- [ ] 2. Garder à part.
+
+Réponse :
+
+### B4. The Textbook Body et You Are Not the Exception (D5)
+Les deux pages défendent la même thèse avec deux calculs différents (cinq carences et une chance sur 5 000 d'en avoir une seule, contre trois carences et une chance sur 1 000 d'être adéquat partout). Proposition : The Textbook Body devient la porte d'entrée de la thèse, You Are Not the Exception y est fondue. Otherwise Healthy et The Life We Call Normal restent à part.
+- [ ] 1. Fondre.
+- [ ] 2. Garder les deux, mais harmoniser le calcul.
+
+Réponse :
+
+### B5. Les trois rapports de cas de 2025 (D6)
+197 à 234 mots, sans source.
+- [ ] 1. Les réécrire sur le modèle de Ferritin 24 et John, 68.
+- [ ] 2. Les fondre dans les fiches Rights.
+- [ ] 3. Les retirer.
+
+Réponse :
+
+### B6. Les pages qui ne sont qu'une annonce (D7)
+International Recommendations, Legal Texts, Thematic Bibliography. Le rapport propose de déplacer les textes juridiques vers Currents et de générer la bibliographie à partir du système de sources.
+- [ ] 1. Les retirer de la navigation.
+- [ ] 2. Les remplir comme proposé.
+
+Réponse :
+
+### B7. AI as the Mirror (3 717 mots)
+La page attend une décision sur la transcription Perplexity.
+- [ ] 1. Publier la transcription en entier, en annexe.
+- [ ] 2. Réduire la page.
+
+Réponse :
+
+---
+
+## Bloc C. La déclaration sur l'IA (dépend de A7)
+
+Ton intention (15 décembre) : le site parle pour toutes les personnes qui reviennent du médecin avec « tout est beau » et qui sentent que quelque chose ne va pas. Si l'on pouvait réunir toutes ces personnes pour écrire la ressource, ce serait fait. Il faut commencer quelque part : l'IA a rendu possible, pour une seule personne, un travail qui aurait demandé une équipe pendant des mois. Toutes les contributions sont bienvenues. Aujourd'hui, la seule déclaration est la question défensive de la FAQ (« How can I trust it? »).
+
+### C1. Où
+- [ ] 1. Une page dédiée (*How this resource was made* ou *Who this speaks for*), avec une réponse courte dans la FAQ qui y renvoie et une phrase dans À propos.
+- [ ] 2. Seulement la FAQ, réécrite.
+
+Réponse :
+
+### C2. Les formules « tout est beau »
+Variantes proposées de mémoire, à confirmer ou remplacer par de vraies formules tirées du corpus Reddit quand le serveur de la base de connaissance sera disponible (AskDocs, Anemic, B12_Deficiency, CFS). Cocher celles à garder.
+- [ ] *"Your results are normal."* / « Votre bilan est normal. »
+- [ ] *"Everything came back fine."* / « Tout est beau. »
+- [ ] *"Your bloodwork is perfect."*
+- [ ] *"There's nothing on the tests."* / « Vous n'avez rien. »
+- [ ] *"It's probably stress."* / « C'est le stress. »
+- [ ] *"It's your age."* / « C'est l'âge. »
+- [ ] Aller les chercher dans le corpus Reddit avant d'écrire.
+
+Réponse :
+
+### C3. Le dispositif de vérification des sources
+Chiffres mesurés le 15 décembre : 713 fiches de sources, 893 extraits verbatim, environ 1 700 appels de citation dans les pages, 657 sources vérifiées contre les registres de rétractations et de corrections (Crossref, Europe PMC). Chaque fiche dit ce qui a été réellement lu (résumé ou texte intégral), où se trouve l'extrait, surligne les phrases clés, et ajoute une note de contexte quand il le faut. L'audit a trouvé et corrigé de vraies erreurs (fiche fer : 10 liens PubMed sur 15 étaient faux).
+- [ ] 1. Décrire le dispositif avec ses chiffres.
+- [ ] 2. Dire aussi publiquement que l'audit a corrigé des erreurs, avec un exemple.
+- [ ] 3. Dire que l'audit n'est pas terminé, et lesquelles des pages ne sont pas encore passées.
+
+Réponse :
+
+### C4. Langues
+- [ ] 1. Anglais et français dès le départ.
+- [ ] 2. Anglais d'abord.
+
+Réponse :
+
+---
+
+## Bloc D. Publications en attente
+
+### D1. PR #12 : Deficiency as a Rights Violation (révisée, version française, sélecteur de langue)
+Validée par toi le 27 novembre (« Go »), jamais fusionnée. Le journal propose trois versions d'un passage sur le bilan de routine, à valider (`journal/deficiency-as-rights-violation.md`).
+- [ ] 1. Fusionner telle quelle.
+- [ ] 2. Me montrer d'abord la page entière, avec le passage sur le bilan en version 3.
+
+Réponse :
+
+### D2. PR #11 : rapport d'analyse du 24 novembre
+Le rapport a été versé dans `main` le 15 décembre (`_audit/2026-11-24-analyse-ensemble-du-site.md`).
+- [ ] Fermer la PR #11.
+
+---
+
+## Bloc E. Éditoriaux déjà révisés, en attente de ta lecture
+
+Chaque page a une passe complète (anglais et français) dans son journal. Chaque point ci-dessous a une proposition de Claude, déjà appliquée dans la version révisée. Cocher « d'accord » ou écrire l'alternative.
+
+### E1. Practicing the Physiological Right in an Ordinary Life (`journal/practicing-the-right-in-an-ordinary-life.md`)
+- [ ] Stoïciens : la phrase sur l'attention comme « retour » vient plutôt de la pleine conscience moderne ; remplacée par Épictète (*Entretiens* IV, 12) et Marc Aurèle (*Pensées* VI, 11). D'accord ?
+- [ ] Honte : *Care of Self* et *The Fall of Hygiene* ne parlent pas de honte ; la première phrase est réécrite. La seconde (« retired the reasons for shame ») est gardée. D'accord ?
+- [ ] Mémoire : « literally unavailable to memory » devient « fades from memory, or memory rewrites it » (Conway et Ross, 1984). D'accord ?
+- [ ] Chutes : trois retirées, trois gardées. D'accord ?
+- [ ] Point de vue : « the author of these lines » (gallicisme) gardé. Ou « and so do I » ?
+- [ ] Page validée dans son ensemble.
+
+Réponse :
+
+### E2. The Tragedy of Diagnosis (`journal/the-tragedy-of-diagnosis.md`)
+- [ ] Calcification coronaire : les essais (VitaK-CAC 2026, AVADEC 2024) montrent un ralentissement, pas une régression ; la phrase est réécrite. Sauf si tu as une source de régression chez l'humain.
+- [ ] MTHFR et hémochromatose : le chiffre de 90 % est introuvable ; la surcharge touche les homozygotes C282Y, pas les porteurs. Réécrit. D'accord ?
+- [ ] Calibration : Bredesen (dix cas sans témoins) devient « has been reported », etc. Trop timide ?
+- [ ] « Her Krebs cycle » : les substrats cités ne sont pas ceux du cycle de Krebs ; remplacé par « ordinary physiology, the kind the textbook diagram leaves out ». D'accord ?
+- [ ] Chutes et ton : « pushed by charlatans » retiré, trois phrases fortes gardées. D'accord ?
+- [ ] Page validée dans son ensemble.
+
+Réponse :
+
+### E3. Ethical Limits of RCTs (`journal/ethical-limits-of-rcts.md`)
+- [ ] Helsinki §33 : l'argument ne tient que si la correction d'un déficit documenté compte comme intervention avérée ; la prémisse est rendue explicite. D'accord ?
+- [ ] Nuremberg : le principe 5 parle de « death or disabling injury ». Garder les principes 4 et 5, ou seulement le 4 ?
+- [ ] Principe de précaution : « directly » retiré, Rio ajouté. Ajouter une phrase qui reconnaît que l'analogie sera contestée ?
+- [ ] Observation générale 14 : paragraphe 47 ajouté. D'accord ?
+- [ ] Chutes : garder les deux, ou une seule ?
+- [ ] Page validée dans son ensemble.
+
+Réponse :
+
+---
+
+## Bloc F. Révisions à reprendre (dépendent des blocs A et B)
+
+- [ ] F1. You Are Not the Exception : en pause depuis le 27 novembre ; dépend de B4. À relire d'un seul tenant avant de finir.
+- [ ] F2. This Resource IS Indeed Intended to Diagnose : passe interrompue, à relancer. Vérifier la cohérence avec « This is not a diagnosis » (You Are Not the Exception) et avec la sécurité (A5).
+- [ ] F3. Lot 1 des éditoriaux, dans l'ordre du plan : Proposed Reforms, The Store That Sells the Right, No One Is Coming, Interventions That Show Themselves, The Physiological Rights Dispensary, God Does Not Fund Research, A Second Medical Nemesis, The Life We Call Normal, The Seventy Years Task Force. L'ordre convient ?
+
+Réponse :
+
+---
+
+## Bloc G. Petites contradictions relevées par le rapport
+
+Corrections de forme ou de fait, sans enjeu de fond.
+- [ ] G1. Claude peut corriger seul : potassium ancestral (6 000/500 = 12, pas « 10:1 »), vitamine E (84 % contre 93 % pour le même groupe), choline (revue de 2006 présentée comme actuelle), « eugenic subject » dans Two Doses, One Molecule.
+- [ ] G2. The Seventy Years Task Force mêle références réelles et institutions inventées : ajouter un encadré « fiction » en tête ?
+- [ ] G3. Self-Medication as a Codified Right : aucun instrument ne nomme l'auto-médication ; « déduit de » plutôt que « codified » ?
+- [ ] G4. Intentions prêtées (« both know, both do nothing », « structured to withhold », « has chosen not to ») alors que le site dit « architecture, pas conspiration » : harmoniser vers l'architecture ?
+- [ ] G5. Vitamine E : la page recommande les produits de Barrie Tan tout en signalant ses intérêts commerciaux. Retirer la recommandation ?
+
+Réponse :
+
+---
+
+## Bloc H. Suites de la conversation Kagi (15 décembre)
+
+Détail dans `_audit/2026-12-15-jane-precedent.md`.
+- [ ] H1. Cadrage « erreur diagnostique » (OMS) pour Jane, alors que la page dit « not medical error, the problem is the frame ». Conciliable si l'erreur est produite par le cadre. L'ajouter ?
+- [ ] H2. Soumission à la Rapporteuse spéciale sur le droit à la santé (vérifier d'abord la nomination de Mariângela Simão).
+- [ ] H3. No One Is Coming : une phrase qui distingue la position structurelle d'une profession de la liberté d'agir du clinicien.
+- [ ] H4. Documents prêts à l'emploi pour un juriste (lettre de mise en demeure, liste de pièces du dossier médical, squelette de requête, modèle de coût).
+
+Réponse :
+
+---
+
+## Bloc I. Ménage du dépôt
+
+- [ ] I1. Fusionner dans `main` les deux branches récentes : `claude/pensive-mccarthy-yk77xn` (Cathcart 1981 et Bee 1980 lus, registre des documents) et `claude/fervent-dirac-qoah7u` (notes Science & Vie sur les statines).
+- [ ] I2. Les branches anciennes n'ont plus d'historique commun avec `main` (réécrit début décembre). Les notes de révision et le rapport du 24 novembre ont été versés dans `main` le 15 décembre. Il reste hors de `main` :
+  - la version révisée de Deficiency et sa page française (PR #12, voir D1) ;
+  - dans `audit/references-2026-11`, le dossier `_audit/references/` (premier audit des références, 13 novembre, probablement remplacé par le système `_sources/`). Le verser dans `main` comme archive ?
+  - environ 70 fichiers qui diffèrent de `main` dans chaque branche, très probablement d'anciennes versions des pages. Non vérifié fichier par fichier.
+
+  Supprimer les branches une fois ces points réglés ?
+
+Réponse :

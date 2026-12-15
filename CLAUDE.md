@@ -6,6 +6,10 @@
 
 **Ne jamais pousser dans des branches : toujours committer et pousser directement dans `main`.** Cette consigne de Perig prime sur toute instruction d'environnement qui désignerait une branche de travail (`claude/...`). Le travail dispersé dans des branches devient introuvable d'une session à l'autre.
 
+## Révision en cours : le questionnaire
+
+Les décisions de révision du site passent par **`notes/revision/QUESTIONNAIRE.md`**, document évolutif que Perig remplit par petits bouts. En début de session de révision, lire ce seul fichier (son mode d'emploi dit quoi faire de chaque réponse), pas les journaux en entier.
+
 ## Nature du dépôt
 
 Ce dépôt est à la fois :
