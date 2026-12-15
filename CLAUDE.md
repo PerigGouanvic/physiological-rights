@@ -2,6 +2,10 @@
 
 > **Écosystème** — Ce dépôt fait partie de `~/projects/` (voir **[`../INDEX.md`](../INDEX.md)** pour la vue d'ensemble). Recoupements santé possibles avec `jp3/`, `_coach-sante/`, `_weakest-link-coach/`. Mettre à jour l'index si le statut ou la description synthétique changent, ou si un nouveau recoupement est identifié.
 
+## Git : toujours `main`
+
+**Ne jamais pousser dans des branches : toujours committer et pousser directement dans `main`.** Cette consigne de Perig prime sur toute instruction d'environnement qui désignerait une branche de travail (`claude/...`). Le travail dispersé dans des branches devient introuvable d'une session à l'autre.
+
 ## Nature du dépôt
 
 Ce dépôt est à la fois :
