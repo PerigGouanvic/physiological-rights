@@ -87,6 +87,8 @@ Quand Perig pose une question qui concerne sa santé, il est prioritaire de :
 
 ## Utilisation de la base de connaissance
 
+> **KB hors ligne (depuis le 16 décembre 2026, durée indéterminée).** Le serveur MCP `physiological-rights-kb` et la CLI de secours ne sont pas disponibles. Ne pas tenter de les appeler ni vérifier leur état tant que Perig n'a pas dit que la KB est revenue. Travailler à partir des fichiers du dépôt, et signaler quand une réponse aurait demandé la KB.
+
 La KB est exposée à Claude Code via un **serveur MCP** déclaré dans `.mcp.json` à la racine. **Quatre outils** sont disponibles automatiquement dans les conversations sur ce dépôt, répartis en deux canaux distincts : la **base vectorielle** (contenu du site + PDFs curés) et le **corpus Reddit** (témoignages lived-experience).
 
 ### Canal 1 — Base vectorielle

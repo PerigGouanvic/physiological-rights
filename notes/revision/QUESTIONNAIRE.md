@@ -14,6 +14,10 @@ Document évolutif, transmis d'une session à l'autre. Créé le 15 décembre 20
 
 Ne pas rouvrir une question tranchée. Une seule chose à la fois.
 
+**Format des questions (16 décembre).** Claude pose les questions à Perig sous forme de fiches à cases à cocher (outil de questions interactives), un bloc à la fois, quatre questions au plus par fiche, puis reporte les réponses ici.
+
+**KB hors ligne (16 décembre, durée indéterminée).** Ne pas tenter d'appeler la base de connaissance ni vérifier son état avant que Perig dise qu'elle est revenue.
+
 ---
 
 ## Bloc A. Le cadre (détermine tout le reste)
@@ -141,7 +145,7 @@ Ton intention (15 décembre) : le site parle pour toutes les personnes qui revie
 Réponse :
 
 ### C2. Les formules « tout est beau »
-Variantes proposées de mémoire, à confirmer ou remplacer par de vraies formules tirées du corpus Reddit quand le serveur de la base de connaissance sera disponible (AskDocs, Anemic, B12_Deficiency, CFS). Cocher celles à garder.
+Variantes proposées de mémoire, à confirmer ou remplacer par de vraies formules tirées du corpus Reddit quand le serveur de la base de connaissance sera disponible (hors ligne depuis le 16 décembre pour une durée indéterminée : ne pas vérifier avant que Perig le dise) (AskDocs, Anemic, B12_Deficiency, CFS). Cocher celles à garder.
 - [ ] *"Your results are normal."* / « Votre bilan est normal. »
 - [ ] *"Everything came back fine."* / « Tout est beau. »
 - [ ] *"Your bloodwork is perfect."*
