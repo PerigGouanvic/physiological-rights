@@ -25,34 +25,34 @@ Ne pas rouvrir une question tranchée. Une seule chose à la fois.
 ### A1. Méthode de révision
 Le mode chaîne (27 novembre) : Claude fait seul une passe complète sur une page (anglais, français, vérification des faits, citations dans leur langue officielle), et ne remonte que cinq points au plus qui demandent ton jugement. Tu reçois la page d'une traite et tu valides.
 - [ ] 1. On garde le mode chaîne tel quel.
-- [ ] 2. On le garde, avec moins de points par page (trois au plus).
+- [x] 2. On le garde, avec moins de points par page (trois au plus).
 - [ ] 3. Autre chose.
 
-Réponse :
+Réponse : 2. ✅ appliqué le 16 décembre (règle inscrite dans `decisions-style.md`). Avec A2, la passe ne comprend plus le français.
 
 ### A2. Étendue de la version française (D8)
 Les fiches Rights font 2 000 à 6 500 mots chacune. La version française double le travail de relecture.
 - [ ] 1. Tout le site.
 - [ ] 2. Éditoriaux, définitions et critiques seulement ; les fiches Rights plus tard.
 - [ ] 3. Seulement les pages à la Une et les pages d'entrée.
-- [ ] 4. Pas de version française pour l'instant.
+- [x] 4. Pas de version française pour l'instant.
 
-Réponse :
+Réponse : 4. ✅ appliqué le 16 décembre (inscrit dans `decisions-style.md`, remplace la décision du 27 novembre sur les éditoriaux). Conséquences à trancher : la page française de Deficiency (D1) et les versions françaises déjà écrites dans les journaux du bloc E restent en réserve, non publiées ; C4 tombe probablement.
 
 ### A3. Emplacement des pages françaises
 Proposé pour Deficiency (PR #12) : fichier `fr/<collection>/<slug>.md`, adresse `/fr/<collection>/<slug>/`, lien croisé entre les deux versions. Les traductions automatiques ES/PT/IT pointent alors vers la version française quand elle existe.
-- [ ] 1. D'accord, on l'inscrit comme règle pour tout le site.
+- [x] 1. D'accord, on l'inscrit comme règle pour tout le site.
 - [ ] 2. Autre structure.
 
-Réponse :
+Réponse : 1. ✅ appliqué le 16 décembre (règle inscrite dans `decisions-style.md`, pour le jour où une page française sera publiée).
 
 ### A4. La médecine fondée sur les droits (RBM) comme porte d'entrée
 Le rapport du 24 novembre en fait la priorité n° 1 : une page fondatrice de la rights-based medicine (ses trois affirmations, le renversement de la charge de la preuve, ce qu'elle vérifie : l'état du corps), puis la relecture du site à travers elle. Deficiency a déjà été réorientée dans ce sens.
 - [ ] 1. Oui, la page RBM vient avant les autres révisions de fond.
-- [ ] 2. Oui, mais après le lot 1 des éditoriaux.
+- [x] 2. Oui, mais après le lot 1 des éditoriaux.
 - [ ] 3. Non, pas maintenant.
 
-Réponse :
+Réponse : 2. 🕓 décidé, à appliquer après le lot 1 (F3).
 
 ### A5. Sécurité
 Le rapport relève l'angle mort le plus coûteux : rien sur l'hyperkaliémie (potassium), rien sur la surcharge et l'hémochromatose (fer), des doses élevées sans garde-fou (thiamine, B12, hormones), rien sur l'arrêt des antidépresseurs ni sur les troubles alimentaires. Il propose d'intégrer la sécurité à l'argument (« un droit à la réplétion est un droit à une réplétion surveillée ») plutôt que d'ajouter des avertissements génériques.
