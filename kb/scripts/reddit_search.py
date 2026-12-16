@@ -30,7 +30,9 @@ REDDIT_DIR = KB_ROOT / "reddit"
 
 def iter_items(path: Path):
     """Yield JSON objects from a .zst NDJSON file, skipping decode errors."""
-    dctx = zstd.ZstdDecompressor()
+    # max_window_size: the Academic Torrents dumps are compressed with a 2 GB
+    # window (--long=31); the default limit would refuse them.
+    dctx = zstd.ZstdDecompressor(max_window_size=2**31)
     with path.open("rb") as f, dctx.stream_reader(f) as r:
         buf = io.BufferedReader(r, 1024 * 1024)
         for line in buf:

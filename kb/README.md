@@ -133,7 +133,35 @@ Ce corpus n'est pas une preuve. C'est du **témoignage** et de la **piste**. Sa 
 
 À manier avec la posture épistémique du dépôt (voir `CLAUDE.md`) : le témoignage anecdotique n'est pas subordonné à la revue par les pairs, il l'informe. Il n'est pas non plus une conclusion en soi.
 
-### Ce qui est disponible
+### Protocole v2 (décembre 2026) : archives torrent, base suppléments, pathologies à la demande
+
+Proposé pendant la mise hors ligne de la KB, pour reconstruire le corpus. Il remplace le téléchargement page à page par l'API Arctic Shift.
+
+**Source.** Les archives Pushshift découpées par subreddit qu'Academic Torrents héberge (« top 40k subreddits », reconditionnées par Watchful1). Un fichier par sub et par type : `<Sub>_submissions.zst`, `<Sub>_comments.zst`. Le client torrent ne télécharge que les fichiers demandés, jamais l'archive entière. On obtient l'historique complet, **commentaires compris**, ce que la v1 n'avait que pour 4 subs.
+
+**Base permanente.** `kb/reddit-subs.txt` : suppléments, nutriments, auto-expérimentation, alimentation. Les subs de pathologie (thyroïde, POTS, CFS, MCAS, migraine, fibromyalgie, etc.) n'y sont pas.
+
+**À la demande.** Un sub de pathologie se télécharge quand une fiche ou une question en a besoin, avec la même commande et `--subs`. Il n'entre pas dans la liste de base.
+
+```bash
+# 1. Télécharger à la main le .torrent le plus récent depuis Academic Torrents
+#    (chercher « subreddit comments submissions top 40k »), le poser dans kb/
+# 2. Voir ce que le torrent contient pour la base, avec les tailles
+kb/.venv/bin/python kb/scripts/reddit_torrent.py list kb/<archive>.torrent
+# 3. Télécharger la base (posts + commentaires)
+kb/.venv/bin/python kb/scripts/reddit_torrent.py fetch kb/<archive>.torrent
+# 4. À la demande
+kb/.venv/bin/python kb/scripts/reddit_torrent.py fetch kb/<archive>.torrent --subs Hashimotos,POTS
+```
+
+Il faut `aria2c` (`apt install aria2` ou `brew install aria2`). Les fichiers arrivent dans `kb/reddit/<Sub>_posts.jsonl.zst` et `<Sub>_comments.jsonl.zst`, les noms que `reddit_search.py` lit déjà. S'il existe déjà un fichier de la v1, il est renommé en `.api-backup`. Les dumps torrent sont compressés avec une fenêtre de 2 Go (`--long=31`) ; les lecteurs (`reddit_search.py`, `ingest_reddit.py`) l'acceptent désormais.
+
+**Limites.**
+- Les subs trop petits pour le top 40k ne sont pas dans le torrent. `list` les signale ; on les prend alors par l'API : `reddit_download.py <sub>`.
+- L'archive s'arrête à sa date de publication. Les mois plus récents ne sont pas couverts (l'API pourra compléter plus tard si besoin).
+- Les commentaires de `Supplements` ou `Nootropics` pèsent plusieurs Go compressés. Vérifier les tailles avec `list` avant `fetch`, ou passer `--kinds posts`.
+
+### Ce qui est disponible (v1, juillet 2026)
 
 - 67 subreddits, ~3.3 GB compressés, téléchargés en juillet 2026 via l'API Arctic Shift.
 - Posts pour tous, **commentaires** pour 4 subs seulement (`B12_Deficiency`, `CFS`, `MTHFR`, plus un). Les threads complets ne sont donc pas là pour la majorité.

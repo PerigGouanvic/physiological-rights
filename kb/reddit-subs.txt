@@ -1,0 +1,49 @@
+# Corpus Reddit : base permanente (protocole v2, décembre 2026)
+#
+# Règle : on garde ici les subs consacrés aux suppléments, aux nutriments
+# et à l'auto-expérimentation. Les subs consacrés à une pathologie
+# (thyroïde, POTS, CFS, MCAS, migraine, etc.) n'en font pas partie : on les
+# télécharge à la demande, quand une fiche ou une question en a besoin :
+#
+#   kb/.venv/bin/python kb/scripts/reddit_torrent.py fetch <torrent> --subs Hashimotos,POTS
+#
+# Un sub par ligne. Ce qui suit « # » est ignoré. Les noms sont comparés
+# sans tenir compte de la casse avec les fichiers du torrent ; ceux qui ne
+# sont pas dans le torrent (hors des 40 000 premiers subs) sont signalés et
+# peuvent être pris par l'API Arctic Shift (reddit_download.py).
+
+# Suppléments, piles, auto-expérimentation
+Supplements
+Nootropics
+StackAdvice
+Biohackers
+SelfHacking
+QuantifiedSelf
+Longevity
+Peptides
+
+# Nutriments
+VitaminD
+Magnesium
+Iron
+Zinc
+Selenium
+Iodine
+Choline
+Copper
+Boron
+omega3
+methylation
+MTHFR
+B12_Deficiency
+
+# Alimentation et protéines
+nutrition
+ScientificNutrition
+Protein
+whey
+CarnivoreDiet
+keto
+
+# Hormones (niveaux optimaux, non une pathologie)
+Testosterone

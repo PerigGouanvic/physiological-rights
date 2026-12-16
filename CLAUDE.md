@@ -100,7 +100,7 @@ Recherche hybride dense (embeddings Voyage `voyage-3`) + BM25 sur FTS5, rerankin
 
 ### Canal 2 — Corpus Reddit
 
-66 subreddits téléchargés dans `kb/reddit/` (3,3 Go de dumps `.jsonl.zst`), scannés en regex streaming sans index. Pas d'embedding, pas de reranking. C'est la voix des patients et des auto-expérimentateurs — leur façon de décrire une carence, un symptôme, une réponse (ou une absence de réponse) à la supplémentation, et ce que leur médecin leur a répondu.
+66 subreddits téléchargés dans `kb/reddit/` (3,3 Go de dumps `.jsonl.zst`), scannés en regex streaming sans index. **Protocole v2 proposé (décembre 2026)** : reconstruire le corpus à partir des archives torrent d'Academic Torrents, avec une base suppléments/nutriments (`kb/reddit-subs.txt`) et les subs de pathologie téléchargés seulement à la demande (`kb/scripts/reddit_torrent.py`, voir `kb/README.md`). Pas d'embedding, pas de reranking. C'est la voix des patients et des auto-expérimentateurs — leur façon de décrire une carence, un symptôme, une réponse (ou une absence de réponse) à la supplémentation, et ce que leur médecin leur a répondu.
 
 - **`kb_reddit_search(pattern, subs, kinds, limit, ...)`** — grep à la volée dans les dumps. Toujours passer `subs` (sinon scan complet des 3,3 Go, plusieurs minutes). Traiter les hits comme **leads et témoignages**, pas comme evidence.
 - **`kb_reddit_sources()`** — inventaire des subs téléchargés (taille, dernière modification) avant de choisir `subs`.

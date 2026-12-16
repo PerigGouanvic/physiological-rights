@@ -88,7 +88,7 @@ def _log(msg: str, log_path: Path) -> None:
 
 def iter_items(path: Path):
     """Yield JSON objects from a .zst NDJSON file, tolerating decode errors."""
-    dctx = zstd.ZstdDecompressor()
+    dctx = zstd.ZstdDecompressor(max_window_size=2**31)  # torrent dumps use --long=31
     with path.open("rb") as f, dctx.stream_reader(f) as r:
         buf = io.BufferedReader(r, 1024 * 1024)
         for line in buf:
