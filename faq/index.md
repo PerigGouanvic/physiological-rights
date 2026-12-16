@@ -80,7 +80,6 @@ By reading ferritin against a threshold of function rather than a threshold of a
 The phrase carries an ambiguity that has done substantial harm. In principle it names a diet that supplies all essential nutrients in adequate amounts. In practice it names whatever the current dietary guidelines describe, which have been shown to fall short on magnesium, potassium, iodine, vitamin D, several B-vitamins, and marine omega-3 in most of the populations that follow them. The phrase does the work of closing the question of adequacy without answering it.
 
 - [The ambiguities of the balanced diet](/critique/balanced-diet-ambiguities/)
-- [The limits of healthy eating](/critique/limits-of-healthy-eating/)
 - [No universal good food](/critique/no-universal-good-food/)
 - [The hunger we don't see](/critique/the-hunger-we-dont-see/)
 

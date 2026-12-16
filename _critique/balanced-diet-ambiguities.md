@@ -13,6 +13,8 @@ related:
   url: /critique/no-universal-good-food/
 - title: No One Is Coming
   url: /editorials/no-one-is-coming/
+- title: The Physiological Rights Dispensary
+  url: /editorials/the-physiological-rights-dispensary/
 status: published
 title: The Ambiguities of "Balanced Diet"
 ---

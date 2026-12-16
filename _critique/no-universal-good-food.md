@@ -1,46 +1,51 @@
 ---
-description: Individual biological variability, nutrient-pathology interactions, and
-  the importance of ratios such as omega-6/omega-3 and calcium/magnesium — why no
-  food is intrinsically good or bad.
-last_revised: April 2025
+description: 'Why the nutritional value of a food is never absolute. Spinach, dairy,
+  legumes, nuts, fruit, soy: foods that help one person and harm another, and the
+  ratios (omega-6 to omega-3, calcium to magnesium) that matter more than any single
+  nutrient.'
+last_revised: December 2026
 layout: default
 related:
-- title: The Limits of "Healthy Eating"
-  url: /critique/limits-of-healthy-eating/
+- title: The Ambiguities of "Balanced Diet"
+  url: /critique/balanced-diet-ambiguities/
+- title: The Physiological Rights Dispensary
+  url: /editorials/the-physiological-rights-dispensary/
 - title: Why Physiological Rights Go Beyond the Right to Food
   url: /definitions/beyond-right-to-food/
 - title: Behind Every Test, an Industry
   url: /critique/behind-every-test-an-industry/
-- title: The Ambiguities of "Balanced Diet"
-  url: /critique/balanced-diet-ambiguities/
 status: published
 title: Why There Is No Universally Good Food
 ---
 
 # Why There Is No Universally Good Food
 
-The idea that certain foods are universally "good" for everyone is a dangerous simplification. In reality, no food is intrinsically "good" or "bad": its relevance depends entirely on the physiological, genetic, and pathological context of the person consuming it.
+The notion of "healthy eating" is everywhere in nutritional discourse, and it rests on the idea that certain foods are good for everyone. That idea is a dangerous simplification. No food is intrinsically good or bad: its value depends on the physiological, genetic and pathological context of the person who eats it, on their needs, their intolerances and their underlying conditions.
 
-### Individual Biological Variability
+### The same food, different bodies
 
-Every individual has a unique genetic constitution, gut microbiome, hormonal profile, and health status. These factors profoundly influence how a food is digested, absorbed, and metabolised.
+Every individual has a unique genetic constitution, gut microbiome, hormonal profile and state of health. These factors shape how a food is digested, absorbed and metabolised.
 
-For example:
-- **Milk**: Rich in calcium and protein, it is often considered nutritious. Yet people who are lactose-intolerant cannot digest it properly, and those with a calcium/magnesium imbalance may worsen their condition by consuming it without magnesium supplementation.
-- **Legumes**: Often recommended for their plant protein content, they also contain antinutrients (such as phytates and lectins) that can reduce mineral absorption and cause digestive problems in some people.
+- **Spinach** is rich in iron and vitamins, and is often presented as a model of healthy food. For a person who forms oxalate kidney stones, its high oxalate content can make the condition worse.
+- **Milk and dairy products**, recommended for their calcium and protein, cannot be properly digested by people who are lactose-intolerant. For those whose calcium-to-magnesium balance is already disturbed, consuming them without magnesium can worsen the imbalance.
+- **Legumes**, recommended for their plant protein, also contain antinutrients such as phytates and lectins, which can reduce mineral absorption and cause digestive problems in some people.
 
-### Nutrient-Pathology Interactions
+### Nutrients and pathologies
 
-A food can be beneficial for a healthy person but problematic for someone with a specific condition.
+A food can serve a healthy person well and harm someone with a specific condition.
 
-For example:
-- **Fructose-rich fruits**: Generally considered healthy. However, for a person with insulin resistance or metabolic syndrome, excess fructose can worsen their situation.
-- **Soy**: Often seen as a healthy meat alternative, it contains phytoestrogens that can disrupt hormonal balance in some individuals, particularly those with thyroid conditions.
+- **Fructose-rich fruit** is generally considered healthy. For a person with insulin resistance or metabolic syndrome, excess fructose can worsen the situation.
+- **Soy**, often seen as a healthy alternative to meat, contains phytoestrogens that can disturb hormonal balance in some individuals, particularly those with thyroid conditions.
 
-### The Importance of Nutrient Ratios
+### Ratios, not single nutrients
 
-Beyond the presence of a single nutrient, it is often the ratio between different nutrients that matters.
-- The **omega-6/omega-3 ratio**: Excessive omega-6 consumption (present in many vegetable oils and nuts) without sufficient omega-3 intake can promote chronic inflammation.
-- The **calcium/magnesium ratio**: Excess calcium without adequate magnesium can cause muscle cramps, anxiety, and cardiovascular problems.
+Beyond the presence of a given nutrient, it is often the ratio between nutrients that matters.
 
-**Physiological rights** reject the notion of universally "good" foods in favour of an approach based on objective measurements. Rather than recommending "miracle" foods, they advocate the assessment and correction of physiological imbalances specific to each individual.
+- **Omega-6 to omega-3.** Nuts and seeds are praised as sources of "good fats", yet they are high in omega-6, as are many vegetable oils. An excess of omega-6 without sufficient omega-3 can promote chronic inflammation.
+- **Calcium to magnesium.** Excess calcium without adequate magnesium can cause muscle cramps, anxiety and cardiovascular problems.
+
+### Measure rather than recommend
+
+The notion of "healthy eating" conceals biological complexity and the wide variability of individual needs. Physiological rights set aside these simplifications, and the search for "miracle" foods, in favour of an approach based on the objective assessment of each person's physiological parameters: measuring and correcting the imbalances specific to that person, given their state of health, their deficiencies and their particular needs.
+
+Where such an assessment could actually take place, and who would carry it out, is the subject of [The Physiological Rights Dispensary]({{ '/editorials/the-physiological-rights-dispensary/' | relative_url }}).
