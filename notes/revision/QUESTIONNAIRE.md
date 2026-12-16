@@ -88,7 +88,7 @@ Réponse : ✅ appliqué le 16 décembre : section *Who writes this* ajoutée à
 - [ ] D2 confirmée : Inadequacy of the Right to Health fondue dans Deficiency (avec redirection) ; The Invisible Medical Emergency révisée et renvoyant à Deficiency ; Beyond the Right to Food en révision de fond (le supplément comme cas particulier de l'alimentation, directive 2002/46/CE).
 - [ ] Claude peut les appliquer.
 
-Réponse :
+Réponse : D2 modifiée le 16 décembre : *Inadequacy of the Right to Health* n'est plus fondue dans Deficiency. Elle est gardée et développée en page de doctrine autour de l'obligation de moyens (du médecin, en droit civil) contre l'obligation de résultat (de l'État), comme le propose le rapport du 24 novembre (section « Obligation de moyens, obligation de résultat » ; arrêt Mercier de 1936 à vérifier, et l'équivalent québécois). 🕓 décidé, à écrire. Le reste de D1 et D2 attend ta confirmation.
 
 ### B2. The Ferritin Threshold (D3)
 Recommandation de Claude (27 novembre, renforcée par les recommandations ASH 2026) : la fondre dans la fiche Iron, en gardant ses deux apports propres (ce que les patients savent déjà, la catégorie que le bilan ne nomme pas), avec une redirection.
