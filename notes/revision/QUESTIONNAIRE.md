@@ -95,7 +95,7 @@ Recommandation de Claude (27 novembre, renforcée par les recommandations ASH 20
 - [x] 1. Fondre dans Iron.
 - [ ] 2. Garder à part.
 
-Réponse : 1. 🕓 décidé le 16 décembre, à appliquer.
+Réponse : 1, puis ⏸ suspendu le 16 décembre à la demande de Perig : la page vient d'être remaniée le 15 décembre dans la réorganisation « Jane précédent, John premier dossier » (ASH 2026, seuil 30 ; voir `_audit/2026-12-15-jane-precedent.md`), et elle est n° 5 du parcours *Where to start*. Ne pas fondre avant d'avoir revu son rôle dans ce nouveau discours.
 
 ### B3. The False Negative of Serum Potassium (D4)
 - [x] 1. Fondre dans la fiche Potassium.
