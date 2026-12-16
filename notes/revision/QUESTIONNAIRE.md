@@ -77,7 +77,7 @@ Le rapport : « Un nom et trois lignes de présentation pèsent lourd pour les p
 - [ ] 2. Anonymat, expliqué en une phrase.
 - [x] 3. Autre.
 
-Réponse : 🕓 en discussion (16 décembre). Plutôt « citoyen engagé, avec de bons antécédents » : maîtrise ancienne sur les mécanismes du conformisme en sciences et en médecine (terrain : Wikipédia), sans publication à en revendiquer ; terminologie scientifique et technique au Bureau de la traduction (ancien) ; traducteur aujourd'hui ; deux présentations à l'UPop Montréal. Texte proposé dans la conversation, à valider.
+Réponse : ✅ appliqué le 16 décembre : section *Who writes this* ajoutée à la fin de `about/index.md`, à la troisième personne (citoyen engagé et traducteur ; maîtrise ancienne sur le conformisme en sciences et en médecine, terrain Wikipédia ; terminologie au Bureau de la traduction du gouvernement du Canada ; deux présentations à l'UPop Montréal ; pas de permis clinique ni d'affiliation). La déclaration sur l'IA (bloc C) pourra s'y raccrocher.
 
 ---
 

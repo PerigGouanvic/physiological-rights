@@ -3,7 +3,7 @@ layout: default
 title: About
 description: "About this project and the concept of physiological rights."
 status: published
-last_revised: "July 2026"
+last_revised: "December 2026"
 ---
 
 ## A term inherited, not invented
@@ -25,3 +25,7 @@ This project remains within the tradition of positive rights that Mayer represen
 ## Toward justiciability
 
 Physiological rights are at a comparable stage. The internal parameters of the organism constitute a domain of rights that is implicit in existing human rights instruments but has not been named as such. This project works toward that recognition: defining the category, documenting the violations, and advancing the case for justiciability.
+
+## Who writes this
+
+This resource is written by Perig Gouanvic, a translator and an engaged citizen. Years ago, his master's research examined the mechanisms of conformity in science and medicine, with Wikipedia as its field. He later worked in scientific and technical terminology at the Translation Bureau of the Government of Canada, and has spoken twice at the Université populaire de Montréal (UPop Montréal). He holds no clinical license and no institutional affiliation. The site does not ask to be trusted on his authority: its claims carry their sources, and each source record states what was actually read.
