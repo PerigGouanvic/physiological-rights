@@ -57,27 +57,27 @@ Réponse : 2. 🕓 décidé, à appliquer après le lot 1 (F3).
 ### A5. Sécurité
 Le rapport relève l'angle mort le plus coûteux : rien sur l'hyperkaliémie (potassium), rien sur la surcharge et l'hémochromatose (fer), des doses élevées sans garde-fou (thiamine, B12, hormones), rien sur l'arrêt des antidépresseurs ni sur les troubles alimentaires. Il propose d'intégrer la sécurité à l'argument (« un droit à la réplétion est un droit à une réplétion surveillée ») plutôt que d'ajouter des avertissements génériques.
 - [ ] 1. Un encadré « Limites et sécurité » standard sur chaque fiche Rights (apport maximal, contre-indications, interactions, test de surveillance).
-- [ ] 2. Une page transversale sur la réplétion sûre.
+- [x] 2. Une page transversale sur la réplétion sûre.
 - [ ] 3. Les deux.
 - [ ] 4. Seulement potassium, fer et hormones pour commencer.
 
-Réponse :
+Réponse : 2. 🕓 décidé, à écrire (une page transversale, pas d'encadré par fiche).
 
 ### A6. Les nuances des sources
 Le rapport note que certaines pages durcissent ce que leurs sources disent avec prudence (« relatively insensitive » devient « insensitive », etc.), alors que le site reproche aux autres d'adoucir. Il propose une règle : citer la prudence telle quelle, et en tirer quand même les conséquences.
 - [ ] 1. D'accord, la règle s'applique à toutes les révisions.
 - [ ] 2. D'accord, et on la dit en une phrase dans À propos.
-- [ ] 3. Non.
+- [x] 3. Non.
 
-Réponse :
+Réponse : 3. ✅ tranché le 16 décembre : pas de règle générale sur les nuances des sources. Les points du rapport à ce sujet ne sont pas repris d'office.
 
 ### A7. Un auteur identifié
 Le rapport : « Un nom et trois lignes de présentation pèsent lourd pour les parcours juriste et clinicien. Si l'anonymat est un choix, l'expliquer en une phrase. » Touche aussi la déclaration sur l'IA (bloc C).
 - [ ] 1. Nom et courte présentation sur la page À propos.
 - [ ] 2. Anonymat, expliqué en une phrase.
-- [ ] 3. Autre.
+- [x] 3. Autre.
 
-Réponse :
+Réponse : 🕓 en discussion (16 décembre). Plutôt « citoyen engagé, avec de bons antécédents » : maîtrise ancienne sur les mécanismes du conformisme en sciences et en médecine (terrain : Wikipédia), sans publication à en revendiquer ; terminologie scientifique et technique au Bureau de la traduction (ancien) ; traducteur aujourd'hui ; deux présentations à l'UPop Montréal. Texte proposé dans la conversation, à valider.
 
 ---
 
