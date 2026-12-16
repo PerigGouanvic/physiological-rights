@@ -116,21 +116,21 @@ Réponse : 1. 🕓 décidé le 16 décembre, à appliquer (le calcul à retenir 
 - [ ] 2. Les fondre dans les fiches Rights.
 - [ ] 3. Les retirer.
 
-Réponse :
+Réponse : en discussion (16 décembre). Perig : depuis la réorganisation du 15 décembre, le site s'organise autour de deux cas phares (Jane, John) ; les réécrire sur leur modèle serait une mauvaise idée. Claude recommande de les fondre dans les fiches Rights. À confirmer.
 
 ### B6. Les pages qui ne sont qu'une annonce (D7)
 International Recommendations, Legal Texts, Thematic Bibliography. Le rapport propose de déplacer les textes juridiques vers Currents et de générer la bibliographie à partir du système de sources.
 - [ ] 1. Les retirer de la navigation.
-- [ ] 2. Les remplir comme proposé.
+- [x] 2. Les remplir comme proposé.
 
-Réponse :
+Réponse : 2. 🕓 décidé le 16 décembre, à faire : textes juridiques vers Currents, bibliographie générée à partir de `_sources/`, recommandations internationales à remplir.
 
 ### B7. AI as the Mirror (3 717 mots)
 La page attend une décision sur la transcription Perplexity.
 - [ ] 1. Publier la transcription en entier, en annexe.
 - [ ] 2. Réduire la page.
 
-Réponse :
+Réponse : ✅ tranché le 16 décembre : ni l'un ni l'autre. Perig ne publiera pas la transcription et la page garde sa longueur. Question close.
 
 ---
 
