@@ -84,31 +84,31 @@ Réponse : ✅ appliqué le 16 décembre : section *Who writes this* ajoutée à
 ## Bloc B. L'architecture des pages (détermine quelles pages on révise)
 
 ### B1. Décisions déjà prises le 27 novembre, jamais appliquées
-- [ ] D1 confirmée : Limits of Healthy Eating et No Universal Good Food fondues en une page ; Balanced Diet Ambiguities reste à part et sera étoffée ; Practical Illustrations retirée ; renvois vers The Physiological Rights Dispensary.
-- [ ] D2 confirmée : Inadequacy of the Right to Health fondue dans Deficiency (avec redirection) ; The Invisible Medical Emergency révisée et renvoyant à Deficiency ; Beyond the Right to Food en révision de fond (le supplément comme cas particulier de l'alimentation, directive 2002/46/CE).
-- [ ] Claude peut les appliquer.
+- [x] D1 confirmée : Limits of Healthy Eating et No Universal Good Food fondues en une page ; Balanced Diet Ambiguities reste à part et sera étoffée ; Practical Illustrations retirée ; renvois vers The Physiological Rights Dispensary.
+- [x] D2 confirmée : Inadequacy of the Right to Health fondue dans Deficiency (avec redirection) ; The Invisible Medical Emergency révisée et renvoyant à Deficiency ; Beyond the Right to Food en révision de fond (le supplément comme cas particulier de l'alimentation, directive 2002/46/CE).
+- [x] Claude peut les appliquer.
 
-Réponse : D2 modifiée le 16 décembre : *Inadequacy of the Right to Health* n'est plus fondue dans Deficiency. Elle est gardée et développée en page de doctrine autour de l'obligation de moyens (du médecin, en droit civil) contre l'obligation de résultat (de l'État), comme le propose le rapport du 24 novembre (section « Obligation de moyens, obligation de résultat » ; arrêt Mercier de 1936 à vérifier, et l'équivalent québécois). 🕓 décidé, à écrire. Le reste de D1 et D2 attend ta confirmation.
+Réponse : D2 modifiée le 16 décembre : *Inadequacy of the Right to Health* n'est plus fondue dans Deficiency. Elle est gardée et développée en page de doctrine autour de l'obligation de moyens (du médecin, en droit civil) contre l'obligation de résultat (de l'État), comme le propose le rapport du 24 novembre (section « Obligation de moyens, obligation de résultat » ; arrêt Mercier de 1936 à vérifier, et l'équivalent québécois). 🕓 décidé, à écrire. D1 et le reste de D2 confirmés le 16 décembre, Claude applique. 🕓 en cours.
 
 ### B2. The Ferritin Threshold (D3)
 Recommandation de Claude (27 novembre, renforcée par les recommandations ASH 2026) : la fondre dans la fiche Iron, en gardant ses deux apports propres (ce que les patients savent déjà, la catégorie que le bilan ne nomme pas), avec une redirection.
-- [ ] 1. Fondre dans Iron.
+- [x] 1. Fondre dans Iron.
 - [ ] 2. Garder à part.
 
-Réponse :
+Réponse : 1. 🕓 décidé le 16 décembre, à appliquer.
 
 ### B3. The False Negative of Serum Potassium (D4)
-- [ ] 1. Fondre dans la fiche Potassium.
+- [x] 1. Fondre dans la fiche Potassium.
 - [ ] 2. Garder à part.
 
-Réponse :
+Réponse : 1. 🕓 décidé le 16 décembre, à appliquer.
 
 ### B4. The Textbook Body et You Are Not the Exception (D5)
 Les deux pages défendent la même thèse avec deux calculs différents (cinq carences et une chance sur 5 000 d'en avoir une seule, contre trois carences et une chance sur 1 000 d'être adéquat partout). Proposition : The Textbook Body devient la porte d'entrée de la thèse, You Are Not the Exception y est fondue. Otherwise Healthy et The Life We Call Normal restent à part.
-- [ ] 1. Fondre.
+- [x] 1. Fondre.
 - [ ] 2. Garder les deux, mais harmoniser le calcul.
 
-Réponse :
+Réponse : 1. 🕓 décidé le 16 décembre, à appliquer (le calcul à retenir reste à choisir au moment de la fusion ; F1 en dépend).
 
 ### B5. Les trois rapports de cas de 2025 (D6)
 197 à 234 mots, sans source.
