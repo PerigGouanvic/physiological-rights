@@ -1,6 +1,6 @@
 ---
 description: A rebuttal to the standard supplement disclaimer, and a statement of
-  what a resource on physiological rights is actually for. Medicine we leave to you.
+  what a resource on physiological rights is actually for. Medicine we leave to physicians.
   Bodily integrity we keep.
 genre: Perspective
 last_revised: December 2026
@@ -28,7 +28,7 @@ This resource is not a product, and it does not carry that disclaimer. It is a r
 
 Before the obvious objection lands, a few qualifications.
 
-## Medicine we leave to you
+## Medicine we leave to physicians
 
 Medicine is a profession, and this resource makes no move to take its station. The diagnosis of disease, the reading of pathology, the prescription of therapies whose weight requires clinical oversight, those remain within the guild. Anyone who reads these pages and imagines they are being offered a substitute for a physician has misread the address on the door.
 
@@ -68,4 +68,4 @@ This resource writes in that space, and extends the word *deficiency* in one dir
 
 ## Closing
 
-Medicine we leave to you. Bodily integrity we keep. The word *deficiency*, and everything that follows from taking it seriously, belongs to the person in the body concerned. The disclaimer says it does not. This resource says it does.
+Medicine we leave to physicians. Bodily integrity we keep. The word *deficiency*, and everything that follows from taking it seriously, belongs to the person in the body concerned. The disclaimer says it does not. This resource says it does.

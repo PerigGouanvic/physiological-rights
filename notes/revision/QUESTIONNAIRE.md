@@ -248,11 +248,11 @@ Réponse : 18 décembre : prémisse Helsinki gardée ; Nuremberg, seulement le p
 
   Points pour Perig :
   1. Section juridique : l'ancienne version affirmait que la plupart des régimes prévoient une exemption explicite pour les maladies carentielles classiques « dans les contextes éducatifs et d'édition ». Aucune source du dépôt ne le dit ; la disposition américaine que je connais (21 U.S.C. § 343(r)(6), maladie carentielle classique avec prévalence aux États-Unis) concerne l'étiquette, pas l'édition. J'ai remplacé par l'argument « le disclaimer lie une étiquette, pas une publication ; ce site ne vend rien ». À verser au chantier des sources si tu veux rétablir un argument juridique chiffré.
-     Réponse :
+     Réponse : d'accord (18 décembre).
   2. Sécurité : la phrase sur la réplétion surveillée (« a right to repletion is a right to a monitored one ») est une prise de position du site. Elle anticipe la page A5. D'accord pour qu'elle soit dite ici dès maintenant ?
-     Réponse :
+     Réponse : oui, la phrase reste (18 décembre).
   3. Le titre et la chute (« Medicine we leave to you. Bodily integrity we keep. ») : « you » désigne la médecine, alors que partout ailleurs sur le site « you » désigne le lecteur. On garde ?
-     Réponse :
+     Réponse : reformuler (18 décembre). ✅ « Medicine we leave to you » devient « Medicine we leave to physicians » (description, intertitre, chute).
 - [x] F3. Ordre confirmé le 18 décembre ; à faire en sessions filles, une page à la fois, après F2. Lot 1 des éditoriaux, dans l'ordre du plan : Proposed Reforms, The Store That Sells the Right, No One Is Coming, Interventions That Show Themselves, The Physiological Rights Dispensary, God Does Not Fund Research, A Second Medical Nemesis, The Life We Call Normal, The Seventy Years Task Force. L'ordre convient ?
 
 Réponse :
@@ -299,4 +299,4 @@ Réponse :
 - I2, inventaire du 18 décembre (13 branches) :
   - Six branches récentes (`blissful-allen`, `lab-publications`, `lucid-goldberg`, `practical-pasteur`, `vigilant-bardeen`, `zen-fermat`) ont un historique commun avec `main` et aucun commit absent de `main` : tout y est déjà. Le seul fichier absent (brouillon JdF vitamine D et sommeil) a été retiré volontairement à la publication des répliques (fb8c9e1).
   - Sept branches anciennes sans historique commun. Fichiers qui n'existent nulle part dans `main` : le dossier `_audit/references/` (8 fichiers, premier audit du 13 novembre, branche `audit/references-2026-11`) et la page française de Deficiency (`fr/editorials/deficiency-as-rights-violation.md`, branche de la PR #12). Le reste : anciennes versions de pages, ou pages retirées ou fusionnées volontairement depuis.
-  - À décider : verser ces deux éléments dans `main` comme archive, puis supprimer les 13 branches et fermer la PR #12 ?
+  - Décidé le 18 décembre : archiver puis supprimer. ✅ archive versée (0f4b4f0 : `_audit/references/` et `_audit/archive/`) ; PR #12, #10 et #9 fermées avec commentaire. ⚠️ Suppression des branches refusée depuis la session cloud (le proxy GitHub interdit d'effacer une branche) : à faire par Perig sur la page Branches de GitHub. Les 15 branches autres que `main` peuvent toutes partir (y compris les deux fusionnées en I1).
