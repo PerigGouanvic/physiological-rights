@@ -18,6 +18,7 @@ Trois chantiers tournent en parallèle. Ils se sont entremêlés, d'où l'impres
   - *Limits of Healthy Eating* fondue dans *No Universal Good Food* ; *Practical Illustrations* retirée.
   - *The False Negative of Serum Potassium* fondue dans la fiche Potassium (session fille).
   - *You Are Not the Exception* fondue dans *The Textbook Body* (session fille).
+- **Révision (F2)** : *This Resource IS Indeed Intended to Diagnose* révisée (session fille, 18 décembre) : disclaimer situé dans le droit américain, réplétion surveillée là où le risque est réel, renvoi à *The Textbook Body*, « Medicine we leave to physicians ».
   - Les trois rapports de cas de 2025 retirés ; `/reports/` présente John et Jane.
   - *AI as the Mirror* : inchangée, question close.
 - **Publications (D)** : *Deficiency as a Rights Violation* révisée publiée (anglais seul) ; PR #11 fermée.
@@ -36,9 +37,9 @@ Trois chantiers tournent en parallèle. Ils se sont entremêlés, d'où l'impres
 - *The Ferritin Threshold* (B2) : ne pas fondre avant d'avoir revu son rôle dans la réorganisation Jane/John du 15 décembre.
 
 ### Questions encore ouvertes dans le questionnaire
-- Sous B3 et B4 : les points de la session fille (voir le chantier 2 pour ceux qui demandent une source).
+- Sous B3, B4 et F2 : tous les points de la session fille ont reçu réponse le 18 décembre ; ceux qui demandent une source sont dans le chantier 2 (« Sources à trouver »).
 - Bloc E : clos le 18 décembre (Tragedy of Diagnosis et Ethical Limits publiées ; Practicing the Right mise de côté dans `_inbox/mis-de-cote/`). Leur version française reste en réserve (A2).
-- Bloc F : *This Resource IS Indeed Intended to Diagnose* à relancer ; lot 1 des éditoriaux (neuf pages).
+- Bloc F : F1 et F2 faits. Lot 1 des éditoriaux (F3, neuf pages, ordre confirmé) : rien de commencé ; prochaine page *Proposed Reforms*, en session fille, une page à la fois.
 - Bloc G : petites contradictions (vitamine E, choline, « eugenic subject », encadré fiction, « codified », intentions prêtées, Barrie Tan).
 - Bloc H : suites de la conversation Kagi (erreur diagnostique, Rapporteuse spéciale, No One Is Coming, documents pour juristes).
 - Bloc I : ménage des branches.
