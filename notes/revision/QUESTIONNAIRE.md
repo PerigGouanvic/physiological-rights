@@ -275,10 +275,10 @@ Réponse :
 ## Bloc H. Suites de la conversation Kagi (15 décembre)
 
 Détail dans `_audit/2026-12-15-jane-precedent.md`.
-- [ ] H1. Cadrage « erreur diagnostique » (OMS) pour Jane, alors que la page dit « not medical error, the problem is the frame ». Conciliable si l'erreur est produite par le cadre. L'ajouter ?
-- [ ] H2. Soumission à la Rapporteuse spéciale sur le droit à la santé (vérifier d'abord la nomination de Mariângela Simão).
-- [ ] H3. No One Is Coming : une phrase qui distingue la position structurelle d'une profession de la liberté d'agir du clinicien.
-- [ ] H4. Documents prêts à l'emploi pour un juriste (lettre de mise en demeure, liste de pièces du dossier médical, squelette de requête, modèle de coût).
+- [x] H1. 🕓 décidé le 18 décembre, en attente de la source : texte de l'OMS (Journée mondiale de la sécurité des patients 2024) non accessible depuis la session ; question Kagi rédigée. Cadrage « erreur diagnostique » (OMS) pour Jane, alors que la page dit « not medical error, the problem is the frame ». Conciliable si l'erreur est produite par le cadre. L'ajouter ?
+- [ ] H2. (Plus tard, 18 décembre.) Soumission à la Rapporteuse spéciale sur le droit à la santé (vérifier d'abord la nomination de Mariângela Simão).
+- [x] H3. Oui, pendant la révision de No One Is Coming (lot 1), 18 décembre. No One Is Coming : une phrase qui distingue la position structurelle d'une profession de la liberté d'agir du clinicien.
+- [ ] H4. (Non, 18 décembre.) Documents prêts à l'emploi pour un juriste (lettre de mise en demeure, liste de pièces du dossier médical, squelette de requête, modèle de coût).
 
 Réponse :
 
