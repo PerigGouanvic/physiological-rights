@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-18 05:05 UTC
+# Generated: 2026-12-18 05:12 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -6867,7 +6867,7 @@ The distinction that is supposed to change everything, then, does not track the 
 
 The point of this catalogue is not that medicine is a model to imitate. It is that medicine is an invitation to look more closely. Its own protocols demonstrate what its own rhetoric denies: that the RDA and the repletion dose are answers to two different physiological questions, and that any serious framework has to distinguish them.
 
-The RDA is a prevention target. Its explicit design intent is to describe the intake that will prevent frank deficiency in the eugenic subject who has always had that intake. It is not calibrated to restore the subject who is now depleted. It says nothing about the tissue stores of the person who has been under-replete for years, nor about the person whose losses are elevated by physiological load, medication, or condition.
+The RDA is a prevention target. Its explicit design intent is to describe the intake that will prevent frank deficiency in the healthy subject who has always had that intake. It is not calibrated to restore the subject who is now depleted. It says nothing about the tissue stores of the person who has been under-replete for years, nor about the person whose losses are elevated by physiological load, medication, or condition.
 
 The repletion dose is a restoration target. Its design intent is to bring a depleted subject back to functional adequacy on a timescale that outpaces ongoing losses. Medicine acknowledges this in every one of the regimes listed above. It sets the dose to the compartment that has been drained, not to the RDA that was calibrated for a subject who was never drained.
 
@@ -6883,7 +6883,7 @@ The physiological reason medicine has to reach for these doses is not incidental
 
 Loss and gain are not symmetric processes in the human body. They differ by architecture, by rate, and by the number of upstream conditions each requires. The asymmetry has at least six components, each of which matters on its own and all of which compound.
 
-**Loss channels are not saturable.** The kidney can dump potassium indefinitely under diuretic pressure or aldosterone signaling. Sweat can shed magnesium and sodium for as long as the exertion continues. Vomiting, diarrhea, and nasogastric aspiration can lose electrolytes at multiple liters per day. Medication-induced wasting is chronic and invisible: proton pump inhibitors and B12, metformin and B12, loop diuretics and magnesium, potassium and thiamine, isoniazid and B6, colchicine and B12 again. Oxidative stress consumes glutathione in seconds. Chronic inflammation and catabolic states consume substrate faster than eugenic intake supplies it. None of these loss channels pause to check the repletion status of the subject. They operate on their own logic.
+**Loss channels are not saturable.** The kidney can dump potassium indefinitely under diuretic pressure or aldosterone signaling. Sweat can shed magnesium and sodium for as long as the exertion continues. Vomiting, diarrhea, and nasogastric aspiration can lose electrolytes at multiple liters per day. Medication-induced wasting is chronic and invisible: proton pump inhibitors and B12, metformin and B12, loop diuretics and magnesium, potassium and thiamine, isoniazid and B6, colchicine and B12 again. Oxidative stress consumes glutathione in seconds. Chronic inflammation and catabolic states consume substrate faster than ordinary intake supplies it. None of these loss channels pause to check the repletion status of the subject. They operate on their own logic.
 
 **Gain channels are transporter-limited.** Absorption is metered. Iron is absorbed at roughly 1 to 2 milligrams per day in the healthy adult once the intestine has downregulated in response to sufficiency. Magnesium's fractional absorption drops from around 65 percent at low intake to around 11 percent at high intake. B12 absorption via intrinsic factor saturates at roughly 1.5 to 2 micrograms per meal; anything above that must cross by passive diffusion, which is why oral B12 repletion works only at doses in the milligrams. Calcium and zinc absorb by saturable transporters. Fat-soluble vitamins depend on bile flow and intact enterocyte function. The gate that admits the molecule is narrow. The gate that lets it leave is not.
 
