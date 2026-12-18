@@ -197,11 +197,11 @@ Validée par toi le 27 novembre (« Go »), jamais fusionnée. Le journal propos
 - [ ] 1. Fusionner telle quelle.
 - [ ] 2. Me montrer d'abord la page entière, avec le passage sur le bilan en version 3.
 
-Réponse :
+Réponse : publier directement (18 décembre). ✅ appliqué le 18 décembre : version anglaise de la PR #12 reportée à la main dans `main` (pas d'historique commun), passage sur le bilan en version 3. Ajustements : renvoi à *The Textbook Body* (You Are Not the Exception fondue), renvoi au potassium vers la section de la fiche, « his best » devenu « their best », lien vers *Inadequacy of the Right to Health* ajouté. Page française et sélecteur de langue laissés dans la branche (A2). La PR #12 reste ouverte : à fermer avec le ménage des branches (bloc I).
 
 ### D2. PR #11 : rapport d'analyse du 24 novembre
 Le rapport a été versé dans `main` le 15 décembre (`_audit/2026-11-24-analyse-ensemble-du-site.md`).
-- [ ] Fermer la PR #11.
+- [x] Fermer la PR #11. ✅ fermée le 18 décembre, avec un commentaire renvoyant au fichier dans `main`.
 
 ---
 

@@ -20,6 +20,7 @@ Trois chantiers tournent en parallèle. Ils se sont entremêlés, d'où l'impres
   - *You Are Not the Exception* fondue dans *The Textbook Body* (session fille).
   - Les trois rapports de cas de 2025 retirés ; `/reports/` présente John et Jane.
   - *AI as the Mirror* : inchangée, question close.
+- **Publications (D)** : *Deficiency as a Rights Violation* révisée publiée (anglais seul) ; PR #11 fermée.
 - **Déclaration sur l'IA (C)** : réponse de la FAQ réécrite (pour qui parle le site, le dispositif de sources et ses chiffres, l'erreur du fer, l'audit inachevé).
 
 ### Décidé, pas encore fait
@@ -36,7 +37,6 @@ Trois chantiers tournent en parallèle. Ils se sont entremêlés, d'où l'impres
 
 ### Questions encore ouvertes dans le questionnaire
 - Sous B3 et B4 : les points de la session fille (voir le chantier 2 pour ceux qui demandent une source).
-- Bloc D : PR #12 (Deficiency révisée, jamais fusionnée), PR #11 à fermer.
 - Bloc E : trois éditoriaux révisés qui attendent ta lecture (Practicing the Right, The Tragedy of Diagnosis, Ethical Limits of RCTs). Leur version française reste en réserve (A2).
 - Bloc F : *This Resource IS Indeed Intended to Diagnose* à relancer ; lot 1 des éditoriaux (neuf pages).
 - Bloc G : petites contradictions (vitamine E, choline, « eugenic subject », encadré fiction, « codified », intentions prêtées, Barrie Tan).
