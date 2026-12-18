@@ -34,7 +34,7 @@ None of these assays is technically difficult. Mass spectrometry for F2-isoprost
 
 **High-sensitivity CRP** is routine. It captures systemic inflammation, which is upstream of and downstream of oxidative stress in most chronic conditions.
 
-Both are proxies. Neither is a direct measurement. Both are routinely available. Between them and the validated oxidative-stress biomarkers sits a technical gap the medical system has chosen not to close.
+Both are proxies. Neither is a direct measurement. Both are routinely available. Between them and the validated oxidative-stress biomarkers sits a technical gap the medical system has not closed.
 
 ---
 

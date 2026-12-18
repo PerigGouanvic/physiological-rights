@@ -255,10 +255,10 @@ Réponse :
 
 Corrections de forme ou de fait, sans enjeu de fond.
 - [x] G1. ✅ fait le 18 décembre : potassium avec B3 (ee2a3b2) ; « eugenic subject » devient « healthy subject » et « eugenic intake » « ordinary intake » ; choline (Did you know) : Zeisel 2006 n'est plus présenté comme la référence actuelle, Wallace et Fulgoni 2016 (NHANES 2009-2012, 6,6 % des adultes à l'apport adéquat) ajouté ; vitamine E : pas de contradiction, 84 % porte sur les apports (NHANES 2005-2016) et 93 % sur le statut sanguin des 20-30 ans (NHANES 2003-2006), la page le dit déjà. Rappel de l'énoncé : : potassium ancestral (6 000/500 = 12, pas « 10:1 »), vitamine E (84 % contre 93 % pour le même groupe), choline (revue de 2006 présentée comme actuelle), « eugenic subject » dans Two Doses, One Molecule.
-- [ ] G2. The Seventy Years Task Force mêle références réelles et institutions inventées : ajouter un encadré « fiction » en tête ?
-- [ ] G3. Self-Medication as a Codified Right : aucun instrument ne nomme l'auto-médication ; « déduit de » plutôt que « codified » ?
-- [ ] G4. Intentions prêtées (« both know, both do nothing », « structured to withhold », « has chosen not to ») alors que le site dit « architecture, pas conspiration » : harmoniser vers l'architecture ?
-- [ ] G5. Vitamine E : la page recommande les produits de Barrie Tan tout en signalant ses intérêts commerciaux. Retirer la recommandation ?
+- [ ] G2. (Non : rien à ajouter, 18 décembre.) The Seventy Years Task Force mêle références réelles et institutions inventées : ajouter un encadré « fiction » en tête ?
+- [x] G3. ✅ 18 décembre, texte seulement : « codified in » devient « derives from » (description), « the codified right » devient « the right » ; titre inchangé. Self-Medication as a Codified Right : aucun instrument ne nomme l'auto-médication ; « déduit de » plutôt que « codified » ?
+- [x] G4. ✅ 18 décembre : six passages réécrits vers l'architecture (The Store, Rights-Based vs EBM, Litigation Brief, Did you know stress oxydatif, Behind Every Test). Intentions prêtées (« both know, both do nothing », « structured to withhold », « has chosen not to ») alors que le site dit « architecture, pas conspiration » : harmoniser vers l'architecture ?
+- [ ] G5. (Non : la recommandation est gardée, 18 décembre.) Vitamine E : la page recommande les produits de Barrie Tan tout en signalant ses intérêts commerciaux. Retirer la recommandation ?
 
 Réponse :
 

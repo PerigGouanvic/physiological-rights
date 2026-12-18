@@ -27,7 +27,7 @@ title: The Store That Sells the Right
 
 The supplement store is not simply the parasite of the medical mainstream's failures. It is its **functional counterpart**. The mainstream produces the deficit by institutional negligence. The store monetizes the deficit by occupying the vacuum. The two stabilize each other. The mainstream needs a commercial escape route to exist so it is not held solely responsible for the symptoms it does not treat. The store needs the mainstream to refuse to recommend, because if the recommendation became universal the market would collapse into a prescription.
 
-Both know. Both do nothing. That is what makes them counterparts.
+Neither has to intend it. Each does what its position rewards, and the arrangement holds. That is what makes them counterparts.
 
 ---
 

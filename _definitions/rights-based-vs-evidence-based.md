@@ -64,7 +64,7 @@ Well-designed trials of nutrients rarely produce results as clean as trials of p
 
 Funding is what makes the difference, and funding follows economic return. A molecule the body already makes cannot be exclusively licensed. A vitamin cannot be repriced. A mineral cannot be branded. The engine that produces gold-standard trial evidence has no reason to point itself at substrates that are already, in principle, available at low cost. It points itself elsewhere.
 
-The demand that nutrients meet a standard of evidence that only industry-financed molecules can produce is therefore not a scientific demand. It is a demand for evidence a funding architecture is structured to withhold. Absence of that evidence is then invoked as ground for withholding correction. This is a closed loop, and it forecloses a class of physiological interventions on procedural grounds, not on grounds of biological plausibility.
+The demand that nutrients meet a standard of evidence that only industry-financed molecules can produce is therefore not a scientific demand. It is a demand for evidence the funding architecture does not produce. Absence of that evidence is then invoked as ground for withholding correction. This is a closed loop, and it forecloses a class of physiological interventions on procedural grounds, not on grounds of biological plausibility.
 
 ---
 

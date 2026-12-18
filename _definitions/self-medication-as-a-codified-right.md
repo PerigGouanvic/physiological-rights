@@ -1,6 +1,6 @@
 ---
 description: 'Auto-soin, in its full sense, is not a fallback the medical system can
-  refuse to acknowledge. It is codified in Alma-Ata, the WHO Self-Care Interventions
+  refuse to acknowledge. It derives from Alma-Ata, the WHO Self-Care Interventions
   programme, the doctrine of informed consent, and the international right to health.
   It is also the prerequisite of any coherent claim to physiological rights: a subject
   whose intervention on their own body cannot be legitimated cannot be the bearer
@@ -66,7 +66,7 @@ The distinction has a consequence this resource wants to name plainly. Informed 
 
 ## The pragmatic economy of the substrate
 
-Where does the everyday practice of nutrient supplementation fit into this framework? It fits at the intersection of the two distinctions above: it is an exercise of the codified right, in its informed version, when the reader has done the work of reading the biology.
+Where does the everyday practice of nutrient supplementation fit into this framework? It fits at the intersection of the two distinctions above: it is an exercise of the right, in its informed version, when the reader has done the work of reading the biology.
 
 The physiological substrates this resource documents in its [Rights](/rights/) pages are the ordinary objects of informed self-medication. Magnesium, potassium, iron, folate, riboflavin, choline, the substrates of glutathione, the vitamins Pauling recommended taking in large quantities and inexpensively. These are not novelty compounds. They are the substrates the body has been using for as long as the species has existed. The right to intervene on one's own body with such substrates, when the medical system has declined to test whether the intervention is needed, is not a controversial position. It is the ordinary application of the doctrine of consent to a situation in which the standard of care has failed to be a standard.
 
