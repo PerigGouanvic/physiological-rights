@@ -210,14 +210,14 @@ Le rapport a été versé dans `main` le 15 décembre (`_audit/2026-11-24-analys
 Chaque page a une passe complète (anglais et français) dans son journal. Chaque point ci-dessous a une proposition de Claude, déjà appliquée dans la version révisée. Cocher « d'accord » ou écrire l'alternative.
 
 ### E1. Practicing the Physiological Right in an Ordinary Life (`journal/practicing-the-right-in-an-ordinary-life.md`)
-- [ ] Stoïciens : la phrase sur l'attention comme « retour » vient plutôt de la pleine conscience moderne ; remplacée par Épictète (*Entretiens* IV, 12) et Marc Aurèle (*Pensées* VI, 11). D'accord ?
+- [x] Stoïciens : la phrase sur l'attention comme « retour » vient plutôt de la pleine conscience moderne ; remplacée par Épictète (*Entretiens* IV, 12) et Marc Aurèle (*Pensées* VI, 11). D'accord ?
 - [ ] Honte : *Care of Self* et *The Fall of Hygiene* ne parlent pas de honte ; la première phrase est réécrite. La seconde (« retired the reasons for shame ») est gardée. D'accord ?
-- [ ] Mémoire : « literally unavailable to memory » devient « fades from memory, or memory rewrites it » (Conway et Ross, 1984). D'accord ?
-- [ ] Chutes : trois retirées, trois gardées. D'accord ?
-- [ ] Point de vue : « the author of these lines » (gallicisme) gardé. Ou « and so do I » ?
+- [x] Mémoire : « literally unavailable to memory » devient « fades from memory, or memory rewrites it » (Conway et Ross, 1984). D'accord ?
+- [x] Chutes : trois retirées, trois gardées. D'accord ?
+- [x] Point de vue : « the author of these lines » (gallicisme) gardé. Ou « and so do I » ?
 - [ ] Page validée dans son ensemble.
 
-Réponse :
+Réponse : 18 décembre : stoïciens, mémoire, chutes et point de vue acceptés tels que révisés (« the author of these lines » gardé). Honte : Perig a perdu le contexte et se demande si l'article ne devrait pas être recyclé. Page non publiée, en discussion.
 
 ### E2. The Tragedy of Diagnosis (`journal/the-tragedy-of-diagnosis.md`)
 - [x] Calcification coronaire : les essais (VitaK-CAC 2026, AVADEC 2024) montrent un ralentissement, pas une régression ; la phrase est réécrite. Sauf si tu as une source de régression chez l'humain.
