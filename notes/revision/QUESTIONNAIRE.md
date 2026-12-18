@@ -116,7 +116,7 @@ Réponse : 1. 🕓 décidé le 16 décembre, à appliquer (le calcul à retenir 
 - [ ] 2. Les fondre dans les fiches Rights.
 - [ ] 3. Les retirer.
 
-Réponse : en discussion (16 décembre). Perig : depuis la réorganisation du 15 décembre, le site s'organise autour de deux cas phares (Jane, John) ; les réécrire sur leur modèle serait une mauvaise idée. Claude recommande de les fondre dans les fiches Rights. À confirmer.
+Réponse : en discussion (16 décembre). Perig : depuis la réorganisation du 15 décembre, le site s'organise autour de deux cas phares (Jane, John) ; les réécrire sur leur modèle serait une mauvaise idée. Fondre dans les fiches Rights, confirmé par Perig. ✅ appliqué le 18 décembre : les trois fiches traitaient déjà chaque scénario, avec sources (Magnesium : *Why standard blood tests are a trap* ; Vitamin D : *A usable marker, disputed thresholds, restricted access* ; Optimal Hormonal Levels : section thyroïde). Rien n'a été ajouté aux fiches ; les rapports sont supprimés et chaque adresse redirige vers la section correspondante. La page `/reports/` présente désormais John et Jane.
 
 ### B6. Les pages qui ne sont qu'une annonce (D7)
 International Recommendations, Legal Texts, Thematic Bibliography. Le rapport propose de déplacer les textes juridiques vers Currents et de générer la bibliographie à partir du système de sources.

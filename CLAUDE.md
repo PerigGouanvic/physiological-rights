@@ -34,7 +34,7 @@ Une médecine fondée sur les droits physiologiques s'**oppose** à l'evidence-b
 Contenu publié (versionné) :
 - `_rights/` `rights/` — **fiches de droits par nutriment ou paramètre physiologique** (Mg, folate, oméga-3, B1, B2, E, niveaux hormonaux optimaux, etc.). **C'est le format central du site.** Chaque fiche est ambitieuse (200+ lignes) : historique long, chercheurs référents nommés, critique structurelle des tests, mécanismes physiologiques, tableau des maladies associées, timeline, bibliographie référencée. Modèle à imiter : `_rights/magnesium.md`.
 - `_definitions/` `definitions/` — fiches de fond conceptuelles (le concept de droit physiologique, rights-based vs EBM, etc.)
-- `_reports/` `reports/` — vignettes cliniques courtes, illustratives, subordonnées aux vraies fiches `_rights/` (une fiche `_reports/<nutriment>-deficiency.md` ne remplace pas `_rights/<nutriment>.md`)
+- `_reports/` `reports/` — collection vide depuis le 18 décembre 2026 (les trois vignettes de 2025 ont été retirées, leur substance étant déjà sourcée dans les fiches). La page `/reports/` présente les deux cas modèles, John et Jane, qui vivent dans `_critique/`.
 - `_critique/` `critique/` — critiques argumentées transversales (ex : ambiguïtés du « régime équilibré »)
 - `_editorials/` `editorials/` — éditoriaux
 - `_resources/` `resources/` — ressources (bibliographie thématique, textes légaux, recommandations internationales)

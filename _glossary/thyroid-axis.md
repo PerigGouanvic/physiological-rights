@@ -22,6 +22,5 @@ The [optimal hormonal levels page](/rights/optimal-hormonal-levels/) argues that
 
 - [Right to optimal hormonal levels](/rights/optimal-hormonal-levels/)
 - [Without selenium, your body cannot convert T4 into active thyroid hormone](/did-you-know/selenium-deiodinase-t4-t3-conversion/)
-- [Case report: hypothyroidism](/reports/hypothyroidism/)
 - [Reference range](/glossary/reference-range/)
 - [Cofactor](/glossary/cofactor/)
