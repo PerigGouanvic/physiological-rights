@@ -230,14 +230,14 @@ Réponse :
 Réponse : tous les points acceptés le 18 décembre. ✅ version anglaise révisée publiée le 18 décembre (description alignée sur le chapô) ; version française en réserve (A2). Les références du journal restent à poser en pop-up (voir `VUE-D-ENSEMBLE.md`).
 
 ### E3. Ethical Limits of RCTs (`journal/ethical-limits-of-rcts.md`)
-- [ ] Helsinki §33 : l'argument ne tient que si la correction d'un déficit documenté compte comme intervention avérée ; la prémisse est rendue explicite. D'accord ?
-- [ ] Nuremberg : le principe 5 parle de « death or disabling injury ». Garder les principes 4 et 5, ou seulement le 4 ?
-- [ ] Principe de précaution : « directly » retiré, Rio ajouté. Ajouter une phrase qui reconnaît que l'analogie sera contestée ?
-- [ ] Observation générale 14 : paragraphe 47 ajouté. D'accord ?
-- [ ] Chutes : garder les deux, ou une seule ?
-- [ ] Page validée dans son ensemble.
+- [x] Helsinki §33 : l'argument ne tient que si la correction d'un déficit documenté compte comme intervention avérée ; la prémisse est rendue explicite. D'accord ?
+- [x] Nuremberg : le principe 5 parle de « death or disabling injury ». Garder les principes 4 et 5, ou seulement le 4 ?
+- [x] Principe de précaution : « directly » retiré, Rio ajouté. Ajouter une phrase qui reconnaît que l'analogie sera contestée ?
+- [x] Observation générale 14 : paragraphe 47 ajouté. D'accord ?
+- [x] Chutes : garder les deux, ou une seule ?
+- [x] Page validée dans son ensemble.
 
-Réponse :
+Réponse : 18 décembre : prémisse Helsinki gardée ; Nuremberg, seulement le principe 4 ; une phrase ajoutée qui reconnaît que l'analogie de précaution sera contestée (le principe restreint un produit, mais ce qui se transpose est sa règle de preuve) ; §47 gardé ; deux chutes gardées. ✅ version anglaise publiée le 18 décembre, description réécrite ; version française en réserve (A2).
 
 ---
 

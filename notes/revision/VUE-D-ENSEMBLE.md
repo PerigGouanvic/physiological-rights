@@ -37,7 +37,7 @@ Trois chantiers tournent en parallèle. Ils se sont entremêlés, d'où l'impres
 
 ### Questions encore ouvertes dans le questionnaire
 - Sous B3 et B4 : les points de la session fille (voir le chantier 2 pour ceux qui demandent une source).
-- Bloc E : deux éditoriaux révisés qui attendent ta lecture (Practicing the Right, Ethical Limits of RCTs) ; The Tragedy of Diagnosis publiée le 18 décembre. Leur version française reste en réserve (A2).
+- Bloc E : un éditorial révisé qui attend ta lecture (Practicing the Right) ; The Tragedy of Diagnosis et Ethical Limits of RCTs publiées le 18 décembre. Leur version française reste en réserve (A2).
 - Bloc F : *This Resource IS Indeed Intended to Diagnose* à relancer ; lot 1 des éditoriaux (neuf pages).
 - Bloc G : petites contradictions (vitamine E, choline, « eugenic subject », encadré fiction, « codified », intentions prêtées, Barrie Tan).
 - Bloc H : suites de la conversation Kagi (erreur diagnostique, Rapporteuse spéciale, No One Is Coming, documents pour juristes).
