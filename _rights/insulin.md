@@ -81,7 +81,7 @@ Each of these omissions has a specific consequence:
 - **No post-load insulin** means Kraft's patterns cannot be identified even in a person who is given an OGTT for glucose alone.
 - **No C-peptide** means the distinction between endogenous insulin production and injected insulin cannot be made in ambiguous cases.
 
-The clinical consequence is that insulin resistance is diagnosed, when it is diagnosed at all, only after it has produced its complications. Hypertension, dyslipidemia, and central adiposity are treated as three separate diseases with three separate prescriptions, when they are one disease that a single measurement would name. See *[Calibrated for Nothing](/critique/calibrated-for-nothing/)* on the general architecture of this failure, and *[The False Negative of Serum Potassium](/critique/false-negative-serum-potassium/)* for the parallel case in which a homeostatically defended serum value hides a systemic derangement.
+The clinical consequence is that insulin resistance is diagnosed, when it is diagnosed at all, only after it has produced its complications. Hypertension, dyslipidemia, and central adiposity are treated as three separate diseases with three separate prescriptions, when they are one disease that a single measurement would name. See *[Calibrated for Nothing](/critique/calibrated-for-nothing/)* on the general architecture of this failure, and [Potassium](/rights/potassium/#a-false-negative-by-construction) for the parallel case in which a homeostatically defended serum value hides a systemic derangement.
 
 ### What triglycerides and HDL can tell in the meantime
 

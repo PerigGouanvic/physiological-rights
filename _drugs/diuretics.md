@@ -11,8 +11,6 @@ related:
   url: /rights/potassium/
 - title: Right to Adequate Magnesium Levels
   url: /rights/magnesium/
-- title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
-  url: /critique/false-negative-serum-potassium/
 - title: The Workup They Do Not Order
   url: /critique/the-workup-they-do-not-order/
 last_revised: December 2026
@@ -44,7 +42,7 @@ The loss is dose-dependent and it has an arrhythmic tail. In a population-based 
 
 Potassium depletion also reaches into glucose metabolism. Thiazide-induced hypokalaemia is a recognised route to new-onset diabetes. A quantitative review of 59 trials found that the fall in potassium and the rise in glucose moved together across study arms, a sample-weighted correlation of -0.54.{% include cite.html id="zillich-2006" ex="abstract" %} The direction of causation is not left to inference: when potassium loss was prevented by supplementation in a glucose-clamp study, hydrochlorothiazide produced no deterioration in glucose tolerance at all, and the deterioration seen when hypokalaemia was allowed traced to a blunted pancreatic beta-cell response.{% include cite.html id="helderman-1983" ex="abstract" %} The glucose intolerance is the potassium deficit wearing another name. This resource treats that link at length under [Potassium](/rights/potassium/).
 
-And here the measurement fails in the way it fails everywhere in this field. Serum potassium is homeostatically defended: the body mobilises potassium from cells to hold the blood value in range long after tissue stocks have fallen. Dørup and colleagues took muscle biopsies from 25 patients on diuretics for two to fourteen years: muscle potassium, muscle magnesium, and the concentration of sodium-potassium pumps were all significantly below control. Fourteen patients had muscle potassium below the control range; only one of them was hypokalaemic on serum, and thirteen were already taking potassium supplements.{% include cite.html id="dorup-1988" ex="abstract" %} A normal serum potassium on a supplemented diuretic patient is not evidence of repletion. It is the test doing what it is built to do, which is [not the same thing](/critique/false-negative-serum-potassium/) as telling you what is in the cell.
+And here the measurement fails in the way it fails everywhere in this field. Serum potassium is homeostatically defended: the body mobilises potassium from cells to hold the blood value in range long after tissue stocks have fallen. Dørup and colleagues took muscle biopsies from 25 patients on diuretics for two to fourteen years: muscle potassium, muscle magnesium, and the concentration of sodium-potassium pumps were all significantly below control. Fourteen patients had muscle potassium below the control range; only one of them was hypokalaemic on serum, and thirteen were already taking potassium supplements.{% include cite.html id="dorup-1988" ex="abstract" %} A normal serum potassium on a supplemented diuretic patient is not evidence of repletion. It is the test doing what it is built to do, which is [not the same thing](/rights/potassium/#a-false-negative-by-construction) as telling you what is in the cell.
 
 ---
 

@@ -21,7 +21,7 @@ Not every marker is held this way. The blood level of 25-hydroxyvitamin D follow
 ### See also
 
 - [Potassium](/rights/potassium/)
-- [The False Negative: Serum Potassium and the Compartment It Cannot See](/critique/false-negative-serum-potassium/)
+- [Potassium: a false negative by construction](/rights/potassium/#a-false-negative-by-construction)
 - [The Hunger We Don't See](/critique/the-hunger-we-dont-see/)
 - [Magnesium](/rights/magnesium/)
 - [Electrolytes](/glossary/electrolytes/), [Blood compartments](/glossary/blood-compartments/), [Reference range](/glossary/reference-range/), [Subclinical deficiency](/glossary/subclinical-deficiency/)

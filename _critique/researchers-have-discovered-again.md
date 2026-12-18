@@ -8,8 +8,8 @@ layout: default
 related:
 - title: The Ambiguities of "Balanced Diet"
   url: /critique/balanced-diet-ambiguities/
-- title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
-  url: /critique/false-negative-serum-potassium/
+- title: Right to Adequate Potassium Status
+  url: /rights/potassium/
 - title: The Workup They Do Not Order
   url: /critique/the-workup-they-do-not-order/
 - title: What the Label Cannot Say

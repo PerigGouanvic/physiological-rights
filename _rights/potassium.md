@@ -4,7 +4,7 @@ description: 'The right to adequate potassium status: recognition that a homeost
   defended serum value systematically hides tissue depletion, that dietary intake
   is only one input to the tissue balance, and that access to a food environment matching
   evolutionary physiology is a matter of preventable cardiovascular mortality.'
-last_revised: November 2026
+last_revised: December 2026
 layout: default
 name: Potassium
 related:
@@ -12,8 +12,8 @@ related:
   url: /drugs/diuretics/
 - title: 'Drugs: ACE inhibitors'
   url: /drugs/ace-inhibitors/
-- title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
-  url: /critique/false-negative-serum-potassium/
+- title: Interventions That Show Themselves
+  url: /editorials/interventions-that-show-themselves/
 - title: The Hunger We Don't See
   url: /critique/the-hunger-we-dont-see/
 - title: The Life We Call Normal
@@ -69,7 +69,15 @@ Roughly **98 % of total body potassium is intracellular**, locked inside muscle 
 
 Serum potassium is not merely a small compartment: it is a **homeostatically defended** compartment. The kidney, the adrenal cortex, and the sodium-potassium pump on every cell membrane cooperate to keep serum K within a narrow band, because cardiac and skeletal excitability depend on it. When intake falls or losses rise, the body's first response is not to let the serum value drop; it is to **mobilise potassium from cells, above all from muscle,** to hold the serum line.{% include cite.html id="gumz-2015" ex="insulin" %} Frank hypokalemia (serum K below 3.5 mmol/L) appears only when this defence is overwhelmed.
 
-A "normal" serum potassium in a symptomatic patient is therefore not a reassuring finding. It is a [**systematic false negative**](/critique/false-negative-serum-potassium/) for the question of tissue status. The Framingham Heart Study demonstrated as early as 2002 that **serum potassium is not associated with blood pressure tracking** across four years of follow-up (Walsh et al., *Am J Hypertens* 2002;15:130–136), the very endpoint for which potassium intake is most solidly protective.{% include cite.html id="walsh-2002" ex="abstract" %} The serum value simply does not answer the question the clinician is asking.
+A "normal" serum potassium in a symptomatic patient is therefore not a reassuring finding. It is a **systematic false negative** for the question of tissue status. The Framingham Heart Study demonstrated as early as 2002 that **serum potassium is not associated with blood pressure tracking** across four years of follow-up (Walsh et al., *Am J Hypertens* 2002;15:130–136), the very endpoint for which potassium intake is most solidly protective.{% include cite.html id="walsh-2002" ex="abstract" %} The serum value simply does not answer the question the clinician is asking.
+
+### A false negative by construction
+
+Take the person this page is about. Palpitations, blood pressure at the border of hypertension, muscle weakness that comes and goes with exertion, occasional cramps. The contributing factors differ from one person to the next: an intake below the Adequate Intake, losses through sweat, the gut or the kidney (a diuretic, for instance), poor intracellular retention when magnesium is itself low (see below). The serum potassium comes back within range. Standard care reads the value as an authoritative rule-out and closes the file with generic dietary advice.
+
+The failure is structural, not marginal. It is not that a threshold is poorly calibrated, nor that patients simply fail to eat enough fruit. It is that a tool measuring a defended compartment is used to answer a question about a different compartment, and used with the force of a definitive rule-out. The right at stake is therefore not only a right to the Adequate Intake. It is a right to a clinical approach that recognises the mismatch between serum and tissue, and does not deny care on the strength of a test that cannot, by construction, detect the state in question.
+
+The consequence is a deficit that never registers. Normal serum potassium, generic advice, no follow-up: at the individual level, nothing in the diagnostic system records that anything is wrong, while the conditions listed [below](#a-staggering-inventory-of-associated-conditions) accumulate over decades.
 
 ### Better tests exist and are not used
 
@@ -84,6 +92,8 @@ Even if the test were accurate, it would only tell part of the story. Tissue pot
 - **Magnesium as a gate**: intracellular potassium retention depends on functioning Na⁺/K⁺-ATPase, which requires magnesium. A magnesium-depleted patient cannot hold on to potassium, and repleting K without addressing Mg is often ineffective.{% include cite.html id="huang-kuo-2007" ex="abstract" %} This co-nutrient dependency, well documented in cardiology and nephrology, is invisible in a standard serum potassium report.
 
 An individual with adequate potassium intake, high sweat losses, thiazide treatment, and marginal magnesium status can be tissue-depleted with a serum potassium of 4.2 mmol/L and be told, in perfect good faith, that "everything is normal."
+
+The argument therefore holds at two scales. Population intake data (an average of about 2 500 mg a day in the United States, against Adequate Intakes of 3 400 and 2 600 mg) show the entry-side deficit at scale.{% include cite.html id="hoy-2022" ex="average" %} They leave out the many people whose intake is adequate and whose tissue stock is nonetheless drawn down by ongoing losses or by a co-nutrient deficit. Those people are visible to no survey and, with a normal serum value, to no clinician.
 
 ---
 

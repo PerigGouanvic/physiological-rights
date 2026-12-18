@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Human biology evolved on a potassium-to-sodium ratio of 10-to-1. Modern diets have inverted it."
-short_form: "Before agriculture, humans consumed several times the potassium and a fraction of the sodium of a modern diet, a ratio usually put at 10:1 or more. Every homeostatic mechanism we possess for sodium and potassium is calibrated to that ratio. Modern intakes have inverted it, and three decades of dietary guidance have not moved the median."
+title: "Human biology evolved on far more potassium than sodium. Modern diets have inverted the ratio."
+short_form: "Before agriculture, humans consumed more than four times the potassium of a modern diet, and far more potassium than sodium. Every homeostatic mechanism we possess for sodium and potassium is calibrated to that supply. Modern intakes have inverted it, and three decades of dietary guidance have not moved the median."
 tags:
   - potassium
   - sodium
@@ -14,7 +14,7 @@ description: "Before agriculture, human diets delivered far more potassium and f
 
 # Did you know…
 
-**Before agriculture, human diets delivered many times the potassium of modern ones.** Sebastian and colleagues, reconstructing 159 Stone Age diets, put intake at about 400 mEq, some 15 grams per day.{% include cite.html id="sebastian-2006" ex="abstract" %} The potassium-to-sodium ratio is usually put at 10:1 or more. Human kidneys and vascular biology evolved under that ratio. Every homeostatic mechanism we possess for sodium and potassium is calibrated to it. Modern Western diets have inverted the ratio, and three decades of dietary guidance have not moved the median.
+**Before agriculture, human diets delivered many times the potassium of modern ones.** Sebastian and colleagues, reconstructing 159 Stone Age diets, put intake at about 400 mEq, some 15 grams per day.{% include cite.html id="sebastian-2006" ex="abstract" %} Frassetto, Sebastian and colleagues describe what followed agriculture as an inversion of the potassium-to-sodium ratio.{% include cite.html id="frassetto-2001" ex="abstract" %} Human kidneys and vascular biology evolved under the ancestral supply. Every homeostatic mechanism we possess for sodium and potassium is calibrated to it. Modern Western diets have inverted the ratio, and three decades of dietary guidance have not moved the median.
 
 ## The claim, in the reference of population physiology
 
@@ -34,4 +34,4 @@ The top dietary sources of potassium (potatoes, beans, spinach, avocados, banana
 
 ---
 
-*This entry is a companion to [Right to Optimal Potassium Status](/rights/potassium/) and to [False Negative: Serum Potassium](/critique/false-negative-serum-potassium/).*
+*This entry is a companion to [Right to Optimal Potassium Status](/rights/potassium/) and to its section on [the false negative of serum potassium](/rights/potassium/#a-false-negative-by-construction).*

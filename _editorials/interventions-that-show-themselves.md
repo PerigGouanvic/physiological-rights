@@ -12,8 +12,6 @@ related:
   url: /critique/calibrated-for-nothing/
 - title: The Life We Call Normal
   url: /editorials/the-life-we-call-normal/
-- title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
-  url: /critique/false-negative-serum-potassium/
 status: published
 title: Interventions That Show Themselves
 ---
@@ -50,7 +48,7 @@ Not every deficiency is corrected by a fast intervention. But the ones that are,
 
 ## The candidates
 
-**Potassium**, in the subject with true tissue depletion, is the paradigm case. See [Potassium](/rights/potassium/) and [False-Negative Serum Potassium](/critique/false-negative-serum-potassium/). Serum tests, calibrated to a narrow reference range that the kidney and myocardium defend at the expense of intracellular reserves, will typically read normal in the depleted subject. The subjective effect of sustained repletion in a subject whose intracellular potassium has been low for years is often marked within days: normalization of extrasystolic activity, return of muscle tone, resolution of night cramps, and a sense of the cardiovascular system settling that no test at the moment predicted. The response is one of the origin observations of this resource.
+**Potassium**, in the subject with true tissue depletion, is the paradigm case. See [Potassium](/rights/potassium/), and its section on [the false negative of serum potassium](/rights/potassium/#a-false-negative-by-construction). Serum tests, calibrated to a narrow reference range that the kidney and myocardium defend at the expense of intracellular reserves, will typically read normal in the depleted subject. The subjective effect of sustained repletion in a subject whose intracellular potassium has been low for years is often marked within days: normalization of extrasystolic activity, return of muscle tone, resolution of night cramps, and a sense of the cardiovascular system settling that no test at the moment predicted. The response is one of the origin observations of this resource.
 
 **Thiamine hydrochloride at repletion doses (100 to 500 milligrams daily), or benfotiamine at 300 to 900 milligrams daily**, in the overweight adult or in the subject on the standard metabolic pharmaceutical stack (metformin, loop or thiazide diuretic, proton pump inhibitor, high coffee intake), often produces a rapid energy return within a week. See [Thiamine (B1)](/rights/thiamine-b1/). The mechanism is documented: the thiamine-dependent enzymes of central carbon metabolism run at high throughput in the hyperinsulinemic state, and the pharmaceutical load that so often accompanies the metabolic phenotype compounds the depletion. Practitioner reports of the response in this population, from Lonsdale through Costantini and Overton, describe it as one of the most consistently perceptible interventions in nutritional medicine.
 

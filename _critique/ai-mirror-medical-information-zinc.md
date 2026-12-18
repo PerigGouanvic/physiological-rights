@@ -6,8 +6,8 @@ description: I put three questions about zinc to a widely used AI research assis
 last_revised: December 2026
 layout: default
 related:
-- title: 'False Negative: Serum Potassium'
-  url: /critique/false-negative-serum-potassium/
+- title: Right to Adequate Potassium Status
+  url: /rights/potassium/
 - title: 'One Missing Letter: The Amino Acid Triage Beneath the Protein Number'
   url: /critique/one-missing-letter/
 - title: 'Sarcopenic Obesity: The Strength They Measure, the Mass They Miss'

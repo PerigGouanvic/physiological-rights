@@ -123,7 +123,7 @@ And when the debts come due, they come due one at a time, each with a name from 
 
 Because nobody looked, and because the instruments for looking were set not to see.
 
-The tests that would show the composite are rarely ordered: not red-cell magnesium, not the Omega-3 Index, not choline, not tissue potassium, not methylmalonic acid ([The Workup They Do Not Order](/critique/the-workup-they-do-not-order/)). The ones that are ordered are read against reference ranges drawn from the very population that carries the shortfalls, so the shortfall becomes the norm by construction ([Ferritin 24](/critique/ferritin-24-a-model-case/), [The False Negative of Serum Potassium](/critique/false-negative-serum-potassium/)). And each specialty owns one chapter at the back of the book. The cardiologist reads the potassium; nobody reads the person.
+The tests that would show the composite are rarely ordered: not red-cell magnesium, not the Omega-3 Index, not choline, not tissue potassium, not methylmalonic acid ([The Workup They Do Not Order](/critique/the-workup-they-do-not-order/)). The ones that are ordered are read against reference ranges drawn from the very population that carries the shortfalls, so the shortfall becomes the norm by construction ([Ferritin 24](/critique/ferritin-24-a-model-case/), [The False Negative of Serum Potassium](/rights/potassium/#a-false-negative-by-construction)). And each specialty owns one chapter at the back of the book. The cardiologist reads the potassium; nobody reads the person.
 
 The result is a population that has been told, accurately by the standards applied, that it is fine. The standards are the textbook body. The population is the histogram.
 

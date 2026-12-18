@@ -59,8 +59,7 @@ It means your values fall inside a statistical range built from the sampled popu
 
 Palpitations have many possible causes: thyroid dysfunction, iron-deficiency anaemia, primary arrhythmias, stimulant or medication effects, dehydration, and anxiety among them. The point this resource makes is narrower. It is that serum potassium, when it is used to rule out an electrolyte cause, is a poor proxy for intracellular potassium. Roughly ninety-eight percent of the body's potassium is inside cells; the two percent circulating in serum is tightly buffered by mechanisms that will strip potassium from tissue to preserve the plasma reading long after the tissue is depleted. So a serum potassium in range does not exclude chronic intracellular depletion, and the depletion, when present, is one etiology worth investigating alongside the others. Magnesium sits next to this: without adequate magnesium, the ROMK channel cannot retain the potassium the cell needs, so the two deficits tend to travel together.
 
-- [The false negative of serum potassium](/critique/false-negative-serum-potassium/)
-- [Potassium](/rights/potassium/)
+- [Potassium](/rights/potassium/), and its section on [the false negative of serum potassium](/rights/potassium/#a-false-negative-by-construction)
 - [Magnesium](/rights/magnesium/) (the co-required cofactor)
 
 ### How do I know if I'm iron-deficient without being anaemic?

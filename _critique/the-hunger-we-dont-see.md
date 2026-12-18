@@ -11,8 +11,8 @@ related:
   url: /critique/behind-every-test-an-industry/
 - title: The Life We Call Normal
   url: /editorials/the-life-we-call-normal/
-- title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
-  url: /critique/false-negative-serum-potassium/
+- title: Right to Adequate Potassium Status
+  url: /rights/potassium/
 - title: 'John, 68: A Model Case'
   url: /critique/john-68-a-model-case/
 status: published

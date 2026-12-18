@@ -17,8 +17,6 @@ related:
   url: /drugs/diuretics/
 - title: 'AI as the mirror of the sad state of medical information: the case of zinc'
   url: /critique/ai-mirror-medical-information-zinc/
-- title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
-  url: /critique/false-negative-serum-potassium/
 - title: The Hunger We Don't See
   url: /critique/the-hunger-we-dont-see/
 last_revised: December 2026
@@ -128,7 +126,7 @@ The [right to water](/rights/water/) takes a specific form here: the person taki
 
 Most drug classes on these pages take a nutrient away. On potassium, ACE inhibitors push the other way. Their effects on the renin-angiotensin-aldosterone system make hyperkalaemia a recognised consequence, particularly in people with chronic renal insufficiency; up to 10 % of patients on an ACE inhibitor or receptor blocker may experience at least mild hyperkalaemia. Raebel's review recommends a baseline estimate of kidney function and serum potassium, an assessment of potassium intake "from diet, supplements, or drugs", and monitoring shortly after initiation.{% include cite.html id="raebel-2012" ex="abstract" %}
 
-This does not contradict the [right to adequate potassium](/rights/potassium/); it sharpens it. That page argues that most people eat far less potassium than their physiology was built for, and that serum potassium hides tissue depletion. Both remain true for someone on an ACE inhibitor. What changes is the margin. In the dose-response meta-analysis of potassium supplementation by Filippini and colleagues, the blood pressure increase seen at the highest supplemental doses was noted in people whose hypertension was already treated with drugs, not in untreated participants.{% include cite.html id="filippini-2020" ex="results" %} For a person on this class, especially with reduced kidney function or a second potassium-retaining drug, potassium from food and potassium from supplements or salt substitutes are not interchangeable choices. Here serum potassium is the right test for the right question: the danger is extracellular excess, which is exactly what the serum compartment measures. The [false-negative critique](/critique/false-negative-serum-potassium/) concerns depletion, and does not apply in reverse.
+This does not contradict the [right to adequate potassium](/rights/potassium/); it sharpens it. That page argues that most people eat far less potassium than their physiology was built for, and that serum potassium hides tissue depletion. Both remain true for someone on an ACE inhibitor. What changes is the margin. In the dose-response meta-analysis of potassium supplementation by Filippini and colleagues, the blood pressure increase seen at the highest supplemental doses was noted in people whose hypertension was already treated with drugs, not in untreated participants.{% include cite.html id="filippini-2020" ex="results" %} For a person on this class, especially with reduced kidney function or a second potassium-retaining drug, potassium from food and potassium from supplements or salt substitutes are not interchangeable choices. Here serum potassium is the right test for the right question: the danger is extracellular excess, which is exactly what the serum compartment measures. The [false-negative argument](/rights/potassium/#a-false-negative-by-construction) concerns depletion, and does not apply in reverse.
 
 ---
 
