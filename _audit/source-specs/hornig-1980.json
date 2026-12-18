@@ -1,0 +1,16 @@
+{
+ "sid": "hornig-1980",
+ "short": "Hornig et al., 1980",
+ "note": "ONE male volunteer. Single daily oral dose taken WITH BREAKFAST, 1 to 5 g, each kept 2 days; absorption index = 24-h urinary excretion of unmetabolized ascorbic acid (no intravenous reference). Source of the classic high-dose absorption table (75 % at 1 g down to 20 % at 5 g). Because the doses were taken with food, these are fed values: Yung 1981 found ~70 % more absorption after a meal than fasting. The 'maximum of 1160 mg absorbable in 24 h' holds for ONE dose per day, not for divided doses. The 16 % at 12 g often quoted with this table comes from Kübler & Gehler 1970 (PMID 5484426), not from this paper.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "It decreased from 75% (1 g), 44.0% (2 g), 39%, (3g), 28% (4 g) to 20% (5 g) of the ingested ascorbic acid.",
+    "yielded a maximum amount of 1160 mg ascorbic acid which can be absorbed in 24 h under the conditions of the experiment"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "sid": "hemila-2017",
+ "short": "Hemilä, 2017",
+ "note": "Review. Identifies the skiing-camp trial (Ritzel 1961, 1 g/day) and the two therapeutic dose-response trials (Karlowski 1975, up to 6 g/day; Anderson 1974, 4 or 8 g on the first day of a cold). Figure 2B compares Anderson's arms 7 and 8 with placebo arm 4 only; Anderson himself drew two baselines (group 4, and groups 4 + 6 combined), judging group 6 atypical (Anderson 1974, p. 34). PDF supplied by Perig 2026-12-10; Figure 2 read on the PDF page.",
+ "excerpts": [
+  {
+   "key": "dose-response",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Two controlled trials found a statistically significant dose–response, for the duration of common cold symptoms, with up to 6–8 g/day of vitamin C."
+   ]
+  },
+  {
+   "key": "ritzel-skiers",
+   "where": "Section 4.1, Vitamin C and the Common Cold",
+   "anchor": "Pauling put the greatest weight",
+   "marks": [
+    "schoolchildren in a skiing camp in the Swiss Alps",
+    "used the highest dose of vitamin C, 1 g/day"
+   ]
+  },
+  {
+   "key": "anderson-first-day",
+   "where": "Section 4.5, Vitamin C Shortens and Alleviates the Common Cold",
+   "anchor": "On the other hand, Anderson (1974)",
+   "marks": [
+    "found that 8 g/day on the first day only reduced the duration of colds significantly"
+   ]
+  },
+  {
+   "key": "karlowski-anderson-arms",
+   "where": "Section 4.7, Dose Dependency of Vitamin C Supplementation Effect",
+   "anchor": "In a 2 × 2 design, Karlowski (1975)",
+   "until": "randomized participants to a placebo and two vitamin C treatment arms",
+   "marks": [
+    "These arms are compared with the placebo arm #4 in Figure 2B."
+   ]
+  },
+  {
+   "key": "hume-weyers",
+   "where": "Section 2.2, Infections Increase Oxidative Stress",
+   "anchor": "insufficient to normalize leukocyte",
+   "marks": [
+    "when 6 g/day of vitamin C was administered, the decline in leukocyte vitamin C induced by the common cold was essentially abolished"
+   ]
+  }
+ ]
+}

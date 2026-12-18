@@ -22,6 +22,11 @@ La croyance selon laquelle 2 g de vitamine C seraient une dose « astronomique �
 - `brut/kagi-2026-12-09-transport-gi.md` : conversation Kagi (9 déc. 2026) sur le
   transport GI, la variabilité du seuil, le cas pneumonie à 100 g/j, et la phrase
   « Nobody reports that ». Inventaire et vérification PubMed dans `01-verification.md`.
+- `brut/kagi-2026-12-10-absorption.md` : réponse Kagi (10 déc. 2026) sur la prise des doses
+  dans Anderson 1974 et Karlowski 1975, et sur l'absorption selon la dose. Vérification et
+  calcul dans `02-fractionnement-absorption.md`.
+- `03-question-kagi-temoignages-megadoses.md` : la question Kagi sur les témoignages de prises
+  fractionnées jusqu'à la tolérance intestinale (versions, relance, version consolidée).
 - Reste à verser : l'ancien travail (serveur hors service / GitHub).
 
 ## Ce que l'échange du 9 déc. 2026 a ajouté (vérifié)
@@ -43,6 +48,22 @@ La croyance selon laquelle 2 g de vitamine C seraient une dose « astronomique �
   Biolab). La conversation Kagi s'en servait comme d'un **plafond** d'absorption, alors que
   Hickey l'oppose justement à l'idée de plafond. Dossier complet : `_inbox/hickey-dynamic-flow/`.
   Pièce pour le *Journal of Ascorbate Research* (fil Levine–Hickey).
+
+## Ce que le 10 déc. 2026 a ajouté (vérifié, détail dans `02-fractionnement-absorption.md`)
+
+- **Fractionner fait absorber davantage, et la nourriture aussi.** Yung 1981 (texte intégral) :
+  1 g en 8 × 125 mg toutes les 15 min passe d'environ 40 à 66 % de l'intraveineuse ; 1 g
+  après un repas gras, à 64 %. Trois sujets ; « bons » et « mauvais » absorbeurs.
+- **La table classique d'absorption (Hornig 1980) repose sur un seul homme**, une prise par
+  jour au petit-déjeuner. Au-delà de 3 g en une prise, la quantité absorbée plafonne vers
+  1 à 1,2 g. Son « maximum de 1160 mg en 24 h » ne vaut que pour une prise unique.
+- **Ordre de grandeur pour 9 g/j** : 1,2 à 1,8 g en une prise ; environ 3,6 g en 9 × 1 g à jeun ;
+  environ 5,8 g en 9 × 1 g avec de la nourriture. Le total quotidien ne dit presque rien sans
+  le schéma : même leçon que « le bolus, pas le total ».
+- **Anderson 1974** : les 8 g du premier jour étaient pris à 1 g par heure pendant 8 h. Son effet
+  dose (repris par Hemilä 2017) dépend de la ligne de base placebo ; face au placebo de même
+  schéma (groupe 6), le bras 8 g ne se distingue pas. L'écart tient surtout à des épisodes
+  arrêtés au premier jour.
 
 ## Pistes de mémoire (NON VÉRIFIÉES)
 
