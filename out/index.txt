@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-16 16:45 UTC
+# Generated: 2026-12-18 03:21 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -8743,79 +8743,6 @@ The pieces on this resource are not written about someone else.
 
 *Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*
 ====END: _editorials/you-are-not-the-exception.md====
-
-========================================================================
-# Case Reports
-========================================================================
-
-====FILE: _reports/hypothyroidism.md====
----
-layout: default
-title: Case Report — Hypothyroidism
-description: "A person whose hypothyroid symptoms are refused treatment despite an abnormal TSH — analysis of the violation of the right to optimal hormonal levels under the physiological rights framework."
-status: draft
-search_exclude: true
-last_revised: "April 2025"
----
-
-# Case Report: Hypothyroidism
-
-**Context**: A person presents classic symptoms of hypothyroidism: extreme fatigue, weight gain, cold intolerance, depression, and cognitive difficulties. Laboratory tests reveal a slightly elevated TSH level, still within the "normal" range by medical standards (e.g. TSH at 4.5 mIU/L).
-
-**Problem**: The physician refuses to prescribe hormonal treatment, considering the TSH to be within normal limits and the symptoms too vague. The individual is sent away without treatment and given general lifestyle advice.
-
-**Physiological rights analysis**: Physiological rights recognise that laboratory reference ranges are statistical averages and do not necessarily reflect the optimal state for each individual. A TSH of 4.5 mIU/L may be abnormal for a person whose optimal level is around 1–2 mIU/L. Refusing treatment in this context constitutes a violation of the right to optimal hormonal levels.
-
-**Consequences**: Without treatment, the individual continues to suffer from debilitating symptoms that affect their capacity to work, engage socially, and live fully. Quality of life is severely reduced.
-
-**Proposed solution**: Physiological rights advocate an individualised approach to hypothyroidism, where treatment is based on symptoms and optimal hormonal levels for each individual, not on rigid laboratory reference ranges.
-====END: _reports/hypothyroidism.md====
-
-====FILE: _reports/magnesium-deficiency.md====
----
-layout: default
-title: Case Report — Magnesium Deficiency
-description: "A mild magnesium deficiency ignored despite disabling symptoms (fatigue, cramps, anxiety) — analysis of the refusal of treatment under the physiological rights framework."
-status: draft
-search_exclude: true
-last_revised: "April 2025"
----
-
-# Case Report: Magnesium Deficiency
-
-**Context**: An individual presents symptoms of chronic fatigue, muscle cramps, anxiety, and sleep disorders. Following consultation, a blood test reveals a serum magnesium level slightly below normal.
-
-**Problem**: Although the deficiency is confirmed, the physician considers the level not low enough to justify intervention and simply recommends a balanced diet. However, the individual continues to suffer from symptoms.
-
-**Physiological rights analysis**: Physiological rights recognise that even a mild magnesium deficiency can have significant consequences for quality of life. The refusal to provide supplementation or adequate treatment constitutes a violation of this right.
-
-**Consequences**: Without intervention, the individual is forced to live with debilitating symptoms that affect their capacity to work, socialise, and live fully. The personal cost (reduced well-being, risk of depression) and social cost (lost productivity) are significant.
-
-**Proposed solution**: Physiological rights argue for a proactive approach: any measurable deficiency, even mild, should be treated if it affects the individual's quality of life. Magnesium supplementation under medical supervision should be accessible as a right.
-====END: _reports/magnesium-deficiency.md====
-
-====FILE: _reports/vitamin-d-deficiency.md====
----
-layout: default
-title: Case Report — Vitamin D Deficiency
-description: "Untreated vitamin D deficiency in a northern region — analysis of the refusal of supplementation as a violation of physiological rights."
-status: draft
-search_exclude: true
-last_revised: "April 2025"
----
-
-# Case Report: Vitamin D Deficiency
-
-**Context**: A person living in a northern region presents symptoms of fatigue, bone pain, and depressive mood in winter. A blood test reveals a vitamin D level below 20 ng/mL, well below the recommended threshold.
-
-**Problem**: The physician recommends sun exposure and an enriched diet, but does not prescribe supplementation, considering the deficiency not severe enough. In winter, sun exposure is impossible in this region, and diet alone cannot correct the deficiency.
-
-**Physiological rights analysis**: The right to an adequate vitamin D level is a fundamental physiological right. The absence of accessible, reimbursed supplementation in a context where natural means are insufficient constitutes a violation of this right.
-
-**Consequences**: The individual continues to suffer from chronic fatigue and pain, increasing the risk of developing more serious conditions (osteoporosis, autoimmune disorders, depression).
-
-**Proposed solution**: Physiological rights recommend systematic access to vitamin D supplementation in low-sunlight regions, along with public reimbursement to guarantee equal access.
-====END: _reports/vitamin-d-deficiency.md====
 
 ========================================================================
 # Resources
