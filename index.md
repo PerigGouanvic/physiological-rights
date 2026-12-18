@@ -69,7 +69,6 @@ last_revised: "December 2026"
     <li><span class="home-recent-date">November 2026</span><a href="{{ '/editorials/the-textbook-body/' | relative_url }}">The Textbook Body</a><span class="home-recent-section">Editorial</span></li>
     <li><span class="home-recent-date">November 2026</span><a href="{{ '/rights/vitamin-c/' | relative_url }}">Vitamin C</a><span class="home-recent-section">Right</span></li>
     <li><span class="home-recent-date">July 2026</span><a href="{{ '/rights/muscle-mass/' | relative_url }}">Muscle Mass</a><span class="home-recent-section">Right</span></li>
-    <li><span class="home-recent-date">July 2026</span><a href="{{ '/editorials/practicing-the-right-in-an-ordinary-life/' | relative_url }}">Practicing the Physiological Right in an Ordinary Life</a><span class="home-recent-section">Editorial</span></li>
     <li><span class="home-recent-date">July 2026</span><a href="{{ '/definitions/self-medication-as-a-codified-right/' | relative_url }}">Self-Medication as a Codified Right</a><span class="home-recent-section">Definition</span></li>
     <li><span class="home-recent-date">July 2026</span><a href="{{ '/critique/two-doses-one-molecule/' | relative_url }}">Two Doses, One Molecule</a><span class="home-recent-section">Critique</span></li>
     <li><span class="home-recent-date">July 2026</span><a href="{{ '/faq/' | relative_url }}">A reader-facing FAQ</a><span class="home-recent-section">FAQ</span></li>

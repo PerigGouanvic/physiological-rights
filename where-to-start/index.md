@@ -57,10 +57,9 @@ For the physician, biologist, or health worker arriving with the standard eviden
 The resource does not require that you be sick before it becomes relevant. If you are attending to your own body, or to that of a parent, a child, or someone in your care, this is the path that starts from that stance and moves outward. The narrower case of the "normal" lab result alongside real symptoms is one branch of this path, not its whole.
 
 1. [Care of Self as Ground](/definitions/care-of-self-as-ground/). The philosophical footing this resource assumes.
-2. [Practicing the Right in an Ordinary Life](/editorials/practicing-the-right-in-an-ordinary-life/). How the framework translates into everyday practice.
-3. [The Textbook Body](/editorials/the-textbook-body/). Why the subclinical deficit is the ordinary case, not the rare one.
-4. [The Life We Call Normal](/editorials/the-life-we-call-normal/). What the diagnostic threshold hides about the population it screens.
-5. Then a specific right, according to what draws your attention: [Magnesium](/rights/magnesium/), [Potassium](/rights/potassium/), [Iron](/rights/iron/), [Folate](/rights/folate/), or the [full list](/rights/).
+2. [The Textbook Body](/editorials/the-textbook-body/). Why the subclinical deficit is the ordinary case, not the rare one.
+3. [The Life We Call Normal](/editorials/the-life-we-call-normal/). What the diagnostic threshold hides about the population it screens.
+4. Then a specific right, according to what draws your attention: [Magnesium](/rights/magnesium/), [Potassium](/rights/potassium/), [Iron](/rights/iron/), [Folate](/rights/folate/), or the [full list](/rights/).
 
 If your labs came back "normal" and your body says otherwise, three additional pieces develop that specific branch: [Otherwise Healthy](/critique/otherwise-healthy/), [Calibrated for Nothing](/critique/calibrated-for-nothing/), and [The Tragedy of Diagnosis](/editorials/the-tragedy-of-diagnosis/).
 

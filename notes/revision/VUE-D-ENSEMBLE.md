@@ -37,7 +37,7 @@ Trois chantiers tournent en parallèle. Ils se sont entremêlés, d'où l'impres
 
 ### Questions encore ouvertes dans le questionnaire
 - Sous B3 et B4 : les points de la session fille (voir le chantier 2 pour ceux qui demandent une source).
-- Bloc E : un éditorial révisé qui attend ta lecture (Practicing the Right) ; The Tragedy of Diagnosis et Ethical Limits of RCTs publiées le 18 décembre. Leur version française reste en réserve (A2).
+- Bloc E : clos le 18 décembre (Tragedy of Diagnosis et Ethical Limits publiées ; Practicing the Right mise de côté dans `_inbox/mis-de-cote/`). Leur version française reste en réserve (A2).
 - Bloc F : *This Resource IS Indeed Intended to Diagnose* à relancer ; lot 1 des éditoriaux (neuf pages).
 - Bloc G : petites contradictions (vitamine E, choline, « eugenic subject », encadré fiction, « codified », intentions prêtées, Barrie Tan).
 - Bloc H : suites de la conversation Kagi (erreur diagnostique, Rapporteuse spéciale, No One Is Coming, documents pour juristes).
@@ -74,7 +74,7 @@ Ordre proposé par le brief du 10 décembre (`_audit/verification/BRIEF-VALIDATI
 Recoupement avec le chantier 1 : la page transversale sur la sécurité (A5) et le dossier sécurité (n° 1) traitent du même sujet. Faire le dossier d'abord, la page ensuite.
 
 ### Pages qui n'ouvrent pas encore leurs sources (27)
-- 11 éditoriaux : Deficiency as a Rights Violation, Ethical Limits of RCTs, God Does Not Fund Research, Interventions That Show Themselves, No One Is Coming, Practicing the Right in an Ordinary Life, The Invisible Medical Emergency, The Physiological Rights Dispensary, The Store That Sells the Right, The Tragedy of Diagnosis, This Resource IS Indeed Intended to Diagnose.
+- 10 éditoriaux : Deficiency as a Rights Violation, Ethical Limits of RCTs, God Does Not Fund Research, Interventions That Show Themselves, No One Is Coming, The Invisible Medical Emergency, The Physiological Rights Dispensary, The Store That Sells the Right, The Tragedy of Diagnosis, This Resource IS Indeed Intended to Diagnose.
 - 8 définitions : All Medicine Is Preventive, Beyond the Right to Food, Care of Self as Ground, Inadequacy of the Right to Health, Physiological Rights, Rights-Based vs Evidence-Based, Self-Medication as a Codified Right, The Instruments Already Exist.
 - 8 critiques : Balanced Diet Ambiguities, If You Trust the Matrix, No Universal Good Food, Otherwise Healthy, The Fall of Hygiene, The Voluntary Famines, The Workup They Do Not Order, Two Doses One Molecule.
 

@@ -10,8 +10,6 @@ layout: default
 related:
 - title: Self-Medication as a Codified Right
   url: /definitions/self-medication-as-a-codified-right/
-- title: Practicing the Physiological Right in an Ordinary Life
-  url: /editorials/practicing-the-right-in-an-ordinary-life/
 - title: All Medicine Is Preventive
   url: /definitions/all-medicine-is-preventive/
 - title: Physiological Rights

@@ -217,7 +217,7 @@ Chaque page a une passe complète (anglais et français) dans son journal. Chaqu
 - [x] Point de vue : « the author of these lines » (gallicisme) gardé. Ou « and so do I » ?
 - [ ] Page validée dans son ensemble.
 
-Réponse : 18 décembre : stoïciens, mémoire, chutes et point de vue acceptés tels que révisés (« the author of these lines » gardé). Honte : Perig a perdu le contexte et se demande si l'article ne devrait pas être recyclé. Page non publiée, en discussion.
+Réponse : 18 décembre : stoïciens, mémoire, chutes et point de vue acceptés tels que révisés (« the author of these lines » gardé). Honte : Perig a perdu le contexte et se demande si l'article ne devrait pas être recyclé. Décision : mettre de côté. ✅ appliqué le 18 décembre : la page (version de juillet) est déplacée dans `_inbox/mis-de-cote/`, la version révisée reste dans le journal ; redirection vers *Care of Self as Ground* ; retirée de l'accueil, du parcours *Where to start* et des liens « related ».
 
 ### E2. The Tragedy of Diagnosis (`journal/the-tragedy-of-diagnosis.md`)
 - [x] Calcification coronaire : les essais (VitaK-CAC 2026, AVADEC 2024) montrent un ralentissement, pas une régression ; la phrase est réécrite. Sauf si tu as une source de régression chez l'humain.
