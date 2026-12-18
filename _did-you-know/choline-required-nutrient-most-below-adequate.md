@@ -18,11 +18,13 @@ description: "Steven Zeisel, whose laboratory work established choline as an ess
 
 ## The claim, in the words of the researcher who established essentiality
 
-Steven Zeisel of the University of North Carolina at Chapel Hill did the laboratory work that led the Institute of Medicine to classify choline as an essential nutrient in 1998. In the *Annual Review of Nutrition* in 2006, he wrote what has become the standard reference on the state of population intake:
+Steven Zeisel of the University of North Carolina at Chapel Hill did the laboratory work that led the Institute of Medicine to classify choline as an essential nutrient in 1998. In the *Annual Review of Nutrition* in 2006, he wrote:
 
 > *"Choline is a required nutrient for humans; it must be consumed in the diet to maintain health. Yet current dietary intakes for most people are well below the levels considered adequate."*
 >
 > — Steven Zeisel, *Annual Review of Nutrition*, 2006{% include cite.html id="zeisel-2006" ex="abstract" %}
+
+Later survey data bear the sentence out. In the US National Health and Nutrition Examination Survey of 2009 to 2012, only 6.6% of adults reached the adequate intake for choline.{% include cite.html id="wallace-fulgoni-2016" ex="abstract" %}
 
 ## Why the intake gap matters, in three roles
 
