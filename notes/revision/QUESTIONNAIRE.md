@@ -220,14 +220,14 @@ Chaque page a une passe complète (anglais et français) dans son journal. Chaqu
 Réponse :
 
 ### E2. The Tragedy of Diagnosis (`journal/the-tragedy-of-diagnosis.md`)
-- [ ] Calcification coronaire : les essais (VitaK-CAC 2026, AVADEC 2024) montrent un ralentissement, pas une régression ; la phrase est réécrite. Sauf si tu as une source de régression chez l'humain.
-- [ ] MTHFR et hémochromatose : le chiffre de 90 % est introuvable ; la surcharge touche les homozygotes C282Y, pas les porteurs. Réécrit. D'accord ?
-- [ ] Calibration : Bredesen (dix cas sans témoins) devient « has been reported », etc. Trop timide ?
-- [ ] « Her Krebs cycle » : les substrats cités ne sont pas ceux du cycle de Krebs ; remplacé par « ordinary physiology, the kind the textbook diagram leaves out ». D'accord ?
-- [ ] Chutes et ton : « pushed by charlatans » retiré, trois phrases fortes gardées. D'accord ?
-- [ ] Page validée dans son ensemble.
+- [x] Calcification coronaire : les essais (VitaK-CAC 2026, AVADEC 2024) montrent un ralentissement, pas une régression ; la phrase est réécrite. Sauf si tu as une source de régression chez l'humain.
+- [x] MTHFR et hémochromatose : le chiffre de 90 % est introuvable ; la surcharge touche les homozygotes C282Y, pas les porteurs. Réécrit. D'accord ?
+- [x] Calibration : Bredesen (dix cas sans témoins) devient « has been reported », etc. Trop timide ?
+- [x] « Her Krebs cycle » : les substrats cités ne sont pas ceux du cycle de Krebs ; remplacé par « ordinary physiology, the kind the textbook diagram leaves out ». D'accord ?
+- [x] Chutes et ton : « pushed by charlatans » retiré, trois phrases fortes gardées. D'accord ?
+- [x] Page validée dans son ensemble.
 
-Réponse :
+Réponse : tous les points acceptés le 18 décembre. ✅ version anglaise révisée publiée le 18 décembre (description alignée sur le chapô) ; version française en réserve (A2). Les références du journal restent à poser en pop-up (voir `VUE-D-ENSEMBLE.md`).
 
 ### E3. Ethical Limits of RCTs (`journal/ethical-limits-of-rcts.md`)
 - [ ] Helsinki §33 : l'argument ne tient que si la correction d'un déficit documenté compte comme intervention avérée ; la prémisse est rendue explicite. D'accord ?

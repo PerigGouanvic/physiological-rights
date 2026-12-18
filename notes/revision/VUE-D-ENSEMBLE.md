@@ -37,7 +37,7 @@ Trois chantiers tournent en parallèle. Ils se sont entremêlés, d'où l'impres
 
 ### Questions encore ouvertes dans le questionnaire
 - Sous B3 et B4 : les points de la session fille (voir le chantier 2 pour ceux qui demandent une source).
-- Bloc E : trois éditoriaux révisés qui attendent ta lecture (Practicing the Right, The Tragedy of Diagnosis, Ethical Limits of RCTs). Leur version française reste en réserve (A2).
+- Bloc E : deux éditoriaux révisés qui attendent ta lecture (Practicing the Right, Ethical Limits of RCTs) ; The Tragedy of Diagnosis publiée le 18 décembre. Leur version française reste en réserve (A2).
 - Bloc F : *This Resource IS Indeed Intended to Diagnose* à relancer ; lot 1 des éditoriaux (neuf pages).
 - Bloc G : petites contradictions (vitamine E, choline, « eugenic subject », encadré fiction, « codified », intentions prêtées, Barrie Tan).
 - Bloc H : suites de la conversation Kagi (erreur diagnostique, Rapporteuse spéciale, No One Is Coming, documents pour juristes).
@@ -90,6 +90,7 @@ Plusieurs sont déjà dans la liste « décidé, pas encore fait » du chantier 
 | « 20 à 40 % » de baisse des minéraux liée aux engrais NPK | Magnesium | dossier magnésium |
 | Préface de Seelig, vidéo de Rosanoff | Magnesium | dossier magnésium |
 | « Près d'un tiers des adultes américains » sous le seuil de ferritine (dépêche AP) | non repris | audit Jane |
+| Poser en pop-up les références lues pendant la révision (Allen 2008, Hustad 2007, Bagley 1998, VitaK-CAC 2026, AVADEC 2024, Smith 2010, Douaud 2013, Bredesen 2014, VITAL 2022, Marcellin 2013, Vilar-Gomez 2015, Lichodziejewska 1997) ; DOI de VitaK-CAC et AVADEC à relever | The Tragedy of Diagnosis | E2, journal |
 | Formules « tout est beau » à vérifier dans le corpus Reddit | FAQ | C2, quand la KB reviendra |
 
 ---
