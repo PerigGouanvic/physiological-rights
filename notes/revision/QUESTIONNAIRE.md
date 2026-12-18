@@ -124,9 +124,9 @@ Points pour Perig :
 1. Les 95 % d'ATP et les seuils (Omega-3 Index « at eight » gardé ; vitamine D « saturante » devenue « enough vitamin D ») : j'ai retiré l'ATP faute de source. D'accord ?
    Réponse : Perig ne sait pas (18 décembre). L'ATP reste retiré tant qu'aucune source n'est trouvée ; versé au chantier des sources à trouver.
 2. « This is not a diagnosis » a disparu. L'objection est désormais réglée par renvoi à *This Resource IS Indeed Intended to Diagnose* (diagnostiquer une carence = la rendre lisible ; la lecture de ton propre cas t'appartient). Ça te va comme articulation entre les deux pages (cf. F2) ?
-   Réponse :
+   Réponse : d'accord (18 décembre) ; F2 relancée.
 3. La page passe de 2 160 à 2 700 mots, avec deux chutes de plus (« evidence of adaptation », « written about you »). On garde les deux, ou une seule ?
-   Réponse :
+   Réponse : garder les deux (18 décembre).
 
 ### B5. Les trois rapports de cas de 2025 (D6)
 197 à 234 mots, sans source.
@@ -244,8 +244,8 @@ Réponse : 18 décembre : prémisse Helsinki gardée ; Nuremberg, seulement le p
 ## Bloc F. Révisions à reprendre (dépendent des blocs A et B)
 
 - [x] F1. You Are Not the Exception : en pause depuis le 27 novembre ; dépend de B4. À relire d'un seul tenant avant de finir. ✅ appliqué le 18 décembre 2026 (8b713ea) : fondue dans *The Textbook Body* (voir B4 et ses trois points). La relecture d'un seul tenant porte désormais sur *The Textbook Body*.
-- [ ] F2. This Resource IS Indeed Intended to Diagnose : passe interrompue, à relancer. Vérifier la cohérence avec « This is not a diagnosis » (You Are Not the Exception ; la formule a disparu avec la fusion, voir B4 point 2) et avec la sécurité (A5).
-- [ ] F3. Lot 1 des éditoriaux, dans l'ordre du plan : Proposed Reforms, The Store That Sells the Right, No One Is Coming, Interventions That Show Themselves, The Physiological Rights Dispensary, God Does Not Fund Research, A Second Medical Nemesis, The Life We Call Normal, The Seventy Years Task Force. L'ordre convient ?
+- [x] F2. 🕓 relancée le 18 décembre en session fille (articulation avec The Textbook Body acceptée). This Resource IS Indeed Intended to Diagnose : passe interrompue, à relancer. Vérifier la cohérence avec « This is not a diagnosis » (You Are Not the Exception ; la formule a disparu avec la fusion, voir B4 point 2) et avec la sécurité (A5).
+- [x] F3. Ordre confirmé le 18 décembre ; à faire en sessions filles, une page à la fois, après F2. Lot 1 des éditoriaux, dans l'ordre du plan : Proposed Reforms, The Store That Sells the Right, No One Is Coming, Interventions That Show Themselves, The Physiological Rights Dispensary, God Does Not Fund Research, A Second Medical Nemesis, The Life We Call Normal, The Seventy Years Task Force. L'ordre convient ?
 
 Réponse :
 
