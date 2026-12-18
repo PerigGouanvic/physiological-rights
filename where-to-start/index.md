@@ -62,7 +62,7 @@ The resource does not require that you be sick before it becomes relevant. If yo
 4. [The Life We Call Normal](/editorials/the-life-we-call-normal/). What the diagnostic threshold hides about the population it screens.
 5. Then a specific right, according to what draws your attention: [Magnesium](/rights/magnesium/), [Potassium](/rights/potassium/), [Iron](/rights/iron/), [Folate](/rights/folate/), or the [full list](/rights/).
 
-If your labs came back "normal" and your body says otherwise, three additional pieces develop that specific branch: [Otherwise Healthy](/critique/otherwise-healthy/), [The False Negative of Serum Potassium](/rights/potassium/#a-false-negative-by-construction), and [The Tragedy of Diagnosis](/editorials/the-tragedy-of-diagnosis/).
+If your labs came back "normal" and your body says otherwise, three additional pieces develop that specific branch: [Otherwise Healthy](/critique/otherwise-healthy/), [Calibrated for Nothing](/critique/calibrated-for-nothing/), and [The Tragedy of Diagnosis](/editorials/the-tragedy-of-diagnosis/).
 
 ---
 

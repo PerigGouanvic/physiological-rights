@@ -2,6 +2,8 @@
 
 Document évolutif, transmis d'une session à l'autre. Créé le 15 décembre 2026 à partir du plan de révision à la chaîne (`plan-chaine.md`), des journaux de révision (`journal/`), du rapport d'analyse du 24 novembre (`_audit/2026-11-24-analyse-ensemble-du-site.md`) et des chantiers du 15 décembre.
 
+**Vue d'ensemble des trois chantiers (révision, sources, annexes) : `notes/revision/VUE-D-ENSEMBLE.md`.**
+
 ## Mode d'emploi
 
 **Pour Perig.** Les blocs sont dans l'ordre où les réponses déterminent la suite : le bloc A conditionne tout le reste, le bloc B conditionne les révisions de pages, et ainsi de suite. Répondre par petits bouts, dans n'importe quel ordre à l'intérieur d'un bloc. Pour répondre : cocher une case (`[x]`), ou écrire après « Réponse : ». Une phrase suffit. Le document peut être modifié directement sur GitHub, depuis le téléphone.
@@ -105,11 +107,11 @@ Réponse : 1. ✅ appliqué le 18 décembre 2026 (ee2a3b2). Ce que la critique a
 
 Points pour Perig :
 1. Ratio chiffré : aucune source du dépôt ne donne l'apport ancestral en sodium, donc aucun ratio n'est écrit. Si tu as la source des chiffres 6 000/500 ou 11 000/500 (Eaton et Konner 1985 ?), on peut remettre un ratio juste (12 à 22).
-   Réponse :
+   Réponse : Perig (18 décembre) : à verser au chantier des sources à trouver (voir `VUE-D-ENSEMBLE.md`).
 2. Retirés de la critique faute de source : la caféine, la nicotine et le « tonus sympathique » comme causes de perte rénale (le tonus bêta-adrénergique fait plutôt entrer le potassium dans les cellules, ce que la fiche dit déjà à *Redistribution*), et la phrase « les méta-analyses de cohortes lient linéairement le ratio sodium/potassium à l'AVC ». Tu as des sources pour les remettre ?
-   Réponse :
+   Réponse : Perig (18 décembre) : il faut trouver les sources ; versé au chantier des sources à trouver.
 3. *Where to start* annonçait trois pièces pour la branche « bilan normal, corps qui dit autre chose » ; la deuxième est désormais une section de la fiche Potassium. On garde ce lien, ou on le remplace par une autre page (par ex. *Calibrated for Nothing*) ?
-   Réponse :
+   Réponse : Calibrated for Nothing. ✅ appliqué le 18 décembre dans *Where to start* (note : la page figure aussi en n° 2 du parcours principal).
 
 ### B4. The Textbook Body et You Are Not the Exception (D5)
 Les deux pages défendent la même thèse avec deux calculs différents (cinq carences et une chance sur 5 000 d'en avoir une seule, contre trois carences et une chance sur 1 000 d'être adéquat partout). Proposition : The Textbook Body devient la porte d'entrée de la thèse, You Are Not the Exception y est fondue. Otherwise Healthy et The Life We Call Normal restent à part.
@@ -120,7 +122,7 @@ Réponse : 1. ✅ appliqué le 18 décembre 2026 (8b713ea). Calcul retenu : celu
 
 Points pour Perig :
 1. Les 95 % d'ATP et les seuils (Omega-3 Index « at eight » gardé ; vitamine D « saturante » devenue « enough vitamin D ») : j'ai retiré l'ATP faute de source. D'accord ?
-   Réponse :
+   Réponse : Perig ne sait pas (18 décembre). L'ATP reste retiré tant qu'aucune source n'est trouvée ; versé au chantier des sources à trouver.
 2. « This is not a diagnosis » a disparu. L'objection est désormais réglée par renvoi à *This Resource IS Indeed Intended to Diagnose* (diagnostiquer une carence = la rendre lisible ; la lecture de ton propre cas t'appartient). Ça te va comme articulation entre les deux pages (cf. F2) ?
    Réponse :
 3. La page passe de 2 160 à 2 700 mots, avec deux chutes de plus (« evidence of adaptation », « written about you »). On garde les deux, ou une seule ?
