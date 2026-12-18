@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-18 05:12 UTC
+# Generated: 2026-12-18 05:14 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -3977,7 +3977,7 @@ Seven defenses are near-certain to be raised. Each has a reply that has been dev
 
 The State will argue that the intervention has not been proven effective in randomised controlled trials against the specific disease endpoint the claimant invokes. This is the standard reflex analysed at length in [Rights-Based Medicine vs Evidence-Based Medicine](/definitions/rights-based-vs-evidence-based/).
 
-The reply operates at two levels. At the level of the claim, the physiological rights argument does not depend on the intervention preventing a specific disease. It depends on the physiological need being documented and the correction being technically available. Both are uncontested. At the level of the evidence base, the RCT-of-disease-endpoint standard is a filter the funding architecture is structured to withhold in the case of substances that cannot be exclusively licensed. Its absence is a feature of the funding structure, not of the physiology. The court is not being asked to grade the biomedical evidence; it is being asked to determine whether a documented deficit at a substance on the WHO Model List, correctable at low cost, falls within the core obligations of the right to health.
+The reply operates at two levels. At the level of the claim, the physiological rights argument does not depend on the intervention preventing a specific disease. It depends on the physiological need being documented and the correction being technically available. Both are uncontested. At the level of the evidence base, the RCT-of-disease-endpoint standard is a standard the funding architecture cannot meet for substances that cannot be exclusively licensed. Its absence is a feature of the funding structure, not of the physiology. The court is not being asked to grade the biomedical evidence; it is being asked to determine whether a documented deficit at a substance on the WHO Model List, correctable at low cost, falls within the core obligations of the right to health.
 
 **Defense two: the standard of care was met.**
 
@@ -4568,7 +4568,7 @@ Well-designed trials of nutrients rarely produce results as clean as trials of p
 
 Funding is what makes the difference, and funding follows economic return. A molecule the body already makes cannot be exclusively licensed. A vitamin cannot be repriced. A mineral cannot be branded. The engine that produces gold-standard trial evidence has no reason to point itself at substrates that are already, in principle, available at low cost. It points itself elsewhere.
 
-The demand that nutrients meet a standard of evidence that only industry-financed molecules can produce is therefore not a scientific demand. It is a demand for evidence a funding architecture is structured to withhold. Absence of that evidence is then invoked as ground for withholding correction. This is a closed loop, and it forecloses a class of physiological interventions on procedural grounds, not on grounds of biological plausibility.
+The demand that nutrients meet a standard of evidence that only industry-financed molecules can produce is therefore not a scientific demand. It is a demand for evidence the funding architecture does not produce. Absence of that evidence is then invoked as ground for withholding correction. This is a closed loop, and it forecloses a class of physiological interventions on procedural grounds, not on grounds of biological plausibility.
 
 ---
 
@@ -4610,7 +4610,7 @@ Rights-based medicine is not the opposite of evidence-based medicine. It is the 
 ====FILE: _definitions/self-medication-as-a-codified-right.md====
 ---
 description: 'Auto-soin, in its full sense, is not a fallback the medical system can
-  refuse to acknowledge. It is codified in Alma-Ata, the WHO Self-Care Interventions
+  refuse to acknowledge. It derives from Alma-Ata, the WHO Self-Care Interventions
   programme, the doctrine of informed consent, and the international right to health.
   It is also the prerequisite of any coherent claim to physiological rights: a subject
   whose intervention on their own body cannot be legitimated cannot be the bearer
@@ -4676,7 +4676,7 @@ The distinction has a consequence this resource wants to name plainly. Informed 
 
 ## The pragmatic economy of the substrate
 
-Where does the everyday practice of nutrient supplementation fit into this framework? It fits at the intersection of the two distinctions above: it is an exercise of the codified right, in its informed version, when the reader has done the work of reading the biology.
+Where does the everyday practice of nutrient supplementation fit into this framework? It fits at the intersection of the two distinctions above: it is an exercise of the right, in its informed version, when the reader has done the work of reading the biology.
 
 The physiological substrates this resource documents in its [Rights](/rights/) pages are the ordinary objects of informed self-medication. Magnesium, potassium, iron, folate, riboflavin, choline, the substrates of glutathione, the vitamins Pauling recommended taking in large quantities and inexpensively. These are not novelty compounds. They are the substrates the body has been using for as long as the species has existed. The right to intervene on one's own body with such substrates, when the medical system has declined to test whether the intervention is needed, is not a controversial position. It is the ordinary application of the doctrine of consent to a situation in which the standard of care has failed to be a standard.
 
@@ -5041,7 +5041,7 @@ The industrial winner was **the milling and cereal industry**. Mandatory fortifi
 
 The shadow is that mandatory folic acid fortification **masks vitamin B12 deficiency in older adults**. B12 deficiency historically presented as megaloblastic anaemia, the same haematological picture as folate deficiency, because both nutrients participate in DNA synthesis. Folic acid at fortification-scale doses corrects the anaemia without correcting the neurological damage of B12 deficiency, which continues to progress silently. In patients with low B12, elevated serum folate is associated with a *paradoxical worsening* of both homocysteine and methylmalonic acid{% include cite.html id="selhub-2007" ex="abstract" %} (see [Folate](/rights/folate/)). The population most exposed to this masking is the elderly, where B12 deficiency reaches 15–20% after age 70.
 
-This risk has been in the literature for two decades. It is systematically minimised in official communications, because to name it is to reopen the fortification consensus, and reopening the consensus threatens the milling industry's public health halo. **B12, unlike folic acid, has no industry.** Meat carries B12 but does not market itself on this basis. The functional B12 markers (holotranscobalamin, methylmalonic acid) are not routine. The masking is allowed to continue because the constituency that would raise the alarm does not exist.
+This risk has been in the literature for two decades. It is rarely raised in official communications. Naming it would reopen the fortification consensus, from which the milling industry draws a public health halo, and nothing in the arrangement rewards reopening it. **B12, unlike folic acid, has no industry.** Meat carries B12 but does not market itself on this basis. The functional B12 markers (holotranscobalamin, methylmalonic acid) are not routine. The masking is allowed to continue because the constituency that would raise the alarm does not exist.
 
 The test conventional medicine uses for folate, **serum folate**, is itself degraded. A single meal rich in leafy greens normalises it for days. Erythrocyte folate reflects two to three months of average status and is a materially better test; it is ordered rarely. Homocysteine and methylmalonic acid, the functional markers, are essentially never ordered in general practice.
 
@@ -8135,7 +8135,7 @@ title: The Store That Sells the Right
 
 The supplement store is not simply the parasite of the medical mainstream's failures. It is its **functional counterpart**. The mainstream produces the deficit by institutional negligence. The store monetizes the deficit by occupying the vacuum. The two stabilize each other. The mainstream needs a commercial escape route to exist so it is not held solely responsible for the symptoms it does not treat. The store needs the mainstream to refuse to recommend, because if the recommendation became universal the market would collapse into a prescription.
 
-Both know. Both do nothing. That is what makes them counterparts.
+Neither has to intend it. Each does what its position rewards, and the arrangement holds. That is what makes them counterparts.
 
 ---
 
