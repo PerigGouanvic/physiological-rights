@@ -132,7 +132,13 @@ The argument this resource makes is that it can, and that the failure to prosecu
 
 ### This resource was written with AI. How can I trust it?
 
-The current text is the product of collaborative drafting between the founder and Claude Opus. The founder is the origin of every idea, argument, and editorial position. The AI has done the drafting work under those constraints, admirably most of the time. In another sense this is a collaboration between one human and the human writing that was absorbed as training data by the model. The references are there to make clear the text is not hallucinated: each specialized claim rests on a paper, a monograph, an author, or an instrument named in the bibliography. Every page has been read closely to confirm its conformity with the ideas of the resource. The hope is that as readers and collaborators arrive to give the text a more human form, the AI's contribution will recede while the founder's argument becomes fully readable in the tradition it belongs to.
+This resource speaks for the people who come back from the doctor with "Your results are normal", "Everything came back fine" or "Your levels are within range", and who know that something is still wrong. Gathered together, they could have written it themselves. They are not gathered, and someone had to begin. AI made it possible for one person to do what would otherwise have taken a team several months: Perig Gouanvic sets the ideas, the arguments and the editorial positions, and Claude, Anthropic's model, does much of the drafting under those constraints. Contributions are welcome. The hope is that as readers and collaborators arrive, the text will take a more human form.
+
+Trust does not rest on that account. It rests on sources that anyone can check. Each cited work has a source record that opens from the page: it states what was actually read (the full text, or only the abstract), quotes the passage the page relies on, highlights its key sentence, and adds a note of context where one is needed. For published studies, it also states whether the work has been retracted or corrected, as checked against Crossref and Europe PMC. On 18 December 2026 the site held 713 source records, 893 verbatim excerpts and about 1,700 citation calls; 155 sources had been read in full text and 560 at the abstract only.
+
+The audit found real errors and corrected them. On the iron page, 10 of 15 PubMed links pointed to the wrong article.
+
+The audit is not finished. The Rights pages and the "Did you know" entries open their sources. Eleven editorials, eight definitions and eight critique pages do not yet: their figures and legal quotations have been checked, some only by spot reading, but a reader cannot yet verify them from the page.
 
 - [About this project](/about/)
 - [The GitHub repository](https://github.com/PerigGouanvic/physiological-rights)

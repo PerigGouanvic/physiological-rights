@@ -148,35 +148,35 @@ Ton intention (15 décembre) : le site parle pour toutes les personnes qui revie
 
 ### C1. Où
 - [ ] 1. Une page dédiée (*How this resource was made* ou *Who this speaks for*), avec une réponse courte dans la FAQ qui y renvoie et une phrase dans À propos.
-- [ ] 2. Seulement la FAQ, réécrite.
+- [x] 2. Seulement la FAQ, réécrite.
 
-Réponse :
+Réponse : 2. ✅ appliqué le 18 décembre (`faq/index.md`, « This resource was written with AI. How can I trust it? »).
 
 ### C2. Les formules « tout est beau »
 Variantes proposées de mémoire, à confirmer ou remplacer par de vraies formules tirées du corpus Reddit quand le serveur de la base de connaissance sera disponible (hors ligne depuis le 16 décembre pour une durée indéterminée : ne pas vérifier avant que Perig le dise) (AskDocs, Anemic, B12_Deficiency, CFS). Cocher celles à garder.
-- [ ] *"Your results are normal."* / « Votre bilan est normal. »
-- [ ] *"Everything came back fine."* / « Tout est beau. »
+- [x] *"Your results are normal."* / « Votre bilan est normal. »
+- [x] *"Everything came back fine."* / « Tout est beau. »
 - [ ] *"Your bloodwork is perfect."*
 - [ ] *"There's nothing on the tests."* / « Vous n'avez rien. »
 - [ ] *"It's probably stress."* / « C'est le stress. »
 - [ ] *"It's your age."* / « C'est l'âge. »
 - [ ] Aller les chercher dans le corpus Reddit avant d'écrire.
 
-Réponse :
+Réponse : ✅ 18 décembre. Gardées : « Your results are normal », « Everything came back fine », et, parmi les autres proposées, « Your levels are within range ». À vérifier contre le corpus Reddit quand la KB reviendra (formules proposées de mémoire).
 
 ### C3. Le dispositif de vérification des sources
 Chiffres mesurés le 15 décembre : 713 fiches de sources, 893 extraits verbatim, environ 1 700 appels de citation dans les pages, 657 sources vérifiées contre les registres de rétractations et de corrections (Crossref, Europe PMC). Chaque fiche dit ce qui a été réellement lu (résumé ou texte intégral), où se trouve l'extrait, surligne les phrases clés, et ajoute une note de contexte quand il le faut. L'audit a trouvé et corrigé de vraies erreurs (fiche fer : 10 liens PubMed sur 15 étaient faux).
-- [ ] 1. Décrire le dispositif avec ses chiffres.
-- [ ] 2. Dire aussi publiquement que l'audit a corrigé des erreurs, avec un exemple.
-- [ ] 3. Dire que l'audit n'est pas terminé, et lesquelles des pages ne sont pas encore passées.
+- [x] 1. Décrire le dispositif avec ses chiffres.
+- [x] 2. Dire aussi publiquement que l'audit a corrigé des erreurs, avec un exemple.
+- [x] 3. Dire que l'audit n'est pas terminé, et lesquelles des pages ne sont pas encore passées.
 
-Réponse :
+Réponse : 1, 2 et 3. ✅ appliqué le 18 décembre dans la FAQ. Chiffres recomptés le 18 : 713 fiches, 893 extraits, 1 727 appels de citation, 155 sources lues en texte intégral et 560 au résumé. Pages sans pop-up de sources : 11 éditoriaux, 8 définitions, 8 critiques (comptées dans la FAQ, non listées).
 
 ### C4. Langues
 - [ ] 1. Anglais et français dès le départ.
 - [ ] 2. Anglais d'abord.
 
-Réponse :
+Réponse : tombe avec A2 (pas de version française pour l'instant) : anglais seulement.
 
 ---
 
