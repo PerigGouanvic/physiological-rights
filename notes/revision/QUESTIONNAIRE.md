@@ -116,7 +116,15 @@ Les deux pages défendent la même thèse avec deux calculs différents (cinq ca
 - [x] 1. Fondre.
 - [ ] 2. Garder les deux, mais harmoniser le calcul.
 
-Réponse : 1. 🕓 décidé le 16 décembre, à appliquer (le calcul à retenir reste à choisir au moment de la fusion ; F1 en dépend).
+Réponse : 1. ✅ appliqué le 18 décembre 2026 (8b713ea). Calcul retenu : celui de *The Textbook Body* (sept nutriments, chaque taux sourcé, histogramme recalculé et exact : une personne sur 5 000 avec une seule carence, environ une sur 400 000 sans aucune, mode à cinq). Celui de *You Are Not the Exception* est abandonné : une seule de ses six prévalences avait une source, et il mêlait la ferritine des femmes menstruées à une population générale. Repris de la page fondue, avec tes propositions du journal (fragments 1 à 10) : section *You are not the exception* (« those people », « But I feel fine », l'empreinte propre à chacun, « evidence of adaptation ») ; section *Publishing the prior* (l'objection « on ne diagnostique pas en ligne ») ; dans *What you are owed*, les trois droits en une phrase et la chute « The pieces on this resource were written about you ». Redirection vers `/editorials/the-textbook-body/#you-are-not-the-exception` ; *Where to start* (n° 3) et les autres liens pointent vers *The Textbook Body*. Rien touché à la ferritine.
+
+Points pour Perig :
+1. Les 95 % d'ATP et les seuils (Omega-3 Index « at eight » gardé ; vitamine D « saturante » devenue « enough vitamin D ») : j'ai retiré l'ATP faute de source. D'accord ?
+   Réponse :
+2. « This is not a diagnosis » a disparu. L'objection est désormais réglée par renvoi à *This Resource IS Indeed Intended to Diagnose* (diagnostiquer une carence = la rendre lisible ; la lecture de ton propre cas t'appartient). Ça te va comme articulation entre les deux pages (cf. F2) ?
+   Réponse :
+3. La page passe de 2 160 à 2 700 mots, avec deux chutes de plus (« evidence of adaptation », « written about you »). On garde les deux, ou une seule ?
+   Réponse :
 
 ### B5. Les trois rapports de cas de 2025 (D6)
 197 à 234 mots, sans source.
@@ -233,8 +241,8 @@ Réponse :
 
 ## Bloc F. Révisions à reprendre (dépendent des blocs A et B)
 
-- [ ] F1. You Are Not the Exception : en pause depuis le 27 novembre ; dépend de B4. À relire d'un seul tenant avant de finir.
-- [ ] F2. This Resource IS Indeed Intended to Diagnose : passe interrompue, à relancer. Vérifier la cohérence avec « This is not a diagnosis » (You Are Not the Exception) et avec la sécurité (A5).
+- [x] F1. You Are Not the Exception : en pause depuis le 27 novembre ; dépend de B4. À relire d'un seul tenant avant de finir. ✅ appliqué le 18 décembre 2026 (8b713ea) : fondue dans *The Textbook Body* (voir B4 et ses trois points). La relecture d'un seul tenant porte désormais sur *The Textbook Body*.
+- [ ] F2. This Resource IS Indeed Intended to Diagnose : passe interrompue, à relancer. Vérifier la cohérence avec « This is not a diagnosis » (You Are Not the Exception ; la formule a disparu avec la fusion, voir B4 point 2) et avec la sécurité (A5).
 - [ ] F3. Lot 1 des éditoriaux, dans l'ordre du plan : Proposed Reforms, The Store That Sells the Right, No One Is Coming, Interventions That Show Themselves, The Physiological Rights Dispensary, God Does Not Fund Research, A Second Medical Nemesis, The Life We Call Normal, The Seventy Years Task Force. L'ordre convient ?
 
 Réponse :
