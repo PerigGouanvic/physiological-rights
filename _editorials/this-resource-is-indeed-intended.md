@@ -12,8 +12,8 @@ related:
   url: /definitions/all-medicine-is-preventive/
 - title: What the Label Cannot Say
   url: /critique/what-the-label-cannot-say/
-- title: You Are Not the Exception
-  url: /editorials/you-are-not-the-exception/
+- title: The Textbook Body
+  url: /editorials/the-textbook-body/
 status: published
 title: This Resource IS Indeed Intended to Diagnose, Treat, Cure, and Prevent Deficiencies
 ---

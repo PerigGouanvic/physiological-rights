@@ -3,19 +3,22 @@ description: Most people believe they live in the first chapter of the biology t
   the one where every enzyme has its cofactor, with a small appendix for their asthma
   or their few extra pounds. The arithmetic of the population says otherwise. The patient
   with a single deficiency, around whom trials and protocols are built, is about one adult
-  in five thousand. The ordinary adult carries five.
+  in five thousand. The ordinary adult carries five, and the reader who feels fine is
+  very likely one of them.
 featured: true
-last_revised: November 2026
+last_revised: December 2026
 layout: default
 related:
-- title: You Are Not the Exception
-  url: /editorials/you-are-not-the-exception/
 - title: The Life We Call Normal
   url: /editorials/the-life-we-call-normal/
 - title: Otherwise Healthy
   url: /critique/otherwise-healthy/
 - title: The Workup They Do Not Order
   url: /critique/the-workup-they-do-not-order/
+- title: The Hunger We Don't See
+  url: /critique/the-hunger-we-dont-see/
+- title: This Resource IS Indeed Intended to Diagnose, Treat, Cure, and Prevent Deficiencies
+  url: /editorials/this-resource-is-indeed-intended/
 - title: Physiological Rights
   url: /definitions/physiological-rights/
 status: published
@@ -103,7 +106,7 @@ The calculation above assumed independence. Reality is worse, and in an instruct
 
 Shortfalls are not dealt at random. The same refined grain strips magnesium, B vitamins and vitamin E at once. The same absence of fish removes omega-3 and selenium and iodine. The same proton-pump inhibitor lowers B12, magnesium, iron and zinc together. The same obesity sequesters vitamin D and comes with documented shortfalls in thiamine, folate, B12, iron and magnesium, before any surgery. The same poverty, the same institution, the same night shift, the same diuretic.
 
-So the deficiencies concentrate. A small minority (well fed, sunlit, unmedicated, attentive, often supplemented) is adequate on more fronts than the independent model predicts. Everyone else carries more than it predicts, piled onto the same bodies. The ordinary adult carries five. The adult your health system worries about least, because they have no diagnosis yet, may well carry eight. (The arithmetic is worked through in [You Are Not the Exception](/editorials/you-are-not-the-exception/); the full portrait of the composite in [The Life We Call Normal](/editorials/the-life-we-call-normal/).)
+So the deficiencies concentrate. A small minority (well fed, sunlit, unmedicated, attentive, often supplemented) is adequate on more fronts than the independent model predicts. Everyone else carries more than it predicts, piled onto the same bodies. If you belong to that minority, you probably know it, because it is rarely reached by accident. The ordinary adult carries five. The adult your health system worries about least, because they have no diagnosis yet, may well carry eight. (The full portrait of the composite is in [The Life We Call Normal](/editorials/the-life-we-call-normal/).)
 
 ---
 
@@ -119,6 +122,18 @@ And when the debts come due, they come due one at a time, each with a name from 
 
 ---
 
+## You are not the exception
+
+You have just read the histogram, and a quiet arithmetic may already be running at the back of your mind: *those people*, the undertested, the unlucky ones. It does not quite occur to you that you are very likely one of them.
+
+*But I feel fine.* You feel fine in the sense you are used to feeling, which is not the same as being physiologically adequate. How could you know what your energy would be with every arrow on the diagram paid for? You have never experienced it, or only so long ago that you cannot remember. You do not know, or no longer remember, what your sleep is like with sufficient magnesium and iron. And you probably do not know what steady, unforced attention feels like with enough B12, an Omega-3 Index at eight and enough vitamin D, all at the same time.
+
+Then you look around. *I'm no worse off than anyone else*, you think, and you are right, because everyone around you is depleted too, each in a combination of their own, almost a fingerprint.
+
+Feeling fine, in an industrialised population, is not evidence of adequacy. It is evidence of adaptation.
+
+---
+
 ## Why nobody told you
 
 Because nobody looked, and because the instruments for looking were set not to see.
@@ -129,13 +144,29 @@ The result is a population that has been told, accurately by the standards appli
 
 ---
 
+## Publishing the prior
+
+*You can't diagnose people online.* That is true, and it is not what this page does.
+
+The rule that forbids diagnosis at a distance concerns the individual, named patient about whom the clinician has insufficient information. It is a rule against reckless certainty about a specific person. It is not, and has never been, a rule against publishing the population-level probability that applies to any reader who belongs to that population. A public-health bulletin that reports the share of adults short of vitamin D diagnoses no one. It publishes the prior against which any individual assessment must then be read.
+
+This page publishes the priors. Applying them to yourself is the arithmetic a competent clinician would do if you walked into their consulting room, before ordering the tests, read at the right thresholds, that would confirm or refute it. That your own clinician will most likely not order those tests, or will read them at the wrong number, is the failure described above. (In the sense this resource gives the word, to diagnose a deficiency is to make it legible; the reading of your own case remains yours. See [This Resource IS Indeed Intended to Diagnose](/editorials/this-resource-is-indeed-intended/).)
+
+The false position is not to publish the priors. It is to withhold them: to let the reader imagine being the exception, and to defer to a testing regime that has already declined to look.
+
+---
+
 ## What you are owed
 
 This resource argues that the right to food, already written into international law, has a clinical content that has never been specified: the physiological parameters a body actually needs, the tests that would detect their absence, and thresholds set to detect it rather than to hide it. That specification is what we call [physiological rights](/definitions/physiological-rights/).
 
 Seen from the histogram, the right is not exotic. It is the demand to be measured as the body you are, not as the body in the first chapter. It is the demand that the composite be assessed as a composite, and corrected as one. And it is the refusal of a science that keeps testing one letter at a time on people missing five, then publishing the silence as a finding.
 
+That you are very likely depleted, in a combination of your own, is enough to give you rights before any test confirms it: the right to know it, the right to be tested against thresholds that reflect tissue function rather than the bottom of your local population's distribution, and the right no longer to be treated as the exception who escaped the numbers.
+
 The individual rights are set out one by one in [Rights](/rights/): [magnesium](/rights/magnesium/), [potassium](/rights/potassium/), [omega-3](/rights/omega-3/), [choline](/rights/choline/), [vitamin E](/rights/vitamin-e/), [iron](/rights/iron/), and more. If you want to know where to go next, whether you come as a jurist, a clinician or someone looking after yourself, start [here](/where-to-start/).
+
+The pieces on this resource were written about you.
 
 ---
 

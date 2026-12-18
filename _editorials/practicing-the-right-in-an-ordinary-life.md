@@ -13,8 +13,8 @@ related:
   url: /definitions/self-medication-as-a-codified-right/
 - title: All Medicine Is Preventive
   url: /definitions/all-medicine-is-preventive/
-- title: You Are Not the Exception
-  url: /editorials/you-are-not-the-exception/
+- title: The Textbook Body
+  url: /editorials/the-textbook-body/
 status: published
 title: Practicing the Physiological Right in an Ordinary Life
 ---

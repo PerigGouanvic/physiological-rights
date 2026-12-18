@@ -65,3 +65,7 @@ Proposition de Claude, non discutée :
 ## État
 
 Page mise en pause le 27 novembre 2026. Les nombreux allers-retours de cette première séance (mise au point de la méthode) ont brisé l'impression d'ensemble. Avant de finaliser, relire la page entière d'un seul tenant, en anglais et en français.
+
+## Fusion (18 décembre 2026, questionnaire B4 et F1)
+
+La page est fondue dans *The Textbook Body* (redirection vers `/editorials/the-textbook-body/#you-are-not-the-exception`). Le calcul retenu est celui de *The Textbook Body* (sept nutriments sourcés, histogramme). Repris, avec les propositions de Perig des fragments 1 à 10 : section *You are not the exception* (« those people », « But I feel fine », l'empreinte de chacun, « evidence of adaptation ») ; section *Publishing the prior* (l'objection « on ne diagnostique pas en ligne », réconciliée avec *This Resource IS Indeed Intended to Diagnose* par sa définition du diagnostic comme « rendre lisible ») ; dans *What you are owed*, la proposition de Claude des fragments 11 à 13 (trois droits en une phrase, « The pieces on this resource were written about you »). Laissés de côté : la liste d'ouverture et son calcul (six nutriments, une chance sur deux mille), les 95 % d'ATP (sans source), les seuils de vitamine D et de ferritine.

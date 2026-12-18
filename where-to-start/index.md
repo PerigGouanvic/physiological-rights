@@ -58,7 +58,7 @@ The resource does not require that you be sick before it becomes relevant. If yo
 
 1. [Care of Self as Ground](/definitions/care-of-self-as-ground/). The philosophical footing this resource assumes.
 2. [Practicing the Right in an Ordinary Life](/editorials/practicing-the-right-in-an-ordinary-life/). How the framework translates into everyday practice.
-3. [You Are Not the Exception](/editorials/you-are-not-the-exception/). Why the subclinical deficit is the ordinary case, not the rare one.
+3. [The Textbook Body](/editorials/the-textbook-body/). Why the subclinical deficit is the ordinary case, not the rare one.
 4. [The Life We Call Normal](/editorials/the-life-we-call-normal/). What the diagnostic threshold hides about the population it screens.
 5. Then a specific right, according to what draws your attention: [Magnesium](/rights/magnesium/), [Potassium](/rights/potassium/), [Iron](/rights/iron/), [Folate](/rights/folate/), or the [full list](/rights/).
 
