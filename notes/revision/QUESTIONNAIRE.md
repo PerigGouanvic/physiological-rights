@@ -101,7 +101,15 @@ Réponse : 1, puis ⏸ suspendu le 16 décembre à la demande de Perig : la page
 - [x] 1. Fondre dans la fiche Potassium.
 - [ ] 2. Garder à part.
 
-Réponse : 1. 🕓 décidé le 16 décembre, à appliquer.
+Réponse : 1. ✅ appliqué le 18 décembre 2026 (ee2a3b2). Ce que la critique apportait en propre est versé dans *Why standard blood tests are the wrong tool* de la fiche Potassium : nouvelle sous-section *A false negative by construction* (le tableau clinique, l'argument structurel « un outil qui mesure un compartiment défendu, utilisé pour répondre sur un autre compartiment, avec la force d'une exclusion », la conséquence d'un déficit que rien n'enregistre) et un paragraphe sur les deux échelles, population et individu. La solution proposée doublait déjà la section *The right, in operational terms* : rien à ajouter. Redirection `/critique/false-negative-serum-potassium/` → `/rights/potassium/#why-standard-blood-tests-are-the-wrong-tool` ; les liens internes (19 fichiers) pointent vers `#a-false-negative-by-construction`. Ratio ancestral (G1) : le « 10:1 » n'était plus dans la fiche, mais restait dans l'entrée *Did you know* sur le ratio ancestral ; retiré et remplacé par ce que disent les sources du dépôt (Sebastian 2006 : plus de quatre fois l'apport actuel ; Frassetto 2001 : « inversion » du ratio).
+
+Points pour Perig :
+1. Ratio chiffré : aucune source du dépôt ne donne l'apport ancestral en sodium, donc aucun ratio n'est écrit. Si tu as la source des chiffres 6 000/500 ou 11 000/500 (Eaton et Konner 1985 ?), on peut remettre un ratio juste (12 à 22).
+   Réponse :
+2. Retirés de la critique faute de source : la caféine, la nicotine et le « tonus sympathique » comme causes de perte rénale (le tonus bêta-adrénergique fait plutôt entrer le potassium dans les cellules, ce que la fiche dit déjà à *Redistribution*), et la phrase « les méta-analyses de cohortes lient linéairement le ratio sodium/potassium à l'AVC ». Tu as des sources pour les remettre ?
+   Réponse :
+3. *Where to start* annonçait trois pièces pour la branche « bilan normal, corps qui dit autre chose » ; la deuxième est désormais une section de la fiche Potassium. On garde ce lien, ou on le remplace par une autre page (par ex. *Calibrated for Nothing*) ?
+   Réponse :
 
 ### B4. The Textbook Body et You Are Not the Exception (D5)
 Les deux pages défendent la même thèse avec deux calculs différents (cinq carences et une chance sur 5 000 d'en avoir une seule, contre trois carences et une chance sur 1 000 d'être adéquat partout). Proposition : The Textbook Body devient la porte d'entrée de la thèse, You Are Not the Exception y est fondue. Otherwise Healthy et The Life We Call Normal restent à part.
@@ -236,7 +244,7 @@ Réponse :
 ## Bloc G. Petites contradictions relevées par le rapport
 
 Corrections de forme ou de fait, sans enjeu de fond.
-- [ ] G1. Claude peut corriger seul : potassium ancestral (6 000/500 = 12, pas « 10:1 »), vitamine E (84 % contre 93 % pour le même groupe), choline (revue de 2006 présentée comme actuelle), « eugenic subject » dans Two Doses, One Molecule.
+- [ ] G1. Claude peut corriger seul (potassium ancestral ✅ fait le 18 décembre avec B3, ee2a3b2) : potassium ancestral (6 000/500 = 12, pas « 10:1 »), vitamine E (84 % contre 93 % pour le même groupe), choline (revue de 2006 présentée comme actuelle), « eugenic subject » dans Two Doses, One Molecule.
 - [ ] G2. The Seventy Years Task Force mêle références réelles et institutions inventées : ajouter un encadré « fiction » en tête ?
 - [ ] G3. Self-Medication as a Codified Right : aucun instrument ne nomme l'auto-médication ; « déduit de » plutôt que « codified » ?
 - [ ] G4. Intentions prêtées (« both know, both do nothing », « structured to withhold », « has chosen not to ») alors que le site dit « architecture, pas conspiration » : harmoniser vers l'architecture ?
