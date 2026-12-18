@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-18 03:21 UTC
+# Generated: 2026-12-18 03:29 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -916,7 +916,7 @@ Each of these omissions has a specific consequence:
 - **No post-load insulin** means Kraft's patterns cannot be identified even in a person who is given an OGTT for glucose alone.
 - **No C-peptide** means the distinction between endogenous insulin production and injected insulin cannot be made in ambiguous cases.
 
-The clinical consequence is that insulin resistance is diagnosed, when it is diagnosed at all, only after it has produced its complications. Hypertension, dyslipidemia, and central adiposity are treated as three separate diseases with three separate prescriptions, when they are one disease that a single measurement would name. See *[Calibrated for Nothing](/critique/calibrated-for-nothing/)* on the general architecture of this failure, and *[The False Negative of Serum Potassium](/critique/false-negative-serum-potassium/)* for the parallel case in which a homeostatically defended serum value hides a systemic derangement.
+The clinical consequence is that insulin resistance is diagnosed, when it is diagnosed at all, only after it has produced its complications. Hypertension, dyslipidemia, and central adiposity are treated as three separate diseases with three separate prescriptions, when they are one disease that a single measurement would name. See *[Calibrated for Nothing](/critique/calibrated-for-nothing/)* on the general architecture of this failure, and [Potassium](/rights/potassium/#a-false-negative-by-construction) for the parallel case in which a homeostatically defended serum value hides a systemic derangement.
 
 ### What triglycerides and HDL can tell in the meantime
 
@@ -2174,7 +2174,7 @@ The clinical framing of obesity as a lifestyle failure (calories in, calories ou
 
 The five axes surveyed rehearse the same failure. A physiological parameter is monitored by a test whose reference range is calibrated to the distribution of the current population, which already contains a large fraction of subjects who have themselves slid off a physiological target. The person at the lower boundary of the range is told the value is normal because it falls within the band of the population. What the population is doing physiologically is not addressed.
 
-The pattern repeats what this resource has documented at the level of nutrients. [Ferritin](/critique/otherwise-healthy/) at 15 μg/L, calibrated to avoid the categorical anaemia and mistaken for a threshold of tissue adequacy. [Serum potassium](/critique/false-negative-serum-potassium/) within range while intracellular depletion progresses. Serum magnesium within range while red-cell magnesium is low, documented in [Magnesium](/rights/magnesium/). The same epistemic move is at work. The population reference and the functional target have been conflated, and the conflation is the wall between the person and the correction.
+The pattern repeats what this resource has documented at the level of nutrients. [Ferritin](/critique/otherwise-healthy/) at 15 μg/L, calibrated to avoid the categorical anaemia and mistaken for a threshold of tissue adequacy. [Serum potassium](/rights/potassium/#a-false-negative-by-construction) within range while intracellular depletion progresses. Serum magnesium within range while red-cell magnesium is low, documented in [Magnesium](/rights/magnesium/). The same epistemic move is at work. The population reference and the functional target have been conflated, and the conflation is the wall between the person and the correction.
 
 The correction is not exotic. In each of the five hormonal axes surveyed, the required test exists, the required treatment exists, and the physiological substrate is either bioidentical or (in the case of levothyroxine and hydrocortisone) a molecule the endogenous glands used to make and no longer do. The right is a right to the test being ordered and the treatment being offered.
 
@@ -2299,7 +2299,7 @@ description: 'The right to adequate potassium status: recognition that a homeost
   defended serum value systematically hides tissue depletion, that dietary intake
   is only one input to the tissue balance, and that access to a food environment matching
   evolutionary physiology is a matter of preventable cardiovascular mortality.'
-last_revised: November 2026
+last_revised: December 2026
 layout: default
 name: Potassium
 related:
@@ -2307,8 +2307,8 @@ related:
   url: /drugs/diuretics/
 - title: 'Drugs: ACE inhibitors'
   url: /drugs/ace-inhibitors/
-- title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
-  url: /critique/false-negative-serum-potassium/
+- title: Interventions That Show Themselves
+  url: /editorials/interventions-that-show-themselves/
 - title: The Hunger We Don't See
   url: /critique/the-hunger-we-dont-see/
 - title: The Life We Call Normal
@@ -2364,7 +2364,15 @@ Roughly **98 % of total body potassium is intracellular**, locked inside muscle 
 
 Serum potassium is not merely a small compartment: it is a **homeostatically defended** compartment. The kidney, the adrenal cortex, and the sodium-potassium pump on every cell membrane cooperate to keep serum K within a narrow band, because cardiac and skeletal excitability depend on it. When intake falls or losses rise, the body's first response is not to let the serum value drop; it is to **mobilise potassium from cells, above all from muscle,** to hold the serum line.{% include cite.html id="gumz-2015" ex="insulin" %} Frank hypokalemia (serum K below 3.5 mmol/L) appears only when this defence is overwhelmed.
 
-A "normal" serum potassium in a symptomatic patient is therefore not a reassuring finding. It is a [**systematic false negative**](/critique/false-negative-serum-potassium/) for the question of tissue status. The Framingham Heart Study demonstrated as early as 2002 that **serum potassium is not associated with blood pressure tracking** across four years of follow-up (Walsh et al., *Am J Hypertens* 2002;15:130–136), the very endpoint for which potassium intake is most solidly protective.{% include cite.html id="walsh-2002" ex="abstract" %} The serum value simply does not answer the question the clinician is asking.
+A "normal" serum potassium in a symptomatic patient is therefore not a reassuring finding. It is a **systematic false negative** for the question of tissue status. The Framingham Heart Study demonstrated as early as 2002 that **serum potassium is not associated with blood pressure tracking** across four years of follow-up (Walsh et al., *Am J Hypertens* 2002;15:130–136), the very endpoint for which potassium intake is most solidly protective.{% include cite.html id="walsh-2002" ex="abstract" %} The serum value simply does not answer the question the clinician is asking.
+
+### A false negative by construction
+
+Take the person this page is about. Palpitations, blood pressure at the border of hypertension, muscle weakness that comes and goes with exertion, occasional cramps. The contributing factors differ from one person to the next: an intake below the Adequate Intake, losses through sweat, the gut or the kidney (a diuretic, for instance), poor intracellular retention when magnesium is itself low (see below). The serum potassium comes back within range. Standard care reads the value as an authoritative rule-out and closes the file with generic dietary advice.
+
+The failure is structural, not marginal. It is not that a threshold is poorly calibrated, nor that patients simply fail to eat enough fruit. It is that a tool measuring a defended compartment is used to answer a question about a different compartment, and used with the force of a definitive rule-out. The right at stake is therefore not only a right to the Adequate Intake. It is a right to a clinical approach that recognises the mismatch between serum and tissue, and does not deny care on the strength of a test that cannot, by construction, detect the state in question.
+
+The consequence is a deficit that never registers. Normal serum potassium, generic advice, no follow-up: at the individual level, nothing in the diagnostic system records that anything is wrong, while the conditions listed [below](#a-staggering-inventory-of-associated-conditions) accumulate over decades.
 
 ### Better tests exist and are not used
 
@@ -2379,6 +2387,8 @@ Even if the test were accurate, it would only tell part of the story. Tissue pot
 - **Magnesium as a gate**: intracellular potassium retention depends on functioning Na⁺/K⁺-ATPase, which requires magnesium. A magnesium-depleted patient cannot hold on to potassium, and repleting K without addressing Mg is often ineffective.{% include cite.html id="huang-kuo-2007" ex="abstract" %} This co-nutrient dependency, well documented in cardiology and nephrology, is invisible in a standard serum potassium report.
 
 An individual with adequate potassium intake, high sweat losses, thiazide treatment, and marginal magnesium status can be tissue-depleted with a serum potassium of 4.2 mmol/L and be told, in perfect good faith, that "everything is normal."
+
+The argument therefore holds at two scales. Population intake data (an average of about 2 500 mg a day in the United States, against Adequate Intakes of 3 400 and 2 600 mg) show the entry-side deficit at scale.{% include cite.html id="hoy-2022" ex="average" %} They leave out the many people whose intake is adequate and whose tissue stock is nonetheless drawn down by ongoing losses or by a co-nutrient deficit. Those people are visible to no survey and, with a normal serum value, to no clinician.
 
 ---
 
@@ -4785,8 +4795,8 @@ description: I put three questions about zinc to a widely used AI research assis
 last_revised: December 2026
 layout: default
 related:
-- title: 'False Negative: Serum Potassium'
-  url: /critique/false-negative-serum-potassium/
+- title: Right to Adequate Potassium Status
+  url: /rights/potassium/
 - title: 'One Missing Letter: The Amino Acid Triage Beneath the Protein Number'
   url: /critique/one-missing-letter/
 - title: 'Sarcopenic Obesity: The Strength They Measure, the Mass They Miss'
@@ -5272,43 +5282,6 @@ The null personal trial is evidence of one thing, and it is not the biological u
 
 *Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*
 ====END: _critique/calibrated-for-nothing.md====
-
-====FILE: _critique/false-negative-serum-potassium.md====
----
-description: Chronic tissue potassium depletion masked by a homeostatically defended
-  serum value — analysis of a diagnostic tool used against its own physiology under
-  the physiological rights framework.
-last_revised: December 2026
-layout: default
-related:
-- title: Right to Adequate Potassium Status
-  url: /rights/potassium/
-- title: The Hunger We Don't See
-  url: /critique/the-hunger-we-dont-see/
-- title: The Life We Call Normal
-  url: /editorials/the-life-we-call-normal/
-- title: Interventions That Show Themselves
-  url: /editorials/interventions-that-show-themselves/
-status: published
-title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
----
-
-# The False Negative: Serum Potassium and the Compartment It Cannot See
-
-**Context**: An individual presents with symptoms compatible with chronic potassium insufficiency: palpitations, blood pressure at the border of hypertension, muscle weakness that fluctuates with exertion, occasional cramps. Contributing factors are multiple and vary between individuals: dietary intake often below the Adequate Intake; ongoing losses through sweat (heat, sustained physical activity), through the gut, through renal excretion driven by chronic sympathetic tone, caffeine, nicotine or diuretic use; and impaired intracellular retention when magnesium status is itself low. A blood test shows serum potassium within the reference range.
-
-**Problem**: Serum potassium is homeostatically defended within a narrow band by renal, endocrine, and cellular mechanisms. The body will mobilise potassium from cells and bone to keep the serum value normal long after tissue stocks are meaningfully depleted. The test therefore does not measure what the clinician is trying to know. In the face of a symptomatic patient, a "normal" serum potassium is not a reassuring finding: it is a **systematic false negative** for the question of tissue depletion. Yet standard care treats the value as an authoritative rule-out and closes the file with generic dietary advice.
-
-**Physiological rights analysis**: The failure is structural, not marginal. It is not that a threshold is poorly calibrated, nor that patients simply fail to eat enough fruit. It is that a diagnostic tool measuring a defended compartment is being used to answer a question about a different compartment, and used with the force of a definitive rule-out. The right at stake is not merely to the Adequate Intake; it is to a clinical approach that recognises the mismatch between serum and tissue and does not deny care on the strength of a test that cannot, by construction, detect the state in question. Population-level intake data (USDA/NHANES: average around 2500 mg per day{% include cite.html id="hoy-2022" ex="average" %}, little changed since the mid-1990s{% include cite.html id="hoy-2012" ex="trend" %}, against AIs of 3400 mg for men and 2600 mg for women) illustrate the entry-side deficit at scale, but they leave uncovered the many individuals whose intake is adequate and whose tissue stock is nonetheless depleted by ongoing losses or by co-nutrient deficits. The physiological-rights argument holds at both scales: population and individual.
-
-**Consequences**: Randomised trials establish that increasing potassium intake lowers blood pressure, most in hypertensive people, along a U-shaped dose-response{% include cite.html id="filippini-2020" ex="results" %}. Meta-analyses of prospective cohorts link a higher sodium-to-potassium ratio linearly to stroke incidence and cardiovascular mortality. Chronic tissue depletion is further associated with kidney stone formation and accelerated bone mineral loss. The invisibility of the deficit at the individual level (normal serum K, generic advice, no follow-up) allows preventable disease to accumulate silently across decades and across entire populations, without the diagnostic system ever registering that anything is wrong.
-
-**Proposed solution**: Move from single-lab triage to a **composite clinical assessment**: symptoms, dietary intake, ongoing losses (heat, physical load, medications, stimulants, GI history), co-nutrient status (magnesium in particular), and a therapeutic trial of increased potassium intake where the picture is compatible. Alternative markers exist and should be used where relevant: red-blood-cell potassium, spot or 24-hour urinary potassium, and functional response to repletion. At population level, structural reformulation of the food environment (lowering the sodium-to-potassium ratio of processed foods, on the model of universal iodisation) remains a rights-based public-health lever. Supplementation with medical supervision is warranted where clinically justified and where dietary reach is insufficient. The core principle: the physiological right is to a *stock* that the body can draw on, not to the maintenance of a laboratory value that the body defends by depleting that stock.
-
----
-
-*Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*
-====END: _critique/false-negative-serum-potassium.md====
 
 ====FILE: _critique/ferritin-24-a-model-case.md====
 ---
@@ -6166,8 +6139,8 @@ layout: default
 related:
 - title: The Ambiguities of "Balanced Diet"
   url: /critique/balanced-diet-ambiguities/
-- title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
-  url: /critique/false-negative-serum-potassium/
+- title: Right to Adequate Potassium Status
+  url: /rights/potassium/
 - title: The Workup They Do Not Order
   url: /critique/the-workup-they-do-not-order/
 - title: What the Label Cannot Say
@@ -6498,8 +6471,8 @@ related:
   url: /critique/behind-every-test-an-industry/
 - title: The Life We Call Normal
   url: /editorials/the-life-we-call-normal/
-- title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
-  url: /critique/false-negative-serum-potassium/
+- title: Right to Adequate Potassium Status
+  url: /rights/potassium/
 - title: 'John, 68: A Model Case'
   url: /critique/john-68-a-model-case/
 status: published
@@ -7253,7 +7226,7 @@ When a person carries a measurable nutritional deficit (in magnesium, iron, pota
 
 The right to health under the Covenant is not absolute. It is a right of progressive realization, bounded by the maximum resources available to the State (ICESCR Article 2). But General Comment 14 identifies, at paragraph 43, a set of **core obligations** from which a State cannot exempt itself even under resource constraint. Among them: access to essential drugs as defined by the WHO Model List, the equitable distribution of health facilities and goods, and access to "minimum essential food which is nutritionally adequate and safe". The correction of a documented physiological deficit, with a substrate that is inexpensive and available, sits inside this floor.
 
-The failure to correct is not, in most cases, a refusal in the ordinary sense. It is architectural. The routine test does not name the deficit when it is present (see [Calibrated for Nothing](/critique/calibrated-for-nothing/) on the construction of the reference ranges, and [The False Negative of Serum Potassium](/critique/false-negative-serum-potassium/) for the tissue-versus-serum problem in its clearest form). The deficit therefore never enters the differential, and the correction never enters the encounter. The clinician discharges the standard of care in good faith; the standard of care itself is calibrated to miss what a rights framing requires it to catch.
+The failure to correct is not, in most cases, a refusal in the ordinary sense. It is architectural. The routine test does not name the deficit when it is present (see [Calibrated for Nothing](/critique/calibrated-for-nothing/) on the construction of the reference ranges, and [The False Negative of Serum Potassium](/rights/potassium/#a-false-negative-by-construction) for the tissue-versus-serum problem in its clearest form). The deficit therefore never enters the differential, and the correction never enters the encounter. The clinician discharges the standard of care in good faith; the standard of care itself is calibrated to miss what a rights framing requires it to catch.
 
 That architectural blindness is what turns individual clinical outcomes into a rights matter. Under civil-law doctrine, the obligation shifts from **means** (do your best with what the standard of care provides) toward **results** (the essential parameter shall be maintained). Medicine currently discharges the obligation of means. What the right to health requires, once the substrate is essential and the correction is trivial, is the obligation of results.
 
@@ -7415,8 +7388,6 @@ related:
   url: /critique/calibrated-for-nothing/
 - title: The Life We Call Normal
   url: /editorials/the-life-we-call-normal/
-- title: 'The False Negative: Serum Potassium and the Compartment It Cannot See'
-  url: /critique/false-negative-serum-potassium/
 status: published
 title: Interventions That Show Themselves
 ---
@@ -7453,7 +7424,7 @@ Not every deficiency is corrected by a fast intervention. But the ones that are,
 
 ## The candidates
 
-**Potassium**, in the subject with true tissue depletion, is the paradigm case. See [Potassium](/rights/potassium/) and [False-Negative Serum Potassium](/critique/false-negative-serum-potassium/). Serum tests, calibrated to a narrow reference range that the kidney and myocardium defend at the expense of intracellular reserves, will typically read normal in the depleted subject. The subjective effect of sustained repletion in a subject whose intracellular potassium has been low for years is often marked within days: normalization of extrasystolic activity, return of muscle tone, resolution of night cramps, and a sense of the cardiovascular system settling that no test at the moment predicted. The response is one of the origin observations of this resource.
+**Potassium**, in the subject with true tissue depletion, is the paradigm case. See [Potassium](/rights/potassium/), and its section on [the false negative of serum potassium](/rights/potassium/#a-false-negative-by-construction). Serum tests, calibrated to a narrow reference range that the kidney and myocardium defend at the expense of intracellular reserves, will typically read normal in the depleted subject. The subjective effect of sustained repletion in a subject whose intracellular potassium has been low for years is often marked within days: normalization of extrasystolic activity, return of muscle tone, resolution of night cramps, and a sense of the cardiovascular system settling that no test at the moment predicted. The response is one of the origin observations of this resource.
 
 **Thiamine hydrochloride at repletion doses (100 to 500 milligrams daily), or benfotiamine at 300 to 900 milligrams daily**, in the overweight adult or in the subject on the standard metabolic pharmaceutical stack (metformin, loop or thiazide diuretic, proton pump inhibitor, high coffee intake), often produces a rapid energy return within a week. See [Thiamine (B1)](/rights/thiamine-b1/). The mechanism is documented: the thiamine-dependent enzymes of central carbon metabolism run at high throughput in the hyperinsulinemic state, and the pharmaceutical load that so often accompanies the metabolic phenotype compounds the depletion. Practitioner reports of the response in this population, from Lonsdale through Costantini and Overton, describe it as one of the most consistently perceptible interventions in nutritional medicine.
 
@@ -7576,8 +7547,8 @@ related:
   url: /definitions/self-medication-as-a-codified-right/
 - title: All Medicine Is Preventive
   url: /definitions/all-medicine-is-preventive/
-- title: You Are Not the Exception
-  url: /editorials/you-are-not-the-exception/
+- title: The Textbook Body
+  url: /editorials/the-textbook-body/
 status: published
 title: Practicing the Physiological Right in an Ordinary Life
 ---
@@ -7771,7 +7742,7 @@ Medical emergencies are conventionally imagined as dramatic events: heart attack
 
 Severe magnesium depletion, uncorrected low vitamin D, unaddressed hypothyroidism, potassium loss that never crosses the serum threshold. Each carries measurable effects on quality of life, cognitive function, and life expectancy. None is treated with the urgency its consequences would warrant.
 
-The reason is architectural rather than clinical. Healthcare systems are calibrated to respond to acute pathology, not to chronic subclinical imbalance. A person presenting with sustained fatigue, muscle pain, anxiety, and sleep disturbance from an unrecognised deficit will not be hospitalised. They will be sent home with a general instruction to eat better. The routine test does not name the deficit when it is present (see [Calibrated for Nothing](/critique/calibrated-for-nothing/) and [The False Negative of Serum Potassium](/critique/false-negative-serum-potassium/)); the deficit therefore never enters the differential, and the correction never enters the encounter.
+The reason is architectural rather than clinical. Healthcare systems are calibrated to respond to acute pathology, not to chronic subclinical imbalance. A person presenting with sustained fatigue, muscle pain, anxiety, and sleep disturbance from an unrecognised deficit will not be hospitalised. They will be sent home with a general instruction to eat better. The routine test does not name the deficit when it is present (see [Calibrated for Nothing](/critique/calibrated-for-nothing/) and [The False Negative of Serum Potassium](/rights/potassium/#a-false-negative-by-construction)); the deficit therefore never enters the differential, and the correction never enters the encounter.
 
 The neglect is doctrinally locatable. General Comment 14 §43 identifies, among the core obligations of the right to health from which a State cannot exempt itself, access to "minimum essential food which is nutritionally adequate and safe". A body carrying a documented deficit of an essential substrate, in a setting where the corrective intervention is inexpensive and available, is a body to whom that floor has not been extended. The 1978 Alma-Ata Declaration named the same architecture from the other side: primary health care includes "promotion of food supply and proper nutrition", delivered as close as possible to where people live and work, as an integral component of care rather than an adjunct to it. Neither instrument was written to cover only the emergency-room presentation. Both were written against the drift of medical practice toward it.
 
@@ -8294,19 +8265,22 @@ description: Most people believe they live in the first chapter of the biology t
   the one where every enzyme has its cofactor, with a small appendix for their asthma
   or their few extra pounds. The arithmetic of the population says otherwise. The patient
   with a single deficiency, around whom trials and protocols are built, is about one adult
-  in five thousand. The ordinary adult carries five.
+  in five thousand. The ordinary adult carries five, and the reader who feels fine is
+  very likely one of them.
 featured: true
-last_revised: November 2026
+last_revised: December 2026
 layout: default
 related:
-- title: You Are Not the Exception
-  url: /editorials/you-are-not-the-exception/
 - title: The Life We Call Normal
   url: /editorials/the-life-we-call-normal/
 - title: Otherwise Healthy
   url: /critique/otherwise-healthy/
 - title: The Workup They Do Not Order
   url: /critique/the-workup-they-do-not-order/
+- title: The Hunger We Don't See
+  url: /critique/the-hunger-we-dont-see/
+- title: This Resource IS Indeed Intended to Diagnose, Treat, Cure, and Prevent Deficiencies
+  url: /editorials/this-resource-is-indeed-intended/
 - title: Physiological Rights
   url: /definitions/physiological-rights/
 status: published
@@ -8394,7 +8368,7 @@ The calculation above assumed independence. Reality is worse, and in an instruct
 
 Shortfalls are not dealt at random. The same refined grain strips magnesium, B vitamins and vitamin E at once. The same absence of fish removes omega-3 and selenium and iodine. The same proton-pump inhibitor lowers B12, magnesium, iron and zinc together. The same obesity sequesters vitamin D and comes with documented shortfalls in thiamine, folate, B12, iron and magnesium, before any surgery. The same poverty, the same institution, the same night shift, the same diuretic.
 
-So the deficiencies concentrate. A small minority (well fed, sunlit, unmedicated, attentive, often supplemented) is adequate on more fronts than the independent model predicts. Everyone else carries more than it predicts, piled onto the same bodies. The ordinary adult carries five. The adult your health system worries about least, because they have no diagnosis yet, may well carry eight. (The arithmetic is worked through in [You Are Not the Exception](/editorials/you-are-not-the-exception/); the full portrait of the composite in [The Life We Call Normal](/editorials/the-life-we-call-normal/).)
+So the deficiencies concentrate. A small minority (well fed, sunlit, unmedicated, attentive, often supplemented) is adequate on more fronts than the independent model predicts. Everyone else carries more than it predicts, piled onto the same bodies. If you belong to that minority, you probably know it, because it is rarely reached by accident. The ordinary adult carries five. The adult your health system worries about least, because they have no diagnosis yet, may well carry eight. (The full portrait of the composite is in [The Life We Call Normal](/editorials/the-life-we-call-normal/).)
 
 ---
 
@@ -8410,13 +8384,37 @@ And when the debts come due, they come due one at a time, each with a name from 
 
 ---
 
+## You are not the exception
+
+You have just read the histogram, and a quiet arithmetic may already be running at the back of your mind: *those people*, the undertested, the unlucky ones. It does not quite occur to you that you are very likely one of them.
+
+*But I feel fine.* You feel fine in the sense you are used to feeling, which is not the same as being physiologically adequate. How could you know what your energy would be with every arrow on the diagram paid for? You have never experienced it, or only so long ago that you cannot remember. You do not know, or no longer remember, what your sleep is like with sufficient magnesium and iron. And you probably do not know what steady, unforced attention feels like with enough B12, an Omega-3 Index at eight and enough vitamin D, all at the same time.
+
+Then you look around. *I'm no worse off than anyone else*, you think, and you are right, because everyone around you is depleted too, each in a combination of their own, almost a fingerprint.
+
+Feeling fine, in an industrialised population, is not evidence of adequacy. It is evidence of adaptation.
+
+---
+
 ## Why nobody told you
 
 Because nobody looked, and because the instruments for looking were set not to see.
 
-The tests that would show the composite are rarely ordered: not red-cell magnesium, not the Omega-3 Index, not choline, not tissue potassium, not methylmalonic acid ([The Workup They Do Not Order](/critique/the-workup-they-do-not-order/)). The ones that are ordered are read against reference ranges drawn from the very population that carries the shortfalls, so the shortfall becomes the norm by construction ([Ferritin 24](/critique/ferritin-24-a-model-case/), [The False Negative of Serum Potassium](/critique/false-negative-serum-potassium/)). And each specialty owns one chapter at the back of the book. The cardiologist reads the potassium; nobody reads the person.
+The tests that would show the composite are rarely ordered: not red-cell magnesium, not the Omega-3 Index, not choline, not tissue potassium, not methylmalonic acid ([The Workup They Do Not Order](/critique/the-workup-they-do-not-order/)). The ones that are ordered are read against reference ranges drawn from the very population that carries the shortfalls, so the shortfall becomes the norm by construction ([Ferritin 24](/critique/ferritin-24-a-model-case/), [The False Negative of Serum Potassium](/rights/potassium/#a-false-negative-by-construction)). And each specialty owns one chapter at the back of the book. The cardiologist reads the potassium; nobody reads the person.
 
 The result is a population that has been told, accurately by the standards applied, that it is fine. The standards are the textbook body. The population is the histogram.
+
+---
+
+## Publishing the prior
+
+*You can't diagnose people online.* That is true, and it is not what this page does.
+
+The rule that forbids diagnosis at a distance concerns the individual, named patient about whom the clinician has insufficient information. It is a rule against reckless certainty about a specific person. It is not, and has never been, a rule against publishing the population-level probability that applies to any reader who belongs to that population. A public-health bulletin that reports the share of adults short of vitamin D diagnoses no one. It publishes the prior against which any individual assessment must then be read.
+
+This page publishes the priors. Applying them to yourself is the arithmetic a competent clinician would do if you walked into their consulting room, before ordering the tests, read at the right thresholds, that would confirm or refute it. That your own clinician will most likely not order those tests, or will read them at the wrong number, is the failure described above. (In the sense this resource gives the word, to diagnose a deficiency is to make it legible; the reading of your own case remains yours. See [This Resource IS Indeed Intended to Diagnose](/editorials/this-resource-is-indeed-intended/).)
+
+The false position is not to publish the priors. It is to withhold them: to let the reader imagine being the exception, and to defer to a testing regime that has already declined to look.
 
 ---
 
@@ -8426,7 +8424,11 @@ This resource argues that the right to food, already written into international 
 
 Seen from the histogram, the right is not exotic. It is the demand to be measured as the body you are, not as the body in the first chapter. It is the demand that the composite be assessed as a composite, and corrected as one. And it is the refusal of a science that keeps testing one letter at a time on people missing five, then publishing the silence as a finding.
 
+That you are very likely depleted, in a combination of your own, is enough to give you rights before any test confirms it: the right to know it, the right to be tested against thresholds that reflect tissue function rather than the bottom of your local population's distribution, and the right no longer to be treated as the exception who escaped the numbers.
+
 The individual rights are set out one by one in [Rights](/rights/): [magnesium](/rights/magnesium/), [potassium](/rights/potassium/), [omega-3](/rights/omega-3/), [choline](/rights/choline/), [vitamin E](/rights/vitamin-e/), [iron](/rights/iron/), and more. If you want to know where to go next, whether you come as a jurist, a clinician or someone looking after yourself, start [here](/where-to-start/).
+
+The pieces on this resource were written about you.
 
 ---
 
@@ -8608,8 +8610,8 @@ related:
   url: /definitions/all-medicine-is-preventive/
 - title: What the Label Cannot Say
   url: /critique/what-the-label-cannot-say/
-- title: You Are Not the Exception
-  url: /editorials/you-are-not-the-exception/
+- title: The Textbook Body
+  url: /editorials/the-textbook-body/
 status: published
 title: This Resource IS Indeed Intended to Diagnose, Treat, Cure, and Prevent Deficiencies
 ---
@@ -8664,85 +8666,6 @@ This resource operates within that latitude, and extends it in one direction the
 
 Medicine we leave to you. Bodily integrity we keep. The word *deficiency*, and everything that follows from taking it seriously, belongs to the person in the body concerned. The disclaimer says it does not. This resource says it does.
 ====END: _editorials/this-resource-is-indeed-intended.md====
-
-====FILE: _editorials/you-are-not-the-exception.md====
----
-description: The reader who reads these pieces about deficiency and does not, quite,
-  count themselves in. The arithmetic that punches through 'I feel fine.' The ethical
-  difference between diagnosing a named individual and publishing the prior probability
-  that applies to any reader who belongs to the population described.
-featured: true
-last_revised: November 2026
-layout: default
-related:
-- title: The Life We Call Normal
-  url: /editorials/the-life-we-call-normal/
-- title: The Hunger We Don't See
-  url: /critique/the-hunger-we-dont-see/
-- title: The Ferritin Threshold
-  url: /editorials/the-ferritin-threshold/
-- title: Interventions That Show Themselves
-  url: /editorials/interventions-that-show-themselves/
-status: published
-title: You Are Not the Exception
----
-
-# You Are Not the Exception
-
-The pieces on this resource describe deficiencies. Magnesium in roughly half of the population. Potassium in nearly all of it. Vitamin D below the functional threshold in the majority of adults at temperate latitudes. Ferritin under thirty in about a third of menstruating women. Omega-3 Index below the target of eight in the great majority of Westerners. Folate masked by fortification. Functional B12 unmeasured. You read these numbers, and a quiet arithmetic happens somewhere at the back of your attention. *Those people*, you think. The ones being missed. The undertested. The unlucky.
-
-It does not, quite, occur to you that you are one of them.
-
----
-
-## The math no one does out loud
-
-Take the numbers this resource documents. The probability that any single adult in an industrialised population is adequate on magnesium is around fifty percent by intake surveys{% include cite.html id="ods-magnesium" ex="intake" %}; by tissue tests it is lower. On potassium (the four thousand seven hundred milligrams that international guidelines set as adequate), the probability of meeting the intake is under five percent. On vitamin D above the functional threshold most researchers now defend (roughly seventy-five nanomoles per litre, thirty nanograms per millilitre), the probability is under a third. On Omega-3 Index at or above eight, roughly one in ten Western adults. On ferritin above thirty micrograms per litre in a menstruating woman, about two out of three. On functional B12 with a normal methylmalonic acid past the age of fifty, well under nine in ten.
-
-Multiplied as if they were independent events, these figures put the probability of being adequate on **all** of them at once at about one in two thousand. The same arithmetic says that the adult with exactly one shortfall, the patient around whom single-nutrient trials and clinical protocols are designed, is about one in sixty. The typical adult carries three.
-
-They are not independent, and the correlation cuts in a specific direction. The exposures compound: the person whose soil, whose refined grain, whose industrial oils, whose water, whose sun, whose stress load, whose prescriptions have depleted them on one has very likely been depleted on the others by the same mechanisms. Correlation of this kind does not shrink the problem. It concentrates it. A small minority (well fed, sun-exposed, unmedicated, attentive, often supplemented) is adequate on more fronts than the independent model predicts, and everyone else carries more shortfalls than it predicts, piled onto the same bodies. If you belong to that minority, you probably know it, because it is rarely reached by accident.
-
-You are, by the ordinary mathematics of the population you belong to, almost certainly deficient in at least two of the nutrients this resource names, and more likely in several.
-
----
-
-## "But I feel fine"
-
-You feel fine in the sense that you are used to feeling. That is not the same as being physiologically adequate.
-
-You do not know what your energy would be at ninety-five percent of ATP production because you have never operated at ninety-five percent of ATP production. You do not know what your sleep would be with sufficient magnesium and adequate iron because your sleep has always been the sleep of someone with insufficient magnesium and inadequate iron. You do not know what steady, unforced attention feels like on optimal B12, optimal ferritin, an Omega-3 Index at eight, and a vitamin D above the threshold at which the receptor is actually saturated. Those conditions have not once, in your adult life, been simultaneously true.
-
-The comparative baseline against which you judge yourself well is a baseline shaped by the same depletion the rest of the population carries. The tired reader who says they feel fine is not lying. They are reporting accurately against a baseline that has never included the thing they would be comparing to.
-
-Feeling fine, in an industrialised population in 2026, is not evidence of adequacy. It is evidence of adaptation.
-
----
-
-## "You can't diagnose people online"
-
-This is true, and this is not what this resource is doing.
-
-The medical rule that forbids diagnosis at a distance concerns the **individual, named patient** about whom the clinician has insufficient information. It is a rule against reckless certainty about a specific person. It is not, and has never been, a rule against **publishing the population-level probability** applicable to any reader who belongs to that population. The public health bulletin that reports half the adult population as vitamin D insufficient in winter is not diagnosing anyone. It is publishing the prior probability against which any individual assessment must then be interpreted.
-
-What this resource does, in its own mode, is publish the priors. The reader who applies them to themselves is doing the honest arithmetic: the same arithmetic a competent clinician would do if that reader walked into their consulting room. That clinician, faced with the reader in person, would order the tests set at the right thresholds and either confirm the prior or refute it. That the reader's actual clinician will most likely not order those tests, or will read them at the wrong number, is the failure this resource exists to name.
-
-The false position is not to publish the priors. The false position is to withhold them: to allow the reader to imagine they are the exception, and to defer to a testing regime that has already declined to look.
-
----
-
-## The named prior
-
-You, reading this, are almost certainly among the deficient in at least one of the nutrients this resource documents, and more likely in several. This is not a diagnosis. It is a prior. It has the ethical force of every honest statement about the population you actually belong to.
-
-You have the right to know it. You have the right to be tested against thresholds that reflect tissue function rather than the bottom of your local population's distribution. And you have the right to be told, plainly, that the quiet assumption of adequacy (the certainty that the missed cases are the other ones) is the assumption this resource is asking you to give up.
-
-The pieces on this resource are not written about someone else.
-
----
-
-*Every numbered marker on this page opens its source: the full reference, passages in the authors' own words, and a note on how much of the text was read.*
-====END: _editorials/you-are-not-the-exception.md====
 
 ========================================================================
 # Resources
