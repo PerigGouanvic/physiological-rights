@@ -295,3 +295,8 @@ Réponse :
   Supprimer les branches une fois ces points réglés ?
 
 Réponse :
+- I1 ✅ 18 décembre : `claude/pensive-mccarthy-yk77xn` et `claude/fervent-dirac-qoah7u` fusionnées dans `main` (cb47f13, ce3bf11), build vérifié. La fusion a apporté dans CLAUDE.md les consignes Kagi du 10 décembre.
+- I2, inventaire du 18 décembre (13 branches) :
+  - Six branches récentes (`blissful-allen`, `lab-publications`, `lucid-goldberg`, `practical-pasteur`, `vigilant-bardeen`, `zen-fermat`) ont un historique commun avec `main` et aucun commit absent de `main` : tout y est déjà. Le seul fichier absent (brouillon JdF vitamine D et sommeil) a été retiré volontairement à la publication des répliques (fb8c9e1).
+  - Sept branches anciennes sans historique commun. Fichiers qui n'existent nulle part dans `main` : le dossier `_audit/references/` (8 fichiers, premier audit du 13 novembre, branche `audit/references-2026-11`) et la page française de Deficiency (`fr/editorials/deficiency-as-rights-violation.md`, branche de la PR #12). Le reste : anciennes versions de pages, ou pages retirées ou fusionnées volontairement depuis.
+  - À décider : verser ces deux éléments dans `main` comme archive, puis supprimer les 13 branches et fermer la PR #12 ?
