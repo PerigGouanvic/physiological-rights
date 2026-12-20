@@ -76,6 +76,18 @@ Le critère « real credentials » de la première question a filtré vers les m
 
 Deuxième passe : le diplôme n'est plus un critère d'entrée. Il est remplacé par des pratiques vérifiables (sources primaires citées, erreurs corrigées en public, liens commerciaux déclarés, pas de campagne antivaccins). Ceux qui ont une grande audience sans passer ce filtre sont listés à part, comme contexte : connaître le milieu, c'est aussi savoir qui éviter. Deux questions Kagi, l'une anglophone, l'autre francophone.
 
+## Résultat de la deuxième passe, anglophone (`kagi-2026-12-20-deuxieme-passe.md`)
+
+21 fiches au lieu de 30 à 40. Personne n'est confirmé sur le filtre 2 (erreur corrigée en public) : Kagi n'a pas su le vérifier. Citations non relues sur pièce.
+
+- **Le droit à l'alimentation, du côté onusien** : Michael Fakhri, rapporteur spécial 2020-2026 (« The right to food means that everyone has the right to be free from hunger, not just to be fed. »). Déjà nommé sur le site (`_currents/`, `currents/index.md`). **À vérifier** : `currents/index.md` l. 73 dit que son mandat « continues », Kagi le date de 2020 à 2026. Si son mandat est fini, qui lui a succédé ?
+- **La recherche menée par les patients**, le modèle le plus proche de la couche témoignage du projet : Lisa McCorkell et Hannah Davis (Patient-Led Research Collaborative, auditions au Congrès), David Tuller (PACE, EM/SFC), Ed Yong. McCorkell : « Patients have a more intimate understanding of an illness than any doctor or researcher who has not experienced it » ; « Health is a fundamental human right; it must no longer be tied to one's ability to pay ». Elle a été analyste de l'aide alimentaire californienne (CalFresh). Leur campagne sur l'EM/SFC est un cas où des patients ont fait bouger une recommandation (le rôle de Tuller dans le changement de la recommandation NICE est une affirmation d'un commentateur, non vérifiée).
+- **La thèse du projet sous la plume d'un ingénieur** : Marty Kendall (Optimising Nutrition). Les apports de référence « represent the minimum intakes thought to be needed to prevent deficiencies. They are by no means ideal or optimal! » ; ses cibles sont en moyenne quatre fois ces apports. Friction : il veut les atteindre sans compléments.
+- **L'argument du financement, du côté des anciens initiés** : Jerold Mande (ex-USDA, FDA) : « The National Institutes of Health spends less than 5% of its budget on nutrition research… This is not an accident. » Marion Nestle sur le financement par l'industrie (mais aussi critique des fabricants de compléments).
+- **Les objecteurs à connaître** : Stephen Senn, statisticien, sur le n-de-1 (« the identification of differential response to treatment requires replication at the level at which differential response is claimed »). C'est l'objection la plus sérieuse à l'argument par le cas unique ; le projet devra y répondre. Aussi Bateman-House (essais exigés avant l'accès) et Meyerowitz-Katz.
+- **Écartés (filtre 4 : campagnes antivaccins)** : Mercola, Kennedy, Brogan, Sayer Ji, Northrup, et Malhotra (pétition pour suspendre les vaccins ARNm, sur son propre site), ce qui confirme la réserve sur le réseau de Westman. Teicholz est signalée (profil sur un site « RFK Team Report », Wise Traditions) sans activité antivaccins trouvée.
+- **Toujours absents** : les vulgarisateurs des micronutriments à grande audience, les pharmaciens, les modérateurs Reddit.
+
 ## Premiers pas
 
 1. ✅ Question Kagi de cartographie (ancre : Norwitz) : `kagi-2026-12-20-cartographie.md`.
