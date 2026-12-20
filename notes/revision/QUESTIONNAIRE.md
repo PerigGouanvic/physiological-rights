@@ -321,7 +321,7 @@ Une définition (`_definitions/`) : la carence se définit fonction par fonction
 - [ ] 2. Plutôt une entrée de glossaire.
 - [ ] 3. Plutôt une section dans une page existante (laquelle ?).
 
-Réponse : 1 (20 décembre). 🕓 décidé, à appliquer quand les sources seront lues : Heaney 2003 et Gombart 2005 ne sont pas en accès libre (PDF demandés à Perig) ; Ames 2006 est lisible en entier sur PMC (PMC1693790).
+Réponse : 1 (20 décembre). ✅ appliqué le 20 décembre : `_definitions/deficiency-function-by-function.md` (« Deficiency, Function by Function »). Heaney 2003 et Gombart 2005 lus en entier (PDF fournis par Perig), versés dans `_sources/` (`heaney-2003-latency`, `gombart-2005`) ; Ames 2006 cité sur son résumé.
 
 ### J3. Le vocabulaire du site
 Le site emploie « subclinical » (58 fois), « insufficien… » (80) et « optimal » (93), qui portent la dichotomie. Exemples : `_rights/vitamin-c.md` l. 33 (« Designed to prevent overt scurvy, not to optimize physiology ») ; `_rights/folate.md` l. 50 (« biologically insufficient to sustain optimal metabolism »). À l'inverse, `_rights/vitamin-e.md` l. 120 dit déjà « The definition of "deficiency" is too narrow ».

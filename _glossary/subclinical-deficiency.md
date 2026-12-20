@@ -12,7 +12,7 @@ A nutrient is not used for one thing. Each enzyme, receptor or tissue that depen
 
 *Subclinical deficiency* is the usual name for that stretch, and *insufficiency* is often used for the same zone, with *deficiency* kept for the frank state. Both words suggest a mild stage on the way to the real thing. This resource avoids them: a function that falls short is deficient, whether or not its failure has a name. Where the distinction matters, the text says what shows the deficiency (a biochemical marker, a functional test) or which function it touches, and keeps *classic deficiency disease* for scurvy, beriberi, rickets and the like. The words remain in quotations from sources, which use them.
 
-Bruce Ames proposed an evolutionary reason for this order. Under scarcity, the body would allocate a micronutrient by triage: it would preserve the functions needed for short-term survival and let long-term ones go, **"micronutrient deficiencies that trigger the triage response would accelerate cancer, aging, and neural decay but would leave critical metabolic functions, such as ATP production, intact"**.{% include cite.html id="ames-2006" ex="abstract" %} On that reading, the classic disease is the last function to fail, not the first.
+Bruce Ames proposed an evolutionary reason for this order. Under scarcity, the body would allocate a micronutrient by triage: it would preserve the functions needed for short-term survival and let long-term ones go, **"micronutrient deficiencies that trigger the triage response would accelerate cancer, aging, and neural decay but would leave critical metabolic functions, such as ATP production, intact"**.{% include cite.html id="ames-2006" ex="abstract" %} On that reading, the classic disease is the last function to fail, not the first. Robert Heaney called the classic disease the *index disease* of a nutrient, and argued that the word *insufficiency* only reflected it: see [Deficiency, Function by Function](/definitions/deficiency-function-by-function/).
 
 Because the earlier failures have no name, they tend to go unmeasured. For riboflavin, McNulty and colleagues write that subclinical deficiency **"may be much more widespread, including in high-income countries, but typically goes undetected because riboflavin biomarkers are rarely measured in human studies"**.{% include cite.html id="mcnulty-2023" ex="abstract" %} In a study of young women in Vancouver, only 7% had riboflavin intakes below the Estimated Average Requirement, yet 40% had biochemical riboflavin deficiency.{% include cite.html id="aljaadi-2021" ex="results" %} For magnesium, DiNicolantonio and colleagues write that **"most cases of magnesium deficiency are undiagnosed"**.{% include cite.html id="dinicolantonio-2018" ex="abstract" %}
 
@@ -26,6 +26,7 @@ A low marker in a person with symptoms does not by itself show that the shortfal
 
 ### See also
 
+- [Deficiency, Function by Function](/definitions/deficiency-function-by-function/)
 - [Physiological rights](/definitions/physiological-rights/)
 - [The inadequacy of the right to health](/definitions/inadequacy-of-right-to-health/)
 - [Riboflavin (B2)](/rights/riboflavin-b2/)
