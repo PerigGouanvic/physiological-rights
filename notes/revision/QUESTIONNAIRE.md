@@ -300,3 +300,33 @@ Réponse :
   - Six branches récentes (`blissful-allen`, `lab-publications`, `lucid-goldberg`, `practical-pasteur`, `vigilant-bardeen`, `zen-fermat`) ont un historique commun avec `main` et aucun commit absent de `main` : tout y est déjà. Le seul fichier absent (brouillon JdF vitamine D et sommeil) a été retiré volontairement à la publication des répliques (fb8c9e1).
   - Sept branches anciennes sans historique commun. Fichiers qui n'existent nulle part dans `main` : le dossier `_audit/references/` (8 fichiers, premier audit du 13 novembre, branche `audit/references-2026-11`) et la page française de Deficiency (`fr/editorials/deficiency-as-rights-violation.md`, branche de la PR #12). Le reste : anciennes versions de pages, ou pages retirées ou fusionnées volontairement depuis.
   - Décidé le 18 décembre : archiver puis supprimer. ✅ archive versée (0f4b4f0 : `_audit/references/` et `_audit/archive/`) ; PR #12, #10 et #9 fermées avec commentaire. ⚠️ Suppression des branches refusée depuis la session cloud (le proxy GitHub interdit d'effacer une branche) : à faire par Perig sur la page Branches de GitHub. Les 15 branches autres que `main` peuvent toutes partir (y compris les deux fusionnées en I1).
+
+---
+
+## Bloc J. La thèse et le mot « carence » (20 décembre)
+
+Origine : la passe Kagi francophone du 20 décembre (`_inbox/cartographie-passeurs/README.md`) a réfuté la formule « le droit se réduit à des calories et des protéines », que Claude avait glissée dans la question ; puis la remarque de Perig sur la fausse dichotomie « prévenir les carences » contre « apport optimal ». Les deux garde-fous sont inscrits dans `CLAUDE.md` (Concept fondateur).
+
+### J1. La thèse sur les pages d'entrée
+Le fond est juste là où le site argumente (`_definitions/beyond-right-to-food.md`, `a-litigation-brief.md`, `the-instruments-already-exist.md` citent l'Observation générale 12 et « the dietary needs of individuals »). Reste à vérifier que la formule courte des pages d'entrée (accueil, À propos, Where to start, définition du droit physiologique) dit bien : le texte promet tous les nutriments nécessaires, ne dit pas qui mesure le besoin, et délègue ce besoin aux apports de référence.
+- [ ] 1. Relire les pages d'entrée et corriger la formule là où elle glisse.
+- [ ] 2. Et ajouter une section qui cite l'Observation générale 12 et la fiche n° 34 contre nous, puis y répond (l'objection retournée en argument).
+- [ ] 3. Autre.
+
+Réponse :
+
+### J2. Une page sur la carence fonction par fonction
+Une définition (`_definitions/`) : la carence se définit fonction par fonction ; la maladie de carence classique n'est que la première fonction à défaillir de façon visible ; « optimal » = absence de toutes les carences fonctionnelles. Appuis : Heaney 2003, « Long-latency deficiency disease » (doi:10.1093/ajcn/78.5.912, pas encore dans `_sources/` ; la fiche `heaney-2003` du site est un autre article) ; Ames 2006, triage (déjà dans `_sources/`) ; le choix de l'os comme seul critère pour la vitamine D (IOM 2011) ; exemples : cathelicidine et vitamine D (Gombart 2005, doi:10.1096/fj.04-3284com ; Liu 2006, déjà cité), dopamine β-hydroxylase et vitamine C. Lien juridique : c'est ce qui fait de l'apport de référence un plancher.
+- [ ] 1. Oui, nouvelle page de définition.
+- [ ] 2. Plutôt une entrée de glossaire.
+- [ ] 3. Plutôt une section dans une page existante (laquelle ?).
+
+Réponse :
+
+### J3. Le vocabulaire du site
+Le site emploie « subclinical » (58 fois), « insufficien… » (80) et « optimal » (93), qui portent la dichotomie. Exemples : `_rights/vitamin-c.md` l. 33 (« Designed to prevent overt scurvy, not to optimize physiology ») ; `_rights/folate.md` l. 50 (« biologically insufficient to sustain optimal metabolism »). À l'inverse, `_rights/vitamin-e.md` l. 120 dit déjà « The definition of "deficiency" is too narrow ».
+- [ ] 1. Tout reprendre d'un coup (« carence fonctionnelle », « carence de [fonction] » au lieu de « subclinique » et « sous-optimal »).
+- [ ] 2. Reprendre page par page pendant la révision, avec une règle dans `decisions-style.md`.
+- [ ] 3. Garder les mots courants (le lecteur les cherche), mais renvoyer à la page J2 à leur première occurrence.
+
+Réponse :
