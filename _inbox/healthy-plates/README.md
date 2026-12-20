@@ -21,5 +21,5 @@ Ouvert le 20 décembre 2026, à partir d'une idée de Perig. Thèse pas encore p
 ## À instruire avant d'écrire
 
 - La formule « only prevent the worsening » est trop forte telle quelle : pour certains nutriments et certaines carences légères, un régime riche suffit à remonter (à vérifier nutriment par nutriment). Et quand les pertes dépassent l'apport (médicaments, malabsorption, âge), même le maintien échoue. Formule plus juste à chercher : « au mieux, un régime de maintien ».
-- Cas possibles : Ferritin 24 (fer héminique et pertes menstruelles), John 68 (B12, metformine), vitamine D en hiver.
+- Cas possibles : Ferritin 24 (fer héminique et pertes menstruelles), John 68 (B12 fonctionnellement carencée malgré un sérum « normal »), vitamine D en hiver.
 - Sources sur la vitesse de réplétion par l'alimentation seule, nutriment par nutriment : à demander.
