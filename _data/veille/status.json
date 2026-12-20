@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-20 05:04 UTC",
+ "updated": "2026-12-20 10:52 UTC",
  "feeds": [
-  {
-   "who": "Nick Norwitz",
-   "kind": "web",
-   "source": "https://staycuriousmetabolism.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   {
    "who": "Nick Norwitz",
    "kind": "video",
@@ -37,9 +29,9 @@
    "who": "Metabolic Mind",
    "kind": "video",
    "source": "youtube.com/@metabolicmind",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15,
+   "error": ""
   },
   {
    "who": "Christopher Palmer",
@@ -106,28 +98,12 @@
    "error": ""
   },
   {
-   "who": "Nina Teicholz",
-   "kind": "web",
-   "source": "https://unsettledscience.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "who": "Gary Taubes",
-   "kind": "web",
-   "source": "https://garytaubes.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
    "who": "Marty Kendall",
    "kind": "web",
    "source": "https://optimisingnutrition.com/feed/",
-   "ok": true,
-   "count": 5,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   {
    "who": "Marion Nestle",
@@ -142,7 +118,7 @@
    "kind": "news",
    "source": "Google News: \"Jerold Mande\"",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": ""
   },
   {
@@ -166,7 +142,7 @@
    "kind": "news",
    "source": "Google News: \"Patient-Led Research Collaborative\"",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": ""
   },
   {
@@ -174,7 +150,7 @@
    "kind": "news",
    "source": "Google News: \"Ed Yong\"",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "error": ""
   },
   {
@@ -270,7 +246,7 @@
    "kind": "news",
    "source": "Google News: \"patient-led research\"",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "error": ""
   }
  ]
