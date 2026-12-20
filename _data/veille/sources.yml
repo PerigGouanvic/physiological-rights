@@ -1,0 +1,128 @@
+# Sources of the "Neighbours" news feed (/neighbours/), read daily by scripts/veille.py.
+# Each person: name, lang, note (one line shown on the page), and any of:
+#   feeds:    RSS or Atom URLs
+#   youtube:  channel handle (without @); the script resolves it to the channel feed
+#   news:     search on Google News (exact name, plus optional extra words)
+#   pubmed:   PubMed author query, e.g. "Rucklidge JJ[au]"
+# Vetting (20 Dec. 2026): people from the Kagi passes of 20 Dec. 2026, filter 4 (no anti-vaccine
+# campaigning) not failed. See _inbox/cartographie-passeurs/README.md.
+# Feed addresses marked "unverified" have not been opened yet; the status table on the page shows
+# which ones work.
+
+people:
+  - name: Nick Norwitz
+    lang: en
+    note: Physician-scientist; n-of-1 metabolic experiments, LDL, ketogenic diets.
+    youtube: nicknorwitzmdphd
+    feeds: ["https://staycuriousmetabolism.com/feed"]  # unverified
+    news: '"Nick Norwitz"'
+    pubmed: "Norwitz NG[au]"
+  - name: Metabolic Mind
+    lang: en
+    note: Nonprofit on metabolic psychiatry (Baszucki Group); interviews Norwitz, Palmer, Ede, Campbell.
+    youtube: metabolicmind
+  - name: Christopher Palmer
+    lang: en
+    note: Psychiatrist (Harvard, McLean); metabolic psychiatry, Brain Energy.
+    youtube: chrispalmermd
+    news: '"Christopher Palmer" psychiatrist'
+  - name: Georgia Ede
+    lang: en
+    note: Psychiatrist; nutritional and metabolic psychiatry.
+    news: '"Georgia Ede"'
+  - name: Iain Campbell
+    lang: en
+    note: Researcher (Edinburgh); ketogenic diet in bipolar disorder, with lived experience.
+    news: '"Iain Campbell" bipolar'
+  - name: Julia Rucklidge
+    lang: en
+    note: Psychologist (Canterbury, NZ); broad-spectrum micronutrients in mental health, access to nutrients.
+    news: '"Julia Rucklidge"'
+    pubmed: "Rucklidge JJ[au]"
+  - name: Bonnie Kaplan
+    lang: en
+    note: Researcher (Calgary); micronutrients and mental health.
+    pubmed: "Kaplan BJ[au] AND (micronutrient* OR nutrient*)"
+  - name: David Ludwig
+    lang: en
+    note: Endocrinologist (Harvard); nutrition science methods and funding.
+    news: '"David Ludwig" nutrition'
+  - name: Nina Teicholz
+    lang: en
+    note: Journalist; dietary guidelines and industry influence (Unsettled Science).
+    feeds: ["https://unsettledscience.substack.com/feed"]
+  - name: Gary Taubes
+    lang: en
+    note: Investigative journalist; quality of nutrition epidemiology (Uncertainty Principles).
+    feeds: ["https://garytaubes.substack.com/feed"]
+  - name: Marty Kendall
+    lang: en
+    note: Engineer; data-driven nutrient targets above reference intakes (Optimising Nutrition).
+    feeds: ["https://optimisingnutrition.com/feed/"]  # unverified
+  - name: Marion Nestle
+    lang: en
+    note: Nutrition professor emerita; food politics and industry funding of research.
+    feeds: ["https://www.foodpolitics.com/feed/"]  # unverified
+  - name: Jerold Mande
+    lang: en
+    note: Former USDA and FDA official; nutrition research funding (Nourish Science).
+    news: '"Jerold Mande"'
+  - name: Lily Nichols
+    lang: en
+    note: Dietitian; prenatal nutrition beyond conventional guidelines.
+    feeds: ["https://lilynicholsrdn.com/feed/"]  # unverified
+  - name: David Tuller
+    lang: en
+    note: Public health journalist; ME/CFS research critique (Trial By Error, Virology Blog).
+    feeds: ["https://virology.ws/feed/"]  # unverified; the blog also carries other authors
+  - name: Lisa McCorkell and Hannah Davis
+    lang: en
+    note: Patient-Led Research Collaborative; long COVID, patient knowledge, health as a right.
+    news: '"Patient-Led Research Collaborative"'
+  - name: Ed Yong
+    lang: en
+    note: Science journalist; ME/CFS, long COVID, patient testimony.
+    news: '"Ed Yong"'
+  - name: Cort Johnson
+    lang: en
+    note: Health Rising; ME/CFS and fibromyalgia, supplements and case series.
+    feeds: ["https://www.healthrising.org/feed/"]  # unverified
+  - name: Olivier De Schutter
+    lang: fr
+    note: Juriste (UCLouvain), ancien rapporteur de l'ONU sur le droit à l'alimentation.
+    news: '"Olivier De Schutter"'
+  - name: Guillaume Fond
+    lang: fr
+    note: Psychiatre (Marseille) ; psychonutrition.
+    news: '"Guillaume Fond"'
+    pubmed: "Fond G[au] AND (nutri* OR diet* OR vitamin*)"
+  - name: Albert Danan
+    lang: fr
+    note: Psychiatre (Toulouse) ; régime cétogène en psychiatrie.
+    news: '"Albert Danan"'
+  - name: Stéphane Horel
+    lang: fr
+    note: Journaliste (Le Monde) ; lobbying, conflits d'intérêts.
+    news: '"Stéphane Horel"'
+  - name: Formindep
+    lang: fr
+    note: Association pour une information médicale indépendante.
+    feeds: ["https://formindep.fr/feed/"]  # unverified
+  - name: Catherine Tourette-Turgis
+    lang: fr
+    note: Chercheuse ; savoir des malades, Université des patients, Covid long.
+    news: '"Tourette-Turgis"'
+
+topics:
+  - name: UN Special Rapporteur on the right to food
+    lang: en
+    news: '"Special Rapporteur on the right to food"'
+  - name: Rapporteur de l'ONU sur le droit à l'alimentation
+    lang: fr
+    news: '"droit à l''alimentation" rapporteur'
+  - name: Nutritional psychiatry
+    lang: en
+    news: '"nutritional psychiatry" OR "metabolic psychiatry"'
+  - name: Patient-led research
+    lang: en
+    news: '"patient-led research"'
