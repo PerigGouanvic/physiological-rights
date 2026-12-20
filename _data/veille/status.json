@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 05:02 UTC",
+ "updated": "2026-12-20 05:04 UTC",
  "feeds": [
   {
    "who": "Nick Norwitz",
@@ -7,23 +7,23 @@
    "source": "https://staycuriousmetabolism.com/feed",
    "ok": false,
    "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "who": "Nick Norwitz",
    "kind": "video",
    "source": "youtube.com/@nicknorwitzmdphd",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 15,
+   "error": ""
   },
   {
    "who": "Nick Norwitz",
    "kind": "news",
    "source": "Google News: \"Nick Norwitz\"",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "who": "Nick Norwitz",
@@ -39,47 +39,47 @@
    "source": "youtube.com/@metabolicmind",
    "ok": false,
    "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Christopher Palmer",
    "kind": "video",
    "source": "youtube.com/@chrispalmermd",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 4,
+   "error": ""
   },
   {
    "who": "Christopher Palmer",
    "kind": "news",
    "source": "Google News: \"Christopher Palmer\" psychiatrist",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "who": "Georgia Ede",
    "kind": "news",
    "source": "Google News: \"Georgia Ede\"",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "who": "Iain Campbell",
    "kind": "news",
    "source": "Google News: \"Iain Campbell\" bipolar",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "who": "Julia Rucklidge",
    "kind": "news",
    "source": "Google News: \"Julia Rucklidge\"",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "who": "Julia Rucklidge",
@@ -101,9 +101,9 @@
    "who": "David Ludwig",
    "kind": "news",
    "source": "Google News: \"David Ludwig\" nutrition",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "who": "Nina Teicholz",
@@ -111,7 +111,7 @@
    "source": "https://unsettledscience.substack.com/feed",
    "ok": false,
    "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "who": "Gary Taubes",
@@ -119,87 +119,87 @@
    "source": "https://garytaubes.substack.com/feed",
    "ok": false,
    "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "who": "Marty Kendall",
    "kind": "web",
    "source": "https://optimisingnutrition.com/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 5,
+   "error": ""
   },
   {
    "who": "Marion Nestle",
    "kind": "web",
    "source": "https://www.foodpolitics.com/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 10,
+   "error": ""
   },
   {
    "who": "Jerold Mande",
    "kind": "news",
    "source": "Google News: \"Jerold Mande\"",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 2,
+   "error": ""
   },
   {
    "who": "Lily Nichols",
    "kind": "web",
    "source": "https://lilynicholsrdn.com/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 1,
+   "error": ""
   },
   {
    "who": "David Tuller",
    "kind": "web",
    "source": "https://virology.ws/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 10,
+   "error": ""
   },
   {
    "who": "Lisa McCorkell and Hannah Davis",
    "kind": "news",
    "source": "Google News: \"Patient-Led Research Collaborative\"",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 2,
+   "error": ""
   },
   {
    "who": "Ed Yong",
    "kind": "news",
    "source": "Google News: \"Ed Yong\"",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 10,
+   "error": ""
   },
   {
    "who": "Cort Johnson",
    "kind": "web",
    "source": "https://www.healthrising.org/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 9,
+   "error": ""
   },
   {
    "who": "Olivier De Schutter",
    "kind": "news",
    "source": "Google News: \"Olivier De Schutter\"",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 9,
+   "error": ""
   },
   {
    "who": "Guillaume Fond",
    "kind": "news",
    "source": "Google News: \"Guillaume Fond\"",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 2,
+   "error": ""
   },
   {
    "who": "Guillaume Fond",
@@ -213,65 +213,65 @@
    "who": "Albert Danan",
    "kind": "news",
    "source": "Google News: \"Albert Danan\"",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": ""
   },
   {
    "who": "Stéphane Horel",
    "kind": "news",
    "source": "Google News: \"Stéphane Horel\"",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 2,
+   "error": ""
   },
   {
    "who": "Formindep",
    "kind": "web",
    "source": "https://formindep.fr/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 2,
+   "error": ""
   },
   {
    "who": "Catherine Tourette-Turgis",
    "kind": "news",
    "source": "Google News: \"Tourette-Turgis\"",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 1,
+   "error": ""
   },
   {
    "who": "UN Special Rapporteur on the right to food",
    "kind": "news",
    "source": "Google News: \"Special Rapporteur on the right to food\"",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 9,
+   "error": ""
   },
   {
    "who": "Rapporteur de l'ONU sur le droit à l'alimentation",
    "kind": "news",
    "source": "Google News: \"droit à l'alimentation\" rapporteur",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 5,
+   "error": ""
   },
   {
    "who": "Nutritional psychiatry",
    "kind": "news",
    "source": "Google News: \"nutritional psychiatry\" OR \"metabolic psychiatry\"",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 2,
+   "error": ""
   },
   {
    "who": "Patient-led research",
    "kind": "news",
    "source": "Google News: \"patient-led research\"",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "ok": true,
+   "count": 8,
+   "error": ""
   }
  ]
 }

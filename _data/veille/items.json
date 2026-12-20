@@ -1,13 +1,843 @@
 [
  {
+  "who": "UN Special Rapporteur on the right to food",
+  "lang": "en",
+  "kind": "news",
+  "title": "Sudan: Women and children hardest hit by imminent risk of famine, warn UN experts - YubaNet",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTFlWQjF3T1d1S1NIdnBaVUZvc1FDYlc2c0pSYkRWMFRTY2NIS0hhWGNEa2t1eU1LN3NGVXZBbk1JX2hFT1pIa0gzTU8xaF9qM0JFVTJPb01UZV9fRU1VakNNT3phNlpwYkVYb3dTVFR6V20tT3F2RGNISTNLZXFJNGpDUVV6OFJEdE0tcTFWOURsSTJNaXNJSDk3VEh2TG0tSjhHY2lSVFNiZw?oc=5",
+  "date": "2026-12-18",
+  "summary": "",
+  "origin": "YubaNet"
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "How Do Thor's Mitochondria Work?",
+  "link": "https://www.youtube.com/shorts/_PDDdXlQqJU",
+  "date": "2026-12-18",
+  "summary": "Someone asked me how Thor's mitochondria work. ⚡ In this reel, we break down the science, exploring photobiomodulation and its effects on mitochondria, uncoupling proteins, thermogenesis, calorie burn, and a spicy new mitochondrial hormone. #Thor #Mitochondria #avengersdoomsday…",
+  "origin": ""
+ },
+ {
+  "who": "Marion Nestle",
+  "lang": "en",
+  "kind": "web",
+  "title": "Weekend reading: Agribusiness Atlas",
+  "link": "https://www.foodpolitics.com/2026/12/weekend-reading-agribusiness-atlas/",
+  "date": "2026-12-18",
+  "summary": "I haven’t written about an Agribusiness Atlas since 2017 so a comment on the latest version of this resource is long overdue: AGRIBUSINESS ATLAS Facts and figures about the corporations that control what we eat 2026. The Atlas is jointly published by Heinrich-Böll-Stiftung,…",
+  "origin": ""
+ },
+ {
+  "who": "Formindep",
+  "lang": "fr",
+  "kind": "web",
+  "title": "L’affaire AVACOPAN : un révélateur de carences dans la sécurité des médicaments",
+  "link": "https://formindep.fr/laffaire-avacopan-un-revelateur-de-carences-dans-la-securite-des-medicaments/",
+  "date": "2026-12-18",
+  "summary": "En juin 2026 le comité pour l’évaluation des produits de santé (CHMP, Committee for Medicinal Products for Human Use) de l’agence européenne des médicaments (EMA, European Medicines Agency) a demandé le retrait du marché européen du médicament avacopan, commercialisé sous le nom…",
+  "origin": ""
+ },
+ {
+  "who": "Ed Yong",
+  "lang": "en",
+  "kind": "news",
+  "title": "TGIF: The Birds and the Buildings - The Free Press",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45b1pKUGVWT3RfajFaTXgwb21HSUY3U2I5cTNudlRLMW52aDV2TGVRUUFJWEduMHcxUTh6RE1TZ3RtLWptOU54S2ZfWW9tZWNYbDI2bjBWN0FxZ2V5UDZVVGp4OG5xS1k?oc=5",
+  "date": "2026-12-18",
+  "summary": "",
+  "origin": "The Free Press"
+ },
+ {
+  "who": "David Tuller",
+  "lang": "en",
+  "kind": "web",
+  "title": "Trial By Error: Olympian Beth Dobbin’s Campaign Gains Momentum",
+  "link": "https://virology.ws/2026/12/18/trial-by-error-olympian-beth-dobbins-campaign-gains-momentum/",
+  "date": "2026-12-18",
+  "summary": "By David Tuller, DrPH In October, the BBC covered the story of Beth Dobbin, a sprinter who represented Britain in the 2021 Olympics but has since been bed-bound for 22 hours a day with severe ME/CFS. The BBC story triggered a world-wide wave of media attention, and Dobbin’s…",
+  "origin": ""
+ },
+ {
+  "who": "Rapporteur de l'ONU sur le droit à l'alimentation",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Déclaration des experts en droits humains à l’occasion de la Journée internationale des migrants - 18 décembre 2026 - ohchr",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMGt5MmpRSGMySjd6UlVQVS1JZGF6YjYxb0xodHpzVFN0SS1YWmtXVUxqNW1aWDViSHhWeURDeWxLaUdkekpZR1lMdUVXVllVWUJqOVhuTUtLWkczNXN6eDJxTm1yMjRvYkhHX1U4YUdQUVhFWFpaM3JfTU1jLTlGWVV3YngzY3JJVlItZXpFNHRuUlpTT1RsNno1WWNaZ3dHWEdad2hfMmdxdHRQVC1iWi1QdUxFRlBT?oc=5",
+  "date": "2026-12-17",
+  "summary": "",
+  "origin": "ohchr"
+ },
+ {
+  "who": "Patient-led research",
+  "lang": "en",
+  "kind": "news",
+  "title": "New Paper Alert: EuroACT Proposes Five Policy Recommendations to Strengthen Patient-Reported Outcomes in European Cancer Research - Oncodaily",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XQTNaY1lxdzR2M2FVYURWdEVwSW1pRVBmcFhlV2ZPdi13YTVpV0FpTWFuYll5RjMxdGNiOWN0MG1DM05UbTVqTF9QYkFLSjBJVHlqX2oxaEtnNmZjYnlGZTZ1WUI3VDg?oc=5",
+  "date": "2026-12-17",
+  "summary": "",
+  "origin": "Oncodaily"
+ },
+ {
+  "who": "Olivier De Schutter",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Fabien Gay, directeur du journal : « nous ne finirons pas l’année sans vous » - L'Humanité",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMzA0YXpwQmpOZmJQdUNqOXdIMWZiVHVHaUk5cnJLRHgtUERhUXZ2RUJMU0YtclR0OXgwb3I2Z3BseWQwR1dVT2UwRHNoY0V1UlRwU3JDNFoyN3lwWmVvTnVnMUJEc1FKaEg0YzZydVc4S1N1cnBZZVM1ZVF0emNkQUtPVXp5RldtTGdlWUNJMU02UmpwZ2EtTGdFZ3pHdlJ2WFVsaHhTU25SNTlKaTVDNnVFU2V5NUF2LVUwQThiSVAxLWJvdW80N2NB?oc=5",
+  "date": "2026-12-17",
+  "summary": "",
+  "origin": "L'Humanité"
+ },
+ {
+  "who": "Olivier De Schutter",
+  "lang": "fr",
+  "kind": "news",
+  "title": "« L’extrême droite a toujours trahi les classes populaires » : Olivier De Schutter, ancien rapporteur de l’ONU - L'Humanité",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONmpZX0M0LWYtdHpoNTJSMFFJWklMQlBocGQ5a0VIYXE2bFg3TnNVS3dEODlMeGk0eFNCMm5nMW9kZFpkTndkU0J0Q0hONUdnMDdxRUNjQjAzLXgyNkVSN3poRWN6amZ6aGg3TDQ2WEVKb01PTkVLX0lNN1I4c1hLX00tMWtDcHd0akl6SnhzSkx1N2lWYTFHQ1p5dERWUUJlbktTa0NLdDNablRhaGZSbXFEUVo5MDBLT1lQOExxUHVHSlJMV1NSbkMtdUxNeUROYzFBd0FnNTJRbDkwUlZvTFRncGpFbUkw?oc=5",
+  "date": "2026-12-17",
+  "summary": "",
+  "origin": "L'Humanité"
+ },
+ {
+  "who": "Marty Kendall",
+  "lang": "en",
+  "kind": "web",
+  "title": "Menopause Nutrition: Protein, Nutrients and Muscle",
+  "link": "https://optimisingnutrition.com/menopause-nutrition/",
+  "date": "2026-12-17",
+  "summary": "Why weight creeps up in perimenopause and menopause, why protein and nutrients matter more as energy needs fall, and the food and training changes that help. The post Menopause Nutrition: Protein, Nutrients and Muscle appeared first on Optimising Nutrition .",
+  "origin": ""
+ },
+ {
+  "who": "Marion Nestle",
+  "lang": "en",
+  "kind": "web",
+  "title": "Only half cropland calories go for food for humans",
+  "link": "https://www.foodpolitics.com/2026/12/only-half-cropland-calories-go-for-food-for-humans/",
+  "date": "2026-12-17",
+  "summary": "A new study is titled Only half of the calories produced on croplands are available as food for human consumption⁠ (see West, P. C., Gerber, J. S., Cassidy, E. S., & Stiffman, S. (2026). Environmental Research: Food Systems, 3(2), Article 021001). This study evaluated how 50…",
+  "origin": ""
+ },
+ {
+  "who": "Stéphane Horel",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Camille Etienne : « Plus on subit les inégalités sociales, plus la jauge de contamination augmente » - Socialter",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkh6X0Rld1F0RFVIaU9qSGxXNzhvWlhpWU9JdUltc29hR0t0LUxfOVdXYmZtTTI0Y0FDRjRqWVpVX25mQ3liSmRLa0hTNXdxdDVLVVZMTzFQWUw5ZmJ5NU9Nb3B4Z3RRaDhhRFluOGtDcXZ2S3RRXzk4ZjFZSlBrUW1YLTg0WWwzOV9sLV9fS093X3k2SXR1VmFKLUxJS1lrRnNBa1hZVHNsVjNtVXJsaVZtd2NuSnQzR2c?oc=5",
+  "date": "2026-12-16",
+  "summary": "",
+  "origin": "Socialter"
+ },
+ {
+  "who": "Rapporteur de l'ONU sur le droit à l'alimentation",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Rompez avec Palantir : lettre ouverte au Programme alimentaire mondial sur l'opacité de son partenariat - Pressenza - International Press Agency",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM3hXcGdGSEdVUENBM2FIeDNOQk1MT0tUSFlFOW5QMTdTRV9mQXhhcng1eEtXY19CLUJXdjE4Z0ZnZ1ViN2hSSl9QLUV5OVJjZTJ2cmtGVkp0eDhRTzhuX2lfNXRRM2d2b3NTM1NBT04tUDcxUVZRRlcweDN2VldKaVNVa0I4eDJKQ2J6RmpXaU5RRkdncmV0R0swWlkyandJc1RCLWNmYmsybmJTUGFDQXhOb192NEttRGRHS3ZPTW02TlNyaG9EaEJDMTctTGtnaHg5eA?oc=5",
+  "date": "2026-12-16",
+  "summary": "",
+  "origin": "Pressenza - International Press Agency"
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "How My Mom Protects Her Brain from Alzheimer’",
+  "link": "https://www.youtube.com/shorts/2pBkgKhXz1o",
+  "date": "2026-12-16",
+  "summary": "Link: https://staycuriousmetabolism.substack.com/p/how-my-mom-is-protecting-her-brain?r=40ekz2 My mom looks pretty good for 61! But what impresses me even more is what she's doing to protect her brain for the long haul. Both she and I are at elevated risk for Alzheimer's…",
+  "origin": ""
+ },
+ {
+  "who": "Marty Kendall",
+  "lang": "en",
+  "kind": "web",
+  "title": "Lose Weight Without Hunger: Eat for Fullness per Calorie",
+  "link": "https://optimisingnutrition.com/weight-loss-without-hunger/",
+  "date": "2026-12-16",
+  "summary": "How to lose weight without fighting hunger: the nutrients that fill you up on fewer calories, the foods that drive overeating, and a fat-loss pace you can keep. The post Lose Weight Without Hunger: Eat for Fullness per Calorie appeared first on Optimising Nutrition .",
+  "origin": ""
+ },
+ {
+  "who": "Marion Nestle",
+  "lang": "en",
+  "kind": "web",
+  "title": "GAO Questions USDA’s Reorganization, and Rightfully So",
+  "link": "https://www.foodpolitics.com/2026/12/gao-questions-usdas-reorganization-and-rightfully-so/",
+  "date": "2026-12-16",
+  "summary": "Whatever good the MAHA movement achieves in food (and whether it is doing any good is still debatable), it must be interpreted in the light of this administration’s enormous damage to public health research and oversight (FDA, CDC, NIH) but also to that of USDA. I am just…",
+  "origin": ""
+ },
+ {
+  "who": "David Tuller",
+  "lang": "en",
+  "kind": "web",
+  "title": "Trial By Error: Australia’s Burden of Disease Report; Professor Racaniello’s Cameo in Hit Documentary “You Can See Everything”",
+  "link": "https://virology.ws/2026/12/16/trial-by-error-australias-burden-of-disease-report-professor-racaniellos-cameo-in-hit-documentary-you-can-see-everything/",
+  "date": "2026-12-16",
+  "summary": "By David Tuller, DrPH High disease burden in Australia highlights need for more investment For the first time in decades, Australia has included ME/CFS in a national burden of disease analysis. The report, from the Australian Institute of Health and Welfare (AIHW), notes the…",
+  "origin": ""
+ },
+ {
+  "who": "Cort Johnson",
+  "lang": "en",
+  "kind": "web",
+  "title": "Evidence for an Autoimmune Origin of Fibromyalgia Grows: Implications for long COVID and ME/CFS",
+  "link": "https://www.healthrising.org/blog/2026/12/15/autoimmune-origin-fibromyalgia/?utm_source=rss&utm_medium=rss&utm_campaign=autoimmune-origin-fibromyalgia",
+  "date": "2026-12-16",
+  "summary": "Geoff’s Narration The GIST Fibromyalgia leads the way! With ME/CFS and long COVID getting the lion’s share of publicity, you don’t hear that often, but, in fact, fibromyalgia has been leading the way in several areas for decades. It was in FM that muscle studies first became…",
+  "origin": ""
+ },
+ {
+  "who": "Marty Kendall",
+  "lang": "en",
+  "kind": "web",
+  "title": "Type 2 Diabetes and Food: Eat for Fullness and Nutrients",
+  "link": "https://optimisingnutrition.com/type-2-diabetes-food/",
+  "date": "2026-12-15",
+  "summary": "Food for type 2 diabetes: why fat plus carbs is the problem, how protein and nutrient density help you lose fat, and how glucose before meals can guide you. The post Type 2 Diabetes and Food: Eat for Fullness and Nutrients appeared first on Optimising Nutrition .",
+  "origin": ""
+ },
+ {
+  "who": "Marion Nestle",
+  "lang": "en",
+  "kind": "web",
+  "title": "Heart Associations say even small amounts of alcohol increase risk",
+  "link": "https://www.foodpolitics.com/2026/12/heart-associations-say-even-small-amounts-of-alcohol-increase-risk/",
+  "date": "2026-12-15",
+  "summary": "The American Heart Association says its updated guideline emphasizes primary prevention of heart disease and stroke. The new advice, authored by a bunch of health organizations, emphasizes heart-healthy diets, smoking cessation, exercise, and other lifestyle measures pretty much…",
+  "origin": ""
+ },
+ {
+  "who": "Catherine Tourette-Turgis",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Jean Agulhon, DRH à la RATP : « Le cadre de travail doit être émancipateur » - Courrier Cadres",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3hndXVFZDZWVnhXRmtVQi1BdHVITGZBeHRvcDc0UUJRUWpyR1gxSHZ3b1JWSXFmRXpTVGhRaVVRUTBGU1ZmdmNjWHpQSmFCa1hUd1ZRUmpfSUFNRjRQLTFVNnFkci00a0pndkE2SVJjbXhTUjNuRUE3ZlI0QW5mYXJwelA0RnJCMDZoMmVpTkswVXRNa0FxM0JZNjNzQQ?oc=5",
+  "date": "2026-12-15",
+  "summary": "",
+  "origin": "Courrier Cadres"
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "This Saturated Fat Mimics Statins (Literally)",
+  "link": "https://www.youtube.com/watch?v=9ZTaRsfaX2s",
+  "date": "2026-12-14",
+  "summary": "To join our community at StayCurious Metabolism, a best-selling science newsletter on Substack, link: https://staycuriousmetabolism.substack.com/welcome That's where you'll find even more content, including three in-depth science deep dives every week, a growing archive of over…",
+  "origin": ""
+ },
+ {
+  "who": "Marty Kendall",
+  "lang": "en",
+  "kind": "web",
+  "title": "Type 1 Diabetes and Food: Steadier Glucose from Nutrient-Dense Meals",
+  "link": "https://optimisingnutrition.com/type-1-diabetes-food/",
+  "date": "2026-12-14",
+  "summary": "Food choices for type 1 diabetes: how protein, fat, carbs and fibre move glucose, why fat plus carbs is hardest to manage, and foods that keep glucose steadier. The post Type 1 Diabetes and Food: Steadier Glucose from Nutrient-Dense Meals appeared first on Optimising Nutrition .",
+  "origin": ""
+ },
+ {
+  "who": "Marion Nestle",
+  "lang": "en",
+  "kind": "web",
+  "title": "Industry-funded study of the week: lean ground pork",
+  "link": "https://www.foodpolitics.com/2026/12/industry-funded-study-of-the-week-lean-ground-pork/",
+  "date": "2026-12-14",
+  "summary": "The National Pork Board must think it’s not selling enough lean ground pork. A reader, Kevin Mitchell, sent me this news release: Lean ground pork triggers unique muscle-building peptide response after exercise. A new human study published in Molecular Nutrition & Food Research…",
+  "origin": ""
+ },
+ {
+  "who": "Marty Kendall",
+  "lang": "en",
+  "kind": "web",
+  "title": "What to Eat on Ozempic, Wegovy or Mounjaro, and When You Stop",
+  "link": "https://optimisingnutrition.com/glp-1-nutrition/",
+  "date": "2026-12-13",
+  "summary": "What to eat on a GLP-1 drug like Ozempic, Wegovy or Mounjaro: more protein and nutrients per calorie to keep muscle, and what keeps you full when you stop. The post What to Eat on Ozempic, Wegovy or Mounjaro, and When You Stop appeared first on Optimising Nutrition .",
+  "origin": ""
+ },
+ {
+  "who": "Ed Yong",
+  "lang": "en",
+  "kind": "news",
+  "title": "Ripping reads - Sunraysia Daily",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44MXZWRDBPYjZmamFQMWZtTWNrOVlZTks1ejdqNEpybEQ3VUNsOTB2Z0twczZSMldVMjFEUkNOU1M3eTlELXBmb2VzNWpNdjluTVNCdUttdDZUS0wzemxlN25HTVNGZHZPdTJWZw?oc=5",
+  "date": "2026-12-12",
+  "summary": "",
+  "origin": "Sunraysia Daily"
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "Processed Meat is Healthy?!",
+  "link": "https://www.youtube.com/shorts/-HRKeHTGJas",
+  "date": "2026-12-11",
+  "summary": "Deep dive here: https://staycuriousmetabolism.substack.com/p/why-i-still-eat-processed-meat Processed meat can actually be part of a healthy diet... if you know how to pick it. The WHO has made some alarming claims about processed meat CAUSING colorectal cancer. But when you…",
+  "origin": ""
+ },
+ {
+  "who": "Marion Nestle",
+  "lang": "en",
+  "kind": "web",
+  "title": "USDA Proposes New Rules for School Food V. The Politics (e.g. Dairy).",
+  "link": "https://www.foodpolitics.com/2026/12/usda-proposes-new-rules-for-school-food-v-the-politics-e-g-dairy/",
+  "date": "2026-12-11",
+  "summary": "This is my fifth and last post on the USDA’s Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans. The USDA is collecting comments on the rule until January 4, 2027 (the Rule provides a link for comments…",
+  "origin": ""
+ },
+ {
+  "who": "Ed Yong",
+  "lang": "en",
+  "kind": "news",
+  "title": "Gift ideas for every nature nerd on your list - Cambridge | Somerville Independent -",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03MmZPNE9Ob1IxVmxheG9PUUt0em93eUxwcGx5aWphTW13cVFyX0dubGJGbHBnd19rR2JhR3JPRXlucVVVdmh4SDBIQXBQbzdlR2N2bTZvSVpITWNzclBIeGlaTzgxVlFiRnJxdGFvckVPOGo5?oc=5",
+  "date": "2026-12-11",
+  "summary": "",
+  "origin": "Cambridge | Somerville Independent -"
+ },
+ {
+  "who": "David Tuller",
+  "lang": "en",
+  "kind": "web",
+  "title": "Trial By Error: Some Things I’ve Read (or Seen) Recently: BBC on “Belief Coding”; New Doc from Anil van der Zee; Yale’s Iwasaki in New York Times",
+  "link": "https://virology.ws/2026/12/11/trial-by-error-some-things-ive-read-or-seen-recently-bbc-on-belief-coding-new-doc-from-anil-van-der-zee-yales-iwasaki-in-new-york-times/",
+  "date": "2026-12-11",
+  "summary": "By David Tuller, DrPH BBC reports on miracle cures promised by Belief Coding… The BBC has published a lengthy piece about yet another “mind-body” intervention that appears to claime to cure pretty much anything. This one is called “Belief Coding.” (What does that even mean? Who…",
+  "origin": ""
+ },
+ {
+  "who": "UN Special Rapporteur on the right to food",
+  "lang": "en",
+  "kind": "news",
+  "title": "International courts, human rights system under \"fiercest attack yet,\" warn UN experts - ohchr",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObXcwRnduOGFTS2JKWms4UUxGeUFXalVCOFcxaGprdDZmZnVfLTJab1o5alJKUFIyY3RXaW01TGVfazVXUlczR0dwb3NVQ3pkTVNOQy1feW5PaU1vZ0FoNFJiQWI2TFNTNk9YaktiUTBuUUlsc2gzZ3BhY2FQdXZNa0NRRHZIQ1dvUHRBQ3NfSTlTTzJxWFNlekg1V1c1SS1KYzdVbFUyeE16SDBoY2VFZEh4TTVEc1lnUXhQUko4MA?oc=5",
+  "date": "2026-12-10",
+  "summary": "",
+  "origin": "ohchr"
+ },
+ {
+  "who": "Marion Nestle",
+  "lang": "en",
+  "kind": "web",
+  "title": "USDA Proposes New Rules for School Food IV: Highly Processed Meals and Snacks",
+  "link": "https://www.foodpolitics.com/2026/12/usda-proposes-new-rules-for-school-food-iv-highly-processed-meals-and-snacks/",
+  "date": "2026-12-10",
+  "summary": "This is my fourth post this week about the USDA’s Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans. The USDA is collecting comments on the rule until January 4, 2027 (the Rule provides a link for comments…",
+  "origin": ""
+ },
+ {
+  "who": "Ed Yong",
+  "lang": "en",
+  "kind": "news",
+  "title": "The Ed's Up - Ugh, Fine, Let’s Talk About AI - Buttondown",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMl8tNlVnSjZTcmp3d2FoNFE3dDN6ZzEtWnBQZDhTUlJhSjVQTFRKeUVVQTNXSTItQ3dDNUpERHpsdFdwWWJ6Q0NqUnEwNFVwT3dLdlNIUlpfa0xjRjZraXc5ejdfM254V2pZVHdoZWY0T29SNU00eW1iV0szSUwyRmVPS3JtbWo2?oc=5",
+  "date": "2026-12-10",
+  "summary": "",
+  "origin": "Buttondown"
+ },
+ {
+  "who": "Cort Johnson",
+  "lang": "en",
+  "kind": "web",
+  "title": "Glimmers of Hope : A Long COVID / ME/CFS Clinical Trials Update",
+  "link": "https://www.healthrising.org/blog/2026/12/10/glimmers-hope-long-covid-me-cfs-clinical-update/?utm_source=rss&utm_medium=rss&utm_campaign=glimmers-hope-long-covid-me-cfs-clinical-update",
+  "date": "2026-12-10",
+  "summary": "Geoff’s Narration The GIST Seven months later, the failures are still coming, but now we’re getting some glimmers of success. Hope for JAK-STAT Drugs… No immune drugs have gotten more interest in long COVID than the JAK-STAT drugs, and we got a nice (but not overwhelming) early…",
+  "origin": ""
+ },
+ {
+  "who": "Patient-led research",
+  "lang": "en",
+  "kind": "news",
+  "title": "Amatica Health Raises $3.7 Million Seed Funding To Develop AI-Powered Diagnostics And Treatment Prediction For Long COVID And ME/CFS - Pulse 2.0",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWFJTTlxVnlVeERaVmFQOHZzb2xMYTBSZ0ducG5ZN2ZDX29BZ2ljZko1dmtaN1JoMkpIdEI4SF9tNVRjRmN2clNoR1YzQS03c1Bjb1lZak1Ob3JVVjFWSkhxVlFOZGt2MWYxUGc3R09Sam01MlF0TTE5VFcwUUJhVWFqdnhIeXdvQkJGMkRKbnM0YnFTOURMbWprRHhTSjFnUklwWTdVc3hYQ2JiN3U3TTVnb0RZS3BQVjdCU25tYldNMjRnamNodkFtLVU3XzliOEF4dWFoQU1DaGhsSTN0QWZKdHJ2Zw?oc=5",
+  "date": "2026-12-09",
+  "summary": "",
+  "origin": "Pulse 2.0"
+ },
+ {
+  "who": "Olivier De Schutter",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Entretien avec Chen Hui-wen, pionnière de l'agriculture naturelle Shumei à Taïwan et co-organisatrice de l'échange de semences paysannes - Rti 中央廣播電臺",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Jc0xkX3VJRXR2bVhMTnlBcjdwQnQ4YWgxREQzb3hkT2FPNldHWmlseENHMzV6TkhHSm5qQnZYOFRsQ0s1aE1BYVpTNS1SZnZ4eTliRlJ2aW9NbF94dWs3bGpGUl8?oc=5",
+  "date": "2026-12-09",
+  "summary": "",
+  "origin": "Rti 中央廣播電臺"
+ },
+ {
+  "who": "Olivier De Schutter",
+  "lang": "fr",
+  "kind": "news",
+  "title": "« Ami·e, entends-tu ? » : le combat contre l’extrême droite doit continuer - L'Humanité",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeS1fQTZTTU9feHZNdzR0WWN1YWE2VkFSSXotUy1ZVlVMMHpZTFpYZGtXN2RQSlpCcUFMUEU0dmU1enJmb2FvR2twMmVsZW55a1pyVmlhRm5xd01pT1oya1lFUzd6SUk4WFJpOENON0oxZlZnTU14RHc5enlXam5aZkg3Yl9kYzJKdEhQYU05R0VXYUJvdlFLLTNWR1FFMFFjZ2h1NUEwUllCSWs0eXZvMkd1dkV3a2x4?oc=5",
+  "date": "2026-12-09",
+  "summary": "",
+  "origin": "L'Humanité"
+ },
+ {
+  "who": "Marion Nestle",
+  "lang": "en",
+  "kind": "web",
+  "title": "USDA Proposes New Rules for School Food III: Prioritizing Protein",
+  "link": "https://www.foodpolitics.com/2026/12/usda-proposes-new-rules-for-school-food-iii-prioritizing-protein/",
+  "date": "2026-12-09",
+  "summary": "This week, I am commenting on the major recommendations embedded in Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans. The USDA is collecting comments on the rule until January 4, 2027 (the Rule provides a…",
+  "origin": ""
+ },
+ {
+  "who": "Jerold Mande",
+  "lang": "en",
+  "kind": "news",
+  "title": "How should the U.S. regulate ultraprocessed foods? - Harvard T.H. Chan School of Public Health",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWVRPYVpIa0U1VmJqMlJVWE1VeHBmdUpZcHlwVC05b21fX0Z1SWRBMDV3WUM4UDhVdk1JS3RQQ0JpaWo0U0dERTI5b2JPMEJVRmV0bXNaMlNZcDhiWFk0ZXJiSVpJa2M2UkdpbVNMZXJUaXBhVnBUN185WHFreGp2dE4yMmRLUQ?oc=5",
+  "date": "2026-12-09",
+  "summary": "",
+  "origin": "Harvard T.H. Chan School of Public Health"
+ },
+ {
+  "who": "UN Special Rapporteur on the right to food",
+  "lang": "en",
+  "kind": "news",
+  "title": "UN experts warn: Food Safety Omnibus threatens human rights - foodwatch.org",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcE5oSW42WFFITGwxVy1HNkQ0SHJfM0xlYmVMQko1NDRDQ0x2RlVjcEZNbHRTNmEtZ0Nna3RvcENBUS1FTXZKTjB2dW1mUWJqV2xFdEFxd3k2cWhJLWV6cENhYWdtQW9VSDV6TUM1Z25LWXNEUV9iUEJ4c3RTeHhTUmcycGppRHNwaGQzSTFtUQ?oc=5",
+  "date": "2026-12-08",
+  "summary": "",
+  "origin": "foodwatch.org"
+ },
+ {
+  "who": "Marion Nestle",
+  "lang": "en",
+  "kind": "web",
+  "title": "USDA Proposes New Rules for School Food II: Fried and Partially Fried Foods",
+  "link": "https://www.foodpolitics.com/2026/12/usda-proposes-new-rules-for-school-food-ii-fried-and-partially-fried-foods/",
+  "date": "2026-12-08",
+  "summary": "Yesterday, I commented on sugar recommendations in Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans. The USDA is collecting comments on the rule until January 4, 2027 (the Rule provides a link for comments…",
+  "origin": ""
+ },
+ {
+  "who": "Ed Yong",
+  "lang": "en",
+  "kind": "news",
+  "title": "The Blue Hours: My Summers and Winter in Antarctica by Stephanie Krzywonos - Book Riot",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2w5NGljeUxRb1NzcHBCRzRYT2FxM2NYd19VZUx3NTVCb1lYeWpQREh0OGZZal9lSV9yZm1DWlpoeEI2aS1BczRQeDBlYnZwY3lpUHd6ZkFLa2k4TEI4MDlBT3R2NVNyUTZ4SHBqVFFRT3RCYWxGQU53UWV3U1BfM2VMZllLODFKQTdMaHltNjRUdEZWVThGUXp3VVUtM1E?oc=5",
+  "date": "2026-12-08",
+  "summary": "",
+  "origin": "Book Riot"
+ },
+ {
+  "who": "David Tuller",
+  "lang": "en",
+  "kind": "web",
+  "title": "Trial By Error: Harvard’s “Mind-Body” Intervention for Long COVID",
+  "link": "https://virology.ws/2026/12/08/trial-by-error-harvards-mind-body-intervention-for-long-covid/",
+  "date": "2026-12-08",
+  "summary": "By David Tuller, DrPH Almost without exception, trials of psycho-behavioral treatments for ME/CFS and Long COVID have been unblinded and have relied solely on subjective outcomes for their claims of success. This trial design is likely to generate an unknown amount of bias in…",
+  "origin": ""
+ },
+ {
+  "who": "Patient-led research",
+  "lang": "en",
+  "kind": "news",
+  "title": "Precision Medicine and the Future of Genomics (PMFG) Summit 2026 Opens - Qatar news agency",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWtUV2dGaWwwQjVwa2l6U3BjWFVpU21RWk9EUVFmNlh6NnJtdTdEX1hONjRjRDhxOUR6Skt2TUd2ckM0bE9HZ3AwbFczVEhPbG5SaThoZFRPNUFXa3l1YTFuQ3V5LTdSVi1oQzFpYi13X1FETG01dTN4ZFlJUnBEOEVCSjdwb09reTFpckxqcXlkSTNqVGxoRmlFZkNmbmMzN2h3cWp3NG4zWUpCcEt5dVZpSDJGUQ?oc=5",
+  "date": "2026-12-07",
+  "summary": "",
+  "origin": "Qatar news agency"
+ },
+ {
+  "who": "Olivier De Schutter",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Associations et syndicats réclament un moratoire sur la loi plein emploi - Le Media Social",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHFfSFFQVEVNMkNWTUNVOVZQNHhZQldqcFlLcExxSS1lbnJFMDB1bTZvLVdMQlFIQ1kxQk9McUUtbTVfM3l6cFB4SGJsSVdKRjNLdlh3WkNrVWxLWmhCQUtJSVRtRk1jUnU1WkpJcFdUM2R0ZDJTYllBWEwyWnVlV1VaYTgtR25zVjRvdW5FbVQzc1lMcVJqLWZZdWF5SHFXOWxraDJkcUhqNFpo?oc=5",
+  "date": "2026-12-07",
+  "summary": "",
+  "origin": "Le Media Social"
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "How I'll Keep My Brain 30 Forever (NEW Data)",
+  "link": "https://www.youtube.com/watch?v=gqIz0RrUBvs",
+  "date": "2026-12-07",
+  "summary": "For early access, all references, and additional nuances, check out the associated StayCurious Metabolism newsletter: https://staycuriousmetabolism.substack.com/p/how-to-build-a-brain-that-lasts-100?r=40ekz2 NOHO Labs | Longevity and Peptides I’m happy to recommend NOHO, whose…",
+  "origin": ""
+ },
+ {
+  "who": "Marion Nestle",
+  "lang": "en",
+  "kind": "web",
+  "title": "USDA Proposes New Rules for School Food I: Overall Philosophy and Sugar Standards",
+  "link": "https://www.foodpolitics.com/2026/12/usda-proposes-new-rules-for-school-food-i-overall-philosophy-and-sugar-standards/",
+  "date": "2026-12-07",
+  "summary": "Last week, I promised to take on the USDA’s proposals for school food, now issued as a 56-page Federal Register notice: Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans. The USDA is collecting comments on…",
+  "origin": ""
+ },
+ {
+  "who": "UN Special Rapporteur on the right to food",
+  "lang": "en",
+  "kind": "news",
+  "title": "Statement by UN Special Procedures mandate holders in support to the establishment of an International Panel on Inequality - ohchr",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRjB4cG84MTFiN2Y0alBvOHN3djFFYmIwS2VtMlVPdDhFRzRIQ0JfZjd5YzI1Y2V1bDZCVGpEMWVmcE55czJMMFhwSnV1UnctdzR4Rnp5MUx6VGN2dUtORWdld2J0dy1OenplWGxVSVk0RVdlY0hXWm1qako5V2VvVl9ROGpka1c2eWUzOGgtWFdUQmVObXlMS1ZnbHFzWXB1RUhwdTQ5X1k5aEV6NzM1Nkp3?oc=5",
+  "date": "2026-12-06",
+  "summary": "",
+  "origin": "ohchr"
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "Is Ice Cream Actually Healthy?",
+  "link": "https://www.youtube.com/shorts/fVyKwA4WJCc",
+  "date": "2026-12-06",
+  "summary": "🚨On Jan 2, 2027, I’m dropping a 7,000-word Ice Cream Masterclass AND an entire Ice Cream Recipe eBook with recipes and fun facts at StayCuriousMetabolism.com You won't want to miss this one. Join the #1 Top Rising Science Substack of the Year, here:…",
+  "origin": ""
+ },
+ {
+  "who": "Olivier De Schutter",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Trois ans après la loi « pour le plein emploi », le terrible bilan tiré par les associations de lutte contre la pauvreté - Mediapart",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYTQ1UHJNXzR4UklBUUpCRk1RNlNCVHpwX3ZuOUdHOGJCOE9FWlNYMFAtalpYNlJQbHVsVFkyMzJtUUNqcGk5Z3lvNU5Hc3hKSDdMZ0dvemx3QmV0ZGpNUDZlTE9pLXI0U1E5RmhvRFI2emFtdnp0NEhnR3hHdWlFNmVqTFJsN0NQNGNvQk00cDV0TTZ6bUhDdHRxZmp5WjBRLWxNdTNPa0l3X2FkT3h0NUhQN1dZR0xLalAxNGZMeEIwNDBOLTQ3a3BhWXpvSHRieWdwOHBTZEJaMEhaLXVWWXZ5NGVPbm5h?oc=5",
+  "date": "2026-12-05",
+  "summary": "",
+  "origin": "Mediapart"
+ },
+ {
+  "who": "UN Special Rapporteur on the right to food",
+  "lang": "en",
+  "kind": "news",
+  "title": "Human Rights and the Environment - Geneva Environment Network",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMExrMXZIX2tYWGFJX3hkZkxEOEQzTUJhTGVyX1VndDR4WXRWMWJ4WjU2b3Z2NUVvRFFmRjZybVNuUXBKRU5hcWUxZ2RLWTM5MnhNVUxBVHVXa3BUSzZoQ2xSN2UyZ3Znd3lOQVhXNVY3Y21RUWFBd0NFS1NzakRZMVJYYk9iUGV0SEZlV201M3NYN3ZpZlpF?oc=5",
+  "date": "2026-12-04",
+  "summary": "",
+  "origin": "Geneva Environment Network"
+ },
+ {
+  "who": "Patient-led research",
+  "lang": "en",
+  "kind": "news",
+  "title": "Why your year-end gift matters: helping Lyme patients get diagnosed in time - LymeDisease.org",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMmo3VmRPMzF6cEFZVGhDR0hBR3J3UEo5eWE3MVBzMGRObmVRbHIxbWstS25SaTRtbUxreXk2bHFPZ2VuR09hQzB2OXVyWTBaVUh1YWVrOHA5ekJuZFpPNnVFRDZjRGhFenY0TW9nVjZiT0ZFQ21mR1l6Z1RuRWJKMno2SFZlcF9Jc05paGVGSE5oSGZ2VVlTWHJSQmZHVWpROGE0enVn?oc=5",
+  "date": "2026-12-04",
+  "summary": "",
+  "origin": "LymeDisease.org"
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "Can a High-Fat Diet Cause Colon Cancer?!",
+  "link": "https://www.youtube.com/shorts/hBbDg5jcJME",
+  "date": "2026-12-04",
+  "summary": "Deep dive here: https://youtu.be/ndEfyeoq95w Headlines often claim that high-fat diets cause colon cancer, but the actual ingredients used in the research tell a different story. In this mouse study, the \"high-fat\" diet was actually made of lard, soybean oil, and sucrose, ie…",
+  "origin": ""
+ },
+ {
+  "who": "Ed Yong",
+  "lang": "en",
+  "kind": "news",
+  "title": "Tewksbury Library Events, Week Of Dec. 7, 2026 - Patch",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0UzNnRWVmJJeksxUktwNTZHWU82VDg4TmFjdTI2M0QySlVMVmN0eDVueW9uYWVCTXhObUNIMGhTTC1ZaEtWVFBHN3NhZlVNek9nY3lhb3VtV04xVTVUUW9PamktdG9jNjBNSVc1RGMxQ2dJQnV4WXpadV9NdUduTmMxemFjWFVBYUE?oc=5",
+  "date": "2026-12-04",
+  "summary": "",
+  "origin": "Patch"
+ },
+ {
+  "who": "Ed Yong",
+  "lang": "en",
+  "kind": "news",
+  "title": "Year-End Roundup of Environmental Books That Deserve Attention - The Revelator",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10V0t2SkxNbUlKcHVjOGVGWDBCVGI3cHJpS1pLZEk1aVk1d040dGdMTEJsUEdJbUpnWUh5UHRpcEpaQmZlLVFQblBaUVJIUnNZSVlTd21SY1ZMSHprcTZINndOXzU?oc=5",
+  "date": "2026-12-04",
+  "summary": "",
+  "origin": "The Revelator"
+ },
+ {
+  "who": "Cort Johnson",
+  "lang": "en",
+  "kind": "web",
+  "title": "The Stent Solution? How Freeing Narrowed Pelvic Veins in POTS and ME/CFS May Help",
+  "link": "https://www.healthrising.org/blog/2026/12/04/stents-pots-pelvis-me-cfs/?utm_source=rss&utm_medium=rss&utm_campaign=stents-pots-pelvis-me-cfs",
+  "date": "2026-12-04",
+  "summary": "Geoff’s Narration The GIST Melissa recently reported on her remarkable ME/CFS/POTS recovery from a procedure to decompress one of the veins running from her brain to her body. Her right vein had been compressed in two ways: by a C1 vertebra that had shifted into it, and by…",
+  "origin": ""
+ },
+ {
+  "who": "Stéphane Horel",
+  "lang": "fr",
+  "kind": "news",
+  "title": "PFAS : très peu de résidus dans les fruits et légumes en Suisse - rts.ch",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPemZCZkdZc2VIZTVyRTB5SVRVYVZlZ2dfTURyTlc3bGtOaG9XcEszRXg2bDZ2VmtxV3R5X1V3T0N5elRBbWczdVhQZ1VwN1IxYmhFVGRKcTNwbWxSY3lwN3VXRHVtMmV1czVKd3FGbFlxZ3l6N2JnandPbGV3OUU2dFBtQm9FRWY2OHU1RTZQNTgwZzg3dDlHVVp1YWFMaGF6R3FCWGZORDJRVmlJUlJlOXVISm9UM3M0eUJrQ1FrYlBHV0JF?oc=5",
+  "date": "2026-12-03",
+  "summary": "",
+  "origin": "rts.ch"
+ },
+ {
+  "who": "David Tuller",
+  "lang": "en",
+  "kind": "web",
+  "title": "Measles, Uneliminated",
+  "link": "https://virology.ws/2026/12/03/measles-uneliminated/",
+  "date": "2026-12-03",
+  "summary": "by Gertrud U. Rey On November 17, 2026, the United States lost its measles elimination status, a milestone that had been maintained since 2000. The decision was announced by the Pan American Health Organization after determining that a single chain of measles virus transmission…",
+  "origin": ""
+ },
+ {
+  "who": "Rapporteur de l'ONU sur le droit à l'alimentation",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Honduras : des expert·es de l’ONU alertent sur la criminalisation et le dépouillement des terres paysannes au profit de l’agro-industrie - La Via Campesina",
+  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdjZyY2NacS0wQm1IN1lQZ1dGdGpRUVFpTFBJSHR2eS1pV0drX2dJaUp4SGJKQmo2clljRGl2REVCWUlld3BFS0tjTmNiTVNlWGJmUld4U29fakcxemR5aVhERGk4MzFmNzFLRFBlMlpad2JHTTBMQ2pVaTNxQW40NEN6dXFHdU1hQnZpVHlieV9veHkxZlMzWFVEQjE1TzFBbXlMc2Y5T01BX2JOd0FhUjZGYlJoZ1duZ2JkQVVWNTNrNDNCVVJoRnNjOUJtRm10NlBsdllLbkw5dHE0Mlo3SE1qVEstaDhlS0FWWVBNVGFVVHo0bDdsaEFn?oc=5",
+  "date": "2026-12-02",
+  "summary": "",
+  "origin": "La Via Campesina"
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "We Have Heart Disease Backwards!",
+  "link": "https://www.youtube.com/shorts/p4F-lTKIWIY",
+  "date": "2026-12-02",
+  "summary": "Deep dive here: https://staycuriousmetabolism.substack.com/p/we-have-heart-disease-backwards-new?utm_source=publication-search Two new papers suggest the spotlight on LDL and ApoB is far too narrow. One, published in Cell, linked a human gene mutation to severe cardiovascular…",
+  "origin": ""
+ },
+ {
+  "who": "Ed Yong",
+  "lang": "en",
+  "kind": "news",
+  "title": "The Atlantic - Britannica",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jZEtUN0RRVUxFVWJKVDR4MDNDdTNlZm93OWtkNHpiWVhUUTBLU3dGR29JaW5yNi1zUWlaQ1FJR3hMRXFKa19rZGFHanVMYTdpOTdibG9RX2RSNGVoZ3FPZnp1WQ?oc=5",
+  "date": "2026-12-02",
+  "summary": "",
+  "origin": "Britannica"
+ },
+ {
+  "who": "Nutritional psychiatry",
+  "lang": "en",
+  "kind": "news",
+  "title": "What the New McLean Center for Metabolic Psychiatry Means for the Future of Mental Illness Care - HealthLeaders Media",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONmVISmt2YVFjc1E1SGZ5ODRmV2YwZEVPU0QtQkpiVF9RRHdtSVR5M1RySVZKSHctdC12RkNLSlE2bnZ2LTBvaVFPS1NfS0Q0eUNmUGZsSXpOVWd6YVRXbVl4X1I3OVdnUVhUZzhWRXlLallxWk91OUM0RHBwSmtuZ1NJZ0M3b3pwMkJtWjJNOGJyRllkOG44QklmbEdnSXREM0Y0SHlCM3JHa0VFcTkwbmloLVp0Zw?oc=5",
+  "date": "2026-12-01",
+  "summary": "",
+  "origin": "HealthLeaders Media"
+ },
+ {
+  "who": "Cort Johnson",
+  "lang": "en",
+  "kind": "web",
+  "title": "Health Rising’s Winter Big (Little) Fundraising Drive is (Finally) On!",
+  "link": "https://www.healthrising.org/blog/2026/12/01/health-risings-winter-big-little-fundraising-drive-is-finally-on/?utm_source=rss&utm_medium=rss&utm_campaign=health-risings-winter-big-little-fundraising-drive-is-finally-on",
+  "date": "2026-12-01",
+  "summary": "Events got in the way, but Health Rising’s “BIG” (the drive means a lot to us), “Little” (we don’t ask for much) Winter Donation Drive is finally on. Slow Times for Health Rising It’s been a weird six months. With a record-breaking (for me) crash (5+ months) caused by too […]…",
+  "origin": ""
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "How to Destroy Visceral Fat (Feels Like Cheating)",
+  "link": "https://www.youtube.com/watch?v=6IOV7OfKB4A",
+  "date": "2026-11-30",
+  "summary": "For the written companion to this video, including all the references and extra nuances, check out the letter at StayCurious Metabolism, here: https://staycuriousmetabolism.substack.com/p/the-definitive-guide-to-destroy-visceral?r=40ekz2 If you'd like to try the Winnow Labs…",
+  "origin": ""
+ },
+ {
+  "who": "Olivier De Schutter",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Craquez pour les t-shirts d’Alain Boschman au profit de Viva for Life et tentez de remporter un cours de cuisine - RTBF",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFBLWHBaNk9WZmJlYlJHSXE1RVd0T0JTd3hxVG1jNGhPNDlZWG81Mll2UGJJdWN0RHpvWFdWM3RlOTFZRUlQU19fVmVxcnEzMkY1MEhxb1pfUmxOU3pGM0JpOUpYQURHZTlFalJEUExxS1JtLWRHQ21xZ3lIV0R2VUoyeDN4WnEyN29UU2k2eGRlY2g2a0w1ZXFsbW5QRmtkZ3l3a0ZJcDF1OHNjamxXY1RwUC1HQnNuczlkdU01YnVMZ00zMnFJencxc0VaNjd6aWZzZW9qSjdHWEk5YzlaYzF4SQ?oc=5",
+  "date": "2026-11-28",
+  "summary": "",
+  "origin": "RTBF"
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "How to Slow Artery Calcification with Vitamin K2",
+  "link": "https://www.youtube.com/shorts/BqxP3sfcL7s",
+  "date": "2026-11-28",
+  "summary": "The vitamin K2 and heart disease letter, here: https://staycuriousmetabolism.substack.com/p/vitamin-k2-mk7-slows-artery-calcification?utm_source=publication-search New phase 3 randomized controlled trial data show that vitamin K2 slows the progression of arterial calcification.…",
+  "origin": ""
+ },
+ {
+  "who": "UN Special Rapporteur on the right to food",
+  "lang": "en",
+  "kind": "news",
+  "title": "Land, Legal Empowerment and Leadership for Women Farmers - Food and Agriculture Organization",
+  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMXpqREtIUXlTV0RJSmtkTXVzSVB3QjgyeTlqUnhxcHQ5TTZJRUdqNGN1R29lYzM4WkxOYUtwaDlLc3FWX2dxaEdDM0hQTWNwbGVUbjFSMHJ0cHBtZFppWmctWmpLSGNNWEdTdlA3NXJ5TGtoWWhPNy16c1E0ME02Q1JZVGMzZDJfVlktR2hTYmszN19Ca1gwWDJJVXU2MzJzME5zTDJfb2QxM0I5VzVOTnVIeC11LUp5NFlLeVk5NUkwSGVaeDBvNUJUSjV1azZQRnZfNElsRWZrOS1OTTlnN0U0c09RRThod01XdzdHVEZ0LXpVeUhOazN0aUFqcWc?oc=5",
+  "date": "2026-11-27",
+  "summary": "",
+  "origin": "Food and Agriculture Organization"
+ },
+ {
+  "who": "Patient-led research",
+  "lang": "en",
+  "kind": "news",
+  "title": "COVID-19 Reinfections Significantly Increase Odds of Long COVID, Survey Finds - Bioengineer.org",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmY2amZfQkJwM01IVXNPQlhFSUtFUjBtcUJWYjM2UG82SVQ4SmpPQ1dTeERMWGlwellZbXJieUVieDZzSG00YnE0U2tyazRGTEFjVVNxX0lib1djQW16MUNRWmpGWTQ1akFIdVJMWGZWLXF2XzhhODA0ZE1xRHNOVUhCeGt5M3lfYUFMLTFQVVBMY2NYLWZCREc2WVVySHlKMWhF?oc=5",
+  "date": "2026-11-26",
+  "summary": "",
+  "origin": "Bioengineer.org"
+ },
+ {
+  "who": "Lisa McCorkell and Hannah Davis",
+  "lang": "en",
+  "kind": "news",
+  "title": "Long COVID Reinfection Odds Double After Second Infection; Survey Sample Enriched for Long COVID - Tech Times",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPelYxQ2ZyZUhHU0hmRlltT2Q3WXVaeDZtaWkzUFZGQzg4dW5mUjRaX2hkQ3FUc2VidHVWR3VMV1JCelN6c3g4Ykd6T0ZkUkFET1FPZWdROVdKRDdkMFhVWW84TXpxUVY0UkdicEZUcWphTl9Objl1eDM0bTZMM0pfdXd5U0FUQ1ljZHJ4bEdQbjZpUkl0LU1HZnZuUkpMN28yLXNTeHd0WUpGcVd5RW01VXloeThlTHMzZ2RRc0FldGFWSEkwZkwxamhzX0x1TmJYdmc3QTNiVmpFclczSFVj?oc=5",
+  "date": "2026-11-26",
+  "summary": "",
+  "origin": "Tech Times"
+ },
+ {
+  "who": "Guillaume Fond",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Stress, sommeil, alcool, tabac, sédentarité: connaissez-vous vraiment vos facteurs de risque cardio-vasculaire? - Notre Temps",
+  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPc0EzdUpheEJYWVYyMFpHdVdPX0ZoNGRNX2R3QXpJdG04R1hCZEUwaVJRRDFBMFdXNzUwM2twYjRNMnQ4emRrbXJvd08tUTE5M2k4Q0xHRkoxUVo4UHU1RkNBNDFvT3p0TmlCYWNfYkZYSVctQk5uSmhjRGhUUVJDWE5ISTRZaVF2bjhaOFhLWXFveHAwYXRhZy1GMlY5NkFEMEZhTHZSNU5IWjF6ZlluUGZ4RG4xVE5KTFE2cXNsMU5UNG5vWGZtSloyNW5kczN6ZW5ocnVsenV6VmM3SG9ScU1FUElKS2FBVVVRTDlmRFFYcUV0U1lkNnVFWlhCMmNXUE1sYg?oc=5",
+  "date": "2026-11-26",
+  "summary": "",
+  "origin": "Notre Temps"
+ },
+ {
   "who": "Guillaume Fond",
   "lang": "fr",
   "kind": "paper",
   "title": "Impacts of COVID-19 on Modifiable Lifestyle Behaviors and Associations With Mental Well-Being Among Medical Students and Health Care Workers in Vietnam: Cross-Sectional Online Survey.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/43096953/",
   "date": "2026-11-26",
-  "summary": "Nguyen TT, Nguyen HT, Boyer L, Auquier P et al.. JMIR public health and surveillance",
+  "summary": "Nguyen TT, Nguyen HT, Boyer L, Auquier P et al. JMIR public health and surveillance",
   "origin": "PubMed"
+ },
+ {
+  "who": "UN Special Rapporteur on the right to food",
+  "lang": "en",
+  "kind": "news",
+  "title": "Science-Policy Breakfast Briefing on AI Integration in Agrifood Systems - Food and Agriculture Organization",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNHJ5Rk5BTVJSRWs4d0dTUW5nX2lQbW1fSlN5SW15bklQbngxOG5Ia09xX1Vfc0s0cXdrMDJwVTcwTlM1dE1VTFBmOGMxZXdyREZWRHY3UzlMN2V0R1puOGxmRDBWcDBlSndHc3oxcTJwMFpCWTQ4T0d1MlQ3VWhGenRLbVh4VWt1S0lIa3BHWVY5N2xaRnoxdFBRM3F6ZlVxXzA0YThsVGZhdDBYOG1ndHpzU09XZkU?oc=5",
+  "date": "2026-11-25",
+  "summary": "",
+  "origin": "Food and Agriculture Organization"
+ },
+ {
+  "who": "Olivier De Schutter",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Quand Futuropolis refuse la fatalité - Addict Culture",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdWxzMHBhejItajk3SEpNTXc2aFhuMGZ5RWZtMlhsdEtGNDNqRjlNdzBfS2NKd1h4MzNiNHlfbktyTl9CWURaaUQyRDlaci1jdjJpMFhOWUhsMm5zNTFkZzFES241RW9UT2QzdXVjQ1ZtM0QwdGFleUFlNXFpOC1XTjE0UEJhQUVMT0lKLUxTT29fTVhfUlpHR21pZ2F2NlBwSHRicTE4TjNkTHFncnJrN3ZrNF90OFZkSmlnMkNTZTdwOWtkZGtTb1c5LXUxVG1YcnFXeWZ5c0gxdw?oc=5",
+  "date": "2026-11-25",
+  "summary": "",
+  "origin": "Addict Culture"
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "This Brownie LOWERS Blood Sugar",
+  "link": "https://www.youtube.com/shorts/uxVEYmCdXHA",
+  "date": "2026-11-25",
+  "summary": "This brownie lowered my blood sugar by accident. I was trying to develop a blood-flow-boosting brownie using cocoa and beetroot, a source of dietary nitrates. Fascinatingly, it not only enhanced blood flow but also lowered my blood sugar. When I dug into the biology, things got…",
+  "origin": ""
+ },
+ {
+  "who": "Guillaume Fond",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Entendre chaque voix : découvrez la sélection livres du mois ! - Infirmiers.com",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTNfWXFQNVRiakhfS09Ta3JQeldTdEVaREp6S0ZBQ3dFVFduWjR2azNNcVNKLTJqdlFtcGVzdk1rQzRRWW1BUHZfRkt5RVJqOVl3dWo2YXMtYk4zbk15cE55UW9KSEpLR0JQdHpzNlplRktBRHpCcmRqSjRCR01wTFQxSUwwSlZ2QXMzdjYyb0RkZThJUFlCd0swRmYtcUJFOUt1dTVCWVdGU1BXNlZXSg?oc=5",
+  "date": "2026-11-25",
+  "summary": "",
+  "origin": "Infirmiers.com"
+ },
+ {
+  "who": "Cort Johnson",
+  "lang": "en",
+  "kind": "web",
+  "title": "Melissa Finally Finds Her ME/CFS Answer: Venous Compression Surgery Returns Her to Health",
+  "link": "https://www.healthrising.org/blog/2026/11/25/melissa-venous-compression-me-cfs/?utm_source=rss&utm_medium=rss&utm_campaign=melissa-venous-compression-me-cfs",
+  "date": "2026-11-25",
+  "summary": "Geoff’s Narration The GIST Health Update: Another kind of crash – Weird things keep happening. While crawling on a dirt road along a rock face in my van, it suddenly inexplicably turned to the right, and slammed into the rocks. I was unhurt but the airbags deployed. I […] The…",
+  "origin": ""
+ },
+ {
+  "who": "UN Special Rapporteur on the right to food",
+  "lang": "en",
+  "kind": "news",
+  "title": "Joint Statement by UN Human Rights Special Procedures on the International Day for the Elimination of Violence against Women and Girls - ohchr",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzhMbzZVbUVNb0FZZDhtWGJxanJNUTVyUlgxNEZ4bUZIQzNUcW5hX2NKaVl5ZnFGRkcydEM5RUNFYmQtOEZJcVd5RHRtYi12WUwxb0lDVWVxdVQ4cmpFZncwVzlDanJBZGx6X0FWLTJZTnJNaDloV1NYbmxCQ0c5SXRFek54TUNTZTZLNGdsZjNacV9fN08wZUpUZjdkNHJTT3ZXZjJ4czhjdHRJUEJxd3pyaUFqUWRxQ292ZV9R?oc=5",
+  "date": "2026-11-24",
+  "summary": "",
+  "origin": "ohchr"
+ },
+ {
+  "who": "Patient-led research",
+  "lang": "en",
+  "kind": "news",
+  "title": "Reporter’s Notebook: The Genetic Agency Paradox - Inside Precision Medicine",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeC1lY3NSZE0yd0xoVUZMSGNYMHN5Z1JPQnVhb2NwdDBQOF92SzFwcHJXUlZYcno0ZVczTktnRC00TWVFSzVmQkp1R1VkSjNRMU94Z211SWtTdzJPSnNKN04wYUFlOW9QTE1oQVpJYks4dTRqaWRWcDE2M3RSNDF6QWQ0SmhlaGljc2RxMU00SkUwUDZScDZMSy1wbXV5SUdTQVhOTGJBV0YyNGZVdVlQRXp3?oc=5",
+  "date": "2026-11-24",
+  "summary": "",
+  "origin": "Inside Precision Medicine"
+ },
+ {
+  "who": "Nutritional psychiatry",
+  "lang": "en",
+  "kind": "news",
+  "title": "This Diet Was Linked To Less Psychological Distress In Just 12 Weeks - MindBodyGreen",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVlJQjZaUDVKdlFIVmRJMlJZTmU2ZHpZTlE3R2FzNi1PSEg4ZzRsUDVvX3JiT3ppdW1NZW1lODBaWXdXOS1hZWNDN2Fsd0VzZmxqNUtfbVRqS08zUzhFWk9RMVBvSWRpX2wzNV9ObEx1Q2NiNUoxZDZpMFhpZW5xalBfWjRGLWw0SUdYbmpRNVNtc2RtbEdFaXV5VnNTbE1vel95cjRSUWRKeURrWUV5cFk5V2o?oc=5",
+  "date": "2026-11-24",
+  "summary": "",
+  "origin": "MindBodyGreen"
+ },
+ {
+  "who": "Lisa McCorkell and Hannah Davis",
+  "lang": "en",
+  "kind": "news",
+  "title": "Mouse models could be the next step toward understanding Long COVID. Here’s how scientists are developing them. - The Sick Times",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdk1DSVk3UUNXVTRIZ2ZmQ016RmVpZ1Z2RUxBQ2dZS1NUT28tYnJyR0ZkdTA5NWNuZkdreFE4Zy11T1FXU2otdnl1OVk3YktaQWRTMUExQklDMDU1QVRYTXNyNHVSWWVveVM2MEdOb1NHSFB2anU3ejk4T0RyTENJdlFDWEhzS19VZDc0M3FBYk5QdE5OM2NGZWdaMjc2b1VXYUxsUS1lY0dZYzBjM1FycU9yUmhwa0NGVkZBZjJGUkl2VXRGTzNBbkxTd1VHbk43NmlyR2pyT3c5enFSZUE?oc=5",
+  "date": "2026-11-24",
+  "summary": "",
+  "origin": "The Sick Times"
+ },
+ {
+  "who": "Formindep",
+  "lang": "fr",
+  "kind": "web",
+  "title": "Déclarer n’est pas neutraliser : ce que le bandeau de liens d’intérêts ne dit pas",
+  "link": "https://formindep.fr/liens-interets-declarer-nest-pas-neutraliser/",
+  "date": "2026-11-24",
+  "summary": "Deux médecins, treize liens d'intérêts déclarés avec dix laboratoires, un bandeau affiché quelques secondes. La loi est respectée, mais le lecteur n'en sait guère plus : ni la nature des liens, ni les montants, ni les dates. L’article Déclarer n’est pas neutraliser : ce que le…",
+  "origin": ""
+ },
+ {
+  "who": "David Tuller",
+  "lang": "en",
+  "kind": "web",
+  "title": "Trial By Error: Is “Rehabilitation” a Misnomer in ME/CFS and Long COVID Care?",
+  "link": "https://virology.ws/2026/11/24/trial-by-error-is-rehabilitation-a-misnomer-in-me-cfs-and-long-covid-care/",
+  "date": "2026-11-24",
+  "summary": "By David Tuller, DrPH An abstract for an as-yet-unpublished article, called “Rehabilitation is Not the Enemy: Reframing Long COVID and ME/CFS care,” has triggered rumblings among patients whose experiences of what has been presented as “rehabilitation” have been less than…",
+  "origin": ""
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "This Brownie Makes Your Muscles Eat Sugar",
+  "link": "https://www.youtube.com/watch?v=aaQUSClwbK0",
+  "date": "2026-11-23",
+  "summary": "To join our community at StayCurious Metabolism, a best-selling science newsletter on Substack, link: https://staycuriousmetabolism.com StayCurious Metabolism Premium members get three 3,000-5,000 word science deep dives every week, for just 67 cents per letter. AND starting…",
+  "origin": ""
  },
  {
   "who": "Julia Rucklidge",
@@ -20,14 +850,204 @@
   "origin": "PubMed"
  },
  {
+  "who": "Jerold Mande",
+  "lang": "en",
+  "kind": "news",
+  "title": "Opinion | The MAHA Moms Are Disillusioned - The New York Times",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQelVUZHR3ZkVudC15S00wbENHazdUUVU3MENLWk56c2VmdHhEZ2FpNy1FOXRyTzlKS2hxMjRmS1FwM21nWXVDNEF5WjRoamRpaV8yVzV4RTZ0dTVxY2lmcE9LeERRdS1mdkd5ZDdHdnEyMEtNaGJrWFdsdXNfb21rUGtNMGRGWVpQ?oc=5",
+  "date": "2026-11-23",
+  "summary": "",
+  "origin": "The New York Times"
+ },
+ {
+  "who": "Rapporteur de l'ONU sur le droit à l'alimentation",
+  "lang": "fr",
+  "kind": "news",
+  "title": "Un représentant du Conseil de la nation participe à Nairobi aux travaux du troisième Sommet parlementaire mondial contre la faim et la malnutrition - Actualité - El Moudjahid",
+  "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQUDluaUM4YzdoV05QendEX2h4TWNwSC1idmxBc2FxTVNjdFV3dFAwTjJHS0RhaEp1QmtLa0RPajhMNFpFZlJPTUtRMVFuYjBsQmZpbEFWX2k1SkNQeTBWT3hwRFBOajNwd1ZNODBpdVJYR0IycmE1YmJGLVdncEYxYW11eF84blBnRVpsd1B6ZDNudFRnWDJrT1JuWC1CTUhNYi1LQTcybGdOVzFzcFM2QWlCOTdHSDg1cU1wMUVVZE5IVzNLTldKbTVCQVZHMmJXRjM2ZmxUQ1BaTUlHM2Q2R1hEZjNNY19WQ3pWV1hvcVlaMkRqWXlSc0pjMThscHFmT2o0R3NtTnFQUWdvN2pLWlhRbkJMWlIzT1B4X2N3?oc=5",
+  "date": "2026-11-22",
+  "summary": "",
+  "origin": "El Moudjahid"
+ },
+ {
+  "who": "UN Special Rapporteur on the right to food",
+  "lang": "en",
+  "kind": "news",
+  "title": "De Schutter wants WTO Agreement on Agriculture replaced - NewsGhana",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLTFPTVpRd004VW5vT0I1UGZxQ25NdmxhVGk1MzU0eXNKampRYld5TlVNQnFtbnB5ZWR1SzczUjJZUjZVc05RRVQ1eU9yQk45SlFwVHFlTmNhY0RVbnNuZTZTYTJ3R3RDdU5IU0pMTXlRaHpSVmYyNjBWT3hfUDh1SkZTcUZyN29U?oc=5",
+  "date": "2026-11-21",
+  "summary": "",
+  "origin": "NewsGhana"
+ },
+ {
+  "who": "Olivier De Schutter",
+  "lang": "fr",
+  "kind": "news",
+  "title": "« L’explosion de l’extrême richesse constitue le fait social majeur de notre temps » : le manifeste de plus de 110 intellectuels contre l’oligarchie - Le Monde.fr",
+  "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQQXU1WjZnZ0VVdlBHZFZ5QUlZdndxLXA2eGdtODRtSklyZEYydXBRRHB2RF9sMmxwS2cxU09WbHgzWlZRMlJPSkxta2dmSGllSmNEYkJIWS1MV2E4NkJkVmNpcE91MEtnXzcwblpaRGxKVldUWmY0NkJGMzY3c3BYTG5CelNyVllrcURNT3FxbVBpWXg1anRScFZrQmZDTHltbEVXdHh1RVpCZWlsbHVQbk14ajdLX2dDSmR2VFJ5UkdhVjNRYUdOY2hTdHV1bmhSaEkyMndQRXdQN0wzQlFwZ3FMRjc5cndaQzB1SFdQaWFGTk83NlBUazF1T1h4ck5sQU5XRFJnNU9aYXY2T2RhSDIybkdVYjM5S0N4YUh0ZTRuaDNsMHNvdWUyRTFzSmRseEE?oc=5",
+  "date": "2026-11-21",
+  "summary": "",
+  "origin": "Le Monde.fr"
+ },
+ {
+  "who": "Ed Yong",
+  "lang": "en",
+  "kind": "news",
+  "title": "Siddhartha Mukherjee - Associate Professor of Medicine, Columbia University - yespress.io",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xRDVjVklGT2F0MWpyUDRlcVhpVEpiYUJjS3ZNM3Q2S0R2ZEdwbWNfb3lWd2hHQ2I1MTBNM0lDeG9nS3Qyd3NkWC1scm0wLUxyaWc?oc=5",
+  "date": "2026-11-21",
+  "summary": "",
+  "origin": "yespress.io"
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "I Changed My Mind on Olive Oil Shots",
+  "link": "https://www.youtube.com/shorts/pSbd3cdALP0",
+  "date": "2026-11-20",
+  "summary": "If you want to try the shots I use, click this link and use discount code \"StayCurious\" for 15% off: https://kosterina.pxf.io/PzD9mN Olive oil masterclass: https://staycuriousmetabolism.substack.com/p/ive-been-using-olive-oil-wrong-for?r=40ekz2&utm_medium=ios Olive oil shots can…",
+  "origin": ""
+ },
+ {
+  "who": "Ed Yong",
+  "lang": "en",
+  "kind": "news",
+  "title": "Roxanne Khamsi - Contributing Writer, The Atlantic - yespress.io",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSb0NXU2o0ZUZicFRjVUNBWnQ4b2x6bjNlSlUyWTBZcm8zd0lpdzNERXI0NzhsNUNxYmxlVHpsRDJNaWttdzVmV1R3?oc=5",
+  "date": "2026-11-20",
+  "summary": "",
+  "origin": "yespress.io"
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "How to Cut Visceral Fat, Fast!",
+  "link": "https://www.youtube.com/shorts/4ZJ6gIhSJNE",
+  "date": "2026-11-18",
+  "summary": "Deep dive here: https://staycuriousmetabolism.substack.com/p/the-definitive-guide-to-destroy-visceral Want to get rid of visceral fat? Visceral fat isn't just excess body fat. It promotes inflammation and threatens the health of your heart, brain, and metabolism. If I wanted to…",
+  "origin": ""
+ },
+ {
   "who": "Julia Rucklidge",
   "lang": "en",
   "kind": "paper",
   "title": "The World Federation of ADHD International Consensus Statement: 2026 update.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/43044899/",
   "date": "2026-11-17",
-  "summary": "Faraone SV, Pritchard AE, Bellgrove MA, Buitelaar JK et al.. Neuroscience and biobehavioral reviews",
+  "summary": "Faraone SV, Pritchard AE, Bellgrove MA, Buitelaar JK et al. Neuroscience and biobehavioral reviews",
   "origin": "PubMed"
+ },
+ {
+  "who": "Nick Norwitz",
+  "lang": "en",
+  "kind": "video",
+  "title": "The Heart Health Trick I Wish I Knew Sooner",
+  "link": "https://www.youtube.com/watch?v=mA3jpStaaew",
+  "date": "2026-11-16",
+  "summary": "To join our community at StayCurious Metabolism, a best-selling science newsletter on Substack, link: https://staycuriousmetabolism.com Free members get partial access to most letters, while Premium members (67 cents per letter) get three or more 3,000-word deep dives every…",
+  "origin": ""
+ },
+ {
+  "who": "Cort Johnson",
+  "lang": "en",
+  "kind": "web",
+  "title": "(Very) High-Dose Cromolyn Provides Relief in MCAS, ME/CFS and/or POTS",
+  "link": "https://www.healthrising.org/blog/2026/11/16/cromolyn-mcas-me-cfs-pots/?utm_source=rss&utm_medium=rss&utm_campaign=cromolyn-mcas-me-cfs-pots",
+  "date": "2026-11-16",
+  "summary": "Geoff’s Narration The GIST Peter Rowe’s almost constant flow of case reports has been invaluable in informing doctors of possible diagnoses and treatments. Outside of the rare clinical trials, I don’t know how else doctors can get this information. A list of the latest: 2026:…",
+  "origin": ""
+ },
+ {
+  "who": "David Tuller",
+  "lang": "en",
+  "kind": "web",
+  "title": "Trial By Error: Olympian Beth Dobbin Appeals to Prime Minister for ME/CFS Research",
+  "link": "https://virology.ws/2026/11/11/trial-by-error-olympian-beth-dobbin-appeals-to-prime-minister-for-me-cfs-research/",
+  "date": "2026-11-11",
+  "summary": "By David Tuller, DrPH Last month, the BBC covered the situation of Beth Dobbin, a champion sprinter who has been so disabled by ME that she is “bedbound for 22 hours a day,” per the story’s headline. Six years ago, Dobbin, now 32, competed in the summer Olympics in Tokyo as a…",
+  "origin": ""
+ },
+ {
+  "who": "Lily Nichols",
+  "lang": "en",
+  "kind": "web",
+  "title": "How to Make Beans More Digestible and Reduce Gas Using Traditional Preparation Methods",
+  "link": "https://lilynicholsrdn.com/beans-digestible/",
+  "date": "2026-11-10",
+  "summary": "You know the song… “Beans, beans, the musical fruit, the more you eat the more you toot!” But what if I told you there’s a way to make beans more digestible and avoid the bloating and farts? Beans are a staple in many diets around ... continue reading The post How to Make Beans…",
+  "origin": ""
+ },
+ {
+  "who": "Cort Johnson",
+  "lang": "en",
+  "kind": "web",
+  "title": "A Mitochondrial Inhibitor in the Brain? WASF3 Just Got a Lot More Interesting For ME/CFS",
+  "link": "https://www.healthrising.org/blog/2026/11/10/energy-production-wasf3-brain-me-cfs-long-covid/?utm_source=rss&utm_medium=rss&utm_campaign=energy-production-wasf3-brain-me-cfs-long-covid",
+  "date": "2026-11-10",
+  "summary": "Geoff’s Narration The GIST “Together, these findings demonstrate that WASF3 suppresses oxidative metabolism in the brain and contributes to cognitive dysfunction, providing mechanistic insights into the “brain fog” reported in ME/CFS.” Hwang et al. WASF3 – a…",
+  "origin": ""
+ },
+ {
+  "who": "David Tuller",
+  "lang": "en",
+  "kind": "web",
+  "title": "This Agent Goes Viral",
+  "link": "https://virology.ws/2026/11/05/this-agent-goes-viral/",
+  "date": "2026-11-05",
+  "summary": "by Gertrud U. Rey Artificial intelligence (AI) is rapidly transforming the life sciences, helping researchers analyze genetic data, predict protein structures, and accelerate drug discovery. Scientists have now reached another major milestone: using AI to design novel viruses. A…",
+  "origin": ""
+ },
+ {
+  "who": "Christopher Palmer",
+  "lang": "en",
+  "kind": "video",
+  "title": "The metabolic theory of mental illness doesn't replace what we know; it integrates it.",
+  "link": "https://www.youtube.com/shorts/sctPeTX10dY",
+  "date": "2026-11-05",
+  "summary": "The metabolic theory of mental illness doesn't replace what we know; it integrates it.",
+  "origin": ""
+ },
+ {
+  "who": "Christopher Palmer",
+  "lang": "en",
+  "kind": "video",
+  "title": "50 Years of Schizophrenia, Then Ketogenic Therapy",
+  "link": "https://www.youtube.com/shorts/dOtRbqgh-oA",
+  "date": "2026-11-03",
+  "summary": "Doris developed schizophrenia at 17 and spent the next five decades trying medication after medication without relief. At 70, she was referred to a weight loss clinic at Duke that used the ketogenic diet, and within weeks her hallucinations began to fade. She went on to live…",
+  "origin": ""
+ },
+ {
+  "who": "Cort Johnson",
+  "lang": "en",
+  "kind": "web",
+  "title": "Amatica’s Bold Vision and Big Step Forward For ME/CFS and Long COVID",
+  "link": "https://www.healthrising.org/blog/2026/11/02/amatica-me-cfs-long-covid/?utm_source=rss&utm_medium=rss&utm_campaign=amatica-me-cfs-long-covid",
+  "date": "2026-11-02",
+  "summary": "Geoff’s Narration The GIST Until one is committed, there is hesitancy, the chance to draw back — concerning all acts of initiative (and creation), there is one elementary truth that ignorance of which kills countless ideas and splendid plans: that the moment one definitely…",
+  "origin": ""
+ },
+ {
+  "who": "David Tuller",
+  "lang": "en",
+  "kind": "web",
+  "title": "Trial By Error: Some Recent Observations from Alem Matthees",
+  "link": "https://virology.ws/2026/10/30/trial-by-error-some-recent-observations-from-alem-matthees/",
+  "date": "2026-10-30",
+  "summary": "By David Tuller, DrPH In one of past year’s more amazing developments in our domain of interest, Alem Matthees has been actively communicating again. On December 10, 2025, I received my first e-mail from him in almost ten years. He has also been expressing himself publicly with…",
+  "origin": ""
+ },
+ {
+  "who": "Christopher Palmer",
+  "lang": "en",
+  "kind": "video",
+  "title": "Epilepsy treatments have long been used to treat bipolar disorder.",
+  "link": "https://www.youtube.com/shorts/2UikQInq6Ng",
+  "date": "2026-10-29",
+  "summary": "Epilepsy treatments have long been used to treat bipolar disorder. The ketogenic diet is an evidence-based epilepsy treatment that is now showing promise in the treatment of bipolar disorder. In some ways, this is nothing new. PMID: 37814952",
+  "origin": ""
  },
  {
   "who": "Julia Rucklidge",
@@ -38,5 +1058,35 @@
   "date": "2026-10-28",
   "summary": "Mulder RT, Rucklidge JJ. The British journal of psychiatry : the journal of mental science",
   "origin": "PubMed"
+ },
+ {
+  "who": "Cort Johnson",
+  "lang": "en",
+  "kind": "web",
+  "title": "Pathogen Activated T-cells Take Central Stage in Long COVID: Are They Driving It?",
+  "link": "https://www.healthrising.org/blog/2026/10/28/pathogen-t-cells-long-covid/?utm_source=rss&utm_medium=rss&utm_campaign=pathogen-t-cells-long-covid",
+  "date": "2026-10-28",
+  "summary": "Geoff’s Narration The GIST One of the immune system’s premier hunter-killer cells, cytotoxic (killer) T cells (CD8) find infected, cancerous, or damaged cells, and then bore holes into them and trigger their suicide program. We rely on them to mop up infections. If they don’t…",
+  "origin": ""
+ },
+ {
+  "who": "David Tuller",
+  "lang": "en",
+  "kind": "web",
+  "title": "Trial By Error: Protest at Norwegian Parliament Over Upcoming “Long-Term Fatigue” Guidelines",
+  "link": "https://virology.ws/2026/10/27/trial-by-error-protest-at-norwegian-parliament-over-upcoming-long-term-fatigue-guidelines/",
+  "date": "2026-10-27",
+  "summary": "By David Tuller, DrPH In Norway this week, three major patient advocacy organizations—the Norwegian ME Association, the Norwegian Covid Association, and ME Parents—are planning a demonstration outside the country’s parliament in Oslo, the capital. Their main demand: a separate…",
+  "origin": ""
+ },
+ {
+  "who": "Christopher Palmer",
+  "lang": "en",
+  "kind": "video",
+  "title": "There is hope!",
+  "link": "https://www.youtube.com/shorts/rVAzN_vsMwU",
+  "date": "2026-10-22",
+  "summary": "There is hope!",
+  "origin": ""
  }
 ]
