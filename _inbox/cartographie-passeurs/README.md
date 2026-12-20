@@ -49,8 +49,29 @@ La première asymétrie notée dans ces deux dossiers (asymétrie de visibilité
 
 Résonance avec le projet, à vérifier : l'expérimentation sur soi traitée comme un apport scientifique, pas comme une anecdote ; la critique publique d'un consensus mais avec des données. Friction probable : son domaine est le métabolisme des lipides et l'alimentation cétogène, peu les micronutriments.
 
+## Résultat Kagi du 20 décembre 2026 (`kagi-2026-12-20-cartographie.md`)
+
+Citations et chiffres donnés par Kagi, non relus sur pièce par nous.
+
+- **Le réseau de Norwitz est celui de la psychiatrie métabolique et du cétogène** : Palmer, Ede, Campbell, Sethi, Danan, Westman, Scher, Ludwig, autour de Metabolic Mind (organisme sans but lucratif du Baszucki Group). Un réseau de macronutriments ; aucun spécialiste des micronutriments relié à Norwitz par un lien prouvé.
+- **Les voix micronutriments viennent d'ailleurs** : Rucklidge et Kaplan, déjà inscrites dans `../recherche-mainstream-silencieuse-en/` comme chercheuses « silencieuses ». Rucklidge a pourtant une parole publique (livre, page Facebook, campagnes) : la frontière entre les deux dossiers est à revoir.
+- **Le terrain commun est le financement, pas l'épistémologie.** Presque tous tiennent l'essai randomisé pour l'étalon (Norwitz : « this can't be recommended to standard of care because we don't have an RCT » ; Campbell : « the thing that really moves the needle is randomized controlled trials »). Mais plusieurs disent la première moitié du double bind : Norwitz (« Nobody was going to come and give me 3 million, 4 million, $5 million to do the RCT that I want to do »), Ludwig (« severely underfunded »), Westman (« drug companies have the money »), Palmer (pas d'infrastructure de marketing pour le régime). L'argument par le financement est celui qu'ils portent déjà.
+- **Énoncés les plus proches d'un droit** : Rucklidge (« I am so fed up about how impossible it is to get access to the nutrients my lab has studied that New Zealanders have funded ») ; Fond, en français (oméga-3 : « ils devraient être remboursés pour toute la population ») ; Palmer (assurance et accès aux consultations diététiques).
+- **Francophones** : Danan (Toulouse, coauteur d'Ede et Westman) et Fond (Marseille, sans lien avec le réseau). Rien au Québec.
+- **À vérifier avant toute association** : Malhotra (cité favorablement par Westman), Hyman (écarté), la campagne « Make New Zealand Healthy » soutenue par Rucklidge.
+
+## Norwitz est déjà sur le site
+
+L'éditorial `_editorials/a-second-medical-nemesis.md` lui consacre une section (« Norwitz and the honest individualist », l. 99-109) : son n-de-1 est un droit physiologique pratiqué sur soi, qui reste dans une économie privée tant qu'il n'est pas délivré comme un droit. C'est la porte d'entrée naturelle vers lui.
+
+À relire avant qu'il ne la lise : l'éditorial dit que son geste démantèle « from within » le monopole de l'essai randomisé et qu'il « enacts » cette conclusion. Ses propres mots (voir ci-dessus) cadrent la série de cas comme un premier pas vers l'essai. Le texte s'en garde en partie (« Taken to its logical end », « does not shout »), mais l'attribution mérite d'être ajustée sur ses déclarations.
+
+## Substack comme fenêtre
+
+Idée de Perig (20 déc.) : ce milieu vit en partie sur Substack (Norwitz y aurait sa lettre StayCurious Metabolism, adresse non vérifiée ; côté sceptique, Andrea Love y publie *ImmunoLogic*, Layne Norton aussi). Substack offrirait le format court qui manque au site, le dialogue direct par les commentaires et les recommandations entre lettres, et peut se tenir sous pseudonyme. Le site reste la référence ; chaque billet renvoie à une fiche.
+
 ## Premiers pas
 
-1. Question Kagi de cartographie (ancre : Norwitz), voir `kagi-2026-12-20-cartographie.md` quand Perig aura transmis la réponse.
+1. ✅ Question Kagi de cartographie (ancre : Norwitz) : `kagi-2026-12-20-cartographie.md`.
 2. Une fiche par passeur retenu, sur le modèle des dossiers voisins.
 3. Plus tard : le même travail pour l'espace francophone, sans doute plus pauvre.
