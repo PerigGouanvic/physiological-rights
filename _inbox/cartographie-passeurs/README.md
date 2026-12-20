@@ -72,7 +72,7 @@ Idée de Perig (20 déc.) : ce milieu vit en partie sur Substack (Norwitz y aura
 
 ## Biais de la première passe (remarque de Perig, 20 déc.)
 
-Le critère « real credentials » de la première question a filtré vers les médecins et chercheurs qui professent. C'est un bon garde-fou au départ, mais il laisse de côté la plupart des commentateurs de l'actualité médicale : journalistes, auteurs de lettres d'information, patients-chercheurs, analystes de données, diététistes et pharmaciens, éthiciens, anciens initiés de l'industrie. La première passe en a d'ailleurs écarté trois pour ce seul motif (Feldman, ingénieur ; Taubes, journaliste ; et Teicholz par ricochet), alors qu'ils comptent parmi les plus influents du réseau.
+Le critère « real credentials » de la première question a filtré vers les médecins et chercheurs qui professent. C'est un bon garde-fou au départ, mais il laisse de côté la plupart des commentateurs de l'actualité médicale : journalistes, auteurs de lettres d'information, patients-chercheurs, analystes de données, diététistes et pharmaciens, éthiciens, anciens initiés de l'industrie. La première passe en a d'ailleurs écarté deux pour ce seul motif (Feldman, ingénieur ; Taubes, journaliste), alors qu'ils comptent parmi les plus influents du réseau.
 
 Deuxième passe : le diplôme n'est plus un critère d'entrée. Il est remplacé par des pratiques vérifiables (sources primaires citées, erreurs corrigées en public, liens commerciaux déclarés, pas de campagne antivaccins). Ceux qui ont une grande audience sans passer ce filtre sont listés à part, comme contexte : connaître le milieu, c'est aussi savoir qui éviter. Deux questions Kagi, l'une anglophone, l'autre francophone.
 
