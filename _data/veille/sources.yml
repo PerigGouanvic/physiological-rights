@@ -4,6 +4,9 @@
 #   youtube:  channel handle (without @); the script resolves it to the channel feed
 #   news:     search on Google News (exact name, plus optional extra words)
 #   pubmed:   PubMed author query, e.g. "Rucklidge JJ[au]"
+#   substack: newsletter address. Substack refuses automated readers from the servers
+#             that run the collection (403, 20 Dec. 2026), so these are not collected:
+#             the page lists them, to be followed in the Substack app.
 # Vetting (20 Dec. 2026): people from the Kagi passes of 20 Dec. 2026, filter 4 (no anti-vaccine
 # campaigning) not failed. See _inbox/cartographie-passeurs/README.md.
 # Feed addresses marked "unverified" have not been opened yet; the status table on the page shows
@@ -14,7 +17,7 @@ people:
     lang: en
     note: Physician-scientist; n-of-1 metabolic experiments, LDL, ketogenic diets.
     youtube: nicknorwitzmdphd
-    feeds: ["https://staycuriousmetabolism.com/feed"]  # unverified
+    substack: https://staycuriousmetabolism.com  # unverified address
     news: '"Nick Norwitz"'
     pubmed: "Norwitz NG[au]"
   - name: Metabolic Mind
@@ -50,11 +53,11 @@ people:
   - name: Nina Teicholz
     lang: en
     note: Journalist; dietary guidelines and industry influence (Unsettled Science).
-    feeds: ["https://unsettledscience.substack.com/feed"]
+    substack: https://unsettledscience.substack.com
   - name: Gary Taubes
     lang: en
     note: Investigative journalist; quality of nutrition epidemiology (Uncertainty Principles).
-    feeds: ["https://garytaubes.substack.com/feed"]
+    substack: https://garytaubes.substack.com
   - name: Marty Kendall
     lang: en
     note: Engineer; data-driven nutrient targets above reference intakes (Optimising Nutrition).

@@ -15,6 +15,7 @@ import re
 import sys
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -33,9 +34,16 @@ ATOM = "{http://www.w3.org/2005/Atom}"
 
 
 def fetch(url, timeout=30):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    """One retry after a pause when the host is momentarily unavailable (429, 503)."""
+    for attempt in (0, 1):
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if attempt or e.code not in (429, 503):
+                raise
+            time.sleep(20)
 
 
 def parse_date(s):

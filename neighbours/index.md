@@ -45,6 +45,14 @@ The people were chosen because their work touches the questions of this resource
 
 ---
 
+## On Substack
+
+Substack does not let automated readers collect its newsletters, so these are not in the feed above. They are read in Substack itself, where subscribing is also how one takes part.
+
+{% for p in site.data.veille.sources.people %}{% if p.substack %}
+- **{{ p.name }}**: <a href="{{ p.substack }}" rel="noopener">{{ p.substack | remove: "https://" }}</a>
+{%- endif %}{% endfor %}
+
 ## Who is followed
 
 {% for p in site.data.veille.sources.people %}
