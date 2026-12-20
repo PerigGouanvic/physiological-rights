@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-20 04:17 UTC
+# Generated: 2026-12-20 04:27 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -303,7 +303,7 @@ A shuttle whose concentration falls does not produce an acute failure. It produc
 - When electron transfer through the reduced Q10 pool slows, electrons leak. The leaked electrons produce superoxide. The mitochondrion responds by upregulating the antioxidant system that neutralizes superoxide: manganese superoxide dismutase, glutathione peroxidase, thioredoxin. The [glutathione pool](/rights/glutathione/) is drawn down to handle the leak. The compensation works, and the visible endpoint (cell death, apoptosis) does not occur. The invisible endpoint (chronic drawdown of the reducing capacity of the cell) accumulates.
 - When ATP output per unit of substrate falls, the cell shifts fuel selection. Glycolysis increases relative to oxidative phosphorylation. The Warburg-like shift is subtle in a healthy tissue and only unmasked at high demand, but it changes the metabolic signature of the tissue over years.
 - Uncoupling proteins UCP2 and UCP3 are induced. They dissipate part of the proton gradient as heat rather than as ATP. This reduces the electron leak but also reduces the efficiency of oxidative phosphorylation. The cell burns more substrate for less ATP.
-- PGC-1α is activated. Mitochondrial biogenesis increases. The cell responds to per-mitochondrion insufficiency by making more mitochondria. Total mitochondrial mass rises. A muscle biopsy that measures total Q10 in a homogenate sees the pool preserved, because the compensation succeeded. The per-mitochondrion pool is lower, the demand per unit of ATP produced is higher, and the tissue is running on a wider but shallower machinery.
+- PGC-1α is activated. Mitochondrial biogenesis increases. The cell responds to per-mitochondrion deficit by making more mitochondria. Total mitochondrial mass rises. A muscle biopsy that measures total Q10 in a homogenate sees the pool preserved, because the compensation succeeded. The per-mitochondrion pool is lower, the demand per unit of ATP produced is higher, and the tissue is running on a wider but shallower machinery.
 - Damaged mitochondria are cleared by mitophagy. Cristae are remodeled by OPA1. The architecture of the organelle is rebuilt around the shortage.
 
 None of this fails visibly. All of it costs. The costs accumulate on the decade rather than the month, and they show up as the diffuse phenomena a modern medical vocabulary attributes to "aging": reduced VO2max, exercise intolerance, muscle fatigue, cognitive slowing, cardiac reserve loss. These are not diagnoses. They are the accumulated interest on a buffered deficit.
@@ -423,13 +423,13 @@ name: Folate / folic acid (B9)
 related:
 - title: 'Drugs: Metformin'
   url: /drugs/metformin/
-- title: Right to Optimal Vitamin E Status (Full Spectrum)
+- title: Right to Adequate Vitamin E Status (Full Spectrum)
   url: /rights/vitamin-e/
-- title: Right to Optimal Thiamine (Vitamin B1) Status
+- title: Right to Adequate Thiamine (Vitamin B1) Status
   url: /rights/thiamine-b1/
-- title: Right to Optimal Riboflavin (Vitamin B2) Status
+- title: Right to Adequate Riboflavin (Vitamin B2) Status
   url: /rights/riboflavin-b2/
-- title: Right to Optimal Omega-3 Status (EPA/DHA)
+- title: Right to Adequate Omega-3 Status (EPA/DHA)
   url: /rights/omega-3/
 researchers: Patrick Stover · Joel Mason · Jacob Selhub · Lucy Wills
 status: published
@@ -461,13 +461,13 @@ In **2024**, an analysis published in *The Lancet Global Health* estimated that 
 
 In non-fortified or incompletely fortified countries, the majority of the planet, folate deficiency remains massive and silent. Initial symptoms (fatigue, irritability, concentration difficulties) are non-specific and attributed to other causes. Megaloblastic anaemia, a late stage of deficiency, is diagnosed when tissue stores have already been depleted for months. Women of childbearing age are the most exposed, but they are not the only ones.
 
-Subclinical insufficiency (plasma levels "within the normal range" but biologically insufficient to sustain optimal metabolism) affects a considerable proportion of the world's population. Cohort studies show that serum levels classified as "low-normal" (≥ 1.5 and ≤ 5.9 ng/mL, within official reference limits) are associated with a **1.3-fold higher risk of cognitive disorders** in the elderly, and that a decline toward this low-normal range over 4 years multiplies the incident risk of dementia by 2.4{% include cite.html id="jang-2019" ex="results" %}. Deficiency is not binary. It is a continuum, and most of it occurs in the invisible zone between "sufficient" and "optimal."
+Folate deficiency that serum tests miss (plasma levels "within the normal range" but too low for the functions that depend on folate) affects a considerable proportion of the world's population. Cohort studies show that serum levels classified as "low-normal" (≥ 1.5 and ≤ 5.9 ng/mL, within official reference limits) are associated with a **1.3-fold higher risk of cognitive disorders** in the elderly, and that a decline toward this low-normal range over 4 years multiplies the incident risk of dementia by 2.4{% include cite.html id="jang-2019" ex="results" %}. Deficiency is not binary, nor a single continuum: each function that depends on folate has its own threshold, and most of the deficiency occurs above the one that produces megaloblastic anaemia.
 
 ### Countries with fortification: the false victory
 
 In fortified countries, Canada and the United States foremost, plasma folate levels rose significantly after 1998. The prevalence of megaloblastic anaemia fell. NTDs receded. Institutions declared victory. And vigilance relaxed.
 
-Yet an NHANES analysis conducted 20 years after the introduction of fortification in the United States shows that folate insufficiency (red-cell folate below 748 nmol/L, the threshold of neural tube defect risk) persists in **18.6% of women aged 12 to 49** in 2011–2016; it had been 23.2% in 2007–2010{% include cite.html id="pfeiffer-2019" ex="abstract" %}. In Canada, data from the *Canadian Health Measures Survey* (~5,600 participants, 2007–2009) reveal that while "classic" folate deficiency is nearly absent, **4.6% of Canadians are deficient in B12**{% include cite.html id="macfarlane-2011" ex="abstract" %}, and 22% of women of childbearing age have red-cell folate below the concentration considered optimal against neural tube defects{% include cite.html id="colapinto-2011" ex="abstract" %}. The illusion of complete coverage rests on a marker (serum folate) that provides no information about the biological efficiency of the methyl cycle.
+Yet an NHANES analysis conducted 20 years after the introduction of fortification in the United States shows that red-cell folate below 748 nmol/L, the threshold of neural tube defect risk, persists in **18.6% of women aged 12 to 49** in 2011–2016; it had been 23.2% in 2007–2010{% include cite.html id="pfeiffer-2019" ex="abstract" %}. In Canada, data from the *Canadian Health Measures Survey* (~5,600 participants, 2007–2009) reveal that while "classic" folate deficiency is nearly absent, **4.6% of Canadians are deficient in B12**{% include cite.html id="macfarlane-2011" ex="abstract" %}, and 22% of women of childbearing age have red-cell folate below the concentration that protects against neural tube defects{% include cite.html id="colapinto-2011" ex="abstract" %}. The illusion of complete coverage rests on a marker (serum folate) that provides no information about the biological efficiency of the methyl cycle.
 
 More troubling still: among **Canadian children with sickle cell disease** supplemented with 1 mg/day of folic acid according to standard protocols, a study of eleven participants showed that **UMFA (unmetabolized folic acid) was detectable in all of them**{% include cite.html id="williams-scd-2021" ex="abstract" %}. Food fortification, combined with pharmaceutical supplementation, places these children in a regime of chronic exposure to a compound whose biological effects are, in the words of the NIH workshop, unknown{% include cite.html id="maruvada-2020" ex="umfa" %}.
 
@@ -537,9 +537,9 @@ Data from the *MacArthur Studies of Successful Aging* (499 high-functioning adul
 
 ## Inventory of conditions linked to functional deficiency
 
-Association is not causation. A functional folate insufficiency is one etiology among several to explore for each of the conditions below, not the sole one. What the inventory documents is that serum and even red-cell folate can look adequate while active 5-MTHF availability at the tissue level is not, so the routine test does not name the insufficiency when it is present.
+Association is not causation. Folate deficiency at the tissue level is one etiology among several to explore for each of the conditions below, not the sole one. What the inventory documents is that serum and even red-cell folate can look adequate while active 5-MTHF availability at the tissue level is not, so the routine test does not name the deficiency when it is present.
 
-| System affected | Conditions associated with functional folate insufficiency |
+| System affected | Conditions associated with folate deficiency at the tissue level |
 |---|---|
 | **Neurological/cognitive** | Cognitive decline, dementia, Alzheimer's disease, slowed processing speed, reduced working memory, **including in the non-demented normal population** |
 | **Psychiatric** | Treatment-resistant depression, anxiety, stress vulnerability, mood alteration |
@@ -691,7 +691,7 @@ description: 'The right to adequate glutathione: the master antioxidant of the c
   no oral supplement can reproduce. The right therefore falls on the substrates: cysteine
   (via N-acetylcysteine), glycine, selenium, riboflavin. The clinical infrastructure
   that would measure, provision, and monitor these substrates does not exist in ordinary
-  medicine, and the trajectory that follows their insufficiency is the trajectory
+  medicine, and the trajectory that follows their deficiency is the trajectory
   of much of chronic disease and aging.'
 last_revised: December 2026
 layout: default
@@ -786,7 +786,7 @@ Subsequent trials, one open-label pilot of twenty-four weeks in eight older adul
 
 ## Organ trajectories
 
-- **Liver.** Non-alcoholic fatty liver disease, alcohol-related fatty liver, drug-induced hepatitis. The liver is the largest single site of glutathione synthesis and turnover, and it is the organ where substrate insufficiency shows earliest.
+- **Liver.** Non-alcoholic fatty liver disease, alcohol-related fatty liver, drug-induced hepatitis. The liver is the largest single site of glutathione synthesis and turnover, and it is the organ where substrate deficiency shows earliest.
 - **Substantia nigra.** **Sian, Jenner and colleagues** documented in the 1990s that glutathione is depleted in the substantia nigra in Parkinson's disease, by 40 percent, and not in other diseases with nigral cell loss{% include cite.html id="sian-1994" ex="abstract" %}, and already by 35 percent in incidental Lewy body disease, considered presymptomatic{% include cite.html id="dexter-1994" ex="abstract" %}. The depletion is among the earliest biochemical signs measured.
 - **Cortex and hippocampus.** Reduced glutathione has been documented in Alzheimer's brain and correlated with cognitive decline in living patients by magnetic resonance spectroscopy (Mandal and colleagues){% include cite.html id="mandal-2015" ex="abstract" %}. The Nrf2 axis, which governs glutathione machinery, is a candidate for the pharmacological development that has stalled on amyloid-based approaches.
 - **Neurodevelopment.** **S. Jill James** and **Richard Deth** proposed a methylation-glutathione hypothesis of autism spectrum in which impaired transsulfuration between methionine and cysteine reduces both methyl donor availability and glutathione synthesis. The hypothesis remains contested; the biochemical profile it rests on was first described in 20 children with autism and 33 controls{% include cite.html id="james-2004" ex="abstract" %}.
@@ -825,7 +825,7 @@ None of these is on the panel a general practitioner orders. The functional inde
 - Access to functional measurement (RBC GSH, GSH/GSSG ratio, pyroglutamate) in the assessment of chronic disease, fatigue, cognitive complaints, and iatrogenic exposure.
 - Consideration of glutathione substrate status in chronic acetaminophen users, patients on multiple xenobiotic-conjugating drugs, and populations with high environmental oxidant burden. See *[Behind Every Test, an Industry](/critique/behind-every-test-an-industry/)* for the structural logic of why the substrates of an endogenous tripeptide, with no industry aligned with a testable end-product, remain outside the routine panel.
 - Inclusion of glutathione substrate provision in the trajectory of aging, on the strength of the Sekhar body of work, as a modifiable component of what this resource names in *[The Life We Call Normal](/editorials/the-life-we-call-normal/)*.
-- Recognition of the diffuse presentation of glutathione insufficiency in the terms of *[The Tragedy of Diagnosis](/editorials/the-tragedy-of-diagnosis/)*: a substrate deficit whose downstream effects appear as five specialty diagnoses is not those diagnoses; it is the substrate deficit whose correction the specialty consultations were never asked to consider.
+- Recognition of the diffuse presentation of glutathione deficiency in the terms of *[The Tragedy of Diagnosis](/editorials/the-tragedy-of-diagnosis/)*: a substrate deficit whose downstream effects appear as five specialty diagnoses is not those diagnoses; it is the substrate deficit whose correction the specialty consultations were never asked to consider.
 
 ---
 
@@ -847,7 +847,7 @@ related:
   url: /drugs/statins/
 - title: 'Drugs: Metformin'
   url: /drugs/metformin/
-- title: Right to Optimal Hormonal Levels
+- title: Right to Adequate Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 - title: The Seventy Years Task Force
   url: /editorials/the-seventy-years-task-force/
@@ -951,7 +951,7 @@ Consider a person who reduces carbohydrate intake to address suspected insulin r
 
 Without insulin measurement, none of these three groups can distinguish itself. A person who plateaus after modest initial weight loss cannot know whether the intervention needs to be intensified, whether a longer time horizon is required, or whether an entirely different lever should be pulled. The instrument that would tell them is the fasting insulin, the HOMA-IR, or the post-meal insulin dynamic. They do not have it.
 
-The clinical consequence, played out at population scale, is a systematic misattribution of intervention failure to willpower. A person who abandons a low-carbohydrate regimen at a plateau is not evidencing a lack of discipline. They are responding rationally to an instrument that gives no signal. The compass is missing. See *[The Invisible Medical Emergency](/editorials/the-invisible-medical-emergency/)* on the parallel structural neglect of chronic subclinical derangements.
+The clinical consequence, played out at population scale, is a systematic misattribution of intervention failure to willpower. A person who abandons a low-carbohydrate regimen at a plateau is not evidencing a lack of discipline. They are responding rationally to an instrument that gives no signal. The compass is missing. See *[The Invisible Medical Emergency](/editorials/the-invisible-medical-emergency/)* on the parallel structural neglect of chronic derangements that produce no named disease.
 
 ---
 
@@ -1456,7 +1456,7 @@ Their 2017 review, *The Importance of Magnesium in Clinical Healthcare*, demonst
 
 ### The MaGNet Network: Reference values are wrong
 
-The international MaGNet network demonstrated that current thresholds (often 0.70–0.75 mmol/L) are **too low** to detect subclinical deficit. Their recommendation, published by Rosanoff and colleagues in the *European Journal of Nutrition* (2022):
+The international MaGNet network demonstrated that current thresholds (often 0.70–0.75 mmol/L) are **too low** to detect much of the deficiency. Their recommendation, published by Rosanoff and colleagues in the *European Journal of Nutrition* (2022):
 
 > *"Widely varying serum magnesium reference ranges render our use of this important medical tool imprecise, minimizing impacts of low magnesium status or hypomagnesemia as a marker of disease risk."*{% include cite.html id="rosanoff-2022" ex="conclusion,results" %}
 
@@ -1502,7 +1502,7 @@ name: Muscle Mass
 related:
 - title: 'Sarcopenic Obesity: The Strength They Measure, the Mass They Miss'
   url: /critique/strength-they-measure-mass-they-miss/
-- title: Right to Optimal Hormonal Levels
+- title: Right to Adequate Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 - title: All Medicine Is Preventive
   url: /definitions/all-medicine-is-preventive/
@@ -1708,7 +1708,7 @@ The claim of the present page is, in one sense, the extension of Mayer's argumen
 ====FILE: _rights/omega-3.md====
 ---
 category: macronutrient
-description: 'The right to an optimal omega-3 status: access to testing (Omega-3 Index)
+description: 'The right to an adequate omega-3 status: access to testing (Omega-3 Index)
   and supplementation to correct the chronic omega-6/omega-3 imbalance that characterises
   modern Western diets.'
 last_revised: November 2026
@@ -1717,16 +1717,16 @@ name: Omega-3 (EPA/DHA)
 related:
 - title: Right to Adequate Folate Levels
   url: /rights/folate/
-- title: Right to Optimal Vitamin E Status (Full Spectrum)
+- title: Right to Adequate Vitamin E Status (Full Spectrum)
   url: /rights/vitamin-e/
-- title: Right to Optimal Thiamine (Vitamin B1) Status
+- title: Right to Adequate Thiamine (Vitamin B1) Status
   url: /rights/thiamine-b1/
-- title: Right to Optimal Riboflavin (Vitamin B2) Status
+- title: Right to Adequate Riboflavin (Vitamin B2) Status
   url: /rights/riboflavin-b2/
 researchers: Charles Serhan · William S. Harris · Clemens von Schacky · Joseph Hibbeln
   · Artemis Simopoulos
 status: published
-title: Right to Optimal Omega-3 Status (EPA/DHA)
+title: Right to Adequate Omega-3 Status (EPA/DHA)
 ---
 
 # Omega-3: the mass nutritional deficiency that industry, medicine, and governments are managing badly
@@ -1851,7 +1851,7 @@ It represents a marker of **tissue incorporation** of omega-3 over the 3 to 4 mo
 |---|---|---|
 | High-risk zone | < 4% | High cardiovascular risk |
 | Intermediate zone | 4–8% | Intermediate risk |
-| Target zone | > 8% | Optimal cardioprotection |
+| Target zone | > 8% | Cardioprotective target |
 
 {% include cite.html id="harris-vonschacky-2004" ex="abstract" %}{% include cite.html id="harris-2008" ex="abstract" %}
 
@@ -1970,7 +1970,7 @@ Clinical advantages:
 
 An Omega-3 Index test (available by mail order from [OmegaQuant](https://omegaquant.com) or through certain private Canadian and European laboratories) can reveal within weeks whether cell membranes are being built under the right conditions, or whether they have been functioning in degraded mode for years, without anyone having looked.
 
-Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an optimal EPA and DHA status**: the right to recognition of functional deficiency, access to relevant membrane tests, and access to clean, affordable marine omega-3 sources for all.
+Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an adequate EPA and DHA status**: the right to recognition of functional deficiency, access to relevant membrane tests, and access to clean, affordable marine omega-3 sources for all.
 
 ---
 
@@ -1980,14 +1980,14 @@ Within the framework of the [physiological rights](/definitions/physiological-ri
 ====FILE: _rights/optimal-hormonal-levels.md====
 ---
 category: hormonal parameters
-description: 'The right to optimal hormonal levels: a landscape of five endocrine
+description: 'The right to adequate hormonal levels: a landscape of five endocrine
   axes (thyroid, female sex hormones, andropause, cortisol, insulin) surveyed through
   what medicine does well, does badly, and does not do at all. The reference range
   built from a population itself compromised is mistaken for a target of function,
   and the tests that would name the deficit exist and are not ordered.'
 last_revised: December 2026
 layout: default
-name: Optimal Hormonal Levels
+name: Adequate Hormonal Levels
 related:
 - title: 'Drugs: Statins'
   url: /drugs/statins/
@@ -2003,10 +2003,10 @@ researchers: Broda O. Barnes · Antonio C. Bianco · JoAnn E. Manson · Jerilynn
   · Alexander Vermeulen · Shalender Bhasin · Hans Selye · Joseph R. Kraft · Gerald
   M. Reaven · Benjamin Bikman
 status: published
-title: Right to Optimal Hormonal Levels
+title: Right to Adequate Hormonal Levels
 ---
 
-# Right to Optimal Hormonal Levels
+# Right to Adequate Hormonal Levels
 
 ---
 
@@ -2014,7 +2014,7 @@ title: Right to Optimal Hormonal Levels
 
 In 1976 Broda O. Barnes argued, in *Hypothyroidism: The Unsuspected Illness*, that many people who feel tired and unwell are hypothyroid without anyone knowing it. What this page argues is that the same underlying diagnostic failure recurs across the entire hormonal register. In each case a physiological axis (thyroid, ovarian, testicular, adrenal, pancreatic) is monitored by a laboratory test that captures either a pituitary signal or a downstream substrate, calibrated against a reference range drawn from a population which itself contains a large fraction of subjects already below a physiological target. A person whose value falls in the lower band of that range is told the number is normal. The number is normal statistically. The physiology is not.
 
-The right to optimal hormonal levels asserts that the parameters carrying most of the day-to-day functional load of the human organism (metabolism, mood, energy, reproduction, growth, body composition, cognition, stress response) be measured against a threshold of function, and that the correction be delivered when it is functionally warranted, not withheld until the categorical event.
+The right to adequate hormonal levels asserts that the parameters carrying most of the day-to-day functional load of the human organism (metabolism, mood, energy, reproduction, growth, body composition, cognition, stress response) be measured against a threshold of function, and that the correction be delivered when it is functionally warranted, not withheld until the categorical event.
 
 The claim is not that endocrinology has failed. In several places, it has succeeded remarkably. Type 1 diabetes is a paradigmatic case of an essential bioidentical substance restored by exogenous administration, and modern endocrinology delivers it with continuous refinement. Addison's disease and Cushing's syndrome are recognised, defined, and treated. Frank hypothyroidism after Hashimoto's autoimmune destruction is diagnosed and corrected. The claim of this page is a distributional one: what endocrinology does well is confined to the categorical extremes, and what it does badly and what it does not do at all cover most of the population walking around with a hormonal parameter in the lower band of a reference range that was built to exclude only the deepest ends.
 
@@ -2526,24 +2526,24 @@ The [physiological right](/definitions/physiological-rights/) is to a **stock** 
 ====FILE: _rights/riboflavin-b2.md====
 ---
 category: vitamin
-description: 'The right to an optimal riboflavin status: recognition of widespread
-  subclinical deficiency and its role in mitochondrial function, FAD/FMN cofactor
-  production, and MTHFR enzyme activity.'
+description: 'The right to an adequate riboflavin status: recognition of widespread
+  riboflavin deficiency, rarely measured, and of its role in mitochondrial function,
+  FAD/FMN cofactor production, and MTHFR enzyme activity.'
 last_revised: November 2026
 layout: default
 name: Vitamin B2 (riboflavin)
 related:
 - title: Right to Adequate Folate Levels
   url: /rights/folate/
-- title: Right to Optimal Thiamine (Vitamin B1) Status
+- title: Right to Adequate Thiamine (Vitamin B1) Status
   url: /rights/thiamine-b1/
-- title: Right to Optimal Vitamin E Status (Full Spectrum)
+- title: Right to Adequate Vitamin E Status (Full Spectrum)
   url: /rights/vitamin-e/
-- title: Right to Optimal Omega-3 Status (EPA/DHA)
+- title: Right to Adequate Omega-3 Status (EPA/DHA)
   url: /rights/omega-3/
 researchers: Helene McNulty · Anne Molloy · Annet Bosch · Henry Houlden
 status: published
-title: Right to Optimal Riboflavin (Vitamin B2) Status
+title: Right to Adequate Riboflavin (Vitamin B2) Status
 ---
 
 # Vitamin B2 (riboflavin): the mirage of safety
@@ -2552,7 +2552,7 @@ title: Right to Optimal Riboflavin (Vitamin B2) Status
 
 Riboflavin is the precursor of two fundamental coenzymes: **FMN** (flavin mononucleotide) and **FAD** (flavin adenine dinucleotide). These two molecules participate in dozens of oxidation-reduction reactions in the mitochondria, the respiratory chain, the synthesis of steroid hormones, iron mobilisation, and the folate cycle.{% include cite.html id="mosegaard-2020" ex="abstract" %}{% include cite.html id="mcnulty-2023" ex="abstract" %}
 
-Imagine it this way: a cellular assembly line where workers must constantly deposit and collect loads (electrons) from one station to another. B2 is this universal shuttle worker. If it is missing from its post, **the entire production line slows**, without any specific alarm going off, because each station adapts as best it can. This is exactly what makes subclinical B2 deficiency so difficult to spot.{% include cite.html id="mcnulty-2023" ex="abstract" %}
+Imagine it this way: a cellular assembly line where workers must constantly deposit and collect loads (electrons) from one station to another. B2 is this universal shuttle worker. If it is missing from its post, **the entire production line slows**, without any specific alarm going off, because each station adapts as best it can. This is exactly what makes B2 deficiency without the classic signs so difficult to spot.{% include cite.html id="mcnulty-2023" ex="abstract" %}
 
 ---
 
@@ -2560,7 +2560,7 @@ Imagine it this way: a cellular assembly line where workers must constantly depo
 
 Riboflavin was isolated in 1926–1933 (independently by Warburg, Kuhn, and several teams), and *ariboflavinosis* (the clinical form of deficiency) was already well described in the 1940s.{% include cite.html id="mcnulty-2023" ex="abstract" %}
 
-After flour fortification in the 1950s–60s, Western health authorities classified the problem as "solved." Yet surveys in the following decades continued to document a persistent prevalence of subclinical deficiency in affluent countries: data largely ignored.{% include cite.html id="powers-2011" ex="abstract" %}
+After flour fortification in the 1950s–60s, Western health authorities classified the problem as "solved." Yet surveys in the following decades continued to document a persistent prevalence of biochemical deficiency in affluent countries: data largely ignored.{% include cite.html id="powers-2011" ex="abstract" %}
 
 In **2020**, a major review in the *International Journal of Molecular Sciences* concluded:
 
@@ -2706,7 +2706,7 @@ For people unknowingly carrying an MTHFR variant, or simply following a modern d
 > *"A latent subclinical riboflavin deficiency can result in a significant clinical phenotype when combined with inborn genetic disturbances or environmental and physiological factors like infections, exercise, diet, aging and pregnancy."*
 > — Mosegaard and colleagues, *International Journal of Molecular Sciences*, 2020{% include cite.html id="mosegaard-2020" ex="abstract" %}
 
-Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an optimal riboflavin status**: the right to recognition of subclinical deficiency, to relevant tests including EGRAC, and to safe, low-cost supplementation strategies to correct a deficit that, today, hides in plain sight.
+Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an adequate riboflavin status**: the right to recognition of deficiency short of the classic signs, to relevant tests including EGRAC, and to safe, low-cost supplementation strategies to correct a deficit that, today, hides in plain sight.
 
 ---
 
@@ -2716,7 +2716,7 @@ Within the framework of the [physiological rights](/definitions/physiological-ri
 ====FILE: _rights/thiamine-b1.md====
 ---
 category: vitamin
-description: 'The right to an optimal thiamine status: recognition of functional deficiency
+description: 'The right to an adequate thiamine status: recognition of functional deficiency
   beyond frank beriberi, including high-dose thiamine therapy for conditions such
   as dysautonomia and Parkinson''s disease.'
 last_revised: November 2026
@@ -2729,16 +2729,16 @@ related:
   url: /drugs/metformin/
 - title: Right to Adequate Folate Levels
   url: /rights/folate/
-- title: Right to Optimal Vitamin E Status (Full Spectrum)
+- title: Right to Adequate Vitamin E Status (Full Spectrum)
   url: /rights/vitamin-e/
-- title: Right to Optimal Riboflavin (Vitamin B2) Status
+- title: Right to Adequate Riboflavin (Vitamin B2) Status
   url: /rights/riboflavin-b2/
-- title: Right to Optimal Omega-3 Status (EPA/DHA)
+- title: Right to Adequate Omega-3 Status (EPA/DHA)
   url: /rights/omega-3/
 researchers: Derrick Lonsdale · Chandler Marrs · Elliot Overton · Hans-Peter Hammes
   · Gary E. Gibson
 status: published
-title: Right to Optimal Thiamine (Vitamin B1) Status
+title: Right to Adequate Thiamine (Vitamin B1) Status
 ---
 
 # Thiamine deficiency: the silent epidemic of the modern world
@@ -2755,7 +2755,7 @@ More concretely: thiamine is the limiting cofactor of three fundamental enzymes 
 
 Thiamine deficiency has been known since the era of beriberi linked to polished rice, documented from the late 19th century in Asia.
 
-From the 1970s–2000s, Dr Derrick Lonsdale published dozens of papers showing that subclinical thiamine deficiency is widespread in the United States and linked to behavioural disorders, developmental problems, and chronic disease, while remaining largely ignored.{% include cite.html id="lonsdale-2006" ex="abstract" %}
+From the 1970s–2000s, Dr Derrick Lonsdale published dozens of papers showing that thiamine deficiency without the classic signs of beriberi is widespread in the United States and linked to behavioural disorders, developmental problems, and chronic disease, while remaining largely ignored.{% include cite.html id="lonsdale-2006" ex="abstract" %}
 
 In 2021, a review in *Nutrients* by Chandler Marrs and Derrick Lonsdale (*Hiding in Plain Sight: Modern Thiamine Deficiency*) pointed out that the NIH itself states that no current data on thiamine deficiency rates in the United States are available, not because the problem has been resolved, but because thiamine is not being measured.{% include cite.html id="marrs-lonsdale-2021" ex="rare" %}
 
@@ -2887,7 +2887,7 @@ Thiamine combines three rare properties: high safety even at elevated doses, ver
 
 > *"Treatment with intravenous thiamine resulted in partial or complete recovery from the symptoms (cardiac, neurologic, and metabolic disorders) for most patients."* — Gomes and colleagues, 2021{% include cite.html id="gomes-2021" ex="abstract" %}
 
-Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an optimal thiamine status**: the right to recognition of subclinical deficiency, access to relevant tests where available, access to the specific derivatives whose trial base has been accumulating for twenty years, and safe, low-cost supplementation strategies to correct a deficit that today is, quite literally, hiding in plain sight.
+Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an adequate thiamine status**: the right to recognition of deficiency short of beriberi, access to relevant tests where available, access to the specific derivatives whose trial base has been accumulating for twenty years, and safe, low-cost supplementation strategies to correct a deficit that today is, quite literally, hiding in plain sight.
 
 ---
 
@@ -2927,7 +2927,7 @@ The historical, biographical, and archival material that would otherwise swell t
 
 Discussion of vitamin C intake has been systematically fogged by collapsing four biologically distinct dose regimes into a single argument about "megadoses." They are not the same thing.
 
-1. **Anti-scorbutic doses (RDA).** Roughly 75 to 200 mg per day across jurisdictions. The ceiling, not the floor. Designed to prevent overt scurvy, not to optimize physiology. Distributes subclinical scurvy across tissues while maintaining a "normal" serum reading.
+1. **Anti-scorbutic doses (RDA).** Roughly 75 to 200 mg per day across jurisdictions. The ceiling, not the floor. Designed to prevent overt scurvy, not to supply every function that depends on ascorbate. Spreads a deficiency short of scurvy across tissues while maintaining a "normal" serum reading.
 2. **Great-ape doses.** 3 to 5 grams per day. What our closest living primate relatives actually consume in the wild, and by inference what our evolutionary line likely received. 10 to 20 times RDA. Documented in the primatological literature; see Katharine Milton's 1999 article in *Nutrition* on the nutritional characteristics of wild primate foods{% include cite.html id="milton-1999" ex="abstract" %}.
 3. **Mammalian doses.** The equivalent of 10 to 20 grams per day in humans, matching what ascorbate-synthesizing mammals produce endogenously in baseline conditions. Rises sharply under stress, infection, trauma, or toxic insult. The distribution of the capacity across animals was documented by I. B. Chatterjee (*Science*, 1973){% include cite.html id="chatterjee-1973" ex="abstract" %}. This is the level Linus Pauling pointed to when he remarked that he would trust the biochemistry of a goat over the opinion of a doctor.
 4. **Therapeutic doses.** Grams to decagrams, oral or intravenous, used to reach a diseased tissue with a pharmacologically active concentration. Cathcart's bowel-tolerance titration{% include cite.html id="cathcart-1981" ex="abstract" %}, Hoffer and Riordan's oncology work, Padayatty's IV pharmacokinetics{% include cite.html id="padayatty-2004" ex="abstract" %} all operate here. This is the register in which conventional medicine itself routinely operates when it administers 1 g of amoxicillin or 500 mg of metformin.
@@ -3358,16 +3358,16 @@ name: Vitamin E (complete family)
 related:
 - title: Right to Adequate Folate Levels
   url: /rights/folate/
-- title: Right to Optimal Thiamine (Vitamin B1) Status
+- title: Right to Adequate Thiamine (Vitamin B1) Status
   url: /rights/thiamine-b1/
-- title: Right to Optimal Omega-3 Status (EPA/DHA)
+- title: Right to Adequate Omega-3 Status (EPA/DHA)
   url: /rights/omega-3/
-- title: Right to Optimal Riboflavin (Vitamin B2) Status
+- title: Right to Adequate Riboflavin (Vitamin B2) Status
   url: /rights/riboflavin-b2/
 researchers: Maret Traber · Barrie Tan · Chandan K. Sen · Qing Jiang
 severity: high
 status: published
-title: Right to Optimal Vitamin E Status (Full Spectrum)
+title: Right to Adequate Vitamin E Status (Full Spectrum)
 ---
 
 # The Vitamin Es: The Silent Epidemic of a Poorly Defined Deficiency
@@ -3449,7 +3449,7 @@ This erroneous conclusion had a devastating effect on public and medical percept
 
 CDC/NHANES data (2003–2006), analysed by researchers from DSM, a vitamin manufacturer, and from Cornell University, show the share of adults below the adequacy threshold of 30 µmol/L:{% include cite.html id="mcburney-2015" ex="table,abstract" %}
 
-| Age group | Suboptimal status, diet alone | Suboptimal status, diet + supplements |
+| Age group | Below 30 µmol/L, diet alone | Below 30 µmol/L, diet + supplements |
 |---|---|---|
 | 20–30 years | **93%** | 79% |
 | 31–50 years | **81%** | 54% |
@@ -3465,7 +3465,7 @@ The standard references maintain that clinical vitamin E deficiency is "rare" in
 
 The problem is twofold:
 
-1. **The definition of "deficiency" is too narrow.** The clinical deficiency threshold (< 5 mcg/mL or < 12 µmol/L) captures only frank cases with manifest neuropathy and haemolysis. The adequacy threshold (30 µmol/L), associated with lowest mortality risk in the ATBC study, is much higher, and most of the population sits between the two, in a "subclinical" zone that nobody monitors.{% include cite.html id="mcburney-2015" ex="abstract" %}{% include cite.html id="wright-2006" ex="abstract" %}
+1. **The definition of "deficiency" is too narrow.** The clinical deficiency threshold (< 5 mcg/mL or < 12 µmol/L) captures only frank cases with manifest neuropathy and haemolysis. The adequacy threshold (30 µmol/L), associated with lowest mortality risk in the ATBC study, is much higher, and most of the population sits between the two, deficient by the adequacy threshold, in a zone that nobody monitors.{% include cite.html id="mcburney-2015" ex="abstract" %}{% include cite.html id="wright-2006" ex="abstract" %}
 
 2. **Only alpha-tocopherol is measured.** No population survey measures gamma-tocopherol, delta-tocopherol, or any tocotrienol. "Vitamin E deficiency" as defined structurally excludes any deficiency in the other seven members of the family.
 
@@ -3895,7 +3895,7 @@ title: A Litigation Brief for Physiological Rights
 
 This resource is written by a clinician-adjacent researcher, not by a jurist. This document is a proto-brief, offered as material for those who do the doctrinal and litigation work. Nothing here substitutes for the jurisdictional adaptation, procedural drafting, and strategic assessment that only counsel with a live matter can supply. What is offered is a map of the claim, its defensible perimeter, the defenses that will be raised against it, and the precedent architecture already in place to support it.
 
-The two sample cases anchor the argument in patients whose files a jurist can visualise. [John, 68: A Model Case](/critique/john-68-a-model-case/) develops the multi-parameter cognitive-decline case in an elderly man whose six substrate deficits were never examined and whose "early Alzheimer's" diagnosis rested on that omission. It is the shape of a first-wave filing. [Ferritin 24: A Model Case](/critique/ferritin-24-a-model-case/) develops the ordinary iron-insufficiency case in a menstruating woman whose parameter was never ordered. Ferritin is the one parameter on which the threshold has moved, and Jane's file is the demonstration of what that movement revealed. The doctrinal foundation is developed in [The Instruments Already Exist](/definitions/the-instruments-already-exist/). The polemical position is developed in [Rights-Based Medicine vs Evidence-Based Medicine](/definitions/rights-based-vs-evidence-based/).
+The two sample cases anchor the argument in patients whose files a jurist can visualise. [John, 68: A Model Case](/critique/john-68-a-model-case/) develops the multi-parameter cognitive-decline case in an elderly man whose six substrate deficits were never examined and whose "early Alzheimer's" diagnosis rested on that omission. It is the shape of a first-wave filing. [Ferritin 24: A Model Case](/critique/ferritin-24-a-model-case/) develops the ordinary iron-deficiency case in a menstruating woman whose parameter was never ordered. Ferritin is the one parameter on which the threshold has moved, and Jane's file is the demonstration of what that movement revealed. The doctrinal foundation is developed in [The Instruments Already Exist](/definitions/the-instruments-already-exist/). The polemical position is developed in [Rights-Based Medicine vs Evidence-Based Medicine](/definitions/rights-based-vs-evidence-based/).
 
 The rest of the piece assumes those pieces have been read.
 
@@ -3927,7 +3927,7 @@ Standing analyses are jurisdiction-specific. Four archetypes recur across the re
 
 **Familial or representative claimant.** Where the primary claimant lacks capacity, a family member, guardian, or representative can file. John's case takes this form: his wife and son bring the claim in his name and in the name of the class of similarly situated patients. In South African law, Section 38 of the Constitution recognises this broad standing. Colombian tutela permits any person to file on behalf of another. Indian PIL permits any citizen to raise the matter.
 
-**Class or representative action.** Where a class of similarly situated patients can be defined (menstruating women presenting to primary care with symptoms consistent with iron insufficiency; adults over sixty-five referred to memory clinics for cognitive decline), a class action produces broader jurisprudence but requires more organisational infrastructure. Colombia and Brazil have well-developed collective action mechanisms; the United States permits class actions under Rule 23; the United Kingdom has developed group litigation orders.
+**Class or representative action.** Where a class of similarly situated patients can be defined (menstruating women presenting to primary care with symptoms consistent with iron deficiency; adults over sixty-five referred to memory clinics for cognitive decline), a class action produces broader jurisprudence but requires more organisational infrastructure. Colombia and Brazil have well-developed collective action mechanisms; the United States permits class actions under Rule 23; the United Kingdom has developed group litigation orders.
 
 **Public interest litigation.** In jurisdictions that recognise it (India, South Africa, Colombia to a partial extent), a matter of public importance can be raised by any citizen or organisation without the traditional personal-injury requirement. This is the appropriate configuration for the strongest structural claims.
 
@@ -4078,7 +4078,7 @@ featured: true
 last_revised: July 2026
 layout: default
 related:
-- title: Right to Optimal Hormonal Levels
+- title: Right to Adequate Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 - title: Calibrated for Nothing
   url: /critique/calibrated-for-nothing/
@@ -4156,7 +4156,7 @@ The central move of the treatise is this. The physiological right is not a doctr
 
 Consider a partial catalogue, drawn from the standard practice of contemporary emergency and inpatient medicine, of substances routinely administered as physiological corrections in doses and forms that would be called reckless if proposed as prevention.
 
-**Thiamine.** In the alcoholic, malnourished, or hyperemesis-gravidarum patient presenting with confusion, ophthalmoplegia, or ataxia, intravenous thiamine at 500 mg three times daily for three days is the standard of care for Wernicke encephalopathy, according to Royal College of Physicians and European Federation of Neurological Societies guidance. This dose is roughly four hundred times the recommended dietary allowance. No placebo-controlled trial establishes it. It is administered because the alternative is permanent neurological damage and, in many cases, death. The reasoning is orthomolecular. The nutrient is native, the deficit is causative, the correction is the treatment. The extension the physiological right asks for is that thiamine be considered, at ordinary doses, in populations known to be at risk, before Wernicke develops. The prevalence of subclinical thiamine deficiency in high-carbohydrate diets, in hyperemesis, in bariatric surgery, in chronic alcohol use, in furosemide-treated heart failure, is documented and known. What is missing is not the science. What is missing is the reflex.
+**Thiamine.** In the alcoholic, malnourished, or hyperemesis-gravidarum patient presenting with confusion, ophthalmoplegia, or ataxia, intravenous thiamine at 500 mg three times daily for three days is the standard of care for Wernicke encephalopathy, according to Royal College of Physicians and European Federation of Neurological Societies guidance. This dose is roughly four hundred times the recommended dietary allowance. No placebo-controlled trial establishes it. It is administered because the alternative is permanent neurological damage and, in many cases, death. The reasoning is orthomolecular. The nutrient is native, the deficit is causative, the correction is the treatment. The extension the physiological right asks for is that thiamine be considered, at ordinary doses, in populations known to be at risk, before Wernicke develops. The prevalence of thiamine deficiency without the classic signs in high-carbohydrate diets, in hyperemesis, in bariatric surgery, in chronic alcohol use, in furosemide-treated heart failure, is documented and known. What is missing is not the science. What is missing is the reflex.
 
 **Potassium.** In severe hypokalemia, particularly in the setting of cardiac arrhythmia, intravenous potassium chloride is given by controlled infusion, sometimes accompanied by intravenous magnesium, until serum values recover. In hypokalemic periodic paralysis, oral or intravenous potassium supplementation resolves the paralysis. In torsades de pointes, magnesium and potassium repletion are frontline. No placebo-controlled trial establishes the specific dose. The reasoning is orthomolecular. The nutrient is native, the deficit is causative, the correction is the treatment. The extension the physiological right asks for is that potassium be assessed in tissue-relevant terms, in a diet where habitual intake has fallen to less than half of what human evolutionary history established as normal, before the arrhythmia. Serum potassium is not tissue potassium. This resource has written on this at length.
 
@@ -4164,7 +4164,7 @@ Consider a partial catalogue, drawn from the standard practice of contemporary e
 
 **Vitamin K.** All newborns receive vitamin K by intramuscular injection at birth in most industrialized countries, without which haemorrhagic disease of the newborn occurs at documented rates. The injection is bioidentical. It is administered without consent conversation because the consequences of not administering it are severe. It is administered universally because deficiency is universal in the neonate for physiological reasons. The reasoning is orthomolecular, and the practice is uncontested.
 
-**Vitamin B12.** In pernicious anaemia, in gastric bypass patients, in strict vegans, in the elderly with atrophic gastritis, and in nitrous-oxide-exposed patients, intramuscular hydroxocobalamin or cyanocobalamin is standard treatment for deficiency, at doses that dwarf ordinary dietary intake. The reasoning is orthomolecular. The extension the physiological right asks for is that B12 status be considered, in the many populations where subclinical deficit is common, before megaloblastic anaemia or subacute combined degeneration of the spinal cord occurs.
+**Vitamin B12.** In pernicious anaemia, in gastric bypass patients, in strict vegans, in the elderly with atrophic gastritis, and in nitrous-oxide-exposed patients, intramuscular hydroxocobalamin or cyanocobalamin is standard treatment for deficiency, at doses that dwarf ordinary dietary intake. The reasoning is orthomolecular. The extension the physiological right asks for is that B12 status be considered, in the many populations where deficiency short of the classic signs is common, before megaloblastic anaemia or subacute combined degeneration of the spinal cord occurs.
 
 **Iron.** Intravenous iron, in forms including ferric carboxymaltose, iron isomaltoside, and low-molecular-weight iron dextran, is administered in severe iron-deficiency anaemia when oral iron is not tolerated or not sufficient. Auerbach and colleagues have documented the safety profile of modern intravenous iron and the frequency of rapid symptomatic response in patients whose oral therapy had failed for years. The reasoning is orthomolecular. The dose is calibrated to the calculated deficit. The extension the physiological right asks for is that iron be assessed against tissue-relevant thresholds, and that patients whose ferritin sits above the lower bound of the reference range but whose signs and history speak of deficit be evaluated seriously.
 
@@ -4402,13 +4402,13 @@ title: Inadequacy of the Right to Health
 
 The **right to health** is a pillar of human rights, recognised in numerous international instruments, notably the International Covenant on Economic, Social and Cultural Rights (ICESCR). It obliges States to guarantee access to quality health services, promote prevention, and create conditions conducive to good health.
 
-However, this right suffers from a **fundamental inadequacy**: it is typically framed as an **obligation of means** rather than an **obligation of results**. The State must put health systems and prevention policies in place, but it is not required to guarantee that each individual achieves or maintains an optimal physiological state.
+However, this right suffers from a **fundamental inadequacy**: it is typically framed as an **obligation of means** rather than an **obligation of results**. The State must put health systems and prevention policies in place, but it is not required to guarantee that each individual achieves or maintains an adequate physiological state.
 
 This distinction has concrete consequences:
 
 - **Failure to recognise individual deficiencies**: A person may suffer from magnesium deficiency, low vitamin D, or a hormonal imbalance, but if the healthcare system offers no specific solution or considers it a non-priority, their right to health is technically not violated.
 - **Inaccessibility of corrective interventions**: Even where treatments exist (supplements, hormones, medications), they may be costly, unreimbursed, or subject to restrictive criteria. The right to health does not necessarily guarantee access to these interventions.
-- **Focus on disease, not physiological imbalance**: Healthcare systems are designed to treat declared diseases, but routinely neglect subclinical imbalances which, though not classified as pathologies, profoundly affect quality of life and functional capacity.
+- **Focus on disease, not physiological imbalance**: Healthcare systems are designed to treat declared diseases, but routinely neglect deficits and imbalances which, though not classified as pathologies, profoundly affect quality of life and functional capacity.
 
 General Comment 14 on ICESCR Art. 12 has however articulated a structure (availability, accessibility, acceptability, quality) whose last two terms directly call for individual physiological specificity. The systemic drift of the right to health is not required by the text; it has installed itself in practice. See [The Instruments Already Exist](/definitions/the-instruments-already-exist/) on this gap between text and enforcement.
 
@@ -4472,7 +4472,7 @@ Physiological rights differ from the right to health in three structural ways:
 
 1. **Object**: The right to health concerns access to care systems. Physiological rights concern the actual biological state of the individual: measurable levels of nutrients, hormones, and vital substrates.
 2. **Standard of obligation**: The right to health imposes an *obligation of means* on States. Physiological rights impose an *obligation of results*: that each person's measurable parameters be brought within a range compatible with full function.
-3. **Threshold**: The right to health is typically triggered by pathology. Physiological rights are triggered by *deviation from physiological integrity*, including subclinical deficiencies that cause suffering and functional limitation without meeting disease classification criteria.
+3. **Threshold**: The right to health is typically triggered by pathology. Physiological rights are triggered by *deviation from physiological integrity*, including deficiencies that cause suffering and functional limitation without meeting the criteria of a classic deficiency disease.
 
 ## The Justiciability Argument
 
@@ -4546,7 +4546,7 @@ Third, absence of that specific evidence was treated as a positive ground for wi
 
 ## The COVID demonstration
 
-The pandemic offered the clearest instance in living memory of the frame at work. Populations known to be at high risk of vitamin D insufficiency (people with darker pigmented skin, people with high body mass, people over seventy, people who spent long months indoors) were also disproportionately affected by severe COVID-19. The correlation was mechanistic before it was epidemiological. Vitamin D is required for the immune response to respiratory infection. The receptors are known. The pathways are known. The deficiencies were known and had been known for decades.
+The pandemic offered the clearest instance in living memory of the frame at work. Populations known to be at high risk of vitamin D deficiency (people with darker pigmented skin, people with high body mass, people over seventy, people who spent long months indoors) were also disproportionately affected by severe COVID-19. The correlation was mechanistic before it was epidemiological. Vitamin D is required for the immune response to respiratory infection. The receptors are known. The pathways are known. The deficiencies were known and had been known for decades.
 
 Two responses formed side by side.
 
@@ -4799,7 +4799,7 @@ related:
   url: /critique/one-missing-letter/
 - title: 'Sarcopenic Obesity: The Strength They Measure, the Mass They Miss'
   url: /critique/strength-they-measure-mass-they-miss/
-- title: Right to Optimal Hormonal Levels
+- title: Right to Adequate Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 status: published
 title: 'AI as the mirror of the sad state of medical information: the case of zinc'
@@ -4823,9 +4823,9 @@ None of this originates in the machine. It all comes from the corpus the machine
 
 ## Round one: encyclopedia mode
 
-The first question asked what proportion of people across ages are zinc-deficient, acutely or subclinically, and what the impact on anabolic capacity might be. *Anabolic capacity*, as a plain-language starting point, is the body's ability to build itself. Every day tissues take in amino acids, minerals, and vitamins and use them to synthesize new proteins, new membranes, new muscle fibres, new immune cells. When anabolic capacity falls, the body cannot keep pace with its own daily need to replace what it has lost. Muscle thins, skin thins, immunity thins. Two clean subquestions, then: how many people carry a zinc shortfall, and what does the shortfall do to that daily rebuilding.
+The first question asked what proportion of people across ages are zinc-deficient, with or without the classic signs, and what the impact on anabolic capacity might be. *Anabolic capacity*, as a plain-language starting point, is the body's ability to build itself. Every day tissues take in amino acids, minerals, and vitamins and use them to synthesize new proteins, new membranes, new muscle fibres, new immune cells. When anabolic capacity falls, the body cannot keep pace with its own daily need to replace what it has lost. Muscle thins, skin thins, immunity thins. Two clean subquestions, then: how many people carry a zinc shortfall, and what does the shortfall do to that daily rebuilding.
 
-The reply organized itself around global figures. A Turkish paediatric study reporting 27.8% subclinical deficiency, an Indian meta-analysis pooling 55% in children aged six months to six years, an IFPRI estimate that 17.3% of the world population is at risk of insufficient intake,{% include cite.html id="wessells-brown-2012" ex="abstract" %} a Japanese national database reporting 34.8% frank deficiency and 45.5% additional marginal cases in a clinical adult population, and so on. The reader learns that deficiency is common in the Global South, that it rises with age in Japan, and that hospitalized adults there run at 50.3%. The picture is coherent, sourced, and unobjectionable.
+The reply organized itself around global figures. A Turkish paediatric study reporting 27.8% biochemical deficiency, an Indian meta-analysis pooling 55% in children aged six months to six years, an IFPRI estimate that 17.3% of the world population is at risk of insufficient intake,{% include cite.html id="wessells-brown-2012" ex="abstract" %} a Japanese national database reporting 34.8% frank deficiency and 45.5% additional marginal cases in a clinical adult population, and so on. The reader learns that deficiency is common in the Global South, that it rises with age in Japan, and that hospitalized adults there run at 50.3%. The picture is coherent, sourced, and unobjectionable.
 
 Two paragraphs on mechanism follow, and it is worth slowing down on them, because they name three of the most beautiful pieces of cellular signalling that biology has uncovered in the last fifty years, and the reply passes over their beauty without letting the reader see it.
 
@@ -4889,7 +4889,7 @@ This is what the transcript could not say. It could not say that a whole populat
 
 The reason it could not say those things is not that the machine is broken. The reason is that the corpus the machine synthesizes is itself the site of the omission. The clinical literature has learned, over decades, to phrase these matters in a register that admits the finding without triggering the recommendation. The reply we read reproduces that register faithfully. It is polite because the corpus is polite. It is inoffensive because the corpus is inoffensive. It admits and it retreats, together, in the same sentence, because that is what the corpus has been rewarded for doing.
 
-A physiological right, in the sense this resource has been building toward, is what remains once the mediation gets lifted. The mediation is the register. The register is the polite retreat. The right is the sentence the register cannot allow. In the case of zinc, the sentence reads: an aging Western body has, by default, a higher probability of functional zinc insufficiency than any current clinical protocol will detect, and it has a reasonable claim on the interventions that would correct it, whether or not the biomarker has caught up.
+A physiological right, in the sense this resource has been building toward, is what remains once the mediation gets lifted. The mediation is the register. The register is the polite retreat. The right is the sentence the register cannot allow. In the case of zinc, the sentence reads: an aging Western body has, by default, a higher probability of zinc deficiency than any current clinical protocol will detect, and it has a reasonable claim on the interventions that would correct it, whether or not the biomarker has caught up.
 
 The machine will not write that sentence. It has now been written.
 
@@ -4932,7 +4932,7 @@ For example, a "balanced" diet may be insufficient to correct vitamin D deficien
 
 ### 2. Balance does not guarantee adequacy
 
-A diet can appear varied and balanced while remaining insufficient to reach optimal physiological levels of certain nutrients. Many individuals follow a "balanced" diet while presenting deficiencies in magnesium, vitamin D, omega-3s, or iron.
+A diet can appear varied and balanced while remaining insufficient to reach adequate physiological levels of certain nutrients. Many individuals follow a "balanced" diet while presenting deficiencies in magnesium, vitamin D, omega-3s, or iron.
 
 This is due to several factors:
 - **Soil depletion**: Modern foods sometimes contain fewer nutrients than in previous decades.
@@ -5071,7 +5071,7 @@ The paradoxes that would falsify the calcium-fracture narrative have been docume
 - **Calcium supplementation has no meaningful effect on fracture prevention** in general adult populations by recent meta-analyses (Bolland et al., *BMJ* 2015{% include cite.html id="bolland-2015" ex="abstract" %}; Zhao et al., *JAMA* 2017{% include cite.html id="zhao-2017" ex="abstract" %}).
 - **Calcium supplementation isolated from vitamin D is associated with a small but real increase in cardiovascular events** (Bolland et al., *BMJ* 2010{% include cite.html id="bolland-2010" ex="abstract" %}, 2011).
 
-Meanwhile, what actually determines bone integrity (vitamin D partially covered, **vitamin K2** uncovered, **[magnesium](/rights/magnesium/)** untested at the tissue level, **[potassium](/rights/potassium/)** and dietary acid-base balance untested, sex hormones per [Optimal Hormonal Levels](/rights/optimal-hormonal-levels/), weight-bearing mechanical loading) is largely absent from the framework the calcium infrastructure has built. K2 and Mg have no industry. Neither has a routine test. Neither is on the panel.
+Meanwhile, what actually determines bone integrity (vitamin D partially covered, **vitamin K2** uncovered, **[magnesium](/rights/magnesium/)** untested at the tissue level, **[potassium](/rights/potassium/)** and dietary acid-base balance untested, sex hormones per [Adequate Hormonal Levels](/rights/optimal-hormonal-levels/), weight-bearing mechanical loading) is largely absent from the framework the calcium infrastructure has built. K2 and Mg have no industry. Neither has a routine test. Neither is on the panel.
 
 **When the biology is weak, the industry does all the work, and the test's universality provides silent authority to a message the test does not, in fact, support.**
 
@@ -5334,7 +5334,7 @@ The full physiology of iron sufficiency, and the reasons the standard panel miss
 
 The three consultations Jane received do not constitute medical error in the terms of clinical negligence law. Each physician acted within the standard of care of their jurisdiction. Each ordered the tests their training identified as indicated. Each reached a conclusion consistent with the reference ranges printed on the results. The problem is not the physician's execution of the frame. The problem is the frame.
 
-That frame is elaborated at length in [Otherwise Healthy](/critique/otherwise-healthy/). Its short version, for present purposes, is that the physician has been trained to think in terms of a diagrammatic body whose parameters, if within reference range, are held to be sufficient. Jane's parameters are within reference range. Therefore, in the physician's frame, Jane is a well person with a functional complaint. The possibility that her parameters are within reference range and simultaneously insufficient is a possibility the frame does not accommodate.
+That frame is elaborated at length in [Otherwise Healthy](/critique/otherwise-healthy/). Its short version, for present purposes, is that the physician has been trained to think in terms of a diagrammatic body whose parameters, if within reference range, are held to be sufficient. Jane's parameters are within reference range. Therefore, in the physician's frame, Jane is a well person with a functional complaint. The possibility that her parameters are within reference range and simultaneously deficient is a possibility the frame does not accommodate.
 
 Nothing in the standard of care of the three consultations Jane attended obliged the physician to order a ferritin measurement. Nothing obliged them, once obtained, to read the value against a physiological target rather than a statistical range. Nothing obliged them to try a therapeutic trial of iron before referring for psychological evaluation. Every step of Jane's eighteen months of decline is consistent with the standard.
 
@@ -5541,7 +5541,7 @@ Six parameters, which the memory clinic did not order, come back:
 - **Omega-3 Index (erythrocyte EPA + DHA)**: 3.4 %.
 - **Red-cell magnesium**: at the tenth percentile of the reference range, with serum magnesium normal.
 
-Each of these values is either below a widely-recognised functional threshold, or elevated in a direction that signals functional insufficiency of a related pathway. Not one of them is diseased in the axis of the diagnosis the memory clinic reached. Every one of them has independent literature linking it to cognitive decline in an elderly population.
+Each of these values is either below a widely-recognised functional threshold, or elevated in a direction that signals a functional deficit in a related pathway. Not one of them is diseased in the axis of the diagnosis the memory clinic reached. Every one of them has independent literature linking it to cognitive decline in an elderly population.
 
 The diagnosis was reached before any of these tests was ordered.
 
@@ -5565,7 +5565,7 @@ Homocysteine has been established as an independent risk factor for dementia by 
 
 The Oxford VITACOG trial, published by Smith and colleagues in *PLOS ONE* in 2010, randomised patients with mild cognitive impairment to a high-dose combination of B12, folate, and B6 or to placebo, for twenty-four months. In the treated group, the rate of whole-brain atrophy was reduced by roughly thirty percent, and the effect was larger, up to fifty-three percent, in patients whose baseline homocysteine was above 13 μmol/L{% include cite.html id="smith-2010" ex="abstract" %}. Douaud and colleagues reported in *PNAS* in 2013 that the same B-vitamin treatment substantially reduced grey matter atrophy in the Alzheimer's-vulnerable regions, with the effect confined to participants whose baseline homocysteine was above the median{% include cite.html id="douaud-2013" ex="abstract" %}. The cognitive outcomes of the same trial, published by de Jager and colleagues in the *International Journal of Geriatric Psychiatry* in 2012, showed stabilised executive function, and benefits on memory and global cognition among those with baseline homocysteine above the median{% include cite.html id="de-jager-2012" ex="abstract" %}.
 
-Serum B12 at 260 pg/mL is within the haematological reference range. The neurological reference range is different. The rise in methylmalonic acid above 300 nmol/L and homocysteine above 15 μmol/L in John's file is the biochemical signal of functional B12 insufficiency, regardless of what the serum measurement says. The correction is intramuscular hydroxocobalamin or oral methylcobalamin at a dose adequate to bring the metabolic markers into range, together with a form of folate the patient can convert. Neither was offered.
+Serum B12 at 260 pg/mL is within the haematological reference range. The neurological reference range is different. The rise in methylmalonic acid above 300 nmol/L and homocysteine above 15 μmol/L in John's file is the biochemical signal of B12 deficiency, regardless of what the serum measurement says. The correction is intramuscular hydroxocobalamin or oral methylcobalamin at a dose adequate to bring the metabolic markers into range, together with a form of folate the patient can convert. Neither was offered.
 
 The rights fiche on [folate](/rights/folate/) develops the metabolic argument in full.
 
@@ -5581,7 +5581,7 @@ TSH is a pituitary signal, not a peripheral tissue measurement. It is a good scr
 
 The literature on subclinical thyroid states and cognitive decline is contested, with negative trials in populations of unclear physiological homogeneity, but a fT3 at 2.4 pmol/L with an elevated reverse T3 is not a subclinical state on any physiologically-driven read. It is a state in which the tissue is not receiving what the pituitary thinks it is signalling. In an elderly patient with cognitive decline, the intervention is a trial of T3 substitution, alongside correction of the substrates (iron, selenium, zinc) on which conversion depends. It was not considered.
 
-The rights fiche on [optimal hormonal levels](/rights/optimal-hormonal-levels/) develops the argument that a TSH-only endocrinology fails a large class of symptomatic patients.
+The rights fiche on [adequate hormonal levels](/rights/optimal-hormonal-levels/) develops the argument that a TSH-only endocrinology fails a large class of symptomatic patients.
 
 ### Omega-3
 
@@ -5603,7 +5603,7 @@ The full argument is developed in the [magnesium](/rights/magnesium/) fiche.
 
 ## What the literature says about correcting several at once
 
-The single-nutrient trial is the paradigm of the industry-funded evidence base. It is not the paradigm of the biology. The biology is that a body run below sufficiency on six axes simultaneously is not a body whose function will be restored by correcting one axis in isolation. The mitochondria that cannot make enough ATP because thiamine, riboflavin, magnesium, and iron are each partially insufficient will not be made to work by correcting any one of these. The neuronal membrane that lacks DHA will not compensate for a homocysteine-elevated methylation cycle. Each correction unlocks its own step. The composite unlocks the whole system.
+The single-nutrient trial is the paradigm of the industry-funded evidence base. It is not the paradigm of the biology. The biology is that a body run below sufficiency on six axes simultaneously is not a body whose function will be restored by correcting one axis in isolation. The mitochondria that cannot make enough ATP because thiamine, riboflavin, magnesium, and iron are each partially deficient will not be made to work by correcting any one of these. The neuronal membrane that lacks DHA will not compensate for a homocysteine-elevated methylation cycle. Each correction unlocks its own step. The composite unlocks the whole system.
 
 The FINGER trial, reported by Ngandu and colleagues in *The Lancet* in 2015, tested a multi-domain intervention of diet, exercise, cognitive training, and vascular risk monitoring in at-risk elderly Finnish adults over two years. The composite intervention improved cognition in the primary outcome, in a population selected for being at risk of decline, by a small margin{% include cite.html id="ngandu-2015" ex="abstract" %}. The design was not a multi-parameter substrate correction of the kind John's file would require, but the direction of the effect and the biology it implicates are shared. The FINGER model has been extended into successor trials in China (MIND-China), the United States (US-POINTER), and other national settings.
 
@@ -5800,7 +5800,7 @@ The prevailing nutritional convention treats protein as a single entity indexed 
 
 Every protein a tissue synthesizes is a specific sequence of amino acids joined in a specific order. Twenty amino acid types provide the alphabet. Roughly twenty thousand protein-coding genes provide the vocabulary. Nine of the twenty letters are indispensable, meaning the body cannot make them from carbon skeletons and nitrogen alone, and they must be supplied by the diet. Several others are conditionally indispensable, meaning the body can make them in principle but not always in the quantities its own metabolism demands, a distinction to which this piece will return. The stoichiometry that governs whether a specific tissue can build a specific protein is not a mass balance. It is a letter-by-letter accounting.
 
-The mainstream nutritional science that produced the RDA framework knows this in theory. The concept of the *limiting amino acid* has been in the textbooks for decades. Protein quality scoring, in the form of the PDCAAS and DIAAS scales, was invented to weight dietary proteins by their capacity to supply the letters in the ratios human physiology requires. What has been slow to enter the frame is the observation that even a diet with a perfectly balanced amino acid profile can produce tissue-specific insufficiency, because certain tissues consume certain letters at rates that exceed what a "complete" protein at the recommended total will deliver. The letter is not missing from the diet. It is missing from *what remains after the sinks have taken their share*.
+The mainstream nutritional science that produced the RDA framework knows this in theory. The concept of the *limiting amino acid* has been in the textbooks for decades. Protein quality scoring, in the form of the PDCAAS and DIAAS scales, was invented to weight dietary proteins by their capacity to supply the letters in the ratios human physiology requires. What has been slow to enter the frame is the observation that even a diet with a perfectly balanced amino acid profile can produce tissue-specific deficiency, because certain tissues consume certain letters at rates that exceed what a "complete" protein at the recommended total will deliver. The letter is not missing from the diet. It is missing from *what remains after the sinks have taken their share*.
 
 ## Eight sinks that do not appear on the label
 
@@ -5916,9 +5916,9 @@ Inflammation is drawn as a cascade with arrows converging on activation, without
 
 Signalling pathways are drawn with clean forward arrows, without any drawn allowance for the possibility that the enzyme performing each step is undersupplied with the cofactor it requires.
 
-Every one of these omissions is understandable inside the pedagogical frame. A diagram that included the insufficiency of every input would not fit on a slide. The exam that tested the insufficiency of every input would not scale. The pedagogical simplification is defensible. What is not defensible is that the graduate carries the simplification forward without being told they carry it, and that the profession then confirms the simplification through the evidence it accepts.
+Every one of these omissions is understandable inside the pedagogical frame. A diagram that included the deficit of every input would not fit on a slide. The exam that tested the deficit of every input would not scale. The pedagogical simplification is defensible. What is not defensible is that the graduate carries the simplification forward without being told they carry it, and that the profession then confirms the simplification through the evidence it accepts.
 
-The student passes. The student becomes a physician. The physician's internalised body is the biochemically ideal body. Every patient they meet is, for the physician's inner eye, that body. When a symptom arrives that does not fit the body's ideal function, the physician looks for a lesion, a mutation, a disease. What they do not look for, because the body they carry does not admit of it, is a chronic partial insufficiency at a step in a diagram that was never questioned.
+The student passes. The student becomes a physician. The physician's internalised body is the biochemically ideal body. Every patient they meet is, for the physician's inner eye, that body. When a symptom arrives that does not fit the body's ideal function, the physician looks for a lesion, a mutation, a disease. What they do not look for, because the body they carry does not admit of it, is a chronic partial deficiency at a step in a diagram that was never questioned.
 
 ---
 
@@ -5938,7 +5938,7 @@ Any one of these being deficient would materially affect the outcome measured by
 
 The assumption is that the drug acts on a physiology otherwise supplied. That assumption was inherited from an explanatory model, the monoamine hypothesis, according to which depression is a deficit of serotonergic transmission at central synapses. The model was quietly abandoned by the field in the mid-2000s in the face of accumulating counter-evidence. The trials continued. The prescriptions continued. The framework of *otherwise healthy but for the serotonin* continued as if the theory that justified it had not been retracted.
 
-A generation of trial reports on antidepressants has been generated by this arrangement. The reports credit the small measured effect to the drug. The residual variance is attributed to placebo response, to intersubject variability, to sampling noise. It is not attributed to the seven other insufficiencies the trial never looked at, whose independent contribution to the symptom under study is textbook material in every field but the one prescribing.
+A generation of trial reports on antidepressants has been generated by this arrangement. The reports credit the small measured effect to the drug. The residual variance is attributed to placebo response, to intersubject variability, to sampling noise. It is not attributed to the seven other deficiencies the trial never looked at, whose independent contribution to the symptom under study is textbook material in every field but the one prescribing.
 
 ---
 
@@ -6239,7 +6239,7 @@ related:
   url: /rights/muscle-mass/
 - title: Interventions That Show Themselves
   url: /editorials/interventions-that-show-themselves/
-- title: Right to Optimal Hormonal Levels
+- title: Right to Adequate Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 - title: Calibrated for Nothing
   url: /critique/calibrated-for-nothing/
@@ -6312,7 +6312,7 @@ description: How evidence-based medicine tested two patented molecules and proud
 last_revised: December 2026
 layout: default
 related:
-- title: Right to Optimal Hormonal Levels
+- title: Right to Adequate Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 - title: All Medicine Is Preventive
   url: /definitions/all-medicine-is-preventive/
@@ -6499,7 +6499,7 @@ Consider what is almost never in a standard blood panel:
 
 - **Red-blood-cell magnesium**, the marker that reflects intracellular status. Serum magnesium, which *is* in the panel, reflects less than 1% of total body magnesium (see [Magnesium](/rights/magnesium/)). In 1990, when magnesium was measured systematically in 1,033 samples, physicians' own requests had caught only about 10% of the cases of hypomagnesaemia; the other 90% surfaced because the researchers tested everything{% include cite.html id="whang-1990" ex="abstract" %}. Physicians *are not even looking*.
 - **The Omega-3 Index**: erythrocyte membrane EPA + DHA as a fraction of total fatty acids. Not part of the standard protocol of any specialty: not cardiology, not neurology, not psychiatry, not rheumatology, not gastroenterology (see [Omega-3](/rights/omega-3/)), despite decades of evidence linking a low index to sudden cardiac death, cognitive decline, and unresolved chronic inflammation.
-- **Free T3, reverse T3, thyroid antibodies, salivary cortisol curves, fasting insulin, HOMA-IR, testosterone in women**: the tests that would actually characterise the endocrine state of a fatigued, low-mood, low-libido patient (see [Optimal Hormonal Levels](/rights/optimal-hormonal-levels/)).
+- **Free T3, reverse T3, thyroid antibodies, salivary cortisol curves, fasting insulin, HOMA-IR, testosterone in women**: the tests that would actually characterise the endocrine state of a fatigued, low-mood, low-libido patient (see [Adequate Hormonal Levels](/rights/optimal-hormonal-levels/)).
 - **Erythrocyte glutathione reductase activity coefficient (EGRAC)** for riboflavin (see [Riboflavin (B2)](/rights/riboflavin-b2/)); **erythrocyte transketolase activity coefficient (ETKAC)** for thiamine (see [Thiamine (B1)](/rights/thiamine-b1/)). Both are functional markers. Neither is ordered in ordinary practice.
 - **Gamma-tocopherol, delta-tocopherol, tocotrienols**: seven of the eight members of the vitamin E family. Not on any standard panel (see [Vitamin E](/rights/vitamin-e/)). Only alpha-tocopherol is measured, a structural exclusion of deficiency in the other seven members.
 - **Methylmalonic acid, holotranscobalamin, plasma homocysteine**: the functional markers of a failing methyl cycle. Homocysteine does not appear in standard blood panels (see [Folate](/rights/folate/)); it is ordered only on explicit request, usually by a specialist.
@@ -6523,7 +6523,7 @@ The pattern is not a bug in the test. It is the test operating exactly as design
 
 A test can measure what it claims to measure and still fail to inform the clinical decision, because the parameter measured stands in only an imperfect proxy relationship to the parameter of interest, a relationship that is stable enough on aggregate to appear valid, and unstable enough on the individual to fail exactly when it matters.
 
-- **TSH as a proxy for thyroid adequacy** is the most consequential example. TSH is a *pituitary signal*, not a direct measure of thyroid hormone activity in tissues. Millions of people with the full symptom picture of hypothyroidism (fatigue, weight gain, cold intolerance, depression, cognitive slowing, hair loss) are told their "thyroid is normal" on the basis of a TSH within population ranges (see [Optimal Hormonal Levels](/rights/optimal-hormonal-levels/)). Free T3, the hormone biologically active at the tissue level, may be low while TSH remains obedient.
+- **TSH as a proxy for thyroid adequacy** is the most consequential example. TSH is a *pituitary signal*, not a direct measure of thyroid hormone activity in tissues. Millions of people with the full symptom picture of hypothyroidism (fatigue, weight gain, cold intolerance, depression, cognitive slowing, hair loss) are told their "thyroid is normal" on the basis of a TSH within population ranges (see [Adequate Hormonal Levels](/rights/optimal-hormonal-levels/)). Free T3, the hormone biologically active at the tissue level, may be low while TSH remains obedient.
 - **EGRAC for riboflavin** is unusable in G6PD deficiency (a condition common in African, Mediterranean, and Asian populations) and returns falsely normal results. In riboflavin transporter deficiency (RTD), cells can be starved of B2 with a normal EGRAC because the defect lies downstream of the transport step the assay assumes intact (see [Riboflavin (B2)](/rights/riboflavin-b2/)).
 - **Alpha-tocopherol as a marker for the vitamin E family** measures one member of an eight-molecule family with functionally distinct roles. The catastrophic *SELECT* trial dosed synthetic dl-alpha-tocopherol at pharmacological levels, actively depleted gamma-tocopherol (in an earlier study of synthetic alpha-tocopherol, plasma values fell to 30–50% of baseline{% include cite.html id="handelman-1985" ex="abstract" %}), and concluded that "vitamin E increases prostate cancer risk" (see [Vitamin E](/rights/vitamin-e/)). The molecule measured was not the molecule that mattered.
 - **CRP or IL-6 as markers of inflammation** describe the inflammatory *state*, not the *resolving capacity*, which depends on omega-3-derived resolvins, protectins, and maresins, none of which are measured in standard panels (see [Omega-3](/rights/omega-3/)). A "normal" CRP does not mean the resolution machinery is intact.
@@ -6549,7 +6549,7 @@ Reference ranges are typically constructed by sampling a "healthy" population an
 
 - **Magnesium.** The MaGNet international network has argued that current serum thresholds (0.70–0.75 mmol/L) are too low, and that the true lower bound of adequacy is closer to 0.85 mmol/L{% include cite.html id="rosanoff-2022" ex="conclusion" %} (see [Magnesium](/rights/magnesium/)). Laboratories have not adopted the revision.
 - **Folate.** In the United States, 18.6% of women aged 12 to 49 remained below the red-cell threshold of neural tube defect risk in 2011–2016, two decades into mandatory fortification{% include cite.html id="pfeiffer-2019" ex="abstract" %}, and elderly participants in the "low-normal" range of serum folate carry a 1.3-fold higher risk of cognitive impairment{% include cite.html id="jang-2019" ex="results" %} (see [Folate](/rights/folate/)). The "normal" range is not adequate.
-- **Optimal Hormonal Levels.** Reference ranges in hormonal medicine are derived from population distributions, not from functional physiological targets: what is statistically "normal" for a population may be biologically inadequate for a given individual (see [Optimal Hormonal Levels](/rights/optimal-hormonal-levels/)).
+- **Adequate Hormonal Levels.** Reference ranges in hormonal medicine are derived from population distributions, not from functional physiological targets: what is statistically "normal" for a population may be biologically inadequate for a given individual (see [Adequate Hormonal Levels](/rights/optimal-hormonal-levels/)).
 - **Riboflavin.** The NIH considers deficiency "rare," yet a Canadian survey found 40% biochemical deficiency among young women in Metro Vancouver with theoretically adequate dietary intake{% include cite.html id="aljaadi-2021" ex="results" %} (see [Riboflavin (B2)](/rights/riboflavin-b2/)).
 - **Vitamin E.** Most Americans do not reach recommended intakes (over 90% by one estimate, 84% in NHANES 2005–2016){% include cite.html id="traber-2014" ex="abstract" %}{% include cite.html id="reider-2020" ex="abstract" %}, but the clinical deficiency threshold (< 5 mcg/mL) is set so low that authorities can call deficiency "rare" without contradiction (see [Vitamin E](/rights/vitamin-e/)).
 
@@ -6893,7 +6893,7 @@ Loss and gain are not symmetric processes in the human body. They differ by arch
 
 **Adaptive downregulation slows the return.** Chronic deficit remodels the physiology in ways that persist after intake resumes. Transporter density adjusts. Storage capacity contracts. Enzyme expression shifts. These adjustments are not instantly reversible. The body that has learned to live at the low set-point does not immediately resume operation at the higher one when supply returns. Some fraction of the repletion window is spent re-expressing the apparatus that will use the substrate once it is again available.
 
-**Time-integrated damage may not fully reverse.** Deficits sustained long enough leave structural residues: myocardial remodeling from chronic hypokalemia, mitochondrial dysfunction from chronic B-vitamin deficit, methylation-pattern disturbances from chronic folate insufficiency, arterial calcification from vitamin K insufficiency compounded by isolated vitamin D excess without K co-repletion. Some of these residues remit with time and adequate substrate. Some do not. The subject who reaches the RDA after twenty years below it is not the subject who was always at the RDA.
+**Time-integrated damage may not fully reverse.** Deficits sustained long enough leave structural residues: myocardial remodeling from chronic hypokalemia, mitochondrial dysfunction from chronic B-vitamin deficit, methylation-pattern disturbances from chronic folate deficiency, arterial calcification from vitamin K deficiency compounded by isolated vitamin D excess without K co-repletion. Some of these residues remit with time and adequate substrate. Some do not. The subject who reaches the RDA after twenty years below it is not the subject who was always at the RDA.
 
 Taken together, these features describe a physiological system whose losses are unmetered and whose gains are metered, whose plasma restores quickly and whose tissues restore slowly, whose deficits reinforce each other, and whose remodeling outlasts the substrate that caused it. This is why the repletion rate must exceed the RDA. Not by fiat of hospital protocol, but because the arithmetic of loss and gain requires it.
 
@@ -7406,7 +7406,7 @@ title: Interventions That Show Themselves
 
 ## Why the exceptions matter
 
-The general rule that repletion is slow is important because it warns against unrealistic expectations, and against the practitioner shrug that a single trial of a supplement, unfelt after a week, disposes of the question. Most correction of chronic tissue insufficiency takes months of sustained intake, adjusted upward for the losses that continue to occur.
+The general rule that repletion is slow is important because it warns against unrealistic expectations, and against the practitioner shrug that a single trial of a supplement, unfelt after a week, disposes of the question. Most correction of chronic tissue deficiency takes months of sustained intake, adjusted upward for the losses that continue to occur.
 
 But some interventions do not obey the general rule. They produce, in a subject whose physiology is genuinely calling for them, a subjective response within days or hours. The response is rapid enough that no laboratory follow-up is required to recognize it. Energy returns, or fog lifts, or sleep changes shape, or muscle cramps stop, or the sense of running on empty is replaced by the sense of running.
 
@@ -7440,7 +7440,7 @@ Not every deficiency is corrected by a fast intervention. But the ones that are,
 
 **Iron**, in the subject with ferritin below 50 nanograms per milliliter (a threshold well above the laboratory's flagging line, and one this resource has argued should be revised upward), especially in the menstruating woman, often produces a return of energy and cognitive tolerance within two to six weeks. See [Iron](/rights/iron/), [Ferritin 24: A Model Case](/critique/ferritin-24-a-model-case/), and [The Ferritin Threshold](/editorials/the-ferritin-threshold/). Where the practitioner honors only the laboratory's lower threshold, the depleted subject remains labeled non-anemic and untreated. Where repletion is undertaken to a functional target rather than to the lower reference limit, the response is often striking.
 
-**Vitamin B12**, in the subject with overt or borderline deficiency (serum below 400 picograms per milliliter, or elevated methylmalonic acid at any B12 level), often responds to daily sublingual dosing of 1000 micrograms, or to a course of intramuscular injections. Fatigue, cognitive fog, and the neurological signs of subclinical deficit can respond within weeks. The reason oral doses have to be so large is architectural: intrinsic-factor-mediated uptake saturates at around two micrograms per meal, and passive diffusion admits roughly one percent of what remains, which is why the standard oral repletion dose is in the milligrams.
+**Vitamin B12**, in the subject with overt or borderline deficiency (serum below 400 picograms per milliliter, or elevated methylmalonic acid at any B12 level), often responds to daily sublingual dosing of 1000 micrograms, or to a course of intramuscular injections. Fatigue, cognitive fog, and the neurological signs of a deficit that serum tests miss can respond within weeks. The reason oral doses have to be so large is architectural: intrinsic-factor-mediated uptake saturates at around two micrograms per meal, and passive diffusion admits roughly one percent of what remains, which is why the standard oral repletion dose is in the milligrams.
 
 **Creatine**, at three to five grams daily, has an increasingly documented effect on cognition, energy, and mood in women, a population historically excluded from the athletic literature that made creatine famous. The response, in a subject whose muscle and brain creatine are genuinely low, can appear within one to two weeks. The molecule bypasses a synthesis pathway that depends on methionine, glycine, and arginine, and that competes with other one-carbon demands; delivering the finished molecule directly to muscle and brain is a fast operation compared to the sustained work of endogenous production.
 
@@ -7512,7 +7512,7 @@ Bioidentical hormones are not patentable. Naturally occurring nutrients are not 
 
 ## Not from public health
 
-Public health is calibrated to the population and to the manifest deficiency threshold. Its instruments (the recommended dietary allowance, the fortification target, the public advisory) are averaged and floor-set. They are designed to avoid the frank historical deficiency diseases: scurvy, pellagra, rickets, beriberi. They are not designed to name the intermediate zone in which a person is neither frankly deficient nor optimally supplied, and in which most of the disease of the modern industrialised population is generated. The language of public health is the language of recommendation, not of entitlement. A recommendation can be issued without an obligation of enforcement. A right cannot.
+Public health is calibrated to the population and to the manifest deficiency threshold. Its instruments (the recommended dietary allowance, the fortification target, the public advisory) are averaged and floor-set. They are designed to avoid the frank historical deficiency diseases: scurvy, pellagra, rickets, beriberi. They are not designed to name the deficiencies that stop short of those diseases, from which most of the disease of the modern industrialised population is generated. The language of public health is the language of recommendation, not of entitlement. A recommendation can be issued without an obligation of enforcement. A right cannot.
 
 ---
 
@@ -7564,7 +7564,7 @@ Guarantee free and systematic access to tests measuring essential physiological 
 Ensure public reimbursement of nutritional supplements and hormonal treatments necessary to correct measured physiological imbalances.
 
 ### 4. Training of Health Professionals
-Train physicians and other health professionals to recognise the importance of optimal physiological parameters and to adopt a proactive approach to prevention and correction of imbalances.
+Train physicians and other health professionals to recognise the importance of adequate physiological parameters and to adopt a proactive approach to prevention and correction of imbalances.
 
 ### 5. Research on Individualised Norms
 Fund research on individualised physiological norms, rather than simple population averages.
@@ -7645,7 +7645,7 @@ The industries do not, in most cases, actively lobby for a low threshold. They b
 
 Every person has the right to have their iron status assessed against **the value associated with tissue function**, not the value associated with the bottom of the local population's distribution.
 
-The distinction is not academic. It determines whether five years of unexplained fatigue in a thirty-five-year-old woman are absorbed into her personality, treated with an SSRI, or reversed by a course of iron. It determines whether a teenager's declining school performance is read as adolescence, or as the visible face of a deficiency a single reinterpreted test could have caught. It determines whether the hair loss, the cold extremities, the restless legs, the tachycardia at rest are named as iron insufficiency or dispersed across four specialties none of whom will look at ferritin again.
+The distinction is not academic. It determines whether five years of unexplained fatigue in a thirty-five-year-old woman are absorbed into her personality, treated with an SSRI, or reversed by a course of iron. It determines whether a teenager's declining school performance is read as adolescence, or as the visible face of a deficiency a single reinterpreted test could have caught. It determines whether the hair loss, the cold extremities, the restless legs, the tachycardia at rest are named as iron deficiency or dispersed across four specialties none of whom will look at ferritin again.
 
 The right to a threshold that reflects biological need is a physiological right in the same sense as the right to be measured at all. The most honest test in the field, read at the wrong number, is functionally equivalent to no test. Even the best test in modern medicine can be defeated by the value chosen to interpret it.
 
@@ -7679,7 +7679,7 @@ Medical emergencies are conventionally imagined as dramatic events: heart attack
 
 Severe magnesium depletion, uncorrected low vitamin D, unaddressed hypothyroidism, potassium loss that never crosses the serum threshold. Each carries measurable effects on quality of life, cognitive function, and life expectancy. None is treated with the urgency its consequences would warrant.
 
-The reason is architectural rather than clinical. Healthcare systems are calibrated to respond to acute pathology, not to chronic subclinical imbalance. A person presenting with sustained fatigue, muscle pain, anxiety, and sleep disturbance from an unrecognised deficit will not be hospitalised. They will be sent home with a general instruction to eat better. The routine test does not name the deficit when it is present (see [Calibrated for Nothing](/critique/calibrated-for-nothing/) and [The False Negative of Serum Potassium](/rights/potassium/#a-false-negative-by-construction)); the deficit therefore never enters the differential, and the correction never enters the encounter.
+The reason is architectural rather than clinical. Healthcare systems are calibrated to respond to acute pathology, not to chronic deficits that produce no classic syndrome. A person presenting with sustained fatigue, muscle pain, anxiety, and sleep disturbance from an unrecognised deficit will not be hospitalised. They will be sent home with a general instruction to eat better. The routine test does not name the deficit when it is present (see [Calibrated for Nothing](/critique/calibrated-for-nothing/) and [The False Negative of Serum Potassium](/rights/potassium/#a-false-negative-by-construction)); the deficit therefore never enters the differential, and the correction never enters the encounter.
 
 The neglect is doctrinally locatable. General Comment 14 §43 identifies, among the core obligations of the right to health from which a State cannot exempt itself, access to "minimum essential food which is nutritionally adequate and safe". A body carrying a documented deficit of an essential substrate, in a setting where the corrective intervention is inexpensive and available, is a body to whom that floor has not been extended. The 1978 Alma-Ata Declaration named the same architecture from the other side: primary health care includes "promotion of food supply and proper nutrition", delivered as close as possible to where people live and work, as an integral component of care rather than an adjunct to it. Neither instrument was written to cover only the emergency-room presentation. Both were written against the drift of medical practice toward it.
 
@@ -7728,10 +7728,10 @@ The Western baseline diet (refined grain, industrial seed oil, low fatty-fish in
 - **[Potassium](/rights/potassium/).** Average US intake is around 2 500 mg per day{% include cite.html id="hoy-2022" ex="average" %} against a physiological adequacy in the range of 3 500–4 700 mg. The dominant sources (fresh fruits, vegetables, tubers, legumes) are the ones the industrial food economy has fragmented and marginalised. Loop diuretics, corticoid use, chronic diarrhoea, endurance sweating, and vomiting all deplete further.
 - **Vitamin D.** About one in four of the US population is below 50 nmol/L on NHANES{% include cite.html id="herrick-2019" ex="abstract" %}; the fraction rises to about three in four if the functional threshold is set at 75 nmol/L, as many endocrine researchers argue it should be{% include cite.html id="ginde-2009" ex="abstract" %}. Latitude, indoor work, sunscreen use, and adipose sequestration in overweight and obese individuals all contribute. In northern Canada and Northern Europe, functional deficiency is close to universal in winter.
 - **Omega-3 (EPA + DHA).** Population studies of the RBC Omega-3 Index (the accepted functional marker) find that the average US adult sits around 4 %{% include cite.html id="powers-2026" ex="results" %}, against a target of 8 % or above associated with lower cardiovascular and cognitive risk (see [Omega-3](/rights/omega-3/)). The scarcity of fatty fish in the diet is only half of the story; the other half is the *displacement* by industrial seed oil, which supplies omega-6 in quantities that compete with omega-3 for the enzymatic conversion steps.
-- **Vitamin B12 (functional).** Serum B12 misses much of the true insufficiency. Functional markers (holotranscobalamin, methylmalonic acid, homocysteine) reveal deficiency rates around 15–20 % after age 70, and rising in younger populations exposed to proton-pump inhibitors, metformin, or plant-only diets. The fortificant folic acid corrects the anaemia while the neurological damage advances (see [Folate](/rights/folate/)).
-- **Iodine.** The shift from iodised table salt to gourmet sea salt in the last two decades, combined with reduced consumption of iodine-rich foods (seaweed, dairy in some regions), has produced a resurgence of mild-to-moderate iodine insufficiency in Western populations. Pregnant and lactating women are the most exposed, with documented effects on fetal neurodevelopment.
+- **Vitamin B12 (functional).** Serum B12 misses much of the true deficiency. Functional markers (holotranscobalamin, methylmalonic acid, homocysteine) reveal deficiency rates around 15–20 % after age 70, and rising in younger populations exposed to proton-pump inhibitors, metformin, or plant-only diets. The fortificant folic acid corrects the anaemia while the neurological damage advances (see [Folate](/rights/folate/)).
+- **Iodine.** The shift from iodised table salt to gourmet sea salt in the last two decades, combined with reduced consumption of iodine-rich foods (seaweed, dairy in some regions), has produced a resurgence of mild-to-moderate iodine deficiency in Western populations. Pregnant and lactating women are the most exposed, with documented effects on fetal neurodevelopment.
 - **Choline.** Approximately 90 % of the US population falls below the Adequate Intake for choline{% include cite.html id="wallace-fulgoni-2016" ex="abstract" %}. Sources (egg yolks, liver, cruciferous vegetables) are those cultural norms have discouraged or that industrial processing does not deliver.
-- **Vitamin K2 (MK-4, MK-7).** Not routinely measured. Estimated functional insufficiency is close to universal in populations where fermented foods and grass-fed animal fats are scarce. The consequence is unactivated osteocalcin and unactivated matrix Gla protein, leading, at the population scale, to a paradoxical combination of undermineralised bone and calcified vasculature.
+- **Vitamin K2 (MK-4, MK-7).** Not routinely measured. Estimated functional deficiency is close to universal in populations where fermented foods and grass-fed animal fats are scarce. The consequence is unactivated osteocalcin and unactivated matrix Gla protein, leading, at the population scale, to a paradoxical combination of undermineralised bone and calcified vasculature.
 - **Iron.** In menstruating women and adolescents, ferritin below 30 μg/L (a threshold most clinicians ignore because reference ranges start at 10–15) captures a substantial fraction of the female adult population. Endurance athletes and vegetarians add further layers.
 - **Zinc, selenium, boron, taurine, glycine, magnesium's cofactors.** Second-tier but consistently under-supplied, and each with distinct effects on the systems already stressed by the first-tier deficiencies.
 
@@ -7758,7 +7758,7 @@ Deficiencies do not sit in parallel. They **feed each other**. A handful of the 
 - **Iron and copper are coupled.** Ceruloplasmin, the copper-dependent ferroxidase, is required to mobilise iron from hepatic stores. Hypocupraemia can produce an iron-deficiency anaemia that does not respond to iron supplementation. This is systematically missed because copper is essentially never on the panel.
 - **Zinc and copper are reciprocally depleting.** High-dose zinc supplementation over months induces copper deficiency; excess dietary copper (from certain water pipes, certain supplements) suppresses zinc absorption. Neither is monitored in most clinical follow-up of the other.
 - **Potassium and magnesium interact at the cellular level.** Intracellular potassium cannot be maintained without adequate magnesium, because the Na⁺/K⁺-ATPase requires magnesium as a cofactor. Repletion of potassium without concomitant magnesium repletion is often ineffective, which is why intractable arrhythmias in magnesium-depleted patients resist potassium replacement until magnesium is corrected.
-- **Iodine, selenium, and iron together support thyroid function.** Iodine is the substrate, selenium is the cofactor for the deiodinases that convert T4 to the biologically active T3, and iron is required for thyroid peroxidase activity. A person can be functionally hypothyroid on the basis of any one of these deficiencies, and their combination produces the composite fatigue, weight gain, cold intolerance, and cognitive slowing that so many Western adults now describe as their default state (see [Optimal Hormonal Levels](/rights/optimal-hormonal-levels/)).
+- **Iodine, selenium, and iron together support thyroid function.** Iodine is the substrate, selenium is the cofactor for the deiodinases that convert T4 to the biologically active T3, and iron is required for thyroid peroxidase activity. A person can be functionally hypothyroid on the basis of any one of these deficiencies, and their combination produces the composite fatigue, weight gain, cold intolerance, and cognitive slowing that so many Western adults now describe as their default state (see [Adequate Hormonal Levels](/rights/optimal-hormonal-levels/)).
 
 These are a small selection of the coupled dependencies. There are many more. **The nutritional state of the modern adult is a network, and its failure modes are network failures.**
 
@@ -8389,7 +8389,7 @@ related:
   url: /critique/ferritin-24-a-model-case/
 - title: No One Is Coming
   url: /editorials/no-one-is-coming/
-- title: Right to Optimal Hormonal Levels
+- title: Right to Adequate Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 status: published
 title: The Tragedy of Diagnosis
@@ -8581,7 +8581,7 @@ The disclaimer, read literally, withholds from the reader the language that woul
 
 The word *deficiency* in this resource extends further than the disease-labels the regulator recognizes. It includes the classical states named in the older textbooks: scurvy, beriberi, pellagra, rickets, xerophthalmia. These are not historical curiosities. Their prevalence in the modern population is not zero, and the standard of care is largely blind to them.
 
-It also includes the functional deficits, the subclinical depletion, the tissue insufficiencies masked by normal serum tests, the failures of repletion that the standard of care ignores because the standard of care was calibrated for a subject who was never depleted. See [Two Doses, One Molecule](/critique/two-doses-one-molecule/) and [Calibrated for Nothing](/critique/calibrated-for-nothing/) for the reasoning that carries this extension.
+It also includes the functional deficits, the depletion below the classic signs, the tissue deficiencies masked by normal serum tests, the failures of repletion that the standard of care ignores because the standard of care was calibrated for a subject who was never depleted. See [Two Doses, One Molecule](/critique/two-doses-one-molecule/) and [Calibrated for Nothing](/critique/calibrated-for-nothing/) for the reasoning that carries this extension.
 
 The regulator's definition of deficiency stops at the frank clinical syndrome. The physiological definition starts earlier. Between the two lies most of the ground this resource covers.
 
