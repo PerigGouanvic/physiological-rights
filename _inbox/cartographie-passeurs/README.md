@@ -88,6 +88,27 @@ Deuxième passe : le diplôme n'est plus un critère d'entrée. Il est remplacé
 - **Écartés (filtre 4 : campagnes antivaccins)** : Mercola, Kennedy, Brogan, Sayer Ji, Northrup, et Malhotra (pétition pour suspendre les vaccins ARNm, sur son propre site), ce qui confirme la réserve sur le réseau de Westman. Teicholz est signalée (profil sur un site « RFK Team Report », Wise Traditions) sans activité antivaccins trouvée.
 - **Toujours absents** : les vulgarisateurs des micronutriments à grande audience, les pharmaciens, les modérateurs Reddit.
 
+## Résultat de la passe francophone (`kagi-2026-12-20-francophone.md`)
+
+15 fiches, aucune validée sur les quatre filtres. Citations non relues sur pièce.
+
+### L'objection à la thèse courte
+
+Kagi relève que la fiche d'information n° 34 du Haut-Commissariat et l'Observation générale 12 disent l'inverse de la formule de la question : le droit à l'alimentation « ne se limite pas à une ration minimale de calories, de protéines ou d'autres nutriments spécifiques. C'est le droit à tous les éléments nutritifs dont toute personne a besoin pour mener une vie saine et active ». De Schutter le dit aussi.
+
+Le site le sait déjà : `_definitions/beyond-right-to-food.md` cite l'Observation générale 12 et la lignée des rapporteurs, et place la limite ailleurs (des besoins que l'alimentation seule ne peut plus couvrir). C'est la **formule courte** qui est fautive : celle de la question Kagi, reprise du « concept fondateur » de `CLAUDE.md` (« n'explicite pas ce en quoi consiste l'alimentation… se rabat sur… calories »). Or c'est la formule courte que les passeurs entendront, et un juriste la réfute en une citation. Version défendable, à arrêter avec Perig : le droit vise en principe tous les nutriments nécessaires, mais ne les chiffre pas, ne prévoit rien pour les besoins individuels ni pour ce que l'alimentation seule ne couvre pas, et se met en œuvre en pratique comme un plancher.
+
+### Ce que la passe apporte
+
+- **Olivier De Schutter** (Belgique ; rapporteur sur le droit à l'alimentation 2008-2014, puis sur l'extrême pauvreté) : « Jusqu'à présent, on s'est focalisé sur l'apport de calories et de micronutriments. Mais la prise en compte de cette fonction biologique de l'alimentation est largement insuffisante. » Déjà cité par le site. Interlocuteur francophone de premier rang.
+- **Le témoignage des malades** : Catherine Tourette-Turgis (conseil scientifique de #ApresJ20) : « Il nous faut cesser de disqualifier les récits des malades, en combinant l'evidence base medicine et la narrative base medicine » ; « le malade est un pôle de connaissance légitime ». Jérôme Larché : « on ne doit pas attendre d'avoir l'ensemble des résultats pour instituer un certain nombre de prises en charge ». #ApresJ20 a été auditionnée par l'OPECST et siège au groupe d'experts de la HAS.
+- **Conflits d'intérêts et agences** : Stéphane Horel (*Le Monde*, auditions parlementaires), Prescrire, Anne Jouan et Christian Riché (ANSM), Marine Martin (Dépakine), Christophe Brusset (agroalimentaire), Formindep, Irène Frachon. Alliés sur l'argument de l'industrie, pas sur la méthode (Prescrire exige la preuve comparative).
+- **Horel et Foucart, *Les Gardiens de la raison*** : de mémoire (non vérifié), le livre enquête sur des militants « rationalistes » qui défendent des intérêts industriels au nom de la science. Si c'est exact, il touche directement `../repliques-medias/chantier-cartographie-sceptique.md`. Kagi en tire l'inverse (attendre d'eux une exigence de preuve forte) : à lire avant de conclure.
+- **Thierry Souccar** (LaNutrition.fr) : le plus proche de la thèse (vitamine D, doses officielles contestées), et le plus à vérifier : position sur la vaccination non examinée, liens commerciaux (maison d'édition, boutique) non déclarés.
+- **Québec** : les voix trouvées sont du côté sceptique : Le Pharmachien (Olivier Bernard, opposé aux multivitamines et aux oméga-3, visé par une campagne de harcèlement après avoir mis en cause la vitamine C injectable contre le cancer), Bernard Lavallée, le Détecteur de rumeurs de l'Agence Science-Presse (déjà candidat dans la cartographie sceptique). À verser plutôt dans la cartographie sceptique.
+- **Écartés (filtre 4)** : Casasnovas, Trotta, Tal Schaller, Crèvecoeur, Laïbi, Krusi, Depuydt. Jean-Dominique Michel : lié à Depuydt, sans preuve primaire de campagne antivaccins.
+- **Absents** : Suisse, associations EM/SFC, juristes de la santé, naturopathes, infirmières. Aucun lien trouvé avec Norwitz, Rucklidge ou la psychiatrie métabolique.
+
 ## Premiers pas
 
 1. ✅ Question Kagi de cartographie (ancre : Norwitz) : `kagi-2026-12-20-cartographie.md`.
