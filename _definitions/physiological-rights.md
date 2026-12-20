@@ -34,7 +34,7 @@ They rest on a simple but radical premise: **the human organism has quantifiable
     <ellipse cx="400" cy="280" rx="200" ry="78" fill="#2D6A4F" fill-opacity="0.78" stroke="#1B4332" stroke-width="2.5"/>
 
     <text x="200" y="42" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="22" font-weight="600" fill="#1C1A16">Right to food</text>
-    <text x="200" y="62" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="13" font-style="italic" fill="#4A4640">general frameworks · minimum floor</text>
+    <text x="200" y="62" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="13" font-style="italic" fill="#4A4640">all nutrients needed · none specified</text>
 
     <text x="600" y="42" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="22" font-weight="600" fill="#1C1A16">Right to health</text>
     <text x="600" y="62" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="13" font-style="italic" fill="#4A4640">obligation of means · care systems</text>

@@ -309,11 +309,11 @@ Origine : la passe Kagi francophone du 20 décembre (`_inbox/cartographie-passeu
 
 ### J1. La thèse sur les pages d'entrée
 Le fond est juste là où le site argumente (`_definitions/beyond-right-to-food.md`, `a-litigation-brief.md`, `the-instruments-already-exist.md` citent l'Observation générale 12 et « the dietary needs of individuals »). Reste à vérifier que la formule courte des pages d'entrée (accueil, À propos, Where to start, définition du droit physiologique) dit bien : le texte promet tous les nutriments nécessaires, ne dit pas qui mesure le besoin, et délègue ce besoin aux apports de référence.
-- [ ] 1. Relire les pages d'entrée et corriger la formule là où elle glisse.
+- [x] 1. Relire les pages d'entrée et corriger la formule là où elle glisse.
 - [ ] 2. Et ajouter une section qui cite l'Observation générale 12 et la fiche n° 34 contre nous, puis y répond (l'objection retournée en argument).
 - [ ] 3. Autre.
 
-Réponse :
+Réponse : 1 (20 décembre). Relecture : l'accueil est juste (« Its clinical specification does not »). Seul glissement trouvé : la légende du cercle « Right to food » dans le schéma de `_definitions/physiological-rights.md` (« general frameworks · minimum floor »). ✅ appliqué le 20 décembre : « all nutrients needed · none specified ». Pas de section sur l'objection.
 
 ### J2. Une page sur la carence fonction par fonction
 Une définition (`_definitions/`) : la carence se définit fonction par fonction ; la maladie de carence classique n'est que la première fonction à défaillir de façon visible ; « optimal » = absence de toutes les carences fonctionnelles. Appuis : Heaney 2003, « Long-latency deficiency disease » (doi:10.1093/ajcn/78.5.912, pas encore dans `_sources/` ; la fiche `heaney-2003` du site est un autre article) ; Ames 2006, triage (déjà dans `_sources/`) ; le choix de l'os comme seul critère pour la vitamine D (IOM 2011) ; exemples : cathelicidine et vitamine D (Gombart 2005, doi:10.1096/fj.04-3284com ; Liu 2006, déjà cité), dopamine β-hydroxylase et vitamine C. Lien juridique : c'est ce qui fait de l'apport de référence un plancher.
