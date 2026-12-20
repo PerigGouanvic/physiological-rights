@@ -317,11 +317,11 @@ Réponse : 1 (20 décembre). Relecture : l'accueil est juste (« Its clinical sp
 
 ### J2. Une page sur la carence fonction par fonction
 Une définition (`_definitions/`) : la carence se définit fonction par fonction ; la maladie de carence classique n'est que la première fonction à défaillir de façon visible ; « optimal » = absence de toutes les carences fonctionnelles. Appuis : Heaney 2003, « Long-latency deficiency disease » (doi:10.1093/ajcn/78.5.912, pas encore dans `_sources/` ; la fiche `heaney-2003` du site est un autre article) ; Ames 2006, triage (déjà dans `_sources/`) ; le choix de l'os comme seul critère pour la vitamine D (IOM 2011) ; exemples : cathelicidine et vitamine D (Gombart 2005, doi:10.1096/fj.04-3284com ; Liu 2006, déjà cité), dopamine β-hydroxylase et vitamine C. Lien juridique : c'est ce qui fait de l'apport de référence un plancher.
-- [ ] 1. Oui, nouvelle page de définition.
+- [x] 1. Oui, nouvelle page de définition.
 - [ ] 2. Plutôt une entrée de glossaire.
 - [ ] 3. Plutôt une section dans une page existante (laquelle ?).
 
-Réponse :
+Réponse : 1 (20 décembre). 🕓 décidé, à appliquer quand les sources seront lues : Heaney 2003 et Gombart 2005 ne sont pas en accès libre (PDF demandés à Perig) ; Ames 2006 est lisible en entier sur PMC (PMC1693790).
 
 ### J3. Le vocabulaire du site
 Le site emploie « subclinical » (58 fois), « insufficien… » (80) et « optimal » (93), qui portent la dichotomie. Exemples : `_rights/vitamin-c.md` l. 33 (« Designed to prevent overt scurvy, not to optimize physiology ») ; `_rights/folate.md` l. 50 (« biologically insufficient to sustain optimal metabolism »). À l'inverse, `_rights/vitamin-e.md` l. 120 dit déjà « The definition of "deficiency" is too narrow ».
