@@ -12,7 +12,7 @@ related:
   url: /critique/ferritin-24-a-model-case/
 - title: No One Is Coming
   url: /editorials/no-one-is-coming/
-- title: Right to Optimal Hormonal Levels
+- title: Right to Adequate Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 status: published
 title: The Tragedy of Diagnosis

@@ -16,7 +16,7 @@ The [glutathione page](/rights/glutathione/) argues from this that adequate glut
 
 ### See also
 - [Right to Adequate Glutathione](/rights/glutathione/)
-- [Right to Optimal Vitamin E Status (Full Spectrum)](/rights/vitamin-e/)
+- [Right to Adequate Vitamin E Status (Full Spectrum)](/rights/vitamin-e/)
 - [Right to Adequate Vitamin C Status](/rights/vitamin-c/)
 - [Validated biomarkers of oxidative stress exist. None of them is in your standard blood panel.](/did-you-know/oxidative-stress-biomarkers-exist-but-absent-from-care/)
 - [Energy metabolism](/glossary/energy-metabolism/), [Cofactor](/glossary/cofactor/), [Cell membranes](/glossary/cell-membranes/)

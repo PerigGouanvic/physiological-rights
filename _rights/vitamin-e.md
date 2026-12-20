@@ -10,16 +10,16 @@ name: Vitamin E (complete family)
 related:
 - title: Right to Adequate Folate Levels
   url: /rights/folate/
-- title: Right to Optimal Thiamine (Vitamin B1) Status
+- title: Right to Adequate Thiamine (Vitamin B1) Status
   url: /rights/thiamine-b1/
-- title: Right to Optimal Omega-3 Status (EPA/DHA)
+- title: Right to Adequate Omega-3 Status (EPA/DHA)
   url: /rights/omega-3/
-- title: Right to Optimal Riboflavin (Vitamin B2) Status
+- title: Right to Adequate Riboflavin (Vitamin B2) Status
   url: /rights/riboflavin-b2/
 researchers: Maret Traber · Barrie Tan · Chandan K. Sen · Qing Jiang
 severity: high
 status: published
-title: Right to Optimal Vitamin E Status (Full Spectrum)
+title: Right to Adequate Vitamin E Status (Full Spectrum)
 ---
 
 # The Vitamin Es: The Silent Epidemic of a Poorly Defined Deficiency
@@ -101,7 +101,7 @@ This erroneous conclusion had a devastating effect on public and medical percept
 
 CDC/NHANES data (2003–2006), analysed by researchers from DSM, a vitamin manufacturer, and from Cornell University, show the share of adults below the adequacy threshold of 30 µmol/L:{% include cite.html id="mcburney-2015" ex="table,abstract" %}
 
-| Age group | Suboptimal status, diet alone | Suboptimal status, diet + supplements |
+| Age group | Below 30 µmol/L, diet alone | Below 30 µmol/L, diet + supplements |
 |---|---|---|
 | 20–30 years | **93%** | 79% |
 | 31–50 years | **81%** | 54% |
@@ -117,7 +117,7 @@ The standard references maintain that clinical vitamin E deficiency is "rare" in
 
 The problem is twofold:
 
-1. **The definition of "deficiency" is too narrow.** The clinical deficiency threshold (< 5 mcg/mL or < 12 µmol/L) captures only frank cases with manifest neuropathy and haemolysis. The adequacy threshold (30 µmol/L), associated with lowest mortality risk in the ATBC study, is much higher, and most of the population sits between the two, in a "subclinical" zone that nobody monitors.{% include cite.html id="mcburney-2015" ex="abstract" %}{% include cite.html id="wright-2006" ex="abstract" %}
+1. **The definition of "deficiency" is too narrow.** The clinical deficiency threshold (< 5 mcg/mL or < 12 µmol/L) captures only frank cases with manifest neuropathy and haemolysis. The adequacy threshold (30 µmol/L), associated with lowest mortality risk in the ATBC study, is much higher, and most of the population sits between the two, deficient by the adequacy threshold, in a zone that nobody monitors.{% include cite.html id="mcburney-2015" ex="abstract" %}{% include cite.html id="wright-2006" ex="abstract" %}
 
 2. **Only alpha-tocopherol is measured.** No population survey measures gamma-tocopherol, delta-tocopherol, or any tocotrienol. "Vitamin E deficiency" as defined structurally excludes any deficiency in the other seven members of the family.
 

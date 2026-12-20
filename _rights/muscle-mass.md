@@ -12,7 +12,7 @@ name: Muscle Mass
 related:
 - title: 'Sarcopenic Obesity: The Strength They Measure, the Mass They Miss'
   url: /critique/strength-they-measure-mass-they-miss/
-- title: Right to Optimal Hormonal Levels
+- title: Right to Adequate Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 - title: All Medicine Is Preventive
   url: /definitions/all-medicine-is-preventive/

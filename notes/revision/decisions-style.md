@@ -13,6 +13,7 @@ Ce fichier note ce que Perig a tranché une fois pour toutes. Une décision n'y 
 - Sécurité : une page transversale sur la réplétion sûre, pas d'encadré standard sur chaque fiche Rights (16 décembre 2026, questionnaire A5).
 - Pas de règle générale imposant de citer la prudence des sources telle quelle (16 décembre 2026, questionnaire A6).
 - La page fondatrice de la médecine fondée sur les droits (RBM) s'écrit après le lot 1 des éditoriaux (16 décembre 2026, questionnaire A4).
+- Vocabulaire de la carence (20 décembre 2026, questionnaire J3) : la carence se définit fonction par fonction. « Subclinical deficiency/insufficiency » et « insufficiency » au sens d'un stade atténué deviennent « deficiency », en nommant ce qui la montre (« biochemical deficiency », « deficiency that serum tests miss ») ou la fonction touchée ; « classic deficiency disease » est réservé au scorbut, au béribéri, au rachitisme, etc. « Optimal » devient « adequate », au sens de « suffisant pour chaque fonction qui en dépend » (le mot de l'article 11 du Pacte et de l'Observation générale 12). Titres des fiches : « Right to Adequate… » partout, adresses inchangées. On ne touche ni aux citations, ni aux catégories nommées par une source (seuils d'une étude, terme de Pauling), ni aux termes médicaux (« pancreatic insufficiency », « subclinical hypothyroidism », « subclinical inflammation »), ni aux sens ordinaires (« insufficient evidence »).
 
 ## À trancher
 

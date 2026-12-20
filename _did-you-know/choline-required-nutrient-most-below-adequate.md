@@ -36,4 +36,4 @@ Nothing. Ordinary blood panels do not include choline, betaine, or phosphatidylc
 
 ---
 
-*This entry is a companion to [Right to Optimal Choline Status](/rights/choline/).*
+*This entry is a companion to [Right to Adequate Choline Status](/rights/choline/).*

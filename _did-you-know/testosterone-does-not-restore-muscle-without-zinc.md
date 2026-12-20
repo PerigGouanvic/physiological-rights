@@ -39,4 +39,4 @@ The zinc-finger DNA-binding domain of the androgen receptor is shared, in simila
 
 ---
 
-*This entry is a companion to [AI as Mirror: What Medical Information Cannot Say About Zinc](/critique/ai-mirror-medical-information-zinc/) and to fiches on [muscle mass](/rights/muscle-mass/) and [optimal hormonal levels](/rights/optimal-hormonal-levels/).*
+*This entry is a companion to [AI as Mirror: What Medical Information Cannot Say About Zinc](/critique/ai-mirror-medical-information-zinc/) and to fiches on [muscle mass](/rights/muscle-mass/) and [adequate hormonal levels](/rights/optimal-hormonal-levels/).*

@@ -37,4 +37,4 @@ Serum glutathione is a small fraction of total body glutathione, most of which s
 
 ---
 
-*This entry is a companion to [Right to Optimal Glutathione Status](/rights/glutathione/) and to the framework on [conditionally essential nutrients](/critique/one-missing-letter/).*
+*This entry is a companion to [Right to Adequate Glutathione Status](/rights/glutathione/) and to the framework on [conditionally essential nutrients](/critique/one-missing-letter/).*

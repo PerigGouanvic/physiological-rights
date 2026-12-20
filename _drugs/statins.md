@@ -11,7 +11,7 @@ related:
   url: /rights/coenzyme-q10/
 - title: Right to Measure Insulin
   url: /rights/insulin/
-- title: Right to Optimal Hormonal Levels
+- title: Right to Adequate Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 - title: Right to Adequate Glutathione
   url: /rights/glutathione/
@@ -74,7 +74,7 @@ Cholesterol is not only a cardiovascular risk marker. It is the substrate of eve
 
 Mary Schooling and colleagues tested the a priori hypothesis that statins lower testosterone in a meta-analysis of placebo-controlled trials. In five trials of 501 men, mostly middle-aged with high cholesterol, statins lowered testosterone by 0.66 nmol/L; in six trials of young women with polycystic ovary syndrome, by 0.40 nmol/L. Their conclusion turns the side-effect into a question about the drug itself: *"Statins may partially operate by lowering testosterone."*{% include cite.html id="schooling-2013" ex="abstract" %}
 
-The mean fall is small. Sniderman and Thanassoulis, commenting, pointed out what a mean hides: if the response is as dispersed as the LDL response is, *"more extreme changes in plasma testosterone level will occur in an important number of people who take statins"*, and no published summary can say who.{% include cite.html id="sniderman-2013" ex="averages" %} This is where the drug page meets [Right to Optimal Hormonal Levels](/rights/optimal-hormonal-levels/): a man whose total testosterone sits low in a reference range drawn from older men, on a drug that lowers it further on average, has two reasons for his level to be read as normal, and no reason in the protocol for it to be measured.
+The mean fall is small. Sniderman and Thanassoulis, commenting, pointed out what a mean hides: if the response is as dispersed as the LDL response is, *"more extreme changes in plasma testosterone level will occur in an important number of people who take statins"*, and no published summary can say who.{% include cite.html id="sniderman-2013" ex="averages" %} This is where the drug page meets [Right to Adequate Hormonal Levels](/rights/optimal-hormonal-levels/): a man whose total testosterone sits low in a reference range drawn from older men, on a drug that lowers it further on average, has two reasons for his level to be read as normal, and no reason in the protocol for it to be measured.
 
 Vitamin D, synthesized in skin from a cholesterol precursor, is the obvious next question. No source this resource could verify settles whether statins change vitamin D status in either direction, and the page leaves it there.
 
@@ -116,7 +116,7 @@ On the clinical side, Peter Langsjoen's cardiology practice reported fifty conse
 | Selenoproteins (glutathione peroxidases, selenoprotein N) | Isopentenylation of the selenocysteine tRNA | Cell culture and hypothesis only{% include cite.html id="kromer-2009" ex="abstract" %}{% include cite.html id="moosmann-2004" ex="abstract" %} | [Glutathione](/rights/glutathione/) (for GPx) |
 | Vitamin K2 (MK-4) | GGPP is the substrate of UBIAD1{% include cite.html id="schumacher-2015" ex="ubiad1" %} | Mouse, kidney only{% include cite.html id="harshman-2019" ex="abstract" %}; clinical meaning a hypothesis{% include cite.html id="okuyama-2015" ex="abstract" %} | – |
 | Heme A | Farnesyl side chain | Hypothesis{% include cite.html id="okuyama-2015" ex="abstract" %} | – |
-| Testosterone | Cholesterol as steroid substrate | Meta-analysis of RCTs, small mean fall{% include cite.html id="schooling-2013" ex="abstract" %} | [Optimal hormonal levels](/rights/optimal-hormonal-levels/) |
+| Testosterone | Cholesterol as steroid substrate | Meta-analysis of RCTs, small mean fall{% include cite.html id="schooling-2013" ex="abstract" %} | [Adequate hormonal levels](/rights/optimal-hormonal-levels/) |
 | Insulin sensitivity and secretion | Mechanism unsettled | Diabetes: meta-analysis of RCTs{% include cite.html id="sattar-2010" ex="abstract" %}; insulin indices: cohort{% include cite.html id="cederberg-2015" ex="abstract" %} | [Insulin](/rights/insulin/) |
 
 Magnesium sits on the other side of the same enzyme: Schwalfenberg and Genuis describe it as *"a HMG-CoA reductase controller rather than an inhibitor"*, which is one reason the [magnesium page](/rights/magnesium/) keeps meeting statins.{% include cite.html id="schwalfenberg-2017" ex="hmg" %}

@@ -1,23 +1,23 @@
 ---
 category: vitamin
-description: 'The right to an optimal riboflavin status: recognition of widespread
-  subclinical deficiency and its role in mitochondrial function, FAD/FMN cofactor
-  production, and MTHFR enzyme activity.'
+description: 'The right to an adequate riboflavin status: recognition of widespread
+  riboflavin deficiency, rarely measured, and of its role in mitochondrial function,
+  FAD/FMN cofactor production, and MTHFR enzyme activity.'
 last_revised: November 2026
 layout: default
 name: Vitamin B2 (riboflavin)
 related:
 - title: Right to Adequate Folate Levels
   url: /rights/folate/
-- title: Right to Optimal Thiamine (Vitamin B1) Status
+- title: Right to Adequate Thiamine (Vitamin B1) Status
   url: /rights/thiamine-b1/
-- title: Right to Optimal Vitamin E Status (Full Spectrum)
+- title: Right to Adequate Vitamin E Status (Full Spectrum)
   url: /rights/vitamin-e/
-- title: Right to Optimal Omega-3 Status (EPA/DHA)
+- title: Right to Adequate Omega-3 Status (EPA/DHA)
   url: /rights/omega-3/
 researchers: Helene McNulty · Anne Molloy · Annet Bosch · Henry Houlden
 status: published
-title: Right to Optimal Riboflavin (Vitamin B2) Status
+title: Right to Adequate Riboflavin (Vitamin B2) Status
 ---
 
 # Vitamin B2 (riboflavin): the mirage of safety
@@ -26,7 +26,7 @@ title: Right to Optimal Riboflavin (Vitamin B2) Status
 
 Riboflavin is the precursor of two fundamental coenzymes: **FMN** (flavin mononucleotide) and **FAD** (flavin adenine dinucleotide). These two molecules participate in dozens of oxidation-reduction reactions in the mitochondria, the respiratory chain, the synthesis of steroid hormones, iron mobilisation, and the folate cycle.{% include cite.html id="mosegaard-2020" ex="abstract" %}{% include cite.html id="mcnulty-2023" ex="abstract" %}
 
-Imagine it this way: a cellular assembly line where workers must constantly deposit and collect loads (electrons) from one station to another. B2 is this universal shuttle worker. If it is missing from its post, **the entire production line slows**, without any specific alarm going off, because each station adapts as best it can. This is exactly what makes subclinical B2 deficiency so difficult to spot.{% include cite.html id="mcnulty-2023" ex="abstract" %}
+Imagine it this way: a cellular assembly line where workers must constantly deposit and collect loads (electrons) from one station to another. B2 is this universal shuttle worker. If it is missing from its post, **the entire production line slows**, without any specific alarm going off, because each station adapts as best it can. This is exactly what makes B2 deficiency without the classic signs so difficult to spot.{% include cite.html id="mcnulty-2023" ex="abstract" %}
 
 ---
 
@@ -34,7 +34,7 @@ Imagine it this way: a cellular assembly line where workers must constantly depo
 
 Riboflavin was isolated in 1926–1933 (independently by Warburg, Kuhn, and several teams), and *ariboflavinosis* (the clinical form of deficiency) was already well described in the 1940s.{% include cite.html id="mcnulty-2023" ex="abstract" %}
 
-After flour fortification in the 1950s–60s, Western health authorities classified the problem as "solved." Yet surveys in the following decades continued to document a persistent prevalence of subclinical deficiency in affluent countries: data largely ignored.{% include cite.html id="powers-2011" ex="abstract" %}
+After flour fortification in the 1950s–60s, Western health authorities classified the problem as "solved." Yet surveys in the following decades continued to document a persistent prevalence of biochemical deficiency in affluent countries: data largely ignored.{% include cite.html id="powers-2011" ex="abstract" %}
 
 In **2020**, a major review in the *International Journal of Molecular Sciences* concluded:
 
@@ -180,7 +180,7 @@ For people unknowingly carrying an MTHFR variant, or simply following a modern d
 > *"A latent subclinical riboflavin deficiency can result in a significant clinical phenotype when combined with inborn genetic disturbances or environmental and physiological factors like infections, exercise, diet, aging and pregnancy."*
 > — Mosegaard and colleagues, *International Journal of Molecular Sciences*, 2020{% include cite.html id="mosegaard-2020" ex="abstract" %}
 
-Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an optimal riboflavin status**: the right to recognition of subclinical deficiency, to relevant tests including EGRAC, and to safe, low-cost supplementation strategies to correct a deficit that, today, hides in plain sight.
+Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an adequate riboflavin status**: the right to recognition of deficiency short of the classic signs, to relevant tests including EGRAC, and to safe, low-cost supplementation strategies to correct a deficit that, today, hides in plain sight.
 
 ---
 

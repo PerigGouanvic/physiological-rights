@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Subclinical magnesium deficiency is a public health crisis"
+title: "Magnesium deficiency that serum tests miss is a public health crisis"
 short_form: "Subclinical magnesium deficiency increases the risk of numerous types of cardiovascular disease, costs nations around the world an incalculable amount in healthcare costs and suffering, and should be considered a public health crisis. Those are not campaign words. They are the words of a peer-reviewed 2018 paper in Open Heart."
 tags:
   - magnesium
@@ -14,7 +14,7 @@ description: "James DiNicolantonio and colleagues wrote in Open Heart (BMJ) in 2
 
 # Did you know…
 
-**Subclinical magnesium deficiency is not a fringe supplement-industry claim. It is the subject of a peer-reviewed statement in a BMJ journal that names it a public health crisis.** The paper was published in 2018. In 2024, a modelling study of intakes in *The Lancet Global Health* estimated, and a 2025 review repeated, that 2.4 billion people, 31% of the world's population, still do not meet the recommended magnesium intake from food.{% include cite.html id="passarelli-2024" ex="findings,methods" %}{% include cite.html id="zhang-zhao-2025" ex="prevalence" %}
+**Magnesium deficiency that serum tests miss is not a fringe supplement-industry claim. It is the subject of a peer-reviewed statement in a BMJ journal that names it a public health crisis.** The paper was published in 2018. In 2024, a modelling study of intakes in *The Lancet Global Health* estimated, and a 2025 review repeated, that 2.4 billion people, 31% of the world's population, still do not meet the recommended magnesium intake from food.{% include cite.html id="passarelli-2024" ex="findings,methods" %}{% include cite.html id="zhang-zhao-2025" ex="prevalence" %}
 
 ## The claim, in the words of a peer-reviewed BMJ paper
 
@@ -40,4 +40,4 @@ The 2018 paper called it a public health crisis. No national screening policy ha
 
 ---
 
-*This entry is a companion to [Right to Optimal Magnesium Status](/rights/magnesium/).*
+*This entry is a companion to [Right to Adequate Magnesium Status](/rights/magnesium/).*

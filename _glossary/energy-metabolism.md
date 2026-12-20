@@ -17,6 +17,6 @@ ATP is not used on its own. **"Most of the ATP within cells is found as Mg-ATP c
 ### See also
 - [Right to Adequate Coenzyme Q10](/rights/coenzyme-q10/)
 - [Right to Adequate Magnesium Levels](/rights/magnesium/)
-- [Right to Optimal Thiamine (Vitamin B1) Status](/rights/thiamine-b1/)
+- [Right to Adequate Thiamine (Vitamin B1) Status](/rights/thiamine-b1/)
 - [NAD+ declines with age, but not uniformly across tissues](/did-you-know/nad-decline-tissue-specific/)
 - [Cofactor](/glossary/cofactor/), [Oxidative stress](/glossary/oxidative-stress/), [Mevalonate pathway](/glossary/mevalonate-pathway/)

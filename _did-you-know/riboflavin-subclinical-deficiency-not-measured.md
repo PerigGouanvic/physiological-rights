@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Riboflavin subclinical deficiency is widespread, including in high-income countries"
-short_form: "Subclinical riboflavin deficiency is much more widespread than official reports suggest, including in high-income countries, because the biomarkers are almost never measured. A Canadian survey found 40% biochemical deficiency in young women with theoretically adequate dietary intake."
+title: "Riboflavin deficiency is widespread, including in high-income countries"
+short_form: "Biochemical riboflavin deficiency is much more widespread than official reports suggest, including in high-income countries, because the biomarkers are almost never measured. A Canadian survey found 40% biochemical deficiency in young women with theoretically adequate dietary intake."
 tags:
   - riboflavin
   - b2
@@ -14,7 +14,7 @@ description: "The Annual Review of Nutrition wrote in 2023 that subclinical ribo
 
 # Did you know…
 
-**Subclinical riboflavin deficiency is much more widespread than public-health data suggests, especially in high-income countries.** The reason is not that the deficiency is well-managed. It is that riboflavin biomarkers are almost never measured in human studies, so the deficit does not appear in the data that guide policy.
+**Biochemical riboflavin deficiency is much more widespread than public-health data suggests, especially in high-income countries.** The reason is not that the deficiency is well-managed. It is that riboflavin biomarkers are almost never measured in human studies, so the deficit does not appear in the data that guide policy.
 
 ## The claim, in the words of the Annual Review of Nutrition
 
@@ -44,4 +44,4 @@ There is a further level. As the National Organization for Rare Disorders descri
 
 ---
 
-*This entry is a companion to [Right to Optimal Riboflavin (B2) Status](/rights/riboflavin-b2/).*
+*This entry is a companion to [Right to Adequate Riboflavin (B2) Status](/rights/riboflavin-b2/).*

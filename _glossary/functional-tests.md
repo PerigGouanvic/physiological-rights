@@ -17,8 +17,8 @@ A blood level says how much of a vitamin is circulating. A **functional test** a
 [Behind Every Test, an Industry](/critique/behind-every-test-an-industry/) and [The Hunger We Don't See](/critique/the-hunger-we-dont-see/) argue that these tests exist but are rarely ordered in ordinary practice.
 
 ### See also
-- [Right to Optimal Riboflavin (Vitamin B2) Status](/rights/riboflavin-b2/)
-- [Right to Optimal Thiamine (Vitamin B1) Status](/rights/thiamine-b1/)
+- [Right to Adequate Riboflavin (Vitamin B2) Status](/rights/riboflavin-b2/)
+- [Right to Adequate Thiamine (Vitamin B1) Status](/rights/thiamine-b1/)
 - [The standard serum B12 test is late, insensitive, and unspecific for deficiency](/did-you-know/b12-serum-test-late-insensitive/)
 - [Methylation](/glossary/methylation/)
 - [Sensitivity, specificity, false negatives](/glossary/test-accuracy/)

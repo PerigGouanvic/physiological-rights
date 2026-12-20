@@ -1,6 +1,6 @@
 ---
 category: vitamin
-description: 'The right to an optimal thiamine status: recognition of functional deficiency
+description: 'The right to an adequate thiamine status: recognition of functional deficiency
   beyond frank beriberi, including high-dose thiamine therapy for conditions such
   as dysautonomia and Parkinson''s disease.'
 last_revised: November 2026
@@ -13,16 +13,16 @@ related:
   url: /drugs/metformin/
 - title: Right to Adequate Folate Levels
   url: /rights/folate/
-- title: Right to Optimal Vitamin E Status (Full Spectrum)
+- title: Right to Adequate Vitamin E Status (Full Spectrum)
   url: /rights/vitamin-e/
-- title: Right to Optimal Riboflavin (Vitamin B2) Status
+- title: Right to Adequate Riboflavin (Vitamin B2) Status
   url: /rights/riboflavin-b2/
-- title: Right to Optimal Omega-3 Status (EPA/DHA)
+- title: Right to Adequate Omega-3 Status (EPA/DHA)
   url: /rights/omega-3/
 researchers: Derrick Lonsdale · Chandler Marrs · Elliot Overton · Hans-Peter Hammes
   · Gary E. Gibson
 status: published
-title: Right to Optimal Thiamine (Vitamin B1) Status
+title: Right to Adequate Thiamine (Vitamin B1) Status
 ---
 
 # Thiamine deficiency: the silent epidemic of the modern world
@@ -39,7 +39,7 @@ More concretely: thiamine is the limiting cofactor of three fundamental enzymes 
 
 Thiamine deficiency has been known since the era of beriberi linked to polished rice, documented from the late 19th century in Asia.
 
-From the 1970s–2000s, Dr Derrick Lonsdale published dozens of papers showing that subclinical thiamine deficiency is widespread in the United States and linked to behavioural disorders, developmental problems, and chronic disease, while remaining largely ignored.{% include cite.html id="lonsdale-2006" ex="abstract" %}
+From the 1970s–2000s, Dr Derrick Lonsdale published dozens of papers showing that thiamine deficiency without the classic signs of beriberi is widespread in the United States and linked to behavioural disorders, developmental problems, and chronic disease, while remaining largely ignored.{% include cite.html id="lonsdale-2006" ex="abstract" %}
 
 In 2021, a review in *Nutrients* by Chandler Marrs and Derrick Lonsdale (*Hiding in Plain Sight: Modern Thiamine Deficiency*) pointed out that the NIH itself states that no current data on thiamine deficiency rates in the United States are available, not because the problem has been resolved, but because thiamine is not being measured.{% include cite.html id="marrs-lonsdale-2021" ex="rare" %}
 
@@ -171,7 +171,7 @@ Thiamine combines three rare properties: high safety even at elevated doses, ver
 
 > *"Treatment with intravenous thiamine resulted in partial or complete recovery from the symptoms (cardiac, neurologic, and metabolic disorders) for most patients."* — Gomes and colleagues, 2021{% include cite.html id="gomes-2021" ex="abstract" %}
 
-Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an optimal thiamine status**: the right to recognition of subclinical deficiency, access to relevant tests where available, access to the specific derivatives whose trial base has been accumulating for twenty years, and safe, low-cost supplementation strategies to correct a deficit that today is, quite literally, hiding in plain sight.
+Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an adequate thiamine status**: the right to recognition of deficiency short of beriberi, access to relevant tests where available, access to the specific derivatives whose trial base has been accumulating for twenty years, and safe, low-cost supplementation strategies to correct a deficit that today is, quite literally, hiding in plain sight.
 
 ---
 

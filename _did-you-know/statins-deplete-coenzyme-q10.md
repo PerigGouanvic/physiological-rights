@@ -30,4 +30,4 @@ The vast majority of statin prescriptions in ordinary primary care are issued wi
 
 ---
 
-*This entry is a companion to [Right to Optimal Coenzyme Q10 Status](/rights/coenzyme-q10/).*
+*This entry is a companion to [Right to Adequate Coenzyme Q10 Status](/rights/coenzyme-q10/).*

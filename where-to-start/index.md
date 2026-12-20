@@ -17,7 +17,7 @@ last_revised: "July 2026"
 
 The resource is divided into a set of stable collections, each with its own list page and a distinct editorial function.
 
-- **[Rights](/rights/)** are the central form. Each entry is a full-length article devoted to a single nutrient or physiological parameter (magnesium, potassium, iron, folate, choline, glutathione, coenzyme Q10, riboflavin B2, vitamin E, omega-3, optimal hormonal levels, muscle mass, and the list is growing). Every entry follows the same structure: historical context, the researchers who named the deficit, a critique of the current thresholds, the mechanism, the associated conditions, and a referenced bibliography. If you take away one collection from the resource, it is this one.
+- **[Rights](/rights/)** are the central form. Each entry is a full-length article devoted to a single nutrient or physiological parameter (magnesium, potassium, iron, folate, choline, glutathione, coenzyme Q10, riboflavin B2, vitamin E, omega-3, adequate hormonal levels, muscle mass, and the list is growing). Every entry follows the same structure: historical context, the researchers who named the deficit, a critique of the current thresholds, the mechanism, the associated conditions, and a referenced bibliography. If you take away one collection from the resource, it is this one.
 - **[Definitions](/definitions/)** hold the conceptual ground: what a physiological right is, how it relates to the right to food and the right to health, which international instruments already carry the doctrine, what a litigation brief for the right would look like, and what philosophical footing is being assumed.
 - **[Critique](/critique/)** develops the transversal disagreements with the mainstream frame: how reference ranges are constructed on a depleted population, why "balanced diet" is an ambiguous phrase, why the pharmacological-versus-vitamin dose split tracks the syringe more than the physiology, and what a supplement label is legally forbidden to say. It also carries two composite model cases (Jane, ferritin 24; John, 68, an early Alzheimer's diagnosis) that walk a specific claim through a specific consultation.
 - **[Editorials](/editorials/)** are the argumentative pieces: political framings, positions taken, and the register in which the resource speaks directly rather than exposes doctrine.
@@ -45,7 +45,7 @@ The doctrinal path. It starts at the term (what claim is actually being made), m
 For the physician, biologist, or health worker arriving with the standard evidence-based-medicine formation and encountering the fundamental disagreement this resource carries. The path names the epistemological divergence first, then follows its consequences down to the reference range and the individual substrate.
 
 1. [Rights-based vs Evidence-based Medicine](/definitions/rights-based-vs-evidence-based/). The ground of the disagreement, and why it is structural rather than adversarial.
-2. [Calibrated for Nothing](/critique/calibrated-for-nothing/). How reference ranges were constructed on a subclinically depleted population, such that "normal" describes depletion.
+2. [Calibrated for Nothing](/critique/calibrated-for-nothing/). How reference ranges were constructed on a depleted population, such that "normal" describes depletion.
 3. [Magnesium](/rights/magnesium/). The archetypal `Rights` entry: history, named clinicians, thresholds critiqued, mechanism, associated conditions.
 4. [Two Doses, One Molecule](/critique/two-doses-one-molecule/). The pharmacological-versus-vitamin dose split, and what it actually tracks.
 5. [The Ferritin Threshold](/editorials/the-ferritin-threshold/). A concrete threshold set below the level of function, and what happens to the patient behind it.
@@ -57,7 +57,7 @@ For the physician, biologist, or health worker arriving with the standard eviden
 The resource does not require that you be sick before it becomes relevant. If you are attending to your own body, or to that of a parent, a child, or someone in your care, this is the path that starts from that stance and moves outward. The narrower case of the "normal" lab result alongside real symptoms is one branch of this path, not its whole.
 
 1. [Care of Self as Ground](/definitions/care-of-self-as-ground/). The philosophical footing this resource assumes.
-2. [The Textbook Body](/editorials/the-textbook-body/). Why the subclinical deficit is the ordinary case, not the rare one.
+2. [The Textbook Body](/editorials/the-textbook-body/). Why deficiency short of the classic syndrome is the ordinary case, not the rare one.
 3. [The Life We Call Normal](/editorials/the-life-we-call-normal/). What the diagnostic threshold hides about the population it screens.
 4. Then a specific right, according to what draws your attention: [Magnesium](/rights/magnesium/), [Potassium](/rights/potassium/), [Iron](/rights/iron/), [Folate](/rights/folate/), or the [full list](/rights/).
 

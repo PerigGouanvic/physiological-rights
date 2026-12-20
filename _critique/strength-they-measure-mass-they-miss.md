@@ -12,7 +12,7 @@ related:
   url: /rights/muscle-mass/
 - title: Interventions That Show Themselves
   url: /editorials/interventions-that-show-themselves/
-- title: Right to Optimal Hormonal Levels
+- title: Right to Adequate Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 - title: Calibrated for Nothing
   url: /critique/calibrated-for-nothing/

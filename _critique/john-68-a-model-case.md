@@ -40,7 +40,7 @@ Six parameters, which the memory clinic did not order, come back:
 - **Omega-3 Index (erythrocyte EPA + DHA)**: 3.4 %.
 - **Red-cell magnesium**: at the tenth percentile of the reference range, with serum magnesium normal.
 
-Each of these values is either below a widely-recognised functional threshold, or elevated in a direction that signals functional insufficiency of a related pathway. Not one of them is diseased in the axis of the diagnosis the memory clinic reached. Every one of them has independent literature linking it to cognitive decline in an elderly population.
+Each of these values is either below a widely-recognised functional threshold, or elevated in a direction that signals a functional deficit in a related pathway. Not one of them is diseased in the axis of the diagnosis the memory clinic reached. Every one of them has independent literature linking it to cognitive decline in an elderly population.
 
 The diagnosis was reached before any of these tests was ordered.
 
@@ -64,7 +64,7 @@ Homocysteine has been established as an independent risk factor for dementia by 
 
 The Oxford VITACOG trial, published by Smith and colleagues in *PLOS ONE* in 2010, randomised patients with mild cognitive impairment to a high-dose combination of B12, folate, and B6 or to placebo, for twenty-four months. In the treated group, the rate of whole-brain atrophy was reduced by roughly thirty percent, and the effect was larger, up to fifty-three percent, in patients whose baseline homocysteine was above 13 μmol/L{% include cite.html id="smith-2010" ex="abstract" %}. Douaud and colleagues reported in *PNAS* in 2013 that the same B-vitamin treatment substantially reduced grey matter atrophy in the Alzheimer's-vulnerable regions, with the effect confined to participants whose baseline homocysteine was above the median{% include cite.html id="douaud-2013" ex="abstract" %}. The cognitive outcomes of the same trial, published by de Jager and colleagues in the *International Journal of Geriatric Psychiatry* in 2012, showed stabilised executive function, and benefits on memory and global cognition among those with baseline homocysteine above the median{% include cite.html id="de-jager-2012" ex="abstract" %}.
 
-Serum B12 at 260 pg/mL is within the haematological reference range. The neurological reference range is different. The rise in methylmalonic acid above 300 nmol/L and homocysteine above 15 μmol/L in John's file is the biochemical signal of functional B12 insufficiency, regardless of what the serum measurement says. The correction is intramuscular hydroxocobalamin or oral methylcobalamin at a dose adequate to bring the metabolic markers into range, together with a form of folate the patient can convert. Neither was offered.
+Serum B12 at 260 pg/mL is within the haematological reference range. The neurological reference range is different. The rise in methylmalonic acid above 300 nmol/L and homocysteine above 15 μmol/L in John's file is the biochemical signal of B12 deficiency, regardless of what the serum measurement says. The correction is intramuscular hydroxocobalamin or oral methylcobalamin at a dose adequate to bring the metabolic markers into range, together with a form of folate the patient can convert. Neither was offered.
 
 The rights fiche on [folate](/rights/folate/) develops the metabolic argument in full.
 
@@ -80,7 +80,7 @@ TSH is a pituitary signal, not a peripheral tissue measurement. It is a good scr
 
 The literature on subclinical thyroid states and cognitive decline is contested, with negative trials in populations of unclear physiological homogeneity, but a fT3 at 2.4 pmol/L with an elevated reverse T3 is not a subclinical state on any physiologically-driven read. It is a state in which the tissue is not receiving what the pituitary thinks it is signalling. In an elderly patient with cognitive decline, the intervention is a trial of T3 substitution, alongside correction of the substrates (iron, selenium, zinc) on which conversion depends. It was not considered.
 
-The rights fiche on [optimal hormonal levels](/rights/optimal-hormonal-levels/) develops the argument that a TSH-only endocrinology fails a large class of symptomatic patients.
+The rights fiche on [adequate hormonal levels](/rights/optimal-hormonal-levels/) develops the argument that a TSH-only endocrinology fails a large class of symptomatic patients.
 
 ### Omega-3
 
@@ -102,7 +102,7 @@ The full argument is developed in the [magnesium](/rights/magnesium/) fiche.
 
 ## What the literature says about correcting several at once
 
-The single-nutrient trial is the paradigm of the industry-funded evidence base. It is not the paradigm of the biology. The biology is that a body run below sufficiency on six axes simultaneously is not a body whose function will be restored by correcting one axis in isolation. The mitochondria that cannot make enough ATP because thiamine, riboflavin, magnesium, and iron are each partially insufficient will not be made to work by correcting any one of these. The neuronal membrane that lacks DHA will not compensate for a homocysteine-elevated methylation cycle. Each correction unlocks its own step. The composite unlocks the whole system.
+The single-nutrient trial is the paradigm of the industry-funded evidence base. It is not the paradigm of the biology. The biology is that a body run below sufficiency on six axes simultaneously is not a body whose function will be restored by correcting one axis in isolation. The mitochondria that cannot make enough ATP because thiamine, riboflavin, magnesium, and iron are each partially deficient will not be made to work by correcting any one of these. The neuronal membrane that lacks DHA will not compensate for a homocysteine-elevated methylation cycle. Each correction unlocks its own step. The composite unlocks the whole system.
 
 The FINGER trial, reported by Ngandu and colleagues in *The Lancet* in 2015, tested a multi-domain intervention of diet, exercise, cognitive training, and vascular risk monitoring in at-risk elderly Finnish adults over two years. The composite intervention improved cognition in the primary outcome, in a population selected for being at risk of decline, by a small margin{% include cite.html id="ngandu-2015" ex="abstract" %}. The design was not a multi-parameter substrate correction of the kind John's file would require, but the direction of the effect and the biology it implicates are shared. The FINGER model has been extended into successor trials in China (MIND-China), the United States (US-POINTER), and other national settings.
 

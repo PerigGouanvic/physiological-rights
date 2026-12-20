@@ -42,7 +42,7 @@ Third, absence of that specific evidence was treated as a positive ground for wi
 
 ## The COVID demonstration
 
-The pandemic offered the clearest instance in living memory of the frame at work. Populations known to be at high risk of vitamin D insufficiency (people with darker pigmented skin, people with high body mass, people over seventy, people who spent long months indoors) were also disproportionately affected by severe COVID-19. The correlation was mechanistic before it was epidemiological. Vitamin D is required for the immune response to respiratory infection. The receptors are known. The pathways are known. The deficiencies were known and had been known for decades.
+The pandemic offered the clearest instance in living memory of the frame at work. Populations known to be at high risk of vitamin D deficiency (people with darker pigmented skin, people with high body mass, people over seventy, people who spent long months indoors) were also disproportionately affected by severe COVID-19. The correlation was mechanistic before it was epidemiological. Vitamin D is required for the immune response to respiratory infection. The receptors are known. The pathways are known. The deficiencies were known and had been known for decades.
 
 Two responses formed side by side.
 

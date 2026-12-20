@@ -46,7 +46,7 @@ The disclaimer, read literally, withholds from the reader the language that woul
 
 The word *deficiency* in this resource extends further than the disease-labels the regulator recognizes. It includes the classical states named in the older textbooks: scurvy, beriberi, pellagra, rickets, xerophthalmia. These are not historical curiosities. Their prevalence in the modern population is not zero, and the standard of care is largely blind to them.
 
-It also includes the functional deficits, the subclinical depletion, the tissue insufficiencies masked by normal serum tests, the failures of repletion that the standard of care ignores because the standard of care was calibrated for a subject who was never depleted. See [Two Doses, One Molecule](/critique/two-doses-one-molecule/) and [Calibrated for Nothing](/critique/calibrated-for-nothing/) for the reasoning that carries this extension.
+It also includes the functional deficits, the depletion below the classic signs, the tissue deficiencies masked by normal serum tests, the failures of repletion that the standard of care ignores because the standard of care was calibrated for a subject who was never depleted. See [Two Doses, One Molecule](/critique/two-doses-one-molecule/) and [Calibrated for Nothing](/critique/calibrated-for-nothing/) for the reasoning that carries this extension.
 
 The regulator's definition of deficiency stops at the frank clinical syndrome. The physiological definition starts earlier. Between the two lies most of the ground this resource covers.
 

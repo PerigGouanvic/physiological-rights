@@ -30,6 +30,6 @@ The editorial [No One Is Coming](/editorials/no-one-is-coming/) argues that publ
 
 - [Subclinical deficiency](/glossary/subclinical-deficiency/)
 - [Fortification](/glossary/fortification/)
-- [Right to optimal thiamine (vitamin B1) status](/rights/thiamine-b1/)
+- [Right to adequate thiamine (vitamin B1) status](/rights/thiamine-b1/)
 - [Recognised when it hinders, granted when it rescues](/critique/recognised-when-it-hinders/)
 - [Dietary reference values](/glossary/dietary-reference-values/)

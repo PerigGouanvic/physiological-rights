@@ -325,8 +325,8 @@ Réponse : 1 (20 décembre). 🕓 décidé, à appliquer quand les sources seron
 
 ### J3. Le vocabulaire du site
 Le site emploie « subclinical » (58 fois), « insufficien… » (80) et « optimal » (93), qui portent la dichotomie. Exemples : `_rights/vitamin-c.md` l. 33 (« Designed to prevent overt scurvy, not to optimize physiology ») ; `_rights/folate.md` l. 50 (« biologically insufficient to sustain optimal metabolism »). À l'inverse, `_rights/vitamin-e.md` l. 120 dit déjà « The definition of "deficiency" is too narrow ».
-- [ ] 1. Tout reprendre d'un coup (« carence fonctionnelle », « carence de [fonction] » au lieu de « subclinique » et « sous-optimal »).
+- [x] 1. Tout reprendre d'un coup (« carence fonctionnelle », « carence de [fonction] » au lieu de « subclinique » et « sous-optimal »).
 - [ ] 2. Reprendre page par page pendant la révision, avec une règle dans `decisions-style.md`.
 - [ ] 3. Garder les mots courants (le lecteur les cherche), mais renvoyer à la page J2 à leur première occurrence.
 
-Réponse :
+Réponse : 1, avec la règle validée le 20 décembre (inscrite dans `decisions-style.md`). ✅ appliqué le 20 décembre : passe sur 66 fichiers ; les cinq titres « Right to Optimal… » deviennent « Right to Adequate… » (adresses inchangées) ; entrée de glossaire `subclinical-deficiency` réécrite (schéma fonction par fonction, triage d'Ames) ; citations, catégories des sources et termes médicaux laissés tels quels. Build vérifié.

@@ -20,6 +20,6 @@ The same transport can fail for a vitamin. The [vitamin E page](/rights/vitamin-
 
 ### See also
 - [Right to Adequate Choline](/rights/choline/)
-- [Right to Optimal Vitamin E Status (Full Spectrum)](/rights/vitamin-e/)
+- [Right to Adequate Vitamin E Status (Full Spectrum)](/rights/vitamin-e/)
 - [Statins: what they take, and what is owed](/drugs/statins/)
 - [Cell membranes](/glossary/cell-membranes/), [Mevalonate pathway](/glossary/mevalonate-pathway/), [Methylation](/glossary/methylation/)

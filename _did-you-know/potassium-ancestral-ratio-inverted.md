@@ -34,4 +34,4 @@ The top dietary sources of potassium (potatoes, beans, spinach, avocados, banana
 
 ---
 
-*This entry is a companion to [Right to Optimal Potassium Status](/rights/potassium/) and to its section on [the false negative of serum potassium](/rights/potassium/#a-false-negative-by-construction).*
+*This entry is a companion to [Right to Adequate Potassium Status](/rights/potassium/) and to its section on [the false negative of serum potassium](/rights/potassium/#a-false-negative-by-construction).*

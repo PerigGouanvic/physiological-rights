@@ -22,7 +22,7 @@ Guarantee free and systematic access to tests measuring essential physiological 
 Ensure public reimbursement of nutritional supplements and hormonal treatments necessary to correct measured physiological imbalances.
 
 ### 4. Training of Health Professionals
-Train physicians and other health professionals to recognise the importance of optimal physiological parameters and to adopt a proactive approach to prevention and correction of imbalances.
+Train physicians and other health professionals to recognise the importance of adequate physiological parameters and to adopt a proactive approach to prevention and correction of imbalances.
 
 ### 5. Research on Individualised Norms
 Fund research on individualised physiological norms, rather than simple population averages.

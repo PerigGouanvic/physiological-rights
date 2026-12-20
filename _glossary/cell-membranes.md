@@ -16,5 +16,5 @@ Because red blood cells are easy to sample, the fatty acid content of their memb
 
 ### See also
 - [Right to Adequate Choline](/rights/choline/)
-- [Right to Optimal Omega-3 Status (EPA/DHA)](/rights/omega-3/)
+- [Right to Adequate Omega-3 Status (EPA/DHA)](/rights/omega-3/)
 - [Receptors and transporters](/glossary/receptors-and-transporters/), [Omega-3 index](/glossary/omega-3-index/), [Lipoproteins](/glossary/lipoproteins/), [Oxidative stress](/glossary/oxidative-stress/)

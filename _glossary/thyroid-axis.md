@@ -16,11 +16,11 @@ Most of the T3 the tissues use is made outside the gland, by enzymes called **de
 
 **Free T4** and **free T3** are the fractions not bound to carrier proteins in the blood, the part available to tissues. **TPO antibodies** are directed against thyroid peroxidase, the enzyme the gland uses to build its hormone; they are the usual marker of Hashimoto's thyroiditis, an autoimmune disease of the gland.
 
-The [optimal hormonal levels page](/rights/optimal-hormonal-levels/) argues that TSH is "a signal about a signal about a hormone", and points out that free T3, reverse T3 and thyroid antibodies are not part of the routine panel in most jurisdictions. A normal TSH says the pituitary is satisfied with the T4 and T3 it senses; it does not by itself report how much T3 each tissue makes.
+The [adequate hormonal levels page](/rights/optimal-hormonal-levels/) argues that TSH is "a signal about a signal about a hormone", and points out that free T3, reverse T3 and thyroid antibodies are not part of the routine panel in most jurisdictions. A normal TSH says the pituitary is satisfied with the T4 and T3 it senses; it does not by itself report how much T3 each tissue makes.
 
 ### See also
 
-- [Right to optimal hormonal levels](/rights/optimal-hormonal-levels/)
+- [Right to adequate hormonal levels](/rights/optimal-hormonal-levels/)
 - [Without selenium, your body cannot convert T4 into active thyroid hormone](/did-you-know/selenium-deiodinase-t4-t3-conversion/)
 - [Reference range](/glossary/reference-range/)
 - [Cofactor](/glossary/cofactor/)

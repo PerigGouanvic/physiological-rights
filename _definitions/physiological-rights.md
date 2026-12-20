@@ -54,7 +54,7 @@ Physiological rights differ from the right to health in three structural ways:
 
 1. **Object**: The right to health concerns access to care systems. Physiological rights concern the actual biological state of the individual: measurable levels of nutrients, hormones, and vital substrates.
 2. **Standard of obligation**: The right to health imposes an *obligation of means* on States. Physiological rights impose an *obligation of results*: that each person's measurable parameters be brought within a range compatible with full function.
-3. **Threshold**: The right to health is typically triggered by pathology. Physiological rights are triggered by *deviation from physiological integrity*, including subclinical deficiencies that cause suffering and functional limitation without meeting disease classification criteria.
+3. **Threshold**: The right to health is typically triggered by pathology. Physiological rights are triggered by *deviation from physiological integrity*, including deficiencies that cause suffering and functional limitation without meeting the criteria of a classic deficiency disease.
 
 ## The Justiciability Argument
 

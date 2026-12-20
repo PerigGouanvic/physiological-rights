@@ -19,7 +19,7 @@ In the first nationally representative US measurement, **"Fifty-four percent of 
 Omega-6 and omega-3 fatty acids compete for the same enzymes and the same places in membranes, so their balance is also measured, in the diet or in a membrane profile. With a diet rich in omega-6, the conversion of the plant omega-3 ALA into the long-chain forms **"is reduced by 40 to 50%"**.{% include cite.html id="gerster-1998" ex="abstract" %} Simopoulos contrasts **"a ratio of omega-6 to omega-3 essential fatty acids (EFA) of approximately 1"** with Western diets, where **"the ratio is 15/1-16.7/1"**.{% include cite.html id="simopoulos-2002" ex="abstract" %} The [omega-3 page](/rights/omega-3/) presents the first figure as that of the diet on which humans evolved, and argues that the index is offered by commercial laboratories but ordered by no specialty as routine.
 
 ### See also
-- [Right to Optimal Omega-3 Status (EPA/DHA)](/rights/omega-3/)
+- [Right to Adequate Omega-3 Status (EPA/DHA)](/rights/omega-3/)
 - [The Tragedy of Diagnosis](/editorials/the-tragedy-of-diagnosis/)
 - [Blood compartments](/glossary/blood-compartments/)
 - [Cell membranes](/glossary/cell-membranes/)

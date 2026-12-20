@@ -18,5 +18,5 @@ The [folate page](/rights/folate/) argues that serum and even red-cell folate ca
 
 ### See also
 - [Right to Adequate Folate Levels](/rights/folate/)
-- [Right to Optimal Riboflavin (Vitamin B2) Status](/rights/riboflavin-b2/)
+- [Right to Adequate Riboflavin (Vitamin B2) Status](/rights/riboflavin-b2/)
 - [Methylation](/glossary/methylation/), [Genetic polymorphism](/glossary/genetic-polymorphism/), [Fortification](/glossary/fortification/)

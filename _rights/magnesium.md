@@ -173,7 +173,7 @@ Their 2017 review, *The Importance of Magnesium in Clinical Healthcare*, demonst
 
 ### The MaGNet Network: Reference values are wrong
 
-The international MaGNet network demonstrated that current thresholds (often 0.70–0.75 mmol/L) are **too low** to detect subclinical deficit. Their recommendation, published by Rosanoff and colleagues in the *European Journal of Nutrition* (2022):
+The international MaGNet network demonstrated that current thresholds (often 0.70–0.75 mmol/L) are **too low** to detect much of the deficiency. Their recommendation, published by Rosanoff and colleagues in the *European Journal of Nutrition* (2022):
 
 > *"Widely varying serum magnesium reference ranges render our use of this important medical tool imprecise, minimizing impacts of low magnesium status or hypomagnesemia as a marker of disease risk."*{% include cite.html id="rosanoff-2022" ex="conclusion,results" %}
 

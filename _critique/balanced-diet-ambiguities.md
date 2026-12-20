@@ -31,7 +31,7 @@ For example, a "balanced" diet may be insufficient to correct vitamin D deficien
 
 ### 2. Balance does not guarantee adequacy
 
-A diet can appear varied and balanced while remaining insufficient to reach optimal physiological levels of certain nutrients. Many individuals follow a "balanced" diet while presenting deficiencies in magnesium, vitamin D, omega-3s, or iron.
+A diet can appear varied and balanced while remaining insufficient to reach adequate physiological levels of certain nutrients. Many individuals follow a "balanced" diet while presenting deficiencies in magnesium, vitamin D, omega-3s, or iron.
 
 This is due to several factors:
 - **Soil depletion**: Modern foods sometimes contain fewer nutrients than in previous decades.

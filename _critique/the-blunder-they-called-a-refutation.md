@@ -9,7 +9,7 @@ description: How evidence-based medicine tested two patented molecules and proud
 last_revised: December 2026
 layout: default
 related:
-- title: Right to Optimal Hormonal Levels
+- title: Right to Adequate Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 - title: All Medicine Is Preventive
   url: /definitions/all-medicine-is-preventive/

@@ -1,6 +1,6 @@
 ---
 category: macronutrient
-description: 'The right to an optimal omega-3 status: access to testing (Omega-3 Index)
+description: 'The right to an adequate omega-3 status: access to testing (Omega-3 Index)
   and supplementation to correct the chronic omega-6/omega-3 imbalance that characterises
   modern Western diets.'
 last_revised: November 2026
@@ -9,16 +9,16 @@ name: Omega-3 (EPA/DHA)
 related:
 - title: Right to Adequate Folate Levels
   url: /rights/folate/
-- title: Right to Optimal Vitamin E Status (Full Spectrum)
+- title: Right to Adequate Vitamin E Status (Full Spectrum)
   url: /rights/vitamin-e/
-- title: Right to Optimal Thiamine (Vitamin B1) Status
+- title: Right to Adequate Thiamine (Vitamin B1) Status
   url: /rights/thiamine-b1/
-- title: Right to Optimal Riboflavin (Vitamin B2) Status
+- title: Right to Adequate Riboflavin (Vitamin B2) Status
   url: /rights/riboflavin-b2/
 researchers: Charles Serhan · William S. Harris · Clemens von Schacky · Joseph Hibbeln
   · Artemis Simopoulos
 status: published
-title: Right to Optimal Omega-3 Status (EPA/DHA)
+title: Right to Adequate Omega-3 Status (EPA/DHA)
 ---
 
 # Omega-3: the mass nutritional deficiency that industry, medicine, and governments are managing badly
@@ -143,7 +143,7 @@ It represents a marker of **tissue incorporation** of omega-3 over the 3 to 4 mo
 |---|---|---|
 | High-risk zone | < 4% | High cardiovascular risk |
 | Intermediate zone | 4–8% | Intermediate risk |
-| Target zone | > 8% | Optimal cardioprotection |
+| Target zone | > 8% | Cardioprotective target |
 
 {% include cite.html id="harris-vonschacky-2004" ex="abstract" %}{% include cite.html id="harris-2008" ex="abstract" %}
 
@@ -262,7 +262,7 @@ Clinical advantages:
 
 An Omega-3 Index test (available by mail order from [OmegaQuant](https://omegaquant.com) or through certain private Canadian and European laboratories) can reveal within weeks whether cell membranes are being built under the right conditions, or whether they have been functioning in degraded mode for years, without anyone having looked.
 
-Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an optimal EPA and DHA status**: the right to recognition of functional deficiency, access to relevant membrane tests, and access to clean, affordable marine omega-3 sources for all.
+Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an adequate EPA and DHA status**: the right to recognition of functional deficiency, access to relevant membrane tests, and access to clean, affordable marine omega-3 sources for all.
 
 ---
 

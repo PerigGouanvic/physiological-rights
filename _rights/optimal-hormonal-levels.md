@@ -1,13 +1,13 @@
 ---
 category: hormonal parameters
-description: 'The right to optimal hormonal levels: a landscape of five endocrine
+description: 'The right to adequate hormonal levels: a landscape of five endocrine
   axes (thyroid, female sex hormones, andropause, cortisol, insulin) surveyed through
   what medicine does well, does badly, and does not do at all. The reference range
   built from a population itself compromised is mistaken for a target of function,
   and the tests that would name the deficit exist and are not ordered.'
 last_revised: December 2026
 layout: default
-name: Optimal Hormonal Levels
+name: Adequate Hormonal Levels
 related:
 - title: 'Drugs: Statins'
   url: /drugs/statins/
@@ -23,10 +23,10 @@ researchers: Broda O. Barnes · Antonio C. Bianco · JoAnn E. Manson · Jerilynn
   · Alexander Vermeulen · Shalender Bhasin · Hans Selye · Joseph R. Kraft · Gerald
   M. Reaven · Benjamin Bikman
 status: published
-title: Right to Optimal Hormonal Levels
+title: Right to Adequate Hormonal Levels
 ---
 
-# Right to Optimal Hormonal Levels
+# Right to Adequate Hormonal Levels
 
 ---
 
@@ -34,7 +34,7 @@ title: Right to Optimal Hormonal Levels
 
 In 1976 Broda O. Barnes argued, in *Hypothyroidism: The Unsuspected Illness*, that many people who feel tired and unwell are hypothyroid without anyone knowing it. What this page argues is that the same underlying diagnostic failure recurs across the entire hormonal register. In each case a physiological axis (thyroid, ovarian, testicular, adrenal, pancreatic) is monitored by a laboratory test that captures either a pituitary signal or a downstream substrate, calibrated against a reference range drawn from a population which itself contains a large fraction of subjects already below a physiological target. A person whose value falls in the lower band of that range is told the number is normal. The number is normal statistically. The physiology is not.
 
-The right to optimal hormonal levels asserts that the parameters carrying most of the day-to-day functional load of the human organism (metabolism, mood, energy, reproduction, growth, body composition, cognition, stress response) be measured against a threshold of function, and that the correction be delivered when it is functionally warranted, not withheld until the categorical event.
+The right to adequate hormonal levels asserts that the parameters carrying most of the day-to-day functional load of the human organism (metabolism, mood, energy, reproduction, growth, body composition, cognition, stress response) be measured against a threshold of function, and that the correction be delivered when it is functionally warranted, not withheld until the categorical event.
 
 The claim is not that endocrinology has failed. In several places, it has succeeded remarkably. Type 1 diabetes is a paradigmatic case of an essential bioidentical substance restored by exogenous administration, and modern endocrinology delivers it with continuous refinement. Addison's disease and Cushing's syndrome are recognised, defined, and treated. Frank hypothyroidism after Hashimoto's autoimmune destruction is diagnosed and corrected. The claim of this page is a distributional one: what endocrinology does well is confined to the categorical extremes, and what it does badly and what it does not do at all cover most of the population walking around with a hormonal parameter in the lower band of a reference range that was built to exclude only the deepest ends.
 

@@ -17,7 +17,7 @@ The best-known case on this resource is **MTHFR 677C>T**, a variant of the enzym
 Choline shows the same pattern. In a study of the human choline requirement, **"18 of 23 carriers"** of one common variant developed organ dysfunction,{% include cite.html id="dacosta-2006" ex="abstract" %} and the [choline page](/rights/choline/) argues that a single recommended intake for everyone cannot reflect requirements that vary this much between people.
 
 ### See also
-- [Right to Optimal Riboflavin (Vitamin B2) Status](/rights/riboflavin-b2/)
+- [Right to Adequate Riboflavin (Vitamin B2) Status](/rights/riboflavin-b2/)
 - [Right to Adequate Folate Levels](/rights/folate/)
 - [Right to Adequate Choline](/rights/choline/)
 - [Folic acid and folate](/glossary/folic-acid-and-folate/), [Methylation](/glossary/methylation/), [Epigenetics](/glossary/epigenetics/)

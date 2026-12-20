@@ -9,13 +9,13 @@ name: Folate / folic acid (B9)
 related:
 - title: 'Drugs: Metformin'
   url: /drugs/metformin/
-- title: Right to Optimal Vitamin E Status (Full Spectrum)
+- title: Right to Adequate Vitamin E Status (Full Spectrum)
   url: /rights/vitamin-e/
-- title: Right to Optimal Thiamine (Vitamin B1) Status
+- title: Right to Adequate Thiamine (Vitamin B1) Status
   url: /rights/thiamine-b1/
-- title: Right to Optimal Riboflavin (Vitamin B2) Status
+- title: Right to Adequate Riboflavin (Vitamin B2) Status
   url: /rights/riboflavin-b2/
-- title: Right to Optimal Omega-3 Status (EPA/DHA)
+- title: Right to Adequate Omega-3 Status (EPA/DHA)
   url: /rights/omega-3/
 researchers: Patrick Stover · Joel Mason · Jacob Selhub · Lucy Wills
 status: published
@@ -47,13 +47,13 @@ In **2024**, an analysis published in *The Lancet Global Health* estimated that 
 
 In non-fortified or incompletely fortified countries, the majority of the planet, folate deficiency remains massive and silent. Initial symptoms (fatigue, irritability, concentration difficulties) are non-specific and attributed to other causes. Megaloblastic anaemia, a late stage of deficiency, is diagnosed when tissue stores have already been depleted for months. Women of childbearing age are the most exposed, but they are not the only ones.
 
-Subclinical insufficiency (plasma levels "within the normal range" but biologically insufficient to sustain optimal metabolism) affects a considerable proportion of the world's population. Cohort studies show that serum levels classified as "low-normal" (≥ 1.5 and ≤ 5.9 ng/mL, within official reference limits) are associated with a **1.3-fold higher risk of cognitive disorders** in the elderly, and that a decline toward this low-normal range over 4 years multiplies the incident risk of dementia by 2.4{% include cite.html id="jang-2019" ex="results" %}. Deficiency is not binary. It is a continuum, and most of it occurs in the invisible zone between "sufficient" and "optimal."
+Folate deficiency that serum tests miss (plasma levels "within the normal range" but too low for the functions that depend on folate) affects a considerable proportion of the world's population. Cohort studies show that serum levels classified as "low-normal" (≥ 1.5 and ≤ 5.9 ng/mL, within official reference limits) are associated with a **1.3-fold higher risk of cognitive disorders** in the elderly, and that a decline toward this low-normal range over 4 years multiplies the incident risk of dementia by 2.4{% include cite.html id="jang-2019" ex="results" %}. Deficiency is not binary, nor a single continuum: each function that depends on folate has its own threshold, and most of the deficiency occurs above the one that produces megaloblastic anaemia.
 
 ### Countries with fortification: the false victory
 
 In fortified countries, Canada and the United States foremost, plasma folate levels rose significantly after 1998. The prevalence of megaloblastic anaemia fell. NTDs receded. Institutions declared victory. And vigilance relaxed.
 
-Yet an NHANES analysis conducted 20 years after the introduction of fortification in the United States shows that folate insufficiency (red-cell folate below 748 nmol/L, the threshold of neural tube defect risk) persists in **18.6% of women aged 12 to 49** in 2011–2016; it had been 23.2% in 2007–2010{% include cite.html id="pfeiffer-2019" ex="abstract" %}. In Canada, data from the *Canadian Health Measures Survey* (~5,600 participants, 2007–2009) reveal that while "classic" folate deficiency is nearly absent, **4.6% of Canadians are deficient in B12**{% include cite.html id="macfarlane-2011" ex="abstract" %}, and 22% of women of childbearing age have red-cell folate below the concentration considered optimal against neural tube defects{% include cite.html id="colapinto-2011" ex="abstract" %}. The illusion of complete coverage rests on a marker (serum folate) that provides no information about the biological efficiency of the methyl cycle.
+Yet an NHANES analysis conducted 20 years after the introduction of fortification in the United States shows that red-cell folate below 748 nmol/L, the threshold of neural tube defect risk, persists in **18.6% of women aged 12 to 49** in 2011–2016; it had been 23.2% in 2007–2010{% include cite.html id="pfeiffer-2019" ex="abstract" %}. In Canada, data from the *Canadian Health Measures Survey* (~5,600 participants, 2007–2009) reveal that while "classic" folate deficiency is nearly absent, **4.6% of Canadians are deficient in B12**{% include cite.html id="macfarlane-2011" ex="abstract" %}, and 22% of women of childbearing age have red-cell folate below the concentration that protects against neural tube defects{% include cite.html id="colapinto-2011" ex="abstract" %}. The illusion of complete coverage rests on a marker (serum folate) that provides no information about the biological efficiency of the methyl cycle.
 
 More troubling still: among **Canadian children with sickle cell disease** supplemented with 1 mg/day of folic acid according to standard protocols, a study of eleven participants showed that **UMFA (unmetabolized folic acid) was detectable in all of them**{% include cite.html id="williams-scd-2021" ex="abstract" %}. Food fortification, combined with pharmaceutical supplementation, places these children in a regime of chronic exposure to a compound whose biological effects are, in the words of the NIH workshop, unknown{% include cite.html id="maruvada-2020" ex="umfa" %}.
 
@@ -123,9 +123,9 @@ Data from the *MacArthur Studies of Successful Aging* (499 high-functioning adul
 
 ## Inventory of conditions linked to functional deficiency
 
-Association is not causation. A functional folate insufficiency is one etiology among several to explore for each of the conditions below, not the sole one. What the inventory documents is that serum and even red-cell folate can look adequate while active 5-MTHF availability at the tissue level is not, so the routine test does not name the insufficiency when it is present.
+Association is not causation. Folate deficiency at the tissue level is one etiology among several to explore for each of the conditions below, not the sole one. What the inventory documents is that serum and even red-cell folate can look adequate while active 5-MTHF availability at the tissue level is not, so the routine test does not name the deficiency when it is present.
 
-| System affected | Conditions associated with functional folate insufficiency |
+| System affected | Conditions associated with folate deficiency at the tissue level |
 |---|---|
 | **Neurological/cognitive** | Cognitive decline, dementia, Alzheimer's disease, slowed processing speed, reduced working memory, **including in the non-demented normal population** |
 | **Psychiatric** | Treatment-resistant depression, anxiety, stress vulnerability, mood alteration |

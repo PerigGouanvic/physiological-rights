@@ -15,7 +15,7 @@ A **transporter** (or carrier) is a protein that carries a substance across the 
 Transporters are also where drugs and nutrients can meet. In laboratory work, the diabetes drug metformin **"inhibited hTHTR-2 mediated uptake of both thiamine and metformin"**, and the authors concluded that **"the transporter may be a target for drug–drug and drug–nutrient interactions"**.{% include cite.html id="liang-2015" ex="abstract" %} Changes in the genes of these transporters matter too: a **"loss-of-function SLC19A2 mutation"** was found in a family with early-onset diabetes.{% include cite.html id="jungtrakoon-2019" ex="abstract" %}
 
 ### See also
-- [Right to Optimal Thiamine (Vitamin B1) Status](/rights/thiamine-b1/)
+- [Right to Adequate Thiamine (Vitamin B1) Status](/rights/thiamine-b1/)
 - [Metformin: what it takes, and what is owed](/drugs/metformin/)
 - [Right to Adequate Folate Levels](/rights/folate/)
 - [Toll-like receptors](/glossary/toll-like-receptors/), [Cell membranes](/glossary/cell-membranes/), [Absorption and bioavailability](/glossary/absorption-and-bioavailability/), [Genetic polymorphism](/glossary/genetic-polymorphism/)

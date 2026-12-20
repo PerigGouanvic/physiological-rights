@@ -5,7 +5,7 @@ description: 'The right to adequate glutathione: the master antioxidant of the c
   no oral supplement can reproduce. The right therefore falls on the substrates: cysteine
   (via N-acetylcysteine), glycine, selenium, riboflavin. The clinical infrastructure
   that would measure, provision, and monitor these substrates does not exist in ordinary
-  medicine, and the trajectory that follows their insufficiency is the trajectory
+  medicine, and the trajectory that follows their deficiency is the trajectory
   of much of chronic disease and aging.'
 last_revised: December 2026
 layout: default
@@ -100,7 +100,7 @@ Subsequent trials, one open-label pilot of twenty-four weeks in eight older adul
 
 ## Organ trajectories
 
-- **Liver.** Non-alcoholic fatty liver disease, alcohol-related fatty liver, drug-induced hepatitis. The liver is the largest single site of glutathione synthesis and turnover, and it is the organ where substrate insufficiency shows earliest.
+- **Liver.** Non-alcoholic fatty liver disease, alcohol-related fatty liver, drug-induced hepatitis. The liver is the largest single site of glutathione synthesis and turnover, and it is the organ where substrate deficiency shows earliest.
 - **Substantia nigra.** **Sian, Jenner and colleagues** documented in the 1990s that glutathione is depleted in the substantia nigra in Parkinson's disease, by 40 percent, and not in other diseases with nigral cell loss{% include cite.html id="sian-1994" ex="abstract" %}, and already by 35 percent in incidental Lewy body disease, considered presymptomatic{% include cite.html id="dexter-1994" ex="abstract" %}. The depletion is among the earliest biochemical signs measured.
 - **Cortex and hippocampus.** Reduced glutathione has been documented in Alzheimer's brain and correlated with cognitive decline in living patients by magnetic resonance spectroscopy (Mandal and colleagues){% include cite.html id="mandal-2015" ex="abstract" %}. The Nrf2 axis, which governs glutathione machinery, is a candidate for the pharmacological development that has stalled on amyloid-based approaches.
 - **Neurodevelopment.** **S. Jill James** and **Richard Deth** proposed a methylation-glutathione hypothesis of autism spectrum in which impaired transsulfuration between methionine and cysteine reduces both methyl donor availability and glutathione synthesis. The hypothesis remains contested; the biochemical profile it rests on was first described in 20 children with autism and 33 controls{% include cite.html id="james-2004" ex="abstract" %}.
@@ -139,7 +139,7 @@ None of these is on the panel a general practitioner orders. The functional inde
 - Access to functional measurement (RBC GSH, GSH/GSSG ratio, pyroglutamate) in the assessment of chronic disease, fatigue, cognitive complaints, and iatrogenic exposure.
 - Consideration of glutathione substrate status in chronic acetaminophen users, patients on multiple xenobiotic-conjugating drugs, and populations with high environmental oxidant burden. See *[Behind Every Test, an Industry](/critique/behind-every-test-an-industry/)* for the structural logic of why the substrates of an endogenous tripeptide, with no industry aligned with a testable end-product, remain outside the routine panel.
 - Inclusion of glutathione substrate provision in the trajectory of aging, on the strength of the Sekhar body of work, as a modifiable component of what this resource names in *[The Life We Call Normal](/editorials/the-life-we-call-normal/)*.
-- Recognition of the diffuse presentation of glutathione insufficiency in the terms of *[The Tragedy of Diagnosis](/editorials/the-tragedy-of-diagnosis/)*: a substrate deficit whose downstream effects appear as five specialty diagnoses is not those diagnoses; it is the substrate deficit whose correction the specialty consultations were never asked to consider.
+- Recognition of the diffuse presentation of glutathione deficiency in the terms of *[The Tragedy of Diagnosis](/editorials/the-tragedy-of-diagnosis/)*: a substrate deficit whose downstream effects appear as five specialty diagnoses is not those diagnoses; it is the substrate deficit whose correction the specialty consultations were never asked to consider.
 
 ---
 

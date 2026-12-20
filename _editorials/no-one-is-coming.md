@@ -54,7 +54,7 @@ Bioidentical hormones are not patentable. Naturally occurring nutrients are not 
 
 ## Not from public health
 
-Public health is calibrated to the population and to the manifest deficiency threshold. Its instruments (the recommended dietary allowance, the fortification target, the public advisory) are averaged and floor-set. They are designed to avoid the frank historical deficiency diseases: scurvy, pellagra, rickets, beriberi. They are not designed to name the intermediate zone in which a person is neither frankly deficient nor optimally supplied, and in which most of the disease of the modern industrialised population is generated. The language of public health is the language of recommendation, not of entitlement. A recommendation can be issued without an obligation of enforcement. A right cannot.
+Public health is calibrated to the population and to the manifest deficiency threshold. Its instruments (the recommended dietary allowance, the fortification target, the public advisory) are averaged and floor-set. They are designed to avoid the frank historical deficiency diseases: scurvy, pellagra, rickets, beriberi. They are not designed to name the deficiencies that stop short of those diseases, from which most of the disease of the modern industrialised population is generated. The language of public health is the language of recommendation, not of entitlement. A recommendation can be issued without an obligation of enforcement. A right cannot.
 
 ---
 

@@ -12,7 +12,7 @@ country: United States
 
 # Emily Ho
 
-Nutritional biochemist. PhD from the University of Toronto, postdoctoral work at Ohio State. Joined the faculty at Oregon State University in 2003; appointed Endowed Director of the [Linus Pauling Institute](https://lpi.oregonstate.edu/) in 2017, the third person to hold the directorship since Balz Frei. Her own laboratory has worked, for more than two decades, on a single question: how does a level of zinc intake that would be classified as adequate under current reference ranges, but that is below the level required for optimal cellular function, register in the genome and in the immune system across the life course.
+Nutritional biochemist. PhD from the University of Toronto, postdoctoral work at Ohio State. Joined the faculty at Oregon State University in 2003; appointed Endowed Director of the [Linus Pauling Institute](https://lpi.oregonstate.edu/) in 2017, the third person to hold the directorship since Balz Frei. Her own laboratory has worked, for more than two decades, on a single question: how does a level of zinc intake that current reference ranges classify as adequate, but that falls short of what cellular function requires, register in the genome and in the immune system across the life course.
 
 ## The 2025 paper as pivot
 
@@ -37,7 +37,7 @@ The clinical claim that emerges from the aggregate of that work is that the curr
 
 The Institute was founded by Linus Pauling in 1973 in Palo Alto (as the Linus Pauling Institute of Science and Medicine), relocated to Oregon State in 1996, and reorganized around the biology of micronutrients across the healthspan. Its [Micronutrient Information Center](https://lpi.oregonstate.edu/mic) publishes, in the format that a public health authority ought to publish and does not, per-nutrient monographs that go well beyond the prevention of acute deficiency and cite the clinical, animal and mechanistic literature at the level of individual studies.
 
-Ho succeeded Balz Frei, who had directed the Institute from 1997 to 2015. The Institute is the closest thing in the world to the institutional embodiment of the physiological rights argument, in the sense that its published guidance on individual micronutrients treats optimality, not the absence of deficiency, as the correct object of nutritional science.
+Ho succeeded Balz Frei, who had directed the Institute from 1997 to 2015. The Institute is the closest thing in the world to the institutional embodiment of the physiological rights argument, in the sense that its published guidance on individual micronutrients treats optimal function (in this resource's terms, sufficiency for every function that depends on a nutrient), not the absence of the classic deficiency disease, as the correct object of nutritional science.
 
 ## The Ames network still active at the Institute and around it
 
@@ -52,7 +52,7 @@ Bruce Ames died on 5 October 2024 at the Alta Bates Summit Medical Center in Ber
 
 Ho is, more than any other single laboratory director in 2026, the person to whom a written engagement with the triage-theory framework should be addressed. Three points.
 
-**First**, she directs the only institution in North America whose published guidance already reflects, in practice, what this resource argues ought to be a public authority's guidance. The Micronutrient Information Center is not a marketing document, not an industry text, and not calibrated to the prevention of acute deficiency. Its monographs are what the FAO, the WHO, the Codex nutrition texts and the national dietary reference publications would produce if they treated optimal physiological function, not the absence of clinical deficiency, as their object.
+**First**, she directs the only institution in North America whose published guidance already reflects, in practice, what this resource argues ought to be a public authority's guidance. The Micronutrient Information Center is not a marketing document, not an industry text, and not calibrated to the prevention of acute deficiency. Its monographs are what the FAO, the WHO, the Codex nutrition texts and the national dietary reference publications would produce if they treated every function that depends on a nutrient, not the absence of the classic deficiency disease, as their object.
 
 **Second**, her own laboratory's zinc work is the clearest empirical demonstration of the general argument this resource develops. Zinc adequacy defined by the U.S. RDA is not zinc adequacy defined by genomic stability. The gap between the two is the specific object of her published work, and it is measured in DNA strand breaks per cell.
 

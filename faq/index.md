@@ -27,7 +27,7 @@ Yes, often. "Normal" on a lab report is a statistical range built from the sampl
 
 ### I don't know where to begin. The doctor won't help, the market worries me, the law isn't in place.
 
-That situation is the founding case of this resource. The medical mainstream will not order the tests that would name most subclinical deficits. The supplement market monetizes what medicine declines to provide, at inflated prices and around novelty compounds. The physiological-rights framework this resource argues for does not yet exist as an enforceable instrument. You are not without a door. Informed self-medication is already a codified right, and the pages below are written to help you exercise it without being taken by either the medical refusal or the market opportunism.
+That situation is the founding case of this resource. The medical mainstream will not order the tests that would name most deficits. The supplement market monetizes what medicine declines to provide, at inflated prices and around novelty compounds. The physiological-rights framework this resource argues for does not yet exist as an enforceable instrument. You are not without a door. Informed self-medication is already a codified right, and the pages below are written to help you exercise it without being taken by either the medical refusal or the market opportunism.
 
 - [No one is coming](/editorials/no-one-is-coming/)
 - [Self-medication as a codified right](/definitions/self-medication-as-a-codified-right/)
@@ -48,7 +48,7 @@ Yes. The right to self-medicate is codified in the Alma-Ata Declaration (1978), 
 
 ### My blood test says everything is normal. What does that actually mean?
 
-It means your values fall inside a statistical range built from the sampled population. It does not mean your tissue reserves are adequate, that your function is optimal, or that your symptoms are unexplained. Reference ranges were calibrated on a population that is itself widely subclinically depleted, which pushes the lower bound of "normal" below the threshold of function.
+It means your values fall inside a statistical range built from the sampled population. It does not mean your tissue reserves are adequate, that every function depending on them is supplied, or that your symptoms are unexplained. Reference ranges were calibrated on a population that is itself widely depleted, which pushes the lower bound of "normal" below the threshold of function.
 
 - [Calibrated for nothing](/critique/calibrated-for-nothing/)
 - [Otherwise healthy](/critique/otherwise-healthy/)
@@ -84,7 +84,7 @@ The phrase carries an ambiguity that has done substantial harm. In principle it 
 
 ### Which nutrients are documented here?
 
-Eleven substrates so far, each with its own page: magnesium, potassium, iron, folate, choline, glutathione, coenzyme Q10, riboflavin (B2), thiamine (B1), vitamin E, and omega-3. Two structural physiological parameters follow the same format alongside the substrates: optimal hormonal levels across the five axes, and muscle mass. Each page carries the same structure: historical context, the researchers who named the deficit or the parameter, a critique of the current thresholds, the mechanism, associated conditions, and a referenced bibliography.
+Eleven substrates so far, each with its own page: magnesium, potassium, iron, folate, choline, glutathione, coenzyme Q10, riboflavin (B2), thiamine (B1), vitamin E, and omega-3. Two structural physiological parameters follow the same format alongside the substrates: adequate hormonal levels across the five axes, and muscle mass. Each page carries the same structure: historical context, the researchers who named the deficit or the parameter, a critique of the current thresholds, the mechanism, associated conditions, and a referenced bibliography.
 
 - [The full Rights index](/rights/)
 

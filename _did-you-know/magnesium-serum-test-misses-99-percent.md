@@ -40,4 +40,4 @@ MaGNet recommends raising the minimum threshold from the usual 0.70-0.75 mmol/L 
 
 ---
 
-*This entry is a companion to [Right to Optimal Magnesium Status](/rights/magnesium/) and to [The Hunger We Don't See](/critique/the-hunger-we-dont-see/).*
+*This entry is a companion to [Right to Adequate Magnesium Status](/rights/magnesium/) and to [The Hunger We Don't See](/critique/the-hunger-we-dont-see/).*

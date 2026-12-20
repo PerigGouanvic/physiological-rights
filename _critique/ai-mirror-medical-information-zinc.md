@@ -12,7 +12,7 @@ related:
   url: /critique/one-missing-letter/
 - title: 'Sarcopenic Obesity: The Strength They Measure, the Mass They Miss'
   url: /critique/strength-they-measure-mass-they-miss/
-- title: Right to Optimal Hormonal Levels
+- title: Right to Adequate Hormonal Levels
   url: /rights/optimal-hormonal-levels/
 status: published
 title: 'AI as the mirror of the sad state of medical information: the case of zinc'
@@ -36,9 +36,9 @@ None of this originates in the machine. It all comes from the corpus the machine
 
 ## Round one: encyclopedia mode
 
-The first question asked what proportion of people across ages are zinc-deficient, acutely or subclinically, and what the impact on anabolic capacity might be. *Anabolic capacity*, as a plain-language starting point, is the body's ability to build itself. Every day tissues take in amino acids, minerals, and vitamins and use them to synthesize new proteins, new membranes, new muscle fibres, new immune cells. When anabolic capacity falls, the body cannot keep pace with its own daily need to replace what it has lost. Muscle thins, skin thins, immunity thins. Two clean subquestions, then: how many people carry a zinc shortfall, and what does the shortfall do to that daily rebuilding.
+The first question asked what proportion of people across ages are zinc-deficient, with or without the classic signs, and what the impact on anabolic capacity might be. *Anabolic capacity*, as a plain-language starting point, is the body's ability to build itself. Every day tissues take in amino acids, minerals, and vitamins and use them to synthesize new proteins, new membranes, new muscle fibres, new immune cells. When anabolic capacity falls, the body cannot keep pace with its own daily need to replace what it has lost. Muscle thins, skin thins, immunity thins. Two clean subquestions, then: how many people carry a zinc shortfall, and what does the shortfall do to that daily rebuilding.
 
-The reply organized itself around global figures. A Turkish paediatric study reporting 27.8% subclinical deficiency, an Indian meta-analysis pooling 55% in children aged six months to six years, an IFPRI estimate that 17.3% of the world population is at risk of insufficient intake,{% include cite.html id="wessells-brown-2012" ex="abstract" %} a Japanese national database reporting 34.8% frank deficiency and 45.5% additional marginal cases in a clinical adult population, and so on. The reader learns that deficiency is common in the Global South, that it rises with age in Japan, and that hospitalized adults there run at 50.3%. The picture is coherent, sourced, and unobjectionable.
+The reply organized itself around global figures. A Turkish paediatric study reporting 27.8% biochemical deficiency, an Indian meta-analysis pooling 55% in children aged six months to six years, an IFPRI estimate that 17.3% of the world population is at risk of insufficient intake,{% include cite.html id="wessells-brown-2012" ex="abstract" %} a Japanese national database reporting 34.8% frank deficiency and 45.5% additional marginal cases in a clinical adult population, and so on. The reader learns that deficiency is common in the Global South, that it rises with age in Japan, and that hospitalized adults there run at 50.3%. The picture is coherent, sourced, and unobjectionable.
 
 Two paragraphs on mechanism follow, and it is worth slowing down on them, because they name three of the most beautiful pieces of cellular signalling that biology has uncovered in the last fifty years, and the reply passes over their beauty without letting the reader see it.
 
@@ -102,7 +102,7 @@ This is what the transcript could not say. It could not say that a whole populat
 
 The reason it could not say those things is not that the machine is broken. The reason is that the corpus the machine synthesizes is itself the site of the omission. The clinical literature has learned, over decades, to phrase these matters in a register that admits the finding without triggering the recommendation. The reply we read reproduces that register faithfully. It is polite because the corpus is polite. It is inoffensive because the corpus is inoffensive. It admits and it retreats, together, in the same sentence, because that is what the corpus has been rewarded for doing.
 
-A physiological right, in the sense this resource has been building toward, is what remains once the mediation gets lifted. The mediation is the register. The register is the polite retreat. The right is the sentence the register cannot allow. In the case of zinc, the sentence reads: an aging Western body has, by default, a higher probability of functional zinc insufficiency than any current clinical protocol will detect, and it has a reasonable claim on the interventions that would correct it, whether or not the biomarker has caught up.
+A physiological right, in the sense this resource has been building toward, is what remains once the mediation gets lifted. The mediation is the register. The register is the polite retreat. The right is the sentence the register cannot allow. In the case of zinc, the sentence reads: an aging Western body has, by default, a higher probability of zinc deficiency than any current clinical protocol will detect, and it has a reasonable claim on the interventions that would correct it, whether or not the biomarker has caught up.
 
 The machine will not write that sentence. It has now been written.
 

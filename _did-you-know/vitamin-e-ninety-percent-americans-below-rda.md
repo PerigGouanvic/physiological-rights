@@ -40,4 +40,4 @@ Vitamin E is not a nutrient that science has fully explored. It is a nutrient of
 
 ---
 
-*This entry is a companion to [Right to Optimal Vitamin E Status (Full Spectrum)](/rights/vitamin-e/).*
+*This entry is a companion to [Right to Adequate Vitamin E Status (Full Spectrum)](/rights/vitamin-e/).*

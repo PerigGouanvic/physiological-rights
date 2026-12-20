@@ -36,4 +36,4 @@ The routine thyroid workup measures TSH, sometimes free T4, occasionally free T3
 
 ---
 
-*This entry is a companion to [Right to Optimal Hormonal Levels](/rights/optimal-hormonal-levels/).*
+*This entry is a companion to [Right to Adequate Hormonal Levels](/rights/optimal-hormonal-levels/).*

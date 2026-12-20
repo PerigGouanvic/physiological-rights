@@ -9,7 +9,7 @@ researchers: Jolien de Jager · Coen Stehouwer · Adriaan Kooy · William Bauman
 related:
 - title: Right to Adequate Folate Levels
   url: /rights/folate/
-- title: Right to Optimal Thiamine (Vitamin B1) Status
+- title: Right to Adequate Thiamine (Vitamin B1) Status
   url: /rights/thiamine-b1/
 - title: Right to Measure Insulin
   url: /rights/insulin/

@@ -17,7 +17,7 @@ Some cofactors serve a very wide range of enzymes. A 2023 review describes magne
 Because a cofactor's job is to make an enzyme work, one way to judge whether there is enough of it is to measure the enzyme's activity in a blood sample before and after adding the cofactor in the laboratory. A large rise suggests the enzyme was short of its partner. This is the principle behind several {% include term.html id="functional-tests" text="functional tests" %}.
 
 ### See also
-- [Right to Optimal Riboflavin (Vitamin B2) Status](/rights/riboflavin-b2/)
-- [Right to Optimal Thiamine (Vitamin B1) Status](/rights/thiamine-b1/)
+- [Right to Adequate Riboflavin (Vitamin B2) Status](/rights/riboflavin-b2/)
+- [Right to Adequate Thiamine (Vitamin B1) Status](/rights/thiamine-b1/)
 - [Right to Adequate Magnesium Levels](/rights/magnesium/)
 - [Functional tests](/glossary/functional-tests/), [Energy metabolism](/glossary/energy-metabolism/), [Methylation](/glossary/methylation/)

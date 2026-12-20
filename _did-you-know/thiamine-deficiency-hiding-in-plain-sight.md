@@ -40,4 +40,4 @@ Serum thiamine poorly reflects tissue stores and can remain normal despite funct
 
 ---
 
-*This entry is a companion to [Right to Optimal Thiamine (Vitamin B1) Status](/rights/thiamine-b1/).*
+*This entry is a companion to [Right to Adequate Thiamine (Vitamin B1) Status](/rights/thiamine-b1/).*
