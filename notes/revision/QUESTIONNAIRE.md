@@ -255,7 +255,10 @@ Réponse : 18 décembre : prémisse Helsinki gardée ; Nuremberg, seulement le p
      Réponse : reformuler (18 décembre). ✅ « Medicine we leave to you » devient « Medicine we leave to physicians » (description, intertitre, chute).
 - [x] F3. Ordre confirmé le 18 décembre ; à faire en sessions filles, une page à la fois, après F2. Lot 1 des éditoriaux, dans l'ordre du plan : Proposed Reforms, The Store That Sells the Right, No One Is Coming, Interventions That Show Themselves, The Physiological Rights Dispensary, God Does Not Fund Research, A Second Medical Nemesis, The Life We Call Normal, The Seventy Years Task Force. L'ordre convient ?
 
-Réponse :
+Réponse : d'accord (21 décembre). ✅ lancé le 21 décembre avec *Proposed Reforms* ; voir la question F4.
+
+- [x] F4. *Proposed Reforms* (178 mots, brouillon caché depuis le 27 juillet, sans lien entrant ni sources ; *A Litigation Brief* fait le même travail). Retirer, étoffer, ou fondre ?
+  Réponse : la retirer (21 décembre). ✅ appliqué le 21 décembre : page déplacée dans `_inbox/mis-de-cote/`, redirection vers *A Litigation Brief*. Le lot 1 passe à *The Store That Sells the Right*.
 
 ---
 
