@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-21 15:40 UTC
+# Generated: 2026-12-21 15:42 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -8142,7 +8142,7 @@ The point of departure is April 2005. It is twenty-one years ago. The distance b
 description: The supplement store as the functional counterpart of medical-mainstream
   refusal. What is monetized when what should be a right becomes an income, and what
   Pauling saw the community he helped create do with his own recommendations.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: Self-Medication as a Codified Right
@@ -8175,15 +8175,15 @@ Neither has to intend it. Each does what its position rewards, and the arrangeme
 
 **Monetizing what should be a right.** It sells the physiological substrates the medical system has already declined to provide. What should be a right is bought. Those who cannot pay do not have access. The right becomes an income.
 
-**Living off the status quo.** The store's business depends on the mainstream continuing to refuse. Every guideline that says "insufficient evidence for supplementation" widens the store's market. Every physician who declines to test for magnesium sends a customer through the door. The store is not an alternative to the failure; it is its economic beneficiary.
+**Living off the status quo.** The store's business depends on the mainstream continuing to refuse. Every guideline that says "insufficient evidence for supplementation" widens the store's market. Every physician who declines to test for magnesium sends a customer through the door. The store is not an alternative to the failure but its economic beneficiary.
 
 **Neglecting what is not profitable.** Basic riboflavin at a dollar a bottle is not the store's product. The product is the newest, the branded, the "revolutionary". Pauling spent his life saying the opposite: *take large amounts of the vitamins that are inexpensive.* The store does exactly the reverse. Small doses, proprietary formulations, marketing multipliers.
 
-**The permanent pursuit of the new.** Every six months another compound announced as revolutionary at three digits per bottle. Nicotinamide riboside at forty to sixty dollars a month. NMN at fifty to eighty. Spermidine at thirty. Fisetin at twenty to forty. Urolithin A at fifty to seventy. Meanwhile riboflavin 400 mg for migraine has been in the Cochrane database for twenty years, at roughly five dollars a month, unchanged, uninteresting, unmarketed. The economic model requires novelty because the old no longer pays.
+**The permanent pursuit of the new.** Every six months another compound is announced as revolutionary, at tens of dollars a month. Nicotinamide riboside at forty to sixty dollars a month. NMN at fifty to eighty. Spermidine at thirty. Fisetin at twenty to forty. Urolithin A at fifty to seventy. Meanwhile riboflavin at 400 mg a day has had a positive randomized trial in migraine since 1998, at roughly five dollars a month, unchanged, uninteresting, unmarketed.{% include cite.html id="schoenen-1998" ex="abstract" %} The economic model requires novelty because the old no longer pays.
 
-**Proprietary formulations, artificially inflated prices.** Chelated, liposomal, activated, patented, delivered, buffered. A percentage of these claims corresponds to a real bioavailability difference. A larger percentage is packaging language that justifies the multiplication of the price by three or ten. Biological ignorance in the buyer is the industry's operating condition.
+**Proprietary formulations, artificially inflated prices.** Chelated, liposomal, activated, patented, delivered, buffered. Some of these claims correspond to a real difference in bioavailability. More of them are packaging language that justifies multiplying the price by three or by ten. Biological ignorance in the buyer is the industry's operating condition.
 
-**The confusion between two meanings of "natural".** *Natural because the body needs it* has been replaced by *natural because it grows in a plant.* The body knows only the molecule. Ascorbate crystals and ascorbate from rose hip extract are the same substance for the body's biochemistry. The store sells the second at ten times the price of the first, and calls the first "synthetic" as if the body could tell the difference. Pauling himself spent years correcting this error inside the high-dose vitamin community.
+**The confusion between two meanings of "natural".** *Natural because the body needs it* has been replaced by *natural because it grows in a plant.* The body knows only the molecule. Ascorbate crystals and ascorbate from rose hip extract are the same substance for the body's biochemistry. The store sells the second at five to ten times the price of the first, and calls the first "synthetic" as if the body could tell the difference. Pauling himself spent years correcting this error inside the high-dose vitamin community.
 
 ---
 
@@ -8207,16 +8207,16 @@ That is why the store's role is troubling. It is the only door open, and it char
 
 ---
 
-## Lack of social consciousness personified
+## Shelves arranged by the market
 
-They know, or they could know. They do not act. The information is not hidden from them; it is the material of their trade. And yet the store's shelves are organized by the market's logic, not by the physiology's. What sells goes to eye level. What matters most and costs least goes to the bottom shelf, or is absent.
+The store knows, or could know. The information is not hidden from it, since it is the material of its trade. And yet the shelves are organized by the market's logic, not by the physiology's. What sells goes to eye level. What matters most and costs least goes to the bottom shelf, or is absent.
 
 **Are there exceptions?** Few, and rarely at scale.
 
 - **Third-party verifiers** (ConsumerLab, USP Verified, NSF): they do not sell, they certify. They play a real role but are marginal in visibility.
-- **Clinician brands** (Thorne, Pure Encapsulations, Designs for Health): quality-focused, formulation-coherent, but expensive and gatekept behind practitioners.
-- **Public fortifications** (folate in flour, iodine in salt): the structural exception. When the state acts, the rent extraction disappears. The physiological right is delivered at cost.
-- **Clinician-authors** (Alan Gaby, Jonathan Wright, Michael Murray): a literature written outside the sales relationship, honest and useful.
+- **Clinician brands** (Thorne, Pure Encapsulations, Designs for Health): quality-focused, formulation-coherent, but expensive, and long sold mainly through practitioners.
+- **Public fortifications** (folic acid in flour, iodine in salt): the structural exception. When the state acts, the rent extraction disappears. What is delivered is a population floor, not the right, but it is delivered at cost.
+- **Clinician-authors** (Alan Gaby, Jonathan Wright): a literature written largely outside the sales relationship, honest and useful.
 - **The Life Extension Foundation** publishes and funds some research, but it also sells. The ambivalence is internal.
 
 Beyond these, near-total commercial capture is the rule.
