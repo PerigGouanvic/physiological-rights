@@ -260,6 +260,14 @@ Réponse : d'accord (21 décembre). ✅ lancé le 21 décembre avec *Proposed Re
 - [x] F4. *Proposed Reforms* (178 mots, brouillon caché depuis le 27 juillet, sans lien entrant ni sources ; *A Litigation Brief* fait le même travail). Retirer, étoffer, ou fondre ?
   Réponse : la retirer (21 décembre). ✅ appliqué le 21 décembre : page déplacée dans `_inbox/mis-de-cote/`, redirection vers *A Litigation Brief*. Le lot 1 passe à *The Store That Sells the Right*.
 
+- [ ] F5. *The Store That Sells the Right* : ✅ passe faite le 21 décembre (journal `journal/the-store-that-sells-the-right.md`, changements déjà publiés). Trois points :
+  1. Pauling : toute la section « Pauling's quarrel » est sans source dans le dépôt. La recommandation en italique (« take large amounts of the vitamins that are inexpensive ») a l'air d'une citation, et les lettres de Pauling « into his last decade » contre la confusion naturel/synthétique ne sont appuyées par rien. Tu as la source (*How to Live Longer and Feel Better*, 1986 ? une lettre ?), ou j'envoie la question Kagi du journal ? En attendant, rien n'est changé dans la section.
+     Réponse :
+  2. Chutes : la page en a au moins cinq (« The right becomes an income », « The confusion won », « charges rent at the threshold of the right », « It is nothing », « the shadow the answer's absence casts »). On les garde toutes ?
+     Réponse :
+  3. Exceptions : l'enrichissement public ne livre pas le droit, il livre le plancher de population, à prix coûtant (phrase réécrite dans ce sens). Et Michael Murray est retiré des auteurs « outside the sales relationship », parce qu'il travaille pour un fabricant. D'accord sur les deux ?
+     Réponse :
+
 ---
 
 ## Bloc G. Petites contradictions relevées par le rapport
