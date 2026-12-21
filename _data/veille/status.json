@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 10:52 UTC",
+ "updated": "2026-12-21 13:02 UTC",
  "feeds": [
   {
    "who": "Nick Norwitz",
@@ -101,9 +101,9 @@
    "who": "Marty Kendall",
    "kind": "web",
    "source": "https://optimisingnutrition.com/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "ok": true,
+   "count": 5,
+   "error": ""
   },
   {
    "who": "Marion Nestle",
@@ -142,7 +142,7 @@
    "kind": "news",
    "source": "Google News: \"Patient-Led Research Collaborative\"",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": ""
   },
   {
@@ -150,7 +150,7 @@
    "kind": "news",
    "source": "Google News: \"Ed Yong\"",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "error": ""
   },
   {
@@ -166,7 +166,7 @@
    "kind": "news",
    "source": "Google News: \"Olivier De Schutter\"",
    "ok": true,
-   "count": 9,
+   "count": 6,
    "error": ""
   },
   {
@@ -230,7 +230,7 @@
    "kind": "news",
    "source": "Google News: \"droit à l'alimentation\" rapporteur",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": ""
   },
   {
@@ -238,7 +238,7 @@
    "kind": "news",
    "source": "Google News: \"nutritional psychiatry\" OR \"metabolic psychiatry\"",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": ""
   },
   {
@@ -246,7 +246,7 @@
    "kind": "news",
    "source": "Google News: \"patient-led research\"",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "error": ""
   }
  ]
