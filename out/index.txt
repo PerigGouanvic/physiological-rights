@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-20 04:34 UTC
+# Generated: 2026-12-21 15:40 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -7601,37 +7601,6 @@ The jurist works in a category the medical community does not use. A right is no
 
 The jurist is the only actor whose professional survival does not require deference to the guilds that produce the invisibility. The jurist can name what the guilds have not named, because the naming does not depend on the guilds' consent. The defence of physiological rights will come from law, or it will not come.
 ====END: _editorials/no-one-is-coming.md====
-
-====FILE: _editorials/proposed-reforms.md====
----
-layout: default
-title: Proposed Reforms
-description: "Systemic reforms proposed for the recognition of physiological rights: legal integration, universal access to physiological testing, reimbursement of supplements, and training of health professionals."
-status: draft
-hidden: true
-search_exclude: true
-last_revised: "April 2025"
----
-
-# Proposed Reforms
-
-On the basis of documented cases and analysis of physiological rights, the following systemic reforms are proposed:
-
-### 1. Legal Recognition of Physiological Rights
-Integrate physiological rights into national and international legal frameworks, as a complement to existing rights.
-
-### 2. Universal Access to Physiological Testing
-Guarantee free and systematic access to tests measuring essential physiological parameters (levels of vitamins, minerals, hormones).
-
-### 3. Reimbursement of Supplements and Corrective Treatments
-Ensure public reimbursement of nutritional supplements and hormonal treatments necessary to correct measured physiological imbalances.
-
-### 4. Training of Health Professionals
-Train physicians and other health professionals to recognise the importance of adequate physiological parameters and to adopt a proactive approach to prevention and correction of imbalances.
-
-### 5. Research on Individualised Norms
-Fund research on individualised physiological norms, rather than simple population averages.
-====END: _editorials/proposed-reforms.md====
 
 ====FILE: _editorials/the-ferritin-threshold.md====
 ---
