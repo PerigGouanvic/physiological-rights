@@ -74,6 +74,9 @@ exclude:
   - scripts/
   - _audit/
   - notes/
+  - kb/
+  - clavi.md
+  - talk-to-site.zip
 
 defaults:
   - scope:
