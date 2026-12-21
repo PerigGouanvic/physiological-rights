@@ -1,6 +1,6 @@
 # Exploration : les excès qui contrecarrent les interventions
 
-*Note de travail du 21 décembre 2026. C'est le premier essai du « mode exploration » : on cartographie avant d'écrire. Rien ici n'est encore une page du site.*
+*Note de travail du 21 décembre 2026, mise à jour le soir même après la passe Kagi (section 10). C'est le premier essai du « mode exploration » : on cartographie avant d'écrire. Rien ici n'est encore une page du site.*
 
 ---
 
@@ -8,9 +8,12 @@
 
 - **Résumés PubMed lus le 21 décembre**, marqués [résumé] : Petersen 2005, Lim 2011, Lean 2018 (DiRECT), Taylor et Holman 2015, Taylor 2023, Chandler 2020, Tobias 2023, Ekwaru 2014, Wortsman 2000, Zimmermann 2008, Tussing-Humphreys 2010, Moretti 2015, Stoffel 2017, Sazawal 2006, Fan 2022 (essai PPCCT), Nedeltcheva 2010, Tremblay 2004, Major 2007, Cani 2007, Cohen 2012, Houschyar 2012, Adler 2024 (UKPDS 91), Dayton 1967.
 - **Déjà sourcé sur le site**, marqué [site] : ATBC 1994, CARET (Omenn 1996), Schwarz 2017, Vieth 2009, Martineau 2017, Morris 2007, Pasricha 2021, Heaney 2014, Ames 2006.
+- **Texte intégral lu**, marqué [texte intégral] : Lim 2011 (PMC3168743), section Résultats et tableaux.
+- **Résumés PubMed lus le soir, pour vérifier la passe Kagi** : Rothwell 2018, Asleh 2008 (sur l'essai ICARE), Costacou 2016, Kristal 2014, Stranges 2007, Raison 2013, Rapaport 2016, Fontana 2000, Tsai 1997, Dai 2012 (passage du texte intégral), Lazarus 2007, Chaudhuri 2006, Pierantozzi 2006, Annibale 1999, MacDonald 2022, Ryysy 2000, Zhao 2019, Hoshino 2011, Marignani 1997, Mackay 2010, Weng 2008, Jernerén 2015, Contempré 1991, Laurberg 2004.
+- **Rapporté par Kagi, non vérifiable d'ici**, marqué [Kagi] : les citations de Norwitz (X, Substack) et les témoignages Reddit et forums (hôtes hors de portée de cette session).
 - **De mémoire, à vérifier**, marqué [mémoire] : tout le reste, signalé au cas par cas.
-- **Aucun texte intégral lu.** KB hors ligne.
-- **Manque** : la source de Nick Norwitz (vidéo, post, article ?). Les données qu'il cite sont très probablement celles de Lim 2011 (équipe de Roy Taylor, Newcastle), mais je n'ai pas lu ce qu'il dit lui-même.
+- KB hors ligne.
+- Réponses Kagi brutes : `kagi-2026-12-21-catalogue.md`, `kagi-2026-12-21-norwitz.md`, `kagi-2026-12-21-temoignages.md`, dans ce dossier.
 
 ---
 
@@ -38,15 +41,19 @@ Aucune des dix causes du *null trial* de *Calibrated for Nothing* n'est un excè
 - En revanche : **aucun changement de la captation périphérique du glucose ni de la graisse intramusculaire** (2,0 contre 1,9 %).
 - Leur conclusion : la perte de poids modérée normalise la glycémie à jeun « by mobilizing a relatively small pool of IHL ».
 
-**Lim et al. 2011** [résumé]
-- Source : *Diabetologia* 54:2506, doi:10.1007/s00125-011-2204-7 (équipe de Roy Taylor)
-- Onze patients diabétiques de type 2, IMC moyen 33,6. Régime à 600 kcal/j pendant 8 semaines.
-- **Après une semaine** : glycémie à jeun normalisée (9,2 → 5,9 mmol/L). Suppression de la production hépatique de glucose par l'insuline : 43 → 74 % (témoins : 68 %).
-- Graisse hépatique : 12,8 → 2,9 % à 8 semaines. Graisse pancréatique : 8,0 → 6,2 %.
-- Première phase de sécrétion d'insuline : 0,19 → 0,46 (témoins : 0,62).
-- [mémoire] La graisse hépatique aurait déjà baissé d'environ 30 % au bout de 7 jours. Ce chiffre n'est pas dans le résumé.
+**Lim et al. 2011** [texte intégral]
+- Source : *Diabetologia* 54:2506, doi:10.1007/s00125-011-2204-7 (équipe de Roy Taylor). Texte libre : PMC3168743.
+- Onze patients diabétiques de type 2, IMC moyen 33,6. Régime à 600 kcal/j pendant 8 semaines. Clamps à 1, 4 et 8 semaines.
+- **Après une semaine** : glycémie à jeun 9,2 → 5,9 mmol/L, « not significantly different from that of the non-diabetic control group ». Suppression de la production hépatique de glucose par l'insuline : 43 → 74 % (témoins : 68 %).
+- Graisse hépatique : « decreased by 30 ± 5% during week 1 of intervention (p < 0.001), becoming similar to control values ». Puis 2,9 % à 8 semaines, soit −70 %.
+- Graisse pancréatique : 8,0 → 6,2 % à 8 semaines. Première phase de sécrétion d'insuline : 0,19 → 0,46 (témoins : 0,62), significative seulement à 8 semaines.
+- **Muscle** : « There was no significant change in peripheral insulin sensitivity expressed as glucose disposal rates during the entire study » (3,83 → 4,36 mg/kg de masse maigre/min, p = 0,21). Corrigée pour la glycémie du clamp, la clairance du glucose ne bouge pas à 1 ni à 4 semaines et ne s'améliore qu'à 8 semaines (3,1 → 5,2 ; témoins : 5,2).
+- Perte de poids : 3,9 kg la première semaine (61 % de graisse), 15,3 kg en 8 semaines.
+- Deux détails utiles. Les témoins non diabétiques, appariés pour le poids, avaient eux aussi un foie gras (8,5 % contre 12,8 %, p = 0,14) : la quantité de graisse ne suffit pas à faire le diabète, ce qui va dans le sens d'un seuil personnel. Et l'ALAT **monte** la première semaine (46 → 61 U/L) pendant que la graisse du foie baisse de 30 % (voir 3.3).
 
-**Précision sur l'affirmation de Norwitz.** Ce qui se normalise en une semaine, d'après les deux résumés, c'est la **sensibilité hépatique** à l'insuline. Chez Petersen, la sensibilité musculaire ne bouge pas. Chez Lim, elle a été mesurée, mais le résumé ne dit rien de son évolution. Il faudra donc le texte intégral. La nuance compte. Elle est d'ailleurs un argument : **l'excès se définit organe par organe**, comme la carence se définit fonction par fonction.
+**Ce que dit Norwitz, et ce qu'il ne dit pas** [Kagi ; chiffres recoupés avec le texte intégral]. Fil X et Substack du 5 décembre 2026. Il reprend exactement les chiffres de Lim (43, 74, 68 %, −30 % de graisse en 7 jours). Il qualifie le régime de « prolonged modified fast » et de « Not sustainable on its own ». Il décrit la baisse de la graisse hépatique et le gain de sensibilité comme « two changes happening in parallel ». Il distingue le foie du muscle. En revanche, il ne dit pas, dans ce que Kagi a pu lire, que la sensibilité à l'insuline ne s'améliore *que* une fois le foie dégraissé, ni que les régimes ordinaires échouent. Sa lettre promet même d'expliquer comment améliorer la résistance à l'insuline « without extreme calorie restriction ». **La thèse forte est donc la tienne, pas la sienne.** Elle tient en partie, à condition de la formuler ainsi : ce qui compte, c'est le foie vidé, pas le régime. Un régime modéré y parvient aussi (Petersen : 8 kg), mais lentement ; la diète à 600 kcal y parvient en une semaine.
+
+**Organe par organe, et à chacun son tempo.** En une semaine, le foie se vide et retrouve sa sensibilité. La cellule bêta récupère en 8 semaines. Le muscle, chez Lim, seulement à 8 semaines et seulement sur la clairance ; chez Petersen, pas du tout. **L'excès se définit organe par organe**, comme la carence se définit fonction par fonction, et chaque organe se dégage à son rythme (cela rejoint la cause 8 de *Calibrated for Nothing*, « Multi-system tempo »).
 
 **DiRECT (Lean et al. 2018)** [résumé]
 - Source : *Lancet* 391:541, doi:10.1016/S0140-6736(17)33102-1
@@ -75,7 +82,7 @@ Les tranches de DiRECT sont une courbe dose-réponse. Un essai de régime modér
 
 ### 3.3 L'excès n'a pas de test de routine
 
-La graisse hépatique se mesure par spectroscopie ou IRM, la graisse pancréatique seulement en recherche. [mémoire] Les transaminases sont souvent normales malgré une stéatose. L'hepcidine n'est pas dosée en routine. Le stock tissulaire d'acide linoléique, les polluants stockés, la glycation du collagène ne le sont pas non plus. C'est la même structure que pour la carence : **pas de test valide de l'excès individuel**.
+La graisse hépatique se mesure par spectroscopie ou IRM, la graisse pancréatique seulement en recherche. Les transaminases ne la suivent pas : chez Lim [texte intégral], l'ALAT de départ est de 46 U/L (témoins : 33), puis elle **monte** à 61 U/L la semaine où la graisse du foie baisse de 30 %. L'hepcidine n'est pas dosée en routine. Le stock tissulaire d'acide linoléique, les polluants stockés, la glycation du collagène ne le sont pas non plus. C'est la même structure que pour la carence : **pas de test valide de l'excès individuel**.
 
 ### 3.4 L'ordre des opérations : vider avant de remplir
 
@@ -185,7 +192,7 @@ Critère d'entrée proposé : un cas ne compte que s'il a sa **contre-épreuve**
 
 ## 5. Où l'excès rejoint la carence
 
-Trois relations, à tester sur le catalogue.
+Trois relations, à tester sur le catalogue. La passe Kagi en ajoute une autre lecture, croisée avec celle-ci : l'excès qui bloque, qui désigne, qui inverse, ou qui vient de l'intervention (section 10.2).
 
 1. **L'excès relatif**, qui est l'autre face d'un manque : zinc et cuivre, calcium et magnésium, linoléique et oméga-3. Ici le miroir n'apporte pas de faits nouveaux, mais il change le geste. Parfois il faut retirer, pas seulement ajouter.
 2. **L'excès absolu**, une charge qu'aucun nutriment ne comble : graisse ectopique, fer, polluants, glycation, endotoxine. Le remède est une soustraction. C'est le territoire vraiment neuf pour le site.
@@ -229,11 +236,14 @@ La règle « fonction par fonction » vaut aussi pour l'excès. Chez Petersen, l
    - une entrée de glossaire « effect modification ».
    Ma recommandation : la rubrique par fiche, qui tient aux faits, plus un texte transversal qui nomme le motif.
 4. **Vocabulaire** : excès, charge, surcharge, encombrement ? En anglais : excess, load, burden ? Le choix compte, vu les règles du site sur « optimal » et « subclinique ».
-5. **Méthode** : ce format (statut de lecture, cartes, critère de contre-épreuve, questions) te convient-il pour le mode exploration ? Prochaine étape proposée : une passe Kagi, puis la lecture en texte intégral des cas retenus.
+5. **Méthode** : ce format (statut de lecture, cartes, critère de contre-épreuve, questions) te convient-il pour le mode exploration ? La passe Kagi est faite (section 10) ; reste la lecture en texte intégral des cas retenus.
+6. **Ajouts au site** (section 10.8) : veux-tu que je les prépare un par un, chacun après lecture du texte intégral ?
 
 ---
 
 ## 9. Questions Kagi
+
+*Posées le 21 décembre ; réponses brutes dans ce dossier (`kagi-2026-12-21-*.md`), vérification en section 10.*
 
 ### Kagi n° 1 : catalogue des cas
 
@@ -274,3 +284,81 @@ I am collecting first-person accounts, from Reddit and other patient forums and 
 
 For each account, quote the full text of the post or comment word for word, not an excerpt, and then quote word for word any later updates by the same person. Give the subreddit or forum, the date and the permalink. Include what their doctor told them, if they report it. Do not label, classify, score or summarise the outcome; let the person speak. No tables.
 ```
+
+---
+
+## 10. Passe Kagi du 21 décembre : ce qui est vérifié, ce qui change
+
+### 10.1 Leçon de méthode
+
+Sur Lim 2011, Kagi a raison sur le fond (le foie en une semaine, pas le muscle) mais se trompe sur les chiffres. Il donne 6,5 % de graisse hépatique à 7 jours, des valeurs de sensibilité périphérique (2,6 ; 4,0 ; 4,4) et un suivi « à 6 mois » qui ne figurent pas dans l'article. Il affirme aussi qu'il n'y a pas eu de clamp à 4 semaines, ce qui est faux. Il avait d'ailleurs prévenu qu'il n'avait pas pu rouvrir la section Résultats. Les citations de son catalogue, elles, se sont toutes vérifiées au résumé.
+
+Règle proposée pour le mode exploration : **aucun chiffre venu de Kagi n'entre dans une note avant d'avoir été relu à la source**, même quand sa conclusion qualitative est juste.
+
+### 10.2 Quatre relations entre l'excès et l'intervention
+
+Kagi l'a signalé lui-même : tous ses cas ne sont pas des blocages. En les vérifiant, on voit apparaître quatre relations différentes.
+
+1. **L'excès bloque.** Il ferme une porte ; le retirer la rouvre. La contre-épreuve se fait par retrait.
+2. **L'excès désigne.** Il est la cible de l'intervention, qui n'agit que là où il se trouve. Un essai qui mélange porteurs et non-porteurs dilue l'effet, comme un essai de nutriment qui mélange carencés et repus (cause 6 de *Calibrated for Nothing*). Chez ceux qui n'ont pas l'excès, l'intervention peut nuire.
+3. **L'excès inverse.** Le contexte change le signe de l'effet (section 4, M7).
+4. **L'excès vient de l'intervention elle-même.** Une dose fixe est trop forte pour certains, un nutriment est donné à qui en a déjà assez, ou il est donné trop tôt dans la séquence.
+
+### 10.3 L'excès qui bloque
+
+**Une famille nouvelle : l'infection à *H. pylori*, à la porte d'entrée intestinale.**
+- Annibale 1999 [résumé] (doi:10.7326/0003-4819-131-9-199911020-00006). Trente patients avec une longue histoire d'anémie ferriprive ; une gastrite à *H. pylori* est la seule anomalie digestive trouvée. Traitement : éradication et **arrêt du fer**. Guérison de l'anémie chez 75 % à 6 mois, 91,7 % à 12 mois ; ferritine de 5,7 à 24,5 µg/L. Série de cas, sans groupe témoin.
+- Marignani 1997 [résumé] (doi:10.3109/00365529709025109). Un cas. Une première éradication incomplète, qui ne fait que baisser la charge bactérienne, normalise en partie l'hémogramme sans relever la ferritine ; la seconde, complète, corrige tout, avec un recul de 29 mois. Même au niveau d'un seul patient, l'effet suit la quantité retirée.
+- Hoshino 2011 [résumé] (doi:10.1136/bcr.06.2011.4419). Un cas d'anémie « refractory to iron supplementation », résolue après éradication.
+- Pierantozzi 2006 [résumé] (doi:10.1212/01.wnl.0000221672.01272.ba). Essai randomisé en double aveugle (éradication contre antioxydant), 34 parkinsoniens à fluctuations motrices. L'éradication augmente l'absorption de la L-dopa, réduit le handicap et allonge les périodes « on ».
+- [Kagi, témoignage non vérifié] r/Hypothyroidism, 2022 : la TSH grimpe sous lévothyroxine pendant une infection à *H. pylori* ; après traitement, la personne est en surdosage (TSH de 7 à 0,6 en 6 semaines). Même porte, très probablement.
+
+**Fer hépatique et interféron.** Fontana 2000 [résumé] (doi:10.1002/hep.510310325) : essai randomisé, 82 patients atteints d'hépatite C. Avec des saignées avant et pendant l'interféron, l'ARN viral est indétectable en fin de traitement chez 15 patients contre 7 (p = 0,03) ; la réponse durable (7 contre 3) n'est pas significative. Tsai 1997 [résumé] (PMID 9382046) : 20 non-répondeurs, déplétion en fer, puis nouvelle cure : 15 % de réponse durable. C'est un cas de l'époque de l'interféron.
+
+**Tabac et corticoïdes inhalés, organe par organe.** Lazarus 2007 [résumé] (doi:10.1164/rccm.200511-1746OC) : la béclométasone réduit les éosinophiles de l'expectoration chez les fumeurs comme chez les non-fumeurs, mais n'améliore le VEMS (+170 mL) que chez les non-fumeurs. Chaudhuri 2006 [résumé] (doi:10.1164/rccm.200510-1589OC) : six semaines après l'arrêt du tabac, le VEMS est supérieur de 407 mL à celui des fumeurs ; la réponse cutanée aux corticoïdes revient, **pas celle des bronches**. Étude non randomisée (10 sevrés contre 11 fumeurs). On retrouve le tempo propre à chaque organe : la peau s'est dégagée en six semaines, les bronches pas encore.
+
+**Glucotoxicité.** Weng 2008 [résumé] (doi:10.1016/S0140-6736(08)60762-X) : essai randomisé, 382 diabétiques de type 2 récemment diagnostiqués. Une insulinothérapie intensive transitoire (arrêtée après deux semaines de normoglycémie) donne, à un an, 51 % (pompe) et 45 % (injections multiples) de rémission, contre 27 % sous antidiabétiques oraux. Retirer vite l'excès de glucose laisse la cellule bêta récupérer. C'est un cousin de M1.
+
+**Excès hormonal et résistance.** Zhao 2019 [résumé, souris] (doi:10.1016/j.cmet.2019.08.005) : « leptin therapies in the clinic have failed to effectively treat obesity, predominantly due to a phenomenon referred to as leptin resistance ». Réduire en partie la leptine plasmatique rend à l'hypothalamus sa sensibilité. C'est l'illustration directe de 3.7 : ajouter l'hormone échoue, baisser l'excès rend la sensibilité. Chez la souris seulement.
+
+**Hyperglycémie et entraînement.** MacDonald 2022 [résumé] (doi:10.2337/db21-0934) : l'hyperglycémie chronique va avec une faible réponse à l'entraînement aérobie, chez le rongeur et chez l'humain. Baisser la glycémie (canagliflozine) rétablit cette réponse chez la souris ; chez l'humain, il n'y a qu'une association. L'article de 2020 cité par Kagi (*Nat Metab*) n'est pas lu.
+
+**Graisse hépatique et dose d'insuline.** Ryysy 2000 [résumé] (doi:10.2337/diabetes.49.5.749) : chez 20 diabétiques sous insuline, la graisse hépatique varie de 2 à 28 %. C'est la mesure d'adiposité la mieux corrélée à la dose quotidienne (r = 0,76). Étude transversale, sans retrait.
+
+**Le médicament comme excès.** Mackay 2010 [résumé] (doi:10.1093/qjmed/hcq021) : sous IPP, « Oral and parenteral magnesium supplements were relatively ineffective at correcting the problem, but stopping PPI therapy lead to prompt resolution ». La page IPP du site a déjà cette contre-épreuve (Hess 2012) [site].
+
+**Concurrence, par stratification seulement.**
+- Dai 2012 [passage du texte intégral] (*Epidemiology* 23:504, doi:10.1097/EDE.0b013e31824deb09). Réanalyse du Calcium Polyp Prevention Study. Au-dessus du rapport Ca:Mg médian, le calcium ne fait rien (RR 0,98) ; en dessous, RR 0,68 (0,52 à 0,90). Interaction p = 0,075, donc non significative au seuil de 5 %. Lecture : l'excès de calcium par rapport au magnésium bloque le calcium lui-même. C'est un excès relatif au sens de la section 5.
+- Laurberg 2004 [résumé] (doi:10.1210/jc.2003-030829). Les mères qui fument ont la même iode urinaire que les autres, mais moitié moins d'iode dans le lait (26 contre 53,8 µg/L). Leur thiocyanate sérique, plus élevé, « may competitively inhibit the sodium-iodide symporter ». Étude observationnelle ; les auteurs proposent un supplément d'iode pour les fumeuses.
+
+### 10.4 L'excès qui désigne
+
+- Raison 2013 [résumé] (doi:10.1001/2013.jamapsychiatry.4). Infliximab dans la dépression résistante, 60 patients : pas d'effet global. Mais interaction avec la CRP (p = 0,01) : l'infliximab fait mieux au-delà de 5 mg/L, le placebo fait mieux en deçà. La première phrase du résumé énonce le blocage pour les antidépresseurs classiques : « inflammatory cytokines can sabotage and circumvent the mechanisms of action of conventional antidepressants ».
+- Rapaport 2016 [résumé] (doi:10.1038/mp.2015.22). Oméga-3 dans la dépression majeure, 155 patients : différences globales négligeables. Avec une inflammation élevée, l'EPA fait mieux que le placebo (taille d'effet −0,39) et que le DHA (−0,60), et le DHA fait moins bien que le placebo (+0,21). Pour la page oméga-3 : les essais nuls oméga-3 et dépression mélangent inflammés et non-inflammés.
+- ICARE, d'après Asleh 2008 [résumé] (doi:10.2337/db08-0450) : la vitamine E « could dramatically reduce CVD in individuals with diabetes and the haptoglobin (Hp) 2-2 genotype (40% of diabetic individuals) ». L'enthousiasme est resté limité, disent les auteurs, « because of the large number of clinical trials that failed to demonstrate benefit from vitamin E ». L'article ICARE lui-même (Milman 2008, doi:10.1161/ATVBAHA.107.153965) n'est pas lu. Costacou 2016 [résumé] (diabète de type 1, essai pilote) : l'alpha-tocophérol améliore la fonction des HDL chez les Hp 2-2 et semble aggraver les peroxydes lipidiques chez les porteurs de l'allèle Hp 1, sans interaction significative. Ici, la charge oxydative est désignée par un génotype. **Lacune du site** : la page vitamine E ne parle pas de l'haptoglobine.
+
+### 10.5 L'excès du nutriment, ou de la dose, lui-même
+
+- **SELECT revisité.** Kristal 2014 [résumé] (doi:10.1093/jnci/djt456). Le sélénium ne fait rien chez les hommes à statut bas (sous le 60e percentile du sélénium unguéal), mais augmente de 91 % les cancers de la prostate de haut grade chez ceux à statut élevé (p = 0,007). La vitamine E ne fait rien chez les hommes riches en sélénium, mais augmente les cancers de 63 % (total) et de 111 % (haut grade) chez les hommes pauvres en sélénium. Un seul essai, deux leçons : l'excès de sélénium nuit, et la vitamine E nuit là où le sélénium manque. La seconde est une interaction de carence, qui appuie la critique de SELECT déjà faite par la page vitamine E (« without the necessary cofactors »).
+- **NPC.** Stranges 2007 [résumé] (doi:10.7326/0003-4819-147-4-200708210-00175). Sélénium à 200 µg/j : diabète HR 1,55 au total, et 2,70 (1,30 à 5,61) dans le tiers au sélénium plasmatique initial le plus élevé, pourtant dans des « areas of low selenium consumption ».
+- **Aspirine.** Rothwell 2018 [résumé] (doi:10.1016/S0140-6736(18)31133-4). Dix essais, 117 279 participants. À 75-100 mg, l'aspirine protège en dessous de 70 kg (HR 0,75), pas au-dessus (0,95), et augmente même la létalité du premier accident cardiovasculaire au-dessus de 70 kg (OR 1,33). Les doses plus fortes ne protègent qu'au-dessus de 70 kg. Il y a aussi des méfaits d'une dose excessive aux petits poids (mortalité totale HR 1,52 sous 50 kg). Les auteurs parlent d'« underdosing in patients of large body size and excess dosing in patients of small body size ». C'est l'énoncé le plus net, dans la littérature EBM, qu'une dose fixe est trop faible pour les uns et trop forte pour les autres : la thèse du besoin individuel, appliquée par Rothwell à un médicament. L'interaction vaut aussi pour la taille : c'est le gabarit qui compte, pas la graisse.
+- **L'ordre des nutriments.** Contempré 1991 [résumé] (doi:10.1210/jcem-73-1-213). Dans le nord du Zaïre, carencé en iode et en sélénium, deux mois de sélénium provoquent « a dramatic fall of the already impaired thyroid function in clinically hypothyroid subjects ». Titre de l'article : « the possible danger of indiscriminate supplementation of iodine-deficient subjects with selenium ». L'ordre compte : l'iode d'abord. C'est la section 3.4 appliquée à deux nutriments, et une mise en garde que le site doit porter.
+
+Ces cas sont le versant « trop » de la loi de tolérance (section 6). Ils ne contredisent pas le site, ils le renforcent : le besoin est individuel dans les deux sens, et le droit physiologique comprend celui d'être mesuré avant d'être supplémenté.
+
+### 10.6 Hors sujet, mais précieux : une interaction de carence
+
+Jernerén 2015, VITACOG [résumé] (doi:10.3945/ajcn.114.103283). Les vitamines B ralentissent de 40 % l'atrophie cérébrale, mais seulement chez les sujets dont les oméga-3 plasmatiques sont élevés (plus de 590 µmol/L). Elles ne font rien quand ils sont bas (moins de 390). Interaction p = 0,024. C'est de la cécité aux cofacteurs (cause 7 de *Calibrated for Nothing*), pas un excès. À reprendre dans les pages folate et oméga-3, et dans *Calibrated for Nothing*.
+
+### 10.7 Les témoignages
+
+Kagi en a trouvé peu : deux récits proches du motif, cinq partiels, un contraire, et des cas cliniques (Hoshino, Marignani, Mackay, vérifiés plus haut). Aucun pour la graisse hépatique et les diètes très basses en calories, le sommeil ou le stress. Les citations Reddit ne sont pas vérifiables depuis cette session. Deux enseignements quand même. La porte *H. pylori* apparaît des deux côtés, dans les cas publiés et dans un récit de forum sur la lévothyroxine. Et le récit contraire (vitamine D en baisse après 27 kg perdus sous restriction) rappelle que maigrir n'est pas, en soi, se remplir. Quand la KB reviendra : `kb_reddit_search` sur r/Hypothyroidism, r/Anemic, r/VitaminD, r/InsulinResistance, r/Biohackers.
+
+### 10.8 Ajouts possibles au site, chacun après lecture du texte intégral
+
+1. **Vitamine D** : l'interaction de VITAL avec l'IMC (Chandler 2020, Tobias 2023 ; *JAMA Network Open*, en accès libre).
+2. **Vitamine E** : ICARE et l'haptoglobine (Milman 2008) ; Kristal 2014, qui appuie la critique de SELECT.
+3. **Oméga-3** : Rapaport 2016, l'inflammation qui désigne les répondeurs à l'EPA.
+4. **Fer** : la page ne parle ni de *H. pylori* (Annibale 1999), ni de l'hepcidine de l'adiposité (Zimmermann 2008, Tussing-Humphreys 2010), ni de la prise un jour sur deux (Moretti 2015, Stoffel 2017).
+5. **Sélénium** : il n'y a pas de page. Kristal, Stranges et Contempré en seraient le versant « trop ».
+
