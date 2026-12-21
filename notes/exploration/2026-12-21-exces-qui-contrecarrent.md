@@ -1,0 +1,276 @@
+# Exploration : les excès qui contrecarrent les interventions
+
+*Note de travail du 21 décembre 2026. C'est le premier essai du « mode exploration » : on cartographie avant d'écrire. Rien ici n'est encore une page du site.*
+
+---
+
+## Statut de lecture
+
+- **Résumés PubMed lus le 21 décembre**, marqués [résumé] : Petersen 2005, Lim 2011, Lean 2018 (DiRECT), Taylor et Holman 2015, Taylor 2023, Chandler 2020, Tobias 2023, Ekwaru 2014, Wortsman 2000, Zimmermann 2008, Tussing-Humphreys 2010, Moretti 2015, Stoffel 2017, Sazawal 2006, Fan 2022 (essai PPCCT), Nedeltcheva 2010, Tremblay 2004, Major 2007, Cani 2007, Cohen 2012, Houschyar 2012, Adler 2024 (UKPDS 91), Dayton 1967.
+- **Déjà sourcé sur le site**, marqué [site] : ATBC 1994, CARET (Omenn 1996), Schwarz 2017, Vieth 2009, Martineau 2017, Morris 2007, Pasricha 2021, Heaney 2014, Ames 2006.
+- **De mémoire, à vérifier**, marqué [mémoire] : tout le reste, signalé au cas par cas.
+- **Aucun texte intégral lu.** KB hors ligne.
+- **Manque** : la source de Nick Norwitz (vidéo, post, article ?). Les données qu'il cite sont très probablement celles de Lim 2011 (équipe de Roy Taylor, Newcastle), mais je n'ai pas lu ce qu'il dit lui-même.
+
+---
+
+## 1. L'intuition
+
+Le site décrit déjà deux façons dont un essai rate un nutriment.
+
+1. **Il ne comble pas le besoin** : dose, forme, rythme, durée d'observation (*Calibrated for Nothing*, causes 1 à 5).
+2. **Il le comble au milieu d'autres manques** : le patient à une seule carence n'existe pas (*The Textbook Body*), et l'essai ignore les cofacteurs (*Calibrated for Nothing*, cause 7).
+
+Les deux supposent que le reste du corps est neutre. *The Textbook Body* montre qu'il ne l'est pas, du côté du manque. L'intuition de Perig : **il ne l'est pas non plus du côté de la charge.** Le corps du premier chapitre est un corps approvisionné. C'est aussi un corps sans encombrement : pas de graisse dans le foie, pas d'hepcidine élevée, pas de polluants stockés, pas de glycation accumulée, pas de récepteurs désensibilisés. L'essai teste une intervention sur un terrain qu'il suppose dégagé.
+
+D'où l'inventaire en miroir. On ne cherche plus seulement les manques, mais **les excès qui empêchent une intervention d'agir, l'affaiblissent, ou en inversent le signe.**
+
+Aucune des dix causes du *null trial* de *Calibrated for Nothing* n'est un excès du terrain. C'est une onzième cause, ou un autre texte (voir les questions, section 8).
+
+---
+
+## 2. Le cas fondateur : le foie gras
+
+**Petersen et al. 2005** [résumé]
+- Source : *Diabetes* 54:603, doi:10.2337/diabetes.54.3.603 (équipe de Gerald Shulman, Yale)
+- Huit patients obèses diabétiques de type 2, régime modérément hypocalorique.
+- Une perte d'environ 8 kg réduit la graisse intrahépatique de 81 %. La glycémie à jeun passe de 8,8 à 6,4 mmol/L. La suppression de la production hépatique de glucose sous clamp passe de 29 % à 99 %.
+- En revanche : **aucun changement de la captation périphérique du glucose ni de la graisse intramusculaire** (2,0 contre 1,9 %).
+- Leur conclusion : la perte de poids modérée normalise la glycémie à jeun « by mobilizing a relatively small pool of IHL ».
+
+**Lim et al. 2011** [résumé]
+- Source : *Diabetologia* 54:2506, doi:10.1007/s00125-011-2204-7 (équipe de Roy Taylor)
+- Onze patients diabétiques de type 2, IMC moyen 33,6. Régime à 600 kcal/j pendant 8 semaines.
+- **Après une semaine** : glycémie à jeun normalisée (9,2 → 5,9 mmol/L). Suppression de la production hépatique de glucose par l'insuline : 43 → 74 % (témoins : 68 %).
+- Graisse hépatique : 12,8 → 2,9 % à 8 semaines. Graisse pancréatique : 8,0 → 6,2 %.
+- Première phase de sécrétion d'insuline : 0,19 → 0,46 (témoins : 0,62).
+- [mémoire] La graisse hépatique aurait déjà baissé d'environ 30 % au bout de 7 jours. Ce chiffre n'est pas dans le résumé.
+
+**Précision sur l'affirmation de Norwitz.** Ce qui se normalise en une semaine, d'après les deux résumés, c'est la **sensibilité hépatique** à l'insuline. Chez Petersen, la sensibilité musculaire ne bouge pas. Chez Lim, elle a été mesurée, mais le résumé ne dit rien de son évolution. Il faudra donc le texte intégral. La nuance compte. Elle est d'ailleurs un argument : **l'excès se définit organe par organe**, comme la carence se définit fonction par fonction.
+
+**DiRECT (Lean et al. 2018)** [résumé]
+- Source : *Lancet* 391:541, doi:10.1016/S0140-6736(17)33102-1
+- Diète liquide de 825 à 853 kcal/j pendant 3 à 5 mois, en médecine générale. 46 % de rémission à 12 mois, contre 4 % dans le groupe témoin.
+- La rémission suit **la dose de perte de poids** : 0 sur 76 chez ceux qui ont grossi, 7 % entre 0 et 5 kg, 34 % entre 5 et 10 kg, 57 % entre 10 et 15 kg, et **86 % au-delà de 15 kg**.
+
+**Taylor et Holman 2015 ; Taylor et al. 2023** [résumé]
+- Sources : *Clin Sci* 128:405, doi:10.1042/CS20140553 (l'hypothèse) ; *Clin Sci* 137:1333, doi:10.1042/CS20230586 (le test)
+- L'hypothèse du **seuil de graisse personnel** (*personal fat threshold*) : chacun a son propre seuil de débordement lipidique, indépendant de l'IMC. Citation de 2015 : « BMI, though, is a population measure and not a rigid personal guide. »
+- Le test de 2023 : 20 diabétiques d'IMC inférieur à 27. Une perte de poids médiane de 6,5 % suffit pour une rémission durable chez 70 % d'entre eux (14 sur 20). Les auteurs parlent de « concealed excess intra-hepatic fat ». Un diabétique sur six a un IMC inférieur à 27 au diagnostic.
+
+**Schwarz et al. 2017** [site, page insuline]
+- Neuf jours de restriction du fructose, à calories égales, chez des enfants obèses : la graisse hépatique baisse et la cinétique de l'insuline s'améliore.
+
+---
+
+## 3. Ce que le cas enseigne (hypothèses à discuter)
+
+### 3.1 L'excès est individuel, et la norme de population le cache
+
+C'est le miroir le plus exact du site. Le besoin individuel disparaît derrière l'apport de référence (une moyenne de population). **L'excès individuel disparaît de la même façon derrière l'IMC « normal »** : Taylor le dit en toutes lettres. Le diabétique mince n'a « pas de poids à perdre » selon la norme. Il a pourtant de la graisse en trop, à l'endroit qui compte.
+
+### 3.2 La soustraction a une dose, et un seuil
+
+Les tranches de DiRECT sont une courbe dose-réponse. Un essai de régime modéré qui fait perdre 3 kg en moyenne est, pour le foie, l'équivalent de 400 UI de vitamine D : une dose qui n'atteint pas le seuil, et dont on conclura que « le régime n'agit pas ».
+
+### 3.3 L'excès n'a pas de test de routine
+
+La graisse hépatique se mesure par spectroscopie ou IRM, la graisse pancréatique seulement en recherche. [mémoire] Les transaminases sont souvent normales malgré une stéatose. L'hepcidine n'est pas dosée en routine. Le stock tissulaire d'acide linoléique, les polluants stockés, la glycation du collagène ne le sont pas non plus. C'est la même structure que pour la carence : **pas de test valide de l'excès individuel**.
+
+### 3.4 L'ordre des opérations : vider avant de remplir
+
+Un essai randomise une intervention au temps zéro. Il ne teste jamais une séquence : d'abord retirer la charge, puis intervenir. Si l'effet dépend de l'ordre, il est invisible par construction.
+
+### 3.5 L'excès n'apparaît que dans les analyses secondaires
+
+Le titre de Chandler 2020 le dit : « A Secondary Analysis of the VITAL Randomized Clinical Trial ». L'EBM possède le mot (*effect modification by BMI*). Mais elle range l'excès dans un sous-groupe qui ne sert qu'à « générer des hypothèses ». Elle n'en fait jamais une condition préalable. C'est là, dans les analyses secondaires et les interactions, que le gros de la recherche est à faire.
+
+### 3.6 Le signe peut s'inverser
+
+Les essais les plus cités pour dire que « les suppléments peuvent nuire » se sont déroulés dans des contextes d'excès : bêta-carotène chez de gros fumeurs (ATBC) et chez des travailleurs exposés à l'amiante (CARET) [site] ; fer chez des enfants en zone de paludisme intense (Pemba, Sazawal 2006) [résumé]. Les auteurs de Pemba écrivent eux-mêmes : « In the presence of an active programme to detect and treat malaria and other infections, iron-deficient and anaemic children can benefit from supplementation. » Il reste à vérifier si ce constat se généralise.
+
+### 3.7 Le corps se barricade
+
+Sous la pénurie, le corps trie (Ames). Sous l'excès, il semble se barricader. L'hepcidine ferme l'entrée du fer face à l'inflammation. La résistance à l'insuline protège peut-être la cellule de la surcharge (titre de Nolan et al., *Diabetes* 2015;64:673 : « Insulin Resistance as a Physiological Defense Against Metabolic Stress » ; titre lu, article non lu). Le stress chronique désensibilise le récepteur des glucocorticoïdes (Cohen 2012) [résumé]. Si c'est juste, beaucoup d'interventions échouent parce qu'elles se heurtent à **une défense légitime dressée contre un excès** qu'on n'a pas retiré. Pour l'instant, c'est une hypothèse.
+
+### 3.8 Les remèdes à l'excès ne se vendent pas
+
+Jeûne, diète très basse en calories, saignée, sommeil, retrait d'une source : ce sont des soustractions. Elles n'ont rien à breveter, encore moins qu'un nutriment. Le double bind décrit par le site (pas de financement, pas de test) s'applique ici en plus fort. Nuance honnête : la saignée de Houschyar 2012 baisse la tension, mais pas l'indice HOMA, qui était son critère principal (section 4, M10).
+
+---
+
+## 4. Catalogue provisoire, par mécanisme
+
+Critère d'entrée proposé : un cas ne compte que s'il a sa **contre-épreuve**. Retirer l'excès, ou stratifier sur lui, doit faire revenir l'effet. Sans ce critère, « il y a toujours un excès caché » devient une explication à tout, donc à rien.
+
+### M1. Dépôt ectopique dans l'organe qui doit répondre
+- Intervention jugée décevante : régimes modérés, conseils hygiéno-diététiques ; diabète de type 2 dit « inévitablement progressif » (formule de Lim 2011).
+- Excès : triglycérides intrahépatiques et intrapancréatiques.
+- Contre-épreuve : Petersen 2005, Lim 2011, DiRECT, Taylor 2023 [résumé].
+- Pistes : muscle (diacylglycérols et céramides, travaux de Shulman) [mémoire] ; graisse épicardique [mémoire].
+
+### M2. Séquestration et dilution dans le tissu adipeux
+- Intervention jugée décevante : vitamine D (VITAL, nul sur ses critères principaux ; la page vitamine D en parle).
+- Excès : tissu adipeux.
+- Contre-épreuve :
+  - Wortsman 2000 [résumé] (doi:10.1093/ajcn/72.3.690) : après irradiation UV du corps entier, l'élévation de la vitamine D3 sanguine est **57 % plus faible** chez les obèses ; les auteurs l'attribuent au « deposition in body fat compartments ».
+  - Ekwaru 2014 [résumé] (doi:10.1371/journal.pone.0111265) : 17 614 volontaires ; 25(OH)D inférieure de 19,8 nmol/L chez les obèses ; les auteurs recommandent une dose 2 à 3 fois plus forte.
+  - Tobias 2023 [résumé] (doi:10.1001/jamanetworkopen.2022.50681), dans VITAL : l'élévation de la 25(OH)D sous 2 000 UI/j est plus faible à mesure que l'IMC monte (interactions p < 0,001).
+  - Chandler 2020 [résumé] (doi:10.1001/jamanetworkopen.2020.25850), dans VITAL : cancers avancés (métastatiques ou mortels), HR global 0,83. Avec un IMC inférieur à 25 : **HR 0,62** (0,45 à 0,86). Entre 25 et 30 : 0,89. Au-delà de 30 : **1,05**. Interaction p = 0,03.
+- **Lacune du site** : la page vitamine D présente VITAL comme un essai nul « in a largely replete population », mais ne mentionne pas l'interaction avec l'IMC. Ajout direct possible.
+- Pistes : autres vitamines liposolubles [mémoire] ; polluants lipophiles (M9).
+
+### M3. Inflammation qui ferme une porte
+- Intervention jugée décevante : fer oral, enrichissement en fer.
+- Excès : inflammation de bas grade liée à l'adiposité, via l'hepcidine.
+- Contre-épreuve :
+  - Zimmermann 2008 [résumé] (doi:10.1038/ijo.2008.43) : l'adiposité prédit une moindre absorption du fer et **« a reduced response to iron fortification »**.
+  - Tussing-Humphreys 2010 [résumé] (doi:10.1038/oby.2009.490) : six mois après une chirurgie bariatrique restrictive, chez 20 femmes, l'hepcidine passe de 111 à 31 ng/mL, la CRP de 10,8 à 5,7 mg/L, l'hémoglobine de 12,1 à 13,3 g/dL. **L'apport alimentaire en fer n'a pas changé.**
+  - Pasricha 2021 [site].
+- Endotoxine : Cani 2007 [résumé, chez la souris] (doi:10.2337/db06-1491). Une perfusion continue de LPS reproduit les effets d'un régime gras (prise de poids, résistance hépatique à l'insuline). Les souris mutantes pour CD14 y résistent.
+- Pistes [mémoire] : zinc redistribué vers le foie pendant l'inflammation (zinc plasmatique bas sans déplétion) ; syndrome de T3 basse ; résistance à l'érythropoïétine en insuffisance rénale ; effondrement de l'ascorbate plasmatique en maladie aiguë.
+
+### M4. L'excès créé par l'intervention elle-même
+- Intervention jugée décevante : fer oral quotidien, en doses fractionnées, comme le recommandaient les recommandations selon Stoffel.
+- Excès : pic d'hepcidine provoqué par la dose précédente.
+- Contre-épreuve :
+  - Moretti 2015 [résumé] (doi:10.1182/blood-2015-05-642223) : au-delà de 60 mg, l'hepcidine est élevée 24 h plus tard et l'absorption fractionnelle baisse de 35 à 45 %. Six fois plus de fer (40 → 240 mg) n'en fait absorber que trois fois plus (6,7 → 18,1 mg).
+  - Stoffel 2017 [résumé] (doi:10.1016/S2352-3026(17)30182-5) : un jour sur deux, absorption cumulée de 21,8 % contre 16,3 % en prise quotidienne (175 mg absorbés contre 131).
+- Même logique pour la vitamine D en bolus : Martineau 2017 et Vieth 2009 [site].
+- Pistes : acide folique non métabolisé (page folate) [site] ; insulinothérapie chez le patient déjà hyperinsulinémique [mémoire, contesté].
+
+### M5. Concurrence à une porte partagée
+- Calcium et magnésium : dans l'essai PPCCT (Fan 2022 [résumé], doi:10.1016/j.clnu.2022.08.031), la dose de magnésium est **calculée pour ramener le rapport d'apport Ca:Mg vers 2,3** (moyenne 206 mg/j, de 77 à 390). C'est un essai rare, dont la dose est fixée par l'excès concurrent. [mémoire] Les travaux antérieurs de Qi Dai sur ce rapport sont à retrouver.
+- Acide folique en excès avec une B12 basse : Morris 2007 [site].
+- Pistes [mémoire] :
+  - zinc et cuivre (myélopathie par crème adhésive dentaire au zinc) ;
+  - acide linoléique et acide alpha-linolénique, en compétition pour la delta-6-désaturase ;
+  - iode face au perchlorate, au thiocyanate (tabac) et au bromure (thèse d'Abraham, littérature orthomoléculaire, contestée) ;
+  - acides aminés ramifiés et tryptophane, en compétition pour le transporteur LAT1 ;
+  - manganèse et fer pour DMT1 ; cadmium et zinc ; mercure et sélénium (rapport molaire Se:Hg, Ralston).
+
+### M6. Stock à longue demi-vie face à un essai court
+- Dayton 1967 [résumé] (PMID 6049677) : chez des hommes nourris riche en acide linoléique, le linoléique du tissu adipeux ne reflète presque pas le régime au bout d'un an. Corrélation de 0,81 après cinq ans. Un essai de 6 à 24 mois intervient donc sur un stock qui se renouvelle en années. Hypothèse à examiner : le stock de linoléique comme excès qui freine les oméga-3. Je n'ai trouvé aucune étude directe dans ma recherche rapide.
+- Effet d'héritage : UKPDS 91 (Adler 2024 [résumé], doi:10.1016/S0140-6736(24)00537-3). Un contrôle glycémique intensif dès le diagnostic garde ses bénéfices 24 ans plus tard : mortalité −10 %, infarctus −17 %, microvasculaire −26 % ; sous metformine, mortalité −20 % et infarctus −31 %. Les auteurs : « Achieving near normoglycaemia immediately following diagnosis might be essential. »
+  - [mémoire] À l'inverse, ACCORD, ADVANCE et VADT, qui intensifiaient le contrôle tard dans une maladie installée, ont déçu sur le plan cardiovasculaire, et ACCORD a même montré un excès de mortalité. Lecture possible : les dommages accumulés (glycation, « mémoire métabolique ») font paraître faible une intervention tardive. Interprétation contestée.
+- Pistes [mémoire] : plomb osseux (demi-vie de plusieurs décennies) ; produits de glycation sur le collagène.
+
+### M7. Le contexte inverse le signe
+- Bêta-carotène chez les fumeurs et les travailleurs de l'amiante : ATBC, CARET [site].
+- Fer et acide folique en zone de paludisme : Sazawal 2006 [résumé] (doi:10.1016/S0140-6736(06)67962-2). Hospitalisation ou décès pour événement indésirable : +12 % ; arrêt anticipé de l'essai.
+- Acide folique en excès avec une B12 basse : Morris 2007 [site].
+- Piste [mémoire] : vitamine C en cas de surcharge en fer.
+
+### M8. Excès neuroendocrinien, dette de sommeil
+- Nedeltcheva 2010 [résumé] (doi:10.7326/0003-4819-153-7-201010050-00006). Restriction calorique modérée de 14 jours, avec 8,5 h ou 5,5 h de sommeil. Graisse perdue : 1,4 kg contre 0,6 kg (−55 %). Masse maigre perdue : 1,5 kg contre 2,4 kg (+60 %). Les auteurs : « Lack of sufficient sleep may compromise the efficacy of typical dietary interventions. » Seulement 10 sujets.
+- Cohen 2012 [résumé] (doi:10.1073/pnas.1118355109) : le stress chronique rend le récepteur des glucocorticoïdes résistant, et l'inflammation n'est plus freinée.
+- Remarque : le sommeil est un manque, mais il agit ici comme un excès (d'éveil, de faim, d'adaptation neuroendocrine). Le classement en « excès » ou en « carence » relève de la description.
+
+### M9. Charge toxique libérée par l'intervention
+- Tremblay 2004 [résumé] (doi:10.1038/sj.ijo.0802527). Pendant l'amaigrissement, les organochlorés plasmatiques augmentent. C'est le facteur qui explique la plus grande part de la baisse « excédentaire » du métabolisme de sommeil. Major 2007 [résumé] y ajoute la désaturation de l'apnée du sommeil.
+- C'est une boucle : l'intervention mobilise l'excès stocké, qui freine ensuite l'intervention.
+
+### M10. Surcharge en fer
+- Houschyar 2012 [résumé] (doi:10.1186/1741-7015-10-54). Saignée chez 64 patients atteints de syndrome métabolique, sur 6 semaines. Tension systolique −16,6 mmHg contre le groupe témoin ; glycémie, HbA1c, rapport LDL/HDL et fréquence cardiaque en baisse. **L'indice HOMA, critère principal, ne bouge pas.**
+- Piste [mémoire] : syndrome d'hépatosidérose dysmétabolique, fer et graisse hépatique.
+
+### Pistes non ouvertes
+- Charge oxydative et essais d'antioxydants hors du contexte tabagique.
+- Sodium face au potassium (page potassium).
+- Alcool face à la thiamine et au magnésium.
+- Charge médicamenteuse (charge anticholinergique, essais de déprescription) [mémoire].
+- Surentraînement qui émousse les adaptations à l'exercice [mémoire].
+
+---
+
+## 5. Où l'excès rejoint la carence
+
+Trois relations, à tester sur le catalogue.
+
+1. **L'excès relatif**, qui est l'autre face d'un manque : zinc et cuivre, calcium et magnésium, linoléique et oméga-3. Ici le miroir n'apporte pas de faits nouveaux, mais il change le geste. Parfois il faut retirer, pas seulement ajouter.
+2. **L'excès absolu**, une charge qu'aucun nutriment ne comble : graisse ectopique, fer, polluants, glycation, endotoxine. Le remède est une soustraction. C'est le territoire vraiment neuf pour le site.
+3. **L'excès qui consomme**, et qui se transforme en carence : charge oxydative et inflammatoire qui épuise l'ascorbate. Cathcart observait que la tolérance intestinale monte avec la maladie (page vitamine C, `_lab/03`) [site]. Le besoin augmente avec l'excès.
+
+La règle « fonction par fonction » vaut aussi pour l'excès. Chez Petersen, le foie se vide et retrouve sa sensibilité ; le muscle garde sa graisse et sa résistance. **L'excès se définit organe par organe.**
+
+---
+
+## 6. Ancrages conceptuels, à vérifier
+
+- **La loi de tolérance de Shelford** (écologie, 1911-1913) [mémoire]. Elle complète la loi du minimum de Liebig : un organisme est limité par le trop comme par le trop peu. Ni Liebig ni Shelford n'apparaissent sur le site. L'écologie a formalisé le miroir il y a un siècle.
+- **La règle de formulation de Heaney** [site, page vitamine D]. Un essai nul devrait conclure : « change in status of nutrient X from level A to level B had no effect on outcome Y ». On peut l'étendre : *… chez des personnes porteuses de l'excès C.*
+- **La pharmacologie connaît déjà le phénomène quand il touche un médicament** : résistance à l'insuline, résistance à l'érythropoïétine [mémoire]. Cela rejoint *Recognised When It Hinders* : l'excès est reconnu quand il gêne un médicament, ignoré quand il gêne un nutriment.
+- **« Body burden »** [mémoire] : en toxicologie, la quantité totale d'une substance stockée dans le corps. Le terme pourrait s'étendre à toute charge (graisse ectopique, fer, linoléique).
+
+---
+
+## 7. Liens avec le site
+
+- *The Textbook Body* : le corps du premier chapitre est aussi un corps sans charge. La phrase « The same obesity sequesters vitamin D » y figure déjà, mais lue comme une carence.
+- *Calibrated for Nothing* : onzième cause possible.
+- *The Voluntary Famines of an Overweight Civilization* : la restriction, mais avec un cadre (DiRECT, Taylor).
+- *Right to Measure Insulin* : Lustig, Schwarz 2017.
+- *Iron* et `notes/2026-09-01-fer-femme-boucle-hepcidine-signes-timing.md` : M3 et M4.
+- *Vitamin D* : interaction avec l'IMC absente (M2).
+- *Vitamin E* : ATBC (M7).
+- *Folate* : acide folique non métabolisé, Morris 2007 (M4, M5, M7).
+- *Recognised When It Hinders* : section 6.
+
+---
+
+## 8. Questions pour Perig
+
+1. **Norwitz** : as-tu le lien de ce qu'il a dit ? Sinon, question Kagi n° 2.
+2. **Périmètre** : nutrition et métabolisme seulement, ou toute intervention (médicaments, exercice, psychothérapie) ?
+3. **Destination**, plusieurs possibles et cumulables :
+   - une onzième cause dans *Calibrated for Nothing* ;
+   - un texte transversal, pendant de *The Textbook Body* ;
+   - une rubrique dans chaque fiche de droit, du type « ce qui bloque la réplétion » (vitamine D : adiposité ; fer : hepcidine et rythme des prises ; magnésium : rapport Ca:Mg) ;
+   - une entrée de glossaire « effect modification ».
+   Ma recommandation : la rubrique par fiche, qui tient aux faits, plus un texte transversal qui nomme le motif.
+4. **Vocabulaire** : excès, charge, surcharge, encombrement ? En anglais : excess, load, burden ? Le choix compte, vu les règles du site sur « optimal » et « subclinique ».
+5. **Méthode** : ce format (statut de lecture, cartes, critère de contre-épreuve, questions) te convient-il pour le mode exploration ? Prochaine étape proposée : une passe Kagi, puis la lecture en texte intégral des cas retenus.
+
+---
+
+## 9. Questions Kagi
+
+### Kagi n° 1 : catalogue des cas
+
+```
+I am mapping a pattern in clinical research: an intervention (a nutrient, a diet, a drug, a lifestyle change) is judged ineffective or only modestly effective in trials, and later work shows that an accumulated excess in the body was blocking it. When the excess is removed, or when the analysis is stratified by it, the effect comes back.
+
+The founding example: hepatic insulin resistance in type 2 diabetes does not yield to moderate diets, but a 600 kcal/day diet empties liver fat and normalises hepatic insulin sensitivity within one week (Lim et al. 2011, doi:10.1007/s00125-011-2204-7). Remission follows the amount of weight lost (DiRECT, doi:10.1016/S0140-6736(17)33102-1), and the relevant threshold is personal, not set by BMI (Taylor's personal fat threshold, doi:10.1042/CS20140553 and doi:10.1042/CS20230586).
+
+Cases I already have, so do not repeat them: vitamin D response blunted by adiposity in VITAL (doi:10.1001/jamanetworkopen.2022.50681, doi:10.1001/jamanetworkopen.2020.25850); oral iron blocked by adiposity-driven hepcidin (doi:10.1038/ijo.2008.43, doi:10.1038/oby.2009.490) and by daily dosing itself (doi:10.1182/blood-2015-05-642223); weight loss blunted by short sleep (doi:10.7326/0003-4819-153-7-201010050-00006) and by organochlorines released from fat (doi:10.1038/sj.ijo.0802527); beta-carotene turning harmful in smokers (ATBC, CARET); iron turning harmful under high malaria transmission (Pemba, doi:10.1016/S0140-6736(06)67962-2).
+
+Find other cases, in any field of physiology. Look in particular at: inflammation; oxidative load; iron overload; ectopic fat in liver, pancreas, muscle, heart or bone marrow; stored pollutants and heavy metals; microbial load (small intestinal bacterial overgrowth, endotoxin); competing nutrients that share a transporter or an enzyme (zinc and copper, calcium and magnesium, linoleic acid and omega-3, iodine against bromide, perchlorate or thiocyanate, folic acid and B12); glycation and other long-lived damage; receptor resistance after chronic hormone excess (insulin, cortisol, leptin, thyroid hormone); slow tissue pools that turn over in years while the trial lasts months.
+
+Include mainstream trials and their secondary analyses, but also clinicians, case series, orthomolecular literature and older monographs. Do not rank sources by journal prestige.
+
+For each case, give one card, one field per line, no tables:
+- Intervention, and the conclusion drawn about it (quote the trial or review word for word)
+- The excess that blocked it
+- Evidence that removing the excess, or stratifying for it, brought the effect back (quote word for word)
+- Whether the effect changed sign, becoming harmful, in the presence of the excess
+- Primary sources with DOI (or PMID, or URL)
+- What you could not verify from a primary page
+
+Two rules. First, in this project a deficiency is defined function by function, and an excess must be too: the liver can be overloaded while muscle is not. Report which organ or function the excess blocks. Second, "the evidence is limited" is not an answer: tell me what exists.
+```
+
+### Kagi n° 2 : la source de Norwitz (si Perig n'a pas le lien)
+
+```
+Find Nick Norwitz's public statements (YouTube, X, Substack, podcasts, papers) about a very low calorie diet of about 600 kcal per day for about 7 days clearing fat from the liver, and about insulin sensitivity improving only once the liver is de-fatted, while ordinary diets and other interventions fall short. Quote him word for word, with the date and link of each statement, and list the studies he cites for it, with DOI. Say whether he distinguishes hepatic insulin sensitivity from muscle (peripheral) insulin sensitivity.
+
+Then quote, word for word from the results section of Lim et al. 2011 (doi:10.1007/s00125-011-2204-7), the figures for liver fat after 1 week and for peripheral insulin sensitivity at each time point (week 1, 4 and 8).
+```
+
+### Kagi n° 3 : les témoignages
+
+```
+I am collecting first-person accounts, from Reddit and other patient forums and from clinicians' case reports, of people for whom a treatment or a supplement did nothing until something else was removed or reduced first. Examples of what I mean: iron pills that did not raise ferritin until inflammation was treated, weight was lost, or the doses were spaced out; vitamin D that did not rise until weight loss; insulin resistance that did not move until liver fat came down under a very low calorie diet or fasting; thyroid hormone, magnesium, B12 or another supplement that only started to work once an infection, a gut overgrowth, alcohol, sleep debt or chronic stress had been dealt with.
+
+For each account, quote the full text of the post or comment word for word, not an excerpt, and then quote word for word any later updates by the same person. Give the subreddit or forum, the date and the permalink. Include what their doctor told them, if they report it. Do not label, classify, score or summarise the outcome; let the person speak. No tables.
+```
