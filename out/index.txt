@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-21 15:42 UTC
+# Generated: 2026-12-22 05:44 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -7513,7 +7513,9 @@ Not every deficiency is corrected by a fast intervention. But the ones that are,
 
 The interventions above have a property in common that is not shared by most of the physiological work this resource describes. They can be verified by the person doing the trial, in their own physiology, on a timescale short enough that the trial is memorable. Nothing about this makes them a substitute for the sustained work of restoration described elsewhere on this resource. They are not the answer. They are answers to the question of whether the framework has purchase in the body of the specific reader.
 
-For the reader who arrives at this resource already convinced that nothing in this catalogue does anything, the offer this piece extends is not an argument. It is an invitation: pick one, on the profile indicated, try it at the dose the practitioner literature describes, for the two to eight weeks that make a real trial. If the effect is real, it will make itself known without a test. If it is not, the reader loses nothing they were not already convinced they were losing.
+For the reader who arrives at this resource already convinced that nothing in this catalogue does anything, the offer this piece extends is not an argument. It is an invitation: pick one, on the profile indicated, try it at the dose the practitioner literature describes, for the two to eight weeks that make a real trial. If the effect is real, it will make itself known without a test. If it is not, the reader has still learned something about their own body, for the price of a few weeks.
+
+Some of these trials are not to be made alone. Potassium is dangerous for anyone whose kidneys work poorly, or who takes an ACE inhibitor, an angiotensin receptor blocker or a potassium-sparing diuretic, because what the kidneys cannot clear accumulates, and the heart is the first to suffer from it. Magnesium asks for the same caution where the kidneys are failing. Iron begins with a blood test, ferritin and transferrin saturation, since some people carry an overload they have never been told about. Alpha-lipoic acid has, in rare cases, provoked severe drops in blood sugar, and whoever takes medication for diabetes should not start it without the person who prescribes it. The right to repletion is a right to a monitored one, and in these cases the trial is made with a clinician who measures before and after.
 
 That is what the interventions in this catalogue can do. It is not the whole of what the resource claims. It is the part the reader can test.
 ====END: _editorials/interventions-that-show-themselves.md====
