@@ -44,7 +44,7 @@ Si la réponse honnête à l'une de ces questions est « non » ou « peut-être
 *m: 2026-11-02T19:24*
 
 **Sources** :
-- [Carnet vivant de la soirée — `_inbox/sommeil.md`](_inbox/sommeil.md)
+- Carnet vivant de la soirée (notes privées, dépôt `claude-memory`)
 - [Clavus du matin dans ce même fichier — « et si j'avais juste bien dormi ? »](#cardo--avant-chaque-problème-spécifique-demander--et-si-javais-juste-bien-dormi-)
 
 **Contexte en amont — porte entrebâillée en août** — 23 août 2026, dans une autre session physiological-rights, Perig nomme un nouveau droit à ajouter au corpus : *« le droit au respect des cycles physiologiques »*. Il juge lui-même le nom mal trouvé — le contenu réel est **la chronopharmacologie**. Point d'entrée choisi : *« le moment d'administration de la testostérone »*, à généraliser ensuite à *« plein d'autres molécules et médicaments qui ne sont pas administrés au bon moment »*. Angle de renversement explicitement noté : *« la cible n'est pas la molécule mais le corps qui a des besoins selon les heures et les jours »*. Rien n'est écrit par la suite. La porte reste entrebâillée pendant 71 jours.

@@ -217,7 +217,7 @@ La règle « fonction par fonction » vaut aussi pour l'excès. Chez Petersen, l
 - *Calibrated for Nothing* : onzième cause possible.
 - *The Voluntary Famines of an Overweight Civilization* : la restriction, mais avec un cadre (DiRECT, Taylor).
 - *Right to Measure Insulin* : Lustig, Schwarz 2017.
-- *Iron* et `notes/2026-09-01-fer-femme-boucle-hepcidine-signes-timing.md` : M3 et M4.
+- *Iron* et une note de travail (privée, dépôt `claude-memory`) : M3 et M4.
 - *Vitamin D* : interaction avec l'IMC absente (M2).
 - *Vitamin E* : ATBC (M7).
 - *Folate* : acide folique non métabolisé, Morris 2007 (M4, M5, M7).
