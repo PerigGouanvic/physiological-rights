@@ -182,7 +182,7 @@ Critère d'entrée proposé : un cas ne compte que s'il a sa **contre-épreuve**
 - Piste [mémoire] : syndrome d'hépatosidérose dysmétabolique, fer et graisse hépatique.
 
 ### Pistes non ouvertes
-- Charge oxydative et essais d'antioxydants hors du contexte tabagique.
+- Charge oxydative : ouverte le 22 décembre, section 11.
 - Sodium face au potassium (page potassium).
 - Alcool face à la thiamine et au magnésium.
 - Charge médicamenteuse (charge anticholinergique, essais de déprescription) [mémoire].
@@ -228,7 +228,7 @@ La règle « fonction par fonction » vaut aussi pour l'excès. Chez Petersen, l
 ## 8. Questions pour Perig
 
 1. **Norwitz** : as-tu le lien de ce qu'il a dit ? Sinon, question Kagi n° 2.
-2. **Périmètre** : nutrition et métabolisme seulement, ou toute intervention (médicaments, exercice, psychothérapie) ?
+2. **Périmètre** : *réglé le 22 décembre.* Nutrition et métabolisme. Les autres cas (aspirine, L-dopa, corticoïdes inhalés, etc.) servent de preuve que le phénomène est reconnu ailleurs. Perig demande aussi de donner plus d'importance au stress oxydatif (section 11).
 3. **Destination**, plusieurs possibles et cumulables :
    - une onzième cause dans *Calibrated for Nothing* ;
    - un texte transversal, pendant de *The Textbook Body* ;
@@ -362,3 +362,67 @@ Kagi en a trouvé peu : deux récits proches du motif, cinq partiels, un contrai
 4. **Fer** : la page ne parle ni de *H. pylori* (Annibale 1999), ni de l'hepcidine de l'adiposité (Zimmermann 2008, Tussing-Humphreys 2010), ni de la prise un jour sur deux (Moretti 2015, Stoffel 2017).
 5. **Sélénium** : il n'y a pas de page. Kristal, Stranges et Contempré en seraient le versant « trop ».
 
+---
+
+## 11. Le stress oxydatif : cadrage du 22 décembre
+
+*Demande de Perig : lui donner plus de place. Tout ce qui suit est lu au résumé PubMed, sauf mention contraire. Recherche ciblée sur des articles déjà pressentis, pas un repérage systématique : les résultats contraires sont donc sous-représentés.*
+
+### 11.1 Pourquoi il mérite une place à part
+
+Les autres charges du catalogue ferment surtout une porte. La charge oxydative peut faire quatre choses.
+
+1. **Elle consomme le nutriment** qu'on donne, donc elle élève le besoin.
+2. **Elle désigne les répondeurs** : l'antioxydant n'agit de façon mesurable que là où il y a une charge ou un déficit.
+3. **Elle bloque une fonction** (sensibilité à l'insuline, métabolisme de la B12).
+4. **Elle est aussi un signal** : la supprimer peut annuler un bénéfice. C'est la limite de l'argument.
+
+Elle relie peut-être aussi plusieurs mécanismes de la section 4 (graisse ectopique, fer, tabac, hyperglycémie, inflammation). Hypothèse : c'est une voie commune à plusieurs excès, plus qu'un excès de plus.
+
+### 11.2 La charge consomme : le besoin monte
+
+- **Kallner 1981** (doi:10.1093/ajcn/34.7.1347). Chez les fumeurs de plus de 20 cigarettes par jour, le renouvellement de la vitamine C est plus rapide : il faut au moins 140 mg/j pour atteindre les concentrations et le pool des non-fumeurs, contre environ 100 mg/j.
+- **Bruno 2005** (doi:10.1093/ajcn/81.1.95). Alpha-tocophérol marqué, 10 fumeurs et 10 non-fumeurs : disparition plus rapide chez les fumeurs (0,215 contre 0,191 pool/j), liée chez eux seuls à la vitamine C plasmatique.
+- **Bruno 2006** (doi:10.1016/j.freeradbiomed.2005.10.051). Essai croisé en double aveugle : la vitamine C (500 mg deux fois par jour, 2 semaines) ralentit la disparition de l'alpha-tocophérol de 25 % et du gamma de 45 %, chez les fumeurs seulement. Les F2-isoprostanes ne bougent pas. **La charge crée un besoin de vitamine E que la vitamine C réduit.**
+- **Mah 2015** (doi:10.3945/ajcn.115.118570) et **Traber 2017** (doi:10.3945/ajcn.116.138495). Syndrome métabolique, 10 contre 10 : absorption estimée de l'alpha-tocophérol plus basse (26,1 contre 29,5 %). Les auteurs en concluent à un besoin accru. Attention : ici la disparition plasmatique est plus *lente*. C'est l'entrée ou le transport qui est en cause, pas une consommation accélérée comme chez le fumeur.
+- **Sekhar 2011** (doi:10.2337/dc10-1006). Diabète de type 2 mal équilibré, 12 contre 12 : synthèse du glutathion effondrée (44,9 contre 79,2 %/j). Deux semaines de cystéine et de glycine l'augmentent et font baisser le stress oxydatif, « in the face of persistent hyperglycemia ». Sans groupe placebo. Ici, remplir marche **sans** vider : un contre-exemple utile à la section 3.4.
+
+### 11.3 La charge désigne : l'essai mélangé dilue l'effet
+
+- **Block 2008** (doi:10.1016/j.freeradbiomed.2008.04.005). 396 non-fumeurs randomisés, vitamine C 1 000 mg, vitamine E 800 UI ou placebo, 2 mois. Interaction avec le niveau initial de F2-isoprostanes : au-dessus du seuil, la vitamine C les réduit de 22 % (p = 0,01) ; en dessous, rien. Pour la vitamine E, −9,8 %, non significatif. Le niveau élevé, présent chez 42 % des sujets, est fortement associé à l'obésité.
+- **Block 2009** (doi:10.1016/j.freeradbiomed.2008.09.030). Même essai : aucun effet sur la CRP dans l'ensemble ; avec une CRP initiale d'au moins 1 mg/L, −25,3 % sous vitamine C contre placebo (p = 0,02). **Un résultat nul qui cesse de l'être quand on stratifie.** Les auteurs demandent que les essais se limitent aux personnes dont le marqueur visé est élevé.
+- **Paschalis 2018** (doi:10.1016/j.freeradbiomed.2017.12.007). 100 personnes dépistées, 36 retenues selon leur glutathion (bas, moyen, haut), NAC contre placebo, essai croisé en double aveugle. Glutathion bas : VO2max +13,6 %, contre-la-montre +15,4 %, stress oxydatif réduit. Moyen et haut : pas d'effet. C'est un essai conçu dès le départ pour stratifier, avec correction de la régression vers la moyenne. **Le meilleur modèle méthodologique de cette section.**
+- **Paschalis 2016** (doi:10.1007/s00394-014-0821-x). Même plan pour la vitamine C, 10 contre 10 : les F2-isoprostanes baissent dans les deux groupes, davantage chez ceux qui partent bas ; effet marginal sur la VO2max.
+- **Lizzo 2022** [site, page glutathion]. GlyNAC, 114 volontaires : nul sur le critère principal ; hausse du glutathion dans le sous-groupe à stress oxydatif élevé et glutathion bas (analyse post hoc, essai de Nestlé).
+- **SPACE, Boaz 2000** (doi:10.1016/S0140-6736(00)02783-5). Vitamine E 800 UI/j chez 196 hémodialysés déjà atteints de maladie cardiovasculaire, terrain de forte charge oxydative : critère composite RR 0,46 (0,27 à 0,78), infarctus 0,3. Pas de différence de mortalité. À confronter aux essais nuls en population moins chargée, et aux essais contraires chez l'insuffisant rénal [à chercher].
+- À relier à **ICARE** et à l'haptoglobine (section 10.4).
+
+### 11.4 La dose qui n'a jamais été vérifiée
+
+**Roberts 2007** (doi:10.1016/j.freeradbiomed.2007.06.019). Chez des hypercholestérolémiques à stress oxydatif élevé, la vitamine E ne réduit significativement les F2-isoprostanes qu'à **1 600 UI/j (−35 %) et 3 200 UI/j (−49 %)**, et l'effet maximal demande 16 semaines. Sur les essais cardiovasculaires : « Implicit in these trials is that the dose of vitamin E tested effectively suppressed oxidative stress status but this was never determined. » Les grands essais employaient plutôt 50 à 800 UI [mémoire]. C'est la règle de Heaney non respectée : l'essai n'a pas montré qu'il avait changé l'état qu'il prétendait tester. **À lire en texte intégral en priorité** ; la page vitamine E ne le cite pas. Tension à exposer : ces doses dépassent les limites supérieures officielles, et l'innocuité à long terme n'est pas l'objet de cet essai.
+
+### 11.5 La charge bloque une fonction
+
+- **Houstis 2006** (doi:10.1038/nature04634). Deux modèles cellulaires de résistance à l'insuline (TNF-alpha, dexaméthasone) : les espèces réactives augmentent dans les deux, et six traitements qui les abaissent améliorent tous la résistance. Un seul est testé chez la souris obèse, avec succès. Appuie l'idée de voie commune ; pas de preuve humaine ici.
+- **McCaddon 2002** (doi:10.1212/wnl.58.9.1395). Hypothèse : le stress oxydatif cérébral oxyde la cob(I)alamine et empêche la réduction de la B12 en forme active. La B12 serait présente mais inutilisable, sans anémie macrocytaire. Les auteurs proposent la glutathionylcobalamine. Article d'hypothèse, pas un essai ; piste directe pour la page B12.
+- **Manuel y Keenoy 2000** (doi:10.1080/07315724.2000.10718934). 93 patients en fatigue chronique : ceux dont les réserves de magnésium **ne remontent pas** sous supplément gardent un glutathion sanguin plus bas (p = 0,003). Simple association, sens inconnu, mais exactement le motif cherché.
+
+### 11.6 La limite : l'oxydation est aussi un signal
+
+**Ristow 2009** (doi:10.1073/pnas.0903485106). 39 hommes jeunes, 4 semaines d'exercice : la sensibilité à l'insuline ne s'améliore que **sans** vitamine C (1 000 mg) et E (400 UI). L'oxydation transitoire de l'effort déclenche l'adaptation, et l'antioxydant l'éteint. Résultat discuté depuis [mémoire] ; littérature à dépouiller.
+
+Paschalis 2018 suggère une résolution : ce n'est pas l'antioxydant en soi qui aide ou qui gêne, c'est l'état de départ. **La charge chronique n'est pas l'impulsion.** Il faut donc définir l'excès oxydatif fonction par fonction *et* dans le temps. Sans cette distinction, la section se réfute avec Ristow seul.
+
+### 11.7 Ce qui manque
+
+- **Aucun cas de cette section ne retire la source de la charge.** Ce sont des stratifications, ou des nutriments ajoutés. Il manque la contre-épreuve forte : que devient le besoin en vitamines C et E après l'arrêt du tabac, l'amaigrissement, la saignée ?
+- **La mesure.** Il n'existe pas de « stress oxydatif » unique : dans Block 2008, les F2-isoprostanes répondent, le malondialdéhyde presque pas. Un essai peut donc être nul par choix du marqueur. À rattacher à la section 3.3.
+- **Les résultats contraires** : essais nuls ou nocifs malgré une charge élevée.
+
+### 11.8 Repérage proposé (étape suivante, scripts PubMed et Europe PMC, titres seulement)
+
+1. Interactions entre un antioxydant et le niveau initial de stress oxydatif, dans des essais randomisés, résultats contraires compris.
+2. Besoin en vitamines C et E avant et après retrait de la source (tabac, poids, fer, glycémie).
+3. Oxydation et cofacteurs : B12, folates, tétrahydrobioptérine, magnésium, sélénium.
+4. Antioxydants et adaptation à l'exercice, après Ristow.
+5. Grands essais de vitamine E : lesquels ont mesuré un marqueur d'oxydation ?
