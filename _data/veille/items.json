@@ -1,12 +1,62 @@
 [
  {
+  "who": "Metabolic Mind",
+  "lang": "en",
+  "kind": "video",
+  "title": "How Mental Illness Stigma Affects Medical Care and What You Can Do About It",
+  "link": "https://www.youtube.com/watch?v=xG_yVKnwdIk",
+  "date": "2026-12-22",
+  "summary": "Dr. Devika Bhushan has lived with bipolar disorder while training at Harvard, practicing medicine, and serving as Acting Surgeon General of California. Her experience has given her a firsthand view of how stigma can shape the way people with mental illness are treated, even…",
+  "origin": ""
+ },
+ {
   "who": "Nick Norwitz",
   "lang": "en",
   "kind": "video",
-  "title": "The Hidden Health Benefits of Processed Meat",
+  "title": "Why I Now Eat Processed Meat",
   "link": "https://www.youtube.com/watch?v=NAgNGoQsG5Y",
   "date": "2026-12-21",
   "summary": "To join our community at StayCurious Metabolism, a best-selling science newsletter on Substack, visit: https://staycuriousmetabolism.com/welcome For all the references and added nuance, see the associated letter:…",
+  "origin": ""
+ },
+ {
+  "who": "Metabolic Mind",
+  "lang": "en",
+  "kind": "video",
+  "title": "How Food Processing Changed Human Evolution",
+  "link": "https://www.youtube.com/shorts/vVdZOu0guHQ",
+  "date": "2026-12-21",
+  "summary": "🥑 We've been processing food for millions of years, but today's industrial food system has made it harder to know what we're actually eating. One simple way to take back some control? Remove a link from your food chain. Buy closer to the source, choose less processed…",
+  "origin": ""
+ },
+ {
+  "who": "Marion Nestle",
+  "lang": "en",
+  "kind": "web",
+  "title": "Industry-funded study of the week: cat food",
+  "link": "https://www.foodpolitics.com/2026/12/industry-funded-study-of-the-week-cat-food/",
+  "date": "2026-12-21",
+  "summary": "I am indebted to Phyllis Entis, of the invaluable eFoodAlert.com, for alerting me to this one. You’ve probably seen this one, but I thought I’d flag it to you, just in case you missed it. The study: Diet Formats, Feeding Practices, and Environmental Factors Associated with…",
+  "origin": ""
+ },
+ {
+  "who": "Ed Yong",
+  "lang": "en",
+  "kind": "news",
+  "title": "11 must-read books of 2026, curated by experts - NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXNpNExTWWl2cEI5NlZheWw3cXJCZXhNSkdwdm1ZU2VQZWRBU0JNZE9SdkF1R2JTOTZSWmVqTkhodElwYzBqZ19MbTFGQ0dYVFBrS25MZVNoUTNmMHllaVppaXM1ZHZ3em5Bc0I5UHEwOXN6N29LMkNSU0VSSWIzQ2dTRWdYZ1ZyYlF5SEt6WG05TGRiREkxTFdZZEU5YklUSE5NYXhfRW1CQQ?oc=5",
+  "date": "2026-12-21",
+  "summary": "",
+  "origin": "NewsBreak: Local News & Alerts"
+ },
+ {
+  "who": "Cort Johnson",
+  "lang": "en",
+  "kind": "web",
+  "title": "Is Mast-Cell Triggered Autoimmunity Driving Fibromyalgia and Long COVID?",
+  "link": "https://www.healthrising.org/blog/2026/12/21/mast-cell-autoimmunity-fibromyalgia/?utm_source=rss&utm_medium=rss&utm_campaign=mast-cell-autoimmunity-fibromyalgia",
+  "date": "2026-12-21",
+  "summary": "Geoff’s Narration The GIST Every once in a while I read a paper that makes me sit up and go “wow”. This new preprint, “The sensitizing effect of IgG in fibromyalgia syndrome is mediated by Mrgprb2 in mast cells“, from Goebel’s group and Johns Hopkins researchers, is one. The […]…",
   "origin": ""
  },
  {
@@ -108,6 +158,16 @@
   "date": "2026-12-18",
   "summary": "By David Tuller, DrPH In October, the BBC covered the story of Beth Dobbin, a sprinter who represented Britain in the 2021 Olympics but has since been bed-bound for 22 hours a day with severe ME/CFS. The BBC story triggered a world-wide wave of media attention, and Dobbin’s…",
   "origin": ""
+ },
+ {
+  "who": "UN Special Rapporteur on the right to food",
+  "lang": "en",
+  "kind": "news",
+  "title": "Statement by human rights experts on the International Migrants Day - 18 December 2026 - ohchr",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNTFkSTVZV2Vfamg2T0tLalRlZFE4YWVFMm5KZzdudV9ZQzROS2V0c2wzVWJBVmJjc2hBYWpkRGwwUmM1UktkT2cwLVYzRU5TOHFadmpzNDE3dXdLTXNWSGNYSm0zd09wUGY4Y3BJNEN3Y0ExS1ZhcHhMbFppV21reEpmbzlRVkFTVGZjdzdscHp6SE4zelRIb2FRSWlpS01xMjVFSWk2dWI5Mk1hdHhXS2tmUnNVQVJI?oc=5",
+  "date": "2026-12-17",
+  "summary": "",
+  "origin": "ohchr"
  },
  {
   "who": "Rapporteur de l'ONU sur le droit à l'alimentation",
@@ -400,6 +460,16 @@
   "origin": "Sunraysia Daily"
  },
  {
+  "who": "Patient-led research",
+  "lang": "en",
+  "kind": "news",
+  "title": "25 Posts Not To Miss From SABCS 2026, Part 3 - Oncodaily",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XeUxFVGpWWDFPU1lfQ0ZmRnl4LVY0bTBMZmxaSGNNUHJpWkNGR3FGZmxUb19lbWg5X0Y3YTVQQzNuMWgtdG5IZUNncE8yRnJRRFMtdVRTRlNCZw?oc=5",
+  "date": "2026-12-11",
+  "summary": "",
+  "origin": "Oncodaily"
+ },
+ {
   "who": "Nick Norwitz",
   "lang": "en",
   "kind": "video",
@@ -463,7 +533,7 @@
   "who": "Metabolic Mind",
   "lang": "en",
   "kind": "video",
-  "title": "What Exactly is an Ultra-Processed Food?",
+  "title": "New Ultra-Processed Food Definition: Progress With Some Big Gaps",
   "link": "https://www.youtube.com/watch?v=byz4JQ2euxk",
   "date": "2026-12-10",
   "summary": "The federal government has proposed a new research definition for ultra-processed foods, but does it actually capture the foods most closely tied to poor metabolic health? ➡️ *Submit a public comment on the proposed ultra-processed food definition:*…",
@@ -720,6 +790,16 @@
   "origin": "Geneva Environment Network"
  },
  {
+  "who": "UN Special Rapporteur on the right to food",
+  "lang": "en",
+  "kind": "news",
+  "title": "Statement by Independent UN Experts on the International Day against Unilateral Coercive Measures - ohchr",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZnp5Yjk3VlNuZ2didzBwZUQ0V1JkLUdPZ0dIMHVIOXVhMUU5TmhreTVmdFBsNzBUakxETm04U2kyVFJ1RlVZUkRta2FDaW1NMzhQdkY3U1hLNkJqR0RaejhzS3RYVmlIOWlIX0FRR001ck52ako4czQzZWNYTXVlcTFtb0o1d1pRSW5BQ0pqamZRXy1tZmVsbnlXWDIxeG1sRGN5THlxMmE0dkVXZThrbFNzaEhMZw?oc=5",
+  "date": "2026-12-04",
+  "summary": "",
+  "origin": "ohchr"
+ },
+ {
   "who": "Patient-led research",
   "lang": "en",
   "kind": "news",
@@ -953,21 +1033,21 @@
   "who": "UN Special Rapporteur on the right to food",
   "lang": "en",
   "kind": "news",
-  "title": "Soil and the Role of Geneva - Geneva Environment Network",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3BEQzFvWDZrc2RtQjdDbDdCbXo5aHJpbkswSFN1WkhyYzBrYlNSRGZBYmx6djI5MVlyWWN6RFltNzZHS01CTDVxdDFwbmxSdjk1bXdWZXFQOWc4NmYtVEFqZW9Ca2lZc1VBOExqaG5WU3c0ZDY5eFdHb1R3YzNHVzRPdmhJMXIwanRfNlBQNmQ?oc=5",
-  "date": "2026-11-25",
-  "summary": "",
-  "origin": "Geneva Environment Network"
- },
- {
-  "who": "UN Special Rapporteur on the right to food",
-  "lang": "en",
-  "kind": "news",
   "title": "Science-Policy Breakfast Briefing on AI Integration in Agrifood Systems - Food and Agriculture Organization",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNHJ5Rk5BTVJSRWs4d0dTUW5nX2lQbW1fSlN5SW15bklQbngxOG5Ia09xX1Vfc0s0cXdrMDJwVTcwTlM1dE1VTFBmOGMxZXdyREZWRHY3UzlMN2V0R1puOGxmRDBWcDBlSndHc3oxcTJwMFpCWTQ4T0d1MlQ3VWhGenRLbVh4VWt1S0lIa3BHWVY5N2xaRnoxdFBRM3F6ZlVxXzA0YThsVGZhdDBYOG1ndHpzU09XZkU?oc=5",
   "date": "2026-11-25",
   "summary": "",
   "origin": "Food and Agriculture Organization"
+ },
+ {
+  "who": "UN Special Rapporteur on the right to food",
+  "lang": "en",
+  "kind": "news",
+  "title": "Soil and the Role of Geneva - Geneva Environment Network",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3BEQzFvWDZrc2RtQjdDbDdCbXo5aHJpbkswSFN1WkhyYzBrYlNSRGZBYmx6djI5MVlyWWN6RFltNzZHS01CTDVxdDFwbmxSdjk1bXdWZXFQOWc4NmYtVEFqZW9Ca2lZc1VBOExqaG5WU3c0ZDY5eFdHb1R3YzNHVzRPdmhJMXIwanRfNlBQNmQ?oc=5",
+  "date": "2026-11-25",
+  "summary": "",
+  "origin": "Geneva Environment Network"
  },
  {
   "who": "Olivier De Schutter",
@@ -1317,16 +1397,6 @@
   "link": "https://virology.ws/2026/10/27/trial-by-error-protest-at-norwegian-parliament-over-upcoming-long-term-fatigue-guidelines/",
   "date": "2026-10-27",
   "summary": "By David Tuller, DrPH In Norway this week, three major patient advocacy organizations—the Norwegian ME Association, the Norwegian Covid Association, and ME Parents—are planning a demonstration outside the country’s parliament in Oslo, the capital. Their main demand: a separate…",
-  "origin": ""
- },
- {
-  "who": "Christopher Palmer",
-  "lang": "en",
-  "kind": "video",
-  "title": "There is hope!",
-  "link": "https://www.youtube.com/shorts/rVAzN_vsMwU",
-  "date": "2026-10-22",
-  "summary": "There is hope!",
   "origin": ""
  }
 ]

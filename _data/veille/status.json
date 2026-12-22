@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 13:02 UTC",
+ "updated": "2026-12-22 12:44 UTC",
  "feeds": [
   {
    "who": "Nick Norwitz",
@@ -38,7 +38,7 @@
    "kind": "video",
    "source": "youtube.com/@chrispalmermd",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": ""
   },
   {
@@ -150,7 +150,7 @@
    "kind": "news",
    "source": "Google News: \"Ed Yong\"",
    "ok": true,
-   "count": 10,
+   "count": 8,
    "error": ""
   },
   {
@@ -158,7 +158,7 @@
    "kind": "web",
    "source": "https://www.healthrising.org/feed/",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "error": ""
   },
   {
@@ -222,7 +222,7 @@
    "kind": "news",
    "source": "Google News: \"Special Rapporteur on the right to food\"",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "error": ""
   },
   {
@@ -230,7 +230,7 @@
    "kind": "news",
    "source": "Google News: \"droit à l'alimentation\" rapporteur",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": ""
   },
   {
@@ -246,7 +246,7 @@
    "kind": "news",
    "source": "Google News: \"patient-led research\"",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "error": ""
   }
  ]
