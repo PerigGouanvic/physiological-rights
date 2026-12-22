@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-22 05:44 UTC
+# Generated: 2026-12-22 08:46 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -7515,9 +7515,9 @@ The interventions above have a property in common that is not shared by most of 
 
 For the reader who arrives at this resource already convinced that nothing in this catalogue does anything, the offer this piece extends is not an argument. It is an invitation: pick one, on the profile indicated, try it at the dose the practitioner literature describes, for the two to eight weeks that make a real trial. If the effect is real, it will make itself known without a test. If it is not, the reader has still learned something about their own body, for the price of a few weeks.
 
-Some of these trials are not to be made alone. Potassium is dangerous for anyone whose kidneys work poorly, or who takes an ACE inhibitor, an angiotensin receptor blocker or a potassium-sparing diuretic, because what the kidneys cannot clear accumulates, and the heart is the first to suffer from it. Magnesium asks for the same caution where the kidneys are failing. Iron begins with a blood test, ferritin and transferrin saturation, since some people carry an overload they have never been told about. Alpha-lipoic acid has, in rare cases, provoked severe drops in blood sugar, and whoever takes medication for diabetes should not start it without the person who prescribes it. The right to repletion is a right to a monitored one, and in these cases the trial is made with a clinician who measures before and after.
-
 That is what the interventions in this catalogue can do. It is not the whole of what the resource claims. It is the part the reader can test.
+
+> **Worth knowing before choosing.** These substances are sold over the counter, on the premise that an adult can choose, and that premise is sound. Potassium and magnesium are not for anyone whose kidneys are failing, and potassium is not for anyone on a drug that retains it, whether it comes from a capsule or a salt shaker. Iron is taken on a measured ferritin, not on a guess. Alpha-lipoic acid can lower blood sugar, which matters to anyone already taking a drug that does. The rest is the reader's to try.
 ====END: _editorials/interventions-that-show-themselves.md====
 
 ====FILE: _editorials/no-one-is-coming.md====
