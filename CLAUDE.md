@@ -86,7 +86,7 @@ Dire explicitement ce qui est lu en entier, ce qui est vérifié au résumé, ce
 
 ## Questions à Kagi et demandes de documents (consignes de Perig, 10 déc. 2026)
 
-- **Si la KB est indisponible (session cloud), ne pas tenter de l'interroger.** Chaque fois qu'on voudrait la consulter, rédiger à la place une recherche Kagi qui puise dans le même type de contenus : Reddit et autres forums, littérature orthomoléculaire, cliniciens, séries de cas.
+- **Si la KB est indisponible (session cloud), ne pas tenter de l'interroger.** Pour la littérature scientifique, Claude cherche lui-même à la source (voir la sous-section suivante). Pour le reste (Reddit et autres forums, cliniciens hors revues, littérature orthomoléculaire hors PubMed), rédiger une recherche Kagi.
 - **Demander à Kagi sans retenue** des réponses documentées et sourcées : Perig les transmet.
 - **Les questions Kagi s'écrivent entièrement en anglais**, consignes comprises. Aucun mot de français.
 - **Lire les dossiers du dépôt sur le sujet avant d'écrire une question Kagi** (`_inbox/`, `_lab/`, `_sources/`, `_rights/`). La question reprend les définitions et les enjeux du projet, pas ceux de la mémoire générale. Exemple d'échec : une « mégadose » définie comme 2 g/j, alors que le projet entend le régime de Cathcart et de Hickey (de nombreux grammes par jour en prises fréquentes, jusqu'à la tolérance intestinale).
@@ -94,6 +94,17 @@ Dire explicitement ce qui est lu en entier, ce qui est vérifié au résumé, ce
 - **Chaque demande de document donne son DOI** (à défaut, le PMID ou l'URL).
 - **Tout ce que Perig doit copier va dans un bloc de code**, un bloc par élément.
 - **Pas de tableaux** dans les réponses de conversation ni dans le format de sortie demandé à Kagi : ils sont illisibles sur téléphone. Utiliser des listes, ou une fiche par élément avec un champ par ligne. (Les tableaux des pages du site ne sont pas concernés.)
+
+### Kagi ou Claude : répartition provisoire (22 décembre 2026)
+
+Conclusions tirées de la première exploration (`notes/exploration/2026-12-21-exces-qui-contrecarrent.md`, section 10). Elles sont provisoires et seront révisées au vu des mesures de quota.
+
+- **Ce qu'on a constaté avec Kagi.** Il atteint ce que Claude ne peut pas atteindre depuis une session cloud : Reddit, les forums, X, Substack, le web en général. Il a trouvé de bons cas, et toutes ses citations se sont vérifiées au résumé. Mais il invente des chiffres quand il ne peut pas rouvrir la source : sur Lim 2011, le pourcentage de graisse hépatique à 7 jours, les valeurs de sensibilité musculaire, le suivi « à 6 mois » et l'absence de clamp à 4 semaines étaient faux, alors que la conclusion qualitative était juste. Il a aussi rendu un tableau malgré la consigne. Et son quota est limité : Perig l'a presque épuisé.
+- **Ce qu'on a constaté avec Claude.** Depuis une session cloud, il interroge directement PubMed (API eutils), lit les textes intégraux de PMC et cherche dans Europe PMC, Crossref, doi.org et archive.org. Il lit donc le texte primaire lui-même. Il n'atteint ni Reddit, ni X, ni Substack, ni le web en général.
+- **Règle : aucun chiffre venu de Kagi n'entre dans une note ou une page sans avoir été relu à la source**, même quand sa conclusion qualitative est juste.
+- **Répartition.** La littérature (articles, essais, revues) : Claude, directement à la source. Les témoignages, les forums, les déclarations publiques sur les réseaux, le web général : Kagi, puis Claude vérifie ce qui est vérifiable.
+- **Par étapes, avec une pause après chacune** : cadrage (Claude avec Perig) ; repérage par scripts PubMed et Europe PMC, qui ne rapportent que des titres ; tri des résumés par un agent sur un modèle moins cher (Haiku ou Sonnet), qui rend des fiches avec citations mot pour mot et PMID ; vérification et lecture en texte intégral (Opus) ; écriture (Opus).
+- **Quota.** Ce qui coûte, c'est ce que le modèle lit : préférer les extractions par script, compactes, à la lecture de pages entières. Il n'existe pas de compteur par tâche. On mesure avec la page Utilisation des paramètres de claude.ai (barres de 5 heures et hebdomadaire), lue avant et après chaque étape, une étape par session, sans autre usage de Claude entre les deux. Noter l'étape, le modèle et l'écart dans la note d'exploration.
 
 ## Priorités cliniques
 
