@@ -433,6 +433,8 @@ Paschalis 2018 suggère une résolution : ce n'est pas l'antioxydant en soi qui 
 
 ## 12. Caractériser la charge oxydative (recadrage de Perig, 22 décembre)
 
+> **Cadrage rejeté par Perig le 22 décembre (12.1 à 12.4) ; conservé comme trace, ne pas s'en servir.** Seul le premier paragraphe tient. Objections de Perig : le BPA est une exception parmi les polluants (dioxines : des années ; plomb, et sans doute mercure, aussi persistants) ; la graisse du foie, dans les états pathologiques, est plutôt une infiltration qu'un stock ; désaccord avec les quatre catégories. On repart sans a priori, dans une session à part : les catégories devront sortir de la lecture, pas la précéder.
+
 **L'objet de ce fil est la charge oxydative elle-même**, au même titre que la charge lipidique du foie ou la charge de polluants (BPA, etc.). La vitamine C est un des moyens d'agir dessus ; son dossier est à part. *Ce qui suit est un cadrage de Claude, de connaissances générales, à sourcer et à discuter.*
 
 ### 12.1 Quelle sorte de charge ?
