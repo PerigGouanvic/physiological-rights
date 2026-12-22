@@ -84,6 +84,10 @@ Quand une source ou une information manque pour faire le travail correctement, *
 
 Dire explicitement ce qui est lu en entier, ce qui est vérifié au résumé, ce qui est secondaire, et ce qui manque encore. Cette règle prime sur l'envie de « rendre une réponse complète » tout de suite.
 
+## Numéroter tout ce qui peut recevoir un commentaire (consigne de Perig, 22 déc. 2026)
+
+Toujours donner un numéro à chaque paragraphe et à chaque partie que Perig pourrait vouloir commenter (1, 2, 2a, 2b, etc.), dans les réponses de conversation comme dans les notes de travail. Il répond par numéro. Les pages publiées du site ne sont pas concernées.
+
 ## Questions à Kagi et demandes de documents (consignes de Perig, 10 déc. 2026)
 
 - **Si la KB est indisponible (session cloud), ne pas tenter de l'interroger.** Pour la littérature scientifique, Claude cherche lui-même à la source (voir la sous-section suivante). Pour le reste (Reddit et autres forums, cliniciens hors revues, littérature orthomoléculaire hors PubMed), rédiger une recherche Kagi.
