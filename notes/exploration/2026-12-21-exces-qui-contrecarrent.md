@@ -428,3 +428,41 @@ Paschalis 2018 suggère une résolution : ce n'est pas l'antioxydant en soi qui 
 5. Grands essais de vitamine E : lesquels ont mesuré un marqueur d'oxydation ?
 
 *Suite du 22 décembre : les doses, la chaîne antioxydante, la vitamine C comme donneur d'électrons et la question des marqueurs d'oxydation sont versées au dossier vitamine C, `_inbox/hickey-dynamic-flow/ebm-donneur-electrons-2026-12-22.md`. À noter ici : Block et Ristow utilisent 1 g/j de vitamine C, ce qui ne teste pas le régime de Cathcart ou de Hickey.*
+
+---
+
+## 12. Caractériser la charge oxydative (recadrage de Perig, 22 décembre)
+
+**L'objet de ce fil est la charge oxydative elle-même**, au même titre que la charge lipidique du foie ou la charge de polluants (BPA, etc.). La vitamine C est un des moyens d'agir dessus ; son dossier est à part. *Ce qui suit est un cadrage de Claude, de connaissances générales, à sourcer et à discuter.*
+
+### 12.1 Quelle sorte de charge ?
+
+- **Un stock** : graisse du foie, fer, organochlorés. Il s'accumule, et on peut le vider.
+- **Une exposition entretenue** : le BPA s'élimine en quelques heures ; la charge tient parce que l'apport recommence chaque jour. Le remède est de couper la source.
+- **La charge oxydative tient des deux.** Les radicaux ne se stockent pas : c'est un débit, comme le BPA. Mais ce débit laisse un stock de dégâts, et il use une réserve.
+
+### 12.2 Quatre choses à mesurer
+
+1. **La source** : fer libre, tabac, hyperglycémie, inflammation, mitochondries surchargées, polluants, et le stock de graisses oxydables (linoléique).
+2. **Le débit** : F2-isoprostanes (dont le 8-iso-PGF2α), lipoperoxydes, MDA (et TBARS, peu spécifique), 4-HNE libre, 8-OHdG urinaire.
+3. **Le dépôt** : adduits du 4-HNE et du MDA sur les protéines, protéines carbonylées, LDL oxydées, lipofuscine, produits de glycation.
+4. **La réserve** : glutathion et rapport GSH/GSSG, vitamines C et E, sélénium, B2, NADPH.
+
+Un marqueur ne mesure donc pas « le » stress oxydatif, mais l'une de ces quatre choses. Deux personnes au même débit peuvent avoir des réserves opposées. La CRP n'en mesure aucune : elle signale une source possible.
+
+### 12.3 Les mêmes questions que pour le foie gras
+
+- Existe-t-il un **seuil personnel** ? Block 2008 suggère un seuil de réponse, mais de population.
+- La charge se définit-elle **organe par organe** ? Un marqueur sanguin ou urinaire ne dit pas d'où elle vient.
+- Que se passe-t-il quand on **retire la source** : le débit baisse-t-il, en combien de temps, et le dépôt suit-il ?
+- La baisse de la charge **rend-elle son effet** à une intervention ? C'est la contre-épreuve de la section 4.
+
+### 12.4 Prochaine étape
+
+Repérage par scripts, titres seulement :
+
+1. Marqueurs avant et après retrait de la source (arrêt du tabac, amaigrissement, saignée, glycémie). **À faire en premier.**
+2. Marqueurs selon l'organe : foie gras, muscle, cerveau, vaisseaux.
+3. Charge initiale et réponse à une intervention, nutritionnelle ou non (prolonge 11.8, n° 1).
+4. Validité des marqueurs : lesquels suivent une charge connue, lesquels sont trompeurs.
+5. Polluants et charge oxydative : BPA, organochlorés, métaux.
