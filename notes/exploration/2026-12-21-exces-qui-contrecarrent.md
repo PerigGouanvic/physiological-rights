@@ -426,3 +426,5 @@ Paschalis 2018 suggère une résolution : ce n'est pas l'antioxydant en soi qui 
 3. Oxydation et cofacteurs : B12, folates, tétrahydrobioptérine, magnésium, sélénium.
 4. Antioxydants et adaptation à l'exercice, après Ristow.
 5. Grands essais de vitamine E : lesquels ont mesuré un marqueur d'oxydation ?
+
+*Suite du 22 décembre : les doses, la chaîne antioxydante, la vitamine C comme donneur d'électrons et la question des marqueurs d'oxydation sont versées au dossier vitamine C, `_inbox/hickey-dynamic-flow/ebm-donneur-electrons-2026-12-22.md`. À noter ici : Block et Ristow utilisent 1 g/j de vitamine C, ce qui ne teste pas le régime de Cathcart ou de Hickey.*
