@@ -1,0 +1,11 @@
+#stage { --ground:#F5F2EC; --main:#1C1A16; --second:#40916C; --accent:#2D6A4F; --edge:#D9D0BD; --card:#FBF9F4; --dash:#B9B1A1; --fibre:#8A7F68; color:var(--main); font-family:var(--serif, Georgia, serif); font-variant-numeric:lining-nums }
+.ground { position:absolute; inset:0; background:var(--ground) }
+.words { position:absolute; left:80px; top:262px; width:880px; margin:0; display:flex; flex-direction:column; gap:26px } .words > * { margin:0 }
+@layer film-reset { #stage * { box-sizing:border-box } :is(p,h1,h2,h3,h4,h5,h6):is([class],[style*="position:absolute"],[style*="position: absolute"]) { margin:0 } }
+.line { font-size:92px; line-height:1.04; font-weight:600; letter-spacing:-1px; text-wrap:balance } .big { font-size:116px }
+.art { position:absolute; left:0; top:0; width:1080px; height:1920px; transform-origin:0 0 }
+.art svg, .paper { position:absolute; left:0; top:0; width:1080px; height:1920px; overflow:visible }
+.tag { position:absolute; font-size:60px; line-height:1; font-weight:500; font-style:italic; white-space:nowrap }
+.chip { background:var(--ground); padding:2px 24px 10px }
+.site { font-size:58px; font-weight:600; color:var(--accent) }
+.cite { margin:0 }

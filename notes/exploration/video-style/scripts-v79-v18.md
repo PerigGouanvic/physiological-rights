@@ -32,3 +32,13 @@
 12. physiological-rights.org
 
 Réserve à l'écran, en petit : « Intakes and blood tests, taken together. An order of magnitude, not a census. » (l. 175)
+
+### V18, premier montage (23 décembre 2026)
+
+Perig a demandé à voir l'idée en vidéo, comme premier spectateur, et une explication du cofacteur pour le grand public. Sources du montage : `textbook-body/`. 15 scènes, 149,5 s.
+
+- Ajouts par rapport au script : l'enzyme comme machine et le cofacteur comme pièce manquante (d'après `_glossary/cofactor.md` et l. 46, « a cofactor somebody had to eat ») ; le mot HEALTHY à qui il manque cinq lettres (d'après l. 97).
+- « How many such people exist? » est devenu « How many people have all their cofactors? ».
+- Les cent silhouettes : répartition tirée au sort une fois (`shared-3-crowd.js`), qui respecte à la fois les sept pourcentages de la page et l'histogramme arrondi (2 : 1, 3 : 5, 4 : 24, 5 : 42, 6 : 26, 7 : 2).
+- Les sept nutriments ne sont pas tous des cofacteurs au sens strict (oméga-3, choline, potassium, vitamine D, vitamine E) : à l'écran, on passe donc de « cofactors » à « seven nutrients the body runs on ».
+- Musique provisoire : Pablo Gargano, celle du magnésium.

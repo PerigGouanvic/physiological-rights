@@ -1,0 +1,153 @@
+{
+"v": 1,
+"stage": "final",
+"prompt": "2",
+"lang": "en",
+"look": "The textbook plate comes alive: ink engraving on cream paper, wavering hand-drawn lines, oblique hatching, one green for the water",
+"palettes": [
+[
+"#F5F2EC",
+"#1C1A16",
+"#40916C",
+"#2D6A4F"
+]
+],
+"theirs": 1,
+"brand": "given",
+"width": 1080,
+"height": 1920,
+"fps": 30,
+"background": "#F5F2EC",
+"fonts": {
+"serif": {
+"family": "Cormorant Garamond",
+"files": [
+{
+"file": "cormorant-500.woff2",
+"weight": 500
+},
+{
+"file": "cormorant-600.woff2",
+"weight": 600
+},
+{
+"file": "cormorant-500i.woff2",
+"weight": 500,
+"style": "italic"
+},
+{
+"file": "cormorant-600i.woff2",
+"weight": 600,
+"style": "italic"
+}
+],
+"or": "fraunces"
+}
+},
+"scenes": [
+{
+"id": "fine",
+"name": "I'm fine",
+"dur": 6,
+"desc": "I'm fine"
+},
+{
+"id": "book",
+"name": "Chapter 1",
+"dur": 7,
+"enter": "fade",
+"desc": "Chapter 1"
+},
+{
+"id": "enzyme",
+"name": "Enzyme and cofactor",
+"dur": 14.5,
+"enter": "fade",
+"desc": "Enzyme and cofactor"
+},
+{
+"id": "eat",
+"name": "Somebody ate it",
+"dur": 6.5,
+"enter": "fade",
+"desc": "Somebody ate it"
+},
+{
+"id": "who",
+"name": "How many",
+"dur": 7.5,
+"enter": "fade",
+"desc": "How many"
+},
+{
+"id": "seven",
+"name": "Seven nutrients",
+"dur": 10,
+"enter": "fade",
+"desc": "Seven nutrients"
+},
+{
+"id": "crowd",
+"name": "One hundred adults",
+"dur": 26,
+"enter": "fade",
+"desc": "One hundred adults"
+},
+{
+"id": "sort",
+"name": "Line them up",
+"dur": 10,
+"enter": "fade",
+"desc": "Line them up"
+},
+{
+"id": "zero",
+"name": "None",
+"dur": 7.5,
+"enter": "fade",
+"desc": "None"
+},
+{
+"id": "single",
+"name": "Just one",
+"dur": 9,
+"enter": "fade",
+"desc": "Just one"
+},
+{
+"id": "five",
+"name": "Five",
+"dur": 7,
+"enter": "fade",
+"desc": "Five"
+},
+{
+"id": "letters",
+"name": "Letters",
+"dur": 14.5,
+"enter": "fade",
+"desc": "Letters"
+},
+{
+"id": "adapt",
+"name": "Adaptation",
+"dur": 8.5,
+"enter": "fade",
+"desc": "Adaptation"
+},
+{
+"id": "measure",
+"name": "The right",
+"dur": 9,
+"enter": "fade",
+"desc": "The right"
+},
+{
+"id": "end",
+"name": "End",
+"dur": 6.5,
+"enter": "fade",
+"desc": "End"
+}
+]
+}
