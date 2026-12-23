@@ -686,7 +686,7 @@ Rien n'a été modifié. À reporter dans le chantier de vérification si Perig 
 - 16i. Quatre vidéos prêtes : V1, V55, V18, V79.
 - 16j. Cinquième vidéo : V27, règles de Heaney (`video-style/script-v27-heaney.md`), qui finit sur une question ouverte. Sixième, à part : la rights-based medicine, qui y répond. Son script pourra servir d'ébauche à la page fondatrice (questionnaire, A4).
 - 16k. Cinquième vidéo fabriquée le 23 décembre 2026 : *Where Did the Study Look?* (4 min 10), musique « Extended Body » ; calcium, vitamine D, fer et vitamines B ; sans Lind ni scorbut, à la demande de Perig. Script, sources et crédits : `video-style/script-v27-heaney.md`. Validée par Perig le même jour, après retrait du raccord musical (« C'est fait, et très bien »). Ne plus coller deux passages d'un morceau mélodique sans pouvoir l'écouter : laisser tourner et éteindre.
-- 16l. Sixième et dernière de la série de lancement : la rights-based medicine, *Who Waters the Plant?* (4 min 18), script minuté dans `video-style/script-rbm.md`, fabrique dans `video-style/rbm/`. Musique : Caunos, « Herzsprung 1 ». En rendu le 23 décembre 2026, à valider par Perig.
+- 16l. Sixième et dernière de la série de lancement : la rights-based medicine, *Who Waters the Plant?* (4 min 18), script minuté dans `video-style/script-rbm.md`, fabrique dans `video-style/rbm/`. Musique : Caunos, « Herzsprung 1 ». Fabriquée et envoyée à Perig le 23 décembre 2026, à valider.
 
 ## 17. Idée retenue par Perig (23 décembre 2026) : « physiological needs »
 
