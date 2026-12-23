@@ -32,7 +32,7 @@ Another review of the same year (Gomes and colleagues), having examined the case
 
 ## The carbohydrate paradox
 
-Thiamine is the limiting cofactor of three fundamental enzymes of energy metabolism: pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase, and transketolase. The higher the diet in refined carbohydrates, the greater the thiamine requirement. Ultra-processed foods are both poor in B1 and heavy consumers of B1. The overweight metabolism, running compensatory hyperinsulinemia and continuous lipid recycling, is thiamine-hungry in a way that eating white bread only reproduces episodically. Metformin, diuretics, proton pump inhibitors, and coffee all lower thiamine stores further.
+Thiamine is the limiting cofactor of three fundamental enzymes of energy metabolism: pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase, and transketolase. The higher the diet in refined carbohydrates, the greater the thiamine requirement. Ultra-processed foods are both poor in B1 and heavy consumers of B1. The overweight metabolism, running compensatory hyperinsulinemia and continuous lipid recycling, is thiamine-hungry in a way that eating white bread only reproduces episodically.
 
 ## Why the standard test does not help
 

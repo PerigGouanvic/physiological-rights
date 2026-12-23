@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const S=process.argv[2];const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
+for(const i of [1,2,3]){await p.goto('file://'+S+'/plate/f'+i+'.html');await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:S+'/plate/f'+i+'.png'});}
+await p.setViewportSize({width:1707,height:1000});await p.setContent('<body style="margin:0;background:#8c877c;display:flex;gap:30px;padding:30px;box-sizing:border-box">'+[1,2,3].map(i=>`<img style="height:940px" src="data:image/png;base64,${require('fs').readFileSync(S+'/plate/f'+i+'.png').toString('base64')}">`).join('')+'</body>');await p.screenshot({path:S+'/plate/sheet.png'});await b.close()})()
