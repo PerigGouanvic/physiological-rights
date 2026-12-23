@@ -344,11 +344,11 @@ Des vidéos plus classiques, faciles à comprendre et à partager. Elles servent
 - V54b. Appui : “in deficient guinea pigs the brain kept a quarter to a half of its sufficient level” (`_rights/vitamin-c.md`, l. 40).
 - V54c. Attention : Fiche encore en brouillon, avec huit décisions en attente. Attendre sa publication.
 
-**V55. Le mammifère qui a perdu l'enzyme** · ★★★ · page à corriger d'abord
+**V55. Le mammifère qui a perdu l'enzyme** · ★★★ · prête
 
 - V55a. Ce qui bouge : L'arbre des mammifères ; une enzyme s'éteint sur quelques branches. Puis trois colonnes : chèvre, équivalent humain extrapolé, apport recommandé.
 - V55b. Appui : “2 to 3 grams per day” (`_did-you-know/vitamin-c-humans-among-few-mammals-not-synthesizing.md`, l. 4).
-- V55c. Attention : Le titre actuel est faux, vérifié sur PubMed : voir la section 9.
+- V55c. Attention : L'argument tient. Un détail à ajuster dans l'arbre et dans le titre de la page : voir 12a.
 
 **V56. Le NAD+ selon les organes** · ★★ · prête
 
@@ -577,7 +577,7 @@ Moins de données et plus d'idées. Les schémas de boucle et les frises fonctio
 
 - V92a. Ce qui bouge : Deux frises se séparent en avril 2005 : la nôtre, et celle où la mesure est devenue routine. Le même patient dans les deux mondes.
 - V92b. Appui : “Sixty years have elapsed” (`_editorials/the-seventy-years-task-force.md`, l. 126).
-- V92c. Attention : La plus narrative. Marquer « fiction » à chaque plan. Nom de l'avocat général à vérifier avant tout : voir la section 9.
+- V92c. Attention : La plus narrative. Marquer « fiction » à chaque plan. Un nom à vérifier : voir 12b.
 
 **V93. Le champ de gravité du diagnostic** · ★★ · à cadrer
 
@@ -634,8 +634,8 @@ Moins de données et plus d'idées. Les schémas de boucle et les frises fonctio
 
 Rien n'a été modifié. À reporter dans le chantier de vérification si Perig est d'accord.
 
-- 12a. **Vitamine C, *Did you know*. Titre faux, vérifié.** « Humans, primates, guinea pigs, and one fruit bat are the only mammals » : la perte touche les primates anthropoïdes et non tous les primates (doi:10.2174/138920211796429736), et plusieurs chauves-souris, dont tout un genre (*Pteropus*) et probablement une autre famille (doi:10.1371/journal.pone.0027114 ; doi:10.1093/molbev/msq286). Lu au résumé seulement.
-- 12b. **La Commission des soixante-dix ans, l. 46 et 48. Nom probablement faux.** La page attribue l'avis du 5 avril 2005 (C-154/04 et C-155/04) à l'avocat général Léger. De mémoire, c'était Leendert Geelhoed. EUR-Lex est inaccessible depuis cette session : à ouvrir par Perig, `https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62004CC0154`.
+- 12a. **Vitamine C, *Did you know*. Détail du titre.** L'argument (presque tous les mammifères fabriquent leur vitamine C, nous non) n'est pas touché. La liste des exceptions est à ajuster : la perte touche les primates anthropoïdes et non tous les primates (doi:10.2174/138920211796429736), et plusieurs chauves-souris, dont tout un genre (*Pteropus*) et probablement une autre famille (doi:10.1371/journal.pone.0027114 ; doi:10.1093/molbev/msq286). Lu au résumé seulement.
+- 12b. **La Commission des soixante-dix ans, l. 46 et 48. Nom à vérifier.** La page attribue l'avis du 5 avril 2005 (C-154/04 et C-155/04) à l'avocat général Léger. De mémoire, c'était Leendert Geelhoed. EUR-Lex est inaccessible depuis cette session : à ouvrir par Perig, `https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62004CC0154`.
 - 12c. **Thiamine et metformine.** `_did-you-know/thiamine-deficiency-hiding-in-plain-sight.md` (l. 35) affirme que la metformine et les IPP abaissent les réserves de thiamine ; `_drugs/metformin.md` (l. 109) écrit « Nobody has shown that metformin causes thiamine deficiency ».
 - 12d. **Coenzyme Q10.** La compensation par la biogenèse mitochondriale est une lecture « not tested » à la ligne 62 et un fait à la ligne 75.
 - 12e. **The Ferritin Threshold.** Des ferritines de 4,5 et 7 « in range » (l. 23), alors que les intervalles cités commencent à 10 ou 12 (l. 33).
@@ -649,15 +649,21 @@ Rien n'a été modifié. À reporter dans le chantier de vérification si Perig 
 ## 13. Fabrication
 
 - 13a. **Outil disponible.** Claude peut construire des films animés dans claude.ai (type « Motion ») : dessin, texte à l'écran, musique originale, cinq minutes au plus, export en MP4. Le film reste privé tant que Perig ne le partage pas.
-- 13b. **Pas de voix.** Cet outil ne peut pas enregistrer de narration dans cette session. Deux solutions : le texte à l'écran, ou la voix de Perig, enregistrée sur un script écrit par Claude.
+- 13b. **Pas de voix.** Cet outil ne peut pas enregistrer de narration dans cette session. Le texte à l'écran porte donc seul le propos (voir 14d).
 - 13c. **Durée conseillée.** 45 à 90 secondes pour une thèse, 15 à 30 secondes pour V4, V23, V25 et les boucles du glossaire.
 - 13d. **Réserves à l'écran.** Une vidéo circule sans la page. Chaque film porte donc lui-même ses sources, la mention « schéma » quand une courbe n'est pas une donnée, « personnage composite » ou « fiction » le cas échéant, et le renvoi au prescripteur pour les médicaments.
 - 13e. **Vocabulaire.** Les règles du 20 décembre s'appliquent aussi aux images et aux titres (ni « subclinique », ni « insuffisance », ni « optimal » en voix propre).
 - 13f. **Consommation.** L'étape d'inventaire a demandé environ 1,05 million de tokens de lecture aux quatre agents Sonnet, plus la session Opus. L'écart sur la page Utilisation n'a pas été relevé.
 
-## 14. À décider par Perig
+## 14. Décidé par Perig le 23 décembre 2026
 
-- 14a. La première série (1e) et le pilote (1f) conviennent-ils ?
-- 14b. Langue : anglais comme le site, français, ou les deux ? Conseil de Claude : anglais d'abord, avec le texte séparé de l'image, pour que la version française ne demande qu'une traduction.
-- 14c. Voix de Perig, ou texte à l'écran seulement ?
-- 14d. Destination : dans les pages du site, sur YouTube, ou en format vertical pour les réseaux ? Cela fixe la forme de l'image.
+- 14a. Aucune vidéo n'est produite avant une discussion sur l'apparence, le ton et le script.
+- 14b. Anglais d'abord, avec le texte séparé de l'image pour une version française ultérieure.
+- 14c. Format vertical, pour les réseaux.
+- 14d. Pas de voix de Perig : les vidéos doivent fonctionner sans narration.
+- 14e. Ton des remarques sur le site : garder les proportions. Un détail qui ne touche pas l'argument se signale comme un détail (retour de Perig sur 12a).
+
+## 15. À discuter
+
+- 15a. L'apparence, le rythme, le son, la fin commune à toutes les vidéos, puis le script de la première.
+- 15b. La première série (1e) et le pilote (1f).
