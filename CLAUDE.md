@@ -14,6 +14,8 @@ Les décisions de révision du site passent par **`notes/revision/QUESTIONNAIRE.
 
 L'ordre des vidéos, les questions au public test, les étapes et leur état d'avancement sont dans **`notes/lancement/PLAN.md`**. Le lire avant tout travail sur les vidéos ou leur publication, et le mettre à jour à chaque étape franchie. Rien n'est publié avant le lancement.
 
+**Pour fabriquer des vidéos**, commencer par **`notes/lancement/HEBDOMADAIRES.md`** (la file : quatorze scripts prêts, avec sources et précautions), puis `notes/exploration/video-style/README.md` (la fabrique, le style, la livraison). Tout marche depuis un clone frais.
+
 ## Nature du dépôt
 
 Ce dépôt est à la fois :

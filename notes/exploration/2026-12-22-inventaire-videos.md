@@ -38,7 +38,7 @@ La famille la plus visuelle du site : le défaut du test est un mouvement (une r
 
 - V4a. Ce qui bouge : Une ligne horizontale impeccable, et derrière elle un squelette qui perd sa densité pendant vingt ans.
 - V4b. Appui : “A patient can be in active demineralisation for two decades and present a perfectly normal serum calcium at every visit.” (`_critique/behind-every-test-an-industry.md`, l. 105).
-- V4c. Attention : Très bon format de 20 secondes. La phrase citée n'a pas d'appel de source : en ajouter un.
+- V4c. Attention : Très bon format de 20 secondes. Source trouvée le 23 décembre 2026 (`_sources/calcium-status-2022.md`) : le calcium sanguin « cannot be interpreted as a marker of calcium nutriture or status ». Les « deux décennies » restent une phrase du site.
 
 **V5. La réserve de fer vide, l'hémoglobine intacte** · ★★★ · prête
 
@@ -72,7 +72,7 @@ La famille la plus visuelle du site : le défaut du test est un mouvement (une r
 
 - V10a. Ce qui bouge : Un seul tube se partage entre deux laboratoires. L'un renvoie « suffisant », l'autre « carence ».
 - V10b. Appui : “17% of those measured in laboratory A but 90% in laboratory B” (`_rights/vitamin-d.md`, l. 119).
-- V10c. Attention : Données de 2004, antérieures à la standardisation des dosages : à dater à l'écran.
+- V10c. Attention : Données de 2004, antérieures à la standardisation des dosages : à dater à l'écran. **Correction du 23 décembre 2026, source relue :** les 17 % et 90 % viennent de femmes différentes (42 et 20), semblables cliniquement. Le même sang envoyé à plusieurs laboratoires, c'est l'autre partie de l'étude : dix adultes, six laboratoires, moyennes de 17,1 à 35,6 ng/mL. La vidéo doit s'appuyer sur celle-là.
 
 **V11. Apport suffisant, cellules en manque : la B2** · ★★ · prête
 
@@ -688,6 +688,7 @@ Rien n'a été modifié. À reporter dans le chantier de vérification si Perig 
 - 16k. Cinquième vidéo fabriquée le 23 décembre 2026 : *Where Did the Study Look?* (4 min 10), musique « Extended Body » ; calcium, vitamine D, fer et vitamines B ; sans Lind ni scorbut, à la demande de Perig. Script, sources et crédits : `video-style/script-v27-heaney.md`. Validée par Perig le même jour, après retrait du raccord musical (« C'est fait, et très bien »). Ne plus coller deux passages d'un morceau mélodique sans pouvoir l'écouter : laisser tourner et éteindre.
 - 16l. Sixième et dernière de la série de lancement : la rights-based medicine, *Who Waters the Plant?* (4 min 18), script minuté dans `video-style/script-rbm.md`, fabrique dans `video-style/rbm/`. Musique : Caunos, « Herzsprung 1 ». Fabriquée le 23 décembre 2026. Accueil de Perig le même jour : « Je suis ému presque aux larmes par le premier. Les vidéos est ce qui manquait. » La série de lancement est complète : six vidéos.
 - 16m. **Le plan de lancement à jour est dans `notes/lancement/PLAN.md`** : ordre des sept vidéos (*Where Is the List?* s'est ajoutée), questions au public test, étapes 4a à 4d et état d'avancement. En cas d'écart avec cette section, c'est le plan qui compte.
+- 16n. **Vidéos hebdomadaires : la file de production est dans `notes/lancement/HEBDOMADAIRES.md`** (quatorze scripts, dont V3, V4, V8, V10, V13, V21, V23, V25, V47, V51, V59, V61 et V89). Mode d'emploi de la fabrique : `video-style/README.md`.
 
 ## 17. Idée retenue par Perig (23 décembre 2026) : « physiological needs »
 

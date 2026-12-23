@@ -28,7 +28,7 @@ Musique : Mo-Tune, « Infinite Climax », de 2:42 à 5:35. Première montée (3:
 - Chatterjee 1973, texte intégral, note 10, en mg/kg/jour : souris 275, lapin 226, chèvre 190, rat 150, chien 40, chat 40. Synthèse mesurée in vitro, multipliée par le poids de l'organe et par 24 h : « a hypothetical net synthesis ». Pour 70 kg, à proportion : chèvre 13,3 g ; rat 10,5 g ; chien et chat 2,8 g ; souris 19 g.
 - Marik 2018, manuscrit accepté, section 3 : chèvre de 70 kg, environ 2 à 4 g par jour, d'après Chatterjee 1975 (non lu). Il juge faux le chiffre de 13 g.
 - Milton 1999, texte intégral, p. 492 et tableau V : grands singes, de 2 à 6 g ou plus par jour. Gorille de montagne, 20 à 30 mg/kg, 2 à 4 g pour 100 à 160 kg. Hurleur 88 mg/kg, singe-araignée 106 mg/kg.
-- Rat 26 à 58 mg/kg/jour (page *Did you know*) : source encore à trouver.
+- Rat 26 à 58 mg/kg/jour : Burns 1954 et Salomon 1961.
 
 ## Fabrication
 
@@ -44,5 +44,5 @@ Musique : Mo-Tune, « Infinite Climax », de 2:42 à 5:35. Première montée (3:
 
 ## Encore ouvert
 
-- Rat : réglé le 23 décembre 2026 avec Burns 1954 (26 mg/kg/jour). Le 58 est retiré de la page, sans source.
+- Rat : réglé le 23 décembre 2026 avec Burns 1954 (26 mg/kg/jour) et Salomon et Stubbs 1961 (0,24 mg/h/100 g, soit 58 mg/kg/jour). Les deux sont sur la page.
 - *Did you know*, paragraphe sur les calculs rénaux : il compare la production des animaux à « 10 to 100 g/day », ce qui dépasse les chiffres de Chatterjee et de Marik pour la plupart des espèces.

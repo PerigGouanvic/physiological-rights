@@ -1,5 +1,5 @@
 """Musique d'un film. Demande numpy et ffmpeg.
-  python3 musique.py ecoute <morceau>                          tempo, durée d'une mesure, niveau toutes les 4 mesures
+  python3 musique.py ecoute <morceau> [tempo min] [tempo max]  tempo (cherché entre 100 et 180), durée d'une mesure, niveau toutes les 4 mesures
   python3 musique.py coupe  <morceau> <départ s> <durée s> <sortie.m4a> [fondu de fin s]
 La coupe est un seul passage continu : ne jamais recoller deux passages (consigne de Perig).
 Le départ se choisit pour que le moment fort du morceau tombe sur le moment fort du film."""
@@ -13,8 +13,11 @@ if sys.argv[1] == 'ecoute':
     d = np.maximum(0, np.diff(np.log1p(50 * P), axis=1)); e = d[f < 130].sum(0) + .3 * d.sum(0); fr = sr / H
     def peigne(b):
         p = 60 / b * fr; k = np.arange(int(len(e) / p) - 1); return max((e[np.minimum((o + k * p).round().astype(int), len(e) - 1)].mean(), o) for o in np.arange(0, p, 1))
-    B = max((peigne(b)[0], b) for b in np.arange(70, 160, .25))[1]; B = max((peigne(b)[0], b) for b in np.arange(B - .4, B + .4, .02))[1]; o = peigne(B)[1] / fr; m = 240 / B
-    print(f'durée {len(x) / sr:.1f} s ; {B:.2f} temps par minute (peut être le double ou la moitié) ; premier temps {o:.2f} s ; une mesure = {m:.3f} s')
+    lo, hi = (float(sys.argv[3]), float(sys.argv[4])) if len(sys.argv) > 4 else (100, 180); C = sorted(((peigne(b)[0], b) for b in np.arange(lo, hi, .25)), reverse=True); T = []
+    for v, b in C:
+        if len(T) < 3 and all(abs(b - t) > 2 for t in T): T.append(b)
+    B = max((peigne(b)[0], b) for b in np.arange(T[0] - .4, T[0] + .4, .02))[1]; o = peigne(B)[1] / fr; m = 240 / B
+    print(f'durée {len(x) / sr:.1f} s ; {B:.2f} temps par minute (autres candidats : {T[1]:.1f}, {T[2]:.1f}) ; premier temps {o:.2f} s ; une mesure = {m:.3f} s')
     print('Lecture : « grave » qui monte = la batterie ou la basse entre ; « grave » qui tombe = suspension. En décibels.')
     for i in range(int((len(x) / sr - o) / m / 4)):
         a = int((o + i * 4 * m) * sr); s = x[a:a + int(4 * m * sr)]; F = np.abs(np.fft.rfft(s)) ** 2; q = np.fft.rfftfreq(len(s), 1 / sr); g = lambda l, h: 10 * np.log10(F[(q >= l) & (q < h)].sum() / len(s) ** 2 + 1e-12)

@@ -15,6 +15,7 @@
 
 - Mozaffarian, Rosenberg et Uauy 2018, « History of modern nutrition science », BMJ, doi:10.1136/bmj.k2392, section « 1910s to 1950s » lue. Appuie les marins et le scorbut, les poulets et le riz décortiqué, et « Their identification in animal and human studies proved the nutritional basis of serious deficiency diseases ». Rien sur les prisons : l'exemple est retiré de l'article.
 
-## Non obtenu
+## Vitamine C chez le rat
 
-- Rat : Burns 1954 a été fourni par Perig le 23 décembre et lu en entier. Il donne 26 mg/kg/jour (moyenne de quatre rats). Le 58 reste sans source : peut-être Salomon et Stubbs 1961, doi:10.1111/j.1749-6632.1961.tb46112.x, non lu.
+- Burns 1954 (lu en entier) : 26 mg/kg/jour, quatre rats normaux. Salomon et Stubbs 1961 (résumé et passages sur le renouvellement lus) : 0,24 mg par heure pour 100 g, soit 58 mg/kg/jour. Pour 70 kg, de 1,8 à 4 g par jour. Les deux PDF viennent de Perig.
+- Réserve de Perig : une dose avalée et une production du corps ne se comparent pas. La phrase de Burns qui rapproche le rat du besoin alimentaire du cobaye n'est donc pas reprise.

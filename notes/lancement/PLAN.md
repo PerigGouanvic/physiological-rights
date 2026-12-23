@@ -44,7 +44,7 @@ C'est le seul vrai blocage du lancement.
 - 4a4. **Pages d'articles montrées à l'écran** (1, 3, 4 et 7). Plusieurs ne sont pas en accès libre. **À décider par Perig.**
 - 4a5. **Sources de la vidéo 5.** **Fait le 23 décembre 2026** : les douze pays et les trois dates sont confirmés à la source (`_inbox/videos/sources-verifiees.md`).
 - 4a6. **Source du paragraphe 18 de l'article.** **Fait le 23 décembre 2026**, phrase ajustée à ce que dit la source.
-- 4a7. **Synthèse de vitamine C chez le rat.** **Fait le 23 décembre 2026** : Burns 1954 (PDF fourni par Perig, lu en entier) donne 26 mg/kg/jour en moyenne chez quatre rats normaux. Page corrigée et en ligne : « close to 2 grams per day » au lieu de « 2 to 3 ». Le 58 est retiré faute de source ; il vient peut-être de Salomon et Stubbs 1961, doi:10.1111/j.1749-6632.1961.tb46112.x, non lu.
+- 4a7. **Synthèse de vitamine C chez le rat.** **Réglé le 23 décembre 2026** : 26 mg/kg/jour (Burns 1954) et 58 (Salomon et Stubbs 1961), soit 1,8 à 4 g par jour pour 70 kg. Page corrigée.
 
 ### 4b. Préparer le site à recevoir les visiteurs
 
@@ -58,8 +58,8 @@ C'est le seul vrai blocage du lancement.
 
 ### 4c. Prendre de l'avance
 
-- 4c1. Avoir quatre vidéos hebdomadaires prêtes avant le lancement, plus courtes, de 20 à 60 secondes. Pas commencé.
-- 4c2. Candidates proposées par Claude, **à choisir par Perig** : le calcium parfait d'un squelette qui se vide (V4) ; un même sang, deux laboratoires, deux diagnostics (V10) ; la lettre manquante au Scrabble (V21) ; l'hygiène devenue savon (V25). Les numéros renvoient à `notes/exploration/2026-12-22-inventaire-videos.md`.
+- 4c1. **File de production prête le 23 décembre 2026** : `notes/lancement/HEBDOMADAIRES.md`, quatorze vidéos courtes avec scripts, sources et précautions. Une autre session les fabrique. L'état de chacune se lit dans la file.
+- 4c2. Perig n'a encore vu ni les scripts ni l'ordre : il tranche en regardant les vidéos. Les quatre courtes proposées plus tôt sont dans la file (H1, H3, H6, H7), ainsi que le rat de Burns (H2).
 - 4c3. La vidéo « La carence, fonction par fonction » (V17) porte tout le site. Ne pas la proposer avant que Perig se dise prêt.
 
 ### 4d. Fixer la date du lancement
@@ -70,5 +70,5 @@ C'est le seul vrai blocage du lancement.
 
 - 4e. Confirmer l'ordre des sept vidéos.
 - 4f. Choisir les titres qui sont de Claude : *Where Is the List?*, *Who Waters the Plant?*, *The Pool and the Tap* et *Vitamin C, Leaf by Leaf* (les deux derniers n'apparaissent que sur le brouillon de la page).
-- 4g. Les droits (4a1 à 4a4), l'hébergement (4b5) et le choix des courtes (4c2).
+- 4g. Les droits (4a1 à 4a4), l'hébergement (4b5) et la musique des hebdomadaires.
 - 4h. Lire l'article et le brouillon de la page.
