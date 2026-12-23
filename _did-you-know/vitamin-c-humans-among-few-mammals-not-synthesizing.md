@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Humans, primates, guinea pigs, and one fruit bat are the only mammals that do not make their own vitamin C"
-short_form: "The vast majority of mammals synthesize their own vitamin C. A 155-pound goat produces roughly 13 grams per day. Extrapolated from the synthesis rate in rats, the equivalent human production would be about 2 to 3 grams per day, if the enzyme were not broken. The 90 mg RDA is calibrated to prevent scurvy, not to match what the body would make on its own."
+short_form: "The vast majority of mammals synthesize their own vitamin C. Estimates for a 155-pound goat run from 2 to 13 grams per day. Extrapolated from the synthesis rate in rats, the equivalent human production would be about 2 to 3 grams per day, if the enzyme were not broken. The 90 mg RDA is calibrated to prevent scurvy, not to match what the body would make on its own."
 tags:
   - vitamin-c
   - ascorbic-acid
@@ -9,12 +9,12 @@ tags:
   - kidney-stones-myth
   - dietary-reference
 date: 2026-09-09
-description: "Only humans, other primates, guinea pigs, and one fruit bat among mammals cannot synthesize vitamin C. The enzyme L-gulonolactone oxidase is inactivated by a mutation. J. J. Burns identified the missing step in Nature in 1957. A goat produces roughly 13 g of vitamin C per day. The human RDA of 90 mg is calibrated to prevent scurvy, not to match endogenous production."
+description: "Only humans, other primates, guinea pigs, and one fruit bat among mammals cannot synthesize vitamin C. The enzyme L-gulonolactone oxidase is inactivated by a mutation. J. J. Burns identified the missing step in Nature in 1957. A goat of human size produces an estimated 2 to 13 g of vitamin C per day. The human RDA of 90 mg is calibrated to prevent scurvy, not to match endogenous production."
 ---
 
 # Did you know…
 
-**Almost every mammal on the planet makes its own vitamin C, in quantities that dwarf the human daily recommended intake.** A 155-pound goat produces roughly 13 grams per day. A rat synthesizes 26 to 58 mg per kg of body weight per day. Extrapolated to human body weight, if the enzyme were not broken by a mutation, our own liver would produce something like 2 to 3 grams per day. The current RDA in most countries is 75 to 90 mg. It is calibrated to prevent scurvy, not to match what the body would produce on its own.
+**Almost every mammal on the planet makes its own vitamin C, in quantities that dwarf the human daily recommended intake.** By one calculation, a 155-pound goat produces roughly 13 grams per day{% include cite.html id="chatterjee-1973" ex="note-10" %}; a later review puts it at 2 to 4 grams{% include cite.html id="marik-2018" ex="goat" %}. A rat synthesizes 26 to 58 mg per kg of body weight per day. Extrapolated to human body weight, if the enzyme were not broken by a mutation, our own liver would produce something like 2 to 3 grams per day. The current RDA in most countries is 75 to 90 mg. It is calibrated to prevent scurvy, not to match what the body would produce on its own.
 
 ## The claim, in the reference of comparative physiology
 

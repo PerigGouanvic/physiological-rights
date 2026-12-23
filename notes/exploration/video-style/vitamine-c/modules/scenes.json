@@ -1,0 +1,180 @@
+{
+"v": 1,
+"stage": "final",
+"prompt": "2",
+"lang": "en",
+"look": "The textbook plate comes alive: ink engraving on cream paper, wavering hand-drawn lines, oblique hatching, one green for the water; printed pages under a highlighter",
+"palettes": [
+[
+"#F5F2EC",
+"#1C1A16",
+"#40916C",
+"#2D6A4F"
+]
+],
+"theirs": 1,
+"brand": "given",
+"width": 1080,
+"height": 1920,
+"fps": 30,
+"background": "#F5F2EC",
+"fonts": {
+"serif": {
+"family": "Cormorant Garamond",
+"files": [
+{
+"file": "cormorant-500.woff2",
+"weight": 500
+},
+{
+"file": "cormorant-600.woff2",
+"weight": 600
+},
+{
+"file": "cormorant-500i.woff2",
+"weight": 500,
+"style": "italic"
+},
+{
+"file": "cormorant-600i.woff2",
+"weight": 600,
+"style": "italic"
+}
+],
+"or": "fraunces"
+}
+},
+"scenes": [
+{
+"id": "mammals",
+"name": "Mammals",
+"dur": 6.5,
+"enter": "fade",
+"desc": "Mammals"
+},
+{
+"id": "liver",
+"name": "The drip",
+"dur": 7,
+"desc": "The drip"
+},
+{
+"id": "note",
+"name": "Chatterjee, note 10",
+"dur": 10.5,
+"enter": "fade",
+"desc": "Chatterjee, note 10"
+},
+{
+"id": "grams",
+"name": "Grams a day",
+"dur": 7,
+"enter": "fade",
+"desc": "Grams a day"
+},
+{
+"id": "marik",
+"name": "Marik",
+"dur": 5,
+"enter": "fade",
+"desc": "Marik"
+},
+{
+"id": "tree",
+"name": "The tree",
+"dur": 14.5,
+"enter": "fade",
+"desc": "The tree"
+},
+{
+"id": "lost",
+"name": "Lost",
+"dur": 5.5,
+"enter": "fade",
+"desc": "Lost"
+},
+{
+"id": "must",
+"name": "Must eat it",
+"dur": 7.5,
+"enter": "fade",
+"desc": "Must eat it"
+},
+{
+"id": "apes",
+"name": "Great apes",
+"dur": 7.5,
+"desc": "Great apes"
+},
+{
+"id": "gorilla",
+"name": "Gorilla",
+"dur": 6,
+"enter": "fade",
+"desc": "Gorilla"
+},
+{
+"id": "leaf",
+"name": "Leaf by leaf",
+"dur": 9,
+"enter": "fade",
+"desc": "Leaf by leaf"
+},
+{
+"id": "always",
+"name": "Continuously present",
+"dur": 6.5,
+"enter": "fade",
+"desc": "Continuously present"
+},
+{
+"id": "portions",
+"name": "Portions",
+"dur": 13,
+"enter": "fade",
+"desc": "Portions"
+},
+{
+"id": "ours",
+"name": "Ours",
+"dur": 8.5,
+"enter": "fade",
+"desc": "Ours"
+},
+{
+"id": "times",
+"name": "30 to 130 times",
+"dur": 9,
+"enter": "fade",
+"desc": "30 to 130 times"
+},
+{
+"id": "scurvy",
+"name": "Scurvy",
+"dur": 8,
+"enter": "fade",
+"desc": "Scurvy"
+},
+{
+"id": "ancestors",
+"name": "Ancestors",
+"dur": 7,
+"enter": "fade",
+"desc": "Ancestors"
+},
+{
+"id": "cousins",
+"name": "Cousins",
+"dur": 5.5,
+"enter": "fade",
+"desc": "Cousins"
+},
+{
+"id": "right",
+"name": "The right",
+"dur": 7,
+"enter": "fade",
+"desc": "The right"
+}
+]
+}

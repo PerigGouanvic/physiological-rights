@@ -1,6 +1,6 @@
 # Vidéo vitamine C (V55) : script, version 2 (23 décembre 2026)
 
-Proposé à Perig, pas encore validé. Remarques de Perig intégrées : ce que le foie fabrique arrive directement dans le sang ; les grands singes (Milton) ; l'apport continu limite les pertes.
+Validé par Perig, avec sa phrase de fin (9). Vidéo fabriquée : 2 min 30, code dans `vitamine-c/`. Remarques de Perig intégrées : ce que le foie fabrique arrive directement dans le sang ; les grands singes (Milton) ; l'apport continu limite les pertes.
 
 1. Almost every mammal makes its own vitamin C. (*Did you know*, l. 17)
 2. The liver sends it straight into the blood, like a slow drip. (idée de Perig)
@@ -10,7 +10,7 @@ Proposé à Perig, pas encore validé. Remarques de Perig intégrées : ce que l
 6. They eat it leaf by leaf, so it is always in their body. (Milton : « generous amounts of fresh vitamin C continuously present in the body »)
 7. Swallowed all at once, much of a dose is lost. In small portions, more gets in. (Yung 1981 : 1 g en une fois 40 %, en 8 portions 66 %, trois adultes)
 8. Our recommended intake is 75 to 90 milligrams. (*Did you know*, l. 17)
-9. It is calibrated to prevent scurvy, not to match what the body would produce on its own. (*Did you know*, l. 17)
+9. It is calibrated to prevent scurvy, not to match what the body would produce on its own, or what our ancestors ate, and our cousins still eat. (*Did you know*, l. 17 ; fin de Perig ; Milton p. 492 pour les ancêtres)
 10. physiological-rights.org
 
 ## Chiffres relus dans les textes
@@ -20,9 +20,19 @@ Proposé à Perig, pas encore validé. Remarques de Perig intégrées : ce que l
 - Milton 1999, texte intégral, p. 492 et tableau V : grands singes, de 2 à 6 g ou plus par jour. Gorille de montagne, 20 à 30 mg/kg, 2 à 4 g pour 100 à 160 kg. Hurleur 88 mg/kg, singe-araignée 106 mg/kg.
 - Rat 26 à 58 mg/kg/jour (page *Did you know*) : source encore à trouver.
 
-## À corriger sur le site (à valider)
+## Fabrication
 
-- Fiche vitamine C : « 3 to 5 grams per day » pour les grands singes ; Milton écrit de 2 à 6 g ou plus.
-- Fiche vitamine C : les 10 à 20 g des mammifères correspondent au calcul de Chatterjee 1973 ; le dire, avec l'estimation de 2 à 4 g.
-- *Did you know* : donner la source des 13 g de la chèvre et préciser que c'est un calcul.
-- `_sources/` : Chatterjee 1973 et Milton 1999 passent de « résumé » à « texte intégral ».
+- `vitamine-c/pages.py` tire les pages des PDF et calcule la position de chaque passage surligné ; `stills.mjs` fait des images de contrôle ; `export-mp4.mjs` dessine toutes les images.
+- Les images des pages d'articles (`assets/*.jpg`) et le MP4 ne sont pas dans le dépôt (droits d'auteur).
+- Silhouettes : game-icons.net, licence CC BY 3.0. **Crédit obligatoire dans la description** : « Animal silhouettes: game-icons.net, CC BY 3.0 ».
+
+## Corrigé sur le site le 23 décembre
+
+- Fiche vitamine C, doses des grands singes (2 à 6 g ou plus) et des mammifères (calcul de Chatterjee, estimation de Marik).
+- *Did you know* : source des 13 g de la chèvre, avec l'estimation de Marik.
+- `_sources/` : Chatterjee 1973 et Milton 1999 en texte intégral, Marik 2018 ajouté.
+
+## Encore ouvert
+
+- Rat, 26 à 58 mg/kg/jour (d'où viennent les « 2 to 3 grams ») : source à trouver, peut-être Burns 1954 (doi:10.1016/s0021-9258(18)65685-6), non lu.
+- *Did you know*, paragraphe sur les calculs rénaux : il compare la production des animaux à « 10 to 100 g/day », ce qui dépasse les chiffres de Chatterjee et de Marik pour la plupart des espèces.
