@@ -17,4 +17,4 @@
 
 ## Non obtenu
 
-- Rat, 26 à 58 mg/kg/jour : Burns 1954 (doi:10.1016/s0021-9258(18)65685-6) et Pauling 1970 (doi:10.1073/pnas.67.4.1643) refusés par les sites. À demander à Perig.
+- Rat : Burns 1954 a été fourni par Perig le 23 décembre et lu en entier. Il donne 26 mg/kg/jour (moyenne de quatre rats). Le 58 reste sans source : peut-être Salomon et Stubbs 1961, doi:10.1111/j.1749-6632.1961.tb46112.x, non lu.

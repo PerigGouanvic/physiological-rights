@@ -44,7 +44,7 @@ C'est le seul vrai blocage du lancement.
 - 4a4. **Pages d'articles montrées à l'écran** (1, 3, 4 et 7). Plusieurs ne sont pas en accès libre. **À décider par Perig.**
 - 4a5. **Sources de la vidéo 5.** **Fait le 23 décembre 2026** : les douze pays et les trois dates sont confirmés à la source (`_inbox/videos/sources-verifiees.md`).
 - 4a6. **Source du paragraphe 18 de l'article.** **Fait le 23 décembre 2026**, phrase ajustée à ce que dit la source.
-- 4a7. **Synthèse de vitamine C chez le rat**, 26 à 58 mg/kg/jour. Le chiffre est sur la page liée à la vidéo 3, pas dans la vidéo. **Document à demander à Perig** : Burns 1954, doi:10.1016/s0021-9258(18)65685-6 ; à défaut Pauling 1970, doi:10.1073/pnas.67.4.1643, qui pourrait le citer.
+- 4a7. **Synthèse de vitamine C chez le rat.** **Fait le 23 décembre 2026** : Burns 1954 (PDF fourni par Perig, lu en entier) donne 26 mg/kg/jour en moyenne chez quatre rats normaux. Page corrigée et en ligne : « close to 2 grams per day » au lieu de « 2 to 3 ». Le 58 est retiré faute de source ; il vient peut-être de Salomon et Stubbs 1961, doi:10.1111/j.1749-6632.1961.tb46112.x, non lu.
 
 ### 4b. Préparer le site à recevoir les visiteurs
 
@@ -53,7 +53,8 @@ C'est le seul vrai blocage du lancement.
 - 4b3. **Article *Where Is the List?*** Rédigé, en attente de la lecture de Perig. Restent à créer ses fiches dans `_sources/`.
 - 4b4. **Page fondatrice sur la médecine fondée sur les droits** (questionnaire, A4). Pas commencée. Ébauche possible : `notes/exploration/video-style/script-rbm.md`.
 - 4b5. **Hébergement des vidéos.** Le brouillon suppose YouTube, chargé seulement quand on appuie sur lecture. **À confirmer par Perig.** Si oui, ajouter une phrase à la section « Personal data » de `_legal/legal-notice.md`.
-- 4b6. **Menu du site trop large.** Mesuré le 23 décembre 2026 dans une construction locale : sur un écran de 1200 pixels, le menu s'étend jusqu'à 1897 pixels, donc les derniers liens (Resources, FAQ, About) et la recherche sont hors de l'écran. Les polices du site n'étaient pas chargées pendant la mesure, la valeur exacte peut varier. À corriger avant le lancement, d'autant que « Videos » s'y ajoutera. Le téléphone n'est pas touché.
+- 4b6. **Menu du site trop large.** **Corrigé le 23 décembre 2026.** Il débordait sur tous les écrans d'ordinateur, jusqu'à 1920 pixels. Il est maintenant sur deux lignes à partir de 961 pixels, et derrière les trois barres en dessous. Vérifié à douze largeurs, avec les polices du site.
+- 4b7. **En-tête non collant.** Il est prévu pour rester en haut au défilement, mais ne le fait pas (déjà le cas avant 4b6). Sans gravité, à décider par Perig.
 
 ### 4c. Prendre de l'avance
 

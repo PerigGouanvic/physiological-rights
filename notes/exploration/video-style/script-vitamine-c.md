@@ -44,5 +44,5 @@ Musique : Mo-Tune, « Infinite Climax », de 2:42 à 5:35. Première montée (3:
 
 ## Encore ouvert
 
-- Rat, 26 à 58 mg/kg/jour (d'où viennent les « 2 to 3 grams ») : source à trouver, peut-être Burns 1954 (doi:10.1016/s0021-9258(18)65685-6), non lu.
+- Rat : réglé le 23 décembre 2026 avec Burns 1954 (26 mg/kg/jour). Le 58 est retiré de la page, sans source.
 - *Did you know*, paragraphe sur les calculs rénaux : il compare la production des animaux à « 10 to 100 g/day », ce qui dépasse les chiffres de Chatterjee et de Marik pour la plupart des espèces.

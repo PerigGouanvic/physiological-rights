@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Humans, primates, guinea pigs, and one fruit bat are the only mammals that do not make their own vitamin C"
-short_form: "The vast majority of mammals synthesize their own vitamin C. Estimates for a 155-pound goat run from 2 to 13 grams per day. Extrapolated from the synthesis rate in rats, the equivalent human production would be about 2 to 3 grams per day, if the enzyme were not broken. The 90 mg RDA is calibrated to prevent scurvy, not to match what the body would make on its own."
+short_form: "The vast majority of mammals synthesize their own vitamin C. Estimates for a 155-pound goat run from 2 to 13 grams per day. Extrapolated from the synthesis rate in rats, the equivalent human production would be close to 2 grams per day, if the enzyme were not broken. The 90 mg RDA is calibrated to prevent scurvy, not to match what the body would make on its own."
 tags:
   - vitamin-c
   - ascorbic-acid
@@ -14,13 +14,13 @@ description: "Only humans, other primates, guinea pigs, and one fruit bat among 
 
 # Did you know…
 
-**Almost every mammal on the planet makes its own vitamin C, in quantities that dwarf the human daily recommended intake.** By one calculation, a 155-pound goat produces roughly 13 grams per day{% include cite.html id="chatterjee-1973" ex="note-10" %}; a later review puts it at 2 to 4 grams{% include cite.html id="marik-2018" ex="goat" %}. A rat synthesizes 26 to 58 mg per kg of body weight per day. Extrapolated to human body weight, if the enzyme were not broken by a mutation, our own liver would produce something like 2 to 3 grams per day. The current RDA in most countries is 75 to 90 mg. It is calibrated to prevent scurvy, not to match what the body would produce on its own.
+**Almost every mammal on the planet makes its own vitamin C, in quantities that dwarf the human daily recommended intake.** By one calculation, a 155-pound goat produces roughly 13 grams per day{% include cite.html id="chatterjee-1973" ex="note-10" %}; a later review puts it at 2 to 4 grams{% include cite.html id="marik-2018" ex="goat" %}. A rat synthesizes about 26 mg per kg of body weight per day.{% include cite.html id="burns-1954" ex="rate" %} Extrapolated to human body weight, if the enzyme were not broken by a mutation, our own liver would produce close to 2 grams per day. The current RDA in most countries is 75 to 90 mg. It is calibrated to prevent scurvy, not to match what the body would produce on its own.
 
 ## The claim, in the reference of comparative physiology
 
 The enzyme that makes vitamin C from glucose in the liver of most mammals is L-gulonolactone oxidase (GLO). In humans, other primates, guinea pigs, and one fruit bat, the enzyme is missing. J. J. Burns identified the missing step in *Nature* in 1957,{% include cite.html id="burns-1957" %} and Nishikimi and colleagues later described the human gene, so altered that it can no longer code for an enzyme.{% include cite.html id="nishikimi-1994" ex="abstract" %}
 
-The reference for what a mammalian liver produces when GLO is intact is not obscure. Rat synthesis at 26-58 mg/kg/day, extrapolated to a 70 kg human, gives an estimate of 2 to 3 grams per day.
+The reference for what a mammalian liver produces when GLO is intact is not obscure. In 1954 Burns and colleagues followed radioactive ascorbic acid through four normal rats and found that they made 26 mg per kg of body weight per day.{% include cite.html id="burns-1954" ex="rate" %} Scaled to a 70 kg human, that gives about 1.8 grams per day.
 
 ## The kidney-stones argument, reversed by comparative physiology
 

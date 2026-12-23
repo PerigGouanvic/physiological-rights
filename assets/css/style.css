@@ -717,9 +717,8 @@ footer {
   .header-inner { padding: 0 2rem; }
 }
 
-@media (max-width: 768px) {
-  html { font-size: 16px; }
-
+/* Menu behind the three bars, up to 960px (same breakpoint in _layouts/default.html) */
+@media (max-width: 960px) {
   .mobile-menu-toggle { display: flex; }
 
   .main-navigation {
@@ -737,7 +736,7 @@ footer {
     z-index: 99;
   }
 
-  .main-navigation.active { max-height: 600px; }
+  .main-navigation.active { max-height: calc(100vh - 58px); overflow-y: auto; }
 
   .main-nav {
     flex-direction: column;
@@ -776,6 +775,19 @@ footer {
   .dropdown li a { padding: 0.65rem 2.5rem; }
 
   .nav-github { display: none; }
+}
+
+/* Desktop: brand and search on one line, the menu on its own line below */
+@media (min-width: 961px) {
+  .header-inner { flex-wrap: wrap; height: auto; gap: 0 1.25rem; }
+  .nav-brand { line-height: 52px; padding-right: 0; border-right: none; }
+  .main-navigation { order: 1; flex: 0 0 100%; border-top: 1px solid var(--rule); }
+  .main-nav { width: 100%; justify-content: space-between; }
+  .main-nav > li > a { height: 42px; padding: 0; font-size: 0.72rem; letter-spacing: 0.04em; white-space: nowrap; }
+}
+
+@media (max-width: 768px) {
+  html { font-size: 16px; }
 
   .content h1 { font-size: 2.4rem; }
 
@@ -1273,7 +1285,7 @@ footer {
   border-radius: 2px;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 960px) {
   .nav-search {
     margin-left: 0;
     margin-right: 0.5rem;
