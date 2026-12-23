@@ -672,3 +672,10 @@ Rien n'a été modifié. À reporter dans le chantier de vérification si Perig 
 
 - 15a. Le script du magnésium (`video-style/script-magnesium.md`), à valider avant fabrication.
 - 15b. La première série (1e), et une fin commune à toutes les vidéos.
+
+## 16. Plan de publication (Perig, 23 décembre 2026)
+
+- 16a. Rien n'est publié au fil de l'eau : une grande offensive de lancement, puis une vidéo par semaine.
+- 16b. Fabriquées : magnésium (V1), vitamine C (V55, « une véritable œuvre d'art »).
+- 16c. Prochaines : V79 (*God Does Not Fund Research*), puis V18 (*The Textbook Body*).
+- 16d. V17 (la carence, fonction par fonction) attend que Perig soit prêt : elle porte tout le site et doit être réussie du premier coup. Ne pas la proposer avant.
