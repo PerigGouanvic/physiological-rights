@@ -1,0 +1,1 @@
+kit.scene('fin', { init(kit) { const a = this.a = W.lab54(kit, 'fn', 2); this.D = W.fin(kit, 'The Rat That Makes More', a.svg); a.bind(this.D); }, render(t, kit) { this.D.fin(t); this.a.set(kit.start + t, .1 + .9 * kit.eio(kit.seg(t, .8, 2.6)), 0, .95, .3 + .4 * kit.eio(kit.seg(t, 1, 3.3))); } });
