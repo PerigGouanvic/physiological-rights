@@ -63,7 +63,31 @@ La seule suite de renvois qui aboutit : *adequate food* (§ 6), *dietary needs* 
 - 6c. Réponse à l'objection des tables d'apports : la recommandation indienne supposait 8 % quel que soit le mangeur.
 - 6d. Ce que le texte laisse de côté : personne n'est nommé pour mesurer le besoin (« The text does not say », fin de l'essai du zoom). Fin de rechange possible, ou ouverture de l'article suivant.
 
-Il manque encore : la définition de 1996 à la source (FAO) ; le chapitre de Neufeld et coll. en entier (doi:10.1007/978-3-031-15703-5_3) ; la règle finale de la FDA de décembre 2024.
+Reçu depuis : la définition de 1996 à la source et le chapitre de Neufeld et coll. Il manque encore la règle finale de la FDA de décembre 2024.
+
+## 6 bis. Le rêve de Perig : la liste (24 décembre 2026)
+
+Le lecteur qui entend « a mix of nutrients » a raison de passer tout droit : on lui parle d'une liste et il n'en voit aucune. Une liste finie et définie doit bien être quelque part. Le rêve se résumait à « ok, mais on fait quoi ? », et l'image était celle d'une liste. Si *physiological* était réellement « operative », les textes de loi **imposeraient** cette liste. La singularité des besoins devient alors un critère de lecture de la liste, pas l'eureka lui-même. Le premier jet a sauté sur le fer, le minéral dont tout le monde parle déjà, et a passé le reste de la liste sous silence. À corriger. Perig y reviendra.
+
+### Question de Perig : quand un texte de ce type en vient au spécifique, peut-il faire l'économie de spécifier ?
+
+Vérifié dans les textes (PDF ou HTML officiels ou bibliothèque du Minnesota), 24 décembre 2026. Ou bien le texte nomme les choses, ou bien il désigne par son nom la liste qui les nomme. L'Observation générale 12 ne fait ni l'un ni l'autre.
+
+- **OG 14 (santé, 2000), § 43, la même énumération** : (b) « the minimum essential food which is nutritionally adequate and safe », sans renvoi ; (d) « essential drugs, as from time to time defined under the WHO Action Programme on Essential Drugs ». Au § 12(a), la note 5 donne la référence : « WHO Model List of Essential Drugs, revised December 1999 ».
+- **OG 22 (santé sexuelle et reproductive, 2016), § 13** : « Essential medicines should also be available, including a wide range of contraceptive methods, such as condoms and emergency contraception, medicines for abortion and for post-abortion care… »
+- **OG 4 (logement, 1991), § 8(b)** : « safe drinking water, energy for cooking, heating and lighting, sanitation and washing facilities, means of food storage, refuse disposal, site drainage and emergency services ».
+- **OG 15 (eau, 2002), § 12(a)** : les usages sont énumérés, et la quantité « should correspond to World Health Organization (WHO) guidelines », avec notes. Aucun chiffre en litres dans le corps : c'est un renvoi, pas une spécification.
+- **Comité des droits de l'enfant, OG 15 (2013), section sur l'article 24, § 2 c)** : « micronutrient supplements, such as vitamins A and D, iodized salt and iron supplements » ; pour les femmes enceintes, acide folique, iode, calcium. Quelques noms, pas la liste.
+- **Directives volontaires de la FAO sur le droit à l'alimentation (2004)** : « micronutrient deficiencies, in particular of iodine, iron and Vitamin A ». Même panneau : toujours les mêmes. Lu par recherche de mots.
+- **Sommet de Rome (1996), Plan d'action** : définition de la sécurité alimentaire lue à la source, conforme à la citation du brouillon.
+- **Neufeld et coll. (2021)**, PDF fourni par Perig, fouillé par mots et lu en passages : « beneficial nutrients (e.g., protein, vitamins, minerals, essential amino acids, essential fatty acids, dietary fibre) ». Aucune vitamine nommée, et aucun minéral sauf le sodium, à limiter. Aussi : « no single nutrient requirement value can be defined, even within age/sex groups ».
+
+### La liste existe en droit : le lait pour nourrissons
+
+- **21 CFR 107.100** (États-Unis), lu en entier (édition 2024) : « An infant formula shall contain the following nutrients at a level not less than the minimum level specified ». Trente lignes : protéines, lipides, acide linoléique ; vitamines A, D, E, K, B1, B2, B6, B12, niacine, acide folique, acide pantothénique, biotine, C, choline, inositol ; calcium, phosphore, magnésium, fer, zinc, manganèse, cuivre, iode, sélénium, sodium, potassium, chlorure. (Biotine, choline et inositol : exigés seulement pour les laits sans base laitière. Sélénium ajouté en 2015.)
+- **D'où elle vient** (PMC13100780, passages lus) : en 1978-1979, deux laits de soja reformulés sans sel, donc pauvres en chlorure, ont rendu des nourrissons malades. Loi de 1980. Le Codex et l'Union européenne ont aussi leurs niveaux (tableau du Federal Register, 2 novembre 2026).
+- **En cours** : la FDA propose de réviser quatre de ces nutriments (Federal Register, 2 novembre 2026, 2026-22273).
+- **Limite à dire** : ce sont des planchers de population pour une formule industrielle, pas le besoin d'une personne. C'est là que la singularité redevient le critère de lecture.
 
 ## 7. Pages voisines
 
