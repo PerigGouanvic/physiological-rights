@@ -12,7 +12,7 @@ Musique choisie par Perig : Caunos, « Herzsprung 1 », joué tel quel. Ses rep�
 6. (1:11) Heaney saw the problem in 2003. For many nutrients, the perfect trial may never come. (Heaney 2003, p. 918 : « would probably not be available for many of the nutrients and disease endpoints concerned (for both ethical and practical reasons) »)
 7. (1:25, le sublime) Maybe it is the wrong question. Not “does water cure this disease?” But “is this plant dry?” (page RBM)
 8. (1:40) Evidence compares treatments. It does that well. It was never designed to decide what a body is owed. (page RBM)
-9. (1:54) That is what a right is for. (2:01) And it is already written. The United Nations says “human physiological needs.” (Observation générale 12, E/C.12/1999/5, p. 3, PDF fourni par Perig ; § 8 : « in a quantity and quality sufficient to satisfy the dietary needs of individuals » ; § 9 : « in compliance with human physiological needs at all stages throughout the life cycle »)
+9. (1:54) That is what a right is for. (2:01) And it is already written. In these words: “human physiological needs.” (Observation générale 12, E/C.12/1999/5, p. 3, PDF fourni par Perig ; § 8 : « in a quantity and quality sufficient to satisfy the dietary needs of individuals » ; § 9 : « in compliance with human physiological needs at all stages throughout the life cycle »)
 10. (2:15) “There is no evidence.” And the evidence behind the official numbers? (Willett cité par Heaney 2003, p. 918 : « they never had a high level of proof to set them »)
 11. (2:37) Turn the question around. What is your evidence that you can deny a body what it needs? (page RBM, mot pour mot)
 12. (2:50,9, le violon) L'eau touche la terre. Rights-based medicine.

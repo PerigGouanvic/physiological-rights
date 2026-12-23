@@ -687,3 +687,12 @@ Rien n'a été modifié. À reporter dans le chantier de vérification si Perig 
 - 16j. Cinquième vidéo : V27, règles de Heaney (`video-style/script-v27-heaney.md`), qui finit sur une question ouverte. Sixième, à part : la rights-based medicine, qui y répond. Son script pourra servir d'ébauche à la page fondatrice (questionnaire, A4).
 - 16k. Cinquième vidéo fabriquée le 23 décembre 2026 : *Where Did the Study Look?* (4 min 10), musique « Extended Body » ; calcium, vitamine D, fer et vitamines B ; sans Lind ni scorbut, à la demande de Perig. Script, sources et crédits : `video-style/script-v27-heaney.md`. Validée par Perig le même jour, après retrait du raccord musical (« C'est fait, et très bien »). Ne plus coller deux passages d'un morceau mélodique sans pouvoir l'écouter : laisser tourner et éteindre.
 - 16l. Sixième et dernière de la série de lancement : la rights-based medicine, *Who Waters the Plant?* (4 min 18), script minuté dans `video-style/script-rbm.md`, fabrique dans `video-style/rbm/`. Musique : Caunos, « Herzsprung 1 ». En rendu le 23 décembre 2026, à valider par Perig.
+
+## 17. Idée retenue par Perig (23 décembre 2026) : « physiological needs »
+
+- 17a. « Ta trouvaille de "physiological needs" mérite un vidéo je crois. » Titre provisoire, de Claude : *Paragraph Nine*.
+- 17b. Le fait : l'Observation générale 12 (E/C.12/1999/5, mai 1999, p. 3, § 9) écrit « human physiological needs at all stages throughout the life cycle and according to gender and occupation ». Le mot « physiological » n'y figure qu'une seule fois (recherche dans le texte complet du PDF fourni par Perig).
+- 17c. Pourquoi ce texte existe : il répond à une demande des États au Sommet mondial de l'alimentation de 1996, « for a better definition of the rights relating to food » (§ 2). C'est le problème de définition d'où part le site.
+- 17d. L'arc : la page des Nations Unies, au surligneur ; les deux mots ; ce qu'ils promettent (tous les nutriments, tous les âges, § 6, 8 et 9) ; la question que le texte laisse ouverte (qui mesure ce besoin, et comment) ; les droits physiologiques prennent ces deux mots au sérieux.
+- 17e. Garde-fous : jamais « le droit se réduit à des calories et des protéines » (le § 6 dit le contraire) ; le texte vient d'un comité des Nations Unies (Comité des droits économiques, sociaux et culturels), pas de l'Assemblée générale ; ne pas développer la carence fonction par fonction, réservée à V17.
+- 17f. Place dans le calendrier (série de lancement ou vidéo hebdomadaire) : à décider par Perig.
