@@ -55,7 +55,7 @@ genre: Perspective
 
 ## Whose list is it?
 
-**18.** How did those thirty names get there? Nobody found them by looking at food. You can study a cabbage for a hundred years and it will never tell you which of the thousands of substances in it are the ones that matter. The classic vitamins came to be known because they were missing, on a ship, in a prison, in a laboratory cage, and a body had begun to fail. The list is a description of the body, written in the only alphabet the body has for saying what it cannot do without.
+**18.** How did those thirty names get there? Nobody found them by looking at food. You can study a cabbage for a hundred years and it will never tell you which of the thousands of substances in it are the ones that matter. The first vitamins came to be known because they were missing and a body had begun to fail. It happened to sailors at sea, and to chickens fed on rice that had lost its hull.[s9] The list is a description of the body, written in the only alphabet the body has for saying what it cannot do without.
 
 **19.** You had been asking what good food is, and so had everyone you met, and everyone had answered by describing the plate. The answer was on the other side of the table.
 
@@ -89,4 +89,4 @@ genre: Perspective
 - **s6.** General Comment No. 14, E/C.12/2000/4, § 12 a (note 5) et § 43 b et d. **Passages lus.**
 - **s7.** 21 CFR 107.100, édition 2024. **Lu en entier.**
 - **s8.** FDA Expert Panel on Infant Formula, part 1, Adv Nutr 2026, doi:10.1016/j.advnut.2025.100583, PMC13100780. **Passages lus.** L'article dit que les épisodes ont été signalés en 1978 et 1979.
-- Paragraphe 18 : l'histoire des vitamines découvertes par leur absence est une connaissance générale, **sans source ici**. À étayer.
+- **s9.** Mozaffarian D, Rosenberg I, Uauy R, « History of modern nutrition science », BMJ 2018, doi:10.1136/bmj.k2392. **Section 1910-1950 lue.**

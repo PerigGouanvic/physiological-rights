@@ -1,0 +1,152 @@
+# Destination: _data/videos.yml
+# A video appears on the site only when `youtube` holds its YouTube identifier.
+# `text` is the text shown on screen, copied from the film. The films have no voice.
+
+- id: magnesium
+  title: "The Pool and the Tap"
+  youtube: ""
+  length: "1:00"
+  line: "Your magnesium test came back normal. It measured the water from the tap."
+  page: /rights/magnesium/
+  page_title: "Magnesium"
+  sources: [ryzen-1986]
+  music: "Pablo Gargano, “Holding You Tight”"
+  text:
+    - "Your magnesium test came back normal."
+    - "Picture an enormous pool and a tiny tap. The pool is your cells, bones, and muscles. The tap is your blood."
+    - "Less than 1% of your magnesium is in the blood. The standard test only measures the water from the tap."
+    - "When it runs low, the body draws on bone and muscle to refill the tap. You can be profoundly deficient and still test normal."
+    - "For example, in a study of 104 cardiac care patients, 53% were low inside their blood cells. The standard test found 7.7%."
+    - "The tap is open, the pool is empty."
+    - "Right to Adequate Magnesium Levels."
+
+- id: textbook-body
+  title: "The Textbook Body"
+  youtube: ""
+  length: "2:30"
+  line: "How many people have all their cofactors? Take seven nutrients and one hundred adults."
+  page: /editorials/the-textbook-body/
+  page_title: "The Textbook Body"
+  sources: []
+  note: "The percentages and their sources are on the page. Intakes and blood tests are taken together, and the shortfalls are treated as independent. It is an order of magnitude, not a census."
+  music: "Pablo Gargano, “Holding You Tight”"
+  text:
+    - "Ask someone how their health is. “I’m fine.” “Well, apart from my asthma.”"
+    - "We picture the body in the textbook. There, every machine runs. These machines are enzymes. They keep you alive."
+    - "Many cannot work on their own. They need a small partner: a cofactor. And somebody had to eat it."
+    - "How many people have all their cofactors? Take seven nutrients the body runs on. Each time one falls short, the level drops."
+    - "Now take one hundred adults. Nobody is full any more. Line them up by how many they are missing."
+    - "Missing none: the body in the textbook. One adult in several hundred thousand."
+    - "Missing just one: 1 adult in 5,000. That is the patient our trials are built around."
+    - "The ordinary adult is missing five. “I’m fine.”"
+    - "Picture the seven as the letters of a word. Five are missing. Give back just one. The word still cannot be read."
+    - "Feeling fine is not evidence of adequacy. It is evidence of adaptation."
+    - "You have the right to be measured as the body you are."
+
+- id: vitamin-c
+  title: "Vitamin C, Leaf by Leaf"
+  youtube: ""
+  length: "2:53"
+  line: "Almost every mammal makes its own vitamin C, all day long. We lost that ability, and then we set our recommended intake."
+  page: /did-you-know/vitamin-c-humans-among-few-mammals-not-synthesizing/
+  page_title: "Did you know… vitamin C"
+  sources: [chatterjee-1973, marik-2018, milton-1999, yung-1981, padayatty-2004]
+  music: "Mo-Tune, “Infinite Climax”"
+  text:
+    - "Almost every mammal makes its own vitamin C. The liver sends it straight into the blood, like a slow drip. An animal our size makes grams of it every day."
+    - "Monkeys, apes, and humans lost that ability. Wild apes eat theirs: 2 to 6 grams a day. They eat it leaf by leaf, so it is always in their body."
+    - "What the liver makes goes straight into the blood. What we swallow must first cross the gut."
+    - "Swallowed all at once, much of a dose is lost. In small portions, more gets in. The same dose peaks 6 times higher when it skips the gut."
+    - "A gram from the liver is not a gram from the plate."
+    - "Our recommended intake is 75 to 90 milligrams. It is calibrated to prevent scurvy, not to match what the body would produce on its own, or what our ancestors ate, and our cousins still eat."
+    - "Right to Adequate Vitamin C Status."
+
+- id: where-did-the-study-look
+  title: "Where Did the Study Look?"
+  youtube: ""
+  length: "4:10"
+  line: "The study found nothing. Three plants, three glasses of water, and one question to ask of every nutrient trial."
+  page: /rights/vitamin-d/
+  page_title: "Vitamin D"
+  sources: [heaney-2014, manson-2019, vaucher-2012, smith-2010]
+  note: "Robert Heaney did not blame the designers of these trials, and neither does the film. The iron trial was commissioned by the maker of the iron it tested."
+  music: "“Extended Body”, artist to be confirmed"
+  text:
+    - "The study found nothing. Where did it look?"
+    - "With a new drug, everyone starts at zero. With a nutrient, everyone starts somewhere."
+    - "Three plants. Does water help a plant? Three studies."
+    - "This one has had enough. One more glass: nothing."
+    - "It happened with calcium. Both groups already averaged over 1,000 mg a day. And with vitamin D. 25,871 adults. No fewer cancers. No less heart disease. But only 1 in 8 was below the official target. And the placebo group could take vitamin D too."
+    - "This one is dry. Three drops: nothing. That happened with vitamin D too."
+    - "Nutrients work along a curve like this one. Up here, more changes nothing. Down here, a few drops change nothing. Neither study looked at the slope."
+    - "This one is dry too. A full glass. Same water. Same question. Another place to look. This time, the study finds something."
+    - "Here is a trial that looked on the slope. Only women low in iron could enter. They were tired, but not anemic. Fatigue fell by 48% with iron, by 29% with a placebo."
+    - "One trial of B vitamins shows both plants. Homocysteine: it rises in the blood when B vitamins run short. Low homocysteine: the brain shrank just as fast. High homocysteine: the brain shrank 53% more slowly."
+    - "Every nutrient has its curve. So always ask: where did the people start? How often is this forgotten?"
+    - "How should a null result be told? Not “vitamin D does nothing.” But “going from 30 to 42 did not lower cancer or heart disease in these people.”"
+    - "And while we wait for a better trial, who waters the plant?"
+
+- id: god-does-not-fund-research
+  title: "God Does Not Fund Research"
+  youtube: ""
+  length: "3:29"
+  line: "Blueberries have someone to pay for their studies. Magnesium does not. The orphan is the body."
+  page: /editorials/god-does-not-fund-research/
+  page_title: "God Does Not Fund Research"
+  sources: [ellis-2026]
+  music: "Paragliders, “Paraglide” (Humate remix)"
+  text:
+    - "God does not fund research. So who does?"
+    - "First, a market. Then a molecule someone can own. The owner pays for the trials. The trials become the evidence. The evidence opens access."
+    - "Take the wild blueberry. Its own industry pays for the study. Each one has a market. The mechanism is respectable. It works."
+    - "Now take magnesium. Your body runs on it. Nobody owns it. The same goes for these: vitamin C, choline, taurine, potassium. Nobody funds the studies that no one owns."
+    - "Rare diseases had no market either. So the law stepped in. The orphan drug: few patients, no market. Magnesium: every patient, no market."
+    - "The orphan is not the molecule. The orphan is the body."
+    - "Now hang the chain from something else. Put the right first. The right will fund the research. The research will produce the evidence. The evidence will justify the access."
+    - "It has been done before. Workers gained a right to safe work. Research institutes followed. In country after country."
+    - "God does not fund research. A right can."
+
+- id: where-is-the-list
+  title: "Where Is the List?"
+  youtube: ""
+  length: "4:02"
+  line: "You have a right to food. So what is food? Forty-one doors, two pineapples, and one law that wrote the list."
+  page: /definitions/beyond-right-to-food/   # to be replaced by the article, once published
+  page_title: "Beyond the Right to Food"
+  sources: []   # fiches to create with the article, see _inbox/operative-word/draft.md
+  note: "The gaps drawn above the three people at the end are an illustration, not data."
+  music: "Nexus 6, “Tres Chic”"
+  text:
+    - "You have a right to food. So what is food?"
+    - "Ten pages define this right. They say “food” 110 times. They never define it."
+    - "So you knock. Then what is it? It depends. On what? Which needs? A mix of nutrients. Good. Which ones? Where is the list? Forty-one doors. No list."
+    - "So you ask the countries. A pyramid. A plate. A house. A pot. A drum. A spoon. A pineapple. Another pineapple. A parrot. The tallest tower in the world. Lovely. And the list?"
+    - "The same committee knows how to point to a list. Medicines? There is a list. Food? “Nutritionally adequate.” A few lines apart. Housing? It names the lighting, the washing, even the drains."
+    - "One law does write the list. It is about baby formula. “Shall contain the following nutrients.” Thirty lines. Mandatory."
+    - "Why a law? Because once, a name was missing. Chloride, 1979. Babies fell ill. In 1980, the list became law. Then the baby grows up, and gets a pineapple."
+    - "How does a name get on such a list? Take it away, and a body fails. We were looking in the food. The list is in the body."
+    - "And door nine? You left mid-sentence. “…in compliance with human… physiological needs.” One word. Once in ten pages."
+    - "The word. The list. Two sides of the same coin. Without the list, the word is a promise. Without the body, the list is a label."
+    - "If the word did its work, the law would write the list for everyone. The same list. In each of us, different gaps."
+    - "Physiological rights: the whole list, measured in your own body."
+
+- id: who-waters-the-plant
+  title: "Who Waters the Plant?"
+  youtube: ""
+  length: "4:18"
+  line: "Evidence compares treatments. It was never designed to decide what a body is owed."
+  page: /definitions/rights-based-vs-evidence-based/
+  page_title: "Rights-based vs Evidence-based Medicine"
+  sources: [heaney-2014, vaucher-2012, heaney-2003-latency]
+  music: "Caunos, “Herzsprung 1”"
+  text:
+    - "And while we wait for a better trial, who waters the plant?"
+    - "So let us build the better trial. Only dry plants this time. Half get water. Half get a glass that only looks full. It works. And half of them stay dry."
+    - "This is how iron was tested. 96 women low in iron got the placebo. Test those who have enough: you see nothing. Test those who lack it: half must go without."
+    - "Heaney saw the problem in 2003. For many nutrients, the perfect trial may never come."
+    - "Maybe it is the wrong question. Not “does water cure this disease?” But “is this plant dry?”"
+    - "Evidence compares treatments. It does that well. It was never designed to decide what a body is owed. That is what a right is for. And it is already written. In these words: “human physiological needs.”"
+    - "“There is no evidence.” And the evidence behind the official numbers? Turn the question around. What is your evidence that you can deny a body what it needs?"
+    - "Rights-based medicine. Look for what is missing. Restore it. Look again."
+    - "It is not the opposite of evidence. The right says: water the plant. The evidence says: how much. Not one molecule for one disease. Everything that is missing, for everything it does."
+    - "Physiological rights are what is owed. Rights-based medicine is the medicine that honors them."

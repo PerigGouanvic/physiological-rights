@@ -1,0 +1,20 @@
+
+/* ── FILMS (destination: end of assets/css/style.css) ── */
+.film { display: grid; grid-template-columns: 240px 1fr; gap: 2rem; align-items: start; max-width: var(--col-width); border-top: 1px solid var(--rule); padding: 2rem 0; }
+.film-poster, .film-frame { display: block; width: 240px; aspect-ratio: 9 / 16; border: 1px solid var(--rule); border-radius: 4px; background: var(--bg-warm); }
+.film-poster { position: relative; padding: 0; cursor: pointer; overflow: hidden; }
+.film-poster img { display: block; width: 100%; height: 100%; object-fit: cover; margin: 0; }
+.film-play { position: absolute; left: 50%; bottom: 9%; width: 54px; height: 54px; margin-left: -27px; border-radius: 50%; background: var(--accent); transition: transform 0.2s; }
+.film-play::after { content: ""; position: absolute; left: 21px; top: 16px; border-left: 17px solid var(--bg); border-top: 11px solid transparent; border-bottom: 11px solid transparent; }
+.film-poster:hover .film-play { transform: scale(1.08); }
+.film-poster:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 3px; }
+.film-length { position: absolute; right: 8px; top: 8px; padding: 0 0.45em; font-family: var(--ui); font-size: 0.75rem; color: var(--ink-mid); background: var(--bg); border-radius: 2px; }
+.content .film-body h2 { margin: 0 0 0.6rem; padding: 0; border: 0; }
+.film-body details { border-top: 1px solid var(--rule); padding: 0.55rem 0; }
+.film-body summary { font-family: var(--ui); font-size: 0.85rem; color: var(--ink-mid); cursor: pointer; }
+.film-body details p, .film-body details li { font-size: 0.95rem; line-height: 1.6; margin: 0.6rem 0 0; }
+.film-privacy { font-family: var(--ui); font-size: 0.8rem; color: var(--ink-light); }
+@media (max-width: 640px) {
+  .film { grid-template-columns: 1fr; gap: 1.2rem; }
+  .film-poster, .film-frame { width: 100%; max-width: 300px; margin: 0 auto; }
+}

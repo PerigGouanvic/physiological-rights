@@ -1,0 +1,73 @@
+# Plan de lancement des vidéos
+
+Écrit à la demande de Perig le 23 décembre 2026. C'est le seul fichier à lire pour savoir où en est le lancement. Le mettre à jour à chaque étape franchie.
+
+Principe fixé par Perig : une grande offensive de lancement avec toute la série, puis une vidéo par semaine. Rien n'est publié avant.
+
+## 1. Les sept vidéos, dans l'ordre proposé
+
+Ordre proposé par Claude, pas encore confirmé par Perig. Les sept montages ont été validés par Perig. Durée totale : environ 22 minutes.
+
+1. **Magnésium, *The Pool and the Tap*** (1:00). Le test qui ne voit pas. Fichier : `1-magnesium-the-pool-and-the-tap.mp4`. Page : `_rights/magnesium.md`.
+2. ***The Textbook Body*** (2:30). Presque personne n'a une seule carence. Fichier : `2-the-textbook-body.mp4`. Page : `_editorials/the-textbook-body.md`.
+3. **Vitamine C** (2:53). Presque tous les mammifères la fabriquent, nous non. Fichier : `3-vitamin-c.mp4`. Page : `_did-you-know/vitamin-c-humans-among-few-mammals-not-synthesizing.md` (la fiche `_rights/vitamin-c.md` est encore un brouillon).
+4. ***Where Did the Study Look?*** (4:10). Pourquoi les essais ne trouvent rien. Fichier : `4-where-did-the-study-look.mp4`. Page : `_rights/vitamin-d.md`.
+5. ***God Does Not Fund Research*** (3:29). Pourquoi personne ne cherche. Fichier : `5-god-does-not-fund-research.mp4`. Page : `_editorials/god-does-not-fund-research.md`.
+6. ***Where Is the List?*** (4:02). Ce que le droit oublie d'écrire. Fichier : `6-where-is-the-list.mp4`. Page : l'article `_inbox/operative-word/draft.md`, à publier.
+7. ***Who Waters the Plant?*** (4:18). La réponse, la médecine fondée sur les droits. Fichier : `7-who-waters-the-plant.mp4`. Page : `_definitions/rights-based-vs-evidence-based.md`, en attendant la page fondatrice.
+
+Si quelqu'un n'en regarde qu'une, Claude recommande la sixième.
+
+**Les MP4 ne sont pas dans le dépôt** (poids, droits sur la musique et les articles montrés). Ils ont été envoyés à Perig dans la conversation du 23 décembre 2026, et l'espace de cette session est temporaire : l'exemplaire téléchargé par Perig est le seul durable. Scripts et sources de fabrication : `notes/exploration/video-style/`. Les morceaux de musique n'y sont pas non plus.
+
+## 2. Le public test
+
+Perig montre les sept vidéos à un public choisi. Trois questions, sans rien expliquer avant :
+
+- 2a. Qu'est-ce que tu as compris, en une phrase ?
+- 2b. À quel moment as-tu décroché, ou voulu revenir en arrière ?
+- 2c. À qui l'enverrais-tu ?
+
+Noter les réponses ici, mot pour mot, sans les classer ni les résumer.
+
+Réponses reçues : aucune pour l'instant.
+
+## 3. Les étapes
+
+### 4a. Rendre les sept publiables
+
+C'est le seul vrai blocage du lancement.
+
+- 4a1. **Musique.** Pablo Gargano, « Holding You Tight » (vidéos 1 et 2) ; Mo-Tune, « Infinite Climax » (3) ; « Extended Body » (4) ; Paragliders, « Paraglide », Humate remix (5) ; Nexus 6, « Tres Chic » (6) ; Caunos, « Herzsprung 1 » (7). Aucune autorisation n'est notée dans le dépôt. **À faire par Perig**, Claude peut rédiger les messages.
+- 4a2. **Artiste d'« Extended Body ».** L'étiquette du fichier dit « Hydro Chi Non ». **À vérifier.**
+- 4a3. **Images des guides alimentaires** (6). La FAO les reproduit « with permission ». Demander les autorisations, ou invoquer la citation critique. **À décider par Perig.**
+- 4a4. **Pages d'articles montrées à l'écran** (1, 3, 4 et 7). Plusieurs ne sont pas en accès libre. **À décider par Perig.**
+- 4a5. **Sources de la vidéo 5.** **Fait le 23 décembre 2026** : les douze pays et les trois dates sont confirmés à la source (`_inbox/videos/sources-verifiees.md`).
+- 4a6. **Source du paragraphe 18 de l'article.** **Fait le 23 décembre 2026**, phrase ajustée à ce que dit la source.
+- 4a7. **Synthèse de vitamine C chez le rat**, 26 à 58 mg/kg/jour. Le chiffre est sur la page liée à la vidéo 3, pas dans la vidéo. **Document à demander à Perig** : Burns 1954, doi:10.1016/s0021-9258(18)65685-6 ; à défaut Pauling 1970, doi:10.1073/pnas.67.4.1643, qui pourrait le citer.
+
+### 4b. Préparer le site à recevoir les visiteurs
+
+- 4b1. **Page « Videos ».** Brouillon fait et testé le 23 décembre 2026 : `_inbox/videos/`. Rien n'est en ligne. Le mode d'emploi pour l'installer est dans son `README.md`.
+- 4b2. **Chaque vidéo en tête de sa page.** Le module est prêt (`_inbox/videos/video.html`), pas encore posé.
+- 4b3. **Article *Where Is the List?*** Rédigé, en attente de la lecture de Perig. Restent à créer ses fiches dans `_sources/`.
+- 4b4. **Page fondatrice sur la médecine fondée sur les droits** (questionnaire, A4). Pas commencée. Ébauche possible : `notes/exploration/video-style/script-rbm.md`.
+- 4b5. **Hébergement des vidéos.** Le brouillon suppose YouTube, chargé seulement quand on appuie sur lecture. **À confirmer par Perig.** Si oui, ajouter une phrase à la section « Personal data » de `_legal/legal-notice.md`.
+- 4b6. **Menu du site trop large.** Mesuré le 23 décembre 2026 dans une construction locale : sur un écran de 1200 pixels, le menu s'étend jusqu'à 1897 pixels, donc les derniers liens (Resources, FAQ, About) et la recherche sont hors de l'écran. Les polices du site n'étaient pas chargées pendant la mesure, la valeur exacte peut varier. À corriger avant le lancement, d'autant que « Videos » s'y ajoutera. Le téléphone n'est pas touché.
+
+### 4c. Prendre de l'avance
+
+- 4c1. Avoir quatre vidéos hebdomadaires prêtes avant le lancement, plus courtes, de 20 à 60 secondes. Pas commencé.
+- 4c2. Candidates proposées par Claude, **à choisir par Perig** : le calcium parfait d'un squelette qui se vide (V4) ; un même sang, deux laboratoires, deux diagnostics (V10) ; la lettre manquante au Scrabble (V21) ; l'hygiène devenue savon (V25). Les numéros renvoient à `notes/exploration/2026-12-22-inventaire-videos.md`.
+- 4c3. La vidéo « La carence, fonction par fonction » (V17) porte tout le site. Ne pas la proposer avant que Perig se dise prêt.
+
+### 4d. Fixer la date du lancement
+
+- 4d1. Après les réponses du public test et une fois 4a réglé. Pas de date pour l'instant.
+
+## 4. Ce qui attend Perig
+
+- 4e. Confirmer l'ordre des sept vidéos.
+- 4f. Choisir les titres qui sont de Claude : *Where Is the List?*, *Who Waters the Plant?*, *The Pool and the Tap* et *Vitamin C, Leaf by Leaf* (les deux derniers n'apparaissent que sur le brouillon de la page).
+- 4g. Les droits (4a1 à 4a4), l'hébergement (4b5) et le choix des courtes (4c2).
+- 4h. Lire l'article et le brouillon de la page.

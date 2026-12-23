@@ -10,6 +10,10 @@
 
 Les décisions de révision du site passent par **`notes/revision/QUESTIONNAIRE.md`**, document évolutif que Perig remplit par petits bouts. En début de session de révision, lire ce seul fichier (son mode d'emploi dit quoi faire de chaque réponse), pas les journaux en entier.
 
+## Lancement des vidéos
+
+L'ordre des vidéos, les questions au public test, les étapes et leur état d'avancement sont dans **`notes/lancement/PLAN.md`**. Le lire avant tout travail sur les vidéos ou leur publication, et le mettre à jour à chaque étape franchie. Rien n'est publié avant le lancement.
+
 ## Nature du dépôt
 
 Ce dépôt est à la fois :

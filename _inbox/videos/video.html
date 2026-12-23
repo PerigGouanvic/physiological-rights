@@ -1,0 +1,5 @@
+{%- comment -%} Destination: _includes/video.html. Usage: {% raw %}{% include video.html id="magnesium" %}{% endraw %}. Shows nothing until the film has a YouTube identifier. {%- endcomment -%}
+{%- assign film = site.data.videos | where: "id", include.id | first -%}
+{%- if film.youtube != "" or site.videos_preview -%}
+<button class="film-poster" type="button" data-youtube="{{ film.youtube }}" aria-label="Play the film: {{ film.title }}, {{ film.length }}" onclick="if(this.dataset.youtube){var f=document.createElement('iframe');f.className='film-frame';f.src='https://www.youtube-nocookie.com/embed/'+this.dataset.youtube+'?autoplay=1&amp;rel=0';f.title='{{ film.title | escape }}';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;this.replaceWith(f)}"><img src="{{ '/assets/videos/' | append: film.id | append: '.jpg' | relative_url }}" alt="" width="540" height="960" loading="lazy"><span class="film-play" aria-hidden="true"></span><span class="film-length">{{ film.length }}</span></button>
+{%- endif -%}
