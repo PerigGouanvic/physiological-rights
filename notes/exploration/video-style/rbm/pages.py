@@ -24,7 +24,7 @@ L={'va':('iron',1,None,{'low':'who had a ferritin level of less than 50','pl':'p
 import os
 if os.path.exists(f'{D}/gc12.pdf'):  # Observation générale 12, PDF fourni par Perig
     pg=next(p for p in range(1,20) if 'quantity and quality' in ' '.join(subprocess.run(['pdftotext','-f',str(p),'-l',str(p),f'{D}/gc12.pdf','-'],capture_output=True,text=True).stdout.split()))
-    L['gc']=('gc12',pg,None,{'need':'in a quantity and quality sufficient|dietary needs of individuals'}); print('OG 12, p.',pg)
+    L['gc']=('gc12',pg,None,{'need':'in a quantity and quality sufficient|dietary needs of individuals','phy':'in compliance with human physiological needs|throughout the life cycle'}); print('OG 12, p.',pg)
 P={}
 for k,(f,p,cut,Q) in L.items():
     print(k); W,H,w=words(f,p); P[k]=dict(w=W,h=cut or H,m={a:find(w,q) for a,q in Q.items()}); subprocess.run(['pdftoppm','-r',str(DPI),'-f',str(p),'-l',str(p),'-singlefile','-jpeg','-jpegopt','quality=82',f'{D}/{f}.pdf',f'assets/{k}'])
