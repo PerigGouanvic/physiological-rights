@@ -3,5 +3,17 @@
  "short": "Ellison & Terker, 2015",
  "container": "Transactions of the American Clinical and Climatological Association",
  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4530669/",
- "excerpts": []
+ "license": "© 2015 The American Clinical and Climatological Association. Excerpt quoted for commentary.",
+ "excerpts": [
+  {
+   "key": "distal",
+   "where": "Abstract (part of a sentence)",
+   "anchor": "stimulating salt reabsorption along the distal nephron",
+   "marks": [
+    "stimulating salt reabsorption along the distal nephron"
+   ],
+   "from": "potassium deficiency increases",
+   "to": "along the distal nephron."
+  }
+ ]
 }

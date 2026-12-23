@@ -4,5 +4,33 @@
  "container": "Annals of the New York Academy of Sciences",
  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8453888/",
  "license": "Open access, CC BY.",
- "excerpts": []
+ "excerpts": [
+  {
+   "key": "broader",
+   "where": "Abstract",
+   "anchor": "heretofore unsuspected populations",
+   "marks": [
+    "is broader than previously thought"
+   ]
+  },
+  {
+   "key": "populations",
+   "where": "Populations at risk",
+   "anchor": "as Gomes et al. demonstrate",
+   "marks": [
+    "adult thiamine deficiency is not exclusive to LMICs or alcoholic patients in high‐income settings"
+   ]
+  },
+  {
+   "key": "measurement",
+   "where": "Introduction",
+   "anchor": "The task force confirmed that beriberi",
+   "marks": [
+    "data to estimate its global prevalence are insufficient",
+    "lingering uncertainty about which biomarkers to use, and lack of consensus on cutoffs that define deficiency"
+   ],
+   "from": "The task force confirmed",
+   "to": "instances of thiamine deficiency."
+  }
+ ]
 }

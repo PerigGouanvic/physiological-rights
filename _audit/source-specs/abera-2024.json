@@ -3,6 +3,35 @@
  "short": "Abera & Adimas, 2024",
  "container": "Heliyon",
  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11268356/",
- "license": "Open access, CC BY.",
- "excerpts": []
+ "license": "Open access, CC BY-NC 4.0.",
+ "excerpts": [
+  {
+   "key": "low-contaminant",
+   "where": "2. Health benefits of fish consumption",
+   "anchor": "Certain fish, such as salmon, trout, and sardines",
+   "marks": [
+    "Certain fish, such as salmon, trout, and sardines, are low in contaminants"
+   ],
+   "from": "To avoid health risks",
+   "to": "people with heart disease [40]."
+  },
+  {
+   "key": "predators",
+   "where": "4.2.1. How PCBs enter the fish",
+   "anchor": "some species of large predatory fish, such as swordfish and shark",
+   "marks": [
+    "some species of large predatory fish, such as swordfish and shark, tend to have higher levels of PCB contamination than other fish"
+   ]
+  },
+  {
+   "key": "smaller-fish",
+   "where": "5.4. Health risks of fish consumption for adults",
+   "anchor": "the WHO advises limiting the intake of predatory fish",
+   "marks": [
+    "the WHO advises limiting the intake of predatory fish species and consuming smaller fish that are low in contaminants"
+   ],
+   "from": "To reduce the risks",
+   "to": "low in contaminants [107]."
+  }
+ ]
 }

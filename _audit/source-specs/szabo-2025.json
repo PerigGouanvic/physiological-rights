@@ -4,5 +4,26 @@
  "container": "International Journal of Molecular Sciences",
  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11988879/",
  "license": "Open access, CC BY.",
- "excerpts": []
+ "title": "Genetic Variants of the Human Thiamine Transporter (SLC19A3, THTR2)-Potential Relevance in Metabolic Diseases",
+ "excerpts": [
+  {
+   "key": "glucose",
+   "where": "3. Discussion",
+   "anchor": "no accumulation of the minor variants",
+   "marks": [
+    "no accumulation of the minor variants of any of the haplotypes was observed",
+    "higher HOMA indices and higher HbA1c levels, in the presence of the minor variant"
+   ]
+  },
+  {
+   "key": "mutations",
+   "where": "1. Introduction",
+   "anchor": "are responsible for extremely rare diseases",
+   "marks": [
+    "mutations in the SLC19A3 gene are responsible for extremely rare diseases"
+   ],
+   "from": "THTR2 is an SLC",
+   "to": "various metabolic disorders."
+  }
+ ]
 }

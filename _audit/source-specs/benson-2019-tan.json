@@ -3,5 +3,17 @@
  "short": "Interview with Barrie Tan, 2019",
  "container": "Integrative Medicine",
  "note": "An interview, not a study. Dr Tan's company, American River Nutrition, sells the annatto tocotrienol product discussed.",
- "excerpts": []
+ "license": "© 2019 InnoVision Health Media Inc. Excerpt quoted for commentary.",
+ "excerpts": [
+  {
+   "key": "discoveries",
+   "where": "Abstract (one sentence)",
+   "anchor": "and finally annatto (2002)",
+   "marks": [
+    "finally annatto (2002)"
+   ],
+   "from": "These discoveries include",
+   "to": "annatto (2002)."
+  }
+ ]
 }

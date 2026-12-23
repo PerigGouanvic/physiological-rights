@@ -4,5 +4,26 @@
  "container": "International Journal of Molecular Sciences",
  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8227182/",
  "license": "Open access, CC BY.",
- "excerpts": []
+ "excerpts": [
+  {
+   "key": "eight",
+   "where": "1. Introduction",
+   "anchor": "Vitamin E is a group of eight compounds",
+   "marks": [
+    "Vitamin E is a group of eight compounds"
+   ],
+   "from": "Vitamin E is a group",
+   "to": "lipid-soluble [1,2]."
+  },
+  {
+   "key": "four-and-four",
+   "where": "3. Vitamin E isoforms and their bioactivity",
+   "anchor": "Most often eight compounds are mentioned",
+   "marks": [
+    "four tocopherols and four tocotrienols"
+   ],
+   "from": "Most often eight compounds",
+   "to": "in the benzene ring [16]."
+  }
+ ]
 }

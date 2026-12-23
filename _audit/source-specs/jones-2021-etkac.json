@@ -4,5 +4,26 @@
  "container": "Annals of the New York Academy of Sciences",
  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8451777/",
  "license": "Open access, CC BY.",
- "excerpts": []
+ "excerpts": [
+  {
+   "key": "plasma",
+   "where": "Introduction",
+   "anchor": "The measurement of serum or plasma thiamine concentration",
+   "marks": [
+    "The measurement of serum or plasma thiamine concentration is of limited use"
+   ],
+   "from": "The measurement of serum or plasma",
+   "to": "long‐term thiamine status."
+  },
+  {
+   "key": "whole-blood",
+   "where": "Conclusions",
+   "anchor": "these limitations equally apply to other assays",
+   "marks": [
+    "these limitations equally apply to other assays of thiamine status, such as whole blood ThDP"
+   ],
+   "from": "Perceived limitations of the assay",
+   "to": "such as whole blood ThDP."
+  }
+ ]
 }
