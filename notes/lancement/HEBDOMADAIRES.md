@@ -70,7 +70,7 @@ Attention : trois rats sous Chloretone, deux sous pentobarbital, quatre normaux 
 
 ## H3. The Missing Letter (environ 45 s) · V21
 
-État : à faire.
+État : montrée, muette, le 23 décembre 2026. Film : `video-style/h3-missing-letter/`.
 Page : `_critique/one-missing-letter.md`, l. 28 à 46. Source : `_sources/melendez-hevia-2009.md`, résumé.
 
 1. (6) “You have a full rack of letters. You need one more.”
