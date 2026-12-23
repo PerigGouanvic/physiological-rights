@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-23 07:40 UTC
+# Generated: 2026-12-23 21:49 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -5114,7 +5114,7 @@ The test conventional medicine uses for folate, **serum folate**, is itself degr
 
 Calcium is the paradigmatic case of the thesis: **weak or contested biology, a test that does not measure the nutrient, and an industrial infrastructure that carries essentially all of the cultural and diagnostic weight.**
 
-Serum calcium (total and ionised) is on every basic metabolic panel. It is one of the most frequently ordered tests in modern medicine. But what it measures is not calcium nutritional status: it is **parathyroid, renal, and paraneoplastic regulation**. Serum calcium is defended within an extraordinarily narrow band (roughly 2.15–2.55 mmol/L) by PTH, calcitriol, and the renal handling of calcium and phosphate. A skeletal reservoir of approximately one kilogram of calcium will be silently demineralised over years to maintain the serum value in range. **A patient can be in active demineralisation for two decades and present a perfectly normal serum calcium at every visit.**
+Serum calcium (total and ionised) is on every basic metabolic panel. It is one of the most frequently ordered tests in modern medicine. But what it measures is not calcium nutritional status: it is **parathyroid, renal, and paraneoplastic regulation**. Serum calcium is defended within an extraordinarily narrow band (roughly 2.15–2.55 mmol/L) by PTH, calcitriol, and the renal handling of calcium and phosphate, and for that reason it "cannot be interpreted as a marker of calcium nutriture or status".{% include cite.html id="calcium-status-2022" ex="serum" %} A skeletal reservoir of approximately one kilogram of calcium will be silently demineralised over years to maintain the serum value in range. **A patient can be in active demineralisation for two decades and present a perfectly normal serum calcium at every visit.**
 
 The test, therefore, is genuinely useful, but for a different clinical question: it detects primary hyperparathyroidism, hypoparathyroidism, hypercalcaemia of malignancy, tumour lysis, advanced renal disease. It is a **regulatory** test, not a **nutritional** test. Yet it is culturally read as if it settled the question of dietary calcium adequacy. Patients tell each other, and are told by clinicians, that a "normal calcium" means their calcium intake is fine. It does not.
 
