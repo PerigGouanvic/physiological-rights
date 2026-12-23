@@ -54,10 +54,16 @@ La seule suite de renvois qui aboutit : *adequate food* (§ 6), *dietary needs* 
 - Le doute de l'enquêteur est un procédé. Il ne doit pas prêter au texte des intentions qu'il n'a pas.
 - Vidéo : garder l'idée d'une administration absurde, sans copier les personnages, le bâtiment ni le laissez-passer du film.
 
-## 6. Ce qui manque
+## 6. Premier jet (nuit du 23 au 24 décembre 2026)
 
-- 6a. La définition de la sécurité alimentaire du Sommet mondial de l'alimentation (Rome, 1996), à lire à la source.
-- 6b. Les définitions officielles de la « bonne alimentation » (4c), à lire à la source.
+`draft.md`, en anglais, paragraphes numérotés pour les commentaires (numéros à retirer avant publication). À comparer avec le rêve de Perig.
+
+- 6a. Choix de construction : le lecteur passe devant la bonne porte dès le début (§ 9) et s'en va au milieu de la phrase, content de « a mix of nutrients ». À la fin, il revient et lit la phrase jusqu'au bout. Pour la vidéo : on voit la porte 9 passer très vite pendant la course.
+- 6b. L'argument de l'eureka : à Bangalore, le même repas de riz a donné 2,7 % de son fer à des femmes qui en avaient assez, 8,3 % à des femmes anémiques par manque de fer.
+- 6c. Réponse à l'objection des tables d'apports : la recommandation indienne supposait 8 % quel que soit le mangeur.
+- 6d. Ce que le texte laisse de côté : personne n'est nommé pour mesurer le besoin (« The text does not say », fin de l'essai du zoom). Fin de rechange possible, ou ouverture de l'article suivant.
+
+Il manque encore : la définition de 1996 à la source (FAO) ; le chapitre de Neufeld et coll. en entier (doi:10.1007/978-3-031-15703-5_3) ; la règle finale de la FDA de décembre 2024.
 
 ## 7. Pages voisines
 
