@@ -1,0 +1,64 @@
+# The Operative Word : un article, puis une vidéo
+
+Ouvert le 23 décembre 2026, à partir d'une idée de Perig. Titre provisoire. L'article vient avant la vidéo.
+
+## 1. L'idée de Perig
+
+« L'idée est de faire le travail soigneux dans ce texte de voir comment se définit food. Il faut "faire semblant" qu'on cherche à comprendre où ça cloche -- on a tant de définitions de ce qu'est la "bonne alimentation", et la bonne. Et au terme de nos recherches, eureka! Ce n'est pas dans la nourriture qu'il faut chercher la réponse mais dans l'organisme. Et enfin on finit sur physiological. »
+
+Pour la vidéo : « une quête semblable, mais à l'accéléré, un peu comme l'accumulation des chaires de recherche dans le vidéo God doesn't fund research », et une scène où l'on se promène d'un endroit à l'autre, « comme les héros d'un bureau à l'autre dans la maison qui rend fou » (*Les Douze Travaux d'Astérix*).
+
+## 2. Le relevé dans l'Observation générale 12
+
+Source : E/C.12/1999/5, 12 mai 1999, 10 pages, 41 paragraphes. PDF fourni par Perig, lu en entier par Claude. Comptes faits sur le texte complet, mots entiers, titres et noms d'organismes compris.
+
+- 2a. *food* : 110 fois. *adequate food* : 39 fois. *adequate* : 43 fois.
+- 2b. *body* : 0. *organism* : 0. *physiological* : 1 (§ 9).
+- 2c. *health* : 1, et c'est le secteur administratif (§ 25 : « in the fields of health, education, employment and social security »).
+- 2d. Aucun paragraphe ne définit *food*. Le texte définit ce qui l'entoure : l'accès, l'adéquation, la durabilité, la sécurité, l'acceptabilité.
+- 2e. À ne pas surdire : la personne de chair apparaît indirectement (§ 9 « physical and mental growth » ; § 13 « persons with persistent medical problems »). Ce qui est absent, c'est le mot *body*, et le corps comme lieu où le besoin se constate.
+
+## 3. La chaîne des guichets
+
+Chaque paragraphe renvoie à un autre, ou à quelqu'un d'autre.
+
+- 3a. § 2, pourquoi on est là : les États ont demandé « a better definition of the rights relating to food ».
+- 3b. § 6, ce que ce n'est pas : ne pas l'interpréter « in a narrow or restrictive sense which equates it with a minimum package of calories, proteins and other specific nutrients ».
+- 3c. § 7, ça dépend : « The precise meaning of “adequacy” is to a large extent determined by prevailing social, economic, cultural, climatic, ecological and other conditions ».
+- 3d. § 8, voyez les besoins : « in a quantity and quality sufficient to satisfy the dietary needs of individuals ».
+- 3e. § 10, voyez l'hygiène : « requirements for food safety ».
+- 3f. § 11, voyez le consommateur : « perceived non nutrient-based values attached to food ».
+- 3g. § 12, voyez le marché : « well functioning distribution, processing and market systems ».
+- 3h. § 13, le cercle : l'accès économique porte sur « the acquisition of food for an adequate diet ».
+- 3i. § 14, encore le cercle : « the minimum essential food which is sufficient, nutritionally adequate and safe ».
+- 3j. § 24, voyez les experts : « all available domestic expertise relevant to food and nutrition ».
+- 3k. § 29, voyez votre gouvernement : « States should set verifiable benchmarks ».
+- 3l. **§ 9, la bonne porte** : « Dietary needs implies that the diet as a whole contains a mix of nutrients for physical and mental growth, development and maintenance, and physical activity that are in compliance with **human physiological needs** at all stages throughout the life cycle and according to gender and occupation. »
+
+La seule suite de renvois qui aboutit : *adequate food* (§ 6), *dietary needs* (§ 8), *mix of nutrients* puis *physiological needs* (§ 9). Au bout, on est sorti de la nourriture. Le texte y passe une fois et n'y revient pas.
+
+## 4. Plan proposé pour l'article (Claude, à discuter)
+
+- 4a. **La question naïve.** Un droit à la nourriture existe. Très bien : qu'est-ce que la nourriture ? On ouvre le texte.
+- 4b. **Le tour des bureaux.** La chaîne du § 3, dans l'ordre, avec bonne foi et une patience qui s'use.
+- 4c. **On sort demander ailleurs.** Les définitions de la « bonne alimentation » : assiettes officielles, pyramides, scores. Elles notent l'assiette, et elles ne s'accordent pas.
+- 4d. **Le même aliment, deux corps.** Les exemples de `_critique/no-universal-good-food.md` : aucune définition par l'aliment ne peut tenir.
+- 4e. **Eureka.** On cherchait dans l'assiette ce qui se trouve dans l'organisme. On relit le § 9 : le mot y était.
+- 4f. **Le mot.** *Physiological*. Fin, ou une ligne de plus : personne n'est nommé pour le mesurer.
+
+## 5. Garde-fous
+
+- Ne jamais dire que le texte réduit le droit à des calories et des protéines : le § 6 dit le contraire.
+- Le texte vient du Comité des droits économiques, sociaux et culturels, pas de l'Assemblée générale.
+- Objection prévisible d'un juriste : une observation générale n'a pas à fixer de normes nutritionnelles, la FAO et l'OMS s'en chargent. Réponse à préparer : ces normes sont des moyennes de population.
+- Le doute de l'enquêteur est un procédé. Il ne doit pas prêter au texte des intentions qu'il n'a pas.
+- Vidéo : garder l'idée d'une administration absurde, sans copier les personnages, le bâtiment ni le laissez-passer du film.
+
+## 6. Ce qui manque
+
+- 6a. La définition de la sécurité alimentaire du Sommet mondial de l'alimentation (Rome, 1996), à lire à la source.
+- 6b. Les définitions officielles de la « bonne alimentation » (4c), à lire à la source.
+
+## 7. Pages voisines
+
+`_critique/no-universal-good-food.md`, `_critique/balanced-diet-ambiguities.md`, `_definitions/beyond-right-to-food.md`, `_definitions/the-instruments-already-exist.md`, `_definitions/deficiency-function-by-function.md`, `_inbox/healthy-plates/` (« “Sain” se dit de l'assiette, pas de la personne »).
