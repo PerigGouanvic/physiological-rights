@@ -1,5 +1,7 @@
 # État du chantier de vérification (mis à jour 2026-11-19, 7h45)
 
+**Bilan le plus récent (fiches, pages, décisions) : `BILAN-2026-12-23.md`.**
+
 ## Fait (sources en pop-up, corrections appliquées et poussées)
 - `_did-you-know/magnesium-serum-test-misses-99-percent.md` (pilote)
 - `_rights/magnesium.md` (40 marqueurs) — dossier `magnesium.md`
