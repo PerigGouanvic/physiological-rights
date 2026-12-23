@@ -38,5 +38,5 @@ Demandes de Perig du 23 décembre 2026 : musique et instant de calage (la plante
 
 ## Crédits
 
-- Musique : « Extended Body (CLASSIC TUNE!) 93 », fichier fourni par Perig, https://www.youtube.com/watch?v=iKHtcOz0ztI ; début et chute intacts, un seul raccord vers 3:27, fin d'origine. L'étiquette du fichier donne « Hydro Chi Non » comme artiste : à vérifier avant de publier.
+- Musique : « Extended Body (CLASSIC TUNE!) 93 », fichier fourni par Perig, https://www.youtube.com/watch?v=iKHtcOz0ztI ; joué tel quel depuis son début, sans raccord (demande de Perig), éteint sur la dernière scène. L'étiquette du fichier donne « Hydro Chi Non » comme artiste : à vérifier avant de publier.
 - Silhouettes : game-icons.net (CC BY 3.0).
