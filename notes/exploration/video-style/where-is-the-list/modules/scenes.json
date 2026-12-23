@@ -49,90 +49,90 @@
 {
 "id": "plate",
 "name": "plate",
-"dur": 7,
+"dur": 6.906,
 "desc": "plate"
 },
 {
 "id": "pages",
 "name": "pages",
-"dur": 12,
+"dur": 12.086,
 "desc": "pages",
 "enter": "fade"
 },
 {
 "id": "doors",
 "name": "doors",
-"dur": 38,
+"dur": 37.986,
 "desc": "doors",
 "enter": "fade"
 },
 {
 "id": "guides",
 "name": "guides",
-"dur": 23,
+"dur": 24.173,
 "desc": "guides",
 "enter": "fade"
 },
 {
 "id": "same",
 "name": "same",
-"dur": 17,
+"dur": 17.266,
 "desc": "same",
 "enter": "fade"
 },
 {
 "id": "house",
 "name": "house",
-"dur": 10,
+"dur": 10.36,
 "desc": "house",
 "enter": "fade"
 },
 {
 "id": "bottle",
 "name": "bottle",
-"dur": 29,
+"dur": 29.353,
 "desc": "bottle",
 "enter": "fade"
 },
 {
 "id": "gone",
 "name": "gone",
-"dur": 13.5,
+"dur": 13.813,
 "desc": "gone",
 "enter": "fade"
 },
 {
 "id": "grow",
 "name": "grow",
-"dur": 7,
+"dur": 6.906,
 "desc": "grow",
 "enter": "fade"
 },
 {
 "id": "body",
 "name": "body",
-"dur": 17,
+"dur": 17.266,
 "desc": "body",
 "enter": "fade"
 },
 {
 "id": "zoom",
 "name": "zoom",
-"dur": 18.5,
+"dur": 18.993,
 "desc": "zoom",
 "enter": "fade"
 },
 {
 "id": "coin",
 "name": "coin",
-"dur": 22,
+"dur": 22.446,
 "desc": "coin",
 "enter": "fade"
 },
 {
 "id": "end",
 "name": "end",
-"dur": 20,
+"dur": 24.173,
 "desc": "end",
 "enter": "fade"
 }

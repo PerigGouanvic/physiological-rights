@@ -1,6 +1,15 @@
 # Where Is the List? : script du 24 décembre 2026
 
-Titre de travail de Claude, tiré du rêve de Perig (auparavant *Paragraph Nine*, *The Operative Word*). Article : `_inbox/operative-word/draft.md`. Fabrique : `where-is-the-list/`. Muet, 234 s, en attente de musique. `W.K` (`shared-8-list.js`) et l'argument de `timeline9.py` étirent tout le film sur le tempo choisi.
+Titre de travail de Claude, tiré du rêve de Perig (auparavant *Paragraph Nine*, *The Operative Word*). Article : `_inbox/operative-word/draft.md`. Fabrique : `where-is-the-list/`. 140 mesures, 241,7 s.
+
+Musique choisie par Perig (« le côté frénétique de la recherche ») : Nexus 6, « Tres Chic », 139 temps par minute, passage continu à partir de 0:20,2, sans raccord. Le découpage suit le morceau :
+- la batterie entre (0:41 du film) quand commence la course aux portes, une porte par mesure puis une par temps ;
+- le silence de trois temps (1:28) tombe sur « Food? » ;
+- la liste de la loi défile à une ligne tous les deux temps, puis à une ligne par temps ;
+- les cymbales disparaissent (2:18) quand un nom manque à la liste ;
+- le calme (3:18) arrive sur la face « liste » de la pièce, et la batterie revient (3:37) pour la fin.
+
+Les temps du script ci-dessous sont ceux d'avant la musique, à quelques secondes près.
 
 1. (0:00) You have a right to food. So what is food?
 2. (0:07) Ten pages define this right. They say “food” 110 times. They never define it. (les 110 occurrences réelles, surlignées)

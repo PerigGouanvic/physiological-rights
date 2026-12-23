@@ -1,5 +1,5 @@
 window.W ||= {};
-W.K = 1; // étire ou resserre tout le film sur la musique
+W.K = 1; W.BT = 60 / 139; W.B = 4 * W.BT; // Nexus 6, « Tres Chic » : 139 temps par minute, une mesure = 1,727 s
 W.html = (kit, s) => { const e = kit.h(s); kit.stage.append(e); return e; };
 W.src = (kit, s, y = 1440) => W.html(kit, '<div class="tag chip" style="left:80px;top:' + y + 'px;font-size:40px;border:3px solid var(--main);padding:8px 24px 14px">' + s + '</div>');
 // the thirty lines of the law, on one sheet, two columns
