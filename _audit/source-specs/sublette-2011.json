@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Supplements with EPA ≥ 60% showed benefit on standardized mean depression scores (effect size = 0.532; 95% CI, 0.277-0.733; t = 4.195; P < .001)",
+    "Supplements with EPA < 60% were ineffective."
+   ]
   }
  ]
 }

@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "may fall significantly short of the amount needed for all metabolic uses, including collagen synthesis by about 10 g per day for a 70 kg human",
+    "This result supports earlier suggestions in the literature that glycine is a semi-essential amino acid and that it should be taken as a nutritional supplement to guarantee a healthy metabolism."
+   ]
   }
  ]
 }

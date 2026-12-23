@@ -1,0 +1,16 @@
+{
+ "sid": "cipriani-2018",
+ "short": "Cipriani et al., 2018",
+ "excerpts": [
+  {
+   "key": "exclusions",
+   "where": "Methods",
+   "anchor": "We excluded quasi-randomised trials",
+   "marks": [
+    "We excluded quasi-randomised trials and trials that were incomplete or included 20% or more of participants with bipolar disorder, psychotic depression, or treatment-resistant depression; or patients with a serious concomitant medical illness."
+   ],
+   "from": "We excluded quasi-randomised trials",
+   "to": "serious concomitant medical illness."
+  }
+ ]
+}

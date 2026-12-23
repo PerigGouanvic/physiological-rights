@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "This study examined the acute appearance of unmetabolized folic acid in serum in response to the consumption of some fortified foodstuffs",
+    "Chief among the risks of exposure to folic acid in the circulation is that of masking the diagnosis of cobalamin deficiency in pernicious anemia and the progression of neurologic disease."
+   ]
   }
  ]
 }

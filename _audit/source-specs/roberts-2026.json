@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The Inter-Individual Variation in Resistance Training Response Conference was hosted at the University of Jyväskylä, Finland November 19-21, 2025."
+   ]
   }
  ]
 }

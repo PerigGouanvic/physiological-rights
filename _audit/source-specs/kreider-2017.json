@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "These studies show that short and long-term supplementation (up to 30 g/day for 5 years) is safe and well-tolerated in healthy individuals and in a number of patient populations ranging from infants to the elderly.",
+    "The purpose of this review is to provide an update to the current literature regarding the role and safety of creatine supplementation in exercise, sport, and medicine and to update the position stand of International Society of Sports Nutrition (ISSN)."
+   ]
   }
  ]
 }

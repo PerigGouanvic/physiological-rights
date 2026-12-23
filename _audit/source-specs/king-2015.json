@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "PZCs respond less to additional zinc provided in food than to a supplement administered between meals",
+    "Insufficient data are available on hair, urinary, nail, and blood cell zinc responses to changes in dietary zinc to recommend these biomarkers for assessing zinc status."
+   ]
   }
  ]
 }

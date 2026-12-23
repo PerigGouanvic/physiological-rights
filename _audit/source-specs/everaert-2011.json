@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Vegetarians have a lower carnosine content of 26% in gastrocnemius compared to omnivores.",
+    "vegetarianism, female gender and increasing age are the factors associated with reduced muscle carnosine stores."
+   ]
   }
  ]
 }

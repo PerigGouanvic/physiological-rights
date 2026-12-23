@@ -7,7 +7,11 @@
   {
    "key": "abstract",
    "where": "Abstract",
-   "anchor": "Despite numerous studies investigating n-3 long chain polyunsaturated fatty acid"
+   "anchor": "Despite numerous studies investigating n-3 long chain polyunsaturated fatty acid",
+   "marks": [
+    "These data demonstrate that the GI tissues are highly responsive to dietary LCPUFA supplementation",
+    "These increases in EPA and DHA across all tissues resulted in strong (r > 0.91) and significant (p < 0.001) linear correlations between the omega-3 index and plasma/GI tissue EPA+DHA content"
+   ]
   }
  ]
 }

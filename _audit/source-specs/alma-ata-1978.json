@@ -1,0 +1,39 @@
+{
+ "sid": "alma-ata-1978",
+ "short": "Declaration of Alma-Ata, 1978",
+ "excerpts": [
+  {
+   "key": "iv",
+   "where": "Section IV",
+   "anchor": "IV The people have the right and duty",
+   "marks": [
+    "The people have the right and duty to participate individually and collectively in the planning and implementation of their health care"
+   ]
+  },
+  {
+   "key": "vi",
+   "where": "Section VI",
+   "anchor": "VI Primary health care is essential health care",
+   "marks": [
+    "bringing health care as close as possible to where people live and work"
+   ]
+  },
+  {
+   "key": "vii3",
+   "where": "Section VII, point 3",
+   "anchor": "3. includes at least: education",
+   "marks": [
+    "promotion of food supply and proper nutrition",
+    "appropriate treatment of common diseases and injuries"
+   ]
+  },
+  {
+   "key": "vii5",
+   "where": "Section VII, point 5",
+   "anchor": "5. requires and promotes maximum community",
+   "marks": [
+    "requires and promotes maximum community and individual self-reliance and participation in the planning, organization, operation and control of primary health care"
+   ]
+  }
+ ]
+}

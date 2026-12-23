@@ -1,0 +1,16 @@
+{
+ "sid": "veera-2024",
+ "short": "Veera et al., 2024",
+ "excerpts": [
+  {
+   "key": "eight",
+   "where": "Results",
+   "anchor": "There are eight enzymes composed of 14 genes",
+   "marks": [
+    "There are eight enzymes composed of 14 genes in the TCA cycle (Fig. 1A)."
+   ],
+   "from": "There are eight enzymes",
+   "to": "(Fig. 1A)."
+  }
+ ]
+}

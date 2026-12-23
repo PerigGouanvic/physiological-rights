@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The Asian Working Group for Sarcopenia (AWGS) 2014 consensus defined sarcopenia as",
+    "AWGS 2019 retains the previous definition of sarcopenia but revises the diagnostic algorithm, protocols, and some criteria"
+   ]
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "sid": "ovcharenko-2024",
+ "short": "Ovcharenko et al., 2024",
+ "note": "A review of anticancer compounds; the passage on trial costs concerns non-patentable substances in general.",
+ "excerpts": [
+  {
+   "key": "costs",
+   "where": "2. Patenting of Anticancer Compounds",
+   "anchor": "The high costs of clinical trials",
+   "marks": [
+    "discourage companies from developing any type of non-patentable drugs"
+   ],
+   "to": "remaining unavailable to the public.",
+   "from": "Patents incentivize innovation"
+  },
+  {
+   "key": "natural",
+   "where": "2. Patenting of Anticancer Compounds",
+   "anchor": "Most natural products are not patentable",
+   "marks": [
+    "Most natural products are not patentable because they are found in nature"
+   ],
+   "from": "Most natural products",
+   "to": "eligible for patents."
+  }
+ ]
+}

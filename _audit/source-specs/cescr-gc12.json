@@ -1,0 +1,31 @@
+{
+ "sid": "cescr-gc12",
+ "short": "General Comment 12, 1999",
+ "excerpts": [
+  {
+   "key": "p6",
+   "where": "Paragraph 6",
+   "anchor": "6. The right to adequate food is realized when",
+   "marks": [
+    "shall therefore not be interpreted in a narrow or restrictive sense which equates it with a minimum package of calories, proteins and other specific nutrients"
+   ]
+  },
+  {
+   "key": "p8",
+   "where": "Paragraph 8",
+   "anchor": "8. The Committee considers that the core content",
+   "marks": [
+    "in a quantity and quality sufficient to satisfy the dietary needs of individuals, free from adverse substances, and acceptable within a given culture"
+   ],
+   "until": "The availability of food in a quantity"
+  },
+  {
+   "key": "p9",
+   "where": "Paragraph 9",
+   "anchor": "9. Dietary needs implies",
+   "marks": [
+    "in compliance with human physiological needs at all stages throughout the life cycle and according to gender and occupation"
+   ]
+  }
+ ]
+}

@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "A strong negative correlation was observed between NAD(+) levels and age in both males (p = 0.001; r = -0.706) and females (p = 0.01; r = -0.537)."
+   ]
   }
  ]
 }

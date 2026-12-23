@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "an age-dependent increase of intracellular NADH and age-dependent reductions in NAD(+), total NAD contents, and NAD(+)/NADH redox potential of the healthy human brain were revealed in this study."
+   ]
   }
  ]
 }

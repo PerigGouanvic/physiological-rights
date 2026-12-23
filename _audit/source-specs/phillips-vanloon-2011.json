@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "protein intakes in the range of 1.3-1.8 g · kg(-1) · day(-1) consumed as 3-4 isonitrogenous meals will maximize muscle protein synthesis."
+   ]
   }
  ]
 }

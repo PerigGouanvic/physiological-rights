@@ -20,6 +20,9 @@ verified: "2026-12-02"
 excerpts:
   - key: "abstract"
     where: "Abstract (full text not consulted)"
+    marks:
+      - "The vitamin folate is a key source of the one carbon group used to methylate DNA"
+      - "DNA methylation is an epigenetic modification critical to normal genome regulation and development"
     paras:
       - "DNA methylation is an epigenetic modification critical to normal genome regulation and development. The vitamin folate is a key source of the one carbon group used to methylate DNA. Because normal mammalian development is dependent on DNA methylation, there is enormous interest in assessing the potential for changes in folate intake to modulate DNA methylation both as a biomarker for folate status and as a mechanistic link to developmental disorders and chronic diseases including cancer. This review highlights the role of DNA methylation in normal genome function, how it can be altered, and the evidence of the role of folate/folic acid in these processes."
 ---

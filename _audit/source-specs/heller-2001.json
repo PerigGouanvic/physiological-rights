@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Our data demonstrate that ascorbic acid leads to a chemical stabilization of tetrahydrobiopterin."
+   ]
   }
  ]
 }

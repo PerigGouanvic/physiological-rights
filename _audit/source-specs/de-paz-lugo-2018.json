@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Increase of glycine as of 1.0 mM exceeds these effects and this increase continues more persistently by 60-75%",
+    "these results demonstrated a severe glycine deficiency for collagen synthesis"
+   ]
   }
  ]
 }

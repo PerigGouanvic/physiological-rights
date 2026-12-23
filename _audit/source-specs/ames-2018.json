@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "triggers a built-in rationing mechanism that favors the proteins needed for immediate survival and reproduction (survival proteins) while sacrificing those needed to protect against future damage (longevity proteins)",
+    "I also propose that nutrients required for the function of longevity proteins constitute a class of vitamins that are here named \"longevity vitamins.\""
+   ]
   }
  ]
 }

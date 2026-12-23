@@ -5,12 +5,19 @@
   {
    "key": "tragedy",
    "where": "Full text",
-   "anchor": "Failure to fortify is more than a missed opportunity; it is a tragedy."
+   "anchor": "Failure to fortify is more than a missed opportunity; it is a tragedy.",
+   "marks": [
+    "Since 1991, it has been estimated that there have been over five million preventable NTD pregnancies in the world"
+   ]
   },
   {
    "key": "mask",
    "where": "Full text",
-   "anchor": "because the macrocytic anaemia can resolve, but not the neurological disease"
+   "anchor": "because the macrocytic anaemia can resolve, but not the neurological disease",
+   "marks": [
+    "A patient with B12 deficiency may superficially appear to be treated successfully with folic acid because the macrocytic anaemia can resolve, but not the neurological disease",
+    "Only B12 administration will stop the subacute combined degeneration of the spinal cord and peripheral neuropathy"
+   ]
   }
  ]
 }

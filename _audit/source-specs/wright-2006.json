@@ -6,7 +6,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Higher circulating concentrations of alpha-tocopherol within the normal range are associated with significantly lower total and cause-specific mortality in older male smokers."
+   ]
   }
  ]
 }

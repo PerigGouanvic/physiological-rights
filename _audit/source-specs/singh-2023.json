@@ -6,7 +6,10 @@
    "key": "lifespan",
    "where": "Results",
    "anchor": "The median lifespan increase was 10 to 12%",
-   "marks": []
+   "marks": [
+    "Regardless of their sex, taurine-fed mice survived longer than control mice",
+    "The median lifespan increase was 10 to 12%, and life expectancy at 28 months increased by 18 to 25%"
+   ]
   }
  ]
 }

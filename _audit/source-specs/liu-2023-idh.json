@@ -1,0 +1,15 @@
+{
+ "sid": "liu-2023-idh",
+ "short": "Liu et al., 2023",
+ "excerpts": [
+  {
+   "key": "idh",
+   "where": "Isocitrate dehydrogenases",
+   "anchor": "NAD+-dependent mitochondrial IDH3",
+   "marks": [
+    "NAD+-dependent mitochondrial IDH3"
+   ],
+   "to": "IDH321,22."
+  }
+ ]
+}

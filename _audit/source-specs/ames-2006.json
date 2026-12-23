@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "I hypothesize that short-term survival was achieved by allocating scarce micronutrients by triage, in part through an adjustment of the binding affinity of proteins for required micronutrients.",
+    "micronutrient deficiencies that trigger the triage response would accelerate cancer, aging, and neural decay but would leave critical metabolic functions, such as ATP production, intact"
+   ]
   }
  ]
 }

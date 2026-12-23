@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "We found that chronic pain in rats induced depressive behavior and IDO1 upregulation in the bilateral hippocampus.",
+    "either Ido1 gene knockout or pharmacological inhibition of hippocampal IDO1 activity attenuated both nociceptive and depressive behavior."
+   ]
   }
  ]
 }

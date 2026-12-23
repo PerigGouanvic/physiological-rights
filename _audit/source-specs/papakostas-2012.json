@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "In the second trial, adjunctive L-methylfolate at 15 mg/day showed significantly greater efficacy compared with continued SSRI therapy plus placebo on both primary outcome measures",
+    "In the first trial, no significant difference was observed in outcomes between the treatment groups."
+   ]
   }
  ]
 }

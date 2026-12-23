@@ -6,7 +6,11 @@
   {
    "key": "results",
    "where": "Abstract, results",
-   "anchor": "The lowest quartile group of serum folate"
+   "anchor": "The lowest quartile group of serum folate",
+   "marks": [
+    "The lowest quartile group of serum folate (≥1.5, ≤5.9 ng/mL) showed a higher risk of cognitive disorders than did the highest quartile group at baseline evaluation (odds ratio 1.314, p=0.012).",
+    "Over the 4 years of follow-up, the risk of incident dementia was 2.364 times higher among subjects whose serum folate levels declined"
+   ]
   }
  ]
 }

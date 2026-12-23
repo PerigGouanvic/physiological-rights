@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "A-GPC is effective at increasing lower body force production after 6 days of supplementation."
+   ]
   }
  ]
 }

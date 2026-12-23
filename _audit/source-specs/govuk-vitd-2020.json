@@ -1,0 +1,30 @@
+{
+ "sid": "govuk-vitd-2020",
+ "short": "DHSC, 28 November 2020",
+ "title": "At-risk groups to receive free winter supply of vitamin D",
+ "authors": [
+  "Department of Health and Social Care"
+ ],
+ "container": "GOV.UK",
+ "year": "2020",
+ "license": "Open Government Licence v3.0",
+ "excerpts": [
+  {
+   "key": "offer",
+   "where": "Press release, opening",
+   "anchor": "More than 2.5 million vulnerable people across England",
+   "marks": [
+    "More than 2.5 million vulnerable people across England will be offered free vitamin D supplements"
+   ],
+   "until": "The supplements will support general health"
+  },
+  {
+   "key": "advice",
+   "where": "Press release, statement by Public Health England",
+   "anchor": "We advise that everyone, particularly",
+   "marks": [
+    "We advise that everyone, particularly the elderly, those who don’t get outside and those with dark skin, takes a vitamin D supplement containing 10 micrograms (400IU) every day."
+   ]
+  }
+ ]
+}

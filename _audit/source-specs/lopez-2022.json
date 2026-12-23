@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Resistance training alone was the most effective for increasing lean mass compared with no training controls (ES = 0.8 kg, 95% CI: 0.6 to 1.0 kg, p < 0.001)",
+    "whereas lean mass was maintained following interventions involving resistance training and caloric restriction (ES = ~ - 0.3 kg, p = 0.550-0.727)"
+   ]
   }
  ]
 }

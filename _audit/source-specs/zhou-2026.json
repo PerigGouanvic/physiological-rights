@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Resistance training significantly improved handgrip strength (SMD = 0.43, 95% CI: 0.11-0.74), gait speed (SMD = 0.37, 95% CI: 0.09 to 0.64)",
+    "0.19 to 0.86), but had no significant effect on skeletal muscle mass index."
+   ]
   }
  ]
 }

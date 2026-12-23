@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The meta-analyses have failed to demonstrate a beneficial effect of intravenous magnesium in terms of reduction in pain relief in acute migraine in adults"
+   ]
   }
  ]
 }

@@ -8,7 +8,11 @@
   {
    "key": "delta",
    "where": "Tocotrienols and cancer cells",
-   "anchor": "δ-T3 has higher efficacy and effectiveness in carrying out apoptosis"
+   "anchor": "δ-T3 has higher efficacy and effectiveness in carrying out apoptosis",
+   "marks": [
+    "In another study, the authors showed that δ-T3 has higher efficacy and effectiveness in carrying out apoptosis in both human lung adenocarcinoma A549 and glioblastoma U87MG cells as compared to α- and γ-T3",
+    "Rajasinghe and Gupta showed that tocotrienol-rich mixture hindered cell proliferation, migration, and tumor cell invasiveness by downregulating NF-κB and Notch-1 pathways"
+   ]
   }
  ]
 }

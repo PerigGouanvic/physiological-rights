@@ -1,0 +1,20 @@
+{
+ "sid": "govuk-vitd-cev",
+ "short": "DHSC, guidance for CEV people",
+ "title": "Vitamin D and clinically extremely vulnerable (CEV) guidance",
+ "authors": [
+  "Department of Health and Social Care"
+ ],
+ "container": "GOV.UK",
+ "license": "Open Government Licence v3.0",
+ "excerpts": [
+  {
+   "key": "dose",
+   "where": "Guidance, vitamin D supplement announcement",
+   "anchor": "2.7 million vulnerable people in England have been offered",
+   "marks": [
+    "free daily 10 microgram (400 international unit) vitamin D supplements"
+   ]
+  }
+ ]
+}

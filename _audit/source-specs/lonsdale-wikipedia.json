@@ -13,7 +13,10 @@
    "key": "dates",
    "where": "Lead",
    "anchor": "Derrick Lonsdale (April 22, 1924 – May 2, 2024)",
-   "to": "pediatrician and researcher"
+   "to": "pediatrician and researcher",
+   "marks": [
+    "Derrick Lonsdale (April 22, 1924 – May 2, 2024) was a British-born American pediatrician and researcher"
+   ]
   }
  ]
 }

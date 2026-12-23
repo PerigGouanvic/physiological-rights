@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "is the principal biological methyl donor synthesized in all mammalian cells but most abundantly in the liver"
+   ]
   }
  ]
 }

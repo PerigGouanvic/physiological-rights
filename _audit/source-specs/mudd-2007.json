@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "the syntheses of creatine by guanidinoacetate methyltransferase, of phosphatidylcholine by phosphatidylethanolamine methyltransferase, and of sarcosine by glycine N-methyltransferase"
+   ]
   }
  ]
 }

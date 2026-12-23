@@ -6,7 +6,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "pathogenic mutations in the SLC52A2 and SLC52A3 genes that encode human riboflavin transporters RFVT2 and RFVT3",
+    "Patients present with a deteriorating progression of peripheral and cranial neuropathy that causes muscle weakness, vision loss, deafness, sensory ataxia, and respiratory compromise which when left untreated can be fatal."
+   ]
   }
  ]
 }

@@ -11,12 +11,19 @@
   {
    "key": "five",
    "where": "Interpretation",
-   "anchor": "Approximately 5% of people with normal serum folate levels may have evidence of folate deficiency"
+   "anchor": "Approximately 5% of people with normal serum folate levels may have evidence of folate deficiency",
+   "marks": [
+    "RBC folate provides information about folate status over the lifetime of RBCs, similar to what hemoglobin A1C does in blood glucose monitoring",
+    "Approximately 5% of people with normal serum folate levels may have evidence of folate deficiency if analyzed using RBC folate testing"
+   ]
   },
   {
    "key": "meal",
    "where": "Interpretation",
-   "anchor": "with one folate-rich meal"
+   "anchor": "with one folate-rich meal",
+   "marks": [
+    "The plasma folate level can be restored to normal with one folate-rich meal"
+   ]
   }
  ]
 }

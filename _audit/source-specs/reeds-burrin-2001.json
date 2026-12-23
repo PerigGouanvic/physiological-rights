@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "most evidence suggests that if glutamine does play a physiologic role in the bowel, it is not compellingly related to its intermediary metabolism.",
+    "the mechanisms underlying glutamine's function and the question whether glutamine supplementation uniformly benefits mucosal health remain equivocal at best."
+   ]
   }
  ]
 }

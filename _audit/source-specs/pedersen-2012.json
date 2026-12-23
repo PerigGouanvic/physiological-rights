@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "During the past decade, skeletal muscle has been identified as a secretory organ.",
+    "Accordingly, we have suggested that cytokines and other peptides that are produced, expressed and released by muscle fibres and exert either autocrine, paracrine or endocrine effects should be classified as myokines."
+   ]
   }
  ]
 }

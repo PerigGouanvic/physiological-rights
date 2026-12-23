@@ -1,0 +1,55 @@
+{
+ "sid": "tardy-2020",
+ "short": "Tardy et al., 2020",
+ "excerpts": [
+  {
+   "key": "eight",
+   "where": "Citric acid cycle",
+   "anchor": "Citric acid is then gradually oxidized across eight reactions",
+   "marks": [
+    "Citric acid is then gradually oxidized across eight reactions that generate energy, stored in three molecules of nicotinamide adenine dinucleotide (NADH) and one molecule of reduced flavin adenine dinucleotide (FADH2), which both are activated electron carriers [44]."
+   ]
+  },
+  {
+   "key": "thiamine",
+   "where": "Vitamin B1",
+   "anchor": "TPP supports the decarboxylation of alpha-ketoglutarate",
+   "marks": [
+    "TPP supports the decarboxylation of alpha-ketoglutarate into succinyl-CoA"
+   ]
+  },
+  {
+   "key": "riboflavin",
+   "where": "Vitamin B2",
+   "anchor": "FAD is required in the citric acid cycle steps",
+   "marks": [
+    "FAD is required in the citric acid cycle steps that produce succinyl-CoA from alpha-ketoglutarate and fumarate from succinate (Figure 1, part B), and FADH2 acts as an electron donor in the electron transport chain (Figure 1, part C)."
+   ]
+  },
+  {
+   "key": "niacin",
+   "where": "Vitamin B3",
+   "anchor": "NAD is also required in the citric acid cycle steps",
+   "marks": [
+    "NAD is also required in the citric acid cycle steps that produce isocitrate from succinyl-CoA and then malate to oxaloacetate (Figure 1, part B)."
+   ]
+  },
+  {
+   "key": "magnesium",
+   "where": "Magnesium",
+   "anchor": "Magnesium has a predominant role",
+   "marks": [
+    "Magnesium has a predominant role in the production and utilization of ATP. Indeed, each molecule of ATP binds to a magnesium ion (Mg2 +) to compose its biologically functional form: in the cell, most of the ATP is present as Mg-ATP complexes.",
+    "isocitrate dehydrogenase and the oxoglutarate dehydrogenase complex"
+   ]
+  },
+  {
+   "key": "pantothenate",
+   "where": "Vitamin B5",
+   "anchor": "Pantothenic acid (vitamin B5) is an essential precursor in the biosynthesis of Coenzyme A",
+   "marks": [
+    "It gives rise to thioester derivatives, including acetyl-CoA and succinyl-CoA, which feature in the citric acid cycle (Figure 1, part B)."
+   ]
+  }
+ ]
+}

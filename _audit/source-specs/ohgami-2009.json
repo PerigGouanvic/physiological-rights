@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "We found that lithium levels were significantly and negatively associated with SMR averages for 2002-2006."
+   ]
   }
  ]
 }

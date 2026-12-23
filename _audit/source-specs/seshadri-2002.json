@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The multivariable-adjusted relative risk of dementia was 1.4 (95 percent confidence interval, 1.1 to 1.9) for each increase of 1 SD in the log-transformed homocysteine value",
+    "With a plasma homocysteine level greater than 14 micromol per liter, the risk of Alzheimer's disease nearly doubled."
+   ]
   }
  ]
 }

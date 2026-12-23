@@ -1,0 +1,24 @@
+{
+ "sid": "who-constitution",
+ "short": "WHO Constitution, 1946",
+ "excerpts": [
+  {
+   "key": "preamble",
+   "where": "Preamble",
+   "anchor": "Health is a state of complete physical",
+   "marks": [
+    "Health is a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity.",
+    "The enjoyment of the highest attainable standard of health is one of the fundamental rights of every human being"
+   ],
+   "until": "The enjoyment of the highest attainable standard"
+  },
+  {
+   "key": "adoption",
+   "where": "Note on adoption",
+   "anchor": "The Constitution was adopted by the International Health Conference",
+   "marks": [
+    "Wld Hlth Org., 2, 100), and entered into force on 7 April 1948."
+   ]
+  }
+ ]
+}

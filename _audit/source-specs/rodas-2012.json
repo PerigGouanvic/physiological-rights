@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The admission plasma glutamine concentrations were totally independent of the conventional risk scoring at admittance, and a subnormal concentration was an independent predictor of mortality.",
+    "In both cases the mortality risk was mainly confined to the post-ICU period."
+   ]
   }
  ]
 }

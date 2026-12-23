@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "and that functions required for short-term survival take precedence over those that are less essential.",
+    "Results indicate that 5 VKD proteins that are required for coagulation had critical functions (knockouts were embryonic lethal)"
+   ]
   }
  ]
 }

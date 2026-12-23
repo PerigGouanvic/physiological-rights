@@ -6,7 +6,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "To collect preliminary data on feasibility, safety, and efficacy in individuals with amnestic mild cognitive impairment (aMCI) or mild dementia due to AD in a placebo-controlled trial of benfotiamine.",
+    "Participants were treated with benfotiamine (34) or placebo (36)."
+   ]
   }
  ]
 }

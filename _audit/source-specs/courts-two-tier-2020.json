@@ -1,0 +1,26 @@
+{
+ "sid": "courts-two-tier-2020",
+ "short": "The Courts and Two-Tier Medicare, 2020",
+ "excerpts": [
+  {
+   "key": "chaoulli",
+   "where": "On Chaoulli v. Quebec (2005)",
+   "anchor": "The ruling of Chaoulli v. Quebec (2005) was the first successful",
+   "marks": [
+    "infringed an individual's rights to life and/or security"
+   ],
+   "to": "their way around the wait times."
+  },
+  {
+   "key": "scope",
+   "where": "On the scope of the ruling",
+   "anchor": "the national impact of the Chaoulli ruling was limited",
+   "marks": [
+    "the majority did not reach a consensus on whether Quebec's restrictions on private insurance breached the Canadian Charter",
+    "judicial restraint favoured disposing of the matter under the Quebec Charter alone"
+   ],
+   "from": "the national impact of the Chaoulli ruling",
+   "to": "limited to Quebec alone."
+  }
+ ]
+}

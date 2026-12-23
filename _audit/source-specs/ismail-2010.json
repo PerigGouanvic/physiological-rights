@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "An important cause for under diagnosis of deficiency is that serum magnesium, the most commonly used test, can be normal despite negative body stores.",
+    "A health warning is therefore warranted regarding potential misuse of \"normal\" serum magnesium"
+   ]
   }
  ]
 }

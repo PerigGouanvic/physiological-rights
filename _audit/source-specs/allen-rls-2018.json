@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Ferric carboxymaltose (1000 mg) is effective for treating moderate to severe RLS in those with serum ferritin <300 μg/l",
+    "Oral iron (65 mg elemental iron) is possibly effective for treating RLS in those with serum ferritin ≤75 μg/l."
+   ]
   }
  ]
 }

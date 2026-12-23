@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Converging evidence supports a mitochondrial foundation for muscle AEs associated with statins",
+    "Physician awareness of statin AEs is reportedly low even for the AEs most widely reported by patients."
+   ]
   }
  ]
 }

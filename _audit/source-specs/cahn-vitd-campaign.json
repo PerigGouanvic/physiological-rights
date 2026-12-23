@@ -1,0 +1,29 @@
+{
+ "sid": "cahn-vitd-campaign",
+ "short": "Caribbean & African Health Network",
+ "title": "Vitamin D Campaign for Caribbean & African Health Network",
+ "authors": [
+  "Caribbean & African Health Network"
+ ],
+ "container": "cahn.org.uk",
+ "excerpts": [
+  {
+   "key": "tablets",
+   "where": "Campaign page",
+   "anchor": "Why is CAHN providing you",
+   "marks": [
+    "CAHN is proud to provide you with a pouch of 120 tablets of 50 micrograms (2000 units) Vitamin D3",
+    "the pigment on our skin does not allow us to process enough Vitamin D"
+   ],
+   "until": "There have been some reports about vitamin D"
+  },
+  {
+   "key": "evidence",
+   "where": "Campaign page",
+   "anchor": "There have been some reports about vitamin D",
+   "marks": [
+    "there is currently not enough evidence to support taking vitamin D to prevent or treat coronavirus"
+   ]
+  }
+ ]
+}

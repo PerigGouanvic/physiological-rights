@@ -13,6 +13,8 @@ verified: "2026-11-19"
 excerpts:
   - key: "dates"
     where: "Lead"
+    marks:
+      - "Derrick Lonsdale (April 22, 1924 – May 2, 2024) was a British-born American pediatrician and researcher"
     paras:
       - "British-born American pediatrician (1924–2024) Derrick Lonsdale (April 22, 1924 – May 2, 2024) was a British-born American pediatrician and researcher"
 ---

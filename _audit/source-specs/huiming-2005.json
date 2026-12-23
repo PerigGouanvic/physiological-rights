@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Using two doses of vitamin A (200,000 IU) on consecutive days was associated with a reduction in the risk of mortality in children under the age of two years"
+   ]
   }
  ]
 }

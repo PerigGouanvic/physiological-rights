@@ -11,7 +11,10 @@
    "key": "otc",
    "where": "First paragraph",
    "anchor": "cleared for marketing the first over-the-counter",
-   "marks": []
+   "marks": [
+    "Today, the U.S. Food and Drug Administration cleared for marketing the first over-the-counter (OTC) continuous glucose monitor (CGM).",
+    "The Dexcom Stelo Glucose Biosensor System is an integrated CGM (iCGM) intended for anyone 18 years and older who does not use insulin"
+   ]
   }
  ]
 }

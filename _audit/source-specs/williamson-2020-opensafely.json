@@ -1,0 +1,24 @@
+{
+ "sid": "williamson-2020-opensafely",
+ "short": "Williamson et al., 2020",
+ "excerpts": [
+  {
+   "key": "summary",
+   "where": "Abstract",
+   "anchor": "COVID-19 related death was associated with",
+   "marks": [
+    "COVID-19 related death was associated with: being male (hazard ratio 1.59, 95%CI 1.53-1.65); older age and deprivation (both with a strong gradient); diabetes; severe asthma; and various other medical conditions.",
+    "Compared to people with white ethnicity, black and South Asian people were at higher risk even after adjustment for other factors (HR 1.48, 1.29-1.69 and 1.45, 1.32-1.58 respectively)."
+   ]
+  },
+  {
+   "key": "obesity",
+   "where": "Results",
+   "anchor": "Increasing risks were seen with increasing obesity",
+   "marks": [
+    "Increasing risks were seen with increasing obesity (BMI >40 fully adjusted HR 1.92, 95% CI 1.72-2.13)"
+   ],
+   "to": "adjusted HR 1.92, 95% CI 1.72-2.13)"
+  }
+ ]
+}

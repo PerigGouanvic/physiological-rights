@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "orthomolecular therapy, the provision for the individual person of the optimum concentrations of important normal constituents of the brain, may be the preferred treatment for many mentally ill patients",
+    "The optimum concentrations of these substances for a person may differ greatly from the concentrations provided by his normal diet and genetic machinery"
+   ]
   }
  ]
 }

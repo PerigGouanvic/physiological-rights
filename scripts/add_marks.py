@@ -29,8 +29,8 @@ def main(path):
             m = re.search(r'(  - key: "?%s"?\n    where: [^\n]*\n)(    marks:\n(?:      - [^\n]*\n)*)?(    paras:\n(?:      - [^\n]*\n)+)' % re.escape(key), text)
             if not m:
                 raise SystemExit(f"{sid}: excerpt {key!r} not found")
-            paras = [json.loads(l[8:]) for l in m.group(3).splitlines()[1:]]
-            old = [json.loads(l[8:]) for l in (m.group(2) or "").splitlines()[1:]]
+            paras = [json.loads(l[8:]) for l in m.group(3).rstrip("\n").split("\n")[1:]]
+            old = [json.loads(l[8:]) for l in (m.group(2) or "").rstrip("\n").split("\n")[1:]]
             for k in marks:
                 if not any(k in p for p in paras):
                     raise SystemExit(f"{sid}/{key}: phrase not in excerpt: {k!r}")

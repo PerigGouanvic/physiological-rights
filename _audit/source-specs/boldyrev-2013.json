@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The latter include pH-buffering, metal-ion chelation, and antioxidant capacity as well as the capacity to protect against formation of advanced glycation and lipoxidation end-products."
+   ]
   }
  ]
 }

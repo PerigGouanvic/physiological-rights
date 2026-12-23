@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The jointly appointed international expert panel proposes that SO is defined as the co-existence of excess adiposity and low muscle mass/function."
+   ]
   }
  ]
 }

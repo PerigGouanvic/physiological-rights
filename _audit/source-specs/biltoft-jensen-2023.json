@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The mean TEEDLW (11·5 MJ/d) was greater than the mean reported EI for the 7 d FD (9·5 MJ/d (P < 0·01)) but the same as the 2 × 24 h DR (11·5 MJ/d)",
+    "The proportion of under-reporters was 34 % (7 d FD) and 4 % (2 × 24 h DR)"
+   ]
   }
  ]
 }

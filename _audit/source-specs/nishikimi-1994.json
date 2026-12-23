@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Man is among the exceptional higher animals that are unable to synthesize L-ascorbic acid because of their deficiency in L-gulono-gamma-lactone oxidase",
+    "there were a large number of nonconservative substitutions and also two stop codons"
+   ]
   }
  ]
 }

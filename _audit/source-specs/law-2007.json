@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Overall, our results suggest that adequate dietary threonine was critical in the production of mucus and that a parenteral threonine supply can ameliorate most of the symptoms of oral threonine deficiency."
+   ]
   }
  ]
 }

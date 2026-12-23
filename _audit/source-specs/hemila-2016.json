@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The one stage meta-analysis gave an overall estimate of 2.73 days (95% CI 1.8, 3.3 days) shorter colds by zinc acetate lozenge usage.",
+    "These estimates are to be compared with the 7 day average duration of colds in the three trials."
+   ]
   }
  ]
 }

@@ -6,7 +6,10 @@
    "key": "human",
    "where": "Full text",
    "anchor": "average concentration appeared to decrease at least 50%",
-   "marks": []
+   "marks": [
+    "Although the precise degree of decline was not calculated, average concentration appeared to decrease at least 50% over the course of adult aging",
+    "Human liver samples from patients > 60 years of age were found to exhibit an approximately 30% decline in NAD+ concentration compared to samples from patients < 45 years of age"
+   ]
   }
  ]
 }

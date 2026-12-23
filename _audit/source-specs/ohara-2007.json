@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Amounts of free form Hyp and Hyp-containing peptide were measured over a 24-h period.",
+    "Pro-Hyp was a major constituent of Hyp-containing peptides. Ala-Hyp, Leu-Hyp, Ile-Hyp, Phe-Hyp, and Pro-Hyp-Gly were detected only with fish scale or fish skin gelatin hydrolysates."
+   ]
   }
  ]
 }

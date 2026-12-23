@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Rats fed the creatine-supplemented diet had greatly decreased renal AGAT activity and greatly decreased plasma [GAA]"
+   ]
   }
  ]
 }

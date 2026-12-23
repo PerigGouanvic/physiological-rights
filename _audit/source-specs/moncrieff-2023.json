@@ -6,13 +6,17 @@
    "key": "finding",
    "where": "Discussion",
    "anchor": "Our comprehensive review of the major strands of research on serotonin",
-   "marks": []
+   "marks": [
+    "Our comprehensive review of the major strands of research on serotonin shows there is no convincing evidence that depression is associated with, or caused by, lower serotonin concentrations or activity."
+   ]
   },
   {
    "key": "basis",
    "where": "Conclusion",
    "anchor": "has not produced convincing evidence of a biochemical basis to depression",
-   "marks": []
+   "marks": [
+    "This review suggests that the huge research effort based on the serotonin hypothesis has not produced convincing evidence of a biochemical basis to depression."
+   ]
   }
  ]
 }

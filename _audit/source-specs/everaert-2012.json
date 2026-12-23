@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Upon carnosine ingestion, 8 of the 25 subjects (responders) displayed a measurable increase in plasma carnosine up to 1 h after supplementation",
+    "is readily degraded in blood by the highly active carnosinase enzyme"
+   ]
   }
  ]
 }

@@ -38,6 +38,8 @@ verified: "2026-12-02"
 excerpts:
   - key: "abstract"
     where: "Abstract (full text not consulted)"
+    marks:
+      - "has been reported to decline with aging in preclinical models, but human data are sparse"
     paras:
       - "Nicotinamide adenine dinucleotide (NAD+) is modulated by conditions of metabolic stress and has been reported to decline with aging in preclinical models, but human data are sparse. Nicotinamide riboside (NR) supplementation ameliorates metabolic dysfunction in rodents. We aimed to establish whether oral NR supplementation in aged participants can increase the skeletal muscle NAD+ metabolome and if it can alter muscle mitochondrial bioenergetics. We supplemented 12 aged men with 1 g NR per day for 21 days in a placebo-controlled, randomized, double-blind, crossover trial. Targeted metabolomics showed that NR elevated the muscle NAD+ metabolome, evident by increased nicotinic acid adenine dinucleotide and nicotinamide clearance products. Muscle RNA sequencing revealed NR-mediated downregulation of energy metabolism and mitochondria pathways, without altering mitochondrial bioenergetics. NR also depressed levels of circulating inflammatory cytokines. Our data establish that oral NR is available to aged human muscle and identify anti-inflammatory effects of NR."
 ---

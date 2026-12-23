@@ -1,0 +1,63 @@
+{
+ "sid": "tac-2002",
+ "short": "TAC, Constitutional Court of South Africa, 2002",
+ "excerpts": [
+  {
+   "key": "core",
+   "where": "Paragraph 34, on the minimum core",
+   "anchor": "[34] Although Yacoob J",
+   "marks": [
+    "the socio-economic rights of the Constitution should not be construed as entitling everyone to demand that the minimum core be provided to them"
+   ],
+   "from": "the socio-economic rights of the Constitution",
+   "to": "under section 26(1)."
+  },
+  {
+   "key": "role",
+   "where": "Paragraph 38, on the role of the courts",
+   "anchor": "[38] Courts are ill-suited",
+   "marks": [
+    "Courts are ill-suited to adjudicate upon issues where court orders could have multiple social and economic consequences for the community",
+    "to require the state to take measures to meet its constitutional obligations and to subject the reasonableness of these measures to evaluation"
+   ]
+  },
+  {
+   "key": "intrusion",
+   "where": "Paragraph 99, on the separation of powers",
+   "anchor": "[99] The primary duty of courts",
+   "marks": [
+    "In so far as that constitutes an intrusion into the domain of the executive, that is an intrusion mandated by the Constitution itself"
+   ],
+   "from": "Where state policy is challenged",
+   "to": "mandated by the Constitution itself."
+  },
+  {
+   "key": "powers",
+   "where": "Paragraph 113, on the powers of the courts",
+   "anchor": "[113] South African courts have a wide range",
+   "marks": [
+    "These include mandatory and structural interdicts."
+   ],
+   "to": "circumstances of each particular case."
+  },
+  {
+   "key": "supervision",
+   "where": "Paragraph 129, on court supervision",
+   "anchor": "[129] The order made by the High Court",
+   "marks": [
+    "We do not consider, however, that orders should be made in those terms unless this is necessary"
+   ],
+   "from": "We do not consider, however"
+  },
+  {
+   "key": "order",
+   "where": "Paragraph 135, the order",
+   "anchor": "[135] We accordingly make",
+   "marks": [
+    "devise and implement within its available resources a comprehensive and co-ordinated programme"
+   ],
+   "from": "2. It is declared that",
+   "to": "to combat mother-to-child transmission of HIV."
+  }
+ ]
+}

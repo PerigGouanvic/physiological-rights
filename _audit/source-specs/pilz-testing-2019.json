@@ -1,0 +1,16 @@
+{
+ "sid": "pilz-testing-2019",
+ "short": "Pilz et al., 2019",
+ "container": "Endocrine Connections",
+ "excerpts": [
+  {
+   "key": "screening",
+   "where": "Vitamin D testing",
+   "anchor": "There is a consensus that population-wide screening for vitamin D deficiency",
+   "marks": [
+    "There is a consensus that population-wide screening for vitamin D deficiency by measuring serum 25(OH)D concentrations in asymptomatic low-risk patients should not be done"
+   ],
+   "to": "derived from expert opinions."
+  }
+ ]
+}

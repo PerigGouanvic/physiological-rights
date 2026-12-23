@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Copper supplementation resolves the anemia and neutropenia promptly and completely and may prevent the neurological deterioration",
+    "Improvement, when it occurs, is often subjective and preferentially involves sensory symptoms"
+   ]
   }
  ]
 }

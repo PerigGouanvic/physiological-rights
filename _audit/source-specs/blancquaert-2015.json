@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "In addition, carnosine has antiglycation and antioxidant properties"
+   ]
   }
  ]
 }

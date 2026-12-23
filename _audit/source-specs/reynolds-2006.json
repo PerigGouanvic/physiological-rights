@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Folates and vitamin B12 have fundamental roles in CNS function at all ages",
+    "especially the methionine-synthase mediated conversion of homocysteine to methionine, which is essential for nucleotide synthesis and genomic and non-genomic methylation"
+   ]
   }
  ]
 }

@@ -1,0 +1,24 @@
+{
+ "sid": "biehl-2016",
+ "short": "Biehl et al., 2016",
+ "container": "Health and Human Rights",
+ "license": "Open access, CC BY-NC.",
+ "excerpts": [
+  {
+   "key": "volume",
+   "where": "Introduction",
+   "anchor": "As the justiciability of socioeconomic rights receives increasing interest",
+   "marks": [
+    "Tens of thousands of cases are brought to Brazilian courts annually, the majority of which concern access to pharmaceuticals"
+   ]
+  },
+  {
+   "key": "rulings",
+   "where": "Results",
+   "anchor": "In the overwhelming majority of cases, district judges ruled in favor of patients",
+   "marks": [
+    "In 93.4% (n=1,179) of all lawsuits, district judges granted plaintiffs an immediate injunction in full"
+   ]
+  }
+ ]
+}

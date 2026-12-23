@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "An estimated 17.3% of the world's population is at risk of inadequate zinc intake."
+   ]
   }
  ]
 }

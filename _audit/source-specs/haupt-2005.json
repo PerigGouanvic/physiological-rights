@@ -6,7 +6,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "A statistically significant (p = 0.0287) improvement in the neuropathy score was observed in the group given active drug when compared to the placebo-treated controls.",
+    "This pilot investigation (BEDIP Study) has confirmed the results of two earlier randomized controlled trials"
+   ]
   }
  ]
 }

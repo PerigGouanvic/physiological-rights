@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Carnitine is indispensable for energy metabolism, since it enables activated fatty acids to enter the mitochondria, where they are broken down via beta-oxidation.",
+    "In mammals, carnitine homoeostasis is maintained by endogenous synthesis, absorption from dietary sources and efficient tubular reabsorption by the kidney."
+   ]
   }
  ]
 }

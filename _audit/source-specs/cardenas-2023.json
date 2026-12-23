@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The Vienna Declaration is a non-legally binding document that sets a shared vision and five principles for implementation of actions that would promote the access to nutritional care",
+    "The International Declaration on the Human Right to Nutritional Care signed in the city of Vienna during the 44th ESPEN congress on September 5th 2022"
+   ]
   }
  ]
 }

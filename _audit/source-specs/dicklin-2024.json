@@ -6,7 +6,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Numerous commercial laboratories provide fatty acid testing of blood and breast milk samples by different methods",
+    "as well as the Omega-3 Index, the Holman Omega-3 Test, OmegaScore, and OmegaCheck, among others"
+   ]
   }
  ]
 }

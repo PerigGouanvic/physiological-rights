@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The Greek roots of the word are sarx for flesh and penia for loss",
+    "will allow funding agencies to appropriately target research funds to a taxonomically distinct syndrome"
+   ]
   }
  ]
 }

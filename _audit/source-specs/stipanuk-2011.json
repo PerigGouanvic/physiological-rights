@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The oxidative pathway leads to production of taurine and sulfate in a ratio of approximately 2:1."
+   ]
   }
  ]
 }

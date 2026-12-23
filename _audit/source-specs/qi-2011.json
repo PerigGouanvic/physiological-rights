@@ -1,0 +1,16 @@
+{
+ "sid": "qi-2011",
+ "short": "Qi et al., 2011",
+ "excerpts": [
+  {
+   "key": "cofactors",
+   "where": "Background",
+   "anchor": "cofactors thiamine pyrophosphate (TPP), lipoic acid",
+   "marks": [
+    "A catalytic mechanism for the overall reaction of the enzyme complex was also first proposed by Sanadi et al. [4] which suggested that the coenzyme, NAD-, and 2-oxoglutaric acid participate in the reaction with the help of the cofactors thiamine pyrophosphate (TPP), lipoic acid, and FAD2-"
+   ],
+   "from": "A catalytic mechanism for the overall reaction",
+   "to": "and FAD2-"
+  }
+ ]
+}

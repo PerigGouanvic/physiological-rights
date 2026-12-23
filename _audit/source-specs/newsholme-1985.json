@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "high rates of glycolysis and glutaminolysis are required not for energy or precursor provision per se but for high sensitivity of the pathways involved in the use of precursors for macromolecular synthesis to specific regulators"
+   ]
   }
  ]
 }

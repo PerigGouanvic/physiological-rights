@@ -6,7 +6,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Riboflavin supplementation (administered in 2004 and 2008) produced an overall decrease in systolic (-9.2 ± 12.8 mm Hg; P = 0.001) and diastolic (-6.0 ± 9.9 mm Hg; P = 0.003) BP",
+    "Optimizing riboflavin status offers a low-cost targeted strategy for managing elevated BP in this genetically at-risk group"
+   ]
   }
  ]
 }

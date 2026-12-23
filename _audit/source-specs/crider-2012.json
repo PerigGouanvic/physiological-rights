@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The vitamin folate is a key source of the one carbon group used to methylate DNA",
+    "DNA methylation is an epigenetic modification critical to normal genome regulation and development"
+   ]
   }
  ]
 }

@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Intracellular L-cysteine plays an important role in cellular homeostasis as a precursor for protein synthesis, and for production of GSH, hydrogen sulfide (H(2)S), and taurine."
+   ]
   }
  ]
 }

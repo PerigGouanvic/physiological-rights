@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Resistance training was the most frequently studied intervention and was found to improve gait speed by 0.14 m/s to 0.17 m/s and lower leg strength by 9.97 kg",
+    "The low number of primary studies included in the reviews resulted in moderate to very low certainty of evidence"
+   ]
   }
  ]
 }

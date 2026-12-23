@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The KP accounts for ~95% of dietary Trp degradation, of which 90% is attributed to the hepatic KP. During immune activation, the minor extrahepatic KP plays a more active role.",
+    "The KP disposes of excess Trp, controls hepatic heme synthesis and Trp availability for cerebral serotonin synthesis, and produces immunoregulatory and neuroactive metabolites, the B3 \"vitamin\" nicotinic acid, and oxidized nicotinamide adenine dinucleotide."
+   ]
   }
  ]
 }

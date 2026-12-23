@@ -1,0 +1,23 @@
+{
+ "sid": "t760-2008",
+ "short": "Sentencia T-760/08, 2008",
+ "note": "Order 16 tells the ministry and the regulators to take the measures needed to overcome the regulatory failures in the benefit plans. Order 30 requires a yearly report to the Court on the number of tutela actions.",
+ "excerpts": [
+  {
+   "key": "order16",
+   "where": "Order 16 (in Spanish)",
+   "anchor": "superar las fallas de regulación en los planes de beneficios",
+   "marks": [
+    "adoptar las medidas necesarias, de acuerdo con sus competencias, para superar las fallas de regulación en los planes de beneficios"
+   ]
+  },
+  {
+   "key": "order30",
+   "where": "Order 30 (in Spanish)",
+   "anchor": "que presente anualmente un informe a la Sala Segunda",
+   "marks": [
+    "que presente anualmente un informe a la Sala Segunda de Revisión de la Corte Constitucional"
+   ]
+  }
+ ]
+}

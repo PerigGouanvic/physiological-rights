@@ -6,7 +6,10 @@
    "key": "markers",
    "where": "Full text",
    "anchor": "Clinically validated biomarkers of OS",
-   "marks": []
+   "marks": [
+    "Clinically validated biomarkers of OS, such as F2-isoprostanes (which indicate lipid peroxidation), 8-OHdG (which indicates DNA damage)",
+    "show strong correlations with disease progression and end-organ complications."
+   ]
   }
  ]
 }

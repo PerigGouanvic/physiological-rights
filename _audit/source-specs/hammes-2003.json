@@ -6,7 +6,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "We have discovered that the lipid-soluble thiamine derivative benfotiamine can inhibit these three pathways"
+   ]
   }
  ]
 }

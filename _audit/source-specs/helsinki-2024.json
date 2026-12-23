@@ -1,0 +1,32 @@
+{
+ "sid": "helsinki-2024",
+ "short": "Declaration of Helsinki, 2024",
+ "excerpts": [
+  {
+   "key": "p33",
+   "where": "Paragraph 33, use of placebo",
+   "anchor": "The benefits, risks, burdens, and effectiveness of a new intervention",
+   "marks": [
+    "must be tested against those of the best proven intervention(s)",
+    "will not be subject to additional risks of serious or irreversible harm as a result of not receiving the best proven intervention"
+   ],
+   "until": "If for compelling and scientifically sound"
+  },
+  {
+   "key": "adopted",
+   "where": "First adoption",
+   "anchor": "Adopted by the 18th WMA General Assembly",
+   "marks": [
+    "Adopted by the 18th WMA General Assembly, Helsinki, Finland, June 1964"
+   ]
+  },
+  {
+   "key": "revised",
+   "where": "Latest revision",
+   "anchor": "and by the 75th WMA General Assembly",
+   "marks": [
+    "and by the 75th WMA General Assembly, Helsinki, Finland, October 2024"
+   ]
+  }
+ ]
+}

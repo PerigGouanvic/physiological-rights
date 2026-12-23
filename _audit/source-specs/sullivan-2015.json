@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Together, these data argue a major function of respiration in proliferating cells is to support aspartate synthesis."
+   ]
   }
  ]
 }

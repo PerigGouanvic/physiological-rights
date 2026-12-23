@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "A significant relationship was found between the lithium concentration in drinking water and reduced suicide mortality (OR= 0.42; 95% CI: 0.27-0.67; p-value <0.01).",
+    "Lithium in drinking water is dose-dependently associated with reduced suicide mortality at least in ecological studies."
+   ]
   }
  ]
 }

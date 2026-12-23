@@ -5,17 +5,27 @@
   {
    "key": "history",
    "where": "Table 1",
-   "anchor": "She was not able to identify the specific factor"
+   "anchor": "She was not able to identify the specific factor",
+   "marks": [
+    "Landmark events • 1931, Lucy Wills, working in India, published an article on “The treatment of “pernicious anemia of pregnancy” and “tropical anemia”” in which she reported curing tropical macrocytic anemia with marmite.",
+    "1945 Spies (3) demonstrated that folic acid produced a prompt hematologic response in macrocytic anemia"
+   ]
   },
   {
    "key": "serum",
    "where": "Analytical considerations",
-   "anchor": "Measurement of serum folate provides information on the short-term folate status"
+   "anchor": "Measurement of serum folate provides information on the short-term folate status",
+   "marks": [
+    "Measurement of serum folate provides information on the short-term folate status of the individual."
+   ]
   },
   {
    "key": "rbc",
    "where": "Analytical considerations",
-   "anchor": "RBC folate is a sensitive indicator of long-term folate status"
+   "anchor": "RBC folate is a sensitive indicator of long-term folate status",
+   "marks": [
+    "RBC folate is a sensitive indicator of long-term folate status."
+   ]
   }
  ]
 }

@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Approximately 3.8% of children (<10 y), 8.6% of males (≥10 y), and 8.2% of females (≥10 y) were below the serum zinc cutoff."
+   ]
   }
  ]
 }

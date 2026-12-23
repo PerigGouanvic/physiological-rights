@@ -6,7 +6,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Iron deficiency impairs thyroid hormone synthesis by reducing activity of heme-dependent thyroid peroxidase.",
+    "Iron-deficiency anemia blunts and iron supplementation improves the efficacy of iodine supplementation."
+   ]
   }
  ]
 }

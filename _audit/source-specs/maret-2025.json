@@ -6,13 +6,17 @@
    "key": "blood",
    "where": "Full text",
    "anchor": "At present, blood plasma/serum zinc remains the only biomarker of zinc status in clinical practice",
-   "marks": []
+   "marks": [
+    "At present, blood plasma/serum zinc remains the only biomarker of zinc status in clinical practice. It represents only 0.1% of total zinc in the human body"
+   ]
   },
   {
    "key": "muscle",
    "where": "Full text",
    "anchor": "the zinc exchange rate for muscle, which contains",
-   "marks": []
+   "marks": [
+    "the zinc exchange rate for muscle, which contains ∼60% of body zinc, is 210 d"
+   ]
   }
  ]
 }

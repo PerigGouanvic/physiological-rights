@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Intravenous MgSO4 reduced hospital admissions compared with placebo (odds ratio (OR) 0.75, 95% confidence interval (CI) 0.60 to 0.92; I(2) = 28%, P value 0.18; n = 972; high-quality evidence)",
+    "in adults with acute asthma who have not responded sufficiently to oxygen, nebulised short-acting beta2-agonists and IV corticosteroids."
+   ]
   }
  ]
 }

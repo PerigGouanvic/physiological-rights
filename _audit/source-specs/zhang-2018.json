@@ -6,7 +6,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The significant increase in plasma CoQ10 status observed after the 2-week supplementation suggested that ubiquinol appeared to be a better supplemental form to enhance the CoQ10 status than ubiquinone in older men",
+    "Ten eligible older men were randomized to consume either the ubiquinol or ubiquinone supplement at a dose of 200 mg d-1 with one of the main meals"
+   ]
   }
  ]
 }

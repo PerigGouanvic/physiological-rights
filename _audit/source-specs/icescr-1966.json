@@ -1,0 +1,38 @@
+{
+ "sid": "icescr-1966",
+ "short": "ICESCR, 1966",
+ "excerpts": [
+  {
+   "key": "art2",
+   "where": "Article 2, paragraph 1",
+   "anchor": "1. Each State Party to the present Covenant undertakes to take steps",
+   "marks": [
+    "to the maximum of its available resources, with a view to achieving progressively the full realization of the rights"
+   ]
+  },
+  {
+   "key": "art11",
+   "where": "Article 11, paragraph 1",
+   "anchor": "recognize the right of everyone to an adequate standard of living",
+   "marks": [
+    "The States Parties to the present Covenant recognize the right of everyone to an adequate standard of living for himself and his family, including adequate food, clothing and housing, and to the continuous improvement of living conditions."
+   ]
+  },
+  {
+   "key": "art12",
+   "where": "Article 12, paragraph 1",
+   "anchor": "recognize the right of everyone to the enjoyment of the highest attainable standard",
+   "marks": [
+    "the right of everyone to the enjoyment of the highest attainable standard of physical and mental health"
+   ]
+  },
+  {
+   "key": "art15",
+   "where": "Article 15, paragraph 1 (b)",
+   "anchor": "(b) To enjoy the benefits of scientific progress",
+   "marks": [
+    "To enjoy the benefits of scientific progress and its applications"
+   ]
+  }
+ ]
+}

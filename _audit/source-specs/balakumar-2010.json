@@ -6,7 +6,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Once absorbed, benfotiamine is dephosphorylated by ecto-alkaline phosphatase to lipid-soluble S-benzoylthiamine.",
+    "Benfotiamine administration increases the levels of intracellular thiamine diphosphate, a cofactor necessary for the activation transketolase"
+   ]
   }
  ]
 }

@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "increasing brain magnesium using a newly developed magnesium compound (magnesium-L-threonate, MgT) leads to the enhancement of learning abilities, working memory, and short- and long-term memory in rats"
+   ]
   }
  ]
 }

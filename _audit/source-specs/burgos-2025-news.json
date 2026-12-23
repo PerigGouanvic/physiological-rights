@@ -7,12 +7,18 @@
   {
    "key": "quote",
    "where": "News report",
-   "anchor": "Researchers have known about these genetic changes for many years"
+   "anchor": "Researchers have known about these genetic changes for many years",
+   "marks": [
+    "Our data suggests that folate deficiency is a major contributor to lung cancer development and progression"
+   ]
   },
   {
    "key": "mice",
    "where": "News report",
-   "anchor": "mice fed a folate-deficient diet"
+   "anchor": "mice fed a folate-deficient diet",
+   "marks": [
+    "They found that mice fed a folate-deficient diet developed more aggressive, faster-spreading lung tumors and had lower survival rates than those on a normal diet"
+   ]
   }
  ]
 }

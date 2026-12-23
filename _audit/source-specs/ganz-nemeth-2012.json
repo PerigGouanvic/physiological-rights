@@ -6,7 +6,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The hepatic peptide hepcidin was identified as the systemic iron-regulatory hormone.",
+    "In accordance with the role of hepcidin-mediated iron redistribution in host defense, hepcidin production is regulated by inflammation as well."
+   ]
   }
  ]
 }

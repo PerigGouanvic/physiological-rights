@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Thiamine treatment led to significant improvement of motor and nonmotor symptoms",
+    "Administration of parenteral high-dose thiamine was effective in reversing PD motor and nonmotor symptoms."
+   ]
   }
  ]
 }

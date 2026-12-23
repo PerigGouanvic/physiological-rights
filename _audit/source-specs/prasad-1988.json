@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Serum thymulin activity was decreased as a result of mild zinc deficiency and was corrected by in vivo and in vitro zinc supplementation",
+    "Their plasma zinc levels were normal and they showed no overt clinical manifestations of zinc deficiency."
+   ]
   }
  ]
 }

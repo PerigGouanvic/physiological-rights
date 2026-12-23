@@ -6,7 +6,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "whilst in chronic inflammatory conditions, diagnosis may be more challenging and necessitates consideration of higher serum ferritin thresholds and evaluation of transferrin saturation."
+   ]
   }
  ]
 }

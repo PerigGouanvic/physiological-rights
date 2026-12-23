@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Exaggeration in news is strongly associated with exaggeration in press releases."
+   ]
   }
  ]
 }

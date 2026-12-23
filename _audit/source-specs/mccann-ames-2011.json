@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "V/M-dependent proteins required for short-term survival and/or reproduction (i.e., \"essential\") are predicted to be protected on V/M deficiency over other \"nonessential\" V/M-dependent proteins needed only for long-term health",
+    "On modest selenium (Se) deficiency, nonessential selenoprotein activities and concentrations are preferentially lost"
+   ]
   }
  ]
 }

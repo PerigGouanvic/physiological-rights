@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Patients with hypertension, treated or untreated, are insulin resistant, hyperglycemic, and hyperinsulinemic.",
+    "Resistance to insulin-stimulated glucose uptake is present in the majority of patients with impaired glucose tolerance (IGT) or non-insulin-dependent diabetes mellitus (NIDDM)"
+   ]
   }
  ]
 }

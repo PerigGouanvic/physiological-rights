@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Individuals receiving citicoline exhibited improved attention ( p = 0.02) and increased psychomotor speed ( p = 0.03) compared with those receiving placebo.",
+    "Adolescent males receiving 28 days of Cognizin® citicoline showed improved attention and psychomotor speed and reduced impulsivity"
+   ]
   }
  ]
 }

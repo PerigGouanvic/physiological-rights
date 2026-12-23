@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "correction of the deficiency in the number of molecules of the transaminase takes place over 10-12 weeks.",
+    "two physicians identified those receiving pyridoxine (clinically improved) and those receiving placebo (did not improve) without error"
+   ]
   }
  ]
 }

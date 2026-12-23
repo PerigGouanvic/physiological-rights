@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Thyroid hormone (TH) molecules enter cells via membrane transporters and, depending on the cell type, can be activated (i.e., T4 to T3 conversion)",
+    "The biologically active hormone, T3, eventually binds to intracellular TH receptors (TRs), TRα and TRβ, and initiate TH signaling"
+   ]
   }
  ]
 }

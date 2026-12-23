@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "These data demonstrate that the threonine requirement of neonates during TPN is approximately 45% of the mean oral requirement."
+   ]
   }
  ]
 }

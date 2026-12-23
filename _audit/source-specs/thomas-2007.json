@@ -7,7 +7,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "This trend, established in a review of the 5th Edition of McCance & Widdowson's The Composition of Foods, is still apparent in this review of the 6th edition of the same work.",
+    "trace elements and micronutrient contents have been severely depleted."
+   ]
   }
  ]
 }

@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "High-dose oral l-serine supplementation appears safe in patients with HSAN1 and is potentially effective at slowing disease progression"
+   ]
   }
  ]
 }

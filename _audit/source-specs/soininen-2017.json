@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The intervention had no significant effect on the NTB primary endpoint over 2 years in prodromal Alzheimer's disease.",
+    "Group differences on secondary endpoints of disease progression measuring cognition and function and hippocampal atrophy were observed."
+   ]
   }
  ]
 }

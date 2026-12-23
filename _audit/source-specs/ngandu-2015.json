@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "We randomly assigned participants in a 1:1 ratio to a 2 year multidomain intervention (diet, exercise, cognitive training, vascular risk monitoring), or a control group (general health advice)",
+    "Between-group difference in the change of NTB total score per year was 0·022 (95% CI 0·002-0·042, p=0·030)"
+   ]
   }
  ]
 }

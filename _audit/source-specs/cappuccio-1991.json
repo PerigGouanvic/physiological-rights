@@ -6,7 +6,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "For this reason, we reviewed 19 clinical trials examining the same end-point and involving a total of 586 participants (412 of whom had essential hypertension).",
+    "oral potassium supplements significantly lower systolic blood pressure [-5.9 mmHg, -6.6 to -5.2 mmHg (mean, 95% confidence interval)]"
+   ]
   }
  ]
 }

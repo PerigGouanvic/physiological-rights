@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The effect of zinc deficiency on thymulin activity and IL-2 mRNA was seen within eight to twelve weeks of the institution of zinc-deficient diet in human volunteers",
+    "plasma zinc decreased in 24 weeks after instituting zinc-deficient diet"
+   ]
   }
  ]
 }

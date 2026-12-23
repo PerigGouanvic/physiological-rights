@@ -1,0 +1,31 @@
+{
+ "sid": "who-self-care",
+ "short": "WHO fact sheet on self-care, 2026",
+ "year": "2026",
+ "excerpts": [
+  {
+   "key": "agents",
+   "where": "Overview",
+   "anchor": "Self-care recognizes people as active agents",
+   "marks": [
+    "Self-care recognizes people as active agents in managing their own health care"
+   ]
+  },
+  {
+   "key": "examples",
+   "where": "Key facts",
+   "anchor": "Self-care interventions may include diagnostics",
+   "marks": [
+    "drugs such as over-the-counter emergency contraception or paracetamol"
+   ]
+  },
+  {
+   "key": "complement",
+   "where": "Self-care as a complement to the health system",
+   "anchor": "Self-care does not replace the health system but complements it",
+   "marks": [
+    "Self-care does not replace the health system but complements it"
+   ]
+  }
+ ]
+}

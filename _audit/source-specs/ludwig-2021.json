@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "According to the CIM, increasing fat deposition in the body-resulting from the hormonal responses to a high-glycemic-load diet-drives positive energy balance."
+   ]
   }
  ]
 }

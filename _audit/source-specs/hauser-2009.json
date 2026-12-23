@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "There were no significant differences in changes in Unified Parkinson's Disease Rating Scale (UPDRS) scores.",
+    "Preliminary efficacy data suggest the possibility of a mild symptomatic effect, but this remains to be evaluated in a larger study."
+   ]
   }
  ]
 }

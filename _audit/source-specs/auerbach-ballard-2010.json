@@ -6,7 +6,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Intravenous iron offers advantages over oral iron for the treatment of iron deficiency anemia across a wide range of disease states associated with absolute and functional iron deficiency."
+   ]
   }
  ]
 }

@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "We found no evidence that higher intakes of milk or calcium from food sources reduce fracture incidence"
+   ]
   }
  ]
 }

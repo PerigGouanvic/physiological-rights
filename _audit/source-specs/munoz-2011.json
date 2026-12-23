@@ -6,7 +6,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Increased iron requirements, limited external supply, and increased blood loss may lead to iron deficiency (ID) and iron deficiency anaemia.",
+    "The appropriate combination of different laboratory tests with an integrated algorithm will help to establish a correct diagnosis of iron overload, iron deficiency and anaemia."
+   ]
   }
  ]
 }

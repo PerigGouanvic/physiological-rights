@@ -1,0 +1,21 @@
+{
+ "sid": "govuk-ari-2020",
+ "short": "Public Health England, 1 July 2020",
+ "title": "Insufficient evidence for vitamin D preventing or treating ARTIs",
+ "authors": [
+  "Public Health England"
+ ],
+ "container": "GOV.UK",
+ "year": "2020",
+ "license": "Open Government Licence v3.0",
+ "excerpts": [
+  {
+   "key": "covid",
+   "where": "News story, NICE rapid evidence summary",
+   "anchor": "The review concluded that there is currently no evidence",
+   "marks": [
+    "currently no evidence to support taking vitamin D supplements to reduce the risk or severity of COVID-19"
+   ]
+  }
+ ]
+}

@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Western blots indicated increased (P < 0.05) Akt (Ser 473) phosphorylation in skeletal muscle from animals refed ZS diets for 3 and 6 h as compared to F animals.",
+    "Multiplex analysis indicated greater (P < 0.05) p70 S6 kinase (p70S6K) and glycogen synthase kinase 3 (GSK-3 alpha/beta) phosphorylation in livers from 6-h refed ZS animals as compared to F animals."
+   ]
   }
  ]
 }

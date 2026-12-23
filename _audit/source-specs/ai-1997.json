@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "T supplement had no favourable effects on the decreased indices mentioned above.",
+    "It suggested that the decrease of anabolism in skeletal muscle is not related to the low level of T in the rats under the condition of zinc deficiency."
+   ]
   }
  ]
 }

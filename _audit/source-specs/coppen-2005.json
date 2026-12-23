@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "On the basis of current data, we suggest that oral doses of both folic acid (800 microg daily) and vitamin B12 (1 mg daily) should be tried to improve treatment outcome in depression."
+   ]
   }
  ]
 }

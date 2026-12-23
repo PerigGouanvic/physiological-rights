@@ -11,7 +11,9 @@
    "key": "adult",
    "where": "Adults",
    "anchor": "This reasoning forms the basis of our recommended intake for adults of 1000 mg",
-   "marks": []
+   "marks": [
+    "This reasoning forms the basis of our recommended intake for adults of 1000 mg (Table 31)."
+   ]
   }
  ]
 }

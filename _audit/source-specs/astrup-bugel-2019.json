@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Studies have shown that many people with obesity have inadequate intake of iron, calcium, magnesium, zinc, copper, folate and vitamins A and B12"
+   ]
   }
  ]
 }

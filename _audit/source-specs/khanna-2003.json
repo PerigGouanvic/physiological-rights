@@ -6,7 +6,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "nanomolar concentrations of alpha-tocotrienol, but not alpha-tocopherol, block glutamate-induced death by suppressing early activation of c-Src kinase",
+    "BL15, an inhibitor of 12-LOX, prevented glutamate-induced neurotoxicity"
+   ]
   }
  ]
 }

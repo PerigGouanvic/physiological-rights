@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Addition of Pro-Hyp (200 nmol/mL) significantly increased the number of fibroblasts migrating from the skin to the plate after incubation for 72 h.",
+    "These results suggest that Pro-Hyp might stimulate the growth of fibroblasts in the skin"
+   ]
   }
  ]
 }

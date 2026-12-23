@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "breast cancer, 1.26 (1.00-1.59) with 290 cases; stroke, 1.41 (1.07-1.85) with 212 cases",
+    "7 more CHD events, 8 more strokes, 8 more PEs, and 8 more invasive breast cancers"
+   ]
   }
  ]
 }

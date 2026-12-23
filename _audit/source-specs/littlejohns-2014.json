@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "were 2.25 (95% CI: 1.23-4.13) and 1.53 (95% CI: 1.06-2.21) compared to participants with sufficient concentrations (≥50 nmol/L).",
+    "The multivariate adjusted hazard ratios for incident Alzheimer disease in participants who were severely 25(OH)D deficient and deficient compared to participants with sufficient concentrations were 2.22 (95% CI: 1.02-4.83) and 1.69 (95% CI: 1.06-2.69)."
+   ]
   }
  ]
 }

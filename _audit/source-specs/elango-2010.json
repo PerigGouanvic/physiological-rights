@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The mean and population-safe requirements in adult men were determined to be 0.93 and 1.2 g/kg/day and are 41 and 50%, respectively, higher than the current Dietary Reference Intakes recommendations",
+    "The recent Dietary Reference Intake recommendations for mean and population-safe intakes of 0.66 and 0.8 g/kg/day, respectively, of high-quality protein in adult humans are based on a meta-analysis of nitrogen balance studies"
+   ]
   }
  ]
 }

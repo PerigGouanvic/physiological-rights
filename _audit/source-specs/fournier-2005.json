@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "We assessed the risk of breast cancer associated with HRT use in 54,548 postmenopausal women"
+   ]
   }
  ]
 }

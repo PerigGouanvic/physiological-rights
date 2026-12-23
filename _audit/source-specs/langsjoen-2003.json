@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Statin-induced CoQ10 depletion is well documented in animal and human studies with detrimental cardiac consequences in both animal models and human trials.",
+    "As physicians, it is our duty to be absolutely certain that we are not inadvertently doing harm to our patients by creating a wide-spread deficiency of a nutrient critically important for normal heart function."
+   ]
   }
  ]
 }

@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Compared with TEE, participants under-reported EI by 25 % (95 % limits of agreement -73 % to +68 %) in the first recall, 22 % (-61 % to +41 %) for average of first two, and 25 % (-60 % to +28 %) for first three recalls."
+   ]
   }
  ]
 }

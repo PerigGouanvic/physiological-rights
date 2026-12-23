@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "B vitamins stabilized executive function (CLOX) relative to placebo (P = 0.015).",
+    "There was significant benefit of B-vitamin treatment among participants with baseline homocysteine above the median (11.3 µmol/L) in global cognition (Mini Mental State Examination, P < 0.001)"
+   ]
   }
  ]
 }

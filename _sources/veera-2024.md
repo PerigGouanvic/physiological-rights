@@ -1,0 +1,37 @@
+---
+sid: "veera-2024"
+title: "A transcriptional regulatory mechanism of genes in the tricarboxylic acid cycle in the heart"
+short: "Veera et al., 2024"
+authors:
+  - "Samta Veera"
+  - "Fan Tang"
+  - "Youssef Mourad"
+  - "Samuel Kim"
+  - "Tong Liu"
+  - "Hong Li"
+  - "Yunjue Wang"
+  - "Junco S Warren"
+  - "Jiyeon Park"
+  - "Carter Van"
+  - "Junichi Sadoshima"
+  - "Shin-Ichi Oka"
+container: "The Journal of biological chemistry"
+year: "2024"
+volume: "300"
+issue: "9"
+pages: "107677"
+doi: "10.1016/j.jbc.2024.107677"
+pmid: "39151728"
+pmcid: "PMC11415578"
+license: "cc by"
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "eight"
+    where: "Results"
+    marks:
+      - "There are eight enzymes composed of 14 genes in the TCA cycle (Fig. 1A)."
+    paras:
+      - "There are eight enzymes composed of 14 genes in the TCA cycle (Fig. 1A)."
+---

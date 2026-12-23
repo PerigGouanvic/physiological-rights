@@ -6,7 +6,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "these neurons break down their choline-phospholipids more rapidly than they can synthesize them"
+   ]
   }
  ]
 }

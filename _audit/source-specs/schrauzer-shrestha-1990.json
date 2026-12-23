@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "the incidence rates of suicide, homicide, and rape are significantly higher in counties whose drinking water supplies contain little or no lithium than in counties with water lithium levels ranging from 70-170 micrograms/L",
+    "Using data for 27 Texas counties from 1978-1987"
+   ]
   }
  ]
 }

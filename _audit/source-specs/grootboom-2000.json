@@ -1,0 +1,23 @@
+{
+ "sid": "grootboom-2000",
+ "short": "Grootboom, Constitutional Court of South Africa, 2000",
+ "excerpts": [
+  {
+   "key": "reasonable",
+   "where": "Paragraph 42",
+   "anchor": "[42] The state is required to take reasonable",
+   "marks": [
+    "The state is obliged to act to achieve the intended result, and the legislative measures will invariably have to be supported by appropriate, well-directed policies and programmes implemented by the executive."
+   ],
+   "to": "must be reasonable both in their conception and their implementation."
+  },
+  {
+   "key": "holding",
+   "where": "Paragraph 95",
+   "anchor": "[95] Neither section 26 nor section 28",
+   "marks": [
+    "fell short of the obligations imposed upon the state by section 26(2) in that it failed to provide for any form of relief to those desperately in need of access to housing"
+   ]
+  }
+ ]
+}

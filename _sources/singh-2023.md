@@ -72,6 +72,9 @@ verified: "2026-12-02"
 excerpts:
   - key: "lifespan"
     where: "Results"
+    marks:
+      - "Regardless of their sex, taurine-fed mice survived longer than control mice"
+      - "The median lifespan increase was 10 to 12%, and life expectancy at 28 months increased by 18 to 25%"
     paras:
       - "To determine whether the observed drop in taurine concentration contributes to aging, we orally administered control solution or taurine at 1000 mg/kg body weight (BW) (T1000), once daily at 10:00 h, to 14-month-old (middle-aged) C57Bl/6J WT female and male mice, until the end of their life. The dose and frequency of taurine administration was selected based on a pilot study, which showed that when given once daily to middle-aged WT mice, this regimen increased the peak blood taurine concentrations to baseline concentrations in young (4-week-old) mice (See supplementary materials and methods, and Fig. S1 # A through D for a description of these studies). Regardless of their sex, taurine-fed mice survived longer than control mice (Fig. 1D and E). The median lifespan increase was 10 to 12%, and life expectancy at 28 months increased by 18 to 25% (Fig. 1D and E). Median lifespan estimates for control female and male mice were consistent in two independent cohorts (females: 871 to 885 days; males: 785 to 815 days). In these experiments, both control and taurine-fed mice had ad libitum access to the same chow (Teklad Irradiated 18% protein and 6% fat diet-2918). Thus, the improved survival of taurine-fed mice was not a consequence of low survival of control animals or differences in diet. Collectively, these results indicate that taurine deficiency is a driver of aging in mice as its reversal increases lifespan."
 ---

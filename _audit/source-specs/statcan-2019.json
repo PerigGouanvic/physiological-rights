@@ -1,0 +1,14 @@
+{
+ "sid": "statcan-2019",
+ "short": "Statistics Canada, 2019",
+ "excerpts": [
+  {
+   "key": "supplements",
+   "where": "Vitamin D",
+   "anchor": "Nearly one-third (31%) of Canadians reported",
+   "marks": [
+    "Nearly one-third (31%) of Canadians reported taking at least one supplement containing vitamin D"
+   ]
+  }
+ ]
+}

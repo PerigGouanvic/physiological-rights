@@ -30,6 +30,9 @@ verified: "2026-12-02"
 excerpts:
   - key: "abstract"
     where: "Abstract (full text not consulted)"
+    marks:
+      - "We found that circulating taurine concentrations increased or remained unchanged with age in three geographically distinct human cohorts as well as in nonhuman primates and mice when measured longitudinally"
+      - "Our results suggest that changes in circulating taurine are not a universal feature of aging"
     paras:
       - "Low circulating taurine concentrations have been proposed as a driver of the aging process. We found that circulating taurine concentrations increased or remained unchanged with age in three geographically distinct human cohorts as well as in nonhuman primates and mice when measured longitudinally (repeatedly in the same population) or cross-sectionally (sampling distinct populations at various ages). Moreover, considerable variability was observed in associations between taurine and age-related changes in health outcomes pertaining to gross motor function and energy homeostasis. Our results suggest that changes in circulating taurine are not a universal feature of aging and that its pleiotropic effects may be dependent on the temporal and physiological context of each individual."
 ---
