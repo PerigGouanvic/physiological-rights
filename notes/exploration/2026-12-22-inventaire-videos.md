@@ -663,7 +663,12 @@ Rien n'a été modifié. À reporter dans le chantier de vérification si Perig 
 - 14d. Pas de voix de Perig : les vidéos doivent fonctionner sans narration.
 - 14e. Ton des remarques sur le site : garder les proportions. Un détail qui ne touche pas l'argument se signale comme un détail (retour de Perig sur 12a).
 
+- 14f. Apparence : la planche de manuel (`video-style/planche-magnesium-essai-1.png`), « très bien ».
+- 14g. Public large ; ton du petit texte sur le magnésium.
+- 14h. Musique discrète, que Perig doit pouvoir changer.
+- 14i. Les scripts partent des phrases et des images du site, avec le passage source pour chaque phrase. Les objections de Claude n'y entrent pas.
+
 ## 15. À discuter
 
-- 15a. L'apparence, le rythme, le son, la fin commune à toutes les vidéos, puis le script de la première.
-- 15b. La première série (1e) et le pilote (1f).
+- 15a. Le script du magnésium (`video-style/script-magnesium.md`), à valider avant fabrication.
+- 15b. La première série (1e), et une fin commune à toutes les vidéos.
