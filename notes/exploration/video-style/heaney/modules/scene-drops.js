@@ -1,0 +1,5 @@
+const { seg, eo, eio } = kit;
+kit.scene('drops', {
+  init(kit) { this.p = W.plant(kit, 'drp', 3); this.g = W.glass(kit, 'drg', 1.15); this.D = W.draw(kit, 'drops', '', W.floor(kit, 1378) + [0, 1, 2].map(() => W.drop('dr-d')).join('') + this.p.svg + this.g.svg); this.p.bind(this.D.root); this.g.bind(this.D.root); this.d = this.D.q('dr-d'); this.s = W.say(kit, [['This one is dry.', .1, 2.9], ['Three drops:', 3.1, 6.6], ['Three drops: nothing.', 6.6]]); },
+  render(t, kit) { this.s(t); const T = kit.start + t, a = -80 * eio(seg(t, 1.6, 3)) * (1 - eio(seg(t, 6, 7))); const lip = this.g.set(420, 730, a, .16); this.d.forEach((e, i) => { const t0 = 3.3 + i * .95, k = seg(t, t0, t0 + .5), f = seg(t, t0 - .35, t0); e.style.opacity = t > t0 - .35 && k < 1 ? 1 : 0; W.at(e, lip[0] - 2, lip[1] + 12 + k * k * (1120 - lip[1]), 0, .4 + .7 * f); }); this.p.set(T, { x: 340, y: 1160, s: 1.24, d: 1 - .015 * Math.sin(seg(t, 3.8, 5) * 9), wet: .03 + .015 * [0, 1, 2].filter(i => t > 3.8 + i * .95).length, sap: .05 }); },
+});

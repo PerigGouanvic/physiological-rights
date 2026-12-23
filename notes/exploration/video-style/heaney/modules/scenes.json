@@ -1,0 +1,196 @@
+{
+"v": 1,
+"stage": "final",
+"prompt": "2",
+"lang": "en",
+"look": "The textbook plate comes alive: ink engraving on cream paper, one green for water and life",
+"palettes": [
+[
+"#F5F2EC",
+"#1C1A16",
+"#40916C",
+"#2D6A4F",
+"#C9922E"
+]
+],
+"theirs": 1,
+"brand": "given",
+"width": 1080,
+"height": 1920,
+"fps": 30,
+"background": "#F5F2EC",
+"fonts": {
+"serif": {
+"family": "Cormorant Garamond",
+"files": [
+{
+"file": "cormorant-500.woff2",
+"weight": 500
+},
+{
+"file": "cormorant-600.woff2",
+"weight": 600
+},
+{
+"file": "cormorant-500i.woff2",
+"weight": 500,
+"style": "italic"
+},
+{
+"file": "cormorant-600i.woff2",
+"weight": 600,
+"style": "italic"
+}
+],
+"or": "fraunces"
+}
+},
+"scenes": [
+{
+"id": "ask",
+"name": "ask",
+"dur": 11.8,
+"desc": "ask"
+},
+{
+"id": "zero",
+"name": "zero",
+"dur": 12.8,
+"enter": "fade",
+"desc": "zero"
+},
+{
+"id": "three",
+"name": "three",
+"dur": 11.8,
+"enter": "fade",
+"desc": "three"
+},
+{
+"id": "full",
+"name": "full",
+"dur": 8.9,
+"enter": "fade",
+"desc": "full"
+},
+{
+"id": "cal",
+"name": "cal",
+"dur": 8.9,
+"enter": "fade",
+"desc": "cal"
+},
+{
+"id": "vda",
+"name": "vda",
+"dur": 9.6,
+"enter": "fade",
+"desc": "vda"
+},
+{
+"id": "vdb",
+"name": "vdb",
+"dur": 6.6,
+"enter": "fade",
+"desc": "vdb"
+},
+{
+"id": "vdc",
+"name": "vdc",
+"dur": 7.4,
+"enter": "fade",
+"desc": "vdc"
+},
+{
+"id": "drops",
+"name": "drops",
+"dur": 8.9,
+"enter": "fade",
+"desc": "drops"
+},
+{
+"id": "whi",
+"name": "whi",
+"dur": 8.8,
+"enter": "fade",
+"desc": "whi"
+},
+{
+"id": "curve",
+"name": "curve",
+"dur": 12.0,
+"enter": "fade",
+"desc": "curve"
+},
+{
+"id": "glass",
+"name": "glass",
+"dur": 38.4,
+"enter": "fade",
+"desc": "glass"
+},
+{
+"id": "irona",
+"name": "irona",
+"dur": 14.7,
+"enter": "fade",
+"desc": "irona"
+},
+{
+"id": "ironb",
+"name": "ironb",
+"dur": 7.3,
+"enter": "fade",
+"desc": "ironb"
+},
+{
+"id": "bone",
+"name": "bone",
+"dur": 8.9,
+"enter": "fade",
+"desc": "bone"
+},
+{
+"id": "btwo",
+"name": "btwo",
+"dur": 11.8,
+"enter": "fade",
+"desc": "btwo"
+},
+{
+"id": "every",
+"name": "every",
+"dur": 14.8,
+"enter": "fade",
+"desc": "every"
+},
+{
+"id": "hund",
+"name": "hund",
+"dur": 8.8,
+"enter": "fade",
+"desc": "hund"
+},
+{
+"id": "tell",
+"name": "tell",
+"dur": 6.0,
+"enter": "fade",
+"desc": "tell"
+},
+{
+"id": "read",
+"name": "read",
+"dur": 8.9,
+"enter": "fade",
+"desc": "read"
+},
+{
+"id": "end",
+"name": "end",
+"dur": 22.5,
+"enter": "fade",
+"desc": "end"
+}
+]
+}
