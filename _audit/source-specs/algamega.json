@@ -8,5 +8,37 @@
  "container": "algamega.net",
  "url": "https://www.algamega.net/en/",
  "note": "Manufacturer's site.",
- "excerpts": []
+ "license": "© Chambio Co., Ltd. Excerpts quoted for commentary.",
+ "excerpts": [
+  {
+   "key": "dha-epa",
+   "where": "Home page, “Vegan Fish Oil” Must Come with DHA and EPA!",
+   "anchor": "most of the edible algae can only produce DHA",
+   "marks": [
+    "most of the edible algae can only produce DHA, but not EPA"
+   ],
+   "from": "However, most of the edible",
+   "to": "but not EPA."
+  },
+  {
+   "key": "product",
+   "where": "Home page, “Vegan Fish Oil” Must Come with DHA and EPA!",
+   "anchor": "We offer an algae oil",
+   "marks": [
+    "an algae oil that can produce both DHA and EPA"
+   ],
+   "from": "We offer an algae oil",
+   "to": "replace fish oil."
+  },
+  {
+   "key": "softgel",
+   "where": "Home page, Algae Oil Vegan Softgel (part of a sentence)",
+   "anchor": "plant-based softgel",
+   "marks": [
+    "further capsuled with plant-based softgel"
+   ],
+   "from": "the oil form of Algamega",
+   "to": "plant-based softgel"
+  }
+ ]
 }
