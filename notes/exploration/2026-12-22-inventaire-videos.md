@@ -682,3 +682,5 @@ Rien n'a été modifié. À reporter dans le chantier de vérification si Perig 
 - 16e. V18 (*The Textbook Body*) : premier montage validé sans changement par Perig le 23 décembre (« Tout est parfait, y compris le choix de la musique »). Le verdict « it does not work » reste.
 - 16f. Musique : le même morceau peut servir à plusieurs vidéos (« c'est l'essence même de ce qu'on voit sur les rs »).
 - 16g. Méthode qui a marché : montrer l'idée en vidéo, Perig premier spectateur, plutôt que discuter d'images décrites par écrit.
+- 16h. V79 (*God Does Not Fund Research*) : premier montage validé par Perig le 23 décembre (« c'est un slam dunk. Je suis ému »). Musique : Paragliders, « Paraglide » (Humate remix). Page corrigée (bleuet, INRS). Avant publication : confirmer à la source la liste des pays et les dates des lois sur les médicaments orphelins.
+- 16i. Quatre vidéos prêtes : V1, V55, V18, V79.
