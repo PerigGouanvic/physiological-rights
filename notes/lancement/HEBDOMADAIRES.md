@@ -24,7 +24,7 @@ Dans les scripts : le nombre entre parenthèses est la durée de la scène. Le t
 
 ## H1. Same Blood, Six Laboratories (environ 45 s) · inventaire V10
 
-État : à faire.
+État : montrée, muette, le 23 décembre 2026. Film : `video-style/h1-same-blood/`.
 Page : `_rights/vitamin-d.md`, l. 119. Source : `_sources/binkley-2004.md`, résumé.
 
 1. (5) “Ten healthy adults give blood.”
@@ -45,7 +45,7 @@ Attention : les « 17 % contre 90 % » de la page viennent de femmes différente
 
 ## H2. The Rat That Makes More (environ 60 s) · idée née de Burns 1954
 
-État : à faire. Perig : « très très très intéressant ».
+État : montrée, muette, le 23 décembre 2026. Film : `video-style/h2-the-rat/`. Perig : « très très très intéressant ».
 Page : `_did-you-know/vitamin-c-humans-among-few-mammals-not-synthesizing.md`. Source : `_sources/burns-1954.md`, texte intégral lu.
 
 1. (5) “A rat makes its own vitamin C.”
@@ -70,7 +70,7 @@ Attention : trois rats sous Chloretone, deux sous pentobarbital, quatre normaux 
 
 ## H3. The Missing Letter (environ 45 s) · V21
 
-État : à faire.
+État : montrée, muette, le 23 décembre 2026. Film : `video-style/h3-missing-letter/`.
 Page : `_critique/one-missing-letter.md`, l. 28 à 46. Source : `_sources/melendez-hevia-2009.md`, résumé.
 
 1. (6) “You have a full rack of letters. You need one more.”
