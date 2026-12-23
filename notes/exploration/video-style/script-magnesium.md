@@ -1,6 +1,10 @@
 # Script de la vidéo Magnésium (V1), version 1, 23 décembre 2026
 
-Refait à partir de `_rights/magnesium.md`. Environ 40 secondes, vertical, sans voix, musique discrète. Pas encore validé par Perig.
+Refait à partir de `_rights/magnesium.md`. Vertical, sans voix, musique discrète. Validé par Perig le 23 décembre 2026.
+
+- Première version fabriquée : https://claude.ai/artifact/RtA1TBnjfmjPBFE9ckUzpy (57 secondes, code dans `magnesium/modules/`).
+- Deux musiques : piano feutré (`score.js`), cordes (`score-2.js`).
+- À venir : la capture de l'étude par Perig (PMID 3953355), à téléverser sous le nom `study.png` ; elle remplace alors la fiche dessinée de la scène `study`.
 
 1. **Your magnesium test came back normal.**
    Image : le rapport de laboratoire. Source : l. 51, « show a "normal" result on their blood test ».
@@ -16,7 +20,7 @@ Refait à partir de `_rights/magnesium.md`. Environ 40 secondes, vertical, sans 
    Image : le bassin baisse, le robinet coule pareil. Source : l. 51, « draws on its bone and muscle reserves to refill the tap ».
 7. **You can be profoundly deficient and still test normal.**
    Image : bassin presque vide, tampon NORMAL. Source : l. 51, « profoundly deficient […] and yet show a "normal" result ».
-8. **In 104 cardiac care patients, 53% were low inside their blood cells. The standard test found 7.7%.**
+8. **For example, in a study of 104 cardiac care patients, 53% were low inside their blood cells. The standard test found 7.7%.**
    Image : 104 petits tubes ; 55 se vident, puis 8 seulement sont cochés. Source : l. 59.
 9. **The tap is open, the pool is empty.**
    Image : retour au bassin. Source : `_rights/vitamin-c.md`, l. 98, « the tap is open, the pool is empty ».

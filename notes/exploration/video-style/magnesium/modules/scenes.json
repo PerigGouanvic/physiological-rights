@@ -1,0 +1,14 @@
+{"v":1,"stage":"final","prompt":"2","lang":"en","look":"The textbook plate comes alive: ink engraving on cream paper, wavering hand-drawn lines, oblique hatching, one green for the water","palettes":[["#F5F2EC","#1C1A16","#40916C","#2D6A4F"]],"theirs":1,"brand":"given","width":1080,"height":1920,"fps":30,"background":"#F5F2EC",
+"fonts":{"serif":{"family":"Cormorant Garamond","files":[{"file":"cormorant-500.woff2","weight":500},{"file":"cormorant-600.woff2","weight":600},{"file":"cormorant-500i.woff2","weight":500,"style":"italic"},{"file":"cormorant-600i.woff2","weight":600,"style":"italic"}],"or":"fraunces"}},
+"scenes":[
+{"id":"report","name":"The report","dur":4.5,"desc":"A laboratory report on paper; the magnesium line is highlighted and reads normal."},
+{"id":"pool","name":"Pool and tap","dur":4.5,"enter":"fade","desc":"An engraved pool draws itself in section, fills with water, and a tiny tap starts to run into a tube."},
+{"id":"names","name":"What they are","dur":6,"desc":"Cells, bones and muscles are written on the pool, blood beside the tube."},
+{"id":"one","name":"Less than 1%","dur":4.5,"desc":"99% stands on the pool, less than 1% beside the tube."},
+{"id":"test","name":"The test","dur":4.5,"desc":"The view goes close to the tube; a green frame marks it as the serum magnesium test."},
+{"id":"drain","name":"Refilling the tap","dur":6,"desc":"The tube dips, then refills while the pool falls and leaves its marks on the walls."},
+{"id":"normal","name":"Still normal","dur":4.5,"desc":"The pool is almost empty; a stamp lands beside the tube: NORMAL."},
+{"id":"study","name":"The study","dur":4.5,"enter":"fade","desc":"The first page of a 1986 study in the American Heart Journal."},
+{"id":"counts","name":"104 patients","dur":7.5,"desc":"104 small tubes; 55 fall low, then all refill but the 8 that the standard test found."},
+{"id":"empty","name":"Tap open","dur":4.5,"enter":"fade","desc":"Back to the nearly empty pool, the tap still running."},
+{"id":"right","name":"The right","dur":6,"desc":"The pool fills again under the words Right to Adequate Magnesium Levels and the site's address."}]}
