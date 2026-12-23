@@ -1,6 +1,6 @@
 # Vidéo vitamine C (V55) : script, version 2 (23 décembre 2026)
 
-Validé par Perig, avec sa phrase de fin (9). Vidéo fabriquée : 2 min 30, code dans `vitamine-c/`. Remarques de Perig intégrées : ce que le foie fabrique arrive directement dans le sang ; les grands singes (Milton) ; l'apport continu limite les pertes.
+Validé par Perig, avec sa phrase de fin (9). Vidéo fabriquée, code dans `vitamine-c/`. Deuxième montage : 2 min 53. Remarques de Perig intégrées : ce que le foie fabrique arrive directement dans le sang ; les grands singes (Milton) ; l'apport continu limite les pertes.
 
 1. Almost every mammal makes its own vitamin C. (*Did you know*, l. 17)
 2. The liver sends it straight into the blood, like a slow drip. (idée de Perig)
@@ -12,6 +12,16 @@ Validé par Perig, avec sa phrase de fin (9). Vidéo fabriquée : 2 min 30, code
 8. Our recommended intake is 75 to 90 milligrams. (*Did you know*, l. 17)
 9. It is calibrated to prevent scurvy, not to match what the body would produce on its own, or what our ancestors ate, and our cousins still eat. (*Did you know*, l. 17 ; fin de Perig ; Milton p. 492 pour les ancêtres)
 10. physiological-rights.org
+
+## Ajout du 23 décembre : le foie et l'intestin
+
+Remarque de Perig : l'image qui aligne la chèvre, le grand singe et nous laissait croire qu'un gramme fabriqué et un gramme mangé se valent. Trois changements :
+
+- Scène « cross » : « What the liver makes goes straight into the blood. What we swallow must first cross the gut. »
+- Scène « peak » : « The same dose peaks 6 times higher when it skips the gut. » Padayatty 2004, résumé : 1,25 g, 885 µmol/L par la veine, 135 par la bouche.
+- Scène « ours » : « A gram from the liver is not a gram from the plate. » Une ligne sépare « into the blood » de « through the gut ». La part perdue dessinée (un tiers) vient de Yung 1981, chez l'humain ; personne ne l'a mesurée chez le gorille, à notre connaissance.
+
+Musique : Mo-Tune, « Infinite Climax », de 2:42 à 5:35. Première montée (3:30) sur PRIMATES / INCAPABLE ; deuxième (4:19) sur « What we swallow must first cross the gut ».
 
 ## Chiffres relus dans les textes
 
