@@ -89,6 +89,10 @@ Vérifié dans les textes (PDF ou HTML officiels ou bibliothèque du Minnesota),
 - **En cours** : la FDA propose de réviser quatre de ces nutriments (Federal Register, 2 novembre 2026, 2026-22273).
 - **Limite à dire** : ce sont des planchers de population pour une formule industrielle, pas le besoin d'une personne. C'est là que la singularité redevient le critère de lecture.
 
+### Suite (24 décembre 2026)
+
+Perig : « c'est clos et c'est parfait pour la vidéo », puis « La liste comme eureka... mais physiological aussi ! Ce sont les deux côtés d'une même pièce. » `draft.md` est réécrit sur ce plan, titre de travail *Where Is the List?*. Le premier jet reste dans `draft-1.md`.
+
 ## 7. Pages voisines
 
 `_critique/no-universal-good-food.md`, `_critique/balanced-diet-ambiguities.md`, `_definitions/beyond-right-to-food.md`, `_definitions/the-instruments-already-exist.md`, `_definitions/deficiency-function-by-function.md`, `_inbox/healthy-plates/` (« “Sain” se dit de l'assiette, pas de la personne »).

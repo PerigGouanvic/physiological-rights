@@ -1,0 +1,140 @@
+{
+"v": 1,
+"stage": "final",
+"prompt": "2",
+"lang": "en",
+"look": "The textbook plate comes alive: ink engraving on cream paper, one green for water and life, gold for the coin",
+"palettes": [
+[
+"#F5F2EC",
+"#1C1A16",
+"#40916C",
+"#2D6A4F",
+"#C9922E"
+]
+],
+"theirs": 1,
+"brand": "given",
+"width": 1080,
+"height": 1920,
+"fps": 30,
+"background": "#F5F2EC",
+"fonts": {
+"serif": {
+"family": "Cormorant Garamond",
+"files": [
+{
+"file": "cormorant-500.woff2",
+"weight": 500
+},
+{
+"file": "cormorant-600.woff2",
+"weight": 600
+},
+{
+"file": "cormorant-500i.woff2",
+"weight": 500,
+"style": "italic"
+},
+{
+"file": "cormorant-600i.woff2",
+"weight": 600,
+"style": "italic"
+}
+],
+"or": "fraunces"
+}
+},
+"scenes": [
+{
+"id": "plate",
+"name": "plate",
+"dur": 7,
+"desc": "plate"
+},
+{
+"id": "pages",
+"name": "pages",
+"dur": 12,
+"desc": "pages",
+"enter": "fade"
+},
+{
+"id": "doors",
+"name": "doors",
+"dur": 38,
+"desc": "doors",
+"enter": "fade"
+},
+{
+"id": "guides",
+"name": "guides",
+"dur": 23,
+"desc": "guides",
+"enter": "fade"
+},
+{
+"id": "same",
+"name": "same",
+"dur": 17,
+"desc": "same",
+"enter": "fade"
+},
+{
+"id": "house",
+"name": "house",
+"dur": 10,
+"desc": "house",
+"enter": "fade"
+},
+{
+"id": "bottle",
+"name": "bottle",
+"dur": 29,
+"desc": "bottle",
+"enter": "fade"
+},
+{
+"id": "gone",
+"name": "gone",
+"dur": 13.5,
+"desc": "gone",
+"enter": "fade"
+},
+{
+"id": "grow",
+"name": "grow",
+"dur": 7,
+"desc": "grow",
+"enter": "fade"
+},
+{
+"id": "body",
+"name": "body",
+"dur": 17,
+"desc": "body",
+"enter": "fade"
+},
+{
+"id": "zoom",
+"name": "zoom",
+"dur": 18.5,
+"desc": "zoom",
+"enter": "fade"
+},
+{
+"id": "coin",
+"name": "coin",
+"dur": 22,
+"desc": "coin",
+"enter": "fade"
+},
+{
+"id": "end",
+"name": "end",
+"dur": 20,
+"desc": "end",
+"enter": "fade"
+}
+]
+}

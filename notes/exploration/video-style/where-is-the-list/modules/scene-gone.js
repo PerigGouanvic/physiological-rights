@@ -1,0 +1,5 @@
+const { seg, eo, eio } = kit;
+kit.scene('gone', {
+  init(kit) { kit.stage.append(kit.h(W.paper(kit, 'gone')), kit.h('<div class="art">' + W.sheet30('gl', 70, 600, 880) + '</div>')); const q = c => [...kit.stage.querySelectorAll('.' + c)]; this.p = q('gl')[0]; this.r = q('gl-r'); this.s = W.say(kit, [['Why a law? Because once, a name was missing.', .1, 5], ['Chloride, 1979. Babies fell ill.', 5.2, 9.9], ['In 1980, the list became law.', 10.1]]); W.src(kit, 'The Infant Formula Act (doi:10.1016/j.advnut.2025.100583)', 1480); },
+  render(t) { t /= W.K; this.s(t); this.p.style.opacity = eo(seg(t, 0, .6)); const g = eio(seg(t, 1.6, 2.4)) * (1 - eio(seg(t, 10.4, 11.2))), b = eo(seg(t, 10.4, 11.4)); this.r.forEach((e, i) => { const c = i === 29; e.style.opacity = c ? 1 - .93 * g * (1 - .75 * eo(seg(t, 5.2, 6)) ) : 1 - .55 * eo(seg(t, 1.6, 2.6)) * (1 - b); if (c) { e.style.color = t > 5 && t < 10.5 ? '#A33B2A' : b > 0 ? 'var(--accent)' : 'inherit'; e.style.textDecoration = t > 5.2 && t < 10.6 ? 'line-through' : 'none'; } }); },
+});
