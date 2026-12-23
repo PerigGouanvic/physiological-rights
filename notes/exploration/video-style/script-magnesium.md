@@ -2,9 +2,10 @@
 
 Refait à partir de `_rights/magnesium.md`. Vertical, sans voix, musique discrète. Validé par Perig le 23 décembre 2026.
 
-- Première version fabriquée : https://claude.ai/artifact/RtA1TBnjfmjPBFE9ckUzpy (57 secondes, code dans `magnesium/modules/`).
-- Deux musiques : piano feutré (`score.js`), cordes (`score-2.js`).
-- À venir : la capture de l'étude par Perig (PMID 3953355), à téléverser sous le nom `study.png` ; elle remplace alors la fiche dessinée de la scène `study`.
+- Vidéo en ligne : https://claude.ai/artifact/RtA1TBnjfmjPBFE9ckUzpy (60 secondes, code dans `magnesium/modules/`, images et polices dans `magnesium/assets/`).
+- La capture de l'étude (ScienceDirect, faite par Perig le 23 décembre) est en place ; `magnesium/study-image.py` la met en forme de feuille.
+- Musiques dans l'outil : piano feutré (`score.js`), cordes (`score-2.js`).
+- L'outil n'accepte pas de fichier de musique. Pour en mettre un, `magnesium/export-mp4.mjs` dessine les images, puis ffmpeg assemble le MP4 avec le morceau. Version de Perig : Pablo Gargano, « Holding You Tight », à partir de 2 min 30, fondu à l'entrée et à la sortie. Ni le morceau ni le MP4 ne sont dans le dépôt (droits d'auteur).
 
 1. **Your magnesium test came back normal.**
    Image : le rapport de laboratoire. Source : l. 51, « show a "normal" result on their blood test ».

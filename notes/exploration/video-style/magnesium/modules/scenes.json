@@ -8,7 +8,7 @@
 {"id":"test","name":"The test","dur":4.5,"desc":"The view goes close to the tube; a green frame marks it as the serum magnesium test."},
 {"id":"drain","name":"Refilling the tap","dur":6,"desc":"The tube dips, then refills while the pool falls and leaves its marks on the walls."},
 {"id":"normal","name":"Still normal","dur":4.5,"desc":"The pool is almost empty; a stamp lands beside the tube: NORMAL."},
-{"id":"study","name":"The study","dur":4.5,"enter":"fade","desc":"The first page of a 1986 study in the American Heart Journal."},
+{"id":"study","name":"The study","dur":7.5,"enter":"fade","desc":"The abstract of a 1986 study in the American Heart Journal; the two results are marked in green."},
 {"id":"counts","name":"104 patients","dur":7.5,"desc":"104 small tubes; 55 fall low, then all refill but the 8 that the standard test found."},
 {"id":"empty","name":"Tap open","dur":4.5,"enter":"fade","desc":"Back to the nearly empty pool, the tap still running."},
 {"id":"right","name":"The right","dur":6,"desc":"The pool fills again under the words Right to Adequate Magnesium Levels and the site's address."}]}
