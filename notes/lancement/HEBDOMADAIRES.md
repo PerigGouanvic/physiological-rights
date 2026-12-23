@@ -24,7 +24,7 @@ Dans les scripts : le nombre entre parenthèses est la durée de la scène. Le t
 
 ## H1. Same Blood, Six Laboratories (environ 45 s) · inventaire V10
 
-État : à faire.
+État : montrée, muette, le 23 décembre 2026. Film : `video-style/h1-same-blood/`.
 Page : `_rights/vitamin-d.md`, l. 119. Source : `_sources/binkley-2004.md`, résumé.
 
 1. (5) “Ten healthy adults give blood.”

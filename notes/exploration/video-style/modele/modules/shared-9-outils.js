@@ -17,3 +17,8 @@ W.slip = (id, x, y, w, title, rows, rh = 104, fs = 50) => '<div class="' + id + 
 W.trace = (kit, id, [x, y, w, h], f, sw = 7, c = 'main') => { const R = kit.rng(7), N = 160, P = Array.from({ length: N + 1 }, (_, i) => [x + w * i / N, y + h * (1 - f(i / N)) + (R() - .5) * 2.4]);
   return { svg: '<path class="' + id + '" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="' + sw + '" style="stroke:var(--' + c + ')"/>', bind(root) { this.p = root.querySelector('.' + id); return this; },
     set(p) { const n = Math.round(N * p); this.p.setAttribute('d', n ? 'M' + P.slice(0, n + 1).map(q => q.map(v => v.toFixed(1)).join(' ')).join('L') : ''); return P[n]; } }; };
+
+// ouvre le battant d'une porte de W.door (classe <id>-f) : p = 0 fermée, 1 ouverte
+W.ajar = (leaf, p) => leaf.setAttribute('transform', 'translate(-115 0) scale(' + (1 - .93 * p).toFixed(4) + ' 1) translate(115 0)');
+// la dernière scène : titre, adresse du site, dessin. Rend ce que rend W.draw ; appeler .fin(t) dans render
+W.fin = (kit, title, svg, more = '') => { const D = W.draw(kit, 'fin', '<h2 class="line">' + title + '</h2><p class="site">physiological-rights.org</p>', svg, more); D.fin = t => { W.show(D.lines[0], kit.eo(kit.seg(t, .15, .6))); W.show(D.lines[1], kit.eo(kit.seg(t, .7, 1.2))); }; return D; };
