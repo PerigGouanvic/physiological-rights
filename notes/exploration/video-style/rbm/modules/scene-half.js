@@ -1,0 +1,9 @@
+const { seg, eo, eio } = kit;
+kit.scene('half', {
+  init(kit) { this.r = W.trial(kit, 'ha'); this.G = Array.from({ length: 10 }, (_, i) => W.glass(kit, 'hg' + i + '_', .52)); this.F = Array.from({ length: 5 }, (_, i) => W.stream('hf' + i + '_')); this.D = W.draw(kit, 'half', '', this.F.map(f => f.svg).join('') + this.r.svg + this.G.map((g, i) => '<g class="ha-g">' + g.svg + (i > 4 ? '' : '') + '</g>').join('')); this.r.bind(this.D.root); this.G.forEach(g => g.bind(this.D.root)); this.F.forEach(f => f.bind(this.D.root)); this.g = this.D.q('ha-g');
+    // the glasses of the second row only look full: hatched, not filled
+    this.G.slice(5).forEach((g, i) => { g.i.innerHTML = Array.from({ length: 15 }, (_, k) => '<path d="M-90 ' + (4 + k * 13) + 'L90 ' + (-14 + k * 13) + '" stroke-width="2.6" style="stroke:var(--main)" opacity=".55"/>').join('') + '<path d="M-90 0H90" stroke-width="4" style="stroke:var(--main)"/>'; });
+    this.s = W.say(kit, [['Half get water.', .1, 6.9], ['Half get a glass that only looks full.', 7.11, 13.9], ['It works.', 14.22, 17.6], ['And half of them stay dry.', 17.78]]); },
+  render(t, kit) { this.s(t); const T = kit.start + t; for (let i = 0; i < 10; i++) { const [x, y] = W.row(i), up = i < 5, a0 = (up ? .6 : 7.4) + (i % 5) * W.BEAT, k = eo(seg(t, a0, a0 + .5)), v = up ? 1 - seg(t, a0 + 1.3, a0 + 4) : 1, an = -(60 + 36 * (1 - v)) * eio(seg(t, a0 + .7, a0 + 1.4)) * (1 - eio(seg(t, a0 + 4, a0 + 4.7))) * (up ? 1 : 0) - (up ? 0 : 34 * Math.sin(Math.PI * eio(seg(t, a0 + .9, a0 + 4)))), out = 1 - eo(seg(t, a0 + 4.8, a0 + 5.5));
+      const lip = this.G[i].set(x + 82, y - 232, an, v); this.g[i].style.opacity = k * out; if (up) this.F[i].set(T, lip, x + 14, y - 6, seg(t, a0 + 1.15, a0 + 1.4), seg(t, a0 + 3.9, a0 + 4.1)); const r = up ? eo(seg(t, a0 + 2.6, a0 + 6.6)) : 0; this.r.set(T, i, up ? { d: 1 - r, wet: .05 + .85 * seg(t, a0 + 1.4, a0 + 4), sap: .05 + .95 * eio(seg(t, a0 + 2.6, a0 + 9)) } : {}); } },
+});

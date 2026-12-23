@@ -1,0 +1,6 @@
+const { seg, eo, eio } = kit;
+kit.scene('notop', {
+  init(kit) { this.p = W.plant(kit, 'ntp', 7); this.g = W.glass(kit, 'ntg', 2.1); let m = ''; for (let i = 0; i < 9; i++) { const y = 1330 - i * 38, w = i % 2 ? 34 : 58; m += '<path class="nt-m" pathLength="1" d="M' + (640 - (1330 - y) * .065) + ' ' + y + 'h' + w + '" stroke-width="5" stroke-linecap="round" fill="none" style="stroke:var(--main)"/>'; }
+    this.D = W.draw(kit, 'notop', '', W.floor(kit, 1378) + this.p.svg + this.g.svg + m + '<path class="nt-a" d="M0 0L34 -17V17Z" style="fill:var(--accent);stroke:var(--main)" stroke-width="3" stroke-linejoin="round"/>'); this.p.bind(this.D.root); this.g.bind(this.D.root); this.m = this.D.q('nt-m'); this.a = this.D.q('nt-a')[0]; this.s = W.say(kit, [['It is not the opposite of evidence.', .1, 4.5], ['The right says: water the plant.', 4.74, 8.7], ['The evidence says: how much.', 8.89]]); },
+  render(t, kit) { this.s(t); const T = kit.start + t, v = .9 * eio(seg(t, 4.9, 8)) + (-.34 * eio(seg(t, 9.8, 11)) + .12 * eio(seg(t, 11.3, 12.3))) ; this.p.set(T, { x: 300, y: 1218, s: .92, d: 0, wet: .7, sap: 1 }); this.g.set(730, 1185, 0, Math.max(.012, v)); this.m.forEach((e, i) => W.ink(e, eo(seg(t, 9 + i * .08, 9.4 + i * .08)))); W.at(this.a, 870, 1185 + 2.1 * W.mix(92, -66, Math.max(.012, v))); this.a.style.opacity = eo(seg(t, 9.5, 10)); },
+});

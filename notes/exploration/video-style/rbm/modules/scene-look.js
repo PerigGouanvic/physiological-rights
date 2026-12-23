@@ -1,0 +1,5 @@
+const { seg, eo, eio } = kit;
+kit.scene('look', {
+  init(kit) { this.p = W.plant(kit, 'lop', 7); this.g = W.glass(kit, 'log', 1.15); this.w = W.stream('low'); this.D = W.draw(kit, 'look', '', W.floor(kit, 1378) + this.w.svg + this.p.svg + this.g.svg + W.lens('lo-l')); for (const o of [this.p, this.g, this.w]) o.bind(this.D.root); this.l = this.D.q('lo-l')[0]; this.s = W.say(kit, [['Look for what is missing.', .1, 4.6], ['Restore it.', 4.8, 9.2], ['Look again.', 9.4]]); },
+  render(t, kit) { this.s(t); const T = kit.start + t, a = eio(seg(t, .3, 1.6)) * (1 - eio(seg(t, 4, 5))) + eio(seg(t, 9.4, 10.6)), k = eio(seg(t, 4, 5.2)) * (1 - eio(seg(t, 8.8, 10))), v = 1 - seg(t, 5.3, 8.6); W.at(this.l, W.mix(1230, 430, a), W.mix(1000, 1265, a), 0, 1.02); const lip = this.g.set(W.mix(1240, 820, k), 800, -(60 + 38 * (1 - v)) * eio(seg(t, 4.8, 5.5)) * (1 - eio(seg(t, 8.5, 9.3))), v); this.w.set(T, lip, 455, 1130, seg(t, 5.25, 5.7), seg(t, 8.3, 8.8)); this.p.set(T, { x: 430, y: 1160, s: 1.24, d: 1 - (1 - Math.pow(1 - seg(t, 6.6, 12), 2.2)), wet: .04 + .86 * seg(t, 5.6, 8.8), sap: .05 + .95 * eio(seg(t, 6.6, 13)) }); },
+});

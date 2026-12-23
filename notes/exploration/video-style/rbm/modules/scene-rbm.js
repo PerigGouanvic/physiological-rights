@@ -1,0 +1,5 @@
+const { seg, eo, eio } = kit;
+kit.scene('rbm', {
+  init(kit) { this.p = W.plant(kit, 'rbp', 5); this.g = W.glass(kit, 'rbg', 1.15); this.w = W.stream('rbw'); this.D = W.draw(kit, 'rbm', '<h2 class="line big" style="color:var(--accent)">Rights-based medicine</h2>', W.rays(kit, 'rb-y', 510, 540, 50, 860, 24, 156, 27) + W.floor(kit, 1378) + this.w.svg + this.p.svg + this.g.svg); for (const o of [this.p, this.g, this.w]) o.bind(this.D.root); this.y = this.D.q('rb-y'); },
+  render(t, kit) { const T = kit.start + t; W.show(this.D.lines[0], eo(seg(t, 1.6, 2.6))); const v = 1 - seg(t, 0, 5), out = eio(seg(t, 5.2, 7)), lip = this.g.set(820 + 420 * out, 820, -(60 + 38 * (1 - v)) * (1 - eio(seg(t, 5, 6.2))), v); this.w.set(T, lip, 455, 1130, 1, seg(t, 4.7, 5.2)); W.shine(this.y, .8 * eo(seg(t, .1, 5)), T); const u = 1 - Math.pow(1 - seg(t, .5, 7.5), 2.4); this.p.set(T, { x: W.mix(430, 510, eio(seg(t, 4, 8))), y: 1160, s: 1.24, d: 1 - u, wet: .04 + .86 * seg(t, 0, 5) - .2 * seg(t, 6, 14), sap: .05 + .95 * eio(seg(t, .8, 9.5)) }); },
+});

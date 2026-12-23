@@ -1,0 +1,174 @@
+{
+"v": 1,
+"stage": "final",
+"prompt": "2",
+"lang": "en",
+"look": "The textbook plate comes alive: ink engraving on cream paper, one green for water and life, gold for the right",
+"palettes": [
+[
+"#F5F2EC",
+"#1C1A16",
+"#40916C",
+"#2D6A4F",
+"#C9922E"
+]
+],
+"theirs": 1,
+"brand": "given",
+"width": 1080,
+"height": 1920,
+"fps": 30,
+"background": "#F5F2EC",
+"fonts": {
+"serif": {
+"family": "Cormorant Garamond",
+"files": [
+{
+"file": "cormorant-500.woff2",
+"weight": 500
+},
+{
+"file": "cormorant-600.woff2",
+"weight": 600
+},
+{
+"file": "cormorant-500i.woff2",
+"weight": 500,
+"style": "italic"
+},
+{
+"file": "cormorant-600i.woff2",
+"weight": 600,
+"style": "italic"
+}
+],
+"or": "fraunces"
+}
+},
+"scenes": [
+{
+"id": "ask",
+"name": "ask",
+"dur": 7.307,
+"desc": "ask"
+},
+{
+"id": "build",
+"name": "build",
+"dur": 14.222,
+"enter": "fade",
+"desc": "build"
+},
+{
+"id": "half",
+"name": "half",
+"dur": 21.334,
+"enter": "fade",
+"desc": "half"
+},
+{
+"id": "iron",
+"name": "iron",
+"dur": 14.222,
+"enter": "fade",
+"desc": "iron"
+},
+{
+"id": "bind",
+"name": "bind",
+"dur": 14.222,
+"enter": "fade",
+"desc": "bind"
+},
+{
+"id": "heaney",
+"name": "heaney",
+"dur": 14.222,
+"enter": "fade",
+"desc": "heaney"
+},
+{
+"id": "wrong",
+"name": "wrong",
+"dur": 14.223,
+"enter": "fade",
+"desc": "wrong"
+},
+{
+"id": "comp",
+"name": "comp",
+"dur": 14.222,
+"enter": "fade",
+"desc": "comp"
+},
+{
+"id": "right",
+"name": "right",
+"dur": 7.111,
+"enter": "fade",
+"desc": "right"
+},
+{
+"id": "gc",
+"name": "gc",
+"dur": 14.222,
+"enter": "fade",
+"desc": "gc"
+},
+{
+"id": "noev",
+"name": "noev",
+"dur": 7.111,
+"enter": "fade",
+"desc": "noev"
+},
+{
+"id": "will",
+"name": "will",
+"dur": 14.222,
+"enter": "fade",
+"desc": "will"
+},
+{
+"id": "quest",
+"name": "quest",
+"dur": 14.223,
+"enter": "fade",
+"desc": "quest"
+},
+{
+"id": "rbm",
+"name": "rbm",
+"dur": 14.222,
+"desc": "rbm"
+},
+{
+"id": "look",
+"name": "look",
+"dur": 14.222,
+"enter": "fade",
+"desc": "look"
+},
+{
+"id": "notop",
+"name": "notop",
+"dur": 14.222,
+"enter": "fade",
+"desc": "notop"
+},
+{
+"id": "many",
+"name": "many",
+"dur": 14.223,
+"enter": "fade",
+"desc": "many"
+},
+{
+"id": "field",
+"name": "field",
+"dur": 30.448,
+"enter": "fade",
+"desc": "field"
+}
+]
+}
