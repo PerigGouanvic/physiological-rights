@@ -42,3 +42,15 @@ Perig a demandé à voir l'idée en vidéo, comme premier spectateur, et une exp
 - Les cent silhouettes : répartition tirée au sort une fois (`shared-3-crowd.js`), qui respecte à la fois les sept pourcentages de la page et l'histogramme arrondi (2 : 1, 3 : 5, 4 : 24, 5 : 42, 6 : 26, 7 : 2).
 - Les sept nutriments ne sont pas tous des cofacteurs au sens strict (oméga-3, choline, potassium, vitamine D, vitamine E) : à l'écran, on passe donc de « cofactors » à « seven nutrients the body runs on ».
 - Musique provisoire : Pablo Gargano, celle du magnésium.
+
+### V79, vérification des faits (23 décembre 2026, au niveau des résultats de recherche, pages non lues)
+
+- Chaires du bleuet (l. 43, Laval et Chicoutimi) : aucune trouvée. Trouvé à Laval : la chaire CRSNG–Diana Food sur les polyphénols des fruits et légumes (2018). Demander à Perig d'où vient la phrase avant de conclure.
+- Canneberge : pas de chaire trouvée, mais un financement par la filière bien documenté (Cranberry Institute, Cranberry Marketing Committee, Ocean Spray).
+- INRS (l. 59) : l'organisme de 1947 est l'Institut national de sécurité (INS). La recherche entre dans ses missions en 1968, avec la fusion CERPAT + INS et le nom INRS (inrs.fr, page historique). La phrase de la page est à corriger.
+- NIOSH : créé par l'Occupational Safety and Health Act de 1970. Exact.
+- IRSST : loi sanctionnée le 21 décembre 1979, institut créé le 28 novembre 1980, financé surtout par les cotisations des employeurs via la CNESST. Exact, et le meilleur exemple pour la vidéo.
+
+Phrases proposées à la place des lignes 4 et 7 :
+- 4. Cranberry growers fund research on cranberries.
+- 7. It has been done before. Quebec, 1979: workers gain the right to safe work. 1980: a research institute is created. Employers pay for it.

@@ -679,3 +679,6 @@ Rien n'a été modifié. À reporter dans le chantier de vérification si Perig 
 - 16b. Fabriquées : magnésium (V1), vitamine C (V55, « une véritable œuvre d'art »).
 - 16c. Prochaines : V79 (*God Does Not Fund Research*), puis V18 (*The Textbook Body*).
 - 16d. V17 (la carence, fonction par fonction) attend que Perig soit prêt : elle porte tout le site et doit être réussie du premier coup. Ne pas la proposer avant.
+- 16e. V18 (*The Textbook Body*) : premier montage validé sans changement par Perig le 23 décembre (« Tout est parfait, y compris le choix de la musique »). Le verdict « it does not work » reste.
+- 16f. Musique : le même morceau peut servir à plusieurs vidéos (« c'est l'essence même de ce qu'on voit sur les rs »).
+- 16g. Méthode qui a marché : montrer l'idée en vidéo, Perig premier spectateur, plutôt que discuter d'images décrites par écrit.
