@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "reduces, by as much as seven fold, the cerebral atrophy in those gray matter (GM) regions specifically vulnerable to the AD process",
+    "the beneficial effect of B vitamins is confined to participants with high homocysteine (above the median, 11 µmol/L)"
+   ]
   }
  ]
 }

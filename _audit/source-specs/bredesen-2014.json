@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Nine of the 10 displayed subjective or objective improvement in cognition beginning within 3-6 months"
+   ]
   }
  ]
 }

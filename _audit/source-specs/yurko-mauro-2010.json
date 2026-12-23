@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Twenty-four week supplementation with 900 mg/d DHA improved learning and memory function in ARCD"
+   ]
   }
  ]
 }

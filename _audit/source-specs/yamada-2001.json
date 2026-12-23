@@ -1,0 +1,17 @@
+{
+ "sid": "yamada-2001",
+ "short": "Yamada et al., 2001",
+ "container": "Proceedings of the National Academy of Sciences",
+ "pmcid": "PMC64948",
+ "note": "Methyltetrahydrofolate is the circulating form of folate and the product of the enzyme. The experiment was done on purified recombinant enzyme.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "the resulting loss of activity is slowed in the presence of methyltetrahydrofolate or adenosylmethionine"
+   ]
+  }
+ ]
+}

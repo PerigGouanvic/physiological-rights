@@ -5,7 +5,11 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "The mean rate of brain atrophy per year was 0.76% [95% CI, 0.63-0.90] in the active treatment group and 1.08% [0.94-1.22] in the placebo group",
+    "the rate of atrophy in participants with homocysteine >13 µmol/L was 53% lower in the active treatment group"
+   ]
   }
  ]
 }

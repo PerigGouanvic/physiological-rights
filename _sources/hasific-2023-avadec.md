@@ -1,0 +1,47 @@
+---
+sid: "hasific-2023-avadec"
+title: "Effects of Vitamin K2 and D Supplementation on Coronary Artery Disease in Men: A RCT"
+short: "Hasific et al., 2023 (AVADEC)"
+authors:
+  - "Selma Hasific"
+  - "Kristian A Oevrehus"
+  - "Jes S Lindholt"
+  - "Anna Mejldal"
+  - "Damini Dey"
+  - "Jordi S Dahl"
+  - "Niels Erik Frandsen"
+  - "Søren Auscher"
+  - "Jess Lambrechtsen"
+  - "Susanne Hosbond"
+  - "Dilek Alan"
+  - "Grazina Urbonaviciene"
+  - "Søren Becker"
+  - "Lars M Rasmussen"
+  - "Axel P Diederichsen"
+container: "JACC: Advances"
+year: "2023"
+volume: "2"
+issue: "9"
+pages: "100643"
+doi: "10.1016/j.jacadv.2023.100643"
+pmid: "38938724"
+pmcid: "PMC11198368"
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11198368/"
+license: "Open access, CC BY-NC-ND."
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "results"
+    where: "Abstract, Results"
+    marks:
+      - "The intervention and placebo group both increased in mean CAC scores from baseline to 24-month follow-up (Δ203 vs Δ254 AU, P = 0.089)"
+    paras:
+      - "In total, 304 participants (male, mean age 71 years) were identified. The intervention and placebo group both increased in mean CAC scores from baseline to 24-month follow-up (Δ203 vs Δ254 AU, P = 0.089). In patients with CAC scores ≥400 AU, CAC progression was lower by intervention (Δ288 vs Δ380 AU, P = 0.047). Plaque analyses showed no significant difference in progression of noncalcified plaque volume (Δ-6 vs Δ46 mm3, P = 0.172). Safety events were fewer in participants receiving supplementation (1.9% vs 6.7%, P = 0.048)."
+  - key: "conclusions"
+    where: "Abstract, Conclusions"
+    marks:
+      - "had no significant reduction in mean CAC progression over a 2-year follow-up compared to placebo"
+    paras:
+      - "Patients with no prior ischemic heart disease randomized to vitamin K2 and D supplementation had no significant reduction in mean CAC progression over a 2-year follow-up compared to placebo. Although the primary endpoint is neutral, differential responses to supplementation in those with CAC scores ≥400 AU and in safety endpoints are hypothesis-generating for future studies."
+---

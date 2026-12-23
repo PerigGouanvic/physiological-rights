@@ -1,0 +1,16 @@
+{
+ "sid": "watson-2018",
+ "short": "Watson et al., 2018 (LIFTMOR)",
+ "container": "Journal of Bone and Mineral Research",
+ "note": "The trial tested supervised high-intensity loading, without a nutritional arm.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "for lumbar spine (LS) BMD (2.9 ± 2.8% versus -1.2 ± 2.8%, p < 0.001)"
+   ]
+  }
+ ]
+}

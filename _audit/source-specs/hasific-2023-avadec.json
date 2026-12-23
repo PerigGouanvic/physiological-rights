@@ -1,0 +1,25 @@
+{
+ "sid": "hasific-2023-avadec",
+ "short": "Hasific et al., 2023 (AVADEC)",
+ "container": "JACC: Advances",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11198368/",
+ "excerpts": [
+  {
+   "key": "results",
+   "where": "Abstract, Results",
+   "anchor": "In total, 304 participants",
+   "marks": [
+    "The intervention and placebo group both increased in mean CAC scores from baseline to 24-month follow-up (Δ203 vs Δ254 AU, P = 0.089)"
+   ]
+  },
+  {
+   "key": "conclusions",
+   "where": "Abstract, Conclusions",
+   "anchor": "Patients with no prior ischemic heart disease randomized",
+   "marks": [
+    "had no significant reduction in mean CAC progression over a 2-year follow-up compared to placebo"
+   ]
+  }
+ ],
+ "license": "Open access, CC BY-NC-ND."
+}

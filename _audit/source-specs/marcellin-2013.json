@@ -1,0 +1,16 @@
+{
+ "sid": "marcellin-2013",
+ "short": "Marcellin et al., 2013",
+ "container": "The Lancet",
+ "note": "The underlying insult here is chronic hepatitis B, removed by an antiviral drug. Funded by its manufacturer, Gilead Sciences.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Of the 96 (28%) patients with cirrhosis (Ishak score 5 or 6) at baseline, 71 (74%) no longer had cirrhosis"
+   ]
+  }
+ ]
+}
