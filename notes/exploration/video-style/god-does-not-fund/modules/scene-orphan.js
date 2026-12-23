@@ -1,0 +1,5 @@
+const { seg, eo, eio } = kit;
+kit.scene('orphan', {
+  init(kit) { const b = this.b = W.beast(kit, 'orp', 'person', 320, 1050, 380, 6), R = kit.rng(3); let g = ''; for (let i = 0; i < 9; i++) g += W.stroke(W.wob(R, 462 + i * 9, 1424 + i * 6, 562 + i * 30, 1424 + i * 6, 1), 2); this.D = W.draw(kit, 'orphan', '', W.cloud(kit, 'orp-c', 510, 760, .92) + '<g class="orp-b">' + g + b.svg + '</g>' + W.token('orp-t', 96)); b.bind(this.D.root); this.c = this.D.q('orp-c')[0]; this.g = this.D.q('orp-b')[0]; this.t = this.D.q('orp-t')[0]; this.s = W.say(kit, [['The orphan is not the molecule.', .3, 5.8], ['The orphan is the body.', 6.2]]); },
+  render(t, kit) { this.s(t); const T = kit.start + t, p = eio(seg(t, 5, 6.6)); this.c.setAttribute('transform', 'translate(' + (Math.sin(T * .45) * 12).toFixed(2) + ' 0)'); W.at(this.t, 510, 1230 + Math.sin(T * 1.2) * 8, T * 9, 1 - p * .5); this.t.style.opacity = eo(seg(t, .3, 1)) * (1 - p); this.g.style.opacity = eio(seg(t, 5.8, 7.6)); this.b.set(.3, T); },
+});

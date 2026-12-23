@@ -1,0 +1,6 @@
+const { seg, eo } = kit;
+kit.scene('same', {
+  init(kit) { const b = this.b = W.beast(kit, 'sam', 'person', 20, 690, 760, 6), R = kit.rng(6), N = this.N = [['Vitamin C', 398, 800], ['Choline', 398, 960], ['Taurine', 452, 1080], ['Potassium', 372, 1190], ['Magnesium', 428, 1330]]; let s = ''; N.forEach(([, x, y], i) => { s += '<g class="sam-l">' + W.stroke(W.wob(R, x + 34, y, 604, 800 + i * 132), 2.6) + '</g><g class="sam-t">' + W.token('sam-k' + i, 27) + '</g>'; });
+    this.D = W.draw(kit, 'same', '', b.svg + s, N.map(([n], i) => '<div class="tag sam-n" style="left:620px;top:' + (766 + i * 132) + 'px;font-size:64px;font-style:normal;font-weight:600">' + n + '</div>').join('')); b.bind(this.D.root); this.l = this.D.q('sam-l'); this.k = this.D.q('sam-t'); this.n = this.D.q('sam-n'); this.s = W.say(kit, [['The same goes for these.', .1, 5.4], ['Nobody funds the studies that no one owns.', 5.6]]); },
+  render(t, kit) { this.s(t); const T = kit.start + t; this.b.set(.985, T); this.N.forEach(([, x, y], i) => { const p = eo(seg(t, .5 + i * .8, 1.2 + i * .8)); W.at(this.k[i], x, y + Math.sin(T * 1.3 + i) * 5, Math.sin(T * .8 + i * 2) * 14, .6 + .4 * p); this.k[i].style.opacity = p; this.l[i].style.opacity = p; W.show(this.n[i], p); }); },
+});

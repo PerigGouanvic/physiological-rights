@@ -54,3 +54,22 @@ Perig a demandé à voir l'idée en vidéo, comme premier spectateur, et une exp
 Phrases proposées à la place des lignes 4 et 7 :
 - 4. Cranberry growers fund research on cranberries.
 - 7. It has been done before. Quebec, 1979: workers gain the right to safe work. 1980: a research institute is created. Employers pay for it.
+
+### V79, premier montage (23 décembre 2026)
+
+Sources : `god-does-not-fund/`. 12 scènes, 126 mesures, 209 s. Musique choisie par Perig : Paragliders, « Paraglide » (Humate remix, 1994).
+
+- Musique (`musique.py`) : départ vers 0:53, entrée du rythme à 0:40 du film, raccord sur une mesure pendant le passage rythmé, suspension de 1:20 à 2:33, retour du rythme à 2:33, quand le droit s'accroche.
+- Bleuet : la phrase sur les chaires n'est pas reprise. Kagi (question de Perig) ne trouve pas non plus de chaire à Chicoutimi. À la place, huit articles en accès libre dont la section « Funding » nomme la filière, lue à la source (PMC) :
+  - bleuet sauvage, Wild Blueberry Association of North America, doi:10.1007/s00394-026-03974-0
+  - canneberge, Cranberry Institute, doi:10.3389/fnut.2022.849902
+  - noix, California Walnut Commission (avec des fonds publics et une fondation), doi:10.3390/nu18223779
+  - avocat, Hass Avocado Board (avec des bourses universitaires et publiques), doi:10.3390/nu17020367
+  - amande, Almond Board of California, doi:10.3390/nu18050875
+  - raisin, California Table Grape Commission, doi:10.3390/ijerph20156502
+  - fraise, California Strawberry Commission (avec des fonds du NIH), doi:10.3390/nu13051421
+  - mangue, National Mango Board (en partie), doi:10.3390/nu12113381
+- Droit au travail sûr : douze pays, la France parmi les autres (demande de Perig : ni Québec seul, ni France seule). Pays tirés des membres du réseau PEROSH et de NIOSH, HSE, IRSST ; niveau résultats de recherche.
+- Lois sur les médicaments orphelins : États-Unis 1983, Japon 1993, Union européenne 2000 ; niveau résultats de recherche.
+- Phrases de Claude, pas de la page : « So who does? », « Now hang the chain from something else. », « A right can. », « The orphan drug: few patients, no market. / Magnesium: every patient, no market. » (d'après l. 65).
+- Crédits à mettre en description : les huit articles (CC BY), la musique, et les silhouettes de game-icons.net (CC BY 3.0).

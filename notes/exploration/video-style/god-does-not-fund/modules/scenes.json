@@ -1,0 +1,133 @@
+{
+"v": 1,
+"stage": "final",
+"prompt": "2",
+"lang": "en",
+"look": "The textbook plate comes alive: ink engraving on cream paper, one green for the living, one gold for light",
+"palettes": [
+[
+"#F5F2EC",
+"#1C1A16",
+"#40916C",
+"#2D6A4F",
+"#C9922E"
+]
+],
+"theirs": 1,
+"brand": "given",
+"width": 1080,
+"height": 1920,
+"fps": 30,
+"background": "#F5F2EC",
+"fonts": {
+"serif": {
+"family": "Cormorant Garamond",
+"files": [
+{
+"file": "cormorant-500.woff2",
+"weight": 500
+},
+{
+"file": "cormorant-600.woff2",
+"weight": 600
+},
+{
+"file": "cormorant-500i.woff2",
+"weight": 500,
+"style": "italic"
+},
+{
+"file": "cormorant-600i.woff2",
+"weight": 600,
+"style": "italic"
+}
+],
+"or": "fraunces"
+}
+},
+"scenes": [
+{
+"id": "god",
+"name": "The joke",
+"dur": 11.628,
+"desc": "The joke"
+},
+{
+"id": "make",
+"name": "The chain",
+"dur": 28.238,
+"enter": "fade",
+"desc": "The chain"
+},
+{
+"id": "berry",
+"name": "Blueberry",
+"dur": 6.644,
+"enter": "fade",
+"desc": "Blueberry"
+},
+{
+"id": "paid",
+"name": "Who pays",
+"dur": 6.644,
+"enter": "fade",
+"desc": "Who pays"
+},
+{
+"id": "stack",
+"name": "Seven more",
+"dur": 19.933,
+"enter": "fade",
+"desc": "Seven more"
+},
+{
+"id": "fall",
+"name": "Magnesium",
+"dur": 23.255,
+"enter": "fade",
+"desc": "Magnesium"
+},
+{
+"id": "same",
+"name": "The others",
+"dur": 13.289,
+"enter": "fade",
+"desc": "The others"
+},
+{
+"id": "rare",
+"name": "Orphan drugs",
+"dur": 19.933,
+"enter": "fade",
+"desc": "Orphan drugs"
+},
+{
+"id": "orphan",
+"name": "The orphan",
+"dur": 13.288,
+"enter": "fade",
+"desc": "The orphan"
+},
+{
+"id": "right",
+"name": "The right first",
+"dur": 26.577,
+"enter": "fade",
+"desc": "The right first"
+},
+{
+"id": "work",
+"name": "Done before",
+"dur": 23.255,
+"enter": "fade",
+"desc": "Done before"
+},
+{
+"id": "end",
+"name": "End",
+"dur": 16.611,
+"enter": "fade",
+"desc": "End"
+}
+]
+}

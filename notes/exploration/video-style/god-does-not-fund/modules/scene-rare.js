@@ -1,0 +1,5 @@
+const { seg, eo, eio } = kit;
+kit.scene('rare', {
+  init(kit) { const c = this.c = W.crowd(kit, 'rar'); this.i = 44; const [x, y] = W.grid(this.i); this.D = W.draw(kit, 'rare', '', W.rays(kit, 'rar-y', x, y - 34, 44, 150, 0, 345, 20) + c.svg, W.lab(80, 1452, 860, 'Orphan drug laws: United States 1983, Japan 1993, European Union 2000', 40).replace('class="tag"', 'class="tag rar-n"')); c.bind(this.D.root); this.y = this.D.q('rar-y'); this.n = this.D.q('rar-n')[0]; this.s = W.say(kit, [['Rare diseases had no market either.', .1, 4.8], ['So the law stepped in.', 5, 9.2], ['The orphan drug: few patients, no market.', 9.4, 13.8], ['Magnesium: every patient, no market.', 14]]); },
+  render(t, kit) { this.s(t); W.shine(this.y, eo(seg(t, 5.2, 6.4)) * (1 - seg(t, 13.2, 14)), kit.start + t); W.show(this.n, eo(seg(t, 5.6, 6.2)) * (1 - seg(t, 13.2, 13.7))); const [cx, cy] = W.grid(this.i); for (let i = 0; i < 100; i++) { const [x, y] = W.grid(i), me = i === this.i, d = Math.hypot(x - cx, y - cy) / 260, p = me ? 1 : eio(seg(t, 14.2 + d, 15.2 + d)); this.c.set(i, x, y, 68, me ? eo(seg(t, 1, 1.8)) : p, me ? 1 : .34 + .66 * p); } },
+});
