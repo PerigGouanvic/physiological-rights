@@ -91,7 +91,7 @@ Attention : c'est un calcul, l'article dit « may fall significantly short » : 
 
 ## H4. Four Point Two (environ 55 s) · V3
 
-État : à faire.
+État : montrée, muette, le 23 décembre 2026. Film : `video-style/h4-four-point-two/`.
 Pages : `_rights/potassium.md`, l. 68 à 94 ; `_drugs/diuretics.md`, l. 45. Sources : `_sources/gumz-2015.md`, `_sources/dorup-1988.md` (résumé).
 
 1. (5) “Potassium, 4.2. The report says normal.”
