@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 12:44 UTC",
+ "updated": "2026-12-23 12:21 UTC",
  "feeds": [
   {
    "who": "Nick Norwitz",
@@ -150,7 +150,7 @@
    "kind": "news",
    "source": "Google News: \"Ed Yong\"",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": ""
   },
   {
@@ -238,7 +238,7 @@
    "kind": "news",
    "source": "Google News: \"nutritional psychiatry\" OR \"metabolic psychiatry\"",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": ""
   },
   {
@@ -246,7 +246,7 @@
    "kind": "news",
    "source": "Google News: \"patient-led research\"",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "error": ""
   }
  ]
