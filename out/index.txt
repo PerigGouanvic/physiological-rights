@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-24 05:50 UTC
+# Generated: 2026-12-24 06:20 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -2897,7 +2897,7 @@ Within the framework of the [physiological rights](/definitions/physiological-ri
 ====FILE: _rights/vitamin-c.md====
 ---
 category: vitamin
-description: 'The right to adequate vitamin C status: access to intakes consistent with mammalian biochemistry, not with the minimal dose that merely prevents overt scurvy.'
+description: 'The right to adequate vitamin C status: access to intakes consistent with mammalian biochemistry, and sufficient for every function that depends on ascorbate.'
 last_revised: December 2026
 layout: default
 name: Vitamin C
@@ -2927,7 +2927,7 @@ The historical, biographical, and archival material that would otherwise swell t
 
 Discussion of vitamin C intake has been systematically fogged by collapsing four biologically distinct dose regimes into a single argument about "megadoses." They are not the same thing.
 
-1. **Anti-scorbutic doses (RDA).** Roughly 75 to 200 mg per day across jurisdictions. The ceiling, not the floor. Designed to prevent overt scurvy, not to supply every function that depends on ascorbate. Spreads a deficiency short of scurvy across tissues while maintaining a "normal" serum reading.
+1. **Recommended intakes (RDA).** Roughly 75 to 200 mg per day across jurisdictions. In the United States the figure is based on what vitamin C does in white blood cells, and is much higher than the amount that protects from deficiency disease{% include cite.html id="ods-vitamin-c" ex="rda" %}. It was not set to supply every function that depends on ascorbate. Spreads a deficiency short of scurvy across tissues while maintaining a "normal" serum reading.
 2. **Great-ape doses.** 2 to 6 grams per day, or more. What our closest living primate relatives actually consume in the wild, and by inference what our evolutionary line likely received. Roughly 20 to 65 times the 90 mg RDA. These are Katharine Milton's estimates (*Nutrition*, 1999), for animals that can be larger than we are: a mountain gorilla of 100 to 160 kg takes in 2 to 4 grams or more, or 20 to 30 mg per kilogram{% include cite.html id="milton-1999" ex="table-5" %}. She adds that wild primates appear to live with "generous amounts of fresh vitamin C continuously present in the body"{% include cite.html id="milton-1999" ex="apes" %}.
 3. **Mammalian doses.** Grams per day, made by the animal itself. I. B. Chatterjee (*Science*, 1973) calculated 40 mg per kilogram per day for cats and dogs, 150 for the rat, 190 for the goat, 275 for the mouse{% include cite.html id="chatterjee-1973" ex="note-10" %}. In proportion to a 70 kg body, that is about 3 grams at the low end, 13 for the goat, 19 for the mouse. These are calculations from tissue in vitro, and a later review puts a 70 kg goat at 2 to 4 grams{% include cite.html id="marik-2018" ex="goat" %}. Whatever the exact figure, the liver releases it straight into the blood, with none of the losses of a dose that has to cross the gut. Production rises sharply under stress, infection, trauma, or toxic insult. This is the level Linus Pauling pointed to when he remarked that he would trust the biochemistry of a goat over the opinion of a doctor.
 4. **Therapeutic doses.** Grams to decagrams, oral or intravenous, used to reach a diseased tissue with a pharmacologically active concentration. Cathcart's bowel-tolerance titration{% include cite.html id="cathcart-1981" ex="abstract" %}, Hoffer and Riordan's oncology work, Padayatty's IV pharmacokinetics{% include cite.html id="padayatty-2004" ex="abstract" %} all operate here. This is the register in which conventional medicine itself routinely operates when it administers 1 g of amoxicillin or 500 mg of metformin.
@@ -2992,7 +2992,7 @@ Vitamin C does not merely scavenge; it regenerates other reduced species that ha
 
 Reading the inventory in one sitting makes a point that no single entry can make alone. A molecule that participates in collagen synthesis, carnitine synthesis, norepinephrine synthesis, neuropeptide activation, DNA demethylation, histone demethylation, DNA repair, oxygen sensing, vitamin E regeneration, glutathione sparing, tetrahydrobiopterin regeneration, iron absorption, and millimolar neural redox buffering is not a vitamin in the ordinary English sense. It is a general-purpose biochemical infrastructure that the human body, unlike that of most mammals, has to acquire from outside because the GULO gene, nonfunctional in our species{% include cite.html id="nishikimi-1994" ex="abstract" %}, prevents us from making our own.
 
-The practical consequence is that a dose level sufficient to prevent overt scurvy (level 1 above) does not come close to supplying this infrastructure. Scurvy of the elbow, scurvy of the brain, scurvy of the kidney, scurvy of the tissue of your choice follows from the same cause: the tap is open, the pool is empty.
+The practical consequence is that a dose level set on white blood cells (level 1 above) does not come close to supplying this infrastructure. Scurvy of the elbow, scurvy of the brain, scurvy of the kidney, scurvy of the tissue of your choice follows from the same cause: the tap is open, the pool is empty.
 
 ---
 
@@ -8294,20 +8294,20 @@ This resource documents the population figures for a handful of nutrients, each 
 - **Omega-3**: nearly all, 97.6 % of American adults, below an Omega-3 Index of 8 % in the first national measurement (NHANES 2021–2023).{% include cite.html id="powers-2026" ex="results,abstract" %}
 - **Choline**: about nine in ten below the Adequate Intake.{% include cite.html id="wallace-fulgoni-2016" ex="abstract" %}
 - **Vitamin E**: roughly eight to nine in ten below requirement from diet alone.{% include cite.html id="reider-2020" ex="abstract" %}{% include cite.html id="traber-2014" ex="abstract" %}
-- **Functional B12**: about one in ten, more with age, metformin, or acid suppression.{% include cite.html id="mineva-2021" ex="abstract" %}
+- **Functional B12**: about one in seventeen by methylmalonic acid{% include cite.html id="mineva-2021" ex="abstract" %}, more with age{% include cite.html id="allen-2009-b12" ex="abstract" %}, metformin, or acid suppression.
 
 Now ask what fraction of adults is short on none of them, on exactly one, on two, and so on. If the seven shortfalls were independent events, the answer is a simple calculation, and it looks like this.
 
-<figure class="deficit-histogram" role="img" aria-label="Distribution of the number of simultaneous shortfalls among seven nutrients, assuming independence. Zero: under 0.01 percent. One: 0.02 percent. Two: 0.5 percent. Three: 5.3 percent. Four: 23.7 percent. Five: 42.3 percent. Six: 25.8 percent. Seven: 2.4 percent.">
+<figure class="deficit-histogram" role="img" aria-label="Distribution of the number of simultaneous shortfalls among seven nutrients, assuming independence. Zero: under 0.01 percent. One: 0.02 percent. Two: 0.5 percent. Three: 5.5 percent. Four: 24.5 percent. Five: 43.0 percent. Six: 25.0 percent. Seven: 1.4 percent.">
   <div class="dh-plot">
     <div class="dh-col" title="0 shortfalls: under 0.01 %"><span class="dh-val">&lt;0.01 %</span><span class="dh-bar" style="height:0.0%"></span><span class="dh-x">0</span></div>
     <div class="dh-col" title="1 shortfall: 0.02 %"><span class="dh-val">0.02 %</span><span class="dh-bar" style="height:0.0%"></span><span class="dh-x">1</span></div>
-    <div class="dh-col" title="2 shortfalls: 0.5 %"><span class="dh-val">0.5 %</span><span class="dh-bar" style="height:1.2%"></span><span class="dh-x">2</span></div>
-    <div class="dh-col" title="3 shortfalls: 5.3 %"><span class="dh-val">5.3 %</span><span class="dh-bar" style="height:12.6%"></span><span class="dh-x">3</span></div>
-    <div class="dh-col" title="4 shortfalls: 23.7 %"><span class="dh-val">23.7 %</span><span class="dh-bar" style="height:56.0%"></span><span class="dh-x">4</span></div>
-    <div class="dh-col" title="5 shortfalls: 42.3 %"><span class="dh-val">42.3 %</span><span class="dh-bar" style="height:100%"></span><span class="dh-x">5</span></div>
-    <div class="dh-col" title="6 shortfalls: 25.8 %"><span class="dh-val">25.8 %</span><span class="dh-bar" style="height:61.0%"></span><span class="dh-x">6</span></div>
-    <div class="dh-col" title="7 shortfalls: 2.4 %"><span class="dh-val">2.4 %</span><span class="dh-bar" style="height:5.6%"></span><span class="dh-x">7</span></div>
+    <div class="dh-col" title="2 shortfalls: 0.5 %"><span class="dh-val">0.5 %</span><span class="dh-bar" style="height:1.3%"></span><span class="dh-x">2</span></div>
+    <div class="dh-col" title="3 shortfalls: 5.5 %"><span class="dh-val">5.5 %</span><span class="dh-bar" style="height:12.8%"></span><span class="dh-x">3</span></div>
+    <div class="dh-col" title="4 shortfalls: 24.5 %"><span class="dh-val">24.5 %</span><span class="dh-bar" style="height:56.9%"></span><span class="dh-x">4</span></div>
+    <div class="dh-col" title="5 shortfalls: 43.0 %"><span class="dh-val">43.0 %</span><span class="dh-bar" style="height:100%"></span><span class="dh-x">5</span></div>
+    <div class="dh-col" title="6 shortfalls: 25.0 %"><span class="dh-val">25.0 %</span><span class="dh-bar" style="height:58.1%"></span><span class="dh-x">6</span></div>
+    <div class="dh-col" title="7 shortfalls: 1.4 %"><span class="dh-val">1.4 %</span><span class="dh-bar" style="height:3.3%"></span><span class="dh-x">7</span></div>
   </div>
   <p class="dh-axis">Number of simultaneous shortfalls, out of seven nutrients</p>
   <figcaption>Share of adults by number of shortfalls among magnesium, potassium, vitamin D, omega-3, choline, vitamin E and functional B12, computed from the prevalence figures above as if the shortfalls were independent. The textbook body sits at zero. The patient of the single-nutrient trial sits at one. Both columns are empty.</figcaption>
@@ -8315,7 +8315,7 @@ Now ask what fraction of adults is short on none of them, on exactly one, on two
 
 The textbook body, the person adequate on all seven, is about one adult in several hundred thousand. The person with exactly one shortfall is about one in five thousand. The middle of the distribution, the ordinary adult, the person who tells you they are fine, carries **five**.
 
-Add iron for a menstruating woman (ferritin under 30 μg/L in about a third of them{% include cite.html id="auerbach-2025" ex="abstract" %}) and the peak moves further right: one woman in ten is short on seven or eight of the eight. Add zinc, iodine, selenium, vitamin K2, taurine, glycine, and the curve keeps walking right. It never walks back.
+Add iron for a menstruating woman (nearly four in ten are iron-deficient, before counting those already anaemic{% include cite.html id="auerbach-2025" ex="abstract" %}) and the peak moves further right: about one woman in eight is short on seven or eight of the eight. Add zinc, iodine, selenium, vitamin K2, taurine, glycine, and the curve keeps walking right. It never walks back.
 
 ---
 
