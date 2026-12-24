@@ -18,7 +18,7 @@ description: "Before agriculture, human diets delivered far more potassium and f
 
 ## The claim, in the reference of population physiology
 
-The largest and most-cited multi-population study on the sodium-potassium-blood-pressure relationship is INTERSALT (Intersalt Cooperative Research Group, 1988), covering 10,079 participants in 52 centres. Four remote populations (Yanomami, Xingu, rural Kenya, Papua New Guinea highlands) showed very low sodium excretion, low blood pressure and little or no rise with age, while across centres potassium excretion had no consistent association with blood pressure.{% include cite.html id="intersalt-1988" ex="abstract" %} That finding is a physiological demonstration that the vascular disease of ageing is not universal to the species but a specific response to a specific diet.
+The largest and most-cited multi-population study on the sodium-potassium-blood-pressure relationship is INTERSALT (Intersalt Cooperative Research Group, 1988), covering 10,079 participants in 52 centres. Four remote populations (Yanomami, Xingu, rural Kenya, rural Papua New Guinea) showed very low sodium excretion, low blood pressure and little or no rise with age,{% include cite.html id="carvalho-1989" ex="abstract" %} while across centres potassium excretion had no consistent association with blood pressure.{% include cite.html id="intersalt-1988" ex="abstract" %} That finding is a physiological demonstration that the vascular disease of ageing is not universal to the species but a specific response to a specific diet.
 
 ## The recent authoritative call
 

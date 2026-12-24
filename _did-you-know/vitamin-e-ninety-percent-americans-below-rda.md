@@ -18,7 +18,7 @@ description: "Maret Traber of Oregon State University, a member of the Institute
 
 ## The claim, in the words of a member of the Institute of Medicine panel
 
-Maret Traber directs vitamin E research at the Linus Pauling Institute at Oregon State University. She sat on the Institute of Medicine panel that fixed the Recommended Dietary Allowance for vitamin E at 15 mg/day of alpha-tocopherol. In *Advances in Nutrition* in 2014, she reported the two-part finding that a public-health system rooted in her own reference has not integrated:
+Maret Traber directs vitamin E research at the Linus Pauling Institute at Oregon State University. She sat on the Institute of Medicine panel that fixed the Recommended Dietary Allowance for vitamin E at 15 mg/day of alpha-tocopherol.{% include cite.html id="traber-2021" ex="rda" %} In *Advances in Nutrition* in 2014, she reported the two-part finding that a public-health system rooted in her own reference has not integrated:
 
 > *"It is estimated that >90% of Americans do not consume sufficient dietary vitamin E, as α-tocopherol, to meet estimated average requirements. [...] Seemingly, adequacy of human vitamin E status cannot be assessed from circulating α-tocopherol concentrations, but inadequacy can be determined from 'low' values."*
 >

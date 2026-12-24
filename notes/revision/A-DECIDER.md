@@ -2,9 +2,9 @@
 
 24 décembre 2026. Un seul endroit pour tout ce qui reste en attente après la relecture du site. Rien ici n'est appliqué. Les textes complets, avec leurs appels de source, sont dans `a-decider.json`.
 
-**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 107.
+**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 112.
 
-- **71 à 107 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
+- **71 à 112 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
 - **1 à 70 : des évidences** que Claude hésitait à retirer. Rien ne presse.
 
 # Ce qui touche au sens
@@ -404,6 +404,50 @@ L'Union européenne impose aussi une liste de vitamines et de minéraux aux repa
 > **Avant :** Since then nobody has been free to sell a mother a tin with a name missing.
 >
 > **Après :** Since then nobody has been free to sell a mother an ordinary tin with a name missing.
+
+## 108. Inhibiteurs de l'ECA et zinc : un essai qui renforce la page
+
+`_drugs/ace-inhibitors.md`
+
+La page parle de huit petites études. Un essai de 2018, chez 98 personnes, trouve aussi une baisse du zinc sanguin après trois mois. Cela nuance le passage qui dit que ce test ne verrait rien.
+
+> **Ajouter après « it is the absence of one » :** A randomised trial published since, in 98 newly diagnosed patients on one of five drug classes, found lower serum zinc after three months on an ACE inhibitor.
+
+## 109. Niacinamide et schizophrénie
+
+`_critique/calibrated-for-nothing.md`
+
+L'exemple est dans une liste de réponses rapides, mais un essai contre placebo de 1970 n'a trouvé aucun effet. La page le dit maintenant.
+
+> **Proposition :** retirer l'exemple, qui affaiblit la liste.
+
+## 110. Lonsdale, fatigue chronique et POTS
+
+`_critique/calibrated-for-nothing.md`
+
+Les textes de Lonsdale que nous avons lus parlent de dysautonomie, pas de ces deux diagnostics.
+
+> **Proposition :** retirer « chronic fatigue, POTS » de sa phrase, sauf si tu as les textes.
+
+## 111. « None of these assays is technically difficult »
+
+`_did-you-know/oxidative-stress-biomarkers-exist-but-absent-from-care.md`
+
+Une étude de 2002 montre que la trousse courante donne environ le double de la méthode de référence.
+
+> **Avant :** None of these assays is technically difficult.
+>
+> **Après :** These assays exist, and they have limits: on raw urine, the ELISA for 8-OHdG reads about twice as high as chromatography.
+
+## 112. Titre de la section B12, page metformine
+
+`_drugs/metformin.md`
+
+De l'étude de 2000 à la recommandation de 2017, il y a dix-sept ans, pas vingt.
+
+> **Avant :** Vitamin B12: the depletion that guidelines took twenty years to name
+>
+> **Après :** Vitamin B12: the depletion that guidelines were slow to name
 
 # Évidences : retirer ou garder ?
 

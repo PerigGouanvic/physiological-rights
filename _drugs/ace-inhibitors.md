@@ -195,11 +195,11 @@ Read through [physiological rights](/definitions/physiological-rights/), the cla
 |---|---|---|
 | 1973 | Angiotensin II at the subfornical organ makes sated rats drink{% include cite.html id="simpson-1973" ex="abstract" %} | Angiotensin II established as a thirst hormone |
 | 1988 | Captopril linked to taste loss and urinary zinc{% include cite.html id="abuhamdan-1988" ex="abstract" %} | Zinc not added to follow-up |
-| 1989 | Captopril-induced drinking traced to the subfornical organ in rats{% include cite.html id="thunhorst-1989" ex="abstract" %} | Human thirst never studied outside dialysis |
+| 1989 | Captopril-induced drinking traced to the subfornical organ in rats{% include cite.html id="thunhorst-1989" ex="abstract" %} | No human study of thirst outside dialysis found for this page |
 | 1990 | Golik: renal zinc loss on captopril and enalapril, normal serum zinc{% include cite.html id="golik-1990" ex="abstract" %} | Serum zinc remains the only clinical test |
 | 1992 | Israili and Hall: cough 5–20 %, angioedema 0.1–0.2 %{% include cite.html id="israili-1992" ex="abstract" %} | Cough recognised; nasal and throat dryness not |
-| 1998 | Golik: monocyte zinc falls on captopril and enalapril{% include cite.html id="golik-1998" ex="abstract" %} | No larger trial follows |
-| 2001 | Lee: iron reduces ACE-inhibitor cough in a randomised trial{% include cite.html id="lee-2001" ex="abstract" %} | No confirmatory trial |
+| 1998 | Golik: monocyte zinc falls on captopril and enalapril{% include cite.html id="golik-1998" ex="abstract" %} | In 2018, a randomised trial in 98 patients on five drug classes finds lower serum zinc after three months on an ACE inhibitor{% include cite.html id="suliburska-2018" ex="abstract" %} |
+| 2001 | Lee: iron reduces ACE-inhibitor cough in a randomised trial{% include cite.html id="lee-2001" ex="abstract" %} | A second small study in 2011; no larger trial found |
 | 2003 | Crystal structure of human ACE with lisinopril{% include cite.html id="natesh-2003" ex="abstract" %} | The drugs had been designed on a different model |
 | 2005 | "Triple whammy" examined in a cross-sectional hospital study{% include cite.html id="loboz-2005" ex="abstract" %} | – |
 | 2006 | ACCP guideline: cough 5–35 %, bradykinin and substance P{% include cite.html id="dicpinigaitis-2006" ex="abstract" %} | Withdrawal remains the only uniform treatment |

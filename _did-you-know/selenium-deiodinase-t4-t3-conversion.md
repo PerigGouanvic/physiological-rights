@@ -24,7 +24,7 @@ In 1991, Michael Berry, Zaman Banu, and P. Reed Larsen published in *Nature* the
 >
 > — Berry, Banu & Larsen, *Nature*, 1991{% include cite.html id="berry-1991" ex="abstract" %}
 
-The higher nucleophilicity of selenium compared to the sulfur of cysteine makes the selenocysteine version of the enzyme roughly **100-fold more efficient** at catalyzing the deiodination of iodothyronines than a cysteine-substituted version would be. Selenium is the catalytic centre.
+The higher nucleophilicity of selenium compared to the sulfur of cysteine makes the selenocysteine version of the enzyme at least **100-fold more efficient** at catalyzing the deiodination of iodothyronines than a cysteine-substituted version.{% include cite.html id="berry-1992" ex="abstract" %} Selenium is the catalytic centre.
 
 ## The clinical signature that ordinary workup misses
 

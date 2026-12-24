@@ -29,11 +29,11 @@ The specific magnitudes: **odds ratio 0.48 for severe aortic calcification, rela
 
 ## The mechanism, in one sentence
 
-Matrix Gla Protein (MGP) is a small vitamin-K-dependent protein secreted by vascular smooth muscle cells that, when carboxylated by vitamin K, binds calcium and redirects it away from arterial walls.{% include cite.html id="theuwissen-2012" ex="abstract" %} Uncarboxylated MGP, which is what appears when vitamin K is lacking, cannot bind calcium.
+Matrix Gla Protein (MGP) is a small vitamin-K-dependent protein secreted by vascular smooth muscle cells that, when carboxylated by vitamin K, binds calcium and inhibits its deposit in arterial walls.{% include cite.html id="theuwissen-2012" ex="abstract" %}{% include cite.html id="aaseth-2023" ex="mgp" %} Uncarboxylated MGP, which is what appears when vitamin K is lacking, cannot bind calcium.
 
 ## What the standard fortification does
 
-Vitamin K fortification, where it exists, addresses K1. Warfarin, the anticoagulant that has anchored the vitamin K conversation in cardiology for sixty years, works by blocking the recycling of vitamin K for coagulation and, incidentally, blocks it for MGP activation.{% include cite.html id="danziger-2008" ex="abstract" %} Neither the fortification programs, nor the standard supplement, nor the anticoagulation infrastructure, treat K2 as a separate physiological parameter deserving of measurement. It is not measured in any ordinary panel.
+Vitamin K fortification, where it exists, addresses K1. Warfarin, the anticoagulant that has anchored the vitamin K conversation in cardiology since its approval in 1954,{% include cite.html id="asiimwe-2022" ex="history" %} works by blocking the recycling of vitamin K for coagulation and, incidentally, blocks it for MGP activation.{% include cite.html id="danziger-2008" ex="abstract" %} Neither the fortification programs, nor the standard supplement, nor the anticoagulation infrastructure, treat K2 as a separate physiological parameter deserving of measurement. It is not measured in any ordinary panel.
 
 ---
 

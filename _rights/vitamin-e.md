@@ -39,7 +39,7 @@ Vitamin E is a generic term for eight fat-soluble molecules divided into two sub
 | **Tocopherols** | α-tocopherol | β-tocopherol | γ-tocopherol | δ-tocopherol |
 | **Tocotrienols** | α-tocotrienol | β-tocotrienol | γ-tocotrienol | δ-tocotrienol |
 
-Tocopherols have a saturated, rigid side chain; tocotrienols have an unsaturated chain with three double bonds, making them more mobile in cell membranes. This seemingly minor difference produces radically different biological behaviours.{% include cite.html id="sen-2006" ex="abstract" %}
+Tocopherols have a saturated, rigid side chain; tocotrienols have an unsaturated chain with three double bonds, spread more evenly through the membrane and loosen the order of its lipids more.{% include cite.html id="serbinova-1991" ex="abstract" %} This seemingly minor difference produces radically different biological behaviours.{% include cite.html id="sen-2006" ex="abstract" %}
 
 The hepatic alpha-tocopherol transfer protein (α-TTP) is the central "gatekeeper" of vitamin E metabolism. This protein **preferentially selects** RRR-alpha-tocopherol (the natural form) and directs the other forms toward degradation and excretion.{% include cite.html id="ods-vitamin-e" ex="ttp" %}{% include cite.html id="lpi-vitamin-e" ex="ttp" %} It was this biological selectivity that led researchers, from the 1960s onward, to equate "vitamin E" with "alpha-tocopherol." But that equation, understandable at the time, is today a manifest scientific error.{% include cite.html id="sen-2006" ex="abstract" %}
 
@@ -75,13 +75,13 @@ Swiss chemists synthesised the molecule. The synthetic version (dl-alpha-tocophe
 
 ### 2000: The RDA Set at 15 mg
 
-Maret Traber, a member of the Institute of Medicine panel, contributed to setting the Recommended Dietary Allowance (RDA) at **15 mg/day of alpha-tocopherol**, and Traber herself later wrote that over 90% of Americans do not consume enough through diet to meet even the estimated average requirement.{% include cite.html id="traber-2014" ex="abstract" %}
+Maret Traber, a member of the Institute of Medicine panel, contributed to setting the Recommended Dietary Allowance (RDA) at **15 mg/day of alpha-tocopherol**,{% include cite.html id="traber-2021" ex="rda" %} and Traber herself later wrote that over 90% of Americans do not consume enough through diet to meet even the estimated average requirement.{% include cite.html id="traber-2014" ex="abstract" %}
 
 ### 2001–2011: The SELECT Disaster
 
 The **SELECT trial** (Selenium and Vitamin E Cancer Prevention Trial) enrolled more than **35,000 men** to test whether vitamin E and selenium prevented prostate cancer. The agents chosen: **400 IU/day of synthetic dl-alpha-tocopheryl acetate** and l-selenomethionine.{% include cite.html id="klein-2011-select" ex="abstract" %}
 
-The trial was stopped early in 2008: no benefit observed. Worse: the extended follow-up published in 2011 in *JAMA* revealed a **17% increase in prostate cancer risk** in the vitamin E group, 11 additional cases per 1,000 men over seven years.{% include cite.html id="klein-2011-select" ex="abstract" %}
+The trial was stopped early in 2008: no benefit observed.{% include cite.html id="lippman-2009" ex="stop" %} Worse: the extended follow-up published in 2011 in *JAMA* revealed a **17% increase in prostate cancer risk** in the vitamin E group, 11 additional cases per 1,000 men over seven years.{% include cite.html id="klein-2011-select" ex="abstract" %}
 
 ### Why SELECT Was Structurally Flawed
 
@@ -147,9 +147,9 @@ No standard panel measures:
 
 ### Ataxia with Vitamin E Deficiency (AVED)
 
-Mutations in the **TTPA** gene (encoding the α-TTP protein) cause AVED (*Ataxia with Vitamin E Deficiency*), an autosomal recessive disorder characterised by progressive spinocerebellar ataxia, peripheral neuropathy, and sometimes cardiomyopathy. More than **20 mutations** have since been identified. The **744delA** mutation, the most frequent, accounted for 68% of mutant alleles in the 17 families of the founding study and appears to have spread in North Africa and Italy.{% include cite.html id="ouahchi-1995" ex="abstract" %}
+Mutations in the **TTPA** gene (encoding the α-TTP protein) cause AVED (*Ataxia with Vitamin E Deficiency*), an autosomal recessive disorder characterised by progressive spinocerebellar ataxia, peripheral neuropathy, and sometimes cardiomyopathy. More than **20 mutations** have since been identified.{% include cite.html id="arai-kono-2021" ex="abstract" %} The **744delA** mutation, the most frequent, accounted for 68% of mutant alleles in the 17 families of the founding study and appears to have spread in North Africa and Italy.{% include cite.html id="ouahchi-1995" ex="abstract" %}
 
-AVED patients absorb vitamin E normally from food, but their livers cannot properly incorporate it into transport lipoproteins (VLDL), resulting in near-undetectable blood levels despite normal intake.{% include cite.html id="ouahchi-1995" ex="abstract" %}
+AVED patients absorb vitamin E normally from food, but their livers cannot properly incorporate it into transport lipoproteins (VLDL), resulting in very low blood levels despite normal intake.{% include cite.html id="traber-1990" ex="abstract" %}{% include cite.html id="ouahchi-1995" ex="abstract" %}{% include cite.html id="traber-2021" ex="aved" %}
 
 ### Heterozygous Carriers: A Grey Zone
 
@@ -216,7 +216,7 @@ Tocotrienols inhibit **HMG-CoA reductase** (the statin target enzyme) by a disti
 "Vitamin E" designates eight molecules. Saying "I take vitamin E" is as imprecise as saying "I take an antibiotic" without specifying which one. Everyone (doctors, patients, authorities, industry) uses the term in the singular.
 
 **Layer 2: The standard supplement is the wrong one.**
-Most supplements contain **dl-alpha-tocopheryl acetate**: synthetic form (8 stereoisomers, only four maintained in the body), alpha only (excluding gamma, delta, and all tocotrienols), and in acetate form (requiring intestinal conversion to become active). Taking this supplement is like hiring an orchestra of 8 musicians where 4 barely play.{% include cite.html id="ods-vitamin-e" ex="stereoisomers" %}{% include cite.html id="lpi-vitamin-e" ex="forms" %}
+Supplements that contain vitamin E typically provide **alpha-tocopherol only**, without gamma, delta or any tocotrienol. The synthetic form, labelled **dl-alpha**, is a mixture of 8 stereoisomers, of which only four are maintained in the body. Taking it is like hiring an orchestra of 8 musicians where 4 barely play.{% include cite.html id="ods-vitamin-e" ex="stereoisomers" %}{% include cite.html id="lpi-vitamin-e" ex="forms" %}
 
 **Layer 3: The right supplement sabotages another family member.**
 Alpha-tocopherol taken alone at high dose (1,200 IU of the synthetic form in the 1985 trial) **depletes gamma-tocopherol**, depriving the body of unique anti-inflammatory and anticancer properties.{% include cite.html id="handelman-1985" ex="abstract" %}
@@ -234,11 +234,11 @@ RDAs are expressed solely in mg of alpha-tocopherol. Tocotrienols, gamma- and de
 
 ## The Specialists
 
-**Dr Maret G. Traber** (Linus Pauling Institute, Oregon State University): biochemist trained at UC Berkeley, she developed stable isotope methods to assess vitamin E status in humans. A member of the Institute of Medicine panel that set the RDA in 2000, she demonstrated with a zebrafish model that vitamin E is **critical for brain and spinal cord formation**.{% include cite.html id="traber-2014" ex="abstract" %}
+**Dr Maret G. Traber** (Linus Pauling Institute, Oregon State University): biochemist trained at UC Berkeley, she used vitamin E labelled with a stable isotope to follow its path in humans.{% include cite.html id="traber-1994" ex="abstract" %} A member of the Institute of Medicine panel that set the RDA in 2000, she demonstrated with a zebrafish model that vitamin E is **critical for brain and spinal cord formation**.{% include cite.html id="head-2020" ex="abstract" %}
 
 **Dr Barrie Tan, PhD** (formerly University of Massachusetts; founder of American River Nutrition): a leading developer of tocotrienol extraction, with an evident commercial stake in the field. He discovered and developed the commercial extraction of tocotrienols from three plant sources: palm oil (1992), rice bran (1998), and **annatto/achiote** (2002),{% include cite.html id="benson-2019-tan" ex="discoveries,affiliation" %} the only known natural source of **tocotrienols without alpha-tocopherol**.{% include cite.html id="hansen-2015" ex="abstract" %} His product DeltaGold® (an annatto extract of delta- and gamma-tocotrienols) allows tocotrienol supplementation without alpha-tocopherol interference.{% include cite.html id="shen-2018-annatto" ex="deltagold" %}
 
-**Prof. Chandan K. Sen, PhD** (formerly Ohio State University): his laboratory discovered in 2000 the neuroprotective capacity of alpha-tocotrienol at nanomolar concentrations. His work demonstrated three distinct mechanisms by which tocotrienols protect the brain against stroke. His group has pursued clinical studies in people at risk of stroke.{% include cite.html id="sen-2000" ex="abstract" %}{% include cite.html id="rink-2011" ex="abstract" %}{% include cite.html id="park-2011" ex="abstract" %}
+**Prof. Chandan K. Sen, PhD** (formerly Ohio State University): his laboratory discovered in 2000 the neuroprotective capacity of alpha-tocotrienol at nanomolar concentrations. His work demonstrated three distinct mechanisms by which tocotrienols protect the brain against stroke. His group has since run a randomised trial in 150 people who had already had a stroke or a transient ischaemic attack, measuring platelet function.{% include cite.html id="slivka-2020" ex="abstract" %}{% include cite.html id="sen-2000" ex="abstract" %}{% include cite.html id="rink-2011" ex="abstract" %}{% include cite.html id="park-2011" ex="abstract" %}
 
 **Prof. Qing Jiang, PhD** (Purdue University): specialist in gamma-tocopherol and its metabolites. Jiang's work documented gamma-T's unique anti-inflammatory properties, notably COX-2 inhibition and specific anticancer effects in animal models of inflammation and cancer.{% include cite.html id="jiang-2022" ex="abstract" %}
 

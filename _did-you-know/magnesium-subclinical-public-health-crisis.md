@@ -32,7 +32,7 @@ The same authors, in the same paper, named the diagnostic failure, ignored by ev
 
 ## What the cost estimate looks like
 
-In the United States, the magnesium-water campaigner Paul Mason put the cost of inaction on magnesium deficiency at more than **$86 billion per year**.{% include cite.html id="life-extension-2005" ex="mason" %} In Israel, a Taub Center study estimated that adding magnesium to desalinated water, enough to raise intake by 50 mg a day, would save, in direct healthcare expenses, **83 to 188 million shekels per year in 2025, rising to 110 to 253 million by 2040**, by reducing type 2 diabetes and ischaemic stroke.{% include cite.html id="taub-2024" ex="savings" %} Magnesium supplementation costs a few cents per day.
+In the United States, the magnesium-water campaigner Paul Mason put the cost of inaction on magnesium deficiency at more than **$86 billion per year**.{% include cite.html id="life-extension-2005" ex="mason" %} In Israel, a Taub Center study estimated that adding magnesium to desalinated water, enough to raise intake by 50 mg a day, would save, in direct healthcare expenses, **83 to 188 million shekels per year in 2025, rising to 110 to 253 million by 2040**, by reducing type 2 diabetes and ischaemic stroke.{% include cite.html id="taub-2024" ex="savings" %} DiNicolantonio and colleagues call the prevention and treatment of this deficiency "an easy, cost-effective strategy".{% include cite.html id="dinicolantonio-2018" ex="abstract" %}
 
 ## Why nothing has moved
 

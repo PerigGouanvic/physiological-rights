@@ -2539,3 +2539,184 @@ Pour revenir sur une correction, donner la page et le numéro.
 - Paragraphe 9, mot pour mot dans la fiche existante.
    - Avant : at all stages throughout the life cycle
    - Après : at all stages throughout the life cycle[cescr-gc12]
+
+# Suite : lot 3 (vitamine E, médicaments, critiques, Did you know)
+
+## `_rights/vitamin-e.md`
+
+- Serbinova 1991 (résumé lu) compare les deux chaînes, saturée et insaturée : répartition plus uniforme et désordre lipidique plus fort. Le résumé ne donne pas la mobilité elle-même.
+   - Avant : tocotrienols have an unsaturated chain with three double bonds, making them more mobile in cell membranes.
+   - Après : tocotrienols have an unsaturated chain with three double bonds, spread more evenly through the membrane and loosen the order of its lipids more.[serbinova-1991]
+- Traber 2021 (texte intégral) : RDA de 15 mg fixée en 2000 aux États-Unis.
+   - Avant : at **15 mg/day of alpha-tocopherol**, and
+   - Après : at **15 mg/day of alpha-tocopherol**,[traber-2021] and
+- Traber 1994 (résumé lu) : modèle cinétique tiré de ses études au deutérium. Rien de lu ne dit qu'elle a mis au point la méthode.
+   - Avant : she developed stable isotope methods to assess vitamin E status in humans.
+   - Après : she used vitamin E labelled with a stable isotope to follow its path in humans.[traber-1994]
+- Head 2020 (texte intégral), dont Traber est l'auteure principale : développement anormal du cerveau et de la moelle chez l'embryon carencé. L'appel à Traber 2014, qui n'en dit rien, est remplacé.
+   - Avant : **critical for brain and spinal cord formation**.[traber-2014]
+   - Après : **critical for brain and spinal cord formation**.[head-2020]
+- Lippman 2009 (texte intégral) : arrêt recommandé par le comité de surveillance le 15 septembre 2008.
+   - Avant : The trial was stopped early in 2008: no benefit observed.
+   - Après : The trial was stopped early in 2008: no benefit observed.[lippman-2009]
+- Traber 1990 (résumé) : chylomicrons semblables à ceux des témoins, donc absorption normale, et défaut de sécrétion par le foie. Traber 2021 (texte intégral) : moins de 1 µmol/L, donc très bas et non presque indétectable.
+   - Avant : resulting in near-undetectable blood levels despite normal intake.[ouahchi-1995]
+   - Après : resulting in very low blood levels despite normal intake.[traber-1990][ouahchi-1995][traber-2021]
+- La fiche ODS déjà citée dit que les suppléments n'apportent d'ordinaire que l'alpha ; aucune source lue ne dit que la plupart sont de l'acétate de dl-alpha.
+   - Avant : Most supplements contain **dl-alpha-tocopheryl acetate**: synthetic form (8 stereoisomers, only four maintained in the body), alpha only (excluding gamma, delta, and all tocotrienols), and in acetate form (requiring intestinal conversion to become active). Taking this supplement is like
+   - Après : Supplements that contain vitamin E typically provide **alpha-tocopherol only**, without gamma, delta or any tocotrienol. The synthetic form, labelled **dl-alpha**, is a mixture of 8 stereoisomers, of which only four are maintained in the body. Taking it is like
+- Slivka 2020 (texte intégral), Sen coauteur : essai de phase II sur les plaquettes, et non sur la protection du cerveau.
+   - Avant : His group has pursued clinical studies in people at risk of stroke.
+   - Après : His group has since run a randomised trial in 150 people who had already had a stroke or a transient ischaemic attack, measuring platelet function.[slivka-2020]
+- Arai et Kono 2021 (résumé) : plus de 20 mutations différentes du gène.
+   - Avant : More than **20 mutations** have since been identified.
+   - Après : More than **20 mutations** have since been identified.[arai-kono-2021]
+
+## `_drugs/ace-inhibitors.md`
+
+- Une absence se dit comme le résultat d'une recherche, ainsi que le fait déjà le corps de la page. Une recherche PubMed de plus (IEC et soif chez l'humain) n'a rien donné.
+   - Avant : | Human thirst never studied outside dialysis |
+   - Après : | No human study of thirst outside dialysis found for this page |
+- L'affirmation était fausse : Suliburska 2018 (texte intégral) est un essai plus grand, 98 patients répartis entre cinq classes, et il va dans le sens de la page.
+   - Avant : | No larger trial follows |
+   - Après : | In 2018, a randomised trial in 98 patients on five drug classes finds lower serum zinc after three months on an ACE inhibitor[suliburska-2018] |
+
+## `_drugs/metformin.md`
+
+- Kim 2019 (texte intégral), l'étude d'origine : patients coréens, hôpital de Yongin, et les deux rapports de cotes.
+   - Avant : **8.67 at 2,000 mg or more**, against under 1,000 mg.[infante-2021]
+   - Après : **8.67 at 2,000 mg or more**, against under 1,000 mg.[infante-2021][kim-2019-metformin]
+
+## `_drugs/proton-pump-inhibitors.md`
+
+- Semb 2017 (texte intégral) attribue la première description à Epstein et collègues en 2006. Revue et coauteurs vérifiés dans la notice PubMed 17065651.
+   - Avant : by Epstein, McGrath and Law.[gommers-2022]
+   - Après : by Epstein, McGrath and Law.[semb-2017][gommers-2022]
+- Le résumé dit seulement « community-based ». L'affiliation des auteurs, elle, est dans la notice PubMed 27890768 (Kaiser Permanente Division of Research).
+   - Avant : Lam and Corley's group returned to Kaiser data in 2017, this time excluding
+   - Après : Lam and Corley's group, at Kaiser Permanente, published a second case-control study in 2017, this time excluding
+- Le résumé dit « healthy volunteers » et rien sur le reflux ; l'argument tient sans ce détail.
+   - Avant : They gave 120 *healthy volunteers*, people with no reflux at all, either placebo
+   - Après : They gave 120 *healthy volunteers* either placebo
+- Abe 2021 (texte intégral) : suc gastrique jusqu'à pH 1, gradient de plus d'un million de fois.
+   - Avant : is held at a pH between 1 and 2.
+   - Après : is held at a pH that can fall to 1.[abe-2021]
+- Strand 2017 (texte intégral) : la FDA a exigé en 2010 l'avertissement sur la hanche, le poignet et la colonne, à forte dose ou au-delà d'un an.
+   - Avant : to PPI labelling in 2010 (the communication itself could not be retrieved for this page).
+   - Après : to PPI labelling in 2010, for use at high dose or for more than a year.[strand-2017]
+- Strand 2017 (texte intégral) donne les deux avis et leurs dates.
+   - Avant : FDA safety communications on fractures (2010) and low magnesium (2011) |
+   - Après : FDA safety communications on fractures (2010) and low magnesium (2011)[strand-2017] |
+
+## `_critique/calibrated-for-nothing.md`
+
+- PubMed : articles de Lonsdale sur la thiamine de 1973 (Cleveland Clinic Quarterly, 4718393) à 2021. Les appels couvrent la dysautonomie et la dernière date. Fatigue chronique et POTS ne sont pas montrés.
+   - Avant : across five decades of clinical writing, and by
+   - Après : across five decades of clinical writing[lonsdale-2009-dysautonomia][marrs-lonsdale-2021], and by
+- Aucune source lue ne donne une réponse en quelques jours. Ramsay, Ban et Lehmann 1970 (résumé) : aucun effet mesurable en ajout aux phénothiazines. Voir aussi Sens.
+   - Avant : with response reported within days in a documented subset.
+   - Après : with benefit reported by the two authors, which a placebo-controlled trial in newly admitted patients did not find[ramsay-1970].
+- Durand 2003 (résumé) : un seul cas, amélioration nette en quelques jours, disparition en neuf jours.
+   - Avant : Intramuscular B12 in pernicious anaemia, with mood and cognitive improvement within days.
+   - Après : Intramuscular B12 in deficiency with psychiatric symptoms, where one reported patient, confused and delusional, improved within a few days[durand-2003].
+- Fiche déjà sur le site : début en 2 à 6 h, souvent plus de 24 h pour l'effet complet.
+   - Avant : Vitamin K by injection reverses warfarin anticoagulation within hours, standard emergency-department practice.
+   - Après : Vitamin K by intravenous injection begins to reverse warfarin anticoagulation within hours, though the full effect often takes more than a day[warfarin-ich-2011].
+- Lu 2004 (résumé), forme thyréotoxique : 6,3 h contre 13,5 h.
+   - Avant : Potassium replacement resolving hypokalaemic paralysis within hours.
+   - Après : Potassium replacement in paralysis from low potassium, where recovery took about 6 hours on intravenous potassium and 13 without it[lu-2004-tpp].
+- Caso 2007 (résumé) : baisse de 40 % en 30 jours, pas une disparition. Banach 2015 ne trouve pas d'effet, Qu 2018 en trouve un.
+   - Avant : Coenzyme Q10 resolving statin-induced myopathy within weeks.
+   - Après : Coenzyme Q10 lowering statin-associated muscle pain by 40% in 30 days in a small randomised trial[caso-2007], with meta-analyses divided[banach-2015b][qu-2018].
+- StatPearls (résumé) : presque 100 % d'efficacité si donnée dans les 8 heures. Les heures sont le délai d'administration, pas celui de la réponse.
+   - Avant : N-acetylcysteine as the acute antidote to paracetamol toxicity within hours.
+   - Après : N-acetylcysteine as the acute antidote to paracetamol toxicity, almost fully effective when given within eight hours[ershad-2024-nac].
+
+## `_did-you-know/potassium-ancestral-ratio-inverted.md`
+
+- Carvalho 1989 (résumé) nomme les quatre populations. Il dit « rural », pas « highlands ».
+   - Avant : Four remote populations (Yanomami, Xingu, rural Kenya, Papua New Guinea highlands) showed very low sodium excretion, low blood pressure and little or no rise with age,
+   - Après : Four remote populations (Yanomami, Xingu, rural Kenya, rural Papua New Guinea) showed very low sodium excretion, low blood pressure and little or no rise with age,[carvalho-1989]
+
+## `_did-you-know/magnesium-subclinical-public-health-crisis.md`
+
+- Aucun prix trouvé. La fiche déjà citée donne le jugement des auteurs sur le coût.
+   - Avant :  Magnesium supplementation costs a few cents per day.
+   - Après :  DiNicolantonio and colleagues call the prevention and treatment of this deficiency "an easy, cost-effective strategy".[dinicolantonio-2018]
+
+## `_did-you-know/vitamin-k2-arterial-calcification-rotterdam.md`
+
+- Aaseth 2023 (texte intégral) : la MGP carboxylée chélate le calcium. Theuwissen : inhibiteur de la minéralisation. « Redirects » n'était pas montré.
+   - Avant : binds calcium and redirects it away from arterial walls.[theuwissen-2012]
+   - Après : binds calcium and inhibits its deposit in arterial walls.[theuwissen-2012][aaseth-2023]
+- Asiimwe 2022 (texte intégral) : approuvée en 1954 et la plus prescrite des antivitamines K.
+   - Avant : in cardiology for sixty years,
+   - Après : in cardiology since its approval in 1954,[asiimwe-2022]
+
+## `_did-you-know/b12-serum-test-late-insensitive.md`
+
+- Heil 2019 (texte intégral) : environ 20 % sur la transcobalamine, 80 % sur l'haptocorrine.
+   - Avant : the roughly 80% that is bound to haptocorrin and is not bioavailable to cells.
+   - Après : the roughly 80% that is bound to haptocorrin and is not bioavailable to cells.[heil-2019]
+
+## `_did-you-know/oxidative-stress-biomarkers-exist-but-absent-from-care.md`
+
+- Milne 2013 (texte intégral) : découverte en 1990, mesure par GC-MS ; pas de standardisation datée. Shimoi 2002 (résumé) : trousse ELISA commerciale déjà employée.
+   - Avant : Mass spectrometry for F2-isoprostanes has been standardized since the 1990s. ELISA kits for 8-OHdG have been commercially available for two decades.
+   - Après : F2-isoprostanes were discovered in 1990 and are measured by mass spectrometry.[milne-2013] ELISA kits for 8-OHdG have been commercially available for two decades.[shimoi-2002]
+- Högberg 1975 (résumé) : malondialdéhyde déjà employé comme mesure de la peroxydation.
+   - Avant : Malondialdehyde has been studied for lipid peroxidation for half a century.
+   - Après : Malondialdehyde has been studied for lipid peroxidation for half a century.[hogberg-1975]
+
+## `_did-you-know/selenium-deiodinase-t4-t3-conversion.md`
+
+- Berry 1992 (résumé) : constante catalytique au moins 100 fois plus élevée pour l'enzyme au sélénium.
+   - Avant : roughly **100-fold more efficient** at catalyzing the deiodination of iodothyronines than a cysteine-substituted version would be.
+   - Après : at least **100-fold more efficient** at catalyzing the deiodination of iodothyronines than a cysteine-substituted version.[berry-1992]
+
+## `_did-you-know/vitamin-e-ninety-percent-americans-below-rda.md`
+
+- Traber 2021 (texte intégral) pour les 15 mg. Son siège au comité reste sans page ouverte, voir le point 80.
+   - Avant : at 15 mg/day of alpha-tocopherol. In
+   - Après : at 15 mg/day of alpha-tocopherol.[traber-2021] In
+
+## `_drugs/metformin.md`
+
+- Trois résumés lus : signal de pharmacovigilance et deux cas. Aucun ne démontre la cause, ce que la phrase dit.
+   - Avant : and no human study that demonstrates metformin-induced thiamine deficiency. What exists is
+   - Après : and no human study that demonstrates metformin-induced thiamine deficiency. There are signals. Among 1,046 cases of thiamine deficiency reported to the US Food and Drug Administration from 2004 to 2024, metformin was one of the five drugs most often named.[thiamine-faers-2026] Two case reports raise the same possibility, in a patient on haemodialysis with encephalopathy[metformin-encephalopathy-2018] and in another with heart failure after dialysis for lactic acidosis.[biguanide-thiamine-2022] Reports of this kind do not establish cause. What exists besides is
+- Suite de l'ajout précédent : il y a maintenant des déclarations chez l'humain.
+   - Avant : This evidence is cell and mouse work.
+   - Après : The transporter evidence is cell and mouse work.
+- Le tableau suit le corps : « only » n'est plus exact.
+   - Avant : | Mechanism only (cells, mice)[chen-2014][liang-2015] |
+   - Après : | Mechanism (cells, mice)[chen-2014][liang-2015]; adverse event and case reports[thiamine-faers-2026] |
+
+## `_critique/calibrated-for-nothing.md`
+
+- Résumés : la thiamine vient du facteur antibéribéri, la vitamine E est découverte en 1922. Ils appuient l'histoire des découvertes, pas l'échelle de jours ou de semaines.
+   - Avant : The first vitamins were identified because correcting a deficiency, in people or in animals, produced a visible turning point on a timescale of days or weeks.
+   - Après : The first vitamins were identified because correcting a deficiency, in people or in animals, produced a visible turning point on a timescale of days or weeks.[lonsdale-2006][vitamin-e-history-2021]
+- Penberthy 2009 (texte intégral) : rétablissement spectaculaire des pellagreux dans les années 1940. Le délai en jours n'y est pas donné.
+   - Avant : corrects dermatitis, diarrhoea, and dementia in days.
+   - Après : corrects dermatitis, diarrhoea, and dementia, a recovery a later review calls dramatic.[penberthy-2009]
+
+## `_drugs/metformin.md`
+
+- Standards 2017 abrégés (texte intégral) : la mesure périodique « should be considered ».
+   - Avant : By 2021, according to the review by Infante and colleagues, the American Diabetes Association had moved to recommending that clinicians *consider* periodic B12 measurement in long-term metformin users;[infante-2021]
+   - Après : By its 2017 standards, the American Diabetes Association had moved to recommending that periodic B12 measurement be *considered* in metformin users,[ada-2017] and the 2021 edition said the same;[infante-2021]
+- Même source : la ligne de 2017 manquait au tableau.
+   - Avant : | 2018 | HOME post hoc:
+   - Après : | 2017 | ADA Standards: periodic B12 measurement "should be considered"[ada-2017] | A recommendation to "consider"; interval and marker left open |
+| 2018 | HOME post hoc:
+- Évite de présenter 2021 comme la première date.
+   - Avant : | 2021 | ADA Standards: "consider" periodic B12 measurement[infante-2021] | A recommendation to "consider"; interval and marker left open |
+   - Après : | 2021 | ADA Standards: same recommendation to "consider"[infante-2021] | Interval and marker still left open |
+
+## `_critique/recognised-when-it-hinders.md`
+
+- Standards 2017 abrégés (texte intégral), puis 2021 selon Infante.
+   - Avant : By 2021 the American Diabetes Association had reached the verb "consider".[infante-2021]
+   - Après : By 2017 the American Diabetes Association had reached the verb "consider",[ada-2017] and in 2021 it was still there.[infante-2021]
+- `_drugs/ace-inhibitors.md`, tableau, ligne 2001 : « No confirmatory trial » contredisait le corps (Bhalla 2011) ; devenu « A second small study in 2011; no larger trial found ».
