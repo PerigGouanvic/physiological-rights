@@ -1,0 +1,30 @@
+{
+ "sid": "oleary-samman-2010",
+ "short": "O'Leary & Samman, 2010",
+ "excerpts": [
+  {
+   "key": "drugs",
+   "where": "Medications and vitamin B12",
+   "anchor": "proton pump inhibitor (PPI) medications, metformin",
+   "marks": [
+    "colchicine"
+   ]
+  },
+  {
+   "key": "saturation",
+   "where": "Absorption",
+   "anchor": "1.5–2.0 µg of synthetic vitamin B12 saturates",
+   "marks": [
+    "1.5–2.0 µg of synthetic vitamin B12 saturates the IF-cobalamin ileal receptors, but other studies have shown higher absorption rates"
+   ]
+  },
+  {
+   "key": "passive",
+   "where": "Absorption of large doses",
+   "anchor": "Approximately 1% of large doses",
+   "marks": [
+    "Approximately 1% of large doses of crystalline vitamin B12"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "sid": "iv-potassium-icu-2021",
+  "short": "  - "Amit Frenkel" et al., 2021",
+  "container": "Journal of Clinical Medicine",
+  "excerpts": [
+    {
+      "key": "doses",
+      "where": "Introduction",
+      "anchor": "Correction of hypokalemia is crucial in critically ill patients",
+      "marks": [
+        "Standard doses via the intravenous route, in the range of 20–40 mEq, are generally used to correct hypokalemia in this context."
+      ]
+    },
+    {
+      "key": "repeated",
+      "where": "Materials and Methods",
+      "anchor": "The primary exposure was the potassium dosage",
+      "marks": [
+        "Patients were treated with potassium supplement in cumulative doses of 20 mEq, 40 mEq, 60 mEq and 80 mEq."
+      ]
+    }
+  ]
+}

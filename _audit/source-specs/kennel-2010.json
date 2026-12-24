@@ -1,0 +1,25 @@
+{
+ "sid": "kennel-2010",
+ "short": "Kennel, Drake & Hurley, 2010 (Mayo Clinic)",
+ "excerpts": [
+  {
+   "key": "loading",
+   "where": "Correcting severe deficiency",
+   "anchor": "a commonly applied strategy is to prescribe",
+   "marks": [
+    "50,000 IU of vitamin D orally once weekly for 2-3 months"
+   ]
+  }
+ ],
+ "title": "Vitamin D deficiency in adults: when to test and how to treat",
+ "authors": [
+  "Kurt A. Kennel",
+  "Matthew T. Drake",
+  "Daniel L. Hurley"
+ ],
+ "container": "Mayo Clinic Proceedings",
+ "year": "2010",
+ "doi": "10.4065/mcp.2010.0138",
+ "pmid": "20675513",
+ "pmcid": "PMC2912737"
+}

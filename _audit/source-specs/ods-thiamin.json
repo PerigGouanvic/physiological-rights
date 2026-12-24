@@ -1,0 +1,27 @@
+{
+ "sid": "ods-thiamin",
+ "short": "NIH Office of Dietary Supplements",
+ "excerpts": [
+  {
+   "key": "rda",
+   "where": "Table 1, adult rows",
+   "anchor": "19–50 years 1.2 mg",
+   "marks": [
+    "19–50 years 1.2 mg 1.1 mg"
+   ]
+  },
+  {
+   "key": "untreated",
+   "where": "Thiamin deficiency",
+   "anchor": "The first, acute, and life-threatening stage",
+   "marks": [
+    "Without treatment, up to 20% of people with Wernicke"
+   ],
+   "from": "A more common manifestation"
+  }
+ ],
+ "title": "Thiamin: fact sheet for health professionals",
+ "authors": [
+  "NIH Office of Dietary Supplements"
+ ]
+}

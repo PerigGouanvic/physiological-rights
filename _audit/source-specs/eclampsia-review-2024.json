@@ -1,0 +1,22 @@
+{
+ "sid": "eclampsia-review-2024",
+ "short": "Katsi et al., 2024",
+ "excerpts": [
+  {
+   "key": "dose",
+   "where": "Magnesium sulfate dosing",
+   "anchor": "A loading dose of 4 or 6 g should be administered",
+   "marks": [
+    "A loading dose of 4 or 6 g should be administered IV over 15 to 20 min [37]."
+   ]
+  },
+  {
+   "key": "maintenance",
+   "where": "Magnesium sulfate dosing",
+   "anchor": "A maintenance dose of 1 or 2 g per hour",
+   "marks": [
+    "A maintenance dose of 1 or 2 g per hour should be administered as a continuous IV solution in order to prevent recurrent seizures."
+   ]
+  }
+ ]
+}

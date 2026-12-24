@@ -1,0 +1,46 @@
+{
+ "sid": "vitamins-cancer-2025",
+ "short": "Garutti et al., 2025",
+ "excerpts": [
+  {
+   "key": "folate",
+   "where": "Folate",
+   "anchor": "The recommended intake for adults older than 14 years is 400",
+   "marks": [
+    "400 μg/day"
+   ]
+  },
+  {
+   "key": "vitk",
+   "where": "Vitamin K",
+   "anchor": "the recommended daily intake is 120",
+   "marks": [
+    "120 μg for men and 90 μg for women"
+   ]
+  },
+  {
+   "key": "magnesium",
+   "where": "Magnesium",
+   "anchor": "The recommended daily intake for adults is 400–420 mg",
+   "marks": [
+    "400–420 mg for males and 310–320 mg for females"
+   ]
+  },
+  {
+   "key": "potassium",
+   "where": "Potassium",
+   "anchor": "2,600 mg and 3,400 mg, respectively, after age 19",
+   "marks": [
+    "2,600 mg and 3,400 mg, respectively, after age 19"
+   ]
+  },
+  {
+   "key": "iron",
+   "where": "Iron",
+   "anchor": "8 mg/day for men and post-menopausal women",
+   "marks": [
+    "8 mg/day for men and post-menopausal women, and 18 mg/day for premenopausal women"
+   ]
+  }
+ ]
+}
