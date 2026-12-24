@@ -56,8 +56,8 @@ Page : `_did-you-know/vitamin-c-humans-among-few-mammals-not-synthesizing.md`. S
    Image : le rat (`W.beast`), un filet vert qui vient du foie.
 2. (8) “In 1954, three chemists measured how much. 26 milligrams per kilogram, every day.”
    Image : l'article, surligné si Perig fournit l'image (accès libre, CC BY), sinon une balance et un cadran. Source à l'écran : Burns, Mosbach and Schulenberg, 1954.
-3. (6) “Then they gave three rats a sedative.”
-   Image : une cuillère, le rat, un silence.
+3. (7) “Then they gave three rats a sedative.”
+   Image : une fiole devant chacun des trois rats, et l'étiquette « Chloretone, 45 mg a day, by stomach tube ».
 4. (9) “Production rose to 215. Eight times as much.”
    Image : le filet devient un ruisseau, l'aiguille du cadran traverse.
 5. (7) “With another drug, it rose more than four times.”
@@ -72,7 +72,7 @@ Page : `_did-you-know/vitamin-c-humans-among-few-mammals-not-synthesizing.md`. S
 
 Attention : trois rats sous Chloretone, deux sous pentobarbital, quatre normaux : garder « three rats » à l'écran. Ce sont des médicaments, l'article ne parle pas de stress. La phrase 8 étend l'idée et vient de Claude : la signaler à Perig. Ne pas convertir en grammes pour un humain et ne pas comparer à une dose avalée (Perig : « oral vs endogène : différent »). Le Chloretone est du chlorobutanol, un sédatif : connaissance générale, pas dans l'article.
 
-Vérifié dans l'article le 23 décembre 2026, après fabrication : 26, 215 et 116 mg/kg/jour, quatre, trois et deux rats, moins de 0,5 mg de vitamine C par jour dans le lait. « Eight times more » est devenu « Eight times as much » (215 / 26 = 8,3). Écart connu : le film montre une cuillère, alors que le Chloretone a été donné chaque jour par sonde gastrique, et le pentobarbital dans le lait.
+Vérifié dans l'article le 23 décembre 2026, après fabrication : 26, 215 et 116 mg/kg/jour, quatre, trois et deux rats, moins de 0,5 mg de vitamine C par jour dans le lait. « Eight times more » est devenu « Eight times as much » (215 / 26 = 8,3). La cuillère de la scène 3, inexacte, est remplacée par des fioles : le Chloretone a été donné chaque jour par sonde gastrique (le pentobarbital, dans le lait). Deuxième version envoyée à Perig le 23 décembre 2026, 61,5 s, muette.
 
 ## H3. The Missing Letter (environ 45 s) · V21
 
