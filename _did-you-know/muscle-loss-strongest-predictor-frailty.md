@@ -19,7 +19,7 @@ last_revised: December 2026
 
 ## The claim, in the words of the man who introduced the term
 
-The physician-scientist who named the progressive loss of muscle mass with aging is **Irwin H. Rosenberg**, then director of the USDA Human Nutrition Research Center on Aging at Tufts University. He introduced the term *sarcopenia* at a conference on Health and Aging in 1988, and it was published the following year in the proceedings of the *American Journal of Clinical Nutrition*. His 1997 paper in the *Journal of Nutrition* looks back on the origin of the term.{% include cite.html id="rosenberg-1997" ex="abstract" %} The sentence attributed to him reads:
+The physician-scientist who named the progressive loss of muscle mass with aging is **Irwin H. Rosenberg**, then director of the USDA Human Nutrition Research Center on Aging at Tufts University. He introduced the term *sarcopenia* at a conference on Health and Aging in 1988, and it was published the following year in the *American Journal of Clinical Nutrition*{% include cite.html id="frontera-2022" ex="term" %}. His 1997 paper in the *Journal of Nutrition* looks back on the origin of the term.{% include cite.html id="rosenberg-1997" ex="abstract" %} The sentence attributed to him reads:
 
 > *"There is probably no decline in structure and function more dramatic than the decline in lean body mass or muscle mass over the decades of life.{% include cite.html id="cesari-2014" ex="rosenberg" %}"*
 >

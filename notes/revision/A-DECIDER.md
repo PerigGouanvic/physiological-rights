@@ -2,9 +2,9 @@
 
 24 décembre 2026. Un seul endroit pour tout ce qui reste en attente après la relecture du site. Rien ici n'est appliqué. Les textes complets, avec leurs appels de source, sont dans `a-decider.json`.
 
-**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 116.
+**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 118.
 
-- **71 à 116 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
+- **71 à 118 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
 - **1 à 70 : des évidences** que Claude hésitait à retirer. Rien ne presse.
 
 # Ce qui touche au sens
@@ -488,6 +488,26 @@ La page met entre guillemets, dans la bouche d'Alain Vadeboncoeur, « la prise d
 > **Après :** "The blood test with twenty boxes ticked" is useless in people without symptoms, answered Agence Science-Presse in 2018, in an article on the routine checkup
 
 La note « Said in French, in an interview » et « Within his frame » seraient à corriger aussi.
+
+## 117. Le Bengale de 1943, « policy of extermination » ⚠️ délicat
+
+`_critique/the-voluntary-famines-of-an-overweight-civilization.md`
+
+Pour l'Ukraine de 1932, la source parle de génocide. Pour le Bengale, elle parle d'un échec de la politique coloniale, pas d'une extermination voulue. La phrase met aussi Gaza sous le même mot.
+
+> **Avant :** A policy of extermination pursued through the food supply, as in the Bengal of 1943,
+>
+> **Après :** A policy that starved a population or let it starve, as in the Bengal of 1943,
+
+## 118. Plusieurs carences à la fois : la règle ?
+
+`_critique/otherwise-healthy.md`
+
+La page dit que c'est l'état habituel des personnes recrutées dans les essais. La seule mesure trouvée (États-Unis, sept vitamines et l'anémie) donne 31 % pour au moins une carence et 8 % pour deux ou plus. Elle ne mesurait ni le magnésium, ni les oméga-3, ni le fer lui-même.
+
+> **Avant :** Several of them being deficient at once, in a person selected for a depressive episode, is the base rate condition of the population being sampled.
+>
+> **Après :** Several of them can be deficient at once in the same person. In a United States survey of seven vitamins and anaemia, 31% of people were at risk of at least one deficiency and 8% of two or more, and that survey measured neither magnesium, omega-3, iron nor thyroid hormone.
 
 # Évidences : retirer ou garder ?
 

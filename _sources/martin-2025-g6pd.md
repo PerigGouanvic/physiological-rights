@@ -1,0 +1,36 @@
+---
+sid: "martin-2025-g6pd"
+title: "Undiagnosed G6PD Deficiency in Black and Asian Individuals Is Prevalent and Contributes to Health Inequalities in Type 2 Diabetes Diagnosis and Complications"
+short: "Martin et al., 2025"
+authors:
+  - "Martin S"
+  - "Samuel M"
+  - "Stow D"
+  - "Ridsdale AM"
+  - "Chen J"
+  - "Young KG"
+  - "Green HD"
+  - "Hattersley AT"
+  - "L'Esperance V"
+  - "McKinley TJ"
+  - "Finer S"
+  - "Barroso I"
+container: "Diabetes care"
+year: "2025"
+volume: "48"
+issue: "11"
+pages: "1932-1941"
+doi: "10.2337/dc25-0556"
+pmid: "41022122"
+pmcid: "PMC7618273"
+access: "full text (PMC)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "ancestry"
+    where: "Text"
+    marks:
+      - "The majority of those affected descend from Africa, Asia, the Middle East and Mediterranean regions"
+    paras:
+      - "Glucose-6-phosphate dehydrogenase (G6PD) deficiency is an enzymatic disorder caused by mutations in the G6PD gene on the X chromosome(1; 2). It is estimated to affect over 400 million individuals, or 7.5% of the world population (3). Due to its X-linkage it is more common in men(4), but a large proportion of G6PD deficiency cases(5) are undiagnosed as the disease remains clinically silent. The majority of those affected descend from Africa, Asia, the Middle East and Mediterranean regions, due to its evolutionary advantage in conferring protection against severe malaria(6). Despite being so common and the World Health Organisation (WHO) recommending routine testing for G6PD deficiency in populations with over 5% prevalence(7), the condition is still not routinely screened for in most countries(8)."
+---

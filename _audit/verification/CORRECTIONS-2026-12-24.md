@@ -3055,3 +3055,134 @@ Pour revenir sur une correction, donner la page et le numéro.
 - Fiches existantes des deux essais d'où viennent les exemples, 0,78 et 1,15.
    - Avant : over the course of the trial. A ratio of 1.15 means about 15% more often.
    - Après : over the course of the trial[hahn-2022]. A ratio of 1.15 means about 15% more often[sanders-2010].
+
+# Suite : lot 4 (critiques, une entrée Did you know)
+
+## `_critique/ferritin-24-a-model-case.md`
+
+- Texte intégral (PMC) de Salha 2022, qui cite l'article 196 : « right of all and also a duty of the State ».
+   - Avant : **Brazil.** Article 196 of the 1988 Constitution defines health as a duty of the State, and
+   - Après : **Brazil.** Article 196 of the 1988 Constitution defines health as a duty of the State[salha-2022], and
+- Texte intégral (PMC) de Flood 2021, juriste : « 3 Supreme Court judges », avec les motifs de la juge McLachlin, et l'article 7 repris de Chaoulli par le juge Steeves. L'arrêt lui-même n'a pas pu être ouvert (hôte refusé).
+   - Avant : in the reasons of three judges in *Chaoulli v. Québec* (2005),
+   - Après : in the reasons of three judges in *Chaoulli v. Québec* (2005)[flood-2021],
+- Texte intégral (PMC) de Chen 2026, données du Global Burden of Disease : environ 443 millions de personnes en carence alimentaire en fer en Inde en 2021, la prévalence la plus haute chez les femmes de 20 à 54 ans. Les « hundreds of millions of women » désignent la population féminine du pays, fait notoire.
+   - Avant : in a jurisdiction where iron deficiency is a documented public health condition,
+   - Après : in a jurisdiction where iron deficiency is a documented public health condition[chen-2026-dietary-iron],
+- Résumé PubMed de Brownlie 2002 : 41 femmes non anémiques, essai en double insu, hémoglobine inchangée.
+   - Avant : Muscle cells depend on iron to metabolise substrate.
+   - Après : Muscle cells depend on iron to metabolise substrate: in iron-depleted women without anaemia, six weeks of iron gave greater gains in maximal oxygen uptake with training than placebo did[brownlie-2002].
+
+## `_critique/otherwise-healthy.md`
+
+- « Every » est de trop : la fumarase des mammifères ne demande pas de cofacteur. Texte intégral (PMC) de Yoon 2026 pour les deux étapes nommées.
+   - Avant : Every subsequent step has a similar list.
+   - Après : Later steps add requirements of their own: succinate dehydrogenase takes its FAD from riboflavin, and malate dehydrogenase its NAD from niacin[yoon-2026].
+- Résumé PubMed de Van Spall 2007 : 283 essais des grandes revues, exclusions pour maladies courantes (81,3 %) et pour médicaments courants (54,1 %). Le petit bilan de dépistage reste la lecture de l'auteur.
+   - Avant : no medication from the interaction list, no obviously alarming value on the small panel of tests actually performed at screening[zimmerman-2015]
+   - Après : no medication from the interaction list, no obviously alarming value on the small panel of tests actually performed at screening[van-spall-2007][zimmerman-2015]
+
+## `_critique/recognised-when-it-hinders.md`
+
+- Résumés PubMed : Prescrire 2012 conseille d'éviter le pamplemousse, Theile 2017 parle d'avertissements jusque sur les notices. L'avis du pharmacien et la contre-indication n'ont pas été retrouvés.
+   - Avant : | Food raises drug exposure | Contraindication, label, pharmacist warning[bailey-1998]
+   - Après : | Food raises drug exposure[bailey-1998] | Advice to avoid it, warnings on drug labels[prescrire-2012-grapefruit][theile-2017]
+- Texte intégral (PMC) de Zhang 2026, qui rapporte le conseil de l'ETA : 4 à 6 h avant le calcium, 4 h avant le fer. « At every prescription » n'est pas montré. Singh et Campbell passent à la colonne d'avant.
+   - Avant : | Timing rules at every prescription[singh-2000][campbell-1992]
+   - Après : | Advice to space the doses by four hours or more[zhang-2026-levothyroxine]
+- Les deux essais montrent la baisse d'absorption, pas la règle d'horaire.
+   - Avant : | Food lowers drug absorption |
+   - Après : | Food lowers drug absorption[singh-2000][campbell-1992] |
+
+## `_critique/the-hunger-we-dont-see.md`
+
+- Texte intégral (PMC) d'Al-Qusairi 2026 : environ 140 mM dans la cellule, 3,5 à 5 mM dehors.
+   - Avant : 98% of the body's stock is intracellular at ~150 mmol/L; the ~2% that circulates extracellularly is defended within 3.5–5.0 mmol/L[gumz-2015],
+   - Après : 98% of the body's stock is intracellular[gumz-2015] at ~140 mmol/L; the ~2% that circulates extracellularly is defended within 3.5–5.0 mmol/L[al-qusairi-2026],
+- Texte intégral (PMC) de Martin 2025.
+   - Avant : (a condition common in African, Mediterranean, and Asian populations)
+   - Après : (a condition common in African, Mediterranean, and Asian populations[martin-2025-g6pd])
+- Textes intégraux (PMC) de Dignass 2018 (phase aiguë) et de Suárez-Ortegón 2022 (adiposité, foie). Infection et maladie auto-immune ne sont pas nommées telles quelles dans les passages lus.
+   - Avant : obscuring iron deficiency in chronic infection, autoimmune disease, obesity, or hepatic disease[cappellini-2020].
+   - Après : obscuring iron deficiency in chronic inflammatory disease[dignass-2018][cappellini-2020], and obesity or liver injury can raise it too[suarez-ortegon-2022].
+- Texte intégral (PMC) d'Al-Gailani 2014 : ouvrières du textile, Inde, années 1930. Une seule ouvrière à Bombay en 1931 n'est pas montré.
+   - Avant : as the anaemic mill worker Lucy Wills identified in Bombay in 1931[bailey-bond-2015].
+   - Après : as in the anaemic textile workers whom Lucy Wills described in India in the 1930s[al-gailani-2014], reporting in 1931 that marmite cured them[bailey-bond-2015].
+- Texte intégral (PMC) de Jilani 2018 : alpha-tocophérol plasmatique sous 5 μg/ml.
+   - Avant : but the clinical deficiency threshold (< 5 mcg/mL) is set
+   - Après : but the clinical deficiency threshold (< 5 mcg/mL)[jilani-2018] is set
+
+## `_critique/the-voluntary-famines-of-an-overweight-civilization.md`
+
+- Texte intégral (PMC) de Zasiekina 2025 : famine provoquée de 1932-1933, de plus en plus reconnue comme un génocide. Pour le Bengale, voir SENS.
+   - Avant : the Ukraine of 1932, or
+   - Après : the Ukraine of 1932[zasiekina-2025], or
+- Texte intégral (PMC) de Wischmeyer 2017 : consultant du War Department, qui approuve le recrutement. Aucune commande du Selective Service n'a été trouvée.
+   - Avant : a physiologist commissioned by the Selective Service to prepare the nutritional rehabilitation of the populations of the newly-liberated European countries[kalm-semba-2005].
+   - Après : a physiologist and consultant to the War Department who set out to prepare the nutritional rehabilitation[wischmeyer-2017] of civilians starved during the war[kalm-semba-2005].
+- Aucune source ne montre un amincissement osseux chez les hommes du Minnesota (Casper et Wischmeyer lus en texte intégral, recherche Europe PMC).
+   - Avant : Muscle atrophies[casper-2020]. Bone thins. Immune
+   - Après : Muscle atrophies[casper-2020]. Immune
+- La fiche de Dietitians Australia montre la baisse de libido et de mobilité des spermatozoïdes. La persistance n'est montrée nulle part, et une revue de 2026 (Friedl, PMID 42044038, résumé) dit la baisse de testostérone réversible.
+   - Avant : Hormonal function collapses in ways that persist beyond the intervention.
+   - Après : Libido and sperm motility fall[daa-starvation-syndrome][daa-starvation-syndrome].
+- Texte intégral (PMC) de Wischmeyer 2017, d'après Keys. Le compte des hommes et les deux qui n'y seraient jamais arrivés sont introuvables.
+   - Avant : Several needed longer than a year to return to baseline weight. Two never quite did.
+   - Après : A 70-kilogram man so depleted needs between six months and two years of heavy eating to regain the lost muscle and weight[wischmeyer-2017].
+- Résumé PubMed de Meksawan 2004 : un régime à 19 % de lipides peut ne pas fournir assez d'acides gras essentiels, de vitamine E et de zinc.
+   - Avant : low intake of essential fatty acids, and
+   - Après : low intake of essential fatty acids[meksawan-2004], and
+- Texte intégral (PMC) de Decker 2025, dont Volek est coauteur : lipides à volonté, jusqu'à satiété. Phinney est couvert par l'appel déjà présent. Pour Bikman, qui défend publiquement ce régime, aucun texte sur les électrolytes n'a été trouvé.
+   - Avant : explicitly makes room for dense fat as the substrate replacement.
+   - Après : explicitly makes room for dense fat as the substrate replacement[decker-2025].
+- Textes intégraux (PMC) : Haughton 2025 pour le caractère à vie, Dominguez 2026 pour la liste et les doses de l'ASMBS.
+   - Avant : The published protocols specify permanent daily supplementation with iron, B12, calcium, vitamin D, thiamine, folate, and often others,
+   - Après : The published protocols specify permanent daily supplementation[haughton-2025] with iron, B12, calcium, vitamin D, thiamine, folate, and often others[dominguez-2026],
+
+## `_critique/two-doses-one-molecule.md`
+
+- Fiche existante : l'hypokaliémie avec manque de magnésium est la plus fréquente sous diurétiques de l'anse ou thiazidiques (Kardalas 2018).
+   - Avant : loop diuretics and magnesium[kothari-2024], potassium and thiamine[rieck-1999]
+   - Après : loop diuretics and magnesium[kothari-2024], potassium[kardalas-2018] and thiamine[rieck-1999]
+- Texte intégral (PMC) d'Ahmadi Badi 2024 : l'hepcidine baisse en carence, monte en surcharge, et freine alors l'absorption.
+   - Avant : in the healthy adult once the intestine has downregulated in response to sufficiency[iron-macrophages-2018].
+   - Après : in the healthy adult[iron-macrophages-2018], and hepcidin raises or lowers that absorption with the iron load[ahmadi-badi-2024].
+- Texte intégral (PMC) de Nie 2025 (piège des méthyles). La boucle inverse, du folate vers la B12, n'est pas montrée.
+   - Avant : Folate and B12 depletion each disrupts the one-carbon metabolism that regenerates the other.
+   - Après : B12 depletion blocks the step that returns folate to its active form[nie-2025].
+- Texte intégral (PMC) de Leisawitz 2025 : trois substrats et deux enzymes qui consomment de l'ATP.
+   - Avant : Glutathione synthesis fails without cysteine, glycine, glutamate, and ATP,
+   - Après : Glutathione synthesis fails without cysteine, glycine, glutamate, and ATP[leisawitz-2025],
+- Texte intégral (PMC) de Melkie 2026, un rapport de cas : 40 à 80 mmol par jour par la bouche. « Comparable magnitude » n'était pas chiffré.
+   - Avant : with oral loading of comparable magnitude across the day.
+   - Après : with oral doses of 40 to 80 millimoles a day also in use[melkie-2026].
+- Résumé PubMed de Shah 2008 (18 patients). Les semaines ou les mois de réserves basses n'ont pas été retrouvés.
+   - Avant : Serum magnesium can return to reference range within hours of a bolus while intracellular and skeletal reserves remain depleted for weeks or months of continued supplementation.
+   - Après : In a small trial in cardiac patients who all began with normal serum magnesium, 89% had low intracellular magnesium; an infusion kept the serum level raised for six hours, while the intracellular gain had already faded[shah-2008].
+
+## `_critique/strength-they-measure-mass-they-miss.md`
+
+- Texte intégral (PMC9285060) de Lopez 2022 : la phrase sur l'érosion sans entraînement n'y est pas ; il dit que l'entraînement aide à préserver la masse maigre. Guo 2026 (texte intégral) montre la comparaison.
+   - Avant : The authors present the result as a protective effect: without training, caloric restriction erodes muscle; with training, muscle is maintained.
+   - Après : The authors present the result as a protective effect: with training, muscle is maintained[lopez-2022]. In a 2026 meta-analysis of middle-aged and older adults, restriction with exercise spared about 0.7 kg more lean mass than restriction alone[guo-2026-exercise].
+- Le résumé de Flor-Rufino 2023 dit seulement « women with sarcopenia » ; l'absence d'obésité n'y est pas. Texte intégral sous abonnement.
+   - Avant : In the adjacent field of sarcopenia without obesity, a single further trial
+   - Après : In the adjacent field of sarcopenia itself, a single further trial
+- Texte intégral de Ma 2026 lu (PMC13291741) : +0,40 kg n'est pas dans le corps du texte, peut-être dans le tableau supplémentaire S9. Les autres fourchettes, la citation et l'absence du mot « remission » sont confirmées ; extraits à ajouter à la fiche.
+   - Avant : (mean difference of +0.40 kg in one review, directionally positive in some others but not uniformly replicated)
+   - Après : (favourable in some reviews, with no clear improvement in others)
+
+## `_critique/the-workup-they-do-not-order.md`
+
+- La liste de Chaker 2017 ne nomme pas les cheveux (texte intégral fouillé). La fiche Rushton 2002 lie la chute des cheveux à une ferritine basse, et Sarah est à 18 μg/L.
+   - Avant : with rising fatigue, constipation, hair thinning, cold hands[chaker-2017].
+   - Après : with rising fatigue, constipation, cold hands[chaker-2017], and hair thinning[rushton-2002].
+- Texte intégral (PMC) de Kaczynski 2026 : blocage H1 et faim, résistance à l'insuline avant toute prise de poids chez des volontaires sains.
+   - Avant : gain more than seven percent of their body weight, or that the mechanism is a pharmacological retuning of appetite and glucose handling, not a slackening of will[olanzapine-monograph].
+   - Après : gain more than seven percent of their body weight[olanzapine-monograph], or that the mechanism is a pharmacological retuning of appetite and glucose handling, not a slackening of will[kaczynski-2026].
+
+## `_did-you-know/muscle-loss-strongest-predictor-frailty.md`
+
+- Texte intégral (PMC) de Frontera 2022 : réunion de 1988, publication en 1989. La revue elle-même n'est pas nommée dans le passage ; « proceedings of » était une erreur de tournure.
+   - Avant : in the proceedings of the *American Journal of Clinical Nutrition*.
+   - Après : in the *American Journal of Clinical Nutrition*[frontera-2022].

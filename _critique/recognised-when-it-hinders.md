@@ -111,8 +111,8 @@ In none of these cases was the nutrient given because the patient was owed it.
 
 | Drug | Nutrient | What threatens what | Institutional response |
 |---|---|---|---|
-| Felodipine, ciclosporin and other CYP3A4 substrates | Grapefruit | Food raises drug exposure | Contraindication, label, pharmacist warning{% include cite.html id="bailey-1998" ex="abstract" %} |
-| Levothyroxine | Calcium, iron | Food lowers drug absorption | Timing rules at every prescription{% include cite.html id="singh-2000" ex="abstract" %}{% include cite.html id="campbell-1992" ex="abstract" %} |
+| Felodipine, ciclosporin and other CYP3A4 substrates | Grapefruit | Food raises drug exposure{% include cite.html id="bailey-1998" ex="abstract" %} | Advice to avoid it, warnings on drug labels{% include cite.html id="prescrire-2012-grapefruit" ex="abstract" %}{% include cite.html id="theile-2017" ex="abstract" %} |
+| Levothyroxine | Calcium, iron | Food lowers drug absorption{% include cite.html id="singh-2000" ex="abstract" %}{% include cite.html id="campbell-1992" ex="abstract" %} | Advice to space the doses by four hours or more{% include cite.html id="zhang-2026-levothyroxine" ex="spacing" %} |
 | ACE inhibitors | Potassium | Diet adds to drug-induced retention | Intake assessed at initiation{% include cite.html id="raebel-2012" ex="abstract" %} |
 | ACE inhibitors | Zinc | Drug drains nutrient | Eight studies, most of them small{% include cite.html id="braun-2013" ex="abstract" %} |
 | Metformin | Vitamin B12 | Drug drains nutrient | No recommendation as of 2010; by 2021, "consider"{% include cite.html id="infante-2021" ex="ada2021" %} |

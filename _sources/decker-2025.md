@@ -1,0 +1,38 @@
+---
+sid: "decker-2025"
+title: "A pilot study examining a ketogenic diet as an adjunct therapy in college students with major depressive disorder"
+short: "Decker et al., 2025"
+authors:
+  - "Decker DD"
+  - "Patel R"
+  - "Cheavens J"
+  - "Hayes SM"
+  - "Whitted W"
+  - "Lee AJ"
+  - "Buga A"
+  - "Robinson BT"
+  - "Crabtree CD"
+  - "Kackley ML"
+  - "Stoner JT"
+  - "Sapper TN"
+  - "Chebbi A"
+  - "Volek JS"
+container: "Translational psychiatry"
+year: "2025"
+volume: "15"
+issue: "1"
+pages: "322"
+doi: "10.1038/s41398-025-03544-8"
+pmid: "40925905"
+pmcid: "PMC12420795"
+access: "full text (PMC)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "fat"
+    where: "Text"
+    marks:
+      - "fat is consumed ad libitum to satiety"
+    paras:
+      - "One dietary pattern that consistently improves metabolic health, especially for obese and/or insulin resistant individuals, is a very low-carbohydrate well formulated ketogenic diet (WFKD) in which carbohydrates are restricted to <50 g/day, protein is consumed in moderation (~1.5 g/kg/day), and fat is consumed ad libitum to satiety [12–19]. The WFKD promotes a natural metabolic state of nutritional ketosis, where fatty acids and ketone bodies become the dominant energy substrates. In addition to its established role as a treatment for refractory epilepsy [20, 21], it has been hypothesized that a WFKD could successfully treat mood disorders including depression [22–25]. A few human case studies in individuals with depression (n = 34) point to a WFKD as a potentially effective adjunct therapy for mood disorders [26, 27]. Furthermore, there is also evidence that higher ketone levels are associated with decreased depression symptoms in people with type 2 diabetes [28]."
+---
