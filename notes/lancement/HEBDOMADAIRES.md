@@ -171,7 +171,7 @@ Attention : la page rend hommage à cette victoire. Pas d'ironie sur les microbe
 
 ## H8. Researchers Have Discovered, Again (environ 45 s) · V89
 
-État : à faire. La plus drôle.
+État : en cours, agent B. La plus drôle.
 Page : `_critique/researchers-have-discovered-again.md`, l. 28 à 43. Le texte entre guillemets est le modèle fictif de la page.
 
 1. (7) “New Study Finds [MAGNESIUM] May Lower Your Risk of [HEART FAILURE].”
