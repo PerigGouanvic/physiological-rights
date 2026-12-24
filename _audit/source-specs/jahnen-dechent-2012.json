@@ -24,7 +24,10 @@
   {
    "key": "drugs",
    "where": "Drug-induced magnesium loss",
-   "anchor": "aminoglycoside"
+   "anchor": "aminoglycoside",
+   "marks": [
+    "Such medications include aminoglycosides, cisplatin, digoxin, furosemide, amphotericin B and cyclosporine A [67, 70] (Table 5)."
+   ]
   }
  ]
 }

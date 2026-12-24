@@ -1,6 +1,6 @@
 ---
 sid: "prinz-langenohl-2009"
-title: "[6S]-5-methyltetrahydrofolate increases plasma folate more effectively than folic acid in women with the homozygous or wild-type 677C--&gt;T polymorphism of methylenetetrahydrofolate reductase"
+title: "[6S]-5-methyltetrahydrofolate increases plasma folate more effectively than folic acid in women with the homozygous or wild-type 677C→T polymorphism of methylenetetrahydrofolate reductase"
 short: "Prinz-Langenohl et al., 2009"
 authors:
   - "R Prinz-Langenohl"

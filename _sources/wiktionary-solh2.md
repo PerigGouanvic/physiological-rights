@@ -17,5 +17,5 @@ excerpts:
       - "Ancient Greek: ὅλος (hólos)"
       - "Proto-Indo-Iranian: *sárwas"
     paras:
-      - "whole Alternative reconstructions[edit] *solH-[2] Derived terms[edit] Terms derived from the Proto-Indo-European root *solh₂- (80 c, 0 e) *solh₂-idʰos Proto-Italic: *soliðos Latin: solidus (see there for further descendants) *solh₂-is Proto-Anatolian: Hittite: 𒊩𒇷𒅖 (šal-li-iš /⁠šalliš⁠/) (possibly) *solh₂o-h₃kʷs (“appearing whole”) Proto-Italic: *solōks Latin: solox (“of raw, unwrought wool”) *sol-wós (< **solh₂wós w/ Saussure Effect)[3] Proto-Hellenic: *holwos Ancient Greek: ὅλος (hólos) Proto-Albanian: *salwa Albanian: gjallë (“alive, unhurt, raw”) Proto-Indo-Iranian: *sárwas (see there for further descendants)"
+      - "Terms derived from the Proto-Indo-European root *solh₂- (80 c, 0 e) *solh₂-idʰos Proto-Italic: *soliðos Latin: solidus (see there for further descendants) *solh₂-is Proto-Anatolian: Hittite: 𒊩𒇷𒅖 (šal-li-iš /⁠šalliš⁠/) (possibly) *solh₂o-h₃kʷs (“appearing whole”) Proto-Italic: *solōks Latin: solox (“of raw, unwrought wool”) *sol-wós (< **solh₂wós w/ Saussure Effect)[3] Proto-Hellenic: *holwos Ancient Greek: ὅλος (hólos) Proto-Albanian: *salwa Albanian: gjallë (“alive, unhurt, raw”) Proto-Indo-Iranian: *sárwas (see there for further descendants)"
 ---

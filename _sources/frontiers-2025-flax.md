@@ -1,6 +1,6 @@
 ---
 sid: "frontiers-2025-flax"
-title: "Impact of &lt;i&gt;α&lt;/i&gt;-linolenic acid supplementation on long-chain &lt;i&gt;n&lt;/i&gt;-3 fatty acid profiles in Western, flexitarian, vegetarian, and vegan diets"
+title: "Impact of α-linolenic acid supplementation on long-chain n-3 fatty acid profiles in Western, flexitarian, vegetarian, and vegan diets"
 short: "NuEva study, 2025"
 authors:
   - "Lea Klein"

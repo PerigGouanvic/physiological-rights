@@ -19,7 +19,7 @@ excerpts:
   - key: "nas"
     where: "Honors"
     marks:
-      - "Awards and honors[edit] Eli Lilly Award of the American Chemical Society 1964 Elected to American Academy of Arts and Sciences 1970 Elected to National Academy of Sciences 1972"
+      - "Eli Lilly Award of the American Chemical Society 1964 Elected to American Academy of Arts and Sciences 1970 Elected to National Academy of Sciences 1972"
     paras:
-      - "Awards and honors[edit] Eli Lilly Award of the American Chemical Society 1964 Elected to American Academy of Arts and Sciences 1970 Elected to National Academy of Sciences 1972"
+      - "Eli Lilly Award of the American Chemical Society 1964 Elected to American Academy of Arts and Sciences 1970 Elected to National Academy of Sciences 1972"
 ---
