@@ -295,7 +295,7 @@ Attention : la mention finale est obligatoire. Quarante patients traités dans l
 
 ## H14. Vitamin D Winter (environ 45 s) · V51
 
-État : à faire. De saison en janvier et février : peut passer en tête de file.
+État : en cours, agent B. De saison en janvier et février : peut passer en tête de file.
 Page : `_rights/vitamin-d.md`, l. 67. Sources : `_sources/webb-1988.md`, `_sources/barger-lux-2002.md`, résumés.
 
 1. (6) “Boston, a cloudless day in January.”
