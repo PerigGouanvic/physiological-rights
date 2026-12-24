@@ -276,7 +276,7 @@ Attention : « Many had drunk too much » résume une association avec la prise 
 
 ## H13. The Antidote (environ 45 s) · V47
 
-État : à faire.
+État : en cours, agent B.
 Page : `_rights/glutathione.md`, l. 87. Source : `_sources/prescott-1979.md`, résumé.
 
 1. (6) “An overdose of acetaminophen can destroy a liver.”
@@ -295,7 +295,7 @@ Attention : la mention finale est obligatoire. Quarante patients traités dans l
 
 ## H14. Vitamin D Winter (environ 45 s) · V51
 
-État : en cours, agent B. De saison en janvier et février : peut passer en tête de file.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h14-vitamin-d-winter/`. De saison en janvier et février : peut passer en tête de file.
 Page : `_rights/vitamin-d.md`, l. 67. Sources : `_sources/webb-1988.md`, `_sources/barger-lux-2002.md`, résumés.
 
 1. (6) “Boston, a cloudless day in January.”
