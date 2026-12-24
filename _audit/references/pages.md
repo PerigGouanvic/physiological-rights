@@ -116,7 +116,6 @@ Le [dossier magnésium sérique](pages/magnesium-serum-test.md) est terminé san
 | `_rights/vitamin-c.md` | À faire | À faire | Sans objet à ce stade | Non appliquée | À créer |
 | `_rights/vitamin-e.md` | À faire | À faire | Sans objet à ce stade | Non appliquée | À créer |
 | `about/index.md` | À faire | À faire | Sans objet à ce stade | Non appliquée | À créer |
-| `clavi.md` | À faire | À faire | Sans objet à ce stade | Non appliquée | À créer |
 | `critique/index.md` | À faire | À faire | Sans objet à ce stade | Non appliquée | À créer |
 | `currents/index.md` | À faire | À faire | Sans objet à ce stade | Non appliquée | À créer |
 | `definitions/index.md` | À faire | À faire | Sans objet à ce stade | Non appliquée | À créer |

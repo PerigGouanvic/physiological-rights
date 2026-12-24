@@ -62,6 +62,8 @@ Non-publié (gitignoré) :
 
 Le contexte clinique personnel de Perig n'est pas stocké dans le dépôt : il vit dans la mémoire persistante de Claude (`~/.claude/projects/…/memory/`). Voir la note de collaboration correspondante.
 
+**Ce dépôt est public** : rien de personnel n'y entre, même hors du site publié (`notes/`, `_inbox/`, journaux). Les notes personnelles vivent dans le dépôt privé `florilege-lab`.
+
 ### Règle : chaque concentration ouvre son tableau de référence
 
 Toute valeur de concentration sanguine citée sur le site doit ouvrir l'entrée de glossaire qui situe ce marqueur sur une échelle (populations, saisons, seuils, sources). Le lien ne se pose pas à la main : la page déclare `levels: <id de l'entrée>` dans son en-tête, l'entrée liste ses unités (`units:`), et `assets/js/sheet.js` relie chaque valeur. Une valeur à exclure se met dans `<span class="no-level">`.

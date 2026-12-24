@@ -3,7 +3,7 @@ title: Enfance accordée, lait maternel, orthome
 status: stub
 kind: à décider (pièce fondatrice, _definitions/ ou _editorials/ ?)
 created: 2026-11-08
-origine: conversation du 2026-11-08 matin (6 clavi déposés dans clavi.md), puis retour de la session Perplexity Deep Research dans l'après-midi
+origine: conversation du 2026-11-08 matin (6 clavi, gardés hors du dépôt public), puis retour de la session Perplexity Deep Research dans l'après-midi
 ---
 
 # Stub, à travailler
@@ -80,7 +80,7 @@ Reformulation à adopter : *le texte onusien proclame un idéal substantiel que 
 
 ## Références internes
 
-- Clavi du 2026-11-08 dans `clavi.md` (6 entrées : fulgur, cardo, cognatio, cardo, cardo, cognatio)
+- Clavi du 2026-11-08, gardés hors du dépôt public (6 entrées : fulgur, cardo, cognatio, cardo, cardo, cognatio)
 - Clavus [cognatio] *Trancher le nœud gordien : la santé comme complétude* (30 oct 2026)
 - Mémoire `project_orthome_definition_fondatrice.md` (septembre 2026)
 - Mémoire `project_plasma_choline_is_the_signal.md` (session Deep Research choline/TMAO du 24 sept 2026, origine du mot orthome)
