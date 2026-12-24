@@ -49,7 +49,7 @@ Cárdenas's own words, from the paper, are the argument in condensed form:
 
 ## The 2026 practical guideline
 
-**Cárdenas D. (first author), Burgos R., Barazzoni R., Cederholm T., Correia M.I.T.D., Gramlich L., Hardy G., Ljungqvist O., Ochoa J.B., Wischmeyer P.E., Druml C. (last author)**, *ESPEN Practical Guideline on Ethical Aspects of Medical Nutrition Therapy*, *Clinical Nutrition*, 1 May 2026. [DOI 10.1016/j.clnu.2026.106622](https://doi.org/10.1016/j.clnu.2026.106622).
+**Cárdenas D. (first author), Burgos R., Rothenberg E., Ballmer P., Barrocas A., Bischoff S.C., Cuerda C., Genton L., Gura K., Hiesmayr M., Jain A.K., Klek S., Poullenot F., Schneider S., Schwartz D.B., Singer P., Uyar M., van der Werf M., Weimann A., Druml C. (last author)**, *ESPEN Practical Guideline on Ethical Aspects of Medical Nutrition Therapy*, *Clinical Nutrition*, 1 May 2026. [DOI 10.1016/j.clnu.2026.106622](https://doi.org/10.1016/j.clnu.2026.106622).
 
 This is the first time the human-right-to-nutritional-care formulation enters an ESPEN prescriptive guideline rather than a declaratory text. The 2016 ESPEN ethical guideline (Druml first author) had operated in the Beauchamp-Childress principlist framework alone. The 2026 update, with Cárdenas at the head of the authorship, places Druml in the anchoring last-author position but adds the human-rights layer as the guideline's normative foundation.
 

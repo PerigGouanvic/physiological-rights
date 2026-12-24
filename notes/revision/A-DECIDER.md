@@ -2,9 +2,9 @@
 
 24 décembre 2026. Un seul endroit pour tout ce qui reste en attente après la relecture du site. Rien ici n'est appliqué. Les textes complets, avec leurs appels de source, sont dans `a-decider.json`.
 
-**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 104.
+**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 106.
 
-- **71 à 104 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
+- **71 à 106 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
 - **1 à 70 : des évidences** que Claude hésitait à retirer. Rien ne presse.
 
 # Ce qui touche au sens
@@ -374,6 +374,22 @@ La page reproche à VITAL d'avoir recruté des gens déjà pourvus, sans dire qu
 > **Avant :** A null primary result in a largely replete population is a statement about that change in status, in those people, on those endpoints.
 >
 > **Après :** Effects did not vary by baseline level either, though the authors add that a trial in people far below 20 ng/mL might show more, and that keeping participants deficient for five years "would be neither ethical nor feasible". A null primary result in a largely replete population is a statement about that change in status, in those people, on those endpoints.
+
+## 105. Currents : des notes de travail en public ⚠️ avant le lancement
+
+`currents/index.md`, sections *Candidates for a focused pivot*, *Reading list to acquire in libraries* et *Notes on method for the coming weeks*
+
+La page publique dit quelles personnes approcher, avec le pour et le contre de chacune, le courriel de l'une d'elles, et parle de toi à la troisième personne (« positions Perig as a bridge-builder »). Les personnes nommées peuvent la lire.
+
+> **Proposition :** déplacer ces trois sections dans le dépôt privé `florilege-lab`. La lecture de la Déclaration de Vienne, la liste des textes en ligne et les trois blocs restent en public. L'ancien texte resterait visible dans l'historique du dépôt.
+
+## 106. FAQ : « Can I supplement without a doctor? Yes. »
+
+`faq/index.md`
+
+La réponse parle maintenant des plafonds de toxicité, mais pas des médicaments ni du rein.
+
+> **Ajouter à la fin de la réponse :** A diagnosed disease, a pregnancy, a kidney problem or a prescribed drug calls for a check on interactions first.
 
 # Évidences : retirer ou garder ?
 

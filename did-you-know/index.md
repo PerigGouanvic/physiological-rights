@@ -8,7 +8,7 @@ description: "Compact facts from physiology and clinical nutrition. Each one is 
 
 A running collection of compact physiological facts. Each one is short enough to stand alone and specific enough to be verified. Together they form the substrate from which the longer arguments on this resource are built.
 
-The list grows as new pieces are written. Every article on this resource contributes at least one entry.
+The list grows as new pieces are written. Many articles on this resource contribute an entry.
 
 ---
 

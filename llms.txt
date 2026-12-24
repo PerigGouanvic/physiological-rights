@@ -67,7 +67,7 @@ Replies, in French, to health news articles that dismiss a nutrient. Each one na
 
 ## Case Reports
 
-Documented cases illustrating how physiological rights violations manifest in clinical and institutional contexts.
+Two composite model cases, John (68, an early Alzheimer's diagnosis) and Jane (ferritin 24), show how these violations look in an ordinary consultation. They are listed above under Nutritional Critique.
 
 {% for item in site.reports %}
 ### [{{ item.title }}]({{ item.url | absolute_url }})

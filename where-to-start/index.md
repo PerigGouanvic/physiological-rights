@@ -17,12 +17,12 @@ last_revised: "July 2026"
 
 The resource is divided into a set of stable collections, each with its own list page and a distinct editorial function.
 
-- **[Rights](/rights/)** are the central form. Each entry is a full-length article devoted to a single nutrient or physiological parameter (magnesium, potassium, iron, folate, choline, glutathione, coenzyme Q10, riboflavin B2, vitamin E, omega-3, adequate hormonal levels, muscle mass, and the list is growing). Every entry follows the same structure: historical context, the researchers who named the deficit, a critique of the current thresholds, the mechanism, the associated conditions, and a referenced bibliography. If you take away one collection from the resource, it is this one.
+- **[Rights](/rights/)** are the central form. Each entry is a full-length article devoted to a single nutrient or physiological parameter (magnesium, potassium, iron, folate, choline, glutathione, coenzyme Q10, riboflavin B2, thiamine B1, vitamin C, vitamin D, vitamin E, omega-3, water, adequate hormonal levels, insulin, muscle mass, and the list is growing). Every entry follows the same structure: historical context, the researchers who named the deficit, a critique of the current thresholds, the mechanism, the associated conditions, and a referenced bibliography. If you take away one collection from the resource, it is this one.
 - **[Definitions](/definitions/)** hold the conceptual ground: what a physiological right is, how it relates to the right to food and the right to health, which international instruments already carry the doctrine, what a litigation brief for the right would look like, and what philosophical footing is being assumed.
 - **[Critique](/critique/)** develops the transversal disagreements with the mainstream frame: how reference ranges are constructed on a depleted population, why "balanced diet" is an ambiguous phrase, why the pharmacological-versus-vitamin dose split tracks the syringe more than the physiology, and what a supplement label is legally forbidden to say. It also carries two composite model cases (Jane, ferritin 24; John, 68, an early Alzheimer's diagnosis) that walk a specific claim through a specific consultation.
 - **[Editorials](/editorials/)** are the argumentative pieces: political framings, positions taken, and the register in which the resource speaks directly rather than exposes doctrine.
 - **[Case reports](/reports/)** gather the two composite model cases, John and Jane. Where a Rights entry lays out the full architecture of the parameter, a model case shows what the deficit looks like in an ordinary consultation, and what the person was owed.
-- **[Resources](/resources/)** collect the primary material referenced across the resource: international instruments, WHO recommendations, foundational papers, thematic bibliographies.
+- **[Resources](/resources/)** hold the primary material behind the resource. Jean Mayer's 1979 address can be read there in full; the pages on legal texts, international recommendations and the thematic bibliography are still drafts.
 
 The paths below draw from all of them.
 
@@ -36,7 +36,7 @@ The doctrinal path. It starts at the term (what claim is actually being made), m
 2. [The Instruments Already Exist](/definitions/the-instruments-already-exist/). WHO Constitution, ICESCR Article 12, General Comments 12 and 14, and two precedents of successful operationalisation (antiretrovirals and humanitarian nutrition thresholds).
 3. [Deficiency as a Rights Violation](/editorials/deficiency-as-rights-violation/). How a documented uncorrected deficit falls inside the core-obligations floor of GC14 §43.
 4. [A Litigation Brief](/definitions/a-litigation-brief/). Standing, justiciability, remedies, defenses, precedents, strategy.
-5. [The Invisible Medical Emergency](/editorials/the-invisible-medical-emergency/) and [The Ethical Limits of RCTs](/editorials/ethical-limits-of-rcts/). Two doctrinal angles that develop the argument in adjacent registers: GC14 §43 alongside the Alma-Ata Declaration, and the Nuremberg Code alongside Declaration of Helsinki §33 and the precautionary principle codified in TFUE Article 191.
+5. [The Invisible Medical Emergency](/editorials/the-invisible-medical-emergency/) and [The Ethical Limits of RCTs](/editorials/ethical-limits-of-rcts/). Two doctrinal angles that develop the argument in adjacent registers: GC14 §43 alongside the Alma-Ata Declaration, and the Nuremberg Code alongside Declaration of Helsinki §33 and the precautionary principle, which TFEU Article 191 names for environmental policy.
 
 ---
 

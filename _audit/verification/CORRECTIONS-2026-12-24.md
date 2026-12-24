@@ -2286,3 +2286,176 @@ Pour revenir sur une correction, donner la page et le numéro.
 - Médianes des témoins dans l'extrait déjà cité (785 à 885 jours) : 10 à 12 % font 79 à 106 jours, soit environ trois mois. Les « seven or eight human years » viennent du communiqué de Columbia, vu en résultat de recherche mais impossible à ouvrir.
    - Avant : For the mice, that meant three to four extra months, equivalent to about seven or eight human years.
    - Après : For the mice, that meant about three extra months.
+
+# Suite : pages sans sources (FAQ, listes, répliques)
+
+## `faq/index.md`
+
+- « Most laboratories » n'est pas établi : Martens 2023 (résumé) dit « many ». L'ASH 2026 (fiche, recommandation 3) propose ≤ 30 ng/mL ; « functionally iron-depleted » est remplacé par ce que dit la recommandation.
+   - Avant : A ferritin of 24 sits inside the reference range for adult women in most laboratories and describes a subject who is functionally iron-depleted.
+   - Après : A ferritin of 24 sits inside the reference range for adult women in many laboratories[martens-2023] and below the 30 at which the American Society of Hematology suggests diagnosing iron deficiency[ash-2026-iron].
+- Aucune source du site ne dit que le myocarde manque de potassium à 3,6. La page potassium corrigée dit seulement qu'un taux normal n'exclut pas un manque ; Gumz 2015 (extrait en fiche) donne la répartition 98 % / 2 %.
+   - Avant : A serum potassium of 3.6 sits inside the reference range and describes a myocardium that is not receiving enough.
+   - Après : A serum potassium of 3.6 sits inside the reference range and does not exclude depletion, because about 98 percent of the body's potassium is inside the cells[gumz-2015].
+- La déclaration d'Alma-Ata ne parle pas d'automédication : l'article IV (texte intégral en fiche) parle de participation. La page de fond corrigée cite les mêmes instruments sans leur prêter ces mots. OMS, Observation générale 14 § 8 et Oviedo art. 5 lus en fiches.
+   - Avant : The right to self-medicate is codified in the Alma-Ata Declaration (1978), in the WHO Self-Care Interventions programme, in the International Covenant on Economic, Social and Cultural Rights read alongside the doctrine of informed consent, and in most national frameworks.
+   - Après : No international text uses the words "right to self-medicate", but several carry its substance. The Alma-Ata Declaration (1978) gives people "the right and duty to participate individually and collectively in the planning and implementation of their health care"[alma-ata-1978]. The World Health Organization counts over-the-counter drugs among self-care interventions[who-self-care]. The right to health of the International Covenant on Economic, Social and Cultural Rights includes "the right to control one's health and body"[cescr-gc14]. The doctrine of informed consent protects the same decision[oviedo-art5], and in many countries vitamins and minerals are sold without a prescription.
+- La page « Two doses, one molecule » corrigée donne « several times to more than a thousand times » (thiamine 1 500 mg/j contre 1,2 mg) et rappelle elle-même que les plafonds de toxicité sont réels pour ces quatre substances. Cette réserve manquait dans une réponse qui dit « oui » à la supplémentation seule.
+   - Avant : The recurring worry that "supplement doses are dangerous" collapses when one notices that medicine's own repletion protocols use the same substrates at ten to five hundred times the recommended daily allowance.
+   - Après : The recurring worry that "supplement doses are dangerous" loses its generality when one notices that medicine's own repletion protocols use the same substrates at several times to more than a thousand times the recommended daily allowance. Dose still matters: selenium, retinol, iron and vitamin D have real toxicity ceilings.
+- Martens 2023 (résumé) : bornes tirées des 2,5 % les plus bas d'une population où 30 à 50 % des femmes en bonne santé n'ont pas de fer médullaire. L'énoncé général est gardé, le cas documenté est ajouté.
+   - Avant : Reference ranges were calibrated on a population that is itself widely depleted, which pushes the lower bound of "normal" below the threshold of function.
+   - Après : Reference ranges were calibrated on a population that is itself widely depleted, which pushes the lower bound of "normal" below the threshold of function. Ferritin is the documented case: the range used by many laboratories leads to underdiagnosis of iron deficiency in women[martens-2023].
+- Gumz 2015 (extrait en fiche) : environ 98 % intracellulaire, 2 % extracellulaire.
+   - Avant : Roughly ninety-eight percent of the body's potassium is inside cells;
+   - Après : Roughly ninety-eight percent of the body's potassium is inside cells[gumz-2015];
+- Mécanisme inversé dans la FAQ : ROMK ne retient pas le potassium, il le laisse sortir ; c'est le magnésium qui le freine. Huang et Kuo 2007 (résumé), comme la page potassium corrigée.
+   - Avant : without adequate magnesium, the ROMK channel cannot retain the potassium the cell needs, so the two deficits tend to travel together.
+   - Après : when magnesium runs low inside the cells of the distal nephron, the ROMK channels it normally restrains let more potassium escape into the urine[huang-kuo-2007], so the two deficits tend to travel together.
+- « Whose function is already affected » ne vaut pas pour toute personne sous 50, et aucun seuil propre aux hommes n'est sourcé. Remplacé par les seuils des fiches (Mei 2021, ASH 2026, Martens 2023) et l'essai de Vaucher 2012 (47,7 % contre 28,8 % de baisse de la fatigue) ; résumés lus.
+   - Avant : Ferritin below roughly 50 μg/L in adult women, and comparable thresholds in men, describes a subject whose tissue reserves are depleted and whose function is already affected, even though the haemoglobin remains in range.
+   - Après : The World Health Organization's cutoff for women is 15 μg/L, set on expert opinion[mei-2021]. The American Society of Hematology suggested 30 in 2026, for women and for men[ash-2026-iron], and a 2023 review places the physiological cutoff at 50[martens-2023]. In a trial in menstruating women who were tired, not anaemic, and had a ferritin below 50, iron reduced fatigue more than placebo did[vaucher-2012].
+- Aucune source du site ne montre l'insuffisance des recommandations elles-mêmes chez ceux qui les suivent. Passarelli 2024 (résumé en fiche) modélise les apports alimentaires mondiaux, sans enrichissement ni suppléments ; le magnésium y est à 31 %, donc hors de « plus de la moitié ».
+   - Avant : which have been shown to fall short on magnesium, potassium, iodine, vitamin D, several B-vitamins, and marine omega-3 in most of the populations that follow them.
+   - Après : and it leaves open whether people reach adequate intakes: a 2024 model estimated that more than half of the world's population does not get enough iodine from food alone, and that the same holds for vitamin E, calcium, iron, riboflavin, folate and vitamin C[passarelli-2024].
+- Compté dans _rights/ le 24 décembre 2026 : dix-sept pages. Manquaient les vitamines C et D, l'eau et l'insuline.
+   - Avant : Eleven substrates so far, each with its own page: magnesium, potassium, iron, folate, choline, glutathione, coenzyme Q10, riboflavin (B2), thiamine (B1), vitamin E, and omega-3. Two structural physiological parameters follow the same format alongside the substrates: adequate hormonal levels across the five axes, and muscle mass.
+   - Après : Thirteen substrates so far, each with its own page: magnesium, potassium, iron, folate, choline, glutathione, coenzyme Q10, riboflavin (B2), thiamine (B1), vitamin C, vitamin D, vitamin E, and omega-3. Water has its own page. Three physiological parameters follow the same format alongside the substrates: adequate hormonal levels across five axes, insulin, and muscle mass.
+- La source sur les folates (extrait en fiche) dit 1 à 5 mg par jour, pour la carence. Les autres doses concordent avec leurs fiches, déjà citées par la page de fond ; appels ajoutés.
+   - Avant : B12 by injection at a thousand micrograms (four hundred times the RDA), folate at five milligrams for megaloblastic anaemia, thiamine at five hundred milligrams intravenously for Wernicke's encephalopathy, IV magnesium for eclampsia, high-dose vitamin D for deficiency loading.
+   - Après : B12 by injection at a thousand micrograms (four hundred times the RDA)[b12-routes-2022], folate at one to five milligrams for folate deficiency[micronutrient-scoping-2025], thiamine at five hundred milligrams intravenously for Wernicke's encephalopathy[habas-2023], IV magnesium for eclampsia[eclampsia-review-2024], high-dose vitamin D for deficiency loading[kennel-2010].
+- Contredit la page About, qui dit « perhaps the first notable use » et explique que la liste de Mayer (air, eau, logement, sommeil, nourriture) est plus large que le sens retenu ici. Traduction intégrale de Mayer lue sur le site.
+   - Avant : The term was first used in the sense meant here by Jean Mayer, in a 1979 address to the Société française de nutrition.
+   - Après : The term comes from Jean Mayer, who used it in a 1979 address to the Société française de nutrition, perhaps its first notable use, for a broader list of conditions than the one meant here.
+- Compté dans le dépôt après le premier lot de Noël : 1 261 fiches, 1 706 extraits, 2 615 appels ; 498 textes intégraux, 737 résumés, 22 notices. À RECOMPTER une fois les lots N1 à N7 intégrés.
+   - Avant : On 23 December 2026 the site held about 1,220 source records, 1,650 verbatim excerpts and 2,570 citation calls; 480 records quote the full text and about 720 the abstract only.
+   - Après : On 24 December 2026 the site held about 1,260 source records, 1,700 verbatim excerpts and 2,610 citation calls; about 500 records quote the full text, about 740 the abstract only, and some twenty the bibliographic record only.
+- Mise à jour d'après _audit/verification/CORRECTIONS-2026-12-24.md (538 corrections, 100 pages, 60 graves).
+   - Avant : On the iron page, 10 of 15 PubMed links pointed to the wrong article.
+   - Après : On the iron page, 10 of 15 PubMed links pointed to the wrong article. A second reading, which set each citation against its source, led to 538 corrections on about a hundred pages; in some sixty cases the page had said something other than its source.
+- Les pages Médicaments ouvrent aussi des sources (378 appels). La liste en cours est maintenant celle des passages sans source (SANS-SOURCE-2026-12-24.md) ; la seconde lecture des appels existants est faite.
+   - Avant : Every Rights page, critique, editorial and definition, and every "Did you know" entry, now opens sources, but not every sentence has one yet, and a list of passages that their source supports only in part is still being worked through.
+   - Après : Every Rights page, critique, editorial, definition and drug page, and every "Did you know" entry, now opens sources, but not every sentence has one yet, and a list of passages still without a source is being worked through. Many records rest on an abstract, because the full text could not be read.
+- Aucune revue Cochrane sur la riboflavine et la migraine dans le site : remplacée par Schoenen 1998 et Chen 2022 (résumés). Restreint aux États-Unis et à l'Union européenne : une recherche web signale au Canada un produit de riboflavine à 400 mg homologué pour la migraine (voir SENS 1).
+   - Avant : the therapeutic claim requires a drug dossier the substrate cannot fund. Riboflavin cannot claim to prevent migraine on its label even though the Cochrane database has read the trial evidence for twenty years.
+   - Après : a supplement may carry only the claims its regulator allows, and a claim to treat or prevent a disease generally requires a dossier the substrate cannot fund. In the United States[usc-21-343] and the European Union, riboflavin cannot claim to prevent migraine on its label, even though a randomised trial found a benefit in 1998[schoenen-1998] and a later meta-analysis pooled nine trials[chen-2022].
+
+## `index.md`
+
+- Le chiffre (6,6 %) vient de NHANES 2009-2012, donc des États-Unis (Wallace et Fulgoni 2016, résumé), comme le précise la page Choline corrigée.
+   - Avant : met by fewer than one adult in ten, absent from food guides
+   - Après : met by fewer than one adult in ten in the United States, absent from food guides
+
+## `about/index.md`
+
+- Les conditions de travail relèvent de l'article 7 du Pacte, pas des articles 11 et 12. La fiche icescr-1966 ne contient que les articles 2, 11, 12 et 15, et hrlibrary.umn.edu est refusé par le réseau : article 7 vu seulement dans des résultats de recherche, extrait à ajouter.
+   - Avant : (ICESCR, Articles 11 and 12)
+   - Après : (ICESCR, Articles 7, 11 and 12)
+- Contredit par le discours lui-même (traduction intégrale lue) : trois catégories de malnutrition, dont les maladies de carence (riboflavine, zinc), et une section sur les maladies nutritionnelles des pays industriels. L'argument du paragraphe (la faim cachée dans l'abondance) est gardé.
+   - Avant : Mayer was also writing at a moment when malnutrition meant, almost by definition, caloric insufficiency in conditions of poverty or famine. The paradigm of hidden hunger,
+   - Après : Mayer described malnutrition as his time did: underfeeding and the named deficiency diseases in poor countries, overfeeding and inactivity in rich ones. The paradigm of hidden hunger,
+
+## `where-to-start/index.md`
+
+- Liste incomplète : cinq pages de _rights/ manquaient.
+   - Avant : coenzyme Q10, riboflavin B2, vitamin E, omega-3, adequate hormonal levels, muscle mass, and the list is growing
+   - Après : coenzyme Q10, riboflavin B2, thiamine B1, vitamin C, vitamin D, vitamin E, omega-3, water, adequate hormonal levels, insulin, muscle mass, and the list is growing
+- Les trois autres pages de _resources/ sont des ébauches vides (status: draft) : la description promettait un fonds qui n'existe pas encore.
+   - Avant : collect the primary material referenced across the resource: international instruments, WHO recommendations, foundational papers, thematic bibliographies.
+   - Après : hold the primary material behind the resource. Jean Mayer's 1979 address can be read there in full; the pages on legal texts, international recommendations and the thematic bibliography are still drafts.
+- Sigle anglais fautif (TFUE pour TFEU), et l'article 191 fonde la politique de l'environnement, comme le dit l'éditorial corrigé.
+   - Avant : the precautionary principle codified in TFUE Article 191
+   - Après : the precautionary principle, which TFEU Article 191 names for environmental policy
+
+## `llms.txt`
+
+- La collection reports est vide et les deux cas sont composites, pas des cas « documentés ». Termes repris de where-to-start et de /reports/.
+   - Avant : Documented cases illustrating how physiological rights violations manifest in clinical and institutional contexts.
+   - Après : Two composite model cases, John (68, an early Alzheimer's diagnosis) and Jane (ferritin 24), show how these violations look in an ordinary consultation. They are listed above under Nutritional Critique.
+
+## `did-you-know/index.md`
+
+- Faux : 26 entrées pour plus de soixante articles, compté dans le dépôt.
+   - Avant : Every article on this resource contributes at least one entry.
+   - Après : Many articles on this resource contribute an entry.
+
+## `journal-of-ascorbate-research/index.md`
+
+- Intervalle faux : cinquante-trois et trente-deux ans en 2026. Les deux années concordent avec les fiches.
+   - Avant : twenty years after Chatterjee (1973) and Nishikimi (1994)
+   - Après : fifty years after Chatterjee (1973) and thirty after Nishikimi (1994)
+
+## `currents/index.md`
+
+- La page Emily Ho corrigée dit 2020, après Richard van Breemen.
+   - Avant : at Oregon State since 2017, third holder since Balz Frei.
+   - Après : at Oregon State since 2020, succeeding Richard van Breemen.
+- Même erreur, deuxième endroit.
+   - Avant : at Oregon State University since 2017 (third since Balz Frei), published
+   - Après : at Oregon State University since 2020, published
+- Notices PubMed 26923519 (première autrice) et 41895152 (dernière) vérifiées.
+   - Avant : last author of ESPEN 2016 and 2026 ethical guidelines
+   - Après : first author of the 2016 ESPEN ethical guideline and last author of the 2026 one
+- Même erreur, deuxième endroit.
+   - Avant : Last author of the 2016 and 2026 ESPEN ethical guidelines.
+   - Après : First author of the 2016 ESPEN ethical guideline and last author of the 2026 one.
+- Même erreur, troisième endroit ; la ligne commence d'ailleurs par « Druml C. et al. ».
+   - Avant : The 2026 guideline's direct precedent. Druml as last author.
+   - Après : The 2026 guideline's direct precedent. Druml as first author.
+- Paru en mai 2026 (notice PubMed 41895152).
+   - Avant : (2026). *Clinical Nutrition*, forthcoming.
+   - Après : (2026). *Clinical Nutrition* 60:106622.
+- La page Tlaleng Mofokeng corrigée dit juin 2026. Non revérifié à la source.
+   - Avant : mandate as SR on the right to health ended in July 2026
+   - Après : mandate as SR on the right to health ended in June 2026
+- La même phrase dit que le mandat de Mofokeng est terminé.
+   - Avant : both current mandate-holders have already produced reports
+   - Après : both of them have already produced reports
+- La page du site sur la résolution donne deux copies en accès libre. Les deux hôtes sont refusés par le réseau d'ici : liens non ouverts.
+   - Avant : The full Council of Europe resolution is not open-access online. The [BAPEN
+   - Après : The full Council of Europe resolution sits behind a CAPTCHA on the Council's own server; [its page here](/currents/council-of-europe-resap-2003-3/) links to an official French PDF and an English mirror. The [BAPEN
+- La déclaration de Vienne est signée par des sociétés savantes : elle n'est pas intergouvernementale (c'est la résolution de 2003 qui l'est). De 2003 à 2026, vingt-trois ans.
+   - Avant : the only intergovernmental and inter-continental instrument in existence that names access to nutritional care as a human right. Four texts, one argument, thirteen years of drafting.
+   - Après : the only inter-continental declaration known to this resource that names access to nutritional care as a human right, signed by scientific societies rather than by States. Four texts, one argument, twenty-three years of drafting.
+- Compte faux : quatre pages pour le premier bloc, une pour chacun des deux autres.
+   - Avant : Six fiches, three per bloc, each
+   - Après : Six fiches, each
+- Même ISBN que sur la page Diana Cárdenas, qui donne ce titre ; confirmé par des notices de libraires vues en résultats de recherche (Decitre, Fnac, Google Books), pages non ouvertes.
+   - Avant : *Éthique et nutrition clinique: contribution philosophique à l'étude d'une pratique médicale*
+   - Après : *La nutrition en médecine: approche épistémologique, problèmes éthiques et cas cliniques*
+- Revue, année et pages fausses : notice PubMed 34117790.
+   - Avant : *European Journal of Clinical Nutrition* 2023; 77(4):505-514
+   - Après : *Journal of Parenteral and Enteral Nutrition* 2022; 46(3):635-645
+- Notices PubMed 17101959, 30322941 (Ames), 19692494 et 21402715 (McCann et Ames).
+   - Avant : Triage-theory series in *American Journal of Clinical Nutrition* 2009-2018 and *FASEB Journal* 2013.
+   - Après : Triage-theory papers in *PNAS* (2006, 2018), *American Journal of Clinical Nutrition* (2009) and *FASEB Journal* (2011).
+- Même correction, deuxième endroit.
+   - Avant : then the Ames-McCann triage series in *American Journal of Clinical Nutrition* 2009-2018 as
+   - Après : then the Ames and McCann triage papers (*PNAS* 2006 and 2018, *American Journal of Clinical Nutrition* 2009, *FASEB Journal* 2011) as
+- Les articles de PNAS sont signés d'Ames seul ; McCann est en tête de ceux de 2009 (AJCN) et 2011 (FASEB J). Notices PubMed.
+   - Avant : (principal co-author of the triage-theory review series in *FASEB Journal* and *PNAS*, 2005-2018)
+   - Après : (first author, with Ames, of the triage-theory reviews of 2009 on vitamin K and 2011 on selenium)
+- Fenech est dernier auteur (notice PubMed 38864865).
+   - Avant : - Fenech M. et al. *European Journal of Nutrition* 2024, magnesium-homocysteine-DNA-damage paper.
+   - Après : - Dhillon V.S., Deo P., Fenech M. *European Journal of Nutrition* 2024; 63(7):2555-2565, magnesium-homocysteine-DNA-damage paper.
+- Étude transversale : association, pas amplification démontrée ; le résumé (PubMed 38864865) ne dit pas que les valeurs étaient dans les normes. Texte intégral non lu.
+   - Avant : documents that low serum magnesium and elevated homocysteine amplify DNA damage in circulating lymphocytes at values inside the clinically acceptable ranges
+   - Après : reports, in 172 healthy middle-aged Australians, that low blood magnesium together with high homocysteine goes with more DNA damage in circulating lymphocytes
+- L'erreur statistique a été montrée par Veugelers et Ekwaru en 2014, comme le dit la page Vitamine D, pas par Vieth. « An order of magnitude » n'est sourcé nulle part pour Vieth.
+   - Avant : was set on the basis of a statistical error, that the resulting recommended intake is roughly an order of magnitude below the physiological requirement, and that this discrepancy has real consequences at higher latitudes.
+   - Après : is set too low, with real consequences at higher latitudes; in 2014 Veugelers and Ekwaru, of the University of Alberta, traced the recommendation to a statistical error[veugelers-2014].
+
+## `_repliques/vitamine-d-sommeil-journal-des-femmes.md`
+
+- 46,7 est une moyenne (écart-type 17,8), pas un plafond : fiche Vieth 2001.
+   - Avant : plafonnaient en plein été à 46,7 nmol/L, moins de 19 ng/mL,
+   - Après : étaient en moyenne, en plein été, à 46,7 nmol/L, moins de 19 ng/mL,
+- Vieth 1999 (résumé en fiche) porte sur les cas dont la dose et le taux sont connus, jusqu'en 1999.
+   - Avant : les intoxications publiées avec excès de calcium impliquent toutes au moins 40 000 UI par jour[^16]
+   - Après : dans une revue de 1999, les intoxications publiées avec excès de calcium, quand la dose et le taux sanguin étaient connus, impliquaient toutes au moins 40 000 UI par jour[^16]
+- Vernay 2012 (PDF lu, fiche vernay-2012) : 80,1 % de 1 587 adultes sans traitement par vitamine D.
+   - Avant : l'Étude nationale nutrition santé en comptait 80 % parmi les adultes[^11].
+   - Après : l'Étude nationale nutrition santé (2006-2007) en comptait 80 % parmi les adultes qui ne prenaient pas de médicament à base de vitamine D[^11].
+- L'article a depuis été lu (fiche vernay-2012) : la mention est périmée.
+   - Avant : *BEH*. 2012;16-17:189-94 (cité d'après une synthèse secondaire ; article non consulté directement).
+   - Après : *BEH*. 2012;16-17:189-94.

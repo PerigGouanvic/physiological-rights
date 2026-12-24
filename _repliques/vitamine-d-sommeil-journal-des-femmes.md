@@ -56,7 +56,7 @@ Et la lectrice a 70 ans. La peau de personnes de 77 et 82 ans produit plus de de
 
 Les participants noirs de l'étude ? Le lien entre vitamine D et sommeil était plus marqué chez eux[^2], et une peau foncée fabrique moins de vitamine D sous un même soleil. L'article n'en dit pas un mot. (Ce résultat vient d'une analyse exploratoire, et les auteurs évoquent des différences de protéine de transport selon l'ascendance qui brouillent la comparaison des dosages : voir [*Behind Every Test, an Industry*](/critique/behind-every-test-an-industry/).)
 
-Reste l'objection des réserves d'été. Elles fondent : la forme circulante de la vitamine D a une demi-vie d'environ quinze jours[^5]. Et l'été ne remplit pas toujours le réservoir. Dans un essai canadien de Reinhold Vieth, des adultes qui ne prenaient rien plafonnaient en plein été à 46,7 nmol/L, moins de 19 ng/mL, sous le seuil de carence que retient l'étude[^6]. Vieth relève aussi que plus le taux grimpe l'été, plus sa chute est raide ensuite[^7].
+Reste l'objection des réserves d'été. Elles fondent : la forme circulante de la vitamine D a une demi-vie d'environ quinze jours[^5]. Et l'été ne remplit pas toujours le réservoir. Dans un essai canadien de Reinhold Vieth, des adultes qui ne prenaient rien étaient en moyenne, en plein été, à 46,7 nmol/L, moins de 19 ng/mL, sous le seuil de carence que retient l'étude[^6]. Vieth relève aussi que plus le taux grimpe l'été, plus sa chute est raide ensuite[^7].
 
 ## Le menu : du foie, des œufs et un supplément qui ne dit pas son nom
 
@@ -64,7 +64,7 @@ Selon l'ANSES, l'alimentation apporte en moyenne 3,1 µg de vitamine D par jour 
 
 Les produits laitiers méritent une mention spéciale. Le lait ne contient presque pas de vitamine D par nature. Quand il en contient, c'est qu'on lui en a ajouté : un lait enrichi est un supplément vendu au rayon frais. Le *Journal des Femmes* déconseille donc le supplément sans avis médical, sauf quand il est caché dans une brique de lait. Encore faut-il la trouver : en France, l'enrichissement est laissé au bon vouloir des fabricants, plafonné à 1 µg pour 100 mL[^9], et en 2013 seuls 17 % des laits achetés étaient enrichis[^10]. Les participants de l'étude, eux, vivent aux États-Unis, où le lait l'est couramment.
 
-Le résultat se mesure. Dans l'étude américaine, 30 % des participants étaient sous 30 ng/mL. En France, l'Étude nationale nutrition santé en comptait 80 % parmi les adultes[^11].
+Le résultat se mesure. Dans l'étude américaine, 30 % des participants étaient sous 30 ng/mL. En France, l'Étude nationale nutrition santé (2006-2007) en comptait 80 % parmi les adultes qui ne prenaient pas de médicament à base de vitamine D[^11].
 
 ## Ce que l'article a lu de travers
 
@@ -88,7 +88,7 @@ Repères tirés des travaux de Reinhold Vieth (université de Toronto), qui étu
 - **1 000 UI (25 µg) par jour** font passer 95 % des adultes européens en bonne santé au-dessus de 20 ng/mL[^14].
 - **4 000 UI (100 µg) par jour**, à partir de janvier, ont porté le taux autour de 38 ng/mL en trois mois, sans toucher au calcium du sang ni des urines[^6]. Pour dépasser 30 ng/mL chez presque tout le monde, Vieth estime l'apport total nécessaire à au moins 4 000 UI par jour, soleil, assiette et supplément confondus[^15].
 - **Chaque jour**, plutôt qu'à grands intervalles : un taux stable vaut mieux qu'un taux qui oscille[^7].
-- **Sécurité** : les intoxications publiées avec excès de calcium impliquent toutes au moins 40 000 UI par jour[^16] ; une évaluation des risques fondée sur les essais fixe la limite sûre à 10 000 UI par jour chez l'adulte en bonne santé[^17].
+- **Sécurité** : dans une revue de 1999, les intoxications publiées avec excès de calcium, quand la dose et le taux sanguin étaient connus, impliquaient toutes au moins 40 000 UI par jour[^16] ; une évaluation des risques fondée sur les essais fixe la limite sûre à 10 000 UI par jour chez l'adulte en bonne santé[^17].
 - **Une exception** : certaines maladies rendent hypersensible à la vitamine D : les maladies granulomateuses comme la sarcoïdose ou la tuberculose, certains lymphomes, et une anomalie génétique rare de sa dégradation (gène *CYP24A1*)[^18]. L'hyperparathyroïdie primaire élève aussi le calcium sanguin par elle-même[^18]. Là, un suivi s'impose.
 - **Patience** : le taux plafonne vers trois mois[^6]. Un essai sur le sommeil se juge sur un hiver, pas sur une semaine.
 
@@ -130,7 +130,7 @@ Cet article suit presque case pour case le gabarit décrit dans [*Researchers Ha
 [^8]: ANSES, « Vitamine D : pourquoi et comment assurer un apport suffisant ? » (cité d'après une synthèse secondaire ; page non consultée directement).
 [^9]: Arrêté du 11 octobre 2001 relatif à l'emploi de vitamine D dans le lait et les produits laitiers frais de consommation courante, *JORF* (cité d'après une synthèse secondaire ; texte non consulté directement).
 [^10]: « Le "trou" de la vitamine D : pourquoi ne pas supplémenter tous les aliments ? », *Hegel*, 2013 (cité d'après une synthèse secondaire ; article non consulté directement).
-[^11]: Vernay M, et al. Statut en vitamine D de la population adulte en France : l'Étude nationale nutrition santé (ENNS, 2006-2007). *BEH*. 2012;16-17:189-94 (cité d'après une synthèse secondaire ; article non consulté directement).
+[^11]: Vernay M, et al. Statut en vitamine D de la population adulte en France : l'Étude nationale nutrition santé (ENNS, 2006-2007). *BEH*. 2012;16-17:189-94.
 [^12]: Massa J, Stone KL, Wei EK, et al. Vitamin D and actigraphic sleep outcomes in older community-dwelling men: the MrOS Sleep Study. *Sleep*. 2015;38(2):251-7. PMID 25581929 (cité d'après Chen 2026 ; article non consulté directement).
 [^13]: Abboud M. Vitamin D supplementation and sleep: a systematic review and meta-analysis of intervention studies. *Nutrients*. 2022;14(5):1076. PMID 35268051.
 [^14]: Rupprecht M, Wagenpfeil S, Schöpe J, Vieth R, et al. Meta-analysis of European clinical trials characterizing the healthy-adult serum 25-hydroxyvitamin D response to vitamin D supplementation. *Nutrients*. 2023;15(18):3986. PMID 37764770.

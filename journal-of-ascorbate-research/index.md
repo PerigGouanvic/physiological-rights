@@ -54,7 +54,7 @@ It is not a vehicle for primary research. It is a vehicle for the *rehabilitatio
 - The Pauling–Mayo controversy reconsidered: what the trials tested, and what they did not.
 - The Levine–Hickey debate on plasma saturation: a case study in how a pharmacological question was answered without reference to the physiological one.
 - Ascorbateweb, the Vitamin C Foundation, and the disappearing infrastructure of a research literature: a preservation agenda.
-- The GULO pseudogene and its implications for nutritional recommendations: twenty years after Chatterjee (1973) and Nishikimi (1994), where does the evolutionary argument stand?
+- The GULO pseudogene and its implications for nutritional recommendations: fifty years after Chatterjee (1973) and thirty after Nishikimi (1994), where does the evolutionary argument stand?
 
 ---
 

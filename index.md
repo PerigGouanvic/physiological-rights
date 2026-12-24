@@ -55,7 +55,7 @@ last_revised: "December 2026"
   <article class="home-rubrique">
     <p class="kicker">A specific right</p>
     <h3><a href="{{ '/rights/choline/' | relative_url }}">Choline</a></h3>
-    <p class="chapo">A molecule officially recognized as essential only in 1998, met by fewer than one adult in ten, absent from food guides, absent from routine testing. The material substrate of membranes, hepatic lipid export, methyl donation, biliary flow, renal osmoregulation, and the parasympathetic nervous system.</p>
+    <p class="chapo">A molecule officially recognized as essential only in 1998, met by fewer than one adult in ten in the United States, absent from food guides, absent from routine testing. The material substrate of membranes, hepatic lipid export, methyl donation, biliary flow, renal osmoregulation, and the parasympathetic nervous system.</p>
   </article>
 
 </section>
