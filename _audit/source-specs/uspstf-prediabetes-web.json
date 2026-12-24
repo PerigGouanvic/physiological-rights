@@ -1,0 +1,21 @@
+{
+ "sid": "uspstf-prediabetes-web",
+ "short": "USPSTF, 2021",
+ "title": "Prediabetes and Type 2 Diabetes: Screening (Recommendation Statement)",
+ "authors": [
+  "US Preventive Services Task Force"
+ ],
+ "year": "2021",
+ "excerpts": [
+  {
+   "key": "tests",
+   "where": "Recommendation statement, Screening Tests",
+   "anchor": "Screening tests for prediabetes and type 2 diabetes include",
+   "marks": [
+    "Screening tests for prediabetes and type 2 diabetes include measurement of fasting plasma glucose or HbA1c level or an oral glucose tolerance test."
+   ],
+   "from": "Screening tests for prediabetes",
+   "to": "oral glucose tolerance test."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+---
+sid: "lamon-2021"
+title: "The effect of acute sleep deprivation on skeletal muscle protein synthesis and the hormonal environment"
+short: "Lamon et al., 2021"
+authors:
+  - "Séverine Lamon"
+  - "Aimee Morabito"
+  - "Emily Arentson-Lantz"
+  - "Olivia Knowles"
+  - "Grace Elizabeth Vincent"
+  - "Dominique Condo"
+  - "Sarah Elizabeth Alexander"
+  - "Andrew Garnham"
+  - "Douglas Paddon-Jones"
+  - "Brad Aisbett"
+container: "Physiological reports"
+year: "2021"
+volume: "9"
+issue: "1"
+pages: "e14660"
+doi: "10.14814/phy2.14660"
+pmid: "33400856"
+pmcid: "PMC7785053"
+license: "cc by"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "Acute sleep deprivation reduced muscle protein synthesis by 18%"
+    paras:
+      - "Chronic sleep loss is a potent catabolic stressor, increasing the risk of metabolic dysfunction and loss of muscle mass and function. To provide mechanistic insight into these clinical outcomes, we sought to determine if acute sleep deprivation blunts skeletal muscle protein synthesis and promotes a catabolic environment. Healthy young adults (N = 13; seven male, six female) were subjected to one night of total sleep deprivation (DEP) and normal sleep (CON) in a randomized cross-over design. Anabolic and catabolic hormonal profiles were assessed across the following day. Postprandial muscle protein fractional synthesis rate (FSR) was assessed between 13:00 and 15:00 and gene markers of muscle protein degradation were assessed at 13:00. Acute sleep deprivation reduced muscle protein synthesis by 18% (CON: 0.072 ± 0.015% vs. DEP: 0.059 ± 0.014%·h-1 , p = .040). In addition, sleep deprivation increased plasma cortisol by 21% (p = .030) and decreased plasma testosterone by 24% (p = .029). No difference was found in the markers of protein degradation. A single night of total sleep deprivation is sufficient to induce anabolic resistance and a procatabolic environment. These acute changes may represent mechanistic precursors driving the metabolic dysfunction and body composition changes associated with chronic sleep deprivation."
+---

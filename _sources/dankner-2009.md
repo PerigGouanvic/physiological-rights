@@ -1,0 +1,38 @@
+---
+sid: "dankner-2009"
+title: "Basal-state hyperinsulinemia in healthy normoglycemic adults is predictive of type 2 diabetes over a 24-year follow-up: a preliminary report"
+short: "Dankner et al., 2009"
+authors:
+  - "Rachel Dankner"
+  - "Angela Chetrit"
+  - "Michael H Shanik"
+  - "Itamar Raz"
+  - "Jesse Roth"
+container: "Diabetes care"
+year: "2009"
+volume: "32"
+issue: "8"
+pages: "1464-1466"
+doi: "10.2337/dc09-0153"
+pmid: "19435961"
+pmcid: "PMC2713622"
+license: "cc by-nc-nd"
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "the most significant predictor of progression to dysglycemia was hyperinsulinemia (upper quintile)"
+    paras:
+      - "Abstract"
+      - "OBJECTIVE"
+      - "We examined the predictive value of hyperinsulinemia in the basal state on the 24-year progression from normoglycemia to dysglycemia."
+      - "RESEARCH DESIGN AND METHODS"
+      - "A sample of 515 normoglycemic men and women were studied again after 24 years for glycemic status."
+      - "RESULTS"
+      - "Half of the participants developed dysglycemia: 11.1% progressed to impaired fasting glucose (IFG), 9.9% to impaired glucose tolerance (IGT), 4.5% to both IFG and IGT, and another 24.3% to type 2 diabetes. Elevated levels of overnight fasting (basal) insulin, triglycerides, BMI ≥27 kg/m2, fasting blood glucose, blood pressure, North African or Yemenite background, and male sex each favored conversion to dysglycemia after 24 years. In multiple ordered logistic regression analysis, the most significant predictor of progression to dysglycemia was hyperinsulinemia (upper quintile), after adjusting for BMI, ethnic origin, sex, age, smoking, physical activity, blood pressure, and triglycerides."
+      - "CONCLUSIONS"
+      - "Basal hyperinsulinemia in normoglycemic adults constitutes an independent risk factor for developing dysglycemia over 24 years."
+---

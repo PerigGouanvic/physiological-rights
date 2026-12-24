@@ -1,0 +1,19 @@
+{
+ "sid": "nice-ng23",
+ "short": "NICE NG23",
+ "title": "Menopause: identification and management (NG23), Recommendations",
+ "authors": [
+  "National Institute for Health and Care Excellence"
+ ],
+ "container": "NICE guideline NG23",
+ "excerpts": [
+  {
+   "key": "vte",
+   "where": "Recommendations, venous thromboembolism",
+   "anchor": "VTE risk is greater with oral than transdermal HRT",
+   "marks": [
+    "VTE risk is greater with oral than transdermal HRT. [2015]"
+   ]
+  }
+ ]
+}

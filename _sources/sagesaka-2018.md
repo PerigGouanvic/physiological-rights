@@ -1,0 +1,36 @@
+---
+sid: "sagesaka-2018"
+title: "Type 2 Diabetes: When Does It Start?"
+short: "Sagesaka et al., 2018"
+authors:
+  - "Hiroyuki Sagesaka"
+  - "Yuka Sato"
+  - "Yuki Someya"
+  - "Yoshifumi Tamura"
+  - "Masanori Shimodaira"
+  - "Takahiro Miyakoshi"
+  - "Kazuko Hirabayashi"
+  - "Hideo Koike"
+  - "Koh Yamashita"
+  - "Hirotaka Watada"
+  - "Toru Aizawa"
+container: "Journal of the Endocrine Society"
+year: "2018"
+volume: "2"
+issue: "5"
+pages: "476-484"
+doi: "10.1210/js.2018-00071"
+pmid: "29732459"
+pmcid: "PMC5932476"
+license: "cc by-nc-nd"
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "FPG was significantly elevated in those who developed diabetes at least 10 years before diagnosis of diabetes, and this was also the case in those who developed PDM. Glucose dysregulation precedes diagnosis of diabetes at least for 20 years."
+    paras:
+      - "FPG was significantly elevated in those who developed diabetes at least 10 years before diagnosis of diabetes, and this was also the case in those who developed PDM. Glucose dysregulation precedes diagnosis of diabetes at least for 20 years."
+---

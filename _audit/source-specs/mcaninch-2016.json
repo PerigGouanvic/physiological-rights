@@ -1,0 +1,24 @@
+{
+ "sid": "mcaninch-2016",
+ "short": "McAninch & Bianco, 2016",
+ "excerpts": [
+  {
+   "key": "era",
+   "where": "Full text",
+   "anchor": "From the early 1890s through the mid-1970s",
+   "marks": [
+    "desiccated thyroid was the preferred form of therapy for hypothyroidism"
+   ],
+   "from": "From the early 1890s",
+   "to": "for hypothyroidism"
+  },
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Thyroid hormone replacement has been used for more than a century to treat hypothyroidism."
+   ]
+  }
+ ]
+}

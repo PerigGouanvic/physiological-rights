@@ -1,0 +1,20 @@
+{
+ "sid": "bcbstx-salivary-2024",
+ "short": "BCBS Texas MED207.128, 2024",
+ "title": "Salivary Hormone Testing (Medical Policy MED207.128)",
+ "authors": [
+  "Blue Cross and Blue Shield of Texas"
+ ],
+ "year": "2024",
+ "excerpts": [
+  {
+   "key": "coverage",
+   "where": "Coverage section",
+   "anchor": "Late night salivary cortisol testing is considered medically",
+   "marks": [
+    "are considered experimental, investigational and/or unproven"
+   ],
+   "until": "indications, including but not limited to"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sid": "cfr-21-1308-13",
+ "short": "21 CFR 1308.13",
+ "title": "21 CFR § 1308.13, Schedule III",
+ "authors": [
+  "Code of Federal Regulations (US)"
+ ],
+ "container": "e-CFR, Legal Information Institute",
+ "excerpts": [
+  {
+   "key": "steroids",
+   "where": "Paragraph (f), anabolic steroids",
+   "anchor": "(f) Anabolic steroids",
+   "marks": [
+    "Anabolic steroids."
+   ]
+  },
+  {
+   "key": "testosterone",
+   "where": "Paragraph (f), list",
+   "anchor": "testosterone (17β-hydroxyandrost-4-en-3-one)",
+   "marks": [
+    "(84) testosterone (17β-hydroxyandrost-4-en-3-one);"
+   ]
+  }
+ ]
+}

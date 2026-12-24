@@ -1,0 +1,37 @@
+---
+sid: "beuschlein-2024"
+title: "European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency"
+short: "Beuschlein et al., 2024"
+authors:
+  - "Felix Beuschlein"
+  - "Tobias Else"
+  - "Irina Bancos"
+  - "Stefanie Hahner"
+  - "Oksana Hamidi"
+  - "Leonie van Hulsteijn"
+  - "Eystein S Husebye"
+  - "Niki Karavitaki"
+  - "Alessandro Prete"
+  - "Anand Vaidya"
+  - "Christine Yedinak"
+  - "Olaf M Dekkers"
+container: "The Journal of clinical endocrinology and metabolism"
+year: "2024"
+volume: "109"
+issue: "7"
+pages: "1657-1683"
+doi: "10.1210/clinem/dgae250"
+pmid: "38724043"
+pmcid: "PMC11180513"
+license: "cc by-nc"
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "taper"
+    where: "Guideline, tapering"
+    marks:
+      - "In general, tapering of glucocorticoids can be more rapidly within a supraphysiological range, followed by a slower taper when on physiological glucocorticoid dosing."
+    paras:
+      - "Glucocorticoids are widely prescribed as anti-inflammatory and immunosuppressive agents. This results in at least 1% of the population using chronic glucocorticoid therapy, being at risk for glucocorticoid-induced adrenal insufficiency. This risk is dependent on the dose, duration and potency of the glucocorticoid, route of administration, and individual susceptibility. Once glucocorticoid-induced adrenal insufficiency develops or is suspected, it necessitates careful education and management of affected patients. Tapering glucocorticoids can be challenging when symptoms of glucocorticoid withdrawal develop, which overlap with those of adrenal insufficiency. In general, tapering of glucocorticoids can be more rapidly within a supraphysiological range, followed by a slower taper when on physiological glucocorticoid dosing. The degree and persistence of HPA axis suppression after cessation of glucocorticoid therapy are dependent on overall exposure and recovery of adrenal function varies greatly amongst individuals. This first European Society of Endocrinology/Endocrine Society joint clinical practice guideline provides guidance on this clinically relevant condition to aid clinicians involved in the care of patients on chronic glucocorticoid therapy."
+---

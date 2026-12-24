@@ -76,8 +76,8 @@ The routine laboratory panel offered in ordinary primary care includes fasting g
 
 Each of these omissions has a specific consequence:
 
-- **No fasting insulin** means the compensatory hyperinsulinemia that precedes diabetes, by one to two decades in the offspring of diabetic parents{% include cite.html id="warram-1990" ex="abstract" %}, is not seen.
-- **No HOMA-IR** means the standard research proxy for insulin resistance{% include cite.html id="matthews-1985" ex="abstract" %}, calculable from fasting glucose and fasting insulin with no additional test, is not calculated.
+- **No fasting insulin** means the compensatory hyperinsulinemia that precedes diabetes, by one to two decades in the offspring of diabetic parents{% include cite.html id="warram-1990" ex="abstract" %}, is not seen{% include cite.html id="dankner-2009" ex="abstract" %}.
+- **No HOMA-IR** means the standard research proxy for insulin resistance{% include cite.html id="matthews-1985" ex="abstract" %}{% include cite.html id="wallace-2004" ex="abstract" %}, calculable from fasting glucose and fasting insulin with no additional test, is not calculated.
 - **No post-load insulin** means Kraft's patterns cannot be identified even in a person who is given an OGTT for glucose alone.
 - **No C-peptide** means the distinction between endogenous insulin production and injected insulin cannot be made in ambiguous cases.
 
@@ -96,7 +96,7 @@ Hyperinsulinemia advertises itself. The set of symptoms and signs commonly prese
 - **Central adiposity**, particularly a waist circumference disproportionate to overall body mass.
 - **Hypertension**, often resistant to lifestyle intervention that does not address insulin directly.
 - **Dyslipidemia**: elevated triglycerides, low HDL, small dense LDL particles.
-- **Non-alcoholic fatty liver disease**, increasingly the leading cause of chronic liver pathology in the industrialised world.
+- **Non-alcoholic fatty liver disease**, increasingly the leading cause of chronic liver pathology in the industrialised world{% include cite.html id="younossi-2019" ex="abstract" %}.
 - **Reactive hypoglycemia** two to four hours after a carbohydrate-rich meal, with the associated symptoms of tremor, sweating, anxiety, and craving for further carbohydrate.
 - **Postprandial somnolence**, the strong desire to sleep within an hour of eating.
 - **Cognitive symptoms**: difficulty concentrating, mental fog, memory lapses.
@@ -144,7 +144,7 @@ A ten-sample home-collected insulin panel, mailed to a central laboratory, is re
 
 1. **Prescription gating.** In most jurisdictions, an insulin assay requires a physician order, including at direct-to-consumer laboratories that offer other panels without a script.
 2. **The absence of a commercial actor.** The pharmaceutical and device industries built around insulin exist for the treatment of established diabetes, not for the detection of pre-diabetic hyperinsulinemia. There is no drug tied to a fasting insulin measurement in the general population, no glucose meter analogue for insulin, no lobbying voice that pushes for the test to be routine.
-3. **The absence of a continuous sensor.** Unlike glucose, insulin has no wearable continuous sensor. Research toward one has been active for over fifteen years without a product. This is a genuine technological limitation, but it is a limitation on continuous monitoring, not on intermittent measurement.
+3. **The absence of a continuous sensor.** Unlike glucose, insulin has no wearable continuous sensor. Research toward one has been active for over fifteen years without a product{% include cite.html id="psoma-2023" ex="abstract" %}. This is a genuine technological limitation, but it is a limitation on continuous monitoring, not on intermittent measurement.
 
 The measurement that would change the clinical picture is not the one that requires the future. It is the one that already exists and has never been extended to the population that needs it.
 
@@ -195,7 +195,7 @@ Naming a pathology whose central variable is not measured is possible in medicin
 ## Timeline
 
 - **1922** — Banting, Best, Macleod, Collip: isolation of insulin, University of Toronto.
-- **1960** — Rosalyn Yalow and Solomon Berson: radioimmunoassay for insulin in man{% include cite.html id="yalow-1960" ex="summary" %} (Nobel Prize to Yalow, 1977).
+- **1960** — Rosalyn Yalow and Solomon Berson: radioimmunoassay for insulin in man{% include cite.html id="yalow-1960" ex="summary" %} (Nobel Prize to Yalow, 1977{% include cite.html id="nobel-yalow-1977" ex="prize" %}).
 - **1975** — Joseph R. Kraft: first publications on the five-pattern OGTT with insulin.
 - **1979** — Ralph DeFronzo: hyperinsulinemic-euglycemic clamp technique{% include cite.html id="defronzo-1979" ex="abstract" %}.
 - **1987**: Ralph DeFronzo, Lilly Lecture, "The Triumvirate"{% include cite.html id="defronzo-1988" ex="title" %}.
@@ -205,14 +205,14 @@ Naming a pathology whose central variable is not measured is possible in medicin
 - **2008** — Joseph R. Kraft: *Diabetes Epidemic and You*, popular summary of thirty years of data.
 - **2020** — Benjamin Bikman: *Why We Get Sick*, mainstream synthesis.
 - **2024** — Continuous glucose monitors released over-the-counter in the United States (Stelo, Lingo){% include cite.html id="fda-stelo-2024" ex="otc" %}.
-- **2026** — Fasting insulin remains outside the default primary-care panel in essentially all jurisdictions.
+- **2026** — Fasting insulin remains outside the default primary-care panel in essentially all jurisdictions{% include cite.html id="uspstf-prediabetes-web" ex="tests" %}.
 
 ---
 
 ## Books and historical sources
 
 - Banting FG, Best CH. *The internal secretion of the pancreas.* J Lab Clin Med. 1922;7:251–266.
-- Kraft JR. *Detection of Diabetes Mellitus In Situ (Occult Diabetes).* Lab Med. 1975;6(2):10–22.
+- Kraft JR. *Detection of Diabetes Mellitus In Situ (Occult Diabetes).* Lab Med. 1975;6(2):10–22. [doi:10.1093/labmed/6.2.10](https://doi.org/10.1093/labmed/6.2.10)
 - Kraft JR. *Diabetes Epidemic and You.* Trafford Publishing, 2008.
 - Crofts C, Zinn C, Wheldon M, Schofield G. *Hyperinsulinemia: a unifying theory of chronic disease?* Diabesity. 2015;1(4):34–43.
 - Bikman B. *Why We Get Sick: The Hidden Epidemic at the Root of Most Chronic Disease.* BenBella Books, 2020.
