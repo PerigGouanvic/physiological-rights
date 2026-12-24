@@ -1,0 +1,22 @@
+{
+ "sid": "hc-crestor-pm",
+ "short": "Health Canada, Crestor monograph, 2026",
+ "title": "CRESTOR (rosuvastatin calcium) Product Monograph",
+ "authors": [
+  "AstraZeneca Canada Inc."
+ ],
+ "container": "Health Canada Drug Product Database",
+ "year": "2026",
+ "excerpts": [
+  {
+   "key": "ubiquinone",
+   "where": "Warnings and Precautions",
+   "anchor": "Ubiquinone levels were not measured in CRESTOR clinical",
+   "marks": [
+    "Significant decreases in circulating ubiquinone levels in patients treated with other statins have been observed."
+   ],
+   "from": "Co-enzyme Q10",
+   "to": "heart failure."
+  }
+ ]
+}

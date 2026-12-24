@@ -1,0 +1,33 @@
+{
+ "sid": "hc-lipitor-pm",
+ "short": "Health Canada, Lipitor monograph, 2025",
+ "title": "LIPITOR (atorvastatin calcium) Product Monograph",
+ "authors": [
+  "BGP Pharma ULC"
+ ],
+ "container": "Health Canada Drug Product Database",
+ "year": "2025",
+ "excerpts": [
+  {
+   "key": "ubiquinone",
+   "where": "Warnings and Precautions",
+   "anchor": "Effect on Ubiquinone (CoQ10) Levels",
+   "marks": [
+    "Significant decreases in circulating ubiquinone levels in patients treated with atorvastatin and other statins have been observed.",
+    "CoQ10 Levels should be measured when clinically indicated"
+   ],
+   "from": "Effect on Ubiquinone",
+   "to": "clinically indicated"
+  },
+  {
+   "key": "patient",
+   "where": "Patient medication information",
+   "anchor": "the level of CoQ10 (an antioxidant)",
+   "marks": [
+    "These tests will check: • the level of CoQ10 (an antioxidant) in your blood."
+   ],
+   "from": "Check-ups and testing",
+   "to": "in your blood."
+  }
+ ]
+}
