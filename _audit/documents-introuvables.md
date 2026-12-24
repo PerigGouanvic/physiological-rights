@@ -40,3 +40,22 @@ Chaque entrée donne : la référence, les identifiants, ce que le document tran
 - Hemilä 2017, PDF : fourni le 10 déc. 2026.
 - Cathcart 1981, texte intégral : fourni le 10 déc. 2026.
 - Bee 1980 (lettre, *Postgrad Med*) : fourni le 10 déc. 2026.
+
+## Ajoutés le 24 décembre 2026 (sources manquantes)
+
+Aucun n'est urgent. Chacun permettrait de citer le texte au lieu d'un résumé ou d'un article qui le rapporte.
+
+- Pasricha 2021, *Lancet*, carence en fer : doi:10.1016/S0140-6736(20)32594-0 (y a-t-il un seuil de 30 ?)
+- Rosenberg 1989, *AJCN*, sarcopénie : doi:10.1093/ajcn/50.5.1231
+- Cook 1974, *AJCN*, ferritine : doi:10.1093/ajcn/27.7.681
+- Lipschitz 1974, *NEJM*, ferritine : doi:10.1056/nejm197405302902201
+- Flor-Rufino 2023, *Maturitas* : doi:10.1016/j.maturitas.2022.09.001
+- Kalm et Semba 2005, *J Nutr*, Minnesota : doi:10.1093/jn/135.6.1347
+- Bhasin 2018, guide sur la testostérone : PMID 29562364
+- Keys 1950, *The Biology of Human Starvation* (sans DOI)
+- Kraft 2008, *Diabetes Epidemic and You* (sans DOI)
+- Martin 1987, *The Woman in the Body* (sans DOI)
+- Chaoulli c. Québec, 2005 CSC 35
+- Règlement américain sur le lait pour nourrissons : https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-107/subpart-D/section-107.100
+- Règlement (UE) 2017/1798, annexe I
+- Observations générales 4, 12, 14 et 15 du Comité de l'ONU, textes officiels
