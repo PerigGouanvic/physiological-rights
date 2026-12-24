@@ -14,13 +14,16 @@ Ce fichier note ce que Perig a tranché une fois pour toutes. Une décision n'y 
 - Pas de règle générale imposant de citer la prudence des sources telle quelle (16 décembre 2026, questionnaire A6).
 - La page fondatrice de la médecine fondée sur les droits (RBM) s'écrit après le lot 1 des éditoriaux (16 décembre 2026, questionnaire A4).
 - Vocabulaire de la carence (20 décembre 2026, questionnaire J3) : la carence se définit fonction par fonction. « Subclinical deficiency/insufficiency » et « insufficiency » au sens d'un stade atténué deviennent « deficiency », en nommant ce qui la montre (« biochemical deficiency », « deficiency that serum tests miss ») ou la fonction touchée ; « classic deficiency disease » est réservé au scorbut, au béribéri, au rachitisme, etc. « Optimal » devient « adequate », au sens de « suffisant pour chaque fonction qui en dépend » (le mot de l'article 11 du Pacte et de l'Observation générale 12). Titres des fiches : « Right to Adequate… » partout, adresses inchangées. On ne touche ni aux citations, ni aux catégories nommées par une source (seuils d'une étude, terme de Pauling), ni aux termes médicaux (« pancreatic insufficiency », « subclinical hypothyroidism », « subclinical inflammation »), ni aux sens ordinaires (« insufficient evidence »).
+- Chutes (24 décembre 2026, sur *God Does Not Fund Research*) : une chute reste si elle porte la thèse ou une image forte, une seule fois. Elle part si elle répète ou si elle annonce son propre effet. Les suites de phrases courtes en chaîne se fondent en une phrase.
+- Évidences (24 décembre 2026) : ne pas prémâcher la pensée. Mots de Perig : « Il y a vraiment un truc avec les évidences, qui va plus loin que ces trois points. Le fait qu'on prémâche la pensée, ça a un effet soporifique. »
 
 ## À trancher
+
+- Le test pour repérer une évidence, proposé par Claude le 24 décembre 2026 : arrivé à cette phrase, le lecteur l'a-t-il déjà pensée ? Si oui, elle part. Elle reste si un lecteur de bonne foi pourrait la contester, ou s'il lui manque un fait pour y arriver seul.
 
 - Contractions (it's, you're, don't) ou formes pleines.
 - Nombres en chiffres (95%) ou en lettres (ninety-five percent), et espacement à l'anglaise (4,700 mg, 97.6%).
 - Point de vue « you » : à partir d'où l'assumer, et comment rendre le début cohérent.
-- Nombre de chutes à garder par texte.
 
 ## Chantier technique lié
 

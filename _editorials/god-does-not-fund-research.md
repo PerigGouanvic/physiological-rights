@@ -74,20 +74,18 @@ Three institutional forms are defensible. They are not exclusive. In an ambitiou
 
 **A General Comment of the Committee on Economic, Social and Cultural Rights.** The slowest, heaviest, and most universal instrument. A General Comment interpreting the right to health and the right to food as including, in their operational content, the right of every person to the active characterisation and delivery of the constitutive molecules of the human body. The General Comment would place an obligation of means on every state party to the International Covenant, requiring the constitution of national institutes analogous to the labour and environmental precedents already in place. It would take a decade. It would be difficult to reverse. It would be visible in every state report to the Committee thereafter.
 
-The three instruments compound. A private endowment could begin the research. A national statute could scale the funding. A General Comment could universalise the obligation. The physiological rights endowment is not a single institution. It is a stack.
+The three instruments compound, a private endowment beginning the research, a national statute scaling the funding, and a General Comment making the obligation universal.
 
 ## The rhetorical position
 
-The mainstream nutritional discourse, in its current selective form, cannot object to this stack on principle. It uses the same mechanism, whenever the sponsor is a regional agricultural sector, to fund the chairs that study its preferred molecules. It does not describe blueberry anthocyanin research as an assault on the mystery of the matrix. It does not accuse cranberry research programmes of reductionism. The mechanism is available. The mechanism is respectable. It has simply never been extended to the molecules that have no regional sponsor.
+The mainstream nutritional discourse, in its current selective form, cannot object to any of this on principle. It uses the same mechanism, whenever the sponsor is a regional agricultural sector, to fund the chairs that study its preferred molecules. It does not describe blueberry anthocyanin research as an assault on the mystery of the matrix. It does not accuse cranberry research programmes of reductionism. The mechanism is available. The mechanism is respectable. It has simply never been extended to the molecules that have no regional sponsor.
 
 The physiological rights framework proposes the extension. It does not propose a new machinery of research. It proposes that the machinery already in place be applied to the molecules that the human body actually requires, in every jurisdiction where a right to health has been recognised. What the blueberry industry does for its anthocyanin, the CESCR should do for ascorbic acid. What the olive council does for its polyphenols, a national physiological rights statute should do for magnesium and potassium and choline. What the regional agri-food chair does for its signature crop, an inverted Orphan Drug Act should do for the mescaline and the psilocybin and the DMT whose relation to the human nervous system is a matter of evolutionary record.
 
-The molecule the body already contains, or already encountered on the evolutionary path that produced its nervous system, is not less deserving of a chair than the anthocyanin. It is more so. The order of respectability, under the current mechanism, has been inverted. A physiological rights endowment restores the order.
+The molecule the body already contains, or already encountered on the evolutionary path that produced its nervous system, deserves a chair more than the anthocyanin does.
 
 ## What follows
 
-God does not fund research. This is a fact of ordinary observation and it is not going to change. The molecules the body depends on will remain, in the market's view, orphans of a very particular kind. What is required is the recognition that the orphan is not the molecule. The orphan is the body. And the body has a legal existence that the market does not.
+God does not fund research. This is a fact of ordinary observation and it is not going to change. The molecules the body depends on will remain, in the market's view, orphans of a very particular kind. What is required is the recognition that the orphan is not the molecule. The orphan is the body, and the body belongs to a person who has rights.
 
-The right that recognises the body will fund the research. The research will produce the evidence. The evidence will justify the access. The order of the sequence is not neutral. It determines what one is allowed to know, and, in the end, what one is allowed to eat, to swallow, to be prescribed, to correct in oneself.
-
-The joke was always the same joke. The proposal is what has been missing.
+The order of the sequence determines what one is allowed to know and, in the end, what one is allowed to eat, to swallow, to be prescribed, to correct in oneself.

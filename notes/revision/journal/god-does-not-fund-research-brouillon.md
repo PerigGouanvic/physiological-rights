@@ -1,0 +1,66 @@
+# Brouillon, non publié : God Does Not Fund Research, version sans évidences
+
+Proposé le 24 décembre 2026. Le texte en ligne ne change pas avant l'accord de Perig. Appels de source retirés ici pour la lecture ; ils restent dans la page.
+
+
+# God Does Not Fund Research
+
+*A physiological rights endowment.*
+
+## A note on genre
+
+The line in the title has served for some time as a private joke. Its use has been to close, quickly and without further argument, a certain kind of complaint that begins with the observation that some molecule vital to the human body has never received a proper trial. Nobody funds the studies that no one owns, and the molecules the body actually depends on are, for the most part, unowned.
+
+This is the non-joking version.
+
+## The current epistemic order
+
+The dominant model of medical knowledge, as it functions in 2026, follows a strict sequence. First, a market appears, or a market is anticipated. Second, a molecule is identified whose exclusive use can be defended, by patent, by proprietary formulation, or by regulatory exclusivity. Third, funding flows from the owner of the molecule to the chairs, the trials, and the journals that will produce the evidence. Fourth, the evidence produces the regulatory approval. Fifth, the approval produces access.
+
+What the human body requires is not a criterion at any stage.
+
+The nutritional analogue of this sequence is more textured but obeys the same logic. Where the pharmaceutical industry funds molecules under exclusivity, the agri-food industries of specific regions fund the isolation of signature molecules from their local crops. Blueberry trials funded by the Wild Blueberry Association of North America. Cranberry programmes in the American Northeast. Resveratrol departments in California and Bordeaux. Olive polyphenol laboratories in Cordoba. Marine omega-3 institutes in Tromsø. Green tea chemistry at Kyoto. Ginsenoside research at Seoul.
+
+The universal molecules of human physiology, ascorbic acid at pharmacological doses, magnesium in tissue, potassium in the cell, taurine in the myocardium, choline in the parasympathetic system, do not fit the sequence at any point. There is no proprietor. The chairs cannot be constituted. The research is not commissioned. The evidence, when it exists, comes from the private savings of a small number of individual investigators. Bruce Ames worked at Berkeley on grants he had to defend one at a time. Mildred Seelig published on magnesium for forty years without ever obtaining a laboratory of her own. Abram Hoffer ran his niacin trials out of the Saskatchewan psychiatric services. The classified 5-HT2A agonists, whose ancestral relation to the human nervous system is a matter of biological record, have been outside the sequence for fifty years, and the small number of clinical trials that now exist have been paid for, for the most part, out of philanthropy and private capital, not out of any structural mechanism.
+
+This is not neglect. The current epistemic order was built to reward molecules that have proprietors, and it cannot reward the others.
+
+## The inversion
+
+The physiological rights framework proposes a different sequence. First, a right is recognised in law, on the ground that the human body has a determinate constitution that admits of empirical description and that the person is entitled to the maintenance and active restoration of that constitution. Second, the obligation implied by the right requires knowledge of what the body actually needs, at what dose, in what conditions, and under what tests. Third, the funding to produce this knowledge follows from the obligation, in the form of a structural endowment that does not depend on any market decision upstream. Fourth, the evidence follows the funding. Fifth, the access follows the right.
+
+Several major domains of applied science already function this way, in every country that has ratified the relevant instruments.
+
+## Precedents
+
+**The right to safe work.** In France, the Institut national de sécurité was created in 1947; in 1968 research entered its mission and it became the Institut national de recherche et de sécurité, to produce the ergonomic, toxicological, and epidemiological knowledge required to give effect to the obligations of the employer under the Code du travail. The United States, some years later, chartered the National Institute for Occupational Safety and Health as the research arm of the Occupational Safety and Health Act of 1970. The United Kingdom's Health and Safety Executive plays the same role. In Quebec, the Institut de recherche Robert-Sauvé en santé et en sécurité du travail was created in 1980. None of these institutes waited for a pharmaceutical proprietor to fund the study of workplace hazards. A century ago, industrial toxicology was an amateur discipline conducted by physicians in their spare hours. Today it is a well-funded field with journals, professorships, and international coordination. The transition happened because a right was written down.
+
+**The right to a habitable environment.** The Clean Air Act of 1970 and the Clean Water Act of 1972 in the United States, and their European homologues, created obligations that are carried today by the Environmental Protection Agency, itself founded in 1970, the Agence nationale de sécurité sanitaire in France, the Bundesinstitut für Risikobewertung in Germany, and the European Chemicals Agency. Ecotoxicology, again, was an amateur discipline before these instruments. The isolation of persistent organic pollutants, the characterisation of endocrine disruption at low doses, the study of the reproductive toxicity of thousands of industrial molecules, none of this was funded by anyone until an environmental right was declared and an obligation to enforce it produced the institutes and the budgets. The molecules in question have no proprietors, and they are studied nonetheless.
+
+**The Orphan Drug Act of 1983.** The closest analogue in medicine itself is the American Orphan Drug Act. Congress observed that certain diseases affected populations too small to be commercially interesting. It observed that the pharmaceutical industry would not, under its own logic, invest in molecules for these populations. It responded by creating a legal status, orphan indication, a package of tax incentives, seven years of market exclusivity, and a fund. Between 1983 and 2022, 882 designated products won a first approval under this framework, for 392 rare diseases. An entire clinical discipline of rare-disease medicine exists that would not otherwise exist. It exists because the state recognised that the market would not produce the knowledge on its own, and gave it reasons to.
+
+The molecule constitutive of human physiology is the inverse of the orphan drug. One interests few patients, the other all of them, and neither has a proprietor. The appropriate response is the same: a legal instrument that constitutes the obligation and produces the funding without waiting for the market.
+
+## The physiological rights endowment
+
+Three institutional forms are defensible, and an ambitious version of the project would sequence them.
+
+**A private endowment on the Wellcome Trust or Howard Hughes model.** The Wellcome Trust was constituted from the estate of a pharmaceutical proprietor whose will directed his fortune to biomedical research. The Howard Hughes Medical Institute was founded in 1953 by an American industrialist whose priorities were opaque and whose institute has, since his death, become a well-funded home for open-ended investigator-driven research. Both institutes are private in origin and independent in operation. Both fund research that no market would fund, on the strength of a private decision. A physiological rights endowment on this model would not wait for a legislature. It would require a single donor, or a coalition of donors, willing to constitute the corpus. It has one virtue: it can begin tomorrow. It has one defect: it depends on the philanthropic decision of a specific individual and can be closed by the reversal of that decision.
+
+**A national statute on the Orphan Drug Act model, inverted.** A statute defining a category of physiologically constitutive and commercially orphan molecules, and attaching to that category a set of fiscal incentives, a fund, and a regulatory pathway. The molecules in the category would include the universal vitamins and minerals at therapeutic doses, the endogenous ligands whose reduced synthesis in disease is measurable, the essential cofactors of mitochondrial function, and the classified compounds whose exclusion from the pharmacopeia rests on legal rather than biological grounds. The statute would be modelled directly on the Orphan Drug Act, with the sole difference that the criterion of orphan status would be commercial rather than epidemiological. Ambition of this order is legislative and slow, but transposable across jurisdictions. The United States, Canada, the European Union, Australia have equivalent instruments to build on.
+
+**A General Comment of the Committee on Economic, Social and Cultural Rights.** The slowest, heaviest, and most universal instrument. A General Comment interpreting the right to health and the right to food as including, in their operational content, the right of every person to the active characterisation and delivery of the constitutive molecules of the human body. The General Comment would place an obligation of means on every state party to the International Covenant, requiring the constitution of national institutes analogous to the labour and environmental precedents already in place. It would take a decade. It would be difficult to reverse. It would be visible in every state report to the Committee thereafter.
+
+## The rhetorical position
+
+The mainstream nutritional discourse, in its current selective form, cannot object to any of this on principle. It uses the same mechanism, whenever the sponsor is a regional agricultural sector, to fund the chairs that study its preferred molecules. It does not describe blueberry anthocyanin research as an assault on the mystery of the matrix. It does not accuse cranberry research programmes of reductionism. The mechanism has simply never been extended to the molecules that have no regional sponsor.
+
+The physiological rights framework proposes to extend it to the molecules that the human body actually requires, in every jurisdiction where a right to health has been recognised. What the blueberry industry does for its anthocyanin, the CESCR should do for ascorbic acid. What the olive council does for its polyphenols, a national physiological rights statute should do for magnesium and potassium and choline. What the regional agri-food chair does for its signature crop, an inverted Orphan Drug Act should do for the mescaline and the psilocybin and the DMT whose relation to the human nervous system is a matter of evolutionary record.
+
+The molecule the body already contains, or already encountered on the evolutionary path that produced its nervous system, deserves a chair more than the anthocyanin does.
+
+## What follows
+
+God does not fund research. The molecules the body depends on will remain, in the market's view, orphans. But the orphan is not the molecule. The orphan is the body, and the body belongs to a person who has rights.
+
+The order of the sequence determines what one is allowed to know and, in the end, what one is allowed to eat, to swallow, to be prescribed, to correct in oneself.
