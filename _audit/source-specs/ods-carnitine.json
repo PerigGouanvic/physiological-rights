@@ -1,0 +1,36 @@
+{
+ "sid": "ods-carnitine",
+ "short": "NIH Office of Dietary Supplements (carnitine)",
+ "excerpts": [
+  {
+   "key": "conditional",
+   "where": "Introduction",
+   "anchor": "Carnitine is a conditionally essential nutrient because",
+   "marks": [
+    "Carnitine is a conditionally essential nutrient because the requirements for carnitine exceed an individual’s ability to synthesize this nutrient only under certain conditions (e.g., premature birth or kidney disfunction) [2]."
+   ],
+   "from": "Carnitine is also synthesized"
+  },
+  {
+   "key": "primary",
+   "where": "Carnitine deficiency",
+   "anchor": "Two types of carnitine deficiency states exist",
+   "marks": [
+    "Primary carnitine deficiency is a genetic disorder of the cellular carnitine transporter system that causes a shortage of carnitine within cells."
+   ]
+  },
+  {
+   "key": "preterm",
+   "where": "Preterm infants",
+   "anchor": "Babies born prematurely have high growth demands",
+   "marks": [
+    "Babies born prematurely have high growth demands but have low carnitine stores"
+   ],
+   "to": "in breast milk and fortified infant formula [1]."
+  }
+ ],
+ "title": "Carnitine: fact sheet for health professionals",
+ "authors": [
+  "NIH Office of Dietary Supplements"
+ ]
+}

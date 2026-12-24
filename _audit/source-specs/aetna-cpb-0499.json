@@ -1,0 +1,20 @@
+{
+ "sid": "aetna-cpb-0499",
+ "short": "Aetna CPB 0499",
+ "title": "Nonstandard Laboratory Test Panels (Clinical Policy Bulletin 0499)",
+ "authors": [
+  "Aetna"
+ ],
+ "excerpts": [
+  {
+   "key": "dutch",
+   "where": "Clinical Policy Bulletin, Other Laboratories",
+   "anchor": "The following laboratories perform",
+   "until": "Dried Urine Test for Comprehensive Hormones",
+   "to": "Dried Urine Test for Comprehensive Hormones (DUTCH) testing",
+   "marks": [
+    "Other Laboratories The following laboratories perform non-standard test panels that are considered experimental, investigational, or unproven; most also perform various standard tests:"
+   ]
+  }
+ ]
+}

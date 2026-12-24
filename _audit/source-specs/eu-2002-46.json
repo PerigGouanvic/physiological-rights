@@ -1,0 +1,22 @@
+{
+ "sid": "eu-2002-46",
+ "short": "Directive 2002/46/EC",
+ "excerpts": [
+  {
+   "key": "recital3",
+   "where": "Recital 3",
+   "anchor": "(3) An adequate and varied diet could",
+   "marks": [
+    "surveys show that this ideal situation is not being achieved for all nutrients and by all groups of the population across the Community"
+   ]
+  },
+  {
+   "key": "art2",
+   "where": "Article 2 (a)",
+   "anchor": "(a) \"food supplements\" means",
+   "marks": [
+    "\"food supplements\" means foodstuffs the purpose of which is to supplement the normal diet"
+   ]
+  }
+ ]
+}
