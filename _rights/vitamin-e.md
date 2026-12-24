@@ -67,7 +67,7 @@ In December 1922, **Herbert M. Evans** and **Katharine Scott Bishop** at the Uni
 
 ### 1936: Isolation and Naming
 
-Evans, with Oliver H. Emerson and Gladys Anderson Emerson, isolated the active compound from wheat germ. With the help of Greek professor George M. Calhoun, they named it **alpha-tocopherol**, from the Greek *tókos* (childbirth) and *phérein* (to carry): "the alcohol that carries childbirth."
+Evans, with Oliver H. Emerson and Gladys Anderson Emerson, isolated the active compound from wheat germ. With the help of George M. Calhoun, professor of Greek at Berkeley, they named it **alpha-tocopherol**, from the Greek *tókos* (childbirth) and *phérein* (to carry): "the alcohol that carries childbirth."
 
 ### 1938: Synthesis and the Beginning of Confusion
 
@@ -91,7 +91,7 @@ The Johns Hopkins authors had drawn the conclusion themselves, in 2000, before S
 
 > *"The researchers who designed a study using only high-dose synthetic alpha tocopherol depleted plasma gamma tocopherol levels and consequently, DNA damage from reactive nitrogen species. This costly study was designed to fail from the outset."* — *Life Extension* magazine (published by a supplement company), 2012
 
-The erroneous conclusion that "vitamin E doesn't work" had a devastating effect on public and medical perception of vitamin E, suppressing research on the other forms for more than a decade.
+The erroneous reading drawn from the 2008 result, that "vitamin E doesn't work," had a devastating effect on public and medical perception of vitamin E, suppressing research on the other forms for more than a decade.
 
 ---
 
@@ -117,7 +117,7 @@ The standard references maintain that clinical vitamin E deficiency is "rare" in
 
 1. **The definition of "deficiency" is too narrow.** The clinical deficiency threshold (< 5 mcg/mL or < 12 µmol/L) captures only frank cases with manifest neuropathy and haemolysis. The adequacy threshold (30 µmol/L), associated with lowest mortality risk in older male smokers in the ATBC study, is much higher, and most of the population sits between the two, deficient by the adequacy threshold, in a zone that nobody monitors.{% include cite.html id="mcburney-2015" ex="abstract" %}{% include cite.html id="wright-2006" ex="abstract" %}
 
-2. **Only alpha-tocopherol is measured.** No population survey measures gamma-tocopherol, delta-tocopherol, or any tocotrienol. "Vitamin E deficiency" as defined structurally excludes any deficiency in the other seven members of the family.
+2. **Only alpha-tocopherol counts.** NHANES has measured gamma-tocopherol in blood{% include cite.html id="ford-2006" ex="abstract" %}, but no adequacy threshold exists for it, nor for delta-tocopherol or any tocotrienol. "Vitamin E deficiency" as defined structurally excludes any deficiency in the other seven members of the family.
 
 > *"It is estimated that >90% of Americans do not consume sufficient dietary vitamin E, as α-tocopherol, to meet estimated average requirements. [...] Seemingly, adequacy of human vitamin E status cannot be assessed from circulating α-tocopherol concentrations, but inadequacy can be determined from 'low' values."* — Maret Traber, *Advances in Nutrition*, 2014{% include cite.html id="traber-2014" ex="abstract,assessment" %}
 
@@ -253,7 +253,7 @@ RDAs are expressed solely in mg of alpha-tocopherol. Tocotrienols, gamma- and de
 | Anti-inflammatory COX-2 | Weak | **✓✓** | ✓ | ✓ | Not measured |
 | Neuroprotection (nanomolar) | ✗ | ✗ | ✗ | **✓✓✓** (α-T3) | Not measured |
 | HMG-CoA reductase inhibition | ✗ | ✗ | ✗ | **✓✓** | Not measured |
-| Direct anticancer | Weak | **✓✓** | **✓✓✓** | **✓✓✓** (δ-T3) | Not measured |
+| Anticancer (cell and animal studies) | Weak | **✓✓** | **✓✓✓** | **✓✓✓** (δ-T3) | Not measured |
 | Official RDA established | **15 mg/d** | None | None | None | α-T only |
 | Measured in blood panel | ✓ | ✗ | ✗ | ✗ | Raw serum α-T |
 

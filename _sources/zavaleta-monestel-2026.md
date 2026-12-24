@@ -21,6 +21,12 @@ access: "full text (PMC)"
 status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
 verified: "2026-12-23"
 excerpts:
+  - key: "elemental"
+    where: "Practical dosing and monitoring safeguards"
+    marks:
+      - "One gram of magnesium sulfate heptahydrate contains approximately 98.6 mg of elemental magnesium"
+    paras:
+      - "Doses must distinguish the mass of magnesium sulfate from the mass of elemental magnesium. One gram of magnesium sulfate heptahydrate contains approximately 98.6 mg of elemental magnesium, equivalent to 4.06 mmol or 8.12 mEq [18]."
   - key: "eclampsia"
     where: "Eclampsia, dosing"
     marks:

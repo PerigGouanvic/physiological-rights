@@ -33,10 +33,10 @@ John's son, who reads too much on the internet according to the neurologist, ins
 
 Six parameters, which the memory clinic did not order, come back:
 
-- **Serum vitamin B12**: 260 pg/mL. Methylmalonic acid: 620 nmol/L. Homocysteine: 18 μmol/L.
+- **Functional B12 status**: methylmalonic acid 620 nmol/L and homocysteine 18 μmol/L, against the serum B12 of 260 pg/mL that the clinic had read as normal.
 - **Red-cell folate**: 210 nmol/L.
 - **25-hydroxyvitamin D**: 18 ng/mL.
-- **Free triiodothyronine (fT3)**: 2.4 pmol/L, at the low end of the reference range. Reverse T3 elevated. Thyroid antibodies negative.
+- **Free triiodothyronine (fT3)**: 2.4 pg/mL, at the low end of the reference range. Reverse T3 elevated. Thyroid antibodies negative.
 - **Omega-3 Index (erythrocyte EPA + DHA)**: 3.4 %.
 - **Red-cell magnesium**: at the tenth percentile of the reference range, with serum magnesium normal.
 
@@ -76,7 +76,7 @@ John at 18 ng/mL (45 nmol/L) sits above the threshold that produced the severest
 
 TSH is a pituitary signal, not a peripheral tissue measurement. It is a good screen for primary hypothyroidism where the thyroid gland has failed. It is a poor screen for the states in which conversion of T4 to T3 is impaired at the tissue level: chronic illness, inflammation, elevated cortisol, aging itself. Reverse T3, the inactive isomer that competes with T3 at the receptor, is often elevated in these states. The clinical picture, in the elderly, is a fatigue, apathy, cognitive slowing, and constipation which the guidelines-based TSH-only screen dismisses.
 
-The literature on subclinical thyroid states and cognitive decline is contested, with negative trials in populations of unclear physiological homogeneity, but a fT3 at 2.4 pmol/L with an elevated reverse T3 is not a subclinical state on any physiologically-driven read. It is a state in which the tissue is not receiving what the pituitary thinks it is signalling. In an elderly patient with cognitive decline, the intervention is a trial of T3 substitution, alongside correction of the substrates (iron, selenium, zinc) on which conversion depends.
+The literature on subclinical thyroid states and cognitive decline is contested, with negative trials in populations of unclear physiological homogeneity, but a fT3 at 2.4 pg/mL with an elevated reverse T3 is not a subclinical state on any physiologically-driven read. It is a state in which the tissue is not receiving what the pituitary thinks it is signalling. In an elderly patient with cognitive decline, the intervention is a trial of T3 substitution, alongside correction of the substrates (iron, selenium, zinc) on which conversion depends.
 
 The rights fiche on [adequate hormonal levels](/rights/optimal-hormonal-levels/) develops the argument that a TSH-only endocrinology fails a large class of symptomatic patients.
 
@@ -90,7 +90,7 @@ The rights fiche on [omega-3](/rights/omega-3/) develops the substrate argument.
 
 ### Magnesium
 
-Serum magnesium is normal. Red-cell magnesium at the tenth percentile is not. Magnesium is a cofactor at every phosphorylation event in the Krebs cycle, at the ATPase, at NMDA-receptor modulation, and at hundreds of other reactions on which neuronal function depends. Slutsky and colleagues reported in *Neuron* in 2010 that a specific magnesium compound elevating brain magnesium in rodents enhanced learning and memory{% include cite.html id="slutsky-2010" ex="abstract" %}. The human intervention trials are thinner and more contested. The mechanistic literature is not.
+Serum magnesium is normal. Red-cell magnesium at the tenth percentile is not. Magnesium is a cofactor in all the reactions that transfer ATP{% include cite.html id="vitamins-cancer-2025" ex="magnesium" %}, at the ATPase, at NMDA-receptor modulation, and at hundreds of other reactions on which neuronal function depends. Slutsky and colleagues reported in *Neuron* in 2010 that a specific magnesium compound elevating brain magnesium in rodents enhanced learning and memory{% include cite.html id="slutsky-2010" ex="abstract" %}. The human intervention trials are thinner and more contested. The mechanistic literature is not.
 
 The intervention in John's case is magnesium at a dose and form adequate to raise the intracellular measurement, with attention to the cofactor cascade (B6 for absorption, sufficient protein for cellular delivery).
 
@@ -148,11 +148,11 @@ The doctrinal precedents for that translation are laid out in [The Instruments A
 
 ## Where the right sits
 
-The instrument is the same as for [Ferritin 24](/critique/ferritin-24-a-model-case/). Article 12 of the ICESCR{% include cite.html id="icescr-1966" ex="art12" %}, read through General Comment 14. The AAAQ framework requires acceptability and quality of health services{% include cite.html id="cescr-gc14" ex="acceptability,quality" %} calibrated to the person receiving them. John received services measured against the axes the memory clinic ordered, not against the axes his condition required. The core obligations of General Comment 14 include provision of essential goods{% include cite.html id="cescr-gc14" ex="p43" %}, operationalisable through the WHO Model List. B12, folate, vitamin D, iron, magnesium are all on the Model List{% include cite.html id="who-eml" ex="b12,folate,vitamin-d,iron,magnesium" %}. Their systematic delivery to bodies that measurably need them is not.
+The instrument is the same as for [Ferritin 24](/critique/ferritin-24-a-model-case/). Article 12 of the ICESCR{% include cite.html id="icescr-1966" ex="art12" %}, read through General Comment 14. The AAAQ framework requires acceptability and quality of health services{% include cite.html id="cescr-gc14" ex="acceptability,quality" %} calibrated to the person receiving them. John received services measured against the axes the memory clinic ordered, not against the axes his condition required. The core obligations of General Comment 14 include provision of essential drugs{% include cite.html id="cescr-gc14" ex="p43" %}, operationalisable through the WHO Model List. B12, folate, vitamin D and iron are all on the Model List, as is magnesium sulfate for severe pre-eclampsia and eclampsia{% include cite.html id="who-eml" ex="b12,folate,vitamin-d,iron,magnesium" %}. Their systematic delivery to bodies that measurably need them is not.
 
 Two elements make John's claim structurally distinct from Jane's. The first is that John's harm is compounding across six axes, not one. The rights-based reading of a multi-parameter deficit is not that six independent rights have been infringed, though that could be argued. It is that a single right to physiological integrity has been infringed at six sites simultaneously, and that the compound damage is the substance of the harm.
 
-The second is the irreversibility clock. Where Jane's iron correction restores her fully at any reasonable time horizon, John's neurological substrate loses correctability with delay. Every year in which the correction is not offered is a year of progressive neuronal loss whose reversibility narrows toward zero. The State's obligation to test and correct is heightened by the irreversibility of the harm the delay produces. The precedent for treating irreversibility as an intensifier of positive obligation is present in environmental law, where threats of "serious or irreversible damage" oblige the State to act before full scientific certainty{% include cite.html id="rio-1992" ex="p15" %}, and can be extended.
+The second is the irreversibility clock. Where Jane's iron correction restores her fully at any reasonable time horizon, John's neurological substrate loses correctability with delay. Every year in which the correction is not offered is a year of progressive neuronal loss whose reversibility narrows toward zero. The State's obligation to test and correct is heightened by the irreversibility of the harm the delay produces. The precedent for treating irreversibility as an intensifier of positive obligation is present in environmental law, where threats of "serious or irreversible damage" mean that lack of full scientific certainty shall not be a reason for postponing cost-effective measures{% include cite.html id="rio-1992" ex="p15" %}, and can be extended.
 
 ---
 

@@ -9,7 +9,7 @@ tags:
   - mthfr
   - women
 date: 2026-09-08
-description: "The Annual Review of Nutrition wrote in 2023 that subclinical riboflavin deficiency may be much more widespread than reported, including in high-income countries, but typically goes undetected because riboflavin biomarkers are rarely measured. The MTHFR 677 polymorphism, present in 30-60% of the population depending on ethnicity, makes this deficiency clinically consequential."
+description: "The Annual Review of Nutrition wrote in 2023 that subclinical riboflavin deficiency may be much more widespread than reported, including in high-income countries, but typically goes undetected because riboflavin biomarkers are rarely measured. In people who carry two copies of the MTHFR 677C>T variant, low riboflavin status goes with high homocysteine."
 last_revised: December 2026
 ---
 
@@ -29,11 +29,11 @@ A study in Metro Vancouver has already shown what actual measurement produces: *
 
 ## The MTHFR interaction that changes the argument
 
-The MTHFR 677C>T polymorphism affects **30 to 60% of the population depending on ethnicity**, making it one of the most clinically relevant genetic interactions linked to B2. MTHFR is a riboflavin-dependent enzyme.{% include cite.html id="mcnulty-2002" ex="abstract" %} In people homozygous for the low-activity variant (TT), the enzyme requires more riboflavin than the average, and it does not function well when riboflavin is depleted{% include cite.html id="mcnulty-2006" ex="abstract" %}:
+The MTHFR 677C>T polymorphism is one of the most clinically relevant genetic interactions linked to B2. The people concerned are those who carry two copies of the variant (the TT genotype), estimated at **more than 25% of Hispanics and 10 to 15% of North American Caucasians**.{% include cite.html id="medline-mthfr" ex="abstract" %} MTHFR is a riboflavin-dependent enzyme.{% include cite.html id="mcnulty-2002" ex="abstract" %} In people homozygous for the low-activity variant (TT), the enzyme requires more riboflavin than the average, and it does not function well when riboflavin is depleted{% include cite.html id="mcnulty-2006" ex="abstract" %}:
 
 > *"MTHFR is therefore a riboflavin-dependent enzyme, and the less riboflavin available, the less functional it becomes. [...] People with the MTHFR 677CT mutation had high homocysteine levels only if they had low riboflavin levels."*{% include cite.html id="vitaverse-riboflavin" ex="quote,study" %}{% include cite.html id="garcia-minguillan-2014" ex="abstract" %} The study itself found the higher homocysteine in T-allele carriers with low or middle plasma folate, and no such effect in those with the best riboflavin status.
 
-In practice, millions of people carrying the MTHFR polymorphism and taking methylated folate supplements are not getting the expected results, because the underlying B2 deficiency has not been identified and corrected.
+In practice, a person with the TT genotype can take folate supplements for years without anyone checking the B2 status on which the enzyme depends.
 
 ## The transporter mutation nobody screens for
 

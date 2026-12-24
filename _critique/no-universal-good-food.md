@@ -27,17 +27,17 @@ The notion of "healthy eating" is everywhere in nutritional discourse, and it re
 Genetic constitution, gut microbiome, hormonal profile and state of health shape how a food is digested, absorbed and metabolised.
 
 - **Spinach** is rich in iron and vitamins, and is often presented as a model of healthy food. For a person who forms oxalate kidney stones, its high oxalate content can make the condition worse{% include cite.html id="massey-1993" ex="abstract" %}.
-- **Milk and dairy products**, recommended for their calcium and protein, cannot be properly digested by people who are lactose-intolerant{% include cite.html id="misselwitz-2019" ex="definition" %}. For those whose calcium-to-magnesium balance is already disturbed, consuming them without magnesium can worsen the imbalance.
-- **Legumes**, recommended for their plant protein, also contain antinutrients such as phytates and lectins, which can reduce mineral absorption and cause digestive problems in some people{% include cite.html id="petroski-2020" ex="phytates" %}.
+- **Milk and dairy products**, recommended for their calcium and protein, contain lactose, which brings on abdominal symptoms, depending on the dose, in people who are lactose-intolerant{% include cite.html id="misselwitz-2019" ex="definition" %}. For those whose calcium-to-magnesium balance is already disturbed, consuming them without magnesium can worsen the imbalance.
+- **Legumes**, recommended for their plant protein, also contain antinutrients such as phytates and lectins, which can limit mineral absorption and, when legumes are raw or undercooked, cause food poisoning, effects that soaking, fermenting and boiling reduce{% include cite.html id="petroski-2020" ex="phytates" %}.
 
 ### Nutrients and pathologies
 
-- **Fructose-rich fruit** is generally considered healthy. For a person with insulin resistance or metabolic syndrome, excess fructose can worsen the situation{% include cite.html id="stanhope-2009" ex="abstract" %}.
-- **Soy**, often seen as a healthy alternative to meat, contains phytoestrogens that can disturb hormonal balance in some individuals, particularly those with thyroid conditions{% include cite.html id="sathyapalan-2011" ex="abstract" %}.
+- **Fructose-rich fruit** is generally considered healthy. In overweight and obese adults, large amounts of fructose taken as sweetened beverages decreased insulin sensitivity over ten weeks{% include cite.html id="stanhope-2009" ex="abstract" %}.
+- **Soy**, often seen as a healthy alternative to meat, contains phytoestrogens that, in a trial in patients whose hypothyroidism was not yet overt, raised the risk of progression to overt hypothyroidism at 16 mg a day, while lowering insulin resistance and blood pressure{% include cite.html id="sathyapalan-2011" ex="abstract" %}.
 
 ### Ratios, not single nutrients
 
-- **Omega-6 to omega-3.** Nuts and seeds are praised as sources of "good fats", yet they are high in omega-6, as are many vegetable oils. An excess of omega-6 without sufficient omega-3 can promote chronic inflammation{% include cite.html id="simopoulos-2002" ex="abstract" %}.
+- **Omega-6 to omega-3.** Nuts and seeds are praised as sources of "good fats", yet most of them are high in omega-6, as are many vegetable oils (flax and chia seeds are the main exceptions). An excess of omega-6 without sufficient omega-3 can promote chronic inflammation{% include cite.html id="simopoulos-2002" ex="abstract" %}.
 - **Calcium to magnesium.** Excess calcium without adequate magnesium can cause muscle cramps, anxiety and cardiovascular problems.
 
 ### Measure rather than recommend

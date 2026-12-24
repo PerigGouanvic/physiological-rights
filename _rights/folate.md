@@ -140,7 +140,7 @@ Association is not causation. Folate deficiency at the tissue level is one etiol
 
 ### Cancer: defective epigenetics
 
-Folate is indispensable to DNA methylation via SAM. Without sufficient methyl flux, normally silenced genes (proto-oncogenes) can activate through local hypomethylation, while tumour suppressor genes deactivate{% include cite.html id="crider-2012" ex="abstract" %}. At the other extreme, uracil inserts in place of thymine in DNA when folate is lacking, causing double-strand breaks: the soil of genomic instability{% include cite.html id="blount-1997" ex="abstract" %}.
+Folate is indispensable to DNA methylation via SAM. Without sufficient methyl flux, normally silenced genes (proto-oncogenes) can activate through local hypomethylation, while tumour suppressor genes deactivate{% include cite.html id="crider-2012" ex="abstract" %}. The same lack of folate makes uracil insert in place of thymine in DNA, causing double-strand breaks: the soil of genomic instability{% include cite.html id="blount-1997" ex="abstract" %}.
 
 In **December 2025**, a team at Weill Cornell Medicine reported that folate deficiency can trigger **genetic changes found in several human cancers, including lung tumours**, and that mice fed a folate-deficient diet developed more aggressive lung tumours{% include cite.html id="burgos-2025-news" ex="mice" %}. Dr Guillermo Burgos-Barragan stated:
 

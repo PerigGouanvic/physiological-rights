@@ -186,9 +186,9 @@ In mainstream psychiatry, patients receive antidepressants, antipsychotics, and 
 
 Randomized trials on fish oils have sometimes produced negative results (ORIGIN 2012, with 1 g a day,{% include cite.html id="origin-2012" ex="abstract" %} and some 2018 meta-analyses), interpreted as "omega-3 don't work" by a large fraction of cardiology.
 
-What these studies failed to measure: **the baseline Omega-3 Index**. If participants start with an index of 6–7% (typical European or Japanese population), modest supplementation will make little difference. Superko and colleagues argue that the wide variation between people in the blood levels reached on a fixed dose helps explain contradictory results in the cardiovascular literature.{% include cite.html id="superko-2014" ex="abstract" %}
+What these studies failed to measure: **the baseline Omega-3 Index**. If participants start with an index of 6–7%, modest supplementation will make little difference. Superko and colleagues argue that the wide variation between people in the blood levels reached on a fixed dose helps explain contradictory results in the cardiovascular literature.{% include cite.html id="superko-2014" ex="abstract" %}
 
-**REDUCE-IT (2019)**, with 4 g/day of pure EPA (icosapentaenoic acid at high dose, Vascepa) in statin-treated patients with raised triglycerides and either cardiovascular disease or diabetes with other risk factors, showed a **25% reduction in major cardiovascular events**,{% include cite.html id="bhatt-2019-reduceit" ex="abstract" %} leading the FDA to approve Vascepa for this indication.
+**REDUCE-IT (2019)**, with 4 g/day of pure EPA (icosapentaenoic acid at high dose, Vascepa) in statin-treated patients with raised triglycerides and either cardiovascular disease or diabetes with other risk factors, showed a **25% reduction in major cardiovascular events**,{% include cite.html id="bhatt-2019-reduceit" ex="abstract" %} leading the FDA to approve Vascepa for this indication. More patients were hospitalized for atrial fibrillation or flutter on EPA than on placebo (3.1% against 2.1%).{% include cite.html id="bhatt-2019-reduceit" ex="abstract" %}
 
 ### Autoimmune diseases: the VITAL data
 

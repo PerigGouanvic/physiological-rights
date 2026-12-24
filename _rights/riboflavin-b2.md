@@ -90,7 +90,7 @@ Loss-of-function mutations in SLC52A2 and SLC52A3 cause **RTD** (*Riboflavin Tra
 
 ### The MTHFR 677C>T polymorphism: a major risk multiplier
 
-The **MTHFR 677C>T polymorphism affects 30 to 60% of the population** depending on ethnicity, making it one of the most clinically relevant genetic interactions linked to B2.
+The **MTHFR 677C>T polymorphism** is one of the most clinically relevant genetic interactions linked to B2. The people concerned are those who carry two copies of the variant (the TT genotype), estimated at more than 25% of Hispanics and 10 to 15% of North American Caucasians.{% include cite.html id="medline-mthfr" ex="abstract" %}
 
 The MTHFR enzyme (methylenetetrahydrofolate reductase) is **riboflavin-dependent**: it needs FAD (derived from B2) as a cofactor to function. The 677C>T variant modifies the enzyme's structure, reducing its affinity for FAD. Result: in homozygous TT carriers, **the MTHFR enzyme functions poorly, particularly when riboflavin status is low**.{% include cite.html id="mcnulty-2006" ex="abstract" %}
 
@@ -99,11 +99,11 @@ The consequences:
 - Accumulation of **homocysteine** (cardiovascular, thrombotic, and neurotoxic risk factor){% include cite.html id="mcnulty-2006" ex="abstract" %}
 - Methylation defect (insufficient production of 5-methyltetrahydrofolate → neurotransmitters, DNA repair, detoxification)
 - Riboflavin supplementation (1.6 mg/day for 12 weeks) lowered homocysteine by **22%** in TT carriers overall and by **40%** in those with lower riboflavin status; it did nothing in the other genotypes{% include cite.html id="mcnulty-2006" ex="abstract" %}
-- In these individuals, **folate supplementation alone is insufficient**: without adequate B2, the enzyme remains defective regardless of the folate dose
+- In these individuals, **folate supplementation does not replace the missing cofactor**, which only adequate B2 supplies
 
 In patients with cardiovascular disease who have the TT genotype, riboflavin at 1.6 mg a day lowered blood pressure, an effect confirmed four years later in a follow-up trial.{% include cite.html id="wilson-2012" ex="abstract" %}
 
-In practice, millions of people carrying the MTHFR polymorphism and taking methylated folate supplements are not getting the expected results, simply because their underlying B2 deficiency has not been identified and corrected.
+In practice, a person with the TT genotype can take folate supplements for years without anyone checking the B2 status on which the enzyme depends.
 
 ---
 
@@ -111,7 +111,7 @@ In practice, millions of people carrying the MTHFR polymorphism and taking methy
 
 **Migraine**: a deficit of mitochondrial energy metabolism may play a role in its pathogenesis. B2 is a cofactor of complexes I and II of the mitochondrial respiratory chain. In a randomised trial, **400 mg/day of riboflavin** for three months at least halved headache days in 59% of patients, against 15% on placebo.{% include cite.html id="schoenen-1998" ex="abstract" %}
 
-**"Unexplained" anaemia**: B2 is necessary for iron mobilisation and erythropoietin production; deficiency can cause a normocytic or microcytic anaemia that **does not respond to iron**, mimicking refractory iron-deficiency anaemia; correcting riboflavin deficiency raised haemoglobin in a UK trial.{% include cite.html id="powers-2011" ex="abstract" %}
+**"Unexplained" anaemia**: B2 is necessary for iron mobilisation and red cell formation; deficiency can cause a normocytic or microcytic anaemia that **does not respond to iron**, mimicking refractory iron-deficiency anaemia; correcting riboflavin deficiency raised haemoglobin in a UK trial.{% include cite.html id="powers-2011" ex="abstract" %}
 
 **Cardiovascular disease and hypertension**: in people with the MTHFR 677TT genotype, homocysteine and blood pressure, two cardiovascular risk markers, respond to riboflavin.{% include cite.html id="mcnulty-2023" ex="abstract" %}{% include cite.html id="mcnulty-2006" ex="abstract" %}{% include cite.html id="wilson-2012" ex="abstract" %}
 
@@ -127,7 +127,7 @@ Standard laboratory measurement reflects **intakes from the preceding 48–72 ho
 
 ### EGRAC: the reference functional test
 
-EGRAC (erythrocyte glutathione reductase activation coefficient) is the functional equivalent of the ETKAC test for other B vitamins. Its important limitations:{% include cite.html id="kcl-riboflavin-biomarkers" ex="egrac" %}
+EGRAC (erythrocyte glutathione reductase activation coefficient) is for riboflavin what the ETKAC test is for thiamine (B1). Its important limitations:{% include cite.html id="kcl-riboflavin-biomarkers" ex="egrac" %}
 
 - **Unusable** in people with G6PD deficiency (common in some African, Mediterranean, and Asian populations): this deficiency artificially increases the enzyme's affinity for FAD, giving a **falsely normal** result
 - **Lack of international standardization** of thresholds (IOM considers EGRAC <1.2 as acceptable, 1.2–1.4 as low, >1.4 as deficient, but these thresholds are contested)
@@ -165,13 +165,12 @@ Unlike some other nutrients, B2 does not yet have a major public-facing figure. 
 Riboflavin combines three rare properties: high safety (even at elevated doses), very low cost, and the potential for reversibility of sometimes debilitating symptoms. The bright yellow urine observed at high doses is a benign sign.
 
 For carriers of the MTHFR 677 TT polymorphism, correcting low B2 status can:
-- Normalise homocysteine without high-dose methylfolate
-- Reduce the cardiovascular risk associated with the polymorphism
-- Improve overall methylation (mood, cognition, detoxification)
+- Lower homocysteine, by 22% overall and by 40% in those with lower riboflavin status in the trial cited above{% include cite.html id="mcnulty-2006" ex="abstract" %}
+- Lower blood pressure{% include cite.html id="wilson-2012" ex="abstract" %}
 
 In a three-month trial in 55 people with migraine, **400 mg/day of riboflavin** was superior to placebo, with no serious side effects; it had not been compared with an established prophylactic drug.{% include cite.html id="schoenen-1998" ex="abstract" %}
 
-For people unknowingly carrying an MTHFR variant, or simply following a modern diet poor in dairy products and offal, **1.6 to 3 mg/day of riboflavin** can represent a significant metabolic shift.
+For people unknowingly carrying the TT genotype, or simply following a modern diet poor in dairy products and offal, **1.6 to 3 mg/day of riboflavin** can represent a significant metabolic shift.
 
 > *"A latent subclinical riboflavin deficiency can result in a significant clinical phenotype when combined with inborn genetic disturbances or environmental and physiological factors like infections, exercise, diet, aging and pregnancy."*
 > — Mosegaard and colleagues, *International Journal of Molecular Sciences*, 2020{% include cite.html id="mosegaard-2020" ex="abstract" %}

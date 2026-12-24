@@ -20,7 +20,7 @@ The same molecule is used across a very wide span of doses, and several words de
 
 Schedule matters as well as amount. In older women, a yearly oral high dose of vitamin D **"resulted in an increased risk of falls and fractures"**,{% include cite.html id="sanders-2010" ex="abstract" %} and the 2024 Endocrine Society guideline suggests, for nonpregnant people over fifty in whom vitamin D is indicated, **"daily administration of vitamin D, rather than intermittent use of high doses"**.{% include cite.html id="demay-2024" ex="abstract" %}
 
-Toxicity ceilings are real for some nutrients. The critique [Two Doses, One Molecule](/critique/two-doses-one-molecule/) grants this, and argues that the line between a "nutritional" and a "pharmacological" dose is drawn by who gives the dose more than by the physiology: hospital protocols for B12, thiamine, magnesium or iron routinely use doses far above the RDA to restore a depleted patient. [All Medicine Is Preventive](/definitions/all-medicine-is-preventive/) lists the same protocols.
+Toxicity ceilings are real for some nutrients. The critique [Two Doses, One Molecule](/critique/two-doses-one-molecule/) grants this, and argues that the line between a "nutritional" and a "pharmacological" dose is drawn by who gives the dose more than by the physiology: hospital protocols for B12, thiamine, vitamin D or iron routinely use doses far above the RDA to restore a depleted patient. [All Medicine Is Preventive](/definitions/all-medicine-is-preventive/) lists the same protocols.
 
 ### See also
 
