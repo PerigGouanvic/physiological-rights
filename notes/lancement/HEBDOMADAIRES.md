@@ -192,7 +192,7 @@ Attention : aucun vrai journal, aucun vrai nom. Le rythme fait l'humour : c'est 
 
 ## H9. Twelve Weeks (environ 45 s) · V8
 
-État : à faire.
+État : en cours, agent B.
 Page : `_critique/ai-mirror-medical-information-zinc.md`, l. 73. Source : `_sources/prasad-2020.md`, résumé (accès libre).
 
 1. (6) “Volunteers agree to eat very little zinc.”
@@ -236,7 +236,7 @@ Attention : la citation complète est « Individual tests should not be used in 
 
 ## H11. The Quiet Number (environ 50 s) · V61
 
-État : en cours, agent B.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h11-the-quiet-number/`.
 Page : `_rights/insulin.md`, l. 40 à 73. Source : `_sources/crofts-2016.md`, résumé.
 
 1. (6) “Blood sugar, normal. Year after year.”
