@@ -9,13 +9,9 @@
 
 # Ce qui touche au sens
 
-## 71. John reçoit 3 g d'oméga-3 par jour, sans mise en garde
+## 71. John et les oméga-3
 
-`_critique/john-68-a-model-case.md`
-
-Sécurité. À forte dose (essais à 4 g par jour), les oméga-3 augmentent un peu les cas de fibrillation auriculaire chez les personnes à risque cardiaque. La fiche Omega-3 le dit, la page de John non.
-
-> **Ajout :** At doses of this order, trials in people with cardiovascular risk found slightly more atrial fibrillation; the prescriber asked about it before starting.
+✅ Accepté par Perig le 24 décembre 2026, en ligne.
 
 ## 72. Benfotiamine : deux essais longs n'ont rien trouvé
 
