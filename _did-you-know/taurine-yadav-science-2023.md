@@ -19,7 +19,7 @@ last_revised: December 2026
 
 ## The claim, in the reference of interventional geroscience
 
-Vijay Yadav at Columbia University led an international team whose 2023 paper in *Science* is the most-cited recent work on a nutritional-intervention geroprotector. The paper's central finding is straightforward:
+Vijay Yadav at Columbia University led an international team whose 2023 paper in *Science* is the most-cited recent work on a nutritional-intervention geroprotector. The paper's central finding:
 
 > *"A reversal of this decline through taurine supplementation increased the health span (the period of healthy living) and life span in mice and health span in monkeys. Mechanistically, taurine reduced cellular senescence, protected against telomerase deficiency, suppressed mitochondrial dysfunction, decreased DNA damage, and attenuated inflammaging."*
 >
@@ -29,7 +29,7 @@ The specific numbers: **a median lifespan 10 to 12% longer**, in both sexes, sta
 
 ## The honest caveat
 
-In 2025, a National Institute on Aging analysis challenged the human biomarker claim: in the NIA cohort, blood taurine did not consistently fall with age (it rose or stayed flat),{% include cite.html id="fernandez-2025" ex="abstract" %}{% include cite.html id="eurekalert-taurine-2025" ex="blsa" %}{% include cite.html id="eurekalert-taurine-2025" ex="funding" %} which weakens the argument that low taurine is a marker of the aging state in humans. The animal intervention data are not affected by this. That taurine supplementation improves survival and healthspan in mice and healthspan in monkeys stands. Whether declining taurine is a driver of human aging, or whether taurine supplementation extends human lifespan, are separate questions the field has not resolved.
+In 2025, a National Institute on Aging analysis challenged the human biomarker claim: in the NIA cohort, blood taurine did not consistently fall with age (it rose or stayed flat),{% include cite.html id="fernandez-2025" ex="abstract" %}{% include cite.html id="eurekalert-taurine-2025" ex="blsa" %}{% include cite.html id="eurekalert-taurine-2025" ex="funding" %} which weakens the argument that low taurine is a marker of the aging state in humans. The animal intervention data are not affected by this. Whether declining taurine is a driver of human aging, or whether taurine supplementation extends human lifespan, are separate questions the field has not resolved.
 
 ## What is not measured, and what is not asked
 

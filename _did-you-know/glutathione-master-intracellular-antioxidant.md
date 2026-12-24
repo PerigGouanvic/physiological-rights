@@ -25,7 +25,7 @@ Its functions extend to drug detoxification (phase II conjugation), clearance of
 
 ## The dual role in cancer, honestly
 
-The glutathione story in cancer is where oversimplification is common and dangerous. The peer-reviewed picture is:
+The peer-reviewed picture is:
 
 - **In healthy cells**, glutathione is crucial for the removal and detoxification of carcinogens{% include cite.html id="balendiran-2004" ex="abstract" %}. Low intracellular GSH increases oxidative damage and mutagenesis{% include cite.html id="traverso-2013" ex="abstract" %}.
 - **In tumor cells**, elevated glutathione is associated with tumor progression and increased resistance to chemotherapeutic drugs{% include cite.html id="balendiran-2004" ex="abstract" %}. Cisplatin, for example, is conjugated to GSH and exported from the cell, and elevated GSH in tumor cells correlates with cisplatin resistance{% include cite.html id="traverso-2013" ex="cisplatin" %}.
@@ -34,7 +34,7 @@ The clinical implication is not "always supplement glutathione." It is: understa
 
 ## Why the ordinary blood panel does not measure it
 
-Serum glutathione is a small fraction of total body glutathione, most of which sits inside cells and cannot be sampled with a routine draw{% include cite.html id="forman-2009" ex="compartments" %}. Whole-blood GSH, red-cell GSH, and the GSH/GSSG ratio are measurable, but they require specialized handling and are not part of the standard panel. The upstream question of cysteine availability (from N-acetylcysteine, from dietary sulfur amino acids, from methionine transsulfuration) is likewise not part of the ordinary nutritional assessment. A patient can be systematically low on the raw material for the master intracellular antioxidant without any laboratory result flagging the deficit.
+Serum glutathione is a small fraction of total body glutathione, most of which sits inside cells and cannot be sampled with a routine draw{% include cite.html id="forman-2009" ex="compartments" %}. Whole-blood GSH, red-cell GSH, and the GSH/GSSG ratio are measurable, but they require specialized handling and are not part of the standard panel. The upstream question of cysteine availability (from N-acetylcysteine, from dietary sulfur amino acids, from methionine transsulfuration) is likewise not part of the ordinary nutritional assessment.
 
 ---
 

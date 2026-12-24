@@ -32,7 +32,7 @@ Five years earlier, a clinical review by Gerry Schwalfenberg and Stephen Genuis 
 
 ## What the numbers actually show
 
-In a 1990 study of patients treated for hypertension for at least six months, **80% showed abnormal retention of a magnesium load**, a sign of depletion, even though their serum magnesium was normal.{% include cite.html id="seelig-cb-1990" ex="abstract" %} In 104 patients admitted to an intensive cardiac care unit, **53% had low magnesium inside their blood cells, while only 7.7% had low serum magnesium**.{% include cite.html id="ryzen-1986" ex="abstract" %} In 1990, Whang and Ryder measured magnesium systematically in 1,033 samples sent for electrolyte analysis: physicians had requested the test for only 7% of them, and their requests caught **only 48 of the 487 cases of hypomagnesaemia**, about 10%.{% include cite.html id="whang-1990" ex="abstract" %} Physicians are not even looking.
+In a 1990 study of patients treated for hypertension for at least six months, **80% showed abnormal retention of a magnesium load**, a sign of depletion, even though their serum magnesium was normal.{% include cite.html id="seelig-cb-1990" ex="abstract" %} In 104 patients admitted to an intensive cardiac care unit, **53% had low magnesium inside their blood cells, while only 7.7% had low serum magnesium**.{% include cite.html id="ryzen-1986" ex="abstract" %} In 1990, Whang and Ryder measured magnesium systematically in 1,033 samples sent for electrolyte analysis: physicians had requested the test for only 7% of them, and their requests caught **only 48 of the 487 cases of hypomagnesaemia**, about 10%.{% include cite.html id="whang-1990" ex="abstract" %}
 
 ## The recommendation laboratories ignore
 

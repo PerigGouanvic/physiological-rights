@@ -29,7 +29,7 @@ The specific magnitudes: **odds ratio 0.48 for severe aortic calcification, rela
 
 ## The mechanism, in one sentence
 
-Matrix Gla Protein (MGP) is a small vitamin-K-dependent protein secreted by vascular smooth muscle cells that, when carboxylated by vitamin K, binds calcium and redirects it away from arterial walls.{% include cite.html id="theuwissen-2012" ex="abstract" %} Uncarboxylated MGP, which is what circulates in vitamin K2 deficiency, cannot bind calcium. The calcium then deposits where it should not.
+Matrix Gla Protein (MGP) is a small vitamin-K-dependent protein secreted by vascular smooth muscle cells that, when carboxylated by vitamin K, binds calcium and redirects it away from arterial walls.{% include cite.html id="theuwissen-2012" ex="abstract" %} Uncarboxylated MGP, which is what circulates in vitamin K2 deficiency, cannot bind calcium.
 
 ## What the standard fortification does
 

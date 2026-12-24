@@ -39,7 +39,7 @@ Vitamin E is a generic term for eight fat-soluble molecules divided into two sub
 | **Tocopherols** | α-tocopherol | β-tocopherol | γ-tocopherol | δ-tocopherol |
 | **Tocotrienols** | α-tocotrienol | β-tocotrienol | γ-tocotrienol | δ-tocotrienol |
 
-The key structural distinction: tocopherols have a saturated, rigid side chain; tocotrienols have an unsaturated chain with three double bonds, making them more mobile in cell membranes. This seemingly minor difference produces radically different biological behaviours.{% include cite.html id="sen-2006" ex="abstract" %}
+Tocopherols have a saturated, rigid side chain; tocotrienols have an unsaturated chain with three double bonds, making them more mobile in cell membranes. This seemingly minor difference produces radically different biological behaviours.{% include cite.html id="sen-2006" ex="abstract" %}
 
 The hepatic alpha-tocopherol transfer protein (α-TTP) is the central "gatekeeper" of vitamin E metabolism. This protein **preferentially selects** RRR-alpha-tocopherol (the natural form) and directs the other forms toward degradation and excretion.{% include cite.html id="ods-vitamin-e" ex="ttp" %}{% include cite.html id="lpi-vitamin-e" ex="ttp" %} It was this biological selectivity that led researchers, from the 1960s onward, to equate "vitamin E" with "alpha-tocopherol." But that equation, understandable at the time, is today a manifest scientific error.{% include cite.html id="sen-2006" ex="abstract" %}
 
@@ -55,7 +55,7 @@ Gamma-tocopherol is the quiet sibling with a unique skill the eldest lacks: it n
 
 Tocotrienols are the **acrobats** of the family: more agile, faster, able to reach membrane corners that tocopherols, too rigid, cannot access. Alpha-tocotrienol is the most potent neuroprotector in the entire family: it protects neurons at **nanomolar concentrations**, far lower than any concentration at which alpha-tocopherol has that effect.{% include cite.html id="sen-2000" ex="abstract" %}
 
-Here is the tragedy: medicine and industry decided that only the eldest mattered. Worse: by massively supplementing with the eldest, the gamma sibling is actively displaced from the body, driven down to 30–50% of its initial level. And no one measures tocotrienols.{% include cite.html id="handelman-1985" ex="abstract" %}
+Medicine and industry decided that only the eldest mattered. By massively supplementing with the eldest, the gamma sibling is actively displaced from the body, driven down to 30–50% of its initial level. And no one measures tocotrienols.{% include cite.html id="handelman-1985" ex="abstract" %}
 
 ---
 
@@ -67,7 +67,7 @@ In December 1922, **Herbert M. Evans** and **Katharine Scott Bishop** at the Uni
 
 ### 1936: Isolation and Naming
 
-Evans, with Oliver H. Emerson and Gladys Anderson Emerson, isolated the active compound from wheat germ. With the help of Greek professor George M. Calhoun, they named it **alpha-tocopherol**, from the Greek *tókos* (childbirth) and *phérein* (to carry): "the alcohol that carries childbirth." This poetic name would be paradoxically forgotten by modern medicine.
+Evans, with Oliver H. Emerson and Gladys Anderson Emerson, isolated the active compound from wheat germ. With the help of Greek professor George M. Calhoun, they named it **alpha-tocopherol**, from the Greek *tókos* (childbirth) and *phérein* (to carry): "the alcohol that carries childbirth."
 
 ### 1938: Synthesis and the Beginning of Confusion
 
@@ -87,11 +87,11 @@ The trial was stopped early in 2008: no benefit observed. Worse: the extended fo
 
 The study used the synthetic form (dl-alpha) at a high dose (400 IU), **without gamma-tocopherol, without delta-tocopherol, and without any tocotrienols**. Yet it was already documented since 1985 that alpha-tocopherol supplementation **lowers plasma gamma-tocopherol to 30–50% of its initial level**. And a Johns Hopkins study (Helzlsouer and colleagues, 2000) had shown that men with the highest gamma-tocopherol levels had a **fivefold reduction** in prostate cancer risk, and that the protective associations of selenium and alpha-tocopherol appeared only when gamma-tocopherol was also high.{% include cite.html id="handelman-1985" ex="abstract" %}{% include cite.html id="helzlsouer-2000" ex="abstract" %}
 
-In other words: SELECT administered the wrong form, at the wrong dose, without the necessary cofactors, while actively depleting the probably protective form (gamma), and then concluded that "vitamin E doesn't work." The Johns Hopkins authors had drawn the conclusion themselves, in 2000, before SELECT began enrolling: *"The use of combined alpha- and gamma- tocopherol supplements should be considered in upcoming prostate cancer prevention trials."*{% include cite.html id="helzlsouer-2000" ex="abstract" %}
+The Johns Hopkins authors had drawn the conclusion themselves, in 2000, before SELECT began enrolling: *"The use of combined alpha- and gamma- tocopherol supplements should be considered in upcoming prostate cancer prevention trials."*{% include cite.html id="helzlsouer-2000" ex="abstract" %}
 
 > *"The researchers who designed a study using only high-dose synthetic alpha tocopherol depleted plasma gamma tocopherol levels and consequently, DNA damage from reactive nitrogen species. This costly study was designed to fail from the outset."* — *Life Extension* magazine (published by a supplement company), 2012
 
-This erroneous conclusion had a devastating effect on public and medical perception of vitamin E, suppressing research on the other forms for more than a decade.
+The erroneous conclusion that "vitamin E doesn't work" had a devastating effect on public and medical perception of vitamin E, suppressing research on the other forms for more than a decade.
 
 ---
 
@@ -107,15 +107,13 @@ CDC/NHANES data (2003–2006), analysed by researchers from DSM, a vitamin manuf
 | 31–50 years | **81%** | 54% |
 | 51+ years | **71%** | 29% |
 
-These figures are staggering. Even among supplement users, **more than half of adults under 50** do not reach the adequacy threshold. In children, a 2023 narrative review found the highest prevalence of vitamin E deficiency in **North America and Brazil**, and the lowest in Asia, not the geography orthodoxy would predict.{% include cite.html id="lobo-2023" ex="abstract" %}
+Even among supplement users, **more than half of adults under 50** do not reach the adequacy threshold. In children, a 2023 narrative review found the highest prevalence of vitamin E deficiency in **North America and Brazil**, and the lowest in Asia, not the geography orthodoxy would predict.{% include cite.html id="lobo-2023" ex="abstract" %}
 
 ### What Authorities Say
 
 The standard references maintain that clinical vitamin E deficiency is "rare" in developed countries outside fat malabsorption syndromes. McBurney's own analysis puts frank deficiency at about 1% of the population.{% include cite.html id="mcburney-2015" ex="abstract" %}
 
 ### The Conceptual Gap
-
-The problem is twofold:
 
 1. **The definition of "deficiency" is too narrow.** The clinical deficiency threshold (< 5 mcg/mL or < 12 µmol/L) captures only frank cases with manifest neuropathy and haemolysis. The adequacy threshold (30 µmol/L), associated with lowest mortality risk in the ATBC study, is much higher, and most of the population sits between the two, deficient by the adequacy threshold, in a zone that nobody monitors.{% include cite.html id="mcburney-2015" ex="abstract" %}{% include cite.html id="wright-2006" ex="abstract" %}
 
@@ -142,8 +140,6 @@ No standard panel measures:
 - **Delta-tocopherol**, the most active of the tocopherols in triggering apoptosis in certain tumour models{% include cite.html id="li-2011" ex="abstract" %}
 - **Tocotrienols** (alpha, gamma, delta): neuroprotective, cardioprotective, anticancer{% include cite.html id="sen-2006" ex="abstract" %}{% include cite.html id="aggarwal-2019" ex="delta" %}
 - **Urinary metabolites** (α-CEHC), which could serve as functional biomarkers but have not been broadly studied{% include cite.html id="traber-2014" ex="assessment" %}
-
-Medicine measures one family member and concludes that "everything is fine", while the other seven members could be absent or depleted without any alarm sounding.
 
 ---
 
@@ -173,13 +169,13 @@ Its specific properties, absent in alpha-tocopherol:
 - **PPAR-γ receptor activation**: anticancer effects documented on colon and prostate cancers
 - **Apoptosis induction** in breast, colon, lung, and prostate cancer cells
 
-The Johns Hopkins study remains the most striking result: men with the highest plasma gamma-tocopherol levels had a **fivefold reduction in prostate cancer risk**, and the protective associations of selenium and alpha-tocopherol appeared only when gamma-tocopherol was high. This result, published before SELECT began, should have guided the trial's design. It did not.{% include cite.html id="helzlsouer-2000" ex="abstract" %}
+In the Johns Hopkins study, men with the highest plasma gamma-tocopherol levels had a **fivefold reduction in prostate cancer risk**.{% include cite.html id="helzlsouer-2000" ex="abstract" %}
 
 ### The Paradox of Isolated Alpha Supplementation
 
 Data from 1985, confirmed by subsequent studies, show that alpha-tocopherol supplementation alone **actively lowers** plasma gamma- and beta-tocopherol levels. In healthy volunteers taking 1,200 IU of synthetic alpha-tocopherol for 8 weeks, gamma-tocopherol fell to **30–50% of baseline values**.{% include cite.html id="handelman-1985" ex="abstract" %}
 
-In practice, this means that millions of people taking an "alpha-tocopherol only" vitamin E supplement are **actively depriving themselves** of gamma-tocopherol's protection, an effect never mentioned on labels and rarely raised by healthcare professionals.
+Millions of people taking an "alpha-tocopherol only" vitamin E supplement are **actively depriving themselves** of gamma-tocopherol's protection, an effect never mentioned on labels and rarely raised by healthcare professionals.
 
 ---
 
@@ -217,7 +213,7 @@ Tocotrienols inhibit **HMG-CoA reductase** (the statin target enzyme) by a disti
 ## The Conceptual Problem: Why We Start Behind Even Before Speaking
 
 **Layer 1: The name is misleading.**
-"Vitamin E" designates eight molecules. Saying "I take vitamin E" is as imprecise as saying "I take an antibiotic" without specifying which one. Everyone (doctors, patients, authorities, industry) uses the term in the singular. The conversation starts on the wrong foot from the first syllable.
+"Vitamin E" designates eight molecules. Saying "I take vitamin E" is as imprecise as saying "I take an antibiotic" without specifying which one. Everyone (doctors, patients, authorities, industry) uses the term in the singular.
 
 **Layer 2: The standard supplement is the wrong one.**
 Most supplements contain **dl-alpha-tocopheryl acetate**: synthetic form (8 stereoisomers, only four maintained in the body), alpha only (excluding gamma, delta, and all tocotrienols), and in acetate form (requiring intestinal conversion to become active). Taking this supplement is like hiring an orchestra of 8 musicians where 4 barely play.{% include cite.html id="ods-vitamin-e" ex="stereoisomers" %}{% include cite.html id="lpi-vitamin-e" ex="forms" %}
@@ -282,7 +278,7 @@ RDAs are expressed solely in mg of alpha-tocopherol. Tocotrienols, gamma- and de
 - Fund population surveys measuring the complete vitamin E spectrum
 - Develop and validate functional biomarkers (urinary metabolites, membrane markers) as has been done for vitamin D (25-OH) and omega-3 (erythrocyte index){% include cite.html id="traber-2014" ex="assessment" %}
 
-Vitamin E is not a nutrient that science has fully explored. It is a nutrient of which science has explored only **one eighth of the territory**, and concluded, on the basis of that partial exploration, that the rest did not exist. Biological complexity does not disappear when we refuse to measure it. It simply manifests as "unexplained" diseases.
+Science has explored only **one eighth of the territory** of vitamin E, and concluded, on the basis of that partial exploration, that the rest did not exist. Biological complexity does not disappear when we refuse to measure it. It simply manifests as "unexplained" diseases.
 
 Access to the full family (mixed tocopherols and tocotrienols), to a measurement that names gamma-tocopherol rather than only alpha, and to a recommendation that reflects the biology of eight molecules rather than one: this is a right in the sense [this resource uses the word](/definitions/physiological-rights/).
 

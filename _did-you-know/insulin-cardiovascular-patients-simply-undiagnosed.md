@@ -19,7 +19,7 @@ last_revised: December 2026
 
 ## The claim, in the words of the pathologist who measured 14,384 curves
 
-Joseph R. Kraft was chief of the department of clinical pathology and nuclear medicine at St Joseph's Hospital in Chicago.{% include cite.html id="kraft-about" ex="chair" %} Over four decades he performed and interpreted 14,384 glucose-tolerance tests with paired insulin curves,{% include cite.html id="kraft-about" ex="count" %} and classified the responses into five patterns{% include cite.html id="dinicolantonio-2017-insulin" ex="patterns" %}. Patterns II through IV are hyperinsulinemic while glucose remains normal{% include cite.html id="crofts-2016" ex="abstract" %}, and are invisible to the standard fasting glucose and HbA1c that ordinary medicine relies on. In his 2008 book *Diabetes Epidemic and You*, Kraft wrote the sentence that summarizes his career:
+Joseph R. Kraft was chief of the department of clinical pathology and nuclear medicine at St Joseph's Hospital in Chicago.{% include cite.html id="kraft-about" ex="chair" %} Over four decades he performed and interpreted 14,384 glucose-tolerance tests with paired insulin curves,{% include cite.html id="kraft-about" ex="count" %} and classified the responses into five patterns{% include cite.html id="dinicolantonio-2017-insulin" ex="patterns" %}. Patterns II through IV are hyperinsulinemic while glucose remains normal{% include cite.html id="crofts-2016" ex="abstract" %}, and are invisible to the standard fasting glucose and HbA1c that ordinary medicine relies on. In his 2008 book *Diabetes Epidemic and You*, Kraft wrote:
 
 > *"Those with cardiovascular disease not identified with diabetes are simply undiagnosed."*{% include cite.html id="kraft-book-site" ex="undiagnosed" %}
 >
@@ -31,7 +31,7 @@ Fasting insulin is a routine assay in research laboratories. The gold standard f
 
 ## Why the continuous glucose monitor cannot rescue this
 
-A person can wear a continuous glucose monitor for a month, see a well-behaved glucose trace, and remain in an advanced hyperinsulinemic state. The compensatory phase of insulin resistance is defined by hyperinsulinemic responses that still hold glucose in a normal range. Measuring glucose cannot see what is holding glucose in range. The compass for that is insulin.
+A person can wear a continuous glucose monitor for a month, see a well-behaved glucose trace, and remain in an advanced hyperinsulinemic state. The compensatory phase of insulin resistance is defined by hyperinsulinemic responses that still hold glucose in a normal range. Measuring glucose cannot see what is holding glucose in range.
 
 ---
 

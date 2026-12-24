@@ -26,11 +26,11 @@ Michael Auerbach has treated patients with intravenous iron in Baltimore across 
 
 The *Lancet* seminar on iron deficiency says the same in five words of its own: impairments "can occur in the absence of anaemia."{% include cite.html id="pasricha-2021" ex="abstract" %}
 
-And it is not only an opinion. In randomised trials of non-anaemic women with low ferritin, fatigue fell more with iron than with placebo, most clearly in those whose ferritin was lowest.{% include cite.html id="verdon-2003" ex="abstract" %}{% include cite.html id="vaucher-2012" ex="abstract" %}{% include cite.html id="krayenbuehl-2011" ex="abstract" %}
+In randomised trials of non-anaemic women with low ferritin, fatigue fell more with iron than with placebo, most clearly in those whose ferritin was lowest.{% include cite.html id="verdon-2003" ex="abstract" %}{% include cite.html id="vaucher-2012" ex="abstract" %}{% include cite.html id="krayenbuehl-2011" ex="abstract" %}
 
 ## What the woman receives instead
 
-The typical clinical trajectory of a menstruating woman with symptomatic iron deficiency without anaemia is well-mapped. She receives sleep-hygiene advice for the fatigue. She receives an SSRI for what is characterized as functional fatigue in a young mother. She receives a beta-blocker for palpitations. She receives reassurance that her haemoglobin is normal. She does not receive a ferritin measurement. If she does, her ferritin at 24 μg/L is flagged as normal against a reference range that begins at 10 or 15.
+A menstruating woman with symptomatic iron deficiency without anaemia typically receives sleep-hygiene advice for the fatigue, an SSRI for what is characterized as functional fatigue in a young mother, a beta-blocker for palpitations, and reassurance that her haemoglobin is normal. She does not receive a ferritin measurement. If she does, her ferritin at 24 μg/L is flagged as normal against a reference range that begins at 10 or 15.
 
 ## The reference range is calibrated on a depleted population
 

@@ -21,7 +21,7 @@ description: "The chemical imbalance you were told causes depression was a hoax.
 
 ## The claim, in the words of the umbrella review that ended the paradigm
 
-Joanna Moncrieff, Ruth E. Cooper, Tom Stockmann, Simone Amendola, Michael P. Hengartner, and Mark A. Horowitz published in *Molecular Psychiatry* in July 2022 the systematic umbrella review that closed the file on the serotonin theory of depression. Their conclusion is direct:
+Joanna Moncrieff, Ruth E. Cooper, Tom Stockmann, Simone Amendola, Michael P. Hengartner, and Mark A. Horowitz published in *Molecular Psychiatry* in July 2022 the systematic umbrella review that closed the file on the serotonin theory of depression:
 
 > *"Our comprehensive review of the major strands of research on serotonin shows there is no convincing evidence that depression is associated with, or caused by, lower serotonin concentrations or activity."*
 >
@@ -46,7 +46,7 @@ Patients with depression, anxiety, and bipolar disorder show a high prevalence o
 
 ## What the psychiatric visit currently produces
 
-A depressed patient in a standard consultation in 2026 receives a diagnostic label, a screening rating scale, and a prescription for a drug named after the neurotransmitter whose alleged imbalance was retired by peer-reviewed umbrella review three years earlier. They do not receive an omega-3 index, a red-cell folate, a holotranscobalamin, a red-cell magnesium, or a serum vitamin D. The chemical imbalances that would be actionable are not measured. The chemical imbalance the prescription addresses was not there to begin with.
+A depressed patient in a standard consultation in 2026 receives a diagnostic label, a screening rating scale, and a prescription for a drug named after the neurotransmitter whose alleged imbalance was retired by peer-reviewed umbrella review three years earlier. They do not receive an omega-3 index, a red-cell folate, a holotranscobalamin, a red-cell magnesium, or a serum vitamin D. The chemical imbalance the prescription addresses was not there to begin with.
 
 ---
 

@@ -27,7 +27,7 @@ The physician-scientist who named the progressive loss of muscle mass with aging
 
 ## Nearly forty years, one instrument, no reading
 
-The measurement is not exotic. The same DEXA scan reimbursed in most jurisdictions for the diagnosis of osteoporosis produces, simultaneously, a lean-tissue output. That output is technically free at the point of measurement. In the routine primary care of a person in their fifties or sixties, it is not requested, not interpreted, and not communicated to the patient. Grip strength, measured routinely in occupational therapy and in geriatric assessment, is almost never measured in primary care. Bio-impedance is present in most commercial gyms and in almost no clinics.
+The same DEXA scan reimbursed in most jurisdictions for the diagnosis of osteoporosis produces, simultaneously, a lean-tissue output. In the routine primary care of a person in their fifties or sixties, that output is not requested, not interpreted, and not communicated to the patient. Grip strength, measured routinely in occupational therapy and in geriatric assessment, is almost never measured in primary care. Bio-impedance is present in most commercial gyms and in almost no clinics.
 
 The term *sarcopenia* has entered international clinical consensus. The routine physical examination has not changed.
 

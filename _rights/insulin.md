@@ -30,11 +30,11 @@ title: Right to Measure Insulin
 
 ## The hormone medicine looks past
 
-Insulin is the master anabolic hormone of the human body. It gates the entry of glucose into cells, directs the storage of fat, restrains the breakdown of adipose tissue, activates the mTOR pathway that governs cellular growth, modulates sodium retention in the kidney, and shapes the endothelial biology of every artery. When its signalling is deranged, the derangement does not stay in one organ. It shows up as hypertension, dyslipidemia, central adiposity, non-alcoholic fatty liver disease, polycystic ovary syndrome, reactive hypoglycemia, cognitive dysfunction, and eventually type 2 diabetes. The list is not a coincidence. It is the clinical signature of a single upstream event: **chronic hyperinsulinemia**.
+Insulin is the master anabolic hormone of the human body. It gates the entry of glucose into cells, directs the storage of fat, restrains the breakdown of adipose tissue, activates the mTOR pathway that governs cellular growth, modulates sodium retention in the kidney, and shapes the endothelial biology of every artery. When its signalling is deranged, the derangement does not stay in one organ. It shows up as hypertension, dyslipidemia, central adiposity, non-alcoholic fatty liver disease, polycystic ovary syndrome, reactive hypoglycemia, cognitive dysfunction, and eventually type 2 diabetes. The list is the clinical signature of a single upstream event: **chronic hyperinsulinemia**.
 
-For a hormone with this reach, medical routine measures insulin astonishingly little. A person can accumulate a full complement of insulin-resistance markers over twenty years, be treated in parallel for hypertension, high triglycerides, and abdominal weight, and never have their insulin measured once. The variable at the centre of the pathology is, in the ordinary clinical encounter, invisible.
+A person can accumulate a full complement of insulin-resistance markers over twenty years, be treated in parallel for hypertension, high triglycerides, and abdominal weight, and never have their insulin measured once.
 
-This is not a knowledge gap in the research literature. Kraft published in **1975**{% include cite.html id="dinicolantonio-2017-kraft" ex="kraft-1975" %}. Reaven named the syndrome in **1988**{% include cite.html id="reaven-1988" ex="abstract" %}{% include cite.html id="syndrome-x-tribute-2020" ex="syndrome-x" %}. DeFronzo formalised the clamp technique in **1979**{% include cite.html id="defronzo-1979" ex="abstract" %} and gave the ADA's Lilly Lecture on the pathogenesis of type 2 diabetes in **1987**{% include cite.html id="defronzo-1988" ex="title" %}. The mechanistic work of Shulman and Petersen at Yale on intramyocellular lipid and mitochondrial dysfunction dates from the late 1990s. The pathophysiology has been mapped in detail for four decades. What has not caught up is the clinic.
+Kraft published in **1975**{% include cite.html id="dinicolantonio-2017-kraft" ex="kraft-1975" %}. Reaven named the syndrome in **1988**{% include cite.html id="reaven-1988" ex="abstract" %}{% include cite.html id="syndrome-x-tribute-2020" ex="syndrome-x" %}. DeFronzo formalised the clamp technique in **1979**{% include cite.html id="defronzo-1979" ex="abstract" %} and gave the ADA's Lilly Lecture on the pathogenesis of type 2 diabetes in **1987**{% include cite.html id="defronzo-1988" ex="title" %}. The mechanistic work of Shulman and Petersen at Yale on intramyocellular lipid and mitochondrial dysfunction dates from the late 1990s. The pathophysiology has been mapped in detail for four decades.
 
 ---
 
@@ -42,7 +42,7 @@ This is not a knowledge gap in the research literature. Kraft published in **197
 
 **Joseph R. Kraft**, a pathologist at St. Joseph Hospital in Chicago, performed, from the 1970s to the 1990s, **thousands of oral glucose tolerance tests with concurrent insulin measurement**{% include cite.html id="crofts-2016" ex="abstract" %}. Where the standard OGTT reads only glucose and delivers a binary verdict of "normal" or "diabetic," Kraft's five patterns read the insulin dynamic. Pattern I is the physiological response: modest rise, timely fall. Patterns II, III, and IV are progressive hyperinsulinemic responses in which glucose still looks acceptable while insulin secretion is escalating catastrophically. Pattern V is frank insulin deficiency.
 
-The finding is blunt: in a re-analysis of his data of which Kraft is a co-author, **about half of the people with normal glucose tolerance (2 079 of 4 185) already had hyperinsulinaemia**{% include cite.html id="crofts-2016" ex="abstract" %}. In his own formulation, cardiovascular disease without a diabetes diagnosis is not the absence of diabetes. It is undiagnosed diabetes, caught on the glucose axis alone, missed on the insulin axis where the dysfunction had been visible for years.
+In a re-analysis of his data of which Kraft is a co-author, **about half of the people with normal glucose tolerance (2 079 of 4 185) already had hyperinsulinaemia**{% include cite.html id="crofts-2016" ex="abstract" %}. In his own formulation, cardiovascular disease without a diabetes diagnosis is undiagnosed diabetes, caught on the glucose axis alone, missed on the insulin axis where the dysfunction had been visible for years.
 
 **Gerald M. Reaven** (1928–2018), of Stanford, delivered the **Banting Lecture** in **1988** and introduced the concept of **Syndrome X**: the clustering of insulin resistance, compensatory hyperinsulinemia, glucose intolerance, elevated VLDL triglycerides, reduced HDL cholesterol, and hypertension{% include cite.html id="reaven-1988" ex="abstract" %}{% include cite.html id="syndrome-x-tribute-2020" ex="syndrome-x" %}. He argued, correctly and decades ahead of guidelines, that these were not five diseases but one, and that insulin resistance was the shared upstream driver.
 
@@ -56,7 +56,7 @@ The finding is blunt: in a re-analysis of his data of which Kraft is a co-author
 
 **Ivor Cummins**, an engineer turned public science communicator, has popularised the **triglyceride-to-HDL ratio** as the most accessible proxy for insulin resistance available on a routine lipid panel, and has documented in detail the gap between what the research literature knows and what the ordinary clinical encounter delivers.
 
-Four decades. Five researchers of first rank. A pattern that repeats in every developed and every developing country. And a laboratory panel that still, in 2026, does not contain a fasting insulin as a default line.
+The laboratory panel still, in 2026, does not contain a fasting insulin as a default line.
 
 ---
 
@@ -64,9 +64,9 @@ Four decades. Five researchers of first rank. A pattern that repeats in every de
 
 ### Glucose is defended, insulin pays for the defence
 
-Blood glucose is one of the most tightly regulated variables in human physiology. The pancreas, the liver, the adrenal glands, and the sympathetic nervous system cooperate to keep it within a narrow band around 70 to 100 mg/dL fasting. That regulation is not a sign that the metabolic system is healthy. It is a sign that the metabolic system is working, at whatever cost, to keep glucose in range.
+Blood glucose is one of the most tightly regulated variables in human physiology. The pancreas, the liver, the adrenal glands, and the sympathetic nervous system cooperate to keep it within a narrow band around 70 to 100 mg/dL fasting. That regulation is a sign that the metabolic system is working, at whatever cost, to keep glucose in range.
 
-When a person's peripheral tissues become resistant to insulin, glucose disposal into skeletal muscle is impaired, and in the adipose tissue insulin fails to restrain lipolysis, releasing free fatty acids that in turn feed back on muscle resistance. The pancreatic beta cells respond by secreting more insulin. If the compensation is adequate, blood glucose stays normal. The person is, at that point, **profoundly insulin-resistant with a normal fasting glucose**. This state can persist for years, even decades. It is the state Kraft's patterns II, III, and IV describe. It is invisible to any test that reads only glucose.
+When a person's peripheral tissues become resistant to insulin, glucose disposal into skeletal muscle is impaired, and in the adipose tissue insulin fails to restrain lipolysis, releasing free fatty acids that in turn feed back on muscle resistance. The pancreatic beta cells respond by secreting more insulin. If the compensation is adequate, blood glucose stays normal. The person is, at that point, **profoundly insulin-resistant with a normal fasting glucose**. This state, which Kraft's patterns II, III, and IV describe, can persist for years, even decades.
 
 Glucose, in this state, is what one might call **tightly (dys)regulated**: held in range by an increasingly desperate insulin secretion whose cost is written on every other organ. To read glucose alone and pronounce the metabolism healthy is to read the fuel gauge of a burning engine.
 
@@ -81,17 +81,17 @@ Each of these omissions has a specific consequence:
 - **No post-load insulin** means Kraft's patterns cannot be identified even in a person who is given an OGTT for glucose alone.
 - **No C-peptide** means the distinction between endogenous insulin production and injected insulin cannot be made in ambiguous cases.
 
-The clinical consequence is that insulin resistance is diagnosed, when it is diagnosed at all, only after it has produced its complications. Hypertension, dyslipidemia, and central adiposity are treated as three separate diseases with three separate prescriptions, when they are one disease that a single measurement would name. See *[Calibrated for Nothing](/critique/calibrated-for-nothing/)* on the general architecture of this failure, and [Potassium](/rights/potassium/#a-false-negative-by-construction) for the parallel case in which a homeostatically defended serum value hides a systemic derangement.
+Insulin resistance is diagnosed, when it is diagnosed at all, only after it has produced its complications. Hypertension, dyslipidemia, and central adiposity are treated as three separate diseases with three separate prescriptions, when they are one disease that a single measurement would name. See *[Calibrated for Nothing](/critique/calibrated-for-nothing/)* on the general architecture of this failure, and [Potassium](/rights/potassium/#a-false-negative-by-construction) for the parallel case in which a homeostatically defended serum value hides a systemic derangement.
 
 ### What triglycerides and HDL can tell in the meantime
 
-For a person whose ordinary panel does not include insulin, the **triglyceride-to-HDL ratio** provides a practical proxy, as do triglycerides alone. In overweight adults without diabetes, the optimal cut-point was **3.0** in conventional US units (mg/dL), given as **1.8** in SI units, with a sensitivity of 64 % and a specificity of 68 %{% include cite.html id="mclaughlin-2003" ex="abstract" %}. The proxy is not universal: in African Americans the ratio did not identify insulin resistance, where fasting insulin did{% include cite.html id="sumner-2005" ex="abstract" %}. This is not a substitute for a fasting insulin. It is what a person can extract from the panel they are already given.
+For a person whose ordinary panel does not include insulin, the **triglyceride-to-HDL ratio** provides a practical proxy, as do triglycerides alone. In overweight adults without diabetes, the optimal cut-point was **3.0** in conventional US units (mg/dL), given as **1.8** in SI units, with a sensitivity of 64 % and a specificity of 68 %{% include cite.html id="mclaughlin-2003" ex="abstract" %}. The proxy is not universal: in African Americans the ratio did not identify insulin resistance, where fasting insulin did{% include cite.html id="sumner-2005" ex="abstract" %}. This is not a substitute for a fasting insulin, only what a person can extract from the panel they are already given.
 
 ---
 
 ## The syndrome that speaks and the panel that does not listen
 
-Hyperinsulinemia advertises itself. The set of symptoms and signs commonly present, individually or in combination, in a person with clinically significant insulin resistance is well characterised in the literature:
+The set of symptoms and signs commonly present, individually or in combination, in a person with clinically significant insulin resistance is well characterised in the literature:
 
 - **Central adiposity**, particularly a waist circumference disproportionate to overall body mass.
 - **Hypertension**, often resistant to lifestyle intervention that does not address insulin directly.
@@ -114,23 +114,23 @@ Even when the diagnosis is made, or strongly suspected, the absence of routine i
 
 Consider a person who reduces carbohydrate intake to address suspected insulin resistance. Some fraction of the population responds robustly to a moderate reduction (say, 100 g of carbohydrate per day) with meaningful weight loss and symptomatic improvement. Another fraction requires substantially deeper restriction, or the addition of intermittent fasting, or exercise interventions, before insulin secretion falls enough to unlock adipose tissue. A third fraction may respond only after months, as intramyocellular lipid is metabolised and mitochondrial function partially restored.
 
-Without insulin measurement, none of these three groups can distinguish itself. A person who plateaus after modest initial weight loss cannot know whether the intervention needs to be intensified, whether a longer time horizon is required, or whether an entirely different lever should be pulled. The instrument that would tell them is the fasting insulin, the HOMA-IR, or the post-meal insulin dynamic. They do not have it.
+Without insulin measurement, a person who plateaus after modest initial weight loss cannot know whether the intervention needs to be intensified, whether a longer time horizon is required, or whether an entirely different lever should be pulled.
 
-The clinical consequence, played out at population scale, is a systematic misattribution of intervention failure to willpower. A person who abandons a low-carbohydrate regimen at a plateau is not evidencing a lack of discipline. They are responding rationally to an instrument that gives no signal. The compass is missing. See *[The Invisible Medical Emergency](/editorials/the-invisible-medical-emergency/)* on the parallel structural neglect of chronic derangements that produce no named disease.
+The clinical consequence, played out at population scale, is a systematic misattribution of intervention failure to willpower. A person who abandons a low-carbohydrate regimen at a plateau is responding rationally to an instrument that gives no signal. See *[The Invisible Medical Emergency](/editorials/the-invisible-medical-emergency/)* on the parallel structural neglect of chronic derangements that produce no named disease.
 
 ---
 
 ## The invisible evidence base
 
-The absence of routine insulin measurement produces a third consequence, structurally more severe than the first two. It systematically distorts the evidence base for insulin-sensitising interventions.
+The absence of routine insulin measurement also systematically distorts the evidence base for insulin-sensitising interventions.
 
 Because glucose is defended by insulin, an intervention that lowers insulin without moving glucose looks, under standard measurement, like a null result. An intervention that improves subjective wellbeing without moving weight or fasting glucose is classified as placebo. An intervention that partially restores mitochondrial function in skeletal muscle produces no signal on any variable measured in a routine trial.
 
-The population of insulin-sensitising interventions is therefore **systematically under-recognised**, not because these interventions fail, but because they operate on the variable that is not measured. This is a claim about the epistemology of nutritional and lifestyle research, not about any specific substance. The tools of measurement shape the evidence base. Substances and practices that would show effect on insulin but not on glucose have been sifted out of view by the simple fact that no one looked at the right place.
+The population of insulin-sensitising interventions is therefore **systematically under-recognised**. This is a claim about the epistemology of nutritional and lifestyle research, not about any specific substance.
 
-Interventions of mechanistic interest that would benefit from direct insulin measurement include: sustained caloric or carbohydrate restriction; time-restricted eating; resistance and high-intensity exercise; adequate magnesium status (see *[Right to Adequate Magnesium Levels](/rights/magnesium/)*); thiamine and its derivatives, particularly benfotiamine (see *[Right to Adequate Thiamine (B1) Status](/rights/thiamine-b1/)*); alpha-lipoic acid; berberine; inositol (myo- and D-chiro-); mitochondrial cofactors including CoQ10 (see *[Right to Adequate Coenzyme Q10 Status](/rights/coenzyme-q10/)*); vitamin D repletion; adequate sleep architecture. The claim is not that each of these is proven to sensitise insulin in every individual. The claim is that the population-scale test that would distinguish which of them works, for whom, and at what dose, cannot be run under a regime that does not measure insulin.
+Interventions of mechanistic interest that would benefit from direct insulin measurement include: sustained caloric or carbohydrate restriction; time-restricted eating; resistance and high-intensity exercise; adequate magnesium status (see *[Right to Adequate Magnesium Levels](/rights/magnesium/)*); thiamine and its derivatives, particularly benfotiamine (see *[Right to Adequate Thiamine (B1) Status](/rights/thiamine-b1/)*); alpha-lipoic acid; berberine; inositol (myo- and D-chiro-); mitochondrial cofactors including CoQ10 (see *[Right to Adequate Coenzyme Q10 Status](/rights/coenzyme-q10/)*); vitamin D repletion; adequate sleep architecture. The claim is not that each of these is proven to sensitise insulin in every individual, but that the population-scale test that would distinguish which of them works, for whom, and at what dose, cannot be run under a regime that does not measure insulin.
 
-This is a critical parallel of *[Behind Every Test, an Industry](/critique/behind-every-test-an-industry/)*, read in reverse. Where an industry exists behind a test, the test enters routine practice. Where no industry exists behind a measurement, even a mature, cheap, mechanistically central measurement remains out of routine, and the interventions that would show their value on that measurement remain in the shadow.
+This is a critical parallel of *[Behind Every Test, an Industry](/critique/behind-every-test-an-industry/)*, read in reverse. Where an industry exists behind a test, the test enters routine practice. Where no industry exists behind a measurement, even a mature, cheap, mechanistically central measurement remains out of routine.
 
 ---
 
@@ -140,21 +140,19 @@ Insulin is measured by enzyme-linked immunosorbent assay (ELISA), a mature labor
 
 **Dried blood spot (DBS)** collection, in use since the 1960s for newborn screening (the Guthrie test for phenylketonuria, congenital hypothyroidism, and other conditions), has been validated for insulin: in a study that went on to test some 13 000 children, agreement between paired blood spots and serum was 0.90, and the insulin in the spots was stable for a week at 30 °C{% include cite.html id="martin-2012" ex="abstract" %}. **Capillary micro-sampling devices** (Tasso, Mitra, and their generation) are already in use in telemedicine for a range of analytes and could be adapted to insulin with no fundamental technical innovation required.
 
-A ten-sample home-collected insulin panel, mailed to a central laboratory, is realisable with the technology of the 1990s. It is not offered as a routine consumer product in essentially any jurisdiction. The blockage is not physical. It is:
+A ten-sample home-collected insulin panel, mailed to a central laboratory, is realisable with the technology of the 1990s. It is not offered as a routine consumer product in essentially any jurisdiction. The blockage is:
 
 1. **Prescription gating.** In most jurisdictions, an insulin assay requires a physician order. A few direct-to-consumer laboratories sell a single fasting value, with the order supplied{% include cite.html id="walkinlab-insulin" ex="test" %} or on a mailed blood-spot card{% include cite.html id="zrt-blood-spot-kit" ex="kit" %}.
 2. **The absence of a commercial actor.** The pharmaceutical and device industries built around insulin exist for the treatment of established diabetes, not for the detection of pre-diabetic hyperinsulinemia. There is no drug tied to a fasting insulin measurement in the general population, no glucose meter analogue for insulin, no lobbying voice that pushes for the test to be routine.
 3. **The absence of a continuous sensor.** Unlike glucose, insulin has no wearable continuous sensor. Research toward one is active, and a 2023 review still lists what stands in the way of a commercial product{% include cite.html id="psoma-2023" ex="abstract" %}. This is a genuine technological limitation, but it is a limitation on continuous monitoring, not on intermittent measurement.
 
-The measurement that would change the clinical picture is not the one that requires the future. It is the one that already exists and has never been extended to the population that needs it.
-
 ---
 
 ## The CGM precedent
 
-Continuous glucose monitoring provides the operative precedent. Developed in research settings in the 1990s, prescribed for insulin-dependent diabetes from the 2000s, gated behind a physician order in most jurisdictions through the early 2020s, and released **over-the-counter in the United States in 2024**, for adults who do not use insulin, under the Stelo (Dexcom{% include cite.html id="fda-stelo-2024" ex="otc" %}) and Lingo (Abbott) product lines, the CGM traces the arc of a metabolic measurement moving from research through prescription to direct availability.
+Developed in research settings in the 1990s, prescribed for insulin-dependent diabetes from the 2000s, gated behind a physician order in most jurisdictions through the early 2020s, and released **over-the-counter in the United States in 2024**, for adults who do not use insulin, under the Stelo (Dexcom{% include cite.html id="fda-stelo-2024" ex="otc" %}) and Lingo (Abbott) product lines, continuous glucose monitoring (CGM) traces the arc of a metabolic measurement moving from research through prescription to direct availability.
 
-The public health case for OTC CGM was clear once someone made it: the tool improves the metabolic self-knowledge of any user, not only the insulin-dependent patient. The regulatory shift acknowledged that the paternalism of prescription gating had held back a mature, safe, and clinically valuable measurement from the population that could benefit from it. There is no principled reason for a home-collected fasting insulin panel to sit twenty more years in the same antechamber. The path is traced.
+The public health case for OTC CGM was that the tool improves the metabolic self-knowledge of any user, not only the insulin-dependent patient. The regulatory shift acknowledged that the paternalism of prescription gating had held back a mature, safe, and clinically valuable measurement from the population that could benefit from it. There is no principled reason for a home-collected fasting insulin panel to sit twenty more years in the same antechamber.
 
 ---
 
@@ -162,13 +160,13 @@ The public health case for OTC CGM was clear once someone made it: the tool impr
 
 Continuous glucose monitoring, now accessible without prescription in some jurisdictions, allows a person to observe their glucose response to real meals in real conditions, over days and weeks. In ecological validity, this is a substantial advance on any single fasting or post-load measurement performed in a laboratory.
 
-For the insulin question, CGM occupies a specific position:
+For the insulin question, CGM is:
 
 - **Superior to standard glucose testing.** Density (hundreds of data points per day) and ecological validity (real meals, real activity, real sleep) yield a richer picture of glucose dynamics than a fasting sample or a standardised OGTT.
 - **Partially informative on insulin.** Post-meal glucose excursions of unusual amplitude, prolonged elevations, or reactive hypoglycemia episodes are all indirect signals of insulin dysregulation and can be read as such.
 - **Structurally silent on the compensatory phase.** The Kraft patterns II through IV are defined by hyperinsulinemic responses that still hold glucose in a normal range. CGM, by measuring glucose, cannot see them. A person can wear a CGM for a month, see a well-behaved glucose trace, and remain in an advanced hyperinsulinemic state.
 
-The right formulation is: CGM is a poor person's field-validity glucose test, better than what routine medicine offers, and not a substitute for direct insulin measurement. Both instruments belong in a metabolic self-knowledge that the current clinical panel refuses to support.
+CGM is a poor person's field-validity glucose test, better than what routine medicine offers, and not a substitute for direct insulin measurement. Both instruments belong in a metabolic self-knowledge that the current clinical panel refuses to support.
 
 ---
 
@@ -184,11 +182,11 @@ The **1978 Alma-Ata Declaration** names, among the components of primary health 
 
 ## The right to know
 
-The physiological right at issue is neither exotic nor difficult to state. Where a hormone governs a pathology of civilisational scale; where its measurement is inexpensive, technically mature, and clinically validated; where its exclusion from routine practice cannot be justified by cost, safety, or scientific uncertainty; where the population that would benefit from measurement includes essentially every adult in the industrialised world; there is a right, grounded in the existing instruments of the right to health, to have the measurement offered.
+Where a hormone governs a pathology of civilisational scale; where its measurement is inexpensive, technically mature, and clinically validated; where its exclusion from routine practice cannot be justified by cost, safety, or scientific uncertainty; where the population that would benefit from measurement includes essentially every adult in the industrialised world; there is a right, grounded in the existing instruments of the right to health, to have the measurement offered.
 
 That right implies, in the ordinary case, the inclusion of fasting insulin, HOMA-IR, and where appropriate a post-load insulin dynamic in the routine primary-care panel. It implies, in the direct-to-consumer case, the availability of a low-cost home-collected insulin panel comparable to what is now emerging for continuous glucose. It implies, in the research case, that trials of nutritional and lifestyle interventions of plausible insulin-sensitising mechanism should routinely include insulin as an outcome, so that the invisible evidence base becomes visible.
 
-Naming a pathology whose central variable is not measured is possible in medicine. It is not sustainable in a rights framework. The measurement is available. The obstacle is structural. The remedy is administrative and, where administration fails, legal.
+Naming a pathology whose central variable is not measured is possible in medicine. It is not sustainable in a rights framework. The remedy is administrative and, where administration fails, legal.
 
 ---
 

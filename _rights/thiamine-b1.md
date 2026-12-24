@@ -31,7 +31,7 @@ title: Right to Adequate Thiamine (Vitamin B1) Status
 
 Imagine that every cell in your body is a factory running on electricity. Thiamine (B1) is not the fuel: it is the electrical transformer that makes the fuel usable. Without it, the mitochondrial power plant slows, overruns, or partially breaks down, depending on the organs affected.
 
-More concretely: thiamine is the limiting cofactor of three fundamental enzymes of energy metabolism: pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase, and transketolase.{% include cite.html id="marrs-lonsdale-2021" ex="halflife" %}
+Thiamine is the limiting cofactor of three fundamental enzymes of energy metabolism: pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase, and transketolase.{% include cite.html id="marrs-lonsdale-2021" ex="halflife" %}
 
 ---
 
@@ -67,7 +67,7 @@ This phenomenon particularly affects type 2 diabetics, obese individuals in "hig
 
 ### Sugar produced
 
-The paradox is not only dietary. A person in chronic hyperinsulinemia and central adiposity carries a metabolism running at high throughput between meals as well as during them. Compensatory hyperinsulinemia drives sustained glycolytic flux. Adipose tissue is engaged in continuous cycles of lipolysis, re-esterification, and gluconeogenesis from released glycerol and free fatty acids. Muscle work at a higher body weight imposes a higher basal energetic cost. Each of these engages the thiamine-dependent enzymes of central carbon metabolism: pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase, transketolase. The overweight metabolism is thiamine-hungry in a way that eating white bread only reproduces episodically.
+A person in chronic hyperinsulinemia and central adiposity carries a metabolism running at high throughput between meals as well as during them. Compensatory hyperinsulinemia drives sustained glycolytic flux. Adipose tissue is engaged in continuous cycles of lipolysis, re-esterification, and gluconeogenesis from released glycerol and free fatty acids. Muscle work at a higher body weight imposes a higher basal energetic cost. Each of these engages the thiamine-dependent enzymes of central carbon metabolism. The overweight metabolism is thiamine-hungry in a way that eating white bread only reproduces episodically.
 
 The pharmaceutical load that often accompanies the metabolic phenotype compounds the depletion. Metformin, loop and thiazide diuretics for hypertension, proton pump inhibitors, and higher-than-average coffee intake all lower thiamine stores by the mechanisms flagged above.
 
@@ -77,7 +77,7 @@ The clinical consequence is that fatigue, cognitive fog, and the sense of runnin
 
 ## Who is really at risk?
 
-Contrary to the myth that confines B1 to alcoholics and low-income countries, measurable deficits have been observed in: psychiatric patients, pregnant women, emergency department patients, obese individuals (especially pre-bariatric surgery), dialysis patients, heart failure patients on diuretics, the elderly, people with chronic illness, and patients on artificial nutrition.{% include cite.html id="gomes-2021" ex="abstract" %}
+Measurable deficits have been observed in: psychiatric patients, pregnant women, emergency department patients, obese individuals (especially pre-bariatric surgery), dialysis patients, heart failure patients on diuretics, the elderly, people with chronic illness, and patients on artificial nutrition.{% include cite.html id="gomes-2021" ex="abstract" %}
 
 > *"The number and variety of symptomatic thiamine-deficient adults identified in this review demonstrates that thiamine deficiency is not exclusive to LMICs and, in high-income settings, is not exclusive to alcoholic patients."*{% include cite.html id="gomes-2021" ex="abstract" %}
 
@@ -117,7 +117,7 @@ In practice, several authors conclude that it is often rational to supplement em
 
 Official fact sheets (NIH, WHO, national agencies) state that thiamine deficiency is rare in developed countries and easily prevented through diet and fortification, but acknowledge not having recent data on actual deficiency rates.{% include cite.html id="marrs-lonsdale-2021" ex="rare" %}
 
-Independent reviews show on the contrary that modern deficiency is widely underestimated, poorly measured, and affects a much broader spectrum of populations than just alcoholics or low-income countries.{% include cite.html id="marrs-lonsdale-2021" ex="rare" %}{% include cite.html id="gomes-2021" ex="abstract" %}{% include cite.html id="bourassa-2021" %}
+Independent reviews show on the contrary that modern deficiency is widely underestimated and poorly measured.{% include cite.html id="marrs-lonsdale-2021" ex="rare" %}{% include cite.html id="gomes-2021" ex="abstract" %}{% include cite.html id="bourassa-2021" %}
 
 ---
 
@@ -145,17 +145,15 @@ The most substantial clinical evidence base for benfotiamine is in painful diabe
 
 ### Beyond neuropathy
 
-Small trials at Weill Cornell Medicine, led by Gary Gibson, have tested high-dose benfotiamine in mild cognitive impairment and early Alzheimer's disease, on the mechanistic hypothesis that thiamine-dependent enzymes are impaired in the Alzheimer brain.{% include cite.html id="gibson-2020" ex="abstract" %} Results are preliminary and mixed but sufficient to sustain a research programme. Diabetic nephropathy and diabetic retinopathy have been investigated in single-centre studies with promising but not conclusive findings. The pattern across the non-neuropathy literature is what one might expect for a molecule that is cheap, safe, and mechanistically attractive: committed investigators run small trials, no phase III sponsor materialises, the literature accumulates in the specialist journals.
+Small trials at Weill Cornell Medicine, led by Gary Gibson, have tested high-dose benfotiamine in mild cognitive impairment and early Alzheimer's disease, on the mechanistic hypothesis that thiamine-dependent enzymes are impaired in the Alzheimer brain.{% include cite.html id="gibson-2020" ex="abstract" %} Results are preliminary and mixed but sufficient to sustain a research programme. Diabetic nephropathy and diabetic retinopathy have been investigated in single-centre studies with promising but not conclusive findings.
 
 ### Choosing the derivative by tissue target: TTFD, sulbutiamine
-
-Benfotiamine is not the only lipid-soluble thiamine derivative in clinical use. Two others merit mention.
 
 **TTFD (thiamine tetrahydrofurfuryl disulfide)**, also called fursultiamine, is a synthetic derivative of allithiamine, the naturally occurring compound isolated by Fujiwara in 1954 from garlic bulbs stored with thiamine. TTFD crosses the blood-brain barrier substantially better than benfotiamine and is the derivative of choice when central nervous system involvement (dysautonomia, fatigue, cognitive symptoms, mood dysregulation) is prominent. The practitioner protocols developed by Overton and by Marrs use TTFD as the primary agent for these presentations.{% include cite.html id="lonsdale-2006" ex="abstract" %}
 
 **Sulbutiamine**, developed in France in the 1960s under the brand name Arcalion, is another lipid-soluble derivative with good CNS penetration. It has been prescribed for asthenia in France and francophone jurisdictions since the 1970s and has been studied in post-infectious fatigue.
 
-The choice among the three is not arbitrary. Benfotiamine reaches peripheral tissues: nerve, kidney, retina, muscle. TTFD and sulbutiamine reach the central nervous system. The distinction is well documented in the practitioner literature and largely absent from routine clinical education.
+Benfotiamine reaches peripheral tissues: nerve, kidney, retina, muscle. TTFD and sulbutiamine reach the central nervous system. The distinction is well documented in the practitioner literature and largely absent from routine clinical education.
 
 ### Availability and regulatory status
 
@@ -171,7 +169,7 @@ Thiamine combines three rare properties: high safety even at elevated doses, ver
 
 > *"Treatment with intravenous thiamine resulted in partial or complete recovery from the symptoms (cardiac, neurologic, and metabolic disorders) for most patients."* — Gomes and colleagues, 2021{% include cite.html id="gomes-2021" ex="abstract" %}
 
-Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an adequate thiamine status**: the right to recognition of deficiency short of beriberi, access to relevant tests where available, access to the specific derivatives whose trial base has been accumulating for twenty years, and safe, low-cost supplementation strategies to correct a deficit that today is, quite literally, hiding in plain sight.
+Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an adequate thiamine status**: the right to recognition of deficiency short of beriberi, access to relevant tests where available, access to the specific derivatives whose trial base has been accumulating for twenty years, and safe, low-cost supplementation strategies to correct a deficit that today is hiding in plain sight.
 
 ---
 

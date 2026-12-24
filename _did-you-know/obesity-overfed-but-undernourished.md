@@ -15,13 +15,13 @@ last_revised: December 2026
 
 # Did you know…
 
-**Obese patients are simultaneously overfed in calories and undernourished in essential micronutrients.** The condition is not overnutrition. It is misnutrition. The most common documented deficiencies in this population are **vitamin A, thiamine (B1), folate (B9), cobalamin (B12), vitamin D, iron, calcium, and magnesium**.{% include cite.html id="astrup-bugel-2019" ex="abstract" %}{% include cite.html id="kerns-2015-thiamine-obesity" ex="abstract" %}{% include cite.html id="pereira-santos-2015" ex="abstract" %} And these are measured before any bariatric surgery, in patients whose daily caloric intake is often well above requirements.
+**Obese patients are simultaneously overfed in calories and undernourished in essential micronutrients.** The condition is misnutrition, not overnutrition. The most common documented deficiencies in this population are **vitamin A, thiamine (B1), folate (B9), cobalamin (B12), vitamin D, iron, calcium, and magnesium**.{% include cite.html id="astrup-bugel-2019" ex="abstract" %}{% include cite.html id="kerns-2015-thiamine-obesity" ex="abstract" %}{% include cite.html id="pereira-santos-2015" ex="abstract" %} And these are measured before any bariatric surgery, in patients whose daily caloric intake is often well above requirements.
 
 ## The claim, in the words of the field
 
 The review published in *International Journal of Obesity* (online 2018, in print 2019) is titled with the paradox: *"Overfed but undernourished: recognizing nutritional inadequacies/deficiencies in patients with overweight or obesity."* The premise the authors defend is that obesity, in the modern nutritional environment, is systematically accompanied by micronutrient inadequacy that ordinary primary care does not detect. The authors list inadequate intakes of iron, calcium, magnesium, zinc, copper, folate and vitamins A and B12.{% include cite.html id="astrup-bugel-2019" ex="abstract" %}
 
-In pre-bariatric assessment (the population studied because the intervention forces the workup), the specific magnitudes are striking:
+In pre-bariatric assessment (the population studied because the intervention forces the workup), the specific magnitudes are:
 
 - **Vitamin D deficiency: 42 to 74%** of candidates, depending on the cohort{% include cite.html id="pellegrini-2021" ex="results" %}{% include cite.html id="coskun-2026" ex="results" %}
 - **Selenium deficiency: 34%**{% include cite.html id="coskun-2026" ex="results" %}
@@ -32,11 +32,11 @@ In pre-bariatric assessment (the population studied because the intervention for
 
 ## Why this ends the "calories in, calories out" frame
 
-An adult who eats 3,000 kcal per day of ultra-processed food is not eating too much of everything. They are eating too much of caloric density and too little of everything the caloric density has displaced. A regime rich in refined carbohydrate, refined seed oil, and industrial protein is by construction a regime poor in the micronutrients that fresh whole foods carry. The paradox is not a paradox at all. It is what the biology predicts when the food environment separates energy from nutrient density.
+An adult who eats 3,000 kcal per day of ultra-processed food is not eating too much of everything. They are eating too much of caloric density and too little of everything the caloric density has displaced. A regime rich in refined carbohydrate, refined seed oil, and industrial protein is by construction a regime poor in the micronutrients that fresh whole foods carry. The paradox is what the biology predicts when the food environment separates energy from nutrient density.
 
 ## Why the workup does not follow the person
 
-The only population routinely screened for these deficiencies is the pre-bariatric one. An obese adult who is not on the surgical pathway typically receives an HbA1c, a lipid panel, a TSH, and a note about lifestyle. The micronutrient panel that a bariatric surgeon would order is not what the primary care visit generates. The person is diagnosed with obesity. They are not diagnosed with the eight deficiencies obesity is statistically associated with.
+The only population routinely screened for these deficiencies is the pre-bariatric one. An obese adult who is not on the surgical pathway typically receives an HbA1c, a lipid panel, a TSH, and a note about lifestyle. The micronutrient panel that a bariatric surgeon would order is not what the primary care visit generates. The person is diagnosed with obesity, not with the eight deficiencies obesity is statistically associated with.
 
 ---
 

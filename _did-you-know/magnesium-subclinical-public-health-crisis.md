@@ -14,7 +14,7 @@ description: "James DiNicolantonio and colleagues wrote in Open Heart (BMJ) in 2
 
 # Did you know…
 
-**Magnesium deficiency that serum tests miss is not a fringe supplement-industry claim. It is the subject of a peer-reviewed statement in a BMJ journal that names it a public health crisis.** The paper was published in 2018. In 2024, a modelling study of intakes in *The Lancet Global Health* estimated, and a 2025 review repeated, that 2.4 billion people, 31% of the world's population, still do not meet the average requirement for magnesium from food, a lower bar than the recommended intake.{% include cite.html id="passarelli-2024" ex="findings,methods" %}{% include cite.html id="zhang-zhao-2025" ex="prevalence" %}
+**Magnesium deficiency that serum tests miss is the subject of a peer-reviewed statement in a BMJ journal that names it a public health crisis.** The paper was published in 2018. In 2024, a modelling study of intakes in *The Lancet Global Health* estimated, and a 2025 review repeated, that 2.4 billion people, 31% of the world's population, still do not meet the average requirement for magnesium from food, a lower bar than the recommended intake.{% include cite.html id="passarelli-2024" ex="findings,methods" %}{% include cite.html id="zhang-zhao-2025" ex="prevalence" %}
 
 ## The claim, in the words of a peer-reviewed BMJ paper
 
@@ -36,7 +36,7 @@ In the United States, the magnesium-water campaigner Paul Mason put the cost of 
 
 ## Why nothing has moved
 
-The 2018 paper called it a public health crisis. No national screening policy has been created. In 2025, the global review repeated the figure of 2.4 billion people short of the average requirement. The official public-health message across most jurisdictions remains: eat a balanced diet.
+No national screening policy has been created. The official public-health message across most jurisdictions remains: eat a balanced diet.
 
 ---
 

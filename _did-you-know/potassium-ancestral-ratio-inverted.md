@@ -14,11 +14,11 @@ description: "Before agriculture, human diets delivered far more potassium and f
 
 # Did you know…
 
-**Before agriculture, human diets delivered many times the potassium of modern ones.** Sebastian and colleagues, reconstructing 159 Stone Age diets, put intake at about 400 mEq, some 15 grams per day.{% include cite.html id="sebastian-2006" ex="abstract" %} Frassetto, Sebastian and colleagues describe what followed agriculture as an inversion of the potassium-to-sodium ratio.{% include cite.html id="frassetto-2001" ex="abstract" %} Human kidneys and vascular biology evolved under the ancestral supply. Every homeostatic mechanism we possess for sodium and potassium is calibrated to it. Modern Western diets have inverted the ratio, and three decades of dietary guidance have not moved the median.
+**Before agriculture, human diets delivered many times the potassium of modern ones.** Sebastian and colleagues, reconstructing 159 Stone Age diets, put intake at about 400 mEq, some 15 grams per day.{% include cite.html id="sebastian-2006" ex="abstract" %} Frassetto, Sebastian and colleagues describe what followed agriculture as an inversion of the potassium-to-sodium ratio.{% include cite.html id="frassetto-2001" ex="abstract" %} Human kidneys and vascular biology evolved under the ancestral supply. Every homeostatic mechanism we possess for sodium and potassium is calibrated to it. Three decades of dietary guidance have not moved the median.
 
 ## The claim, in the reference of population physiology
 
-The largest and most-cited multi-population study on the sodium-potassium-blood-pressure relationship is INTERSALT (Intersalt Cooperative Research Group, 1988), covering 10,079 participants in 52 centres. Four remote populations (Yanomami, Xingu, rural Kenya, Papua New Guinea highlands) showed low blood pressure and little or no rise with age.{% include cite.html id="intersalt-1988" ex="abstract" %} That finding is not a lifestyle observation. It is a physiological demonstration that the vascular disease of ageing is not universal to the species. It is a specific response to a specific diet.
+The largest and most-cited multi-population study on the sodium-potassium-blood-pressure relationship is INTERSALT (Intersalt Cooperative Research Group, 1988), covering 10,079 participants in 52 centres. Four remote populations (Yanomami, Xingu, rural Kenya, Papua New Guinea highlands) showed low blood pressure and little or no rise with age.{% include cite.html id="intersalt-1988" ex="abstract" %} That finding is a physiological demonstration that the vascular disease of ageing is not universal to the species but a specific response to a specific diet.
 
 ## The recent authoritative call
 
@@ -30,7 +30,7 @@ Filippini and colleagues, in the *Journal of the American Heart Association* in 
 
 ## The public-health failure
 
-The top dietary sources of potassium (potatoes, beans, spinach, avocados, bananas, dairy) are exactly what public-health advice recommends. Yet NHANES data show average US potassium consumption stuck around 2,500 mg per day since the mid-1990s.{% include cite.html id="hoy-2012" ex="trend" %}{% include cite.html id="hoy-2022" ex="average" %} This is not because the advice is wrong. It is because the food environment is structured against it, and the tissue level of potassium, whose measurement would show who is actually depleted, is not part of any standard laboratory panel.
+The top dietary sources of potassium (potatoes, beans, spinach, avocados, bananas, dairy) are exactly what public-health advice recommends. Yet NHANES data show average US potassium consumption stuck around 2,500 mg per day since the mid-1990s.{% include cite.html id="hoy-2012" ex="trend" %}{% include cite.html id="hoy-2022" ex="average" %} The food environment is structured against that advice, and the tissue level of potassium, whose measurement would show who is actually depleted, is not part of any standard laboratory panel.
 
 ---
 

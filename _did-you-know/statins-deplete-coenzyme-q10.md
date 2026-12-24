@@ -22,7 +22,7 @@ Statins are HMG-CoA reductase inhibitors. HMG-CoA reductase is the rate-limiting
 
 ## What has been observed clinically
 
-The fall in blood is established.{% include cite.html id="banach-2015" ex="abstract" %} In tissue the same 2005 review found that, in the few human studies then available, none showed a fall, and it pointed to low doses and to the tissues sampled as possible reasons.{% include cite.html id="hargreaves-2005" ex="abstract" %} Whether routine CoQ10 co-supplementation prevents statin-induced myalgia is where the clinical debate sits. The physiological cause is not.
+The fall in blood is established.{% include cite.html id="banach-2015" ex="abstract" %} In tissue the same 2005 review found that, in the few human studies then available, none showed a fall, and it pointed to low doses and to the tissues sampled as possible reasons.{% include cite.html id="hargreaves-2005" ex="abstract" %} Whether routine CoQ10 co-supplementation prevents statin-induced myalgia is where the clinical debate sits.
 
 ## What the ordinary prescription does not say
 

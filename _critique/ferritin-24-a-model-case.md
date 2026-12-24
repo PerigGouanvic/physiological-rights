@@ -28,8 +28,6 @@ She sees her GP three times over the eighteen months. The first visit yields a g
 
 Jane's file, once assembled by a clinician who happens to think in physiological terms, includes a serum ferritin measurement of 24 μg/L. The measurement was not ordered by any of the three consultations. It was obtained by Jane through a private laboratory after her sister-in-law suggested she try. The reference range on the printout runs from 15 to 150. The value is flagged as normal.
 
-The value is not normal.
-
 ---
 
 ## What ferritin 24 means in a menstruating woman
@@ -38,9 +36,9 @@ Ferritin is the storage protein for iron. It is what the body draws on when the 
 
 At ferritin 24, oxygen delivery to tissues is impaired. Muscle cells depend on iron to metabolise substrate. Enzymes throughout the body depend on iron for function. Neurons depend on iron for dopamine synthesis and signalling, and restless legs and mood alterations are among the earliest signals. Hair follicles depend on iron; hair thins before anaemia becomes measurable. Restless legs are treated with oral iron up to a ferritin of seventy-five, and with intravenous iron well above it{% include cite.html id="allen-rls-2018" ex="abstract" %}. The threshold at which hair loss halts is around seventy{% include cite.html id="rushton-2002" ex="abstract" %}. Jane at twenty-four is symptomatic at exactly the level the physiological literature would predict.
 
-Her haemoglobin is normal. Every test the GP ordered was normal. She is not anaemic. She is iron-deficient without anaemia, a condition that is textbook, well-characterised, and routinely missed by the panel that was ordered on her.
+Her haemoglobin is normal. She is iron-deficient without anaemia, a condition that is textbook, well-characterised, and routinely missed by the panel that was ordered on her.
 
-The correction is not exotic. Adequate elemental iron by mouth for three to six months, ideally with a cofactor cascade for absorption, brings ferritin toward seventy or higher. Her symptoms remit as the store fills. The intervention costs less than the psychology referral. It was not ordered. It was not considered. It fell below the resolution of the frame the physician was trained to use.
+Adequate elemental iron by mouth for three to six months, ideally with a cofactor cascade for absorption, brings ferritin toward seventy or higher. Her symptoms remit as the store fills. The intervention costs less than the psychology referral. It was not ordered. It was not considered. It fell below the resolution of the frame the physician was trained to use.
 
 The full physiology of iron sufficiency, and the reasons the standard panel misses it, are elaborated in the [iron](/rights/iron/) fiche.
 
@@ -48,19 +46,17 @@ The full physiology of iron sufficiency, and the reasons the standard panel miss
 
 ## What the physicians did, in their own frame, correctly
 
-The three consultations Jane received do not constitute medical error in the terms of clinical negligence law. Each physician acted within the standard of care of their jurisdiction. Each ordered the tests their training identified as indicated. Each reached a conclusion consistent with the reference ranges printed on the results. The problem is not the physician's execution of the frame. The problem is the frame.
+The three consultations Jane received do not constitute medical error in the terms of clinical negligence law. Each physician acted within the standard of care of their jurisdiction. Each ordered the tests their training identified as indicated. Each reached a conclusion consistent with the reference ranges printed on the results. The problem is the frame.
 
-That frame is elaborated at length in [Otherwise Healthy](/critique/otherwise-healthy/). Its short version, for present purposes, is that the physician has been trained to think in terms of a diagrammatic body whose parameters, if within reference range, are held to be sufficient. Jane's parameters are within reference range. Therefore, in the physician's frame, Jane is a well person with a functional complaint. The possibility that her parameters are within reference range and simultaneously deficient is a possibility the frame does not accommodate.
+That frame is elaborated at length in [Otherwise Healthy](/critique/otherwise-healthy/). In short, the physician has been trained to think in terms of a diagrammatic body whose parameters, if within reference range, are held to be sufficient. Jane's parameters are within reference range. Therefore, in the physician's frame, Jane is a well person with a functional complaint. The possibility that her parameters are within reference range and simultaneously deficient is a possibility the frame does not accommodate.
 
-Nothing in the standard of care of the three consultations Jane attended obliged the physician to order a ferritin measurement. Nothing obliged them, once obtained, to read the value against a physiological target rather than a statistical range. Nothing obliged them to try a therapeutic trial of iron before referring for psychological evaluation. Every step of Jane's eighteen months of decline is consistent with the standard.
-
-That is the doctrinal point on which the case turns.
+Nothing in the standard of care of the three consultations Jane attended obliged the physician to order a ferritin measurement. Nothing obliged them, once obtained, to read the value against a physiological target rather than a statistical range. Nothing obliged them to try a therapeutic trial of iron before referring for psychological evaluation.
 
 ---
 
 ## Where the right sits
 
-If Jane's eighteen months are consistent with the standard of care, then a claim of medical error will not carry her. The claim available to her is different in character. She is not claiming that a physician deviated from what physicians do. She is claiming that what physicians do fails to deliver what she is owed.
+If Jane's eighteen months are consistent with the standard of care, then a claim of medical error will not carry her. The claim available to her is that what physicians do fails to deliver what she is owed.
 
 The instrument is Article 12 of the International Covenant on Economic, Social and Cultural Rights{% include cite.html id="icescr-1966" ex="art12" %}, read through General Comment 14. The AAAQ framework requires that health services be available, accessible, acceptable, and of quality{% include cite.html id="cescr-gc14" ex="acceptability,quality" %}. Jane's file fails the last two. The care she received was not acceptable to the physiological state in which she presented. The quality of the care she received was measured against a population reference range, not against a functional target for a body of her physiological class. The core obligations of General Comment 14, at paragraph 43, include the provision of essential goods, operationalised through instruments such as the WHO Model List{% include cite.html id="cescr-gc14" ex="p43" %}. Iron is on the Model List{% include cite.html id="who-eml" ex="iron" %}. Its availability as a chemical entity is not the issue. Its systematic delivery to bodies that measurably need it is.
 
@@ -80,15 +76,13 @@ Jane's complaint, in its cleanest form, has four elements.
 
 **Fourth**, that the omission is not an individual clinical error but a systemic feature of a practice architecture that fails the acceptability and quality criteria of the AAAQ framework as applied to physiological substrates.
 
-The remedy sought is neither damages against the individual physicians nor a criminal finding. The remedy sought is an order compelling the health system to test, at physiological granularity, the parameters recognised by the international literature as clinically implicated in symptoms of Jane's class, and to correct those parameters into a range compatible with full function. Damages, where a jurisdiction permits them, would be a secondary remedy. The primary remedy is structural.
+The remedy sought is neither damages against the individual physicians nor a criminal finding. The remedy sought is an order compelling the health system to test, at physiological granularity, the parameters recognised by the international literature as clinically implicated in symptoms of Jane's class, and to correct those parameters into a range compatible with full function. Damages, where a jurisdiction permits them, would be a secondary remedy.
 
 ---
 
 ## Where Jane wins, where she loses, where she opens ground
 
-The prognosis on Jane's claim varies with the jurisdiction.
-
-**South Africa.** The Constitutional Court's decision in *Minister of Health v. Treatment Action Campaign* (2002) established that positive obligations under the right of access to health care services are justiciable and can be enforced against the State by structural order{% include cite.html id="tac-2002" ex="powers,order" %}. A physiological rights claim in South Africa has a live doctrinal path. The court would need to be persuaded that the physiological substrate falls within Section 27 of the Constitution as elaborated by the AAAQ framework. The doctrinal ground is prepared.
+**South Africa.** The Constitutional Court's decision in *Minister of Health v. Treatment Action Campaign* (2002) established that positive obligations under the right of access to health care services are justiciable and can be enforced against the State by structural order{% include cite.html id="tac-2002" ex="powers,order" %}. A physiological rights claim in South Africa has a live doctrinal path. The court would need to be persuaded that the physiological substrate falls within Section 27 of the Constitution as elaborated by the AAAQ framework.
 
 **Colombia.** The *acción de tutela* mechanism has been used repeatedly to compel the delivery of specific pharmaceuticals and nutritional interventions on right-to-health grounds{% include cite.html id="yamin-parra-vera-2009" ex="restructuring" %}. Colombian tutela jurisprudence on the *mínimo vital* concept is the most permissive jurisdiction for a claim of Jane's type. She could realistically obtain an order.
 
@@ -96,7 +90,7 @@ The prognosis on Jane's claim varies with the jurisdiction.
 
 **India.** The Supreme Court has read the right to health into Article 21's guarantee of life{% include cite.html id="paschim-1996" ex="art21" %}. The public interest litigation tradition permits structural challenges. A PIL on the systematic under-testing of ferritin in a population of hundreds of millions of women, in a jurisdiction where iron deficiency is a documented public health condition, would be doctrinally coherent with existing jurisprudence, though contingent on the panel and the political moment.
 
-**Council of Europe.** The European Convention does not codify a right to health as such, but Article 8 (private life, physical integrity) and Article 2 (life, positive obligations) have been read expansively by the Strasbourg Court. A claim on Jane's facts would be an exploratory case rather than a settled one. The door is not closed.
+**Council of Europe.** The European Convention does not codify a right to health as such, but Article 8 (private life, physical integrity) and Article 2 (life, positive obligations) have been read expansively by the Strasbourg Court. A claim on Jane's facts would be an exploratory case rather than a settled one.
 
 **Canada.** Section 7 of the Charter (life, liberty, security of the person) has been engaged by delay in the public system, in the reasons of three judges in *Chaoulli v. Québec* (2005), which was decided on the Québec Charter{% include cite.html id="courts-two-tier-2020" ex="chaoulli,scope" %}. Jane's claim would need to establish that the failure to test and correct her ferritin engages her security of person to a degree sufficient to trigger Section 7 review. Difficult, not impossible.
 
@@ -104,7 +98,7 @@ The prognosis on Jane's claim varies with the jurisdiction.
 
 **United States.** The absence of a constitutional right to health is well established. A federal claim on Jane's facts is not available in that form. State-level statutory claims, administrative law actions against Medicaid reimbursement policies, or class actions on disability discrimination grounds might reach some of the terrain. The claim in its native form would need to be brought elsewhere first.
 
-The jurisdictional map is not a prediction of outcomes. It is a map of the doctrinal preparedness of each system for a claim of Jane's structural type. A test case brought in the most receptive jurisdictions would produce jurisprudence usable, over time, in the less receptive ones.
+The jurisdictional map is a map of the doctrinal preparedness of each system, not a prediction of outcomes. A test case brought in the most receptive jurisdictions would produce jurisprudence usable, over time, in the less receptive ones.
 
 ---
 
@@ -114,7 +108,7 @@ Ferritin is the one parameter on which the frame has already given way. In 2021,
 
 The panel's own figures leave room above the new line. At 30, the pooled sensitivity was 0.67; at 50, it was 0.89. The panel chose 30 over 50 out of concern for false positives and for the thin data on clinical outcomes, not because 50 failed to detect deficiency.{% include cite.html id="ash-2026-iron" ex="accuracy,fifty" %} The argument of the [iron](/rights/iron/) fiche for functional targets above the diagnostic threshold stands where it stood.
 
-This changes what Jane's file is for. At 24 μg/L, she now sits below the threshold her own specialty society recommends: her diagnosis is no longer an argument, it is the guideline. Written as the ordinary case, her file now also stands as a precedent, the parameter on which the general claim of this resource, that thresholds are set where the absence becomes invisible, has been tested once, and held. One threshold moved, and a hidden population appeared.
+This changes what Jane's file is for. At 24 μg/L, she now sits below the threshold her own specialty society recommends: her diagnosis is no longer an argument, it is the guideline. Written as the ordinary case, her file now also stands as a precedent, the parameter on which the general claim of this resource, that thresholds are set where the absence becomes invisible, has been tested once, and held.
 
 It also shows the limit of a case built on a single threshold. The system can concede Jane's diagnosis by changing a number on the printout, and change nothing else it does. The guideline says what to call the value once it is measured; when to measure it was left out of its scope.{% include cite.html id="ash-2026-iron" ex="screening" %} What the right has still to name lies where no threshold has moved, and where many parameters have no routine test to move at all: red-cell magnesium, methylmalonic acid, the Omega-3 Index, choline (see [The Workup They Do Not Order](/critique/the-workup-they-do-not-order/)). On those parameters nobody is catching up, and the arithmetic of [The Textbook Body](/editorials/the-textbook-body/) says they rarely fall one at a time. That is the ground of [John, 68](/critique/john-68-a-model-case/).
 
@@ -124,8 +118,8 @@ A note for counsel. Jane's claim is now the easiest to win and the least transfo
 
 ## Why this case, and not another
 
-Ferritin 24 was chosen because it is pedestrian. Jane's file is not a rare disease at the frontier of pharmacogenomics. It is not a contested condition with an ambiguous evidence base. It is not a case that turns on interpretation of a disputed guideline. It is the ordinary case: a symptomatic person whose physiological substrate is measurably below the range at which her body works, whose measurement is available, whose correction is available, whose right to that correction sits inside instruments already ratified by the States in which she lives.
+Ferritin 24 was chosen because it is pedestrian. Jane's file is the ordinary case: a symptomatic person whose physiological substrate is measurably below the range at which her body works, whose measurement is available, whose correction is available, whose right to that correction sits inside instruments already ratified by the States in which she lives.
 
-If the physiological rights argument cannot carry Jane's case, it cannot carry any case. If it can carry Jane's, the class of cases it carries is vast. There are hundreds of millions of Janes. Their files are open in every clinic in the world. The doctrinal work required to move from one Jane to the population of Janes is the work this resource is written to invite.
+If the physiological rights argument cannot carry Jane's case, it cannot carry any case. If it can, the class of cases it carries is vast: there are hundreds of millions of Janes, and their files are open in every clinic in the world.
 
-Jane is a composite. Every element of her file is drawn from documented clinical practice. Nothing about her is invented except the combination of the details into one person. Her claim could be drafted tomorrow. The instruments already exist. The frame within which her claim becomes visible already exists. What is missing is the ally who will file her.
+Jane is a composite. Every element of her file is drawn from documented clinical practice, and nothing about her is invented except the combination of the details into one person. Her claim could be drafted tomorrow. What is missing is the ally who will file her.

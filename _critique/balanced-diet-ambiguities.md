@@ -21,7 +21,7 @@ title: The Ambiguities of "Balanced Diet"
 
 # The Ambiguities of "Balanced Diet"
 
-The expression "balanced diet" is widely used in public health and medical nutrition guidelines. It evokes the idea of a varied diet containing different food groups (proteins, carbohydrates, fats, fruits, vegetables) in appropriate proportions. Yet this expression raises several major ambiguities.
+The expression "balanced diet" is widely used in public health and medical nutrition guidelines. It evokes the idea of a varied diet containing different food groups (proteins, carbohydrates, fats, fruits, vegetables) in appropriate proportions.
 
 ### 1. Balanced for whom?
 
@@ -31,7 +31,7 @@ For example, a "balanced" diet may be insufficient to correct vitamin D deficien
 
 ### 2. Balance does not guarantee adequacy
 
-A diet can appear varied and balanced while remaining insufficient to reach adequate physiological levels of certain nutrients. Many individuals follow a "balanced" diet while presenting deficiencies in magnesium, vitamin D, omega-3s, or iron.
+Many individuals follow a "balanced" diet while presenting deficiencies in magnesium, vitamin D, omega-3s, or iron.
 
 This is due to several factors:
 - **Soil depletion**: Modern foods sometimes contain fewer nutrients than in previous decades{% include cite.html id="thomas-2007" ex="abstract" %}.
@@ -40,6 +40,6 @@ This is due to several factors:
 
 ### 3. Dietary balance cannot replace active correction of deficiencies
 
-Even a perfectly balanced diet cannot rapidly correct an already-established deficiency. A person suffering from severe hypomagnesaemia cannot simply eat magnesium-rich foods; targeted, monitored supplementation may be necessary{% include cite.html id="mayo-mg-2023" ex="abstract" %}.
+A person suffering from severe hypomagnesaemia cannot simply eat magnesium-rich foods; targeted, monitored supplementation may be necessary{% include cite.html id="mayo-mg-2023" ex="abstract" %}.
 
-**Physiological rights** challenge the idea that a "balanced diet" is sufficient to guarantee physiological integrity. They argue for an individualised approach, based on the assessment and active correction of physiological parameters, rather than the blind application of general recommendations.
+**Physiological rights** argue for an individualised approach, based on the assessment and active correction of physiological parameters, rather than the blind application of general recommendations.

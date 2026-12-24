@@ -26,7 +26,7 @@ title: Right to Adequate Riboflavin (Vitamin B2) Status
 
 Riboflavin is the precursor of two fundamental coenzymes: **FMN** (flavin mononucleotide) and **FAD** (flavin adenine dinucleotide). These two molecules participate in dozens of oxidation-reduction reactions in the mitochondria, the respiratory chain, the synthesis of steroid hormones, iron mobilisation, and the folate cycle.{% include cite.html id="mosegaard-2020" ex="abstract" %}{% include cite.html id="mcnulty-2023" ex="abstract" %}
 
-Imagine it this way: a cellular assembly line where workers must constantly deposit and collect loads (electrons) from one station to another. B2 is this universal shuttle worker. If it is missing from its post, **the entire production line slows**, without any specific alarm going off, because each station adapts as best it can. This is exactly what makes B2 deficiency without the classic signs so difficult to spot.{% include cite.html id="mcnulty-2023" ex="abstract" %}
+Imagine a cellular assembly line where workers must constantly deposit and collect loads (electrons) from one station to another. B2 is this universal shuttle worker. If it is missing from its post, **the entire production line slows**, without any specific alarm going off, because each station adapts as best it can. This is what makes B2 deficiency without the classic signs so difficult to spot.{% include cite.html id="mcnulty-2023" ex="abstract" %}
 
 ---
 
@@ -43,8 +43,6 @@ In **2020**, a major review in the *International Journal of Molecular Sciences*
 In **2023**, the *Annual Review of Nutrition* stated:
 
 > *"Subclinical deficiency may be much more widespread, including in high-income countries, but typically goes undetected because riboflavin biomarkers are rarely measured in human studies."*{% include cite.html id="mcnulty-2023" ex="abstract" %}
-
-The pattern is well known: scientific finding, institutional forgetting, rediscovery, and in between, generations of undiagnosed patients.
 
 ---
 
@@ -64,13 +62,11 @@ The standard discourse is that B2 is abundantly found in dairy products, meat, e
 
 ## Deficiency in numbers: beyond the developing world
 
-The real data, where they have been measured, are alarming.
-
 - **United Kingdom**: moderate riboflavin deficiency is common enough among young women that a randomised trial could recruit 123 women aged 19–25 with biochemical deficiency (EGRAC above 1.40), and correcting it raised their haemoglobin{% include cite.html id="powers-2011" ex="abstract" %}
 - **Canada** (young women in Metro Vancouver): only 7% had intakes below the Estimated Average Requirement, but **40% had biochemical deficiency** by EGRAC ≥ 1.40, despite apparently adequate dietary intakes{% include cite.html id="aljaadi-2021" ex="results" %}
 - Elsewhere in high-income countries, the honest figure is unknown, because, in the words of the field's leading review, the biomarkers are rarely measured{% include cite.html id="mcnulty-2023" ex="abstract" %}
 
-That last figure is particularly revealing: it shows the gap between measured dietary intake and real biochemical status. Theoretical intakes do not predict actual cellular utilization.
+Theoretical intakes do not predict actual cellular utilization.
 
 > *"Subclinical deficiency may be much more widespread, including in high-income countries, but typically goes undetected because riboflavin biomarkers are rarely measured in human studies. There are adverse health consequences of low and deficient riboflavin status throughout the life cycle, including anemia and hypertension, that could contribute substantially to the global burden of disease."*
 > — McNulty, Pentieva and Ward, *Annual Review of Nutrition*, 2023{% include cite.html id="mcnulty-2023" ex="abstract" %}
@@ -87,7 +83,7 @@ Three genes encode riboflavin transporters (RFVT1, RFVT2, RFVT3):{% include cite
 - **SLC52A2** (RFVT2): expressed in the brain and nervous system, responsible for intracerebral transport
 - **SLC52A1** (RFVT1): involved in placental transport
 
-Loss-of-function mutations in SLC52A2 and SLC52A3 cause **RTD** (*Riboflavin Transporter Deficiency*), formerly known as Brown-Vialetto-Van Laere and Fazio-Londe syndromes: a progressive neurodegenerative disease. Crucially: blood B2 levels may appear **normal** even when nerve cells are deprived of riboflavin, because the defective transporter blocks intracellular entry.{% include cite.html id="ocallaghan-2019" ex="abstract" %}{% include cite.html id="nord-rtd" ex="cells" %}
+Loss-of-function mutations in SLC52A2 and SLC52A3 cause **RTD** (*Riboflavin Transporter Deficiency*), formerly known as Brown-Vialetto-Van Laere and Fazio-Londe syndromes: a progressive neurodegenerative disease. Blood B2 levels may appear **normal** even when nerve cells are deprived of riboflavin, because the defective transporter blocks intracellular entry.{% include cite.html id="ocallaghan-2019" ex="abstract" %}{% include cite.html id="nord-rtd" ex="cells" %}
 
 > *"When a variant occurs in any of these three [transporter] genes, the resulting transporter protein may be abnormal, inefficient or entirely absent. This defect prevents riboflavin from crossing cell membranes, so even if blood levels of vitamin B2 appear normal, cells become starved of this vital nutrient."*
 > — NORD (National Organization for Rare Disorders){% include cite.html id="nord-rtd" ex="cells" %}
@@ -98,7 +94,7 @@ The **MTHFR 677C>T polymorphism affects 30 to 60% of the population** depending 
 
 The MTHFR enzyme (methylenetetrahydrofolate reductase) is **riboflavin-dependent**: it needs FAD (derived from B2) as a cofactor to function. The 677C>T variant modifies the enzyme's structure, reducing its affinity for FAD. Result: in carriers (heterozygous CT or homozygous TT), **the MTHFR enzyme functions poorly, particularly when riboflavin status is low**.{% include cite.html id="mcnulty-2006" ex="abstract" %}
 
-The consequences are serious:
+The consequences:
 
 - Accumulation of **homocysteine** (cardiovascular, thrombotic, and neurotoxic risk factor){% include cite.html id="mcnulty-2006" ex="abstract" %}
 - Methylation defect (insufficient production of 5-methyltetrahydrofolate → neurotransmitters, DNA repair, detoxification)
@@ -149,7 +145,7 @@ Yet:
 - The *Annual Review of Nutrition* 2023 emphasizes that biomarkers are **rarely measured**, making official statistics not reassuring but meaningless{% include cite.html id="mcnulty-2023" ex="abstract" %}
 - The official NIH fact sheet does not mention the central role of B2 in MTHFR functionality, despite documentation going back to 2006{% include cite.html id="mcnulty-2006" ex="abstract" %}
 
-The paradox is clear: recommendations are formulated in mg/day as if absorption, enzymatic utilization, dietary photosensitivity, and genetic variability did not exist.
+Recommendations are formulated in mg/day as if absorption, enzymatic utilization, dietary photosensitivity, and genetic variability did not exist.
 
 ---
 

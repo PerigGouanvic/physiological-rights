@@ -26,7 +26,7 @@ The 2025 review in *Frontiers in Molecular Biosciences* summarizes the consensus
 
 ## Why they are not in the clinical panel
 
-None of these assays is technically difficult. Mass spectrometry for F2-isoprostanes has been standardized since the 1990s. ELISA kits for 8-OHdG have been commercially available for two decades. The obstacle is not analytical. It is that the clinical framework does not measure the underlying process. Ordinary medicine measures organ damage after it has happened (troponin after infarct, creatinine after kidney injury). It does not measure the upstream oxidative burden that would flag the injury before it happens.
+None of these assays is technically difficult. Mass spectrometry for F2-isoprostanes has been standardized since the 1990s. ELISA kits for 8-OHdG have been commercially available for two decades. The obstacle is that the clinical framework does not measure the underlying process. Ordinary medicine measures organ damage after it has happened (troponin after infarct, creatinine after kidney injury). It does not measure the upstream oxidative burden that would flag the injury before it happens.
 
 ## What the ordinary panel does contain
 
@@ -34,7 +34,7 @@ None of these assays is technically difficult. Mass spectrometry for F2-isoprost
 
 **High-sensitivity CRP** is routine. It captures systemic inflammation, which is upstream of and downstream of oxidative stress in most chronic conditions.
 
-Both are proxies. Neither is a direct measurement. Both are routinely available. Between them and the validated oxidative-stress biomarkers sits a technical gap the medical system has not closed.
+Both are proxies, not direct measurements. Between them and the validated oxidative-stress biomarkers sits a technical gap the medical system has not closed.
 
 ---
 

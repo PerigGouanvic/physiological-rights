@@ -27,13 +27,13 @@ title: Right to Adequate Folate Levels
 > *"Folate, an essential nutrient integral to the function of numerous critical cellular processes, functions as a family of metabolic cofactors that participate in 1-carbon transfer reactions, cellular methylation reactions, amino acid metabolism, and nucleotide biosynthesis. […] Observations indicating adverse effects from excess folic acid intake, elevated folate status, and unmetabolized folic acid (UMFA) remain inconclusive; the data do not provide the evidence needed to affect public health recommendations. Moreover, strong biological and mechanistic premises connecting elevated folic acid intake, UMFA, and/or high folate status to adverse health outcomes are lacking. However, the body of evidence on potential adverse health outcomes indicates the need for comprehensive research to clarify these issues and bridge knowledge gaps."*
 > Maruvada, Stover, Mason et al., NIH workshop, *American Journal of Clinical Nutrition*, 2020{% include cite.html id="maruvada-2020" ex="intro,abstract" %}
 
-This passage does not come from a fringe working group: it brings together experts from the NIH, the FDA, the CDC, Canadian and American universities, and three of the leading researchers in folate metabolism (Patrick Stover, Joel Mason, Jacob Selhub). Its scope is direct: the scientific institutions that declared victory over folate deficiency through fortification acknowledged, in 2020, that **"the health implications, if any, of elevated folate or UMFA exposures are unknown"**.{% include cite.html id="maruvada-2020" ex="umfa" %} This report documents why that ignorance is not trivial.
+This passage brings together experts from the NIH, the FDA, the CDC, Canadian and American universities, and three of the leading researchers in folate metabolism (Patrick Stover, Joel Mason, Jacob Selhub). The scientific institutions that declared victory over folate deficiency through fortification acknowledged, in 2020, that **"the health implications, if any, of elevated folate or UMFA exposures are unknown"**.{% include cite.html id="maruvada-2020" ex="umfa" %}
 
 ---
 
 ## A century of warnings
 
-In **1931**, Dr Lucy Wills (1888–1964) identified a severe anaemia of pregnancy in Bombay, curable with a yeast extract (Marmite){% include cite.html id="wills-1931" ex="title" %}{% include cite.html id="wills-1933" ex="marmite" %}{% include cite.html id="al-gailani-2014" ex="wills" %}. She could not identify the agent, later known as the "Wills factor"; *folic acid* was named in **1941** after its extraction from spinach leaves. In **1945**, Tom Spies showed that folic acid produced a prompt response in macrocytic anaemia{% include cite.html id="bailey-bond-2015" ex="history" %}. In **1991**, a randomized trial by the British *Medical Research Council* showed that supplementation reduced the risk of neural tube defects (NTD) by **72%** in women with a previous affected pregnancy{% include cite.html id="mrc-1991" ex="abstract" %}. The evidence was irrefutable. Policy, however, lagged.
+In **1931**, Dr Lucy Wills (1888–1964) identified a severe anaemia of pregnancy in Bombay, curable with a yeast extract (Marmite){% include cite.html id="wills-1931" ex="title" %}{% include cite.html id="wills-1933" ex="marmite" %}{% include cite.html id="al-gailani-2014" ex="wills" %}. She could not identify the agent, later known as the "Wills factor"; *folic acid* was named in **1941** after its extraction from spinach leaves. In **1945**, Tom Spies showed that folic acid produced a prompt response in macrocytic anaemia{% include cite.html id="bailey-bond-2015" ex="history" %}. In **1991**, a randomized trial by the British *Medical Research Council* showed that supplementation reduced the risk of neural tube defects (NTD) by **72%** in women with a previous affected pregnancy{% include cite.html id="mrc-1991" ex="abstract" %}.
 
 Since 1991, more than **5 million pregnancies** affected by neural tube anomalies could have been prevented, according to the estimate cited by Wald and colleagues{% include cite.html id="wald-2018" ex="tragedy" %}. Mandatory fortification (adopted in Canada and the United States in **1998**, now deployed in approximately 80 countries{% include cite.html id="wald-2022-nd" %}) represents a real but partial success. It reduced NTDs by **46%** in Canada{% include cite.html id="dewals-2007" ex="abstract" %} and by **28%** in the United States (21 to 35% depending on the surveillance method){% include cite.html id="williams-2015" ex="results" %}, but neural tube defects represent only a fraction of conditions linked to folate status. Spina bifida is the visible and quantifiable symptom of a far broader problem, and it is that visibility which led to **reducing folate to an obstetric matter**, at the expense of its systemic implications.
 
@@ -51,11 +51,11 @@ Folate deficiency that serum tests miss (plasma levels "within the normal range"
 
 ### Countries with fortification: the false victory
 
-In fortified countries, Canada and the United States foremost, plasma folate levels rose significantly after 1998. The prevalence of megaloblastic anaemia fell. NTDs receded. Institutions declared victory. And vigilance relaxed.
+In fortified countries, Canada and the United States foremost, plasma folate levels rose significantly after 1998. The prevalence of megaloblastic anaemia fell, NTDs receded, and institutions declared victory.
 
 Yet an NHANES analysis conducted 20 years after the introduction of fortification in the United States shows that red-cell folate below 748 nmol/L, the threshold of neural tube defect risk, persists in **18.6% of women aged 12 to 49** in 2011–2016; it had been 23.2% in 2007–2010{% include cite.html id="pfeiffer-2019" ex="abstract" %}. In Canada, data from the *Canadian Health Measures Survey* (~5,600 participants, 2007–2009) reveal that while "classic" folate deficiency is nearly absent, **4.6% of Canadians are deficient in B12**{% include cite.html id="macfarlane-2011" ex="abstract" %}, and 22% of women of childbearing age have red-cell folate below the concentration that protects against neural tube defects{% include cite.html id="colapinto-2011" ex="abstract" %}. The illusion of complete coverage rests on a marker (serum folate) that provides no information about the biological efficiency of the methyl cycle.
 
-More troubling still: among **Canadian children with sickle cell disease** supplemented with 1 mg/day of folic acid according to standard protocols, a study of eleven participants showed that **UMFA (unmetabolized folic acid) was detectable in all of them**{% include cite.html id="williams-scd-2021" ex="abstract" %}. Food fortification, combined with pharmaceutical supplementation, places these children in a regime of chronic exposure to a compound whose biological effects are, in the words of the NIH workshop, unknown{% include cite.html id="maruvada-2020" ex="umfa" %}.
+Among **Canadian children with sickle cell disease** supplemented with 1 mg/day of folic acid according to standard protocols, a study of eleven participants showed that **UMFA (unmetabolized folic acid) was detectable in all of them**{% include cite.html id="williams-scd-2021" ex="abstract" %}. Food fortification, combined with pharmaceutical supplementation, places these children in a regime of chronic exposure to a compound whose biological effects are, in the words of the NIH workshop, unknown{% include cite.html id="maruvada-2020" ex="umfa" %}.
 
 ---
 
@@ -69,7 +69,7 @@ More troubling still: among **Canadian children with sickle cell disease** suppl
 
 But the most neglected diagnostic tool remains the measurement of **plasma homocysteine**. Homocysteine is an intermediate product whose accumulation directly signals a failure of the methyl cycle, whatever the defective link (folate, B12, B6, MTHFR){% include cite.html id="reynolds-2006" ex="abstract" %}{% include cite.html id="coppen-2005" ex="abstract" %}. In routine clinical practice, this measurement is only ordered at the explicit request of a physician, and it does **not appear in standard blood panels**{% include cite.html id="medlineplus-homocysteine" ex="routine" %}. Yet longitudinal studies on high-functioning adults show that individuals in the lowest quartile of folate have a **1.6-fold higher risk** of being in the worst quartile of cognitive decline over 7 years, independently of homocysteine, suggesting a direct effect of folate on the brain, beyond the homocysteine proxy alone{% include cite.html id="kado-2005" ex="abstract" %}.
 
-The official surveillance system speaks in terms of "serum folate" and declares victory when anaemic deficiency disappears. It does not speak of **methyl flux**, SAM/SAH ratio, 5-MTHF bioavailability, or DHFR saturation. This is not a technical detail: it is the difference between measuring tyre pressure and measuring tread wear.
+The official surveillance system speaks in terms of "serum folate" and declares victory when anaemic deficiency disappears. It does not speak of **methyl flux**, SAM/SAH ratio, 5-MTHF bioavailability, or DHFR saturation. The difference is that between measuring tyre pressure and measuring tread wear.
 
 ---
 
@@ -90,7 +90,7 @@ At the centre of these processes is the production of **S-adenosylmethionine (SA
 
 ### The liver: factory and victim of the methyl cycle
 
-The liver is the central organ of the methyl cycle. It is the primary organ of folate metabolism{% include cite.html id="christensen-2015" ex="abstract" %} and the one where SAM is most abundant{% include cite.html id="lu-mato-2012" ex="abstract" %}. When the methyl cycle is disrupted (by folate deficiency, an MTHFR variant, or paradoxically by an *excess* of synthetic folic acid), it is the liver that pays the first price.
+The liver is the primary organ of folate metabolism{% include cite.html id="christensen-2015" ex="abstract" %} and the one where SAM is most abundant{% include cite.html id="lu-mato-2012" ex="abstract" %}. When the methyl cycle is disrupted (by folate deficiency, an MTHFR variant, or paradoxically by an *excess* of synthetic folic acid), it is the liver that pays the first price.
 
 Mouse studies show that **folate deficiency** and the *MTHFR 677TT* variant reduce the SAM/SAH ratio, lower methyltetrahydrofolate and betaine levels, and raise homocysteine; folate deficiency **predisposes males to hepatic fibrosis**, aggravated by the variant, while **the variant predisposes females to steatosis**, a sexual dimorphism revealing the complexity of genotype–nutrient interactions{% include cite.html id="leclerc-2024" ex="abstract" %}. In mice fed a high-fat, high-cholesterol diet, dysregulation of the hepatic methyl cycle is accompanied by a **30% depletion of methionine**, elevated SAH, and hepatic fat accumulation{% include cite.html id="pacana-2015" ex="abstract" %}. In humans, a review of NAFLD (non-alcoholic fatty liver disease) concludes, on evidence it calls not entirely consistent, that choline, methionine, folate and betaine concentrations may affect its progression{% include cite.html id="radziejewska-2020" ex="abstract" %}.
 
@@ -111,11 +111,11 @@ Without sufficient 5-MTHF:
 - Cerebral SAM decreases, impairing methylation of neuronal histones and DNA
 - Homocysteine accumulates and exerts direct neurotoxicity (NMDA receptor activation, oxidative stress, cerebrovascular lesions){% include cite.html id="hcy-review-2015" ex="cns" %}{% include cite.html id="hcy-review-2015" ex="nmda" %}
 
-This is not a rare disease. It is the daily functioning of the brain. Concentration, working memory, emotional regulation, sleep quality (melatonin), cognitive processing speed: all these processes have a direct metabolic dependence on methyl flux{% include cite.html id="reynolds-2006" ex="abstract" %}.
+Concentration, working memory, emotional regulation, sleep quality (melatonin), cognitive processing speed: all these processes have a direct metabolic dependence on methyl flux{% include cite.html id="reynolds-2006" ex="abstract" %}.
 
 ### "Normal" is already compromised
 
-Data from 3,910 elderly participants with folate *within the normal range* show that the group in the **lowest quartile** (still within reference values) has 1.3-fold higher odds of cognitive impairment than the highest quartile group, and that a decline toward this low-normal range multiplies the incident risk of dementia by 2.4 over 4 years of follow-up{% include cite.html id="jang-2019" ex="results" %}. This is not deficiency in the clinical sense. This is a gradient within the "normal" zone. Medicine has drawn its thresholds to detect acute pathological states, not to optimize brain biochemistry.
+Data from 3,910 elderly participants with folate *within the normal range* show that the group in the **lowest quartile** (still within reference values) has 1.3-fold higher odds of cognitive impairment than the highest quartile group, and that a decline toward this low-normal range multiplies the incident risk of dementia by 2.4 over 4 years of follow-up{% include cite.html id="jang-2019" ex="results" %}. Medicine has drawn its thresholds to detect acute pathological states, not to optimize brain biochemistry.
 
 Data from the *MacArthur Studies of Successful Aging* (499 high-functioning adults aged 70–79) confirm that the lowest quartile of folate is associated with a 1.6-fold higher risk of being in the worst quartile of cognitive decline over 7 years, independently of homocysteine, suggesting a direct effect, beyond simple homocysteine toxicity{% include cite.html id="kado-2005" ex="abstract" %}. An uncontrolled study in 45 patients with cognitive decline and folate deficiency shows that folate supplementation reduces plasma homocysteine and raises MMSE (cognitive score) within weeks; the gain was not correlated with the extent of hippocampal atrophy{% include cite.html id="hama-2020" ex="abstract" %}. The question is not merely "is my B9 within the normal range?", it is "is my methyl cycle running fast enough to sustain continuous brain methylation?"
 
@@ -165,7 +165,7 @@ The consequence has been documented since the 1990s{% include cite.html id="kell
 
 A clinical paradox documented by Christensen et al. in the *American Journal of Clinical Nutrition* (2015): high folic acid consumption **inhibits MTHFR activity** in the laboratory and reduces MTHFR protein in the livers of mice fed ten times the recommended level for 6 months, creating a **pseudo-MTHFR deficiency**{% include cite.html id="christensen-2015" ex="abstract" %}. The consequences: reduced hepatic 5-MTHF, a drop in the SAM/SAH ratio, reduced phosphatidylcholine levels, and histological liver lesions, particularly in animals already carrying the *Mthfr* +/− variant{% include cite.html id="christensen-2015" ex="abstract" %}.
 
-Simply put: **in mice with reduced MTHFR, excess folic acid *worsens* the functional deficiency in active folate**. Unconverted folic acid occupies enzyme sites, blocks the entry of natural 5-MTHF, and produces the opposite of the intended effect. Alnabbat et al. (2022) titled their paper: *"Excessive Folic Acid Mimics Folate Deficiency in Human Lymphocytes"*; in a human lymphoblastoid cell line, low and high folic acid similarly affected DNA methylation, markers of genomic damage, and DNA repair gene expression{% include cite.html id="alnabbat-2022" ex="abstract" %}.
+**In mice with reduced MTHFR, excess folic acid *worsens* the functional deficiency in active folate**. Unconverted folic acid occupies enzyme sites and blocks the entry of natural 5-MTHF. Alnabbat et al. (2022) titled their paper: *"Excessive Folic Acid Mimics Folate Deficiency in Human Lymphocytes"*; in a human lymphoblastoid cell line, low and high folic acid similarly affected DNA methylation, markers of genomic damage, and DNA repair gene expression{% include cite.html id="alnabbat-2022" ex="abstract" %}.
 
 ### UMFA masks B12 deficiency, and worsens the neurological prognosis
 
@@ -185,18 +185,18 @@ NK cells constitute a first line of defence against viruses and oncogenically dy
 
 ### What was solved, and what the solution allowed to be ignored
 
-Mandatory fortification accomplished something real and quantifiable: a 46% reduction in NTDs in Canada{% include cite.html id="dewals-2007" ex="abstract" %} and an accelerated fall in stroke mortality in the years following 1998 in the United States and Canada, not observed in England and Wales (without fortification), and consistent, for its authors, with a reduction in homocysteine{% include cite.html id="yang-2006" ex="abstract" %}. These are lives saved, suffering prevented.
+Mandatory fortification accomplished something real and quantifiable: a 46% reduction in NTDs in Canada{% include cite.html id="dewals-2007" ex="abstract" %} and an accelerated fall in stroke mortality in the years following 1998 in the United States and Canada, not observed in England and Wales (without fortification), and consistent, for its authors, with a reduction in homocysteine{% include cite.html id="yang-2006" ex="abstract" %}.
 
-But fortification also served as a shield. It allowed institutions to declare that "the folate problem is solved", and to stop questioning:
+But fortification also allowed institutions to declare that "the folate problem is solved", and to stop questioning:
 
 - the distinction between **natural dietary folate** (reduced polyglutamates, directly bioactive) and **synthetic folic acid** (oxidised pro-vitamin, requiring activation)
 - the **functional status** of the methyl cycle (SAM/SAH ratio, homocysteine, cerebral 5-MTHF)
 - individual variability related to **MTHFR variants** (the TT genotype is estimated at more than 25% of Hispanics and 10 to 15% of North American Caucasians{% include cite.html id="medline-mthfr" ex="abstract" %}) for whom synthetic folic acid is partially unusable
 - **chronic saturation of DHFR** by fortification combined with supplementation, creating a near-universal UMFA regime
 
-Worse still: UMFA binds to **folate receptors (FOLR) with 6 to 10 times greater affinity than 5-MTHF**{% include cite.html id="maruvada-2020" ex="folr" %}. This means synthetic folic acid competes with the active form for access to the cerebral, placental, and renal transporter, without necessarily being converted once inside. The receptor is occupied by a form that is biologically inert until it is converted.
+UMFA also binds to **folate receptors (FOLR) with 6 to 10 times greater affinity than 5-MTHF**{% include cite.html id="maruvada-2020" ex="folr" %}. This means synthetic folic acid competes with the active form for access to the cerebral, placental, and renal transporter, without necessarily being converted once inside.
 
-Fortification made synthetic folic acid the *de facto* universal standard for folate supplementation, while **the only biologically active form, 5-MTHF, is available and directly usable**{% include cite.html id="prinz-langenohl-2009" ex="abstract" %}. This choice is not justified by physiology. It is justified by history (folic acid was the compound synthesizable in 1945{% include cite.html id="angier-1945" ex="title" %}), economics (cheaper), and a regulatory inertia that conflates "improved blood levels" with "normalized cellular biochemistry."
+Fortification made synthetic folic acid the *de facto* universal standard for folate supplementation, while **the only biologically active form, 5-MTHF, is available and directly usable**{% include cite.html id="prinz-langenohl-2009" ex="abstract" %}. This choice is justified not by physiology but by history (folic acid was the compound synthesizable in 1945{% include cite.html id="angier-1945" ex="title" %}), economics (cheaper), and a regulatory inertia that conflates "improved blood levels" with "normalized cellular biochemistry."
 
 ---
 
@@ -224,7 +224,7 @@ Researcher at the *Jean Mayer USDA Human Nutrition Research Center on Aging* (Tu
 
 > *"We found an inverse relation between the presence of unmetabolized FA in plasma and NK cytotoxicity. NK cytotoxicity was approximately 23% lower among women with detectable folic acid (P = 0.04)."*
 
-This study was published 20 years ago. It remains ignored by virtually all clinical guidelines on folic acid supplementation.
+This study, published 20 years ago, remains ignored by virtually all clinical guidelines on folic acid supplementation.
 
 ### Karen Christensen & Rima Rozen: The pseudo-deficiency created by excess
 
@@ -232,7 +232,7 @@ The team of Rima Rozen at McGill University (Montreal), pioneers in the study of
 
 > *"We suggest that high folic acid consumption reduces MTHFR protein and activity levels, creating a pseudo-MTHFR deficiency. This deficiency results in hepatocyte degeneration, suggesting a 2-hit mechanism whereby mutant hepatocytes cannot accommodate the lipid disturbances and altered membrane integrity arising from changes in phospholipid/lipid metabolism. These preliminary findings may have clinical implications for individuals consuming high-dose folic acid supplements, particularly those who are MTHFR deficient."*
 
-This work was carried out in Montreal, in a Canadian institution, in a country where fortification has been mandatory since 1998. It did not modify Canadian public health recommendations.
+This work did not modify Canadian public health recommendations.
 
 ### Dr Jill James: Maternal epigenetics and autism
 

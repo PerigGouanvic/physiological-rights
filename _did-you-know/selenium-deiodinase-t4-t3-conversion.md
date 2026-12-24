@@ -24,11 +24,11 @@ In 1991, Michael Berry, Zaman Banu, and P. Reed Larsen published in *Nature* the
 >
 > — Berry, Banu & Larsen, *Nature*, 1991{% include cite.html id="berry-1991" ex="abstract" %}
 
-The biochemistry that follows from this finding is quantitatively striking. The higher nucleophilicity of selenium compared to the sulfur of cysteine makes the selenocysteine version of the enzyme roughly **100-fold more efficient** at catalyzing the deiodination of iodothyronines than a cysteine-substituted version would be. Selenium is not a minor cofactor. It is the catalytic centre.
+The higher nucleophilicity of selenium compared to the sulfur of cysteine makes the selenocysteine version of the enzyme roughly **100-fold more efficient** at catalyzing the deiodination of iodothyronines than a cysteine-substituted version would be. Selenium is the catalytic centre.
 
 ## The clinical signature that ordinary workup misses
 
-In selenium deficiency, the signature is: elevated T4, low T3, normal or normal-high TSH. A patient with this profile has a thyroid gland producing enough hormone, a pituitary satisfied by the amount, and a periphery that cannot activate what circulates. The T3 the tissues need does not arrive.
+In selenium deficiency, the signature is: elevated T4, low T3, normal or normal-high TSH. A patient with this profile has a thyroid gland producing enough hormone, a pituitary satisfied by the amount, and a periphery that cannot activate what circulates.
 
 ## What routine care measures
 

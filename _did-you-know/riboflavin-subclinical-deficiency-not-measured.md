@@ -15,7 +15,7 @@ last_revised: December 2026
 
 # Did you know…
 
-**Biochemical riboflavin deficiency is much more widespread than public-health data suggests, especially in high-income countries.** The reason is not that the deficiency is well-managed. It is that riboflavin biomarkers are almost never measured in human studies, so the deficit does not appear in the data that guide policy.
+**Biochemical riboflavin deficiency is much more widespread than public-health data suggests, especially in high-income countries.** Riboflavin biomarkers are almost never measured in human studies, so the deficit does not appear in the data that guide policy.
 
 ## The claim, in the words of the Annual Review of Nutrition
 
@@ -29,7 +29,7 @@ A study in Metro Vancouver has already shown what actual measurement produces: *
 
 ## The MTHFR interaction that changes the argument
 
-The MTHFR 677C>T polymorphism affects **30 to 60% of the population depending on ethnicity**, making it one of the most clinically relevant genetic interactions linked to B2. The reason it matters is simple: MTHFR is a riboflavin-dependent enzyme.{% include cite.html id="mcnulty-2002" ex="abstract" %} In its low-activity variant, the enzyme requires more riboflavin than the average, and it does not function well when riboflavin is depleted{% include cite.html id="mcnulty-2006" ex="abstract" %}:
+The MTHFR 677C>T polymorphism affects **30 to 60% of the population depending on ethnicity**, making it one of the most clinically relevant genetic interactions linked to B2. MTHFR is a riboflavin-dependent enzyme.{% include cite.html id="mcnulty-2002" ex="abstract" %} In its low-activity variant, the enzyme requires more riboflavin than the average, and it does not function well when riboflavin is depleted{% include cite.html id="mcnulty-2006" ex="abstract" %}:
 
 > *"MTHFR is therefore a riboflavin-dependent enzyme, and the less riboflavin available, the less functional it becomes. [...] People with the MTHFR 677CT mutation had high homocysteine levels only if they had low riboflavin levels."*{% include cite.html id="vitaverse-riboflavin" ex="quote,study" %}{% include cite.html id="garcia-minguillan-2014" ex="abstract" %}
 
@@ -37,7 +37,7 @@ In practice, millions of people carrying the MTHFR polymorphism and taking methy
 
 ## The transporter mutation nobody screens for
 
-There is a further level. As the National Organization for Rare Disorders describes:
+As the National Organization for Rare Disorders describes:
 
 > *"When a variant occurs in any of these three [riboflavin transporter] genes, the resulting transporter protein may be abnormal, inefficient or entirely absent. This defect prevents riboflavin from crossing cell membranes, so even if blood levels of vitamin B2 appear normal, cells become starved of this vital nutrient."*
 >

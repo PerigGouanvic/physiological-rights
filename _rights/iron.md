@@ -52,17 +52,17 @@ The tools are honest. The routine reading of them is not.
 
 Iron is one of the few nutrients for which the medical field has developed, and knows how to use, a **proper multi-marker functional assessment**. The full panel (serum ferritin, serum iron, transferrin, transferrin saturation, soluble transferrin receptor (sTfR), and C-reactive protein (CRP) to correct for the inflammatory rise of ferritin) is capable of answering the question of tissue iron adequacy with a precision that most nutritional assessments cannot approach. As a template of what nutritional testing should look like, the iron panel is the field's honest case.
 
-*[Behind Every Test, an Industry](/critique/behind-every-test-an-industry/)* names iron as exactly this: the anchor case. That claim stands.
+*[Behind Every Test, an Industry](/critique/behind-every-test-an-industry/)* names iron as exactly this: the anchor case.
 
 ### What is ordered: and what is not
 
-In primary care, the panel that could be ordered and the panel that is ordered are not the same. In most non-specialist settings, **serum ferritin alone** is drawn. Transferrin saturation is sometimes added; sTfR and CRP-corrected ferritin, almost never. The result is that the interpretive burden is placed entirely on a single number (ferritin), which is itself an acute-phase reactant and rises with any inflammation, obscuring true depletion in patients with concurrent chronic inflammation, obesity, or infection.
+In most non-specialist settings, **serum ferritin alone** is drawn. Transferrin saturation is sometimes added; sTfR and CRP-corrected ferritin, almost never. The interpretive burden is placed entirely on a single number, which is itself an acute-phase reactant and rises with any inflammation, obscuring true depletion in patients with concurrent chronic inflammation, obesity, or infection.
 
 ### The threshold problem
 
 The World Health Organization's cutoff for iron deficiency in non-pregnant adult women is a serum ferritin of **15 µg/L**, a value its own documents describe as based on expert opinion.{% include cite.html id="mei-2021" ex="abstract" %} Many clinical laboratories print reference ranges that start below this: 10, 12 µg/L, depending on the platform and the population whose distribution generated the interval. **Zuguo Mei** and colleagues at the US CDC (*The Lancet Haematology*, 2021) found, in NHANES data, that haemoglobin and soluble transferrin receptor begin to shift at a ferritin of about **25 µg/L** in women.{% include cite.html id="mei-2021" ex="abstract" %} Pasricha and coauthors argue for **30 µg/L**.{% include cite.html id="pasricha-2021" ex="abstract" %} Randomised trials of iron for fatigue in non-anaemic women have enrolled women with ferritin up to **50 µg/L**, and found benefit.{% include cite.html id="krayenbuehl-2011" ex="abstract" %}{% include cite.html id="vaucher-2012" ex="abstract" %} In restless legs syndrome, the International Restless Legs Syndrome Study Group finds oral iron possibly effective up to **75 µg/L**, and intravenous iron up to 300.{% include cite.html id="allen-2018" ex="abstract" %}
 
-The distance between 10–15 and 30–75 is where the failure of the test lives. It is not a failure of biochemistry. It is a failure of interpretation.
+The distance between 10–15 and 30–75 is where the failure of the test lives.
 
 See *[The Ferritin Threshold](/editorials/the-ferritin-threshold/)* for the full argument on the number that unmakes the field's honest tool.
 
@@ -76,15 +76,13 @@ The clinical presentation of IDWA is what primary care most consistently attribu
 
 ## Iron: far more than haemoglobin
 
-The public-facing story of iron is a story about red blood cells. The biological story is much larger.
-
 ### Oxidative phosphorylation
 
 Iron is a structural component of the **cytochromes** of the mitochondrial electron transport chain (Complex I, Complex II, Complex III, Complex IV), and of **aconitase** in the Krebs cycle. Every ATP produced by aerobic respiration in every cell of the body passes through iron-sulfur clusters. When tissue iron falls, cellular energy production falls with it, before the red cell count ever registers a change. The exhaustion of iron deficiency without anaemia is not psychosomatic. It is bioenergetic.
 
 ### DNA synthesis
 
-**Ribonucleotide reductase**, the enzyme that converts ribonucleotides to deoxyribonucleotides (the rate-limiting step in DNA synthesis and repair), is an iron-dependent enzyme. Every dividing cell in the body, from bone marrow to gut epithelium to hair follicle, requires iron for replication. The hair loss of iron deficiency is not a cosmetic side-effect; it is the visible face of an impaired synthesis process.
+**Ribonucleotide reductase**, the enzyme that converts ribonucleotides to deoxyribonucleotides (the rate-limiting step in DNA synthesis and repair), is an iron-dependent enzyme. Every dividing cell in the body, from bone marrow to gut epithelium to hair follicle, requires iron for replication. The hair loss of iron deficiency is the visible face of an impaired synthesis process.
 
 ### Dopamine and the brain
 
@@ -124,11 +122,11 @@ The population most systematically underdiagnosed is women with heavy menstrual 
 
 ### Restless legs and cognitive symptoms
 
-The International Restless Legs Syndrome Study Group guidelines consider oral iron for symptomatic RLS at a serum ferritin up to **75 µg/L**.{% include cite.html id="allen-2018" ex="abstract" %} Primary care rarely reads ferritin above 15 as deficient. The gap is measured in a factor of five, and in years of untreated symptoms.
+The International Restless Legs Syndrome Study Group guidelines consider oral iron for symptomatic RLS at a serum ferritin up to **75 µg/L**.{% include cite.html id="allen-2018" ex="abstract" %} Primary care rarely reads ferritin above 15 as deficient.
 
 ### The developmental window
 
-Beard's work established that iron deficiency during gestation and infancy produces effects on cognitive and motor development that **do not fully reverse** after ferritin is repleted.{% include cite.html id="beard-connor-2003" ex="abstract" %}{% include cite.html id="beard-2008" ex="abstract" %}{% include cite.html id="lozoff-georgieff-2006" ex="abstract" %} The threshold problem is thus not merely a matter of adult symptomatic burden. It is a matter of what a generation loses when the number printed on the lab report is set at the wrong place.
+Beard's work established that iron deficiency during gestation and infancy produces effects on cognitive and motor development that **do not fully reverse** after ferritin is repleted.{% include cite.html id="beard-connor-2003" ex="abstract" %}{% include cite.html id="beard-2008" ex="abstract" %}{% include cite.html id="lozoff-georgieff-2006" ex="abstract" %} The threshold problem is thus also a matter of what a generation loses when the number printed on the lab report is set at the wrong place.
 
 ---
 
@@ -138,13 +136,13 @@ Beard's work established that iron deficiency during gestation and infancy produ
 
 Iron is one of the most heavily supplemented nutrients in the public-health arsenal. Mandatory fortification of milled grain with iron is in place in dozens of countries. Infant formula and prenatal supplements deliver measured doses. The red-meat lobby carries the message that adequate iron requires adequate red meat. The framework's coherence depends on a specific claim: that deficiency, in the fortified world, is rare.
 
-Set the threshold at 15 µg/L and the claim is defended. Set the threshold at 30 or 50 (the values the specialty literature supports), and a substantial fraction of premenopausal women in industrialised populations are revealed as deficient. The fortification framework does not, in fact, cover the population it claims to cover. The threshold is where the failure is hidden.
+Set the threshold at 15 µg/L and the claim is defended. Set the threshold at 30 or 50 (the values the specialty literature supports), and a substantial fraction of premenopausal women in industrialised populations are revealed as deficient.
 
 ### The intravenous iron market
 
 Downstream of the threshold, the intravenous iron market is expensive per unit and requires specialist infrastructure: **ferric carboxymaltose** (Injectafer, Ferinject), **ferric derisomaltose** (Monoferric), **ferumoxytol** (Feraheme). A low ferritin threshold contains referral. A patient at ferritin 12 is told to eat spinach. A patient at ferritin 4, hospitalised for anaemic collapse, is referred for infusion. The threshold is the gate that separates the two, and it is set high enough that the flow through the gate remains manageable for the specialist supply.
 
-The industries do not, in most cases, actively lobby for a low threshold. They benefit from its inertia. And a technical detail compounds it: the reference range on the lab printout is generated by each laboratory from its **local population's percentile distribution**. In a population where iron deficiency is widespread, that distribution is itself depressed. A ferritin of 12 sits inside the population's own lower percentile. The reference range is the population, not the biology. And the population is, on this specific nutrient, deficient.
+The industries do not, in most cases, actively lobby for a low threshold. They benefit from its inertia. And the reference range on the lab printout is generated by each laboratory from its **local population's percentile distribution**. In a population where iron deficiency is widespread, that distribution is itself depressed. A ferritin of 12 sits inside the population's own lower percentile. The reference range is the population, not the biology. And the population is, on this specific nutrient, deficient.
 
 ### The vicious cycle in primary care
 
@@ -166,8 +164,6 @@ Auerbach's practice in Baltimore has treated patients with intravenous iron acro
 
 Head of the Population Health and Immunity Division at WEHI in Melbourne, Pasricha led the *Lancet* 2021 seminar on iron deficiency, which places the diagnostic threshold at a ferritin of 30 µg/L in the absence of inflammation.{% include cite.html id="pasricha-2021" ex="abstract" %}{% include cite.html id="auerbach-2025" ex="abstract" %}
 
-The value has been in the literature for years. It has not migrated into the laboratory reference ranges.
-
 ### Zuguo Mei: CDC
 
 Mei and colleagues, using NHANES data, established that iron-dependent haematological markers begin to shift at ferritin values well above the WHO threshold of 15 µg/L:
@@ -188,9 +184,9 @@ Cook's work at the University of Washington in the 1970s, following that of Jaco
 
 ### John L. Beard: Iron and the brain
 
-Beard's twenty years of work at Penn State documented that iron deficiency in developmental windows produces cognitive and behavioural effects that persist after biochemical repletion: a finding that transforms the threshold question from a question of adult symptom control into a question of generational damage.{% include cite.html id="beard-2008" ex="abstract,affiliation" %}{% include cite.html id="beard-connor-2003" ex="abstract" %}{% include cite.html id="lozoff-georgieff-2006" ex="abstract" %}
+Beard's twenty years of work at Penn State documented that iron deficiency in developmental windows produces cognitive and behavioural effects that persist after biochemical repletion.{% include cite.html id="beard-2008" ex="abstract,affiliation" %}{% include cite.html id="beard-connor-2003" ex="abstract" %}{% include cite.html id="lozoff-georgieff-2006" ex="abstract" %}
 
-An honest multi-marker panel, read against a threshold set at the bottom of a deficient population's own distribution, delivers a false reassurance to a substantial fraction of the people it examines. Iron status, read at a threshold that reflects tissue function, is a right in the sense [this resource uses the word](/definitions/physiological-rights/).
+Iron status, read at a threshold that reflects tissue function, is a right in the sense [this resource uses the word](/definitions/physiological-rights/).
 
 ---
 

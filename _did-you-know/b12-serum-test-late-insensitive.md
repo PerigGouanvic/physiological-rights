@@ -33,7 +33,7 @@ The gap is narrow. The authors concluded that holoTC is the preferred first-line
 
 ## Why the earlier markers are not ordered
 
-Total serum B12 measures all forms of circulating cobalamin, including the roughly 80% that is bound to haptocorrin and is not bioavailable to cells. Only the fraction bound to transcobalamin (holoTC) can be taken up and used. Methylmalonic acid rises as the enzymatic step that requires B12 in the mitochondrion begins to stall. Both markers detect functional deficiency before circulating B12 drops out of the reference range. Both are validated. Both are almost never ordered in first-line clinical workup, because serum B12 is cheaper, faster, and highly automated. The clinical guidance in most jurisdictions defaults to the cheaper marker, and the deficit that presents late becomes the clinical picture that gets diagnosed late.
+Total serum B12 measures all forms of circulating cobalamin, including the roughly 80% that is bound to haptocorrin and is not bioavailable to cells. Only the fraction bound to transcobalamin (holoTC) can be taken up and used. Methylmalonic acid rises as the enzymatic step that requires B12 in the mitochondrion begins to stall. Both markers detect functional deficiency before circulating B12 drops out of the reference range. They are almost never ordered in first-line clinical workup, because serum B12 is cheaper, faster, and highly automated. The clinical guidance in most jurisdictions defaults to the cheaper marker.
 
 ## The neurological cost of the false reassurance
 

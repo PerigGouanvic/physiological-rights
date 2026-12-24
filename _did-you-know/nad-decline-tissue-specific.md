@@ -19,14 +19,14 @@ last_revised: December 2026
 
 ## The claim, in the reference of NAD+ biology
 
-The most comprehensive tissue-by-tissue picture comes from a growing consensus across multiple laboratories, summarized in a 2020 review by McReynolds and colleagues. The picture is nuanced:
+The most comprehensive tissue-by-tissue picture comes from a growing consensus across multiple laboratories, summarized in a 2020 review by McReynolds and colleagues:
 
 - **Skin**: cumulative loss of at least 50% across adult life, read from averages; the original study did not calculate the degree of decline.{% include cite.html id="massudi-2012" ex="abstract" %}{% include cite.html id="mcreynolds-2020" ex="human" %}
 - **Brain**: about 10 to 25% drop from young adulthood to old age in two magnetic-resonance studies,{% include cite.html id="zhu-2015" ex="abstract" %} and no consistent difference in a third.{% include cite.html id="mcreynolds-2020" ex="human" %}
 - **Liver**: about 30% lower in patients over 60 than in patients under 45.{% include cite.html id="mcreynolds-2020" ex="human" %}
 - **Skeletal muscle**: human data remain scarce.{% include cite.html id="elhassan-2019" ex="abstract" %}
 
-The generalization that NAD+ "plummets to half of youth levels by middle age" oversimplifies. The specific tissue matters. Skin is where the dramatic decline has been reported. Brain and muscle are where the picture is more mixed.
+The generalization that NAD+ "plummets to half of youth levels by middle age" oversimplifies.
 
 ## Why this still matters clinically
 

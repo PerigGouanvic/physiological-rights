@@ -40,7 +40,7 @@ The psychiatric dose of lithium (for bipolar mood stabilization) is 600 to 1,200
 
 ## What no jurisdiction has tested prospectively
 
-No public-health authority has run a prospective trial of lithium water fortification for suicide prevention. The observational evidence has stood for thirty-five years. The intervention would be trivially cheap, technically simple, and reversible. The absence of the trial is not a scientific gap. It is an institutional one.
+No public-health authority has run a prospective trial of lithium water fortification for suicide prevention. The observational evidence has stood for thirty-five years. The intervention would be trivially cheap, technically simple, and reversible. The absence of the trial is an institutional gap.
 
 ---
 

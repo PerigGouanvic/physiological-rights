@@ -24,7 +24,7 @@ Steven Zeisel of the University of North Carolina at Chapel Hill did the laborat
 >
 > — Steven Zeisel, *Annual Review of Nutrition*, 2006{% include cite.html id="zeisel-2006" ex="abstract" %}
 
-Later survey data bear the sentence out. In the US National Health and Nutrition Examination Survey of 2009 to 2012, only 6.6% of adults reached the adequate intake for choline.{% include cite.html id="wallace-fulgoni-2016" ex="abstract" %}
+In the US National Health and Nutrition Examination Survey of 2009 to 2012, only 6.6% of adults reached the adequate intake for choline.{% include cite.html id="wallace-fulgoni-2016" ex="abstract" %}
 
 ## Why the intake gap matters, in three roles
 

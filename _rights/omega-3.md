@@ -25,7 +25,7 @@ title: Right to Adequate Omega-3 Status (EPA/DHA)
 
 ## The dual architectural and diplomatic role
 
-Each of your 37 trillion cells is surrounded by a membrane. This membrane is not a rigid wall: it is a **living, liquid, dynamic film**, whose fluidity depends directly on its fatty acid composition. Long-chain omega-3 fatty acids (EPA and DHA) are curved, flexible molecules. Incorporated into membranes, they ensure that receptors move correctly within them, that ion channels open and close at the right moment, that chemical signals pass with fidelity. A membrane poor in omega-3 is like a window whose mechanism is rusting: it can still open, but with delay, incompletely, at an angle.{% include cite.html id="peet-stokes-2005" ex="abstract" %}
+Each of your 37 trillion cells is surrounded by a membrane, a **living, liquid, dynamic film** whose fluidity depends directly on its fatty acid composition. Long-chain omega-3 fatty acids (EPA and DHA) are curved, flexible molecules. Incorporated into membranes, they ensure that receptors move correctly within them, that ion channels open and close at the right moment, that chemical signals pass with fidelity. A membrane poor in omega-3 is like a window whose mechanism is rusting: it can still open, but with delay, incompletely, at an angle.{% include cite.html id="peet-stokes-2005" ex="abstract" %}
 
 The second role of omega-3 is that of **inflammation diplomat**. From EPA and DHA, the body manufactures molecules called **resolvins, protectins, and maresins**: specialised pro-resolving mediators. These molecules do not inhibit inflammation as a classical anti-inflammatory would: they **actively signal the end of hostilities**, order the clearance of cellular debris, and organise tissue repair. Without them, inflammation resolves incompletely, and becomes chronic.{% include cite.html id="moro-2016" ex="abstract" %}
 
@@ -54,7 +54,7 @@ Reviews from three decades agree on the pattern: conversion to EPA is restricted
 
 For an adult man, at the conversion rates measured in tracer studies, 5 g of ALA (about 10 g of flaxseed oil) yields at most a few milligrams of DHA. The brain itself turns over only about 4 mg of DHA a day, with a half-life of some two and a half years,{% include cite.html id="umhau-2009" ex="abstract" %} so the issue is not the brain's daily ration but the stock built over years in every membrane: in feeding studies, ALA does not raise plasma DHA at all.{% include cite.html id="arterburn-2006" ex="abstract" %} An older review found conversion cut by 40 to 50% on a diet rich in omega-6,{% include cite.html id="gerster-1998" ex="abstract" %} the defining characteristic of the Western diet.
 
-The newest data complicate the picture, and the tension deserves to be shown rather than settled. In the NuEva study (2025), 3 g a day of ALA from flaxseed oil for nine months, on top of nutrient-optimised menus, raised red-cell EPA by 27 to 41% and **DHA by 13 to 26%** in omnivores, flexitarians, vegetarians and vegans alike; the gain was largest in those who started lowest, and, against the older review, did not depend on linoleic acid intake.{% include cite.html id="frontiers-2025-flax" ex="results" %} A planned, supplemented plant diet can move DHA. An unplanned one, or a label that says "omega-3" on a biscuit, is another matter.
+The newest data complicate the picture. In the NuEva study (2025), 3 g a day of ALA from flaxseed oil for nine months, on top of nutrient-optimised menus, raised red-cell EPA by 27 to 41% and **DHA by 13 to 26%** in omnivores, flexitarians, vegetarians and vegans alike; the gain was largest in those who started lowest, and, against the older review, did not depend on linoleic acid intake.{% include cite.html id="frontiers-2025-flax" ex="results" %} A planned, supplemented plant diet can move DHA. An unplanned one, or a label that says "omega-3" on a biscuit, is another matter.
 
 **What the industry does:**
 - Labels products "rich in omega-3" as soon as they contain ALA (flaxseed oil added to cereals, omega-3 in vegan biscuits)
@@ -77,7 +77,7 @@ The typical institutional response (Health Canada, the FDA, the WHO) consists of
 
 ### What these recommendations avoid saying
 
-Health Canada's own 2007 assessment notes *"limited experimental studies suggesting that the nutritional benefits of selenium and omega 3 fatty acids, both commonly found in fish and/or marine mammals, might counteract the adverse effects of methylmercury to some degree."*{% include cite.html id="health-canada-2007" ex="counteract" %} In other words, authorities know the problem is not binary, but consumption recommendations remain constructed on **risk alone**.
+Health Canada's own 2007 assessment notes *"limited experimental studies suggesting that the nutritional benefits of selenium and omega 3 fatty acids, both commonly found in fish and/or marine mammals, might counteract the adverse effects of methylmercury to some degree."*{% include cite.html id="health-canada-2007" ex="counteract" %} Yet consumption recommendations remain constructed on **risk alone**.
 
 An analysis published in *Environmental Health Perspectives* (2011) is direct:
 
@@ -91,9 +91,9 @@ No national health authority asks: **why are fish contaminated and what is being
 
 ## The silent revolution of cultivated algae
 
-The most elegant solution to this dilemma exists and is rapidly developing, but remains virtually invisible in official recommendations.
+The most elegant solution to this dilemma is rapidly developing, but remains virtually invisible in official recommendations.
 
-**The fundamental fact**: fish do not *produce* omega-3. They **accumulate** them by eating marine microalgae. It is these microalgae that synthesise EPA and DHA from scratch.{% include cite.html id="quadra-algae" ex="producers" %}
+Fish do not *produce* omega-3. They **accumulate** them by eating marine microalgae, which synthesise EPA and DHA from scratch.{% include cite.html id="quadra-algae" ex="producers" %}
 
 Marine microalgae (notably *Schizochytrium*, *Nannochloropsis*, *Isochrysis*, and *Phaeodactylum*) can be cultivated in **closed bioreactors**, in sterile conditions, without seawater or a polluted food chain.{% include cite.html id="corbion-algaprime" ex="fermentation" %}
 
@@ -114,8 +114,6 @@ Companies such as **Corbion** (AlgaPrime™ DHA),{% include cite.html id="corbio
 
 ## The inflammatory terrain: resolvins, protectins, and maresins
 
-This is the domain where the gap between science and medical practice is widest.
-
 Since the pioneering work of Dr **Charles Serhan** (Harvard Medical School) in the 2000s, we have known that EPA and DHA are not merely "passive anti-inflammatories": they are the **active precursors** of a cascade of pro-resolving lipid mediators:
 
 - **E-series resolvins** (from EPA): RvE1, RvE2, RvE3
@@ -127,7 +125,7 @@ These molecules instruct macrophages to **switch phenotype** (from pro-inflammat
 
 > *"Resolvins are thought to be the active metabolites of ω-3 PUFA, and are responsible for facilitating the resolving phase of acute inflammation. Clinically, resolvins have been associated with resolution of acute kidney injury and acute lung injury, micro and macro vascular response to injury, and inhibition of microglia-activated inflammation in neurodegenerative disorders."* — Moro and colleagues, 2016{% include cite.html id="moro-2016" ex="abstract" %}
 
-**The concrete clinical problem**: medicine measures inflammation with CRP, IL-6, erythrocyte sedimentation rate, markers of the inflammatory *state*. It does not measure **resolution mediators** (resolvins, protectins, maresins), which would inform on the *resolving capacity* of the organism. A patient with a normal CRP but defective inflammatory resolution can maintain a chronic low-grade inflammation totally invisible in standard blood panels.
+Medicine measures inflammation with CRP, IL-6, erythrocyte sedimentation rate, markers of the inflammatory *state*. It does not measure **resolution mediators** (resolvins, protectins, maresins), which would inform on the *resolving capacity* of the organism. A patient with a normal CRP but defective inflammatory resolution can maintain a chronic low-grade inflammation totally invisible in standard blood panels.
 
 ---
 
@@ -155,7 +153,7 @@ In the US Physicians' Health Study, men whose blood levels of long-chain omega-3
 
 ### What mainstream medicine measures, or rather, doesn't
 
-The Omega-3 Index is not part of any standard blood panel. Commercial laboratories offer it and several related tests,{% include cite.html id="dicklin-2024" ex="abstract" %} but the measurement of membrane fatty acids belongs to the routine protocols of no specialty: neither cardiology, neurology, psychiatry, rheumatology, nor gastroenterology.
+Commercial laboratories offer the Omega-3 Index and several related tests,{% include cite.html id="dicklin-2024" ex="abstract" %} but the measurement of membrane fatty acids belongs to the routine protocols of no specialty: neither cardiology, neurology, psychiatry, rheumatology, nor gastroenterology.
 
 **Available but not routinely used tests:**
 - **Omega-3 Index** (EPA+DHA % in red blood cells): OmegaQuant, Labcorp, and certain specialised Canadian and European laboratories
@@ -167,11 +165,11 @@ The Omega-3 Index is not part of any standard blood panel. Commercial laboratori
 
 ## Conditions where the science-medicine gap is glaring
 
-Association is not causation. An omega-3 deficit is one etiology among several to explore for each of the conditions below, not the sole one. What the sections that follow document is that no routine clinical panel measures omega-3 status when the presentation would warrant it, so the deficit is never named even where it is a modifiable factor.
+Association is not causation. An omega-3 deficit is one etiology among several to explore for each of the conditions below. But no routine clinical panel measures omega-3 status when the presentation would warrant it, so the deficit is never named even where it is a modifiable factor.
 
 ### Psychiatry: solid evidence, persistent indifference
 
-DHA is the **major lipid constituent of the prefrontal cortex and grey matter**: it is a major structural component of neuronal membranes, and its abundance there shapes how membrane receptors work.{% include cite.html id="peet-stokes-2005" ex="abstract" %}
+DHA is the **major lipid constituent of the prefrontal cortex and grey matter**, and its abundance in neuronal membranes shapes how membrane receptors work.{% include cite.html id="peet-stokes-2005" ex="abstract" %}
 
 Established data:
 - Depressed patients have **reduced EPA and DHA membrane levels** in their red blood cells and platelets
@@ -182,7 +180,7 @@ Established data:
 
 > *"Epidemiological studies indicate an association between depression and low dietary intake of omega-3 fatty acids, and biochemical studies have shown reduced levels of omega-3 fatty acids in red blood cell membranes in both depressive and schizophrenic patients."* — Peet and Stokes, 2005{% include cite.html id="peet-stokes-2005" ex="abstract" %}
 
-In mainstream psychiatry, no blood panel measures omega-3. Patients receive antidepressants, antipsychotics, and mood stabilisers without their DHA/EPA status ever having been assessed, and without EPA supplementation being offered as an adjunct, despite the evidence.{% include cite.html id="guu-2019" ex="abstract" %}
+In mainstream psychiatry, patients receive antidepressants, antipsychotics, and mood stabilisers without their DHA/EPA status ever having been assessed, and without EPA supplementation being offered as an adjunct, despite the evidence.{% include cite.html id="guu-2019" ex="abstract" %}
 
 ### Cardiovascular disease: the paradox of negative studies
 
@@ -220,7 +218,7 @@ The authors highlight a **time effect** for omega-3: the benefit appears to grow
 
 **1. The absence of a lucrative patent.** Omega-3 fatty acids are natural molecules that cannot be patented in their standard dietary form. The pharmaceutical industry has no interest in funding mega-trials on fish oil or algae oil. The trials that have been funded were primarily by companies such as **AMARIN** (for its patentable purified EPA, Vascepa), hence the bias toward expensive molecules rather than accessible dietary oils.{% include cite.html id="bhatt-2019-reduceit" ex="abstract" %}
 
-**2. Medicine of unmeasured biomarkers.** Medicine treats what it measures. Cholesterol is measured → statins are prescribed. The omega-3 index is not in blood panels → omega-3 are not prescribed. This is a pure vicious cycle.
+**2. Medicine of unmeasured biomarkers.** Medicine treats what it measures. Cholesterol is measured → statins are prescribed. The omega-3 index is not in blood panels → omega-3 are not prescribed.
 
 **3. Guidelines built on poorly designed studies.** The major negative studies were conducted without measuring baseline status or the level achieved after supplementation, making causal interpretation impossible. The conclusion "it doesn't work" became medical orthodoxy without any real basis.{% include cite.html id="superko-2014" ex="abstract" %}
 
@@ -240,7 +238,7 @@ The authors highlight a **time effect** for omega-3: the benefit appears to grow
 
 ## What the state of the oceans requires us to reconsider
 
-The contamination of wild fish is not an immutable constant: it is the result of specific industrial policies. Small fatty fish (sardines, anchovies, herring, Atlantic mackerel) have far lower contaminant bioaccumulation than large predators (bluefin tuna, swordfish, shark) and remain the best dietary sources of EPA and DHA with a favourable risk-benefit ratio for the vast majority of the population.{% include cite.html id="fda-fish-advice" ex="best,king" %}{% include cite.html id="abera-2024" ex="low-contaminant,predators,smaller-fish" %}{% include cite.html id="health-canada-2007" ex="counteract" %}
+The contamination of wild fish is the result of specific industrial policies. Small fatty fish (sardines, anchovies, herring, Atlantic mackerel) have far lower contaminant bioaccumulation than large predators (bluefin tuna, swordfish, shark) and remain the best dietary sources of EPA and DHA with a favourable risk-benefit ratio for the vast majority of the population.{% include cite.html id="fda-fish-advice" ex="best,king" %}{% include cite.html id="abera-2024" ex="low-contaminant,predators,smaller-fish" %}{% include cite.html id="health-canada-2007" ex="counteract" %}
 
 The systemic solution requires three simultaneous approaches:
 1. **Active ocean decontamination** and strict regulation of industrial mercury discharges
@@ -251,7 +249,7 @@ The systemic solution requires three simultaneous approaches:
 
 ## The hope: accessible, measurable, transformative
 
-Functional omega-3 deficiency is possibly **the most widespread nutritional deficiency in industrialized countries**. An average US index of 4.25% in a population whose cardioprotective target is 8% means that **almost the entire population is outside the target zone**.{% include cite.html id="powers-2026" ex="results" %}
+Functional omega-3 deficiency is possibly **the most widespread nutritional deficiency in industrialized countries**: **almost the entire US population is outside the target zone**.{% include cite.html id="powers-2026" ex="results" %}
 
 Clinical advantages:
 - Membrane incorporation is **measurable and reproducible** (Omega-3 Index)
@@ -260,7 +258,7 @@ Clinical advantages:
 - EPA+DHA supplementation at **2 to 4 g/day** is considered safe (FDA and EFSA up to 5 g/day){% include cite.html id="ods-omega3" ex="safety" %}
 - Return to an index of 8% is **achievable within 3 to 6 months** of consistent supplementation
 
-An Omega-3 Index test (available by mail order from [OmegaQuant](https://omegaquant.com) or through certain private Canadian and European laboratories) can reveal within weeks whether cell membranes are being built under the right conditions, or whether they have been functioning in degraded mode for years, without anyone having looked.
+An Omega-3 Index test (available by mail order from [OmegaQuant](https://omegaquant.com) or through certain private Canadian and European laboratories) can reveal within weeks whether cell membranes are being built under the right conditions, or whether they have been functioning in degraded mode for years.
 
 Within the framework of the [physiological rights](/definitions/physiological-rights/) this resource defends, this grounds a **right to an adequate EPA and DHA status**: the right to recognition of functional deficiency, access to relevant membrane tests, and access to clean, affordable marine omega-3 sources for all.
 

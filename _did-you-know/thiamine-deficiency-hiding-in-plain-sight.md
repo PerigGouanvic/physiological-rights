@@ -18,7 +18,7 @@ description: "A 2021 review in the journal Nutrients titled 'Hiding in Plain Sig
 
 ## The claim, in the words of a Nutrients review
 
-A 2021 review by Chandler Marrs and Derrick Lonsdale carries a title that names the situation directly: *"Hiding in Plain Sight: Modern Thiamine Deficiency."* Its opening premise is the sentence that a public-health apparatus should read carefully:
+A 2021 review by Chandler Marrs and Derrick Lonsdale is titled *"Hiding in Plain Sight: Modern Thiamine Deficiency."* Its opening premise:
 
 > *"TD is believed to be rare in developed, food-secure countries. [...] As a result of this perception, thiamine is not consistently assessed in healthcare practice or in the nutritional surveys that guide policy."*
 >

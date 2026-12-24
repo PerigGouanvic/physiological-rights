@@ -15,11 +15,11 @@ last_revised: December 2026
 
 # Did you know…
 
-**The dietary assessment methods that nutritionists and clinicians rely on to estimate a patient's nutrient intake under-report actual intake by roughly one quarter.** Self-reported energy intake, validated against doubly labelled water, the biological gold standard,{% include cite.html id="nci-recovery-biomarkers" ex="recovery" %} falls short by 15% with a single 24-hour recall and 28% with a food-frequency questionnaire in a pooled analysis of five studies.{% include cite.html id="freedman-2014" ex="abstract" %} Food diaries are similarly biased. No known self-report instrument is unbiased. Yet these instruments guide dietary policy, population surveillance, and individual clinical assessment.
+**The dietary assessment methods that nutritionists and clinicians rely on to estimate a patient's nutrient intake under-report actual intake by roughly one quarter.** Self-reported energy intake, validated against doubly labelled water, the biological gold standard,{% include cite.html id="nci-recovery-biomarkers" ex="recovery" %} falls short by 15% with a single 24-hour recall and 28% with a food-frequency questionnaire in a pooled analysis of five studies.{% include cite.html id="freedman-2014" ex="abstract" %} Food diaries are similarly biased. Yet these instruments guide dietary policy, population surveillance, and individual clinical assessment.
 
 ## The claim, in the reference of measurement-error research
 
-Freedman and colleagues at the National Cancer Institute have anchored the field of dietary measurement-error research across multiple publications from 2011 onward. Their conclusion is direct:
+Freedman and colleagues at the National Cancer Institute have anchored the field of dietary measurement-error research across multiple publications from 2011 onward. Their conclusion:
 
 > *"Evidence has accumulated that neither 24-hour recalls nor multiple-day food records are unbiased instruments [...] However, no known self-report instrument is truly unbiased."*{% include cite.html id="nci-measurement-error-primer" ex="bias" %}
 >
@@ -41,7 +41,7 @@ The 24-hour recall was designed for large population-level surveillance of gross
 
 ## What the biological alternatives would give
 
-Red-cell magnesium reflects intracellular status over months. Omega-3 index reflects membrane composition over the previous 90 days. Holotranscobalamin captures functional B12 status. Ferritin reflects iron stores. Each of these bypasses the memory and honesty of the patient and reads what the tissue has actually integrated. They are not part of standard nutritional assessment. The instrument that is biased is the instrument that gets used.
+Red-cell magnesium reflects intracellular status over months. Omega-3 index reflects membrane composition over the previous 90 days. Holotranscobalamin captures functional B12 status. Ferritin reflects iron stores. Each of these bypasses the memory and honesty of the patient and reads what the tissue has actually integrated. They are not part of standard nutritional assessment.
 
 ---
 

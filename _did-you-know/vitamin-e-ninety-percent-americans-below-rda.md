@@ -14,7 +14,7 @@ description: "Maret Traber of Oregon State University, a member of the Institute
 
 # Did you know…
 
-**More than 90% of Americans do not consume enough vitamin E to meet the estimated average requirement, and the standard blood test does not establish that status is adequate.** This is not a fringe claim. It comes from Maret Traber, the researcher who helped set the reference in the first place.
+**More than 90% of Americans do not consume enough vitamin E to meet the estimated average requirement, and the standard blood test does not establish that status is adequate.** The claim comes from Maret Traber, the researcher who helped set the reference in the first place.
 
 ## The claim, in the words of a member of the Institute of Medicine panel
 
@@ -36,7 +36,7 @@ Alpha-tocopherol taken alone depletes gamma-tocopherol, whose plasma values fell
 
 ## What has been explored, and what has not
 
-Vitamin E is not a nutrient that science has fully explored. It is a nutrient of which science has explored roughly one eighth of the territory, concluded on the basis of that partial exploration that the rest did not exist, and stopped measuring.
+Vitamin E is a nutrient of which science has explored roughly one eighth of the territory, concluded on the basis of that partial exploration that the rest did not exist, and stopped measuring.
 
 ---
 
