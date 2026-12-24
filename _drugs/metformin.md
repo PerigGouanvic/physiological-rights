@@ -23,6 +23,7 @@ related:
   url: /editorials/the-life-we-call-normal/
 last_revised: December 2026
 status: published
+levels: [b12-blood-levels, homocysteine-blood-levels]
 ---
 
 # Metformin: what it takes, and what is owed
@@ -54,7 +55,7 @@ Few drug-nutrient interactions have a randomised trial behind them. This one has
 
 In the Dutch **HOME trial**, 390 insulin-treated patients received 850 mg of metformin three times a day, or placebo, for **4.3 years**.{% include cite.html id="de-jager-2010" ex="design" %} Against placebo, serum B12 fell by 19%. The absolute risk of frank deficiency (below 150 pmol/L) at the end of the trial was **7.2 percentage points higher** on metformin, a number needed to harm of 13.8 over 4.3 years; for low B12 (150–220 pmol/L) the excess was 11.2 points, a number needed to harm of 8.9.{% include cite.html id="de-jager-2010" ex="abstract" %} The authors stressed that the decline "is progressive" and does not plateau after the first months.{% include cite.html id="de-jager-2010" ex="progressive" %} They also noted that every participant in the trial received regular dietary counselling, which "may have attenuated the impact" and is not what routine care provides.{% include cite.html id="de-jager-2010" ex="limits" %}
 
-In the American **Diabetes Prevention Program** and its Outcomes Study, people with prediabetes were randomised to metformin 850 mg twice daily or placebo, and the metformin arm continued open-label for about nine more years. Combined low and borderline-low B12 was twice as common on metformin at 5 years (19.1% vs 9.5%) and still more common at 13 years (20.3% vs 15.6%). Each year of metformin use was associated with 13% higher odds of deficiency.{% include cite.html id="aroda-2016" ex="abstract" %} A 2016 meta-analysis put the average fall in serum B12 at 57 pmol/L after as little as six weeks to three months, from four short trials, with ten of seventeen observational studies also finding lower levels in users.{% include cite.html id="chapman-2016" ex="abstract" %}
+In the American **Diabetes Prevention Program** and its Outcomes Study, people with prediabetes were randomised to metformin 850 mg twice daily or placebo, and the metformin arm continued open-label for about nine more years. Combined low and borderline-low B12 was twice as common on metformin at 5 years (19.1% vs 9.5%) and still more common at 13 years (20.3% vs 15.6%). Each year of metformin use was associated with 13% higher odds of deficiency.{% include cite.html id="aroda-2016" ex="abstract" %} A 2016 meta-analysis put the average fall in serum B12 at <span class="no-level">57 pmol/L</span> after as little as six weeks to three months, from four short trials, with ten of seventeen observational studies also finding lower levels in users.{% include cite.html id="chapman-2016" ex="abstract" %}
 
 ### Dose, and duration
 

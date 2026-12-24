@@ -17,6 +17,7 @@ related:
   url: /editorials/the-life-we-call-normal/
 status: published
 title: 'John, 68: A Model Case'
+levels: [b12-blood-levels, red-cell-folate-levels, homocysteine-blood-levels, vitamin-d-blood-levels]
 ---
 
 # John, 68: A Model Case

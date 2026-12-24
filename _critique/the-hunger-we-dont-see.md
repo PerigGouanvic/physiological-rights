@@ -17,6 +17,7 @@ related:
   url: /critique/john-68-a-model-case/
 status: published
 title: The Hunger We Don't See
+levels: [vitamin-e-blood-levels]
 ---
 
 # The Hunger We Don't See

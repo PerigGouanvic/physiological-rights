@@ -1,0 +1,35 @@
+---
+sid: "sisay-2022"
+title: "Folate Deficiency Is Spatially Dependent and Associated with Local Farming Systems among Women in Ethiopia"
+short: "Sisay et al., 2022"
+authors:
+  - "Sisay BG"
+  - "Tamirat H"
+  - "Sandalinas F"
+  - "Joy EJM"
+  - "Zerfu D"
+  - "Belay A"
+  - "Mlambo L"
+  - "Lark M"
+  - "Ander EL"
+  - "Gashu D"
+container: "Current developments in nutrition"
+year: "2022"
+volume: "6"
+issue: "5"
+pages: "nzac088"
+doi: "10.1093/cdn/nzac088"
+pmid: "35669042"
+pmcid: "PMC9154233"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "The median serum folate and RBC folate concentrations were 12.3 nmol/L and 567.3 nmol/L, respectively."
+      - "greater RBC folate concentration (median: 1036 nmol/L) was found among women from the Lake Tana fish-based system, whereas the lowest RBC folate concentration (median: 386.7 nmol/L) was observed in the highland sorghum chat mixed system"
+    paras:
+      - "The median serum folate and RBC folate concentrations were 12.3 nmol/L and 567.3 nmol/L, respectively. The national prevalence of folate deficiency using homocysteine concentration as a metabolic indicator based on serum and RBC folate concentration was 11.6% and 5.7%, respectively. The majority of women (77.9%) had low RBC folate concentrations consistent with increased risk of NTD-affected pregnancies. Folate nutrition was spatially dependent at distances of ≤ 300 km. A marked variability in folate concentration was observed between farming systems: greater RBC folate concentration (median: 1036 nmol/L) was found among women from the Lake Tana fish-based system, whereas the lowest RBC folate concentration (median: 386.7 nmol/L) was observed in the highland sorghum chat mixed system.Conclusions"
+---

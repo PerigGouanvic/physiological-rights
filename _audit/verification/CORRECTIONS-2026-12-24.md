@@ -3186,3 +3186,9 @@ Pour revenir sur une correction, donner la page et le numéro.
 - Texte intégral (PMC) de Frontera 2022 : réunion de 1988, publication en 1989. La revue elle-même n'est pas nommée dans le passage ; « proceedings of » était une erreur de tournure.
    - Avant : in the proceedings of the *American Journal of Clinical Nutrition*.
    - Après : in the *American Journal of Clinical Nutrition*[frontera-2022].
+
+# Suite : tableaux de référence
+
+- `_rights/vitamin-e.md` : la page disait que le seuil de 12 µmol/L ne prend que la neuropathie et l'hémolyse déclarées ; Traber 2014 décrit infections, anémie, retards de croissance et mauvaises issues de grossesse.
+   - Avant : captures only frank cases with manifest neuropathy and haemolysis.
+   - Après : captures only the lowest values, at which more infection, anaemia, stunted growth and poor outcomes of pregnancy are already reported.[traber-2014]

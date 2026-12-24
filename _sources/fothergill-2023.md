@@ -1,0 +1,38 @@
+---
+sid: "fothergill-2023"
+title: "Estimating the serum folate concentration that corresponds to the red blood cell folate concentration threshold associated with optimal neural tube defects prevention: A population-based biomarker survey in Southern India"
+short: "Fothergill et al., 2023"
+authors:
+  - "Fothergill A"
+  - "Crider KS"
+  - "Rose CE"
+  - "Bose B"
+  - "Guetterman HM"
+  - "Johnson CB"
+  - "Jabbar S"
+  - "Zhang M"
+  - "Pfeiffer CM"
+  - "Qi YP"
+  - "Williams JL"
+  - "Kuriyan R"
+  - "Bonam W"
+  - "Finkelstein JL"
+container: "The American journal of clinical nutrition"
+year: "2023"
+volume: "117"
+issue: "5"
+pages: "985-997"
+doi: "10.1016/j.ajcnut.2023.01.016"
+pmid: "37137617"
+pmcid: "PMC10356561"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "similar to previous reports (24.3 vs. 25.6 nmol/L) among participants with sufficient vitamin B"
+    paras:
+      - "The estimated serum folate threshold for optimal NTD prevention was similar to previous reports (24.3 vs. 25.6 nmol/L) among participants with sufficient vitamin B12 status. However, this threshold was more than 2-fold higher in participants with vitamin B12 deficiency and substantially higher across all indicators of insufficient vitamin B12 status (<221 pmol/L, elevated MMA, combined B12, impaired vitamin B12 status), and lower in participants with elevated HbA1c. Findings suggest a serum folate threshold for NTD prevention may be possible in some settings; however, it may not be appropriate in populations with high prevalence of vitamin B12 insufficiency. Am J Clin Nutr 2023;xx:xx-xx. This trial was registered at https://clinicaltrials.gov as NCT04048330."
+---

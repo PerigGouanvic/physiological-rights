@@ -1,0 +1,36 @@
+---
+sid: "pfeiffer-2016-cutoffs"
+title: "Applying inappropriate cutoffs leads to misinterpretation of folate status in the US population"
+short: "Pfeiffer et al., 2016"
+authors:
+  - "Pfeiffer CM"
+  - "Sternberg MR"
+  - "Hamner HC"
+  - "Crider KS"
+  - "Lacher DA"
+  - "Rogers LM"
+  - "Bailey RL"
+  - "Yetley EA"
+container: "The American journal of clinical nutrition"
+year: "2016"
+volume: "104"
+issue: "6"
+pages: "1607-1615"
+doi: "10.3945/ajcn.116.138529"
+pmid: "27680995"
+pmcid: "PMC5693380"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "serum folate concentration <7 nmol/L and RBC folate concentration <305 nmol/L"
+      - "serum folate concentration <10 nmol/L and RBC folate concentration <340 nmol/L"
+      - "RBC folate concentration <906 nmol/L"
+      - "5.6% compared with 16% (serum folate), respectively, and 7.4% compared with 28% (RBC folate)"
+    paras:
+      - "In the cross-sectional NHANES, serum and red blood cell (RBC) folate were first measured with the use of a radioprotein-binding assay (RPBA) (1988-2006) and, afterwards, with the use of a microbiologic assay (2007-2010). We compared prevalence estimates for assay-matched cutoffs (e.g., with the use of an RPBA cutoff with RPBA data) and assay-mismatched cutoffs (e.g., with the use of microbiologic assay cutoff with RPBA data) for risk of deficiency on the basis of megaloblastic anemia as a hematologic indicator in persons ≥4 y of age (e.g., serum folate concentration <7 nmol/L and RBC folate concentration <305 nmol/L derived with the use of a microbiologic assay), possible deficiency on the basis of rising homocysteine as a metabolic indicator in persons ≥4 y of age (e.g., serum folate concentration <10 nmol/L and RBC folate concentration <340 nmol/L derived with the use of an RPBA), and insufficiency on the basis of elevated risk of neural tube defects in women 12-49 y old (e.g., RBC folate concentration <906 nmol/L derived with the use of a microbiologic assay).Results"
+      - "Pre-folic acid fortification (1988-1994), risks of deficiency for assay-matched compared with assay-mismatched cutoffs were 5.6% compared with 16% (serum folate), respectively, and 7.4% compared with 28% (RBC folate), respectively; risks declined postfortification (1999-2006) to <1% compared with <1% (serum folate), respectively, and to <1% compared with 2.5% (RBC folate), respectively. Prefortification (1988-1994), risks of possible deficiency for assay-matched compared with assay-mismatched cutoffs were 35% compared with 56% (serum folate), respectively, and 37% compared with 84% (RBC folate), respectively; risks declined postfortification (1999-2006) to 1.9% compared with 7.0% (serum folate), respectively, and to 4.8% compared with 53% (RBC folate), respectively. Postfortification (2007-2010), risks of insufficiency were 3% (assay matched) compared with 39% (assay mismatched), respectively.Conclusions"
+---

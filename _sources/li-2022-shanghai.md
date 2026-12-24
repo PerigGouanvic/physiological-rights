@@ -1,0 +1,38 @@
+---
+sid: "li-2022-shanghai"
+title: "RBC Folate and Serum Folate, Vitamin B-12, and Homocysteine in Chinese Couples Prepregnancy in the Shanghai Preconception Cohort"
+short: "Li et al., 2022"
+authors:
+  - "Li M"
+  - "Chen X"
+  - "Zhang Y"
+  - "Chen H"
+  - "Wang D"
+  - "Cao C"
+  - "Jiang Y"
+  - "Huang X"
+  - "Dou Y"
+  - "Wang Y"
+  - "Ma X"
+  - "Sheng W"
+  - "Yan W"
+  - "Huang G"
+container: "The Journal of nutrition"
+year: "2022"
+volume: "152"
+issue: "6"
+pages: "1496-1506"
+doi: "10.1093/jn/nxac050"
+pmid: "35259272"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "490 nmol/L (485, 496 nmol/L), 20.1 nmol/L (19.8, 20.3 nmol/L), 353 pmol/L (350, 357 pmol/L), and 7.54 μmol/L"
+      - "405 nmol/L (401, 409 nmol/L), 13.5 nmol/L (13.4, 13.7 nmol/L), 277 pmol/L (274, 279 pmol/L), and 12.0 μmol/L"
+    paras:
+      - "The geometric mean (95% CI) concentrations of RBC folate, serum folate, vitamin B-12, and Hcy were 490 nmol/L (485, 496 nmol/L), 20.1 nmol/L (19.8, 20.3 nmol/L), 353 pmol/L (350, 357 pmol/L), and 7.54 μmol/L (7.48, 7.60 μmol/L) in females, respectively, and 405 nmol/L (401, 409 nmol/L), 13.5 nmol/L (13.4, 13.7 nmol/L), 277 pmol/L (274, 279 pmol/L), and 12.0 μmol/L (11.9, 12.2 μmol/L) in males, respectively. Prevalence of abnormal status was higher in males than females for the 4 folate-related biomarkers: RBC folate deficiency (<340 nmol/L, 32.2% compared with 18.9%), serum folate deficiency (<10.0 nmol/L, 26.5% compared with 7.3%), RBC folate insufficiency (<906 nmol/L, 96.6% compared with 90.1%), serum folate insufficiency (<15.9 nmol/L, 65.5% compared with 31.4%), vitamin B-12 marginal deficiency (148-221 pmol/L, 21.4% compared with 8.8%), and hyperhomocysteinemia (>15.0 μmol/L, 22.1% compared with 2.5%).Conclusions"
+---

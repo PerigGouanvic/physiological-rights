@@ -1533,3 +1533,7 @@ svg.dg .dg-one { stroke: var(--ink-mid); stroke-width: 1.2; }
 svg.dg .dg-line { stroke: var(--accent); stroke-width: 2; fill: none; stroke-linejoin: round; }
 svg.dg .dg-ci { stroke: var(--accent); stroke-width: 2; stroke-linecap: round; }
 svg.dg .dg-dot { fill: var(--accent); stroke: var(--bg); stroke-width: 2; }
+
+/* Units keep their case: in capitals, µmol/L reads "MMOL/L", a thousandfold error. */
+.term-card table th, .content .term-card table th, .cite-dialog .term-card table th { text-transform: none; letter-spacing: 0.02em; }
+a.level, .unit { text-transform: none; }

@@ -20,6 +20,7 @@ related:
 researchers: Patrick Stover · Joel Mason · Jacob Selhub · Lucy Wills
 status: published
 title: Right to Adequate Folate Levels
+levels: [folate-blood-levels, red-cell-folate-levels, b12-blood-levels, homocysteine-blood-levels]
 ---
 
 # Right to Adequate Folate Levels

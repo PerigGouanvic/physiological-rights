@@ -17,6 +17,7 @@ related:
   url: /critique/john-68-a-model-case/
 status: published
 title: A Litigation Brief for Physiological Rights
+levels: [homocysteine-blood-levels, vitamin-d-blood-levels, b12-blood-levels]
 ---
 
 # A Litigation Brief for Physiological Rights

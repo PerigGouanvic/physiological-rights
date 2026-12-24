@@ -1,0 +1,35 @@
+---
+sid: "hirai-2004"
+title: "Serum nutritional status of tocopherol and retinol normalized to lipids of persons living in the southern rural Terai region in Nepal"
+short: "Hirai et al., 2004"
+authors:
+  - "Hirai K"
+  - "Ohno Y"
+  - "Jindai M"
+  - "Aoki Y"
+  - "Hayashi E"
+  - "Higuchi H"
+  - "Mizuno S"
+  - "Nagata K"
+  - "Tamura T"
+  - "Rai SK"
+  - "Shrestha MP"
+container: "Environmental health and preventive medicine"
+year: "2004"
+volume: "9"
+issue: "1"
+pages: "13-21"
+doi: "10.1265/ehpm.9.13"
+pmid: "21432333"
+pmcid: "PMC2723383"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "The levels of mean Toc (4.32 and 4.27 μg/ml) were about the same for both genders"
+    paras:
+      - "No significant differences were observed between the genders for the average of total Chol (T-Chol) (140 and 145 mg/100 ml, respectively), HDL-C (45 and 47 mg/100 ml), LDL-C (94 and 97 mg/100 ml), and TG (106 and 110 mg/100 ml), and the ratio of LDL/HDL (2.16). The levels of mean Toc (4.32 and 4.27 μg/ml) were about the same for both genders, while the mean Ret levels were significantly higher for males (624 ng/ml) than for females (535 ng/ml) (p<0.001). A direct relationship was found between the levels of Toc and Ret (r=0.46, p<0.001 and r=0.28, p<0.05 for males and females, respectively). Serum levels of Toc and Ret were positively related to the levels of Chol (r=0.48 and r=0.58, p<0.001 for males and r=0.49, p<0.01 and r-0.28, p<0.05 for females, respectively). The ratio of Toc/TG normalized to serum TG was directly correlated to the ratio of Ret/TG (r=0.79 for males, and r=0.72 for females, p<0.001, respectively) and the ratios of Toc/TG and Ret/TG were negatively related to the LDL/HDL levels (r=-0.49 and r=-0.43, for males, and r=-0.46 and r=-0.57 for females, p<0.001, respectively).Conclusion"
+---

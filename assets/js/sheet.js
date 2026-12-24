@@ -128,14 +128,21 @@
     var nameRe = new RegExp('(^|[^A-Za-z])(' + names.map(function (x) { return esc(x[0]); }).join('|') + ')(?![A-Za-z0-9])', 'gi');
     function pick(value, block, at) {
       if (!cfg.mixed) return entries[0];
-      var text = block.textContent, m, before = null, after = null;
+      var text = block.textContent, m, before = [], after = null;
       nameRe.lastIndex = 0;
       while ((m = nameRe.exec(text))) {
-        if (m.index < at) before = m[2]; else { after = m[2]; break; }
+        if (m.index < at) before.unshift(m[2]); else { after = m[2]; break; }
       }
-      var found = (before || after || '').toLowerCase();
-      var hit = names.filter(function (x) { return x[0].toLowerCase() === found; })[0];
-      return hit && hit[1] && hit[1].unitRe.test(value) ? hit[1] : null;
+      if (!before.length && after) before.push(after);
+      // The nearest marker wins. One that has a table in other units is passed
+      // over ("homocysteine was 23.7 µmol/L in patients low in B12 against
+      // 14.9 µmol/L"); one without a table stops the search.
+      for (var i = 0; i < before.length; i++) {
+        var hit = names.filter(function (x) { return x[0].toLowerCase() === before[i].toLowerCase(); })[0];
+        if (!hit || !hit[1]) return null;
+        if (hit[1].unitRe.test(value)) return hit[1];
+      }
+      return null;
     }
     // Where the text node starts in its paragraph, list item or table row.
     function offset(block, node) {

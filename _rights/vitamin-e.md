@@ -20,6 +20,7 @@ researchers: Maret Traber · Barrie Tan · Chandan K. Sen · Qing Jiang
 severity: high
 status: published
 title: Right to Adequate Vitamin E Status (Full Spectrum)
+levels: vitamin-e-blood-levels
 ---
 
 # The Vitamin Es: The Silent Epidemic of a Poorly Defined Deficiency
@@ -73,7 +74,7 @@ Evans, with Oliver H. Emerson and Gladys Anderson Emerson, isolated the active c
 
 Swiss chemists synthesised the molecule. The synthetic version (dl-alpha-tocopherol) is a racemic mixture of **eight stereoisomers**, of which only one corresponds to the natural form (d-alpha or RRR-alpha). Serum and tissues maintain only four of the eight, the 2R forms, natural one included; the other four are not usable by the body. This distinction would be massively ignored in subsequent decades.{% include cite.html id="ods-vitamin-e" ex="stereoisomers" %}{% include cite.html id="lpi-vitamin-e" ex="forms" %}
 
-### 2000: The RDA Set at 15 mg
+### 2000: The RDA Set at 15 <span class="unit">mg</span>
 
 Maret Traber, a member of the Institute of Medicine panel, contributed to setting the Recommended Dietary Allowance (RDA) at **15 mg/day of alpha-tocopherol**,{% include cite.html id="traber-2021" ex="rda" %} and Traber herself later wrote that over 90% of Americans do not consume enough through diet to meet even the estimated average requirement.{% include cite.html id="traber-2014" ex="abstract" %}
 
@@ -115,7 +116,7 @@ The standard references maintain that clinical vitamin E deficiency is "rare" in
 
 ### The Conceptual Gap
 
-1. **The definition of "deficiency" is too narrow.** The clinical deficiency threshold (< 5 mcg/mL or < 12 µmol/L) captures only frank cases with manifest neuropathy and haemolysis. The adequacy threshold (30 µmol/L), associated with lowest mortality risk in older male smokers in the ATBC study, is much higher, and most of the population sits between the two, deficient by the adequacy threshold, in a zone that nobody monitors.{% include cite.html id="mcburney-2015" ex="abstract" %}{% include cite.html id="wright-2006" ex="abstract" %}
+1. **The definition of "deficiency" is too narrow.** The clinical deficiency threshold (< 5 mcg/mL or < 12 µmol/L) captures only the lowest values, at which more infection, anaemia, stunted growth and poor outcomes of pregnancy are already reported.{% include cite.html id="traber-2014" ex="abstract" %} The adequacy threshold (30 µmol/L), associated with lowest mortality risk in older male smokers in the ATBC study, is much higher, and most of the population sits between the two, deficient by the adequacy threshold, in a zone that nobody monitors.{% include cite.html id="mcburney-2015" ex="abstract" %}{% include cite.html id="wright-2006" ex="abstract" %}
 
 2. **Only alpha-tocopherol counts.** NHANES has measured gamma-tocopherol in blood{% include cite.html id="ford-2006" ex="abstract" %}, but no adequacy threshold exists for it, nor for delta-tocopherol or any tocotrienol. "Vitamin E deficiency" as defined structurally excludes any deficiency in the other seven members of the family.
 
