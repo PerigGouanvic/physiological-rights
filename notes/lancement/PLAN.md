@@ -47,6 +47,7 @@ C'est le seul vrai blocage du lancement.
 - 4a7. **Synthèse de vitamine C chez le rat.** **Réglé le 23 décembre 2026** : 26 mg/kg/jour (Burns 1954) et 58 (Salomon et Stubbs 1961), soit 1,8 à 4 g par jour pour 70 kg. Page corrigée.
 - 4a8. **Deux vidéos à retoucher : Vitamine C (3) et *The Textbook Body* (2).** Tranché par Perig le 24 décembre 2026, scènes et pages corrigées dans le dépôt. Vitamine C : « It was never set to match what the body would produce on its own » (145,5 à 153,5 s). *The Textbook Body* : B12 « 1 in 17 falls short » et les cent personnes redistribuées. **Reste à remettre l'image corrigée dans les MP4 de Perig**, seuls exemplaires avec la musique. Ne pas publier les anciens.
 - 4a9. **Sources des pages des vidéos relues** le 24 décembre 2026 (253 appels), sauf l'article *Where Is the List?*, qui n'a pas encore de fiches.
+- 4a10. **Sources des pages des vidéos hebdomadaires relues** le 24 décembre 2026 (416 appels, onze pages). Aucun script à changer ; la liste affichée par H7 a maintenant sa source. Quatre formulations à confirmer : H1 à H4 de `_audit/verification/SECONDE-LECTURE-2026-12-24.md`.
 
 ### 4b. Préparer le site à recevoir les visiteurs
 

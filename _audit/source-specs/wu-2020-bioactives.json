@@ -20,6 +20,15 @@
     "Dietary carnosine is absorbed by the enterocytes of the small intestine across their apical membrane via peptide transporter-1 (PepT1) (Fig. 1).",
     "PepT1, PHT1 and PHT2 are members of the proton-coupled oligopeptide transporter family (POT-family or SLC15), and have a broad specificity for di- and tri-peptides (including carnosine and its methylated analogs)."
    ]
+  },
+  {
+   "key": "human-plasma",
+   "where": "Carnosine: metabolism (full text)",
+   "anchor": "In contrast, the serum of healthy non-primate mammals",
+   "to": "farm animals but not humans",
+   "marks": [
+    "carnosine is stable in the plasma of rats and farm animals but not humans"
+   ]
   }
  ]
 }

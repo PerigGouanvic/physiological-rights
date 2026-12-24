@@ -54,7 +54,7 @@ Amnesia here is structural. Each article resets the count to zero, and a count t
 
 ### ② The press office byline
 
-The name, the title, the department, the university, the journal. This is the press release surviving into print, often nearly verbatim. University press offices write these releases to promote the institution, and the exaggerations they introduce travel into the news coverage that follows (Sumner and colleagues documented the pattern in the *BMJ* in 2014{% include cite.html id="sumner-2014" ex="abstract" %}). The reader gets an affiliation where a context should be. Who funded the study, what earlier work it confirms, how long the field has known this: none of it fits in the slot.
+The name, the title, the department, the university, the journal. This is the press release surviving into print, often nearly verbatim. University press offices write these releases to promote the institution, and when a release exaggerates, the news coverage that follows is far more likely to exaggerate too (Sumner and colleagues documented the pattern in the *BMJ* in 2014{% include cite.html id="sumner-2014" ex="abstract" %}). The reader gets an affiliation where a context should be. Who funded the study, what earlier work it confirms, how long the field has known this: none of it fits in the slot.
 
 ### ③ The quintile ritual
 
@@ -68,7 +68,7 @@ Here the article quietly decides what kind of problem this is: a shopping proble
 
 Two moves in one paragraph. First, a dietitian not involved in the study reassures you that food is enough, which contradicts the premise of the story you have just read (if food were enough, who are the people in the lowest quintile?). Then you are sent to your doctor.
 
-Follow the instruction. The doctor will order a serum level if anything at all, and for magnesium, potassium or zinc that number is held steady by the body at the expense of the tissues, so it reads normal until the deficit is deep{% include cite.html id="ismail-2010" ex="abstract" %}{% include cite.html id="dorup-1988" ex="abstract" %}{% include cite.html id="king-2015" ex="abstract" %}. A normal result, and the advice to eat a balanced diet. You are back at slot ④. The article has sent you around a loop and called it caution.
+Follow the instruction. The doctor will order a serum level if anything at all, and for magnesium or potassium that number can read normal while the tissues run short, and for zinc it is a limited gauge{% include cite.html id="ismail-2010" ex="abstract" %}{% include cite.html id="dorup-1988" ex="abstract" %}{% include cite.html id="king-2015" ex="abstract" %}. A normal result, and the advice to eat a balanced diet. You are back at slot ④. The article has sent you around a loop and called it caution.
 
 ### ⑥ The deferral clause
 

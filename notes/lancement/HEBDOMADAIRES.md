@@ -155,7 +155,7 @@ Attention : la citation exacte est « cannot be interpreted as a marker of calci
 ## H7. Soap (environ 35 s) · V25
 
 État : montrée, muette, le 24 décembre 2026. Film : `video-style/h7-soap/`.
-Page : `_critique/the-fall-of-hygiene.md`. Aucune donnée.
+Page : `_critique/the-fall-of-hygiene.md`. Aucune donnée. La liste affichée est celle des « six non-naturals » des médecins galéniques : Minou, 2017 (doi:10.12688/wellcomeopenres.10415.2).
 
 1. (5) “Hygiene once named a whole art of living.”
    Image : un grand cercle gravé.

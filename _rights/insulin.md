@@ -76,7 +76,7 @@ The routine laboratory panel offered in ordinary primary care includes fasting g
 
 Each of these omissions has a specific consequence:
 
-- **No fasting insulin** means the compensatory hyperinsulinemia that precedes diabetes, by one to two decades in the offspring of diabetic parents{% include cite.html id="warram-1990" ex="abstract" %}, is not seen{% include cite.html id="dankner-2009" ex="abstract" %}.
+- **No fasting insulin** means the compensatory hyperinsulinemia that precedes diabetes, by one to two decades in people whose two parents have type 2 diabetes{% include cite.html id="warram-1990" ex="abstract" %}, is not seen{% include cite.html id="dankner-2009" ex="abstract" %}.
 - **No HOMA-IR** means the standard research proxy for insulin resistance{% include cite.html id="matthews-1985" ex="abstract" %}{% include cite.html id="wallace-2004" ex="abstract" %}, calculable from fasting glucose and fasting insulin with no additional test, is not calculated.
 - **No post-load insulin** means Kraft's patterns cannot be identified even in a person who is given an OGTT for glucose alone.
 - **No C-peptide** means the distinction between endogenous insulin production and injected insulin cannot be made in ambiguous cases.
@@ -85,7 +85,7 @@ The clinical consequence is that insulin resistance is diagnosed, when it is dia
 
 ### What triglycerides and HDL can tell in the meantime
 
-For a person whose ordinary panel does not include insulin, the **triglyceride-to-HDL ratio** provides the most practical available proxy. In overweight adults without diabetes, the optimal cut-point was **3.0** in conventional US units (mg/dL), given as **1.8** in SI units, with a sensitivity of 64 % and a specificity of 68 %{% include cite.html id="mclaughlin-2003" ex="abstract" %}. The proxy is not universal: in African Americans the ratio did not identify insulin resistance, where fasting insulin did{% include cite.html id="sumner-2005" ex="abstract" %}. This is not a substitute for a fasting insulin. It is what a person can extract from the panel they are already given.
+For a person whose ordinary panel does not include insulin, the **triglyceride-to-HDL ratio** provides a practical proxy, as do triglycerides alone. In overweight adults without diabetes, the optimal cut-point was **3.0** in conventional US units (mg/dL), given as **1.8** in SI units, with a sensitivity of 64 % and a specificity of 68 %{% include cite.html id="mclaughlin-2003" ex="abstract" %}. The proxy is not universal: in African Americans the ratio did not identify insulin resistance, where fasting insulin did{% include cite.html id="sumner-2005" ex="abstract" %}. This is not a substitute for a fasting insulin. It is what a person can extract from the panel they are already given.
 
 ---
 
@@ -96,7 +96,7 @@ Hyperinsulinemia advertises itself. The set of symptoms and signs commonly prese
 - **Central adiposity**, particularly a waist circumference disproportionate to overall body mass.
 - **Hypertension**, often resistant to lifestyle intervention that does not address insulin directly.
 - **Dyslipidemia**: elevated triglycerides, low HDL, small dense LDL particles.
-- **Non-alcoholic fatty liver disease**, increasingly the leading cause of chronic liver pathology in the industrialised world{% include cite.html id="younossi-2019" ex="abstract" %}.
+- **Non-alcoholic fatty liver disease**, the most common cause of chronic liver disease in the world{% include cite.html id="younossi-2019" ex="abstract" %}.
 - **Reactive hypoglycemia** two to four hours after a carbohydrate-rich meal, with the associated symptoms of tremor, sweating, anxiety, and craving for further carbohydrate.
 - **Postprandial somnolence**, the strong desire to sleep within an hour of eating.
 - **Cognitive symptoms**: difficulty concentrating, mental fog, memory lapses.
@@ -136,7 +136,7 @@ This is a critical parallel of *[Behind Every Test, an Industry](/critique/behin
 
 ## The measurement exists, and the obstacle is not technical
 
-Insulin is measured by enzyme-linked immunosorbent assay (ELISA), a mature laboratory technique available in essentially every clinical biochemistry laboratory in the world. The first immunoassay of insulin in man, a radioimmunoassay, dates from 1960{% include cite.html id="yalow-1960" ex="summary" %}. What is missing is harmonisation: an American Diabetes Association workgroup found that commercial methods still disagree with one another, by a median of 24 %, and that a common reference preparation did not correct it{% include cite.html id="marcovina-2007" ex="abstract" %}. The same workgroup later reported that most assays can agree once they are calibrated against mass spectrometry{% include cite.html id="staten-2010" ex="harmonisation" %}.
+Insulin is measured by enzyme-linked immunosorbent assay (ELISA), a mature laboratory technique available in essentially every clinical biochemistry laboratory in the world. The first immunoassay of insulin in man, a radioimmunoassay, dates from 1960{% include cite.html id="yalow-1960" ex="summary" %}. What is missing is harmonisation: an American Diabetes Association workgroup found in 2007 that commercial methods disagreed with one another, with a median coefficient of variation of 24 %, and that a common reference preparation did not correct it{% include cite.html id="marcovina-2007" ex="abstract" %}. The same workgroup later reported that most assays can agree once they are calibrated against mass spectrometry{% include cite.html id="staten-2010" ex="harmonisation" %}.
 
 **Dried blood spot (DBS)** collection, in use since the 1960s for newborn screening (the Guthrie test for phenylketonuria, congenital hypothyroidism, and other conditions), has been validated for insulin: in a study that went on to test some 13 000 children, agreement between paired blood spots and serum was 0.90, and the insulin in the spots was stable for a week at 30 °C{% include cite.html id="martin-2012" ex="abstract" %}. **Capillary micro-sampling devices** (Tasso, Mitra, and their generation) are already in use in telemedicine for a range of analytes and could be adapted to insulin with no fundamental technical innovation required.
 
@@ -144,7 +144,7 @@ A ten-sample home-collected insulin panel, mailed to a central laboratory, is re
 
 1. **Prescription gating.** In most jurisdictions, an insulin assay requires a physician order. A few direct-to-consumer laboratories sell a single fasting value, with the order supplied{% include cite.html id="walkinlab-insulin" ex="test" %} or on a mailed blood-spot card{% include cite.html id="zrt-blood-spot-kit" ex="kit" %}.
 2. **The absence of a commercial actor.** The pharmaceutical and device industries built around insulin exist for the treatment of established diabetes, not for the detection of pre-diabetic hyperinsulinemia. There is no drug tied to a fasting insulin measurement in the general population, no glucose meter analogue for insulin, no lobbying voice that pushes for the test to be routine.
-3. **The absence of a continuous sensor.** Unlike glucose, insulin has no wearable continuous sensor. Research toward one has been active for over fifteen years without a product{% include cite.html id="psoma-2023" ex="abstract" %}. This is a genuine technological limitation, but it is a limitation on continuous monitoring, not on intermittent measurement.
+3. **The absence of a continuous sensor.** Unlike glucose, insulin has no wearable continuous sensor. Research toward one is active, and a 2023 review still lists what stands in the way of a commercial product{% include cite.html id="psoma-2023" ex="abstract" %}. This is a genuine technological limitation, but it is a limitation on continuous monitoring, not on intermittent measurement.
 
 The measurement that would change the clinical picture is not the one that requires the future. It is the one that already exists and has never been extended to the population that needs it.
 
@@ -152,7 +152,7 @@ The measurement that would change the clinical picture is not the one that requi
 
 ## The CGM precedent
 
-Continuous glucose monitoring provides the operative precedent. Developed in research settings in the 1990s, prescribed for insulin-dependent diabetes from the 2000s, gated behind a physician order in most jurisdictions through the early 2020s, and released **over-the-counter in the United States in 2024** under the Stelo (Dexcom{% include cite.html id="fda-stelo-2024" ex="otc" %}) and Lingo (Abbott) product lines, the CGM traces the arc of a metabolic measurement moving from research through prescription to direct availability.
+Continuous glucose monitoring provides the operative precedent. Developed in research settings in the 1990s, prescribed for insulin-dependent diabetes from the 2000s, gated behind a physician order in most jurisdictions through the early 2020s, and released **over-the-counter in the United States in 2024**, for adults who do not use insulin, under the Stelo (Dexcom{% include cite.html id="fda-stelo-2024" ex="otc" %}) and Lingo (Abbott) product lines, the CGM traces the arc of a metabolic measurement moving from research through prescription to direct availability.
 
 The public health case for OTC CGM was clear once someone made it: the tool improves the metabolic self-knowledge of any user, not only the insulin-dependent patient. The regulatory shift acknowledged that the paternalism of prescription gating had held back a mature, safe, and clinically valuable measurement from the population that could benefit from it. There is no principled reason for a home-collected fasting insulin panel to sit twenty more years in the same antechamber. The path is traced.
 
@@ -205,7 +205,7 @@ Naming a pathology whose central variable is not measured is possible in medicin
 - **2008** — Joseph R. Kraft: *Diabetes Epidemic and You*, popular summary of thirty years of data.
 - **2020** — Benjamin Bikman: *Why We Get Sick*, mainstream synthesis.
 - **2024** — Continuous glucose monitors released over-the-counter in the United States (Stelo, Lingo){% include cite.html id="fda-stelo-2024" ex="otc" %}.
-- **2026** — Fasting insulin remains outside the default primary-care panel in essentially all jurisdictions{% include cite.html id="uspstf-prediabetes-web" ex="tests" %}.
+- **2021** — The US Preventive Services Task Force lists the screening tests for prediabetes and type 2 diabetes: fasting glucose, HbA1c, oral glucose tolerance. Fasting insulin is not among them{% include cite.html id="uspstf-prediabetes-web" ex="tests" %}.
 
 ---
 

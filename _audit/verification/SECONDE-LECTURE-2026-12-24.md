@@ -56,8 +56,44 @@ Aucune citation inventée. Environ cinquante phrases corrigées. Les plus import
 - *God Does Not Fund Research*, l. 43 : canneberge, resvératrol, Cordoue, Tromsø, Kyoto, Séoul. Seul le bleuet est sourcé.
 - *The Hunger We Don't See*, l. 81 (hors de cette étape) : l'extrait de Wortsman 2000 parle de vitamine D3 retenue par la graisse, avec un 25(OH)D sanguin bas ; la page dit que le dosage peut paraître normal.
 
-## 5. Suite
+## 5. Pages des vidéos hebdomadaires : 416 appels relus
 
-1. Pages des quatorze vidéos hebdomadaires (*Potassium*, *Diuretics*, *One Missing Letter*, *Water*, *Insulin*, *Glutathione*, etc.) et sécurité.
-2. Puis les autres fiches de droits, `_critique/`, `_glossary/`.
-3. Les dix-neuf errata au contenu inconnu.
+Pages : *Potassium* (69 appels), *Diuretics* (67), *One Missing Letter* (47), *AI as the Mirror* (14), *Behind Every Test* (43), *Glutathione* (27), *Water* (93), *Insulin* (43), *The Fall of Hygiene* (6), *Researchers Have Discovered Again* (4), *An Invisible Medical Emergency* (3, rien à corriger).
+
+Méthode : premier tri par six agents, un script vérifie que leurs citations existent dans la source, puis contrôle des signalements dans l'extrait, le résumé ou le texte intégral avant correction. Les appels jugés conformes par les agents n'ont pas été relus une seconde fois. La plupart des sources ne sont connues que par leur résumé.
+
+135 passages corrigés, au plus près du texte. Aucune citation inventée. Les plus importants :
+
+1. *Potassium*, Gan 2024 : 4 % de mortalité en moins chez les hommes, et non 6 %.
+2. *Potassium*, Aburto 2013 : 5,3 mmHg chez les hypertendus. Les 7 mmHg venaient d'un sous-groupe de dose, sans relation dose-réponse. La phrase « Seven millimetres of mercury » devient « Five ».
+3. *Potassium* et *Diuretics*, magnésium et potassium : la fuite passe par les canaux ROMK du rein, pas par la pompe sodium-potassium.
+4. *Diuretics*, cohorte de Stockholm : 79 540 personnes sous thiazide, appariées à autant sous inhibiteurs calciques. Le chiffre de 159 080 était le total.
+5. *Diuretics*, thiamine : dans l'étude de Hanninen, les pertes urinaires allaient avec un meilleur statut, l'inverse de ce que disait la page.
+6. *Diuretics*, 1985 : la référence est Whang 1985 (doi:10.1001/archinte.1985.00360090162024), dont seul le titre est accessible.
+7. *Water*, hyponatrémie sous thiazide : 30 % sur dix ans au plus, 1,6 fois le taux des patients sans thiazide.
+8. *Behind Every Test*, dosages de vitamine D : +15 % et -14 % selon l'appareil, avec un classement le plus souvent identique, et non « 10 nmol/L or more ».
+9. *One Missing Letter*, carnosine : elle est absorbée, puis découpée dans le sang humain, ce qui n'arrive pas chez le rat (Wu 2020).
+10. *The Fall of Hygiene* : la liste de la vidéo H7, passions de l'âme comprises, n'avait pas de source. Nouvelle fiche, Minou 2017.
+
+### À confirmer par Perig : corrigé, mais le ton ou la portée change
+
+**H1. *The Fall of Hygiene*, l'étymologie.** La page disait que *Hygeia* veut dire « well-alive ». La source citée donne deux lectures, dont une que des spécialistes préfèrent : « long life ». La page dit maintenant : « goes back to a root that means living, joined to another read either as *long* or as *well* », et « the state of being fully alive ».
+
+**H2. *Diuretics*, la dose de thiazide.** « The dose that empties potassium fastest is the dose that kills most » devient « The higher dose carried the higher risk ». L'étude (Siscovick 1994) porte sur l'arrêt cardiaque, et c'est une association.
+
+**H3. *Diuretics*, la thiamine et le cœur.** La page concluait à un effet réel chez les patients carencés. L'analyse de 2024 ne trouve pas d'effet sur le cœur. La page dit maintenant que la thiamine corrige la carence, et que le gain cardiaque vu dans de petits essais anciens n'a pas été retrouvé.
+
+**H4. *AI as the Mirror*, le zinc plasmatique (rejoint A7).** La page faisait dire au panel BOND qu'aucun bon marqueur n'existe. Il recommande le zinc plasmatique et en donne les limites. La page dit maintenant les deux.
+
+### Sans source, laissé en place
+
+- *One Missing Letter* : 1,5 g de cystéine par jour pour le glutathion, le rôle de l'inflammation et de la kératine (l. 54), et des chiffres aux l. 52, 56 et 62.
+- *AI as the Mirror* : chiffres aux l. 41, 59, 61 et 73.
+- *Behind Every Test* : chiffres aux l. 51, 72, 105 et 113.
+- *Potassium* : globules rouges et neurones (l. 68), présidences de comités (l. 180). *Insulin* : Lingo (l. 155).
+
+## 6. Suite
+
+1. Les autres fiches de droits, `_critique/`, `_glossary/`.
+2. Les dix-neuf errata au contenu inconnu.
+3. L'article *Where Is the List?*, sans fiches.
