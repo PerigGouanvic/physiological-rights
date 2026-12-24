@@ -16,9 +16,9 @@ pmid: "29387426"
 pmcid: "PMC5786912"
 url: "https://openheart.bmj.com/content/5/1/e000668"
 license: "Open access, CC BY-NC."
-access: "full text (Europe PMC)"
+access: "full text (PMC)"
 status: "correction (10.1136/openhrt-2017-000668corr1)"
-verified: "2026-11-18"
+verified: "2026-12-24"
 excerpts:
   - key: "abstract"
     where: "Abstract"
@@ -33,4 +33,17 @@ excerpts:
       - "routine serum magnesium determination is recommended in patients with chronic obstructive lung disease taking diuretic drugs or corticosteroids"
     paras:
       - "Of patients with severe chronic airway obstruction, 11.6% have serum magnesium levels less than the lower normal limit. The authors of the study concluded: ‘…routine serum magnesium determination is recommended in patients with chronic obstructive lung disease taking diuretic drugs or corticosteroids’.51"
+  - key: "refining"
+    where: "Magnesium in foods"
+    marks:
+      - "whole milk (−21%) and vegetables (−24%)"
+      - "white flour (−82%), polished rice (−83%), starch (−97%) and white sugar (−99%)"
+    paras:
+      - "Since 1940 there has been a tremendous decline in the micronutrient density of foods. In the UK for example, there has been loss of magnesium in beef (−4 to −8%), bacon (−18%), chicken (−4%), cheddar cheese (−38%), parmesan cheese (−70%), whole milk (−21%) and vegetables (−24%).61 The loss of magnesium during food refining/processing is significant: white flour (−82%), polished rice (−83%), starch (−97%) and white sugar (−99%).12 Since 1968 the magnesium content in wheat has dropped almost 20%, which may be due to acidic soil, yield dilution and unbalanced crop fertilisation (high levels of nitrogen, phosphorus and potassium, the latter of which antagonises the absorption of magnesium in plants).62 One review paper concluded: ‘Magnesium deficiency in plants is becoming an increasingly severe problem with the development of industry and agriculture and the increase in human population’.62 Processed foods, fat, refined flour and sugars are all devoid of magnesium, and thus our Western diet predisposes us to magnesium deficiency. Good dietary sources of magnesium include nuts, dark chocolate and unrefined whole grains."
+  - key: "causes"
+    where: "Box 2, Causes of magnesium deficiency (one line of the list)"
+    marks:
+      - "Ciclosporin."
+    paras:
+      - "Ciclosporin.163–166"
 ---

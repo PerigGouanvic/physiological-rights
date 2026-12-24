@@ -1,5 +1,7 @@
 # État du chantier de vérification (mis à jour 2026-11-19, 7h45)
 
+**Seconde lecture en cours : `SECONDE-LECTURE-2026-12-24.md` (décisions G1 à G7, suite en section 5).**
+
 **À lire en premier : `DECISIONS-2026-12-23.md` (ce qui attend Perig), puis `BILAN-2026-12-23.md` (section 8, état du soir). Rapports détaillés : `rapports-2026-12-23/`.**
 
 ## Fait (sources en pop-up, corrections appliquées et poussées)

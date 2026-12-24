@@ -45,6 +45,8 @@ C'est le seul vrai blocage du lancement.
 - 4a5. **Sources de la vidéo 5.** **Fait le 23 décembre 2026** : les douze pays et les trois dates sont confirmés à la source (`_inbox/videos/sources-verifiees.md`).
 - 4a6. **Source du paragraphe 18 de l'article.** **Fait le 23 décembre 2026**, phrase ajustée à ce que dit la source.
 - 4a7. **Synthèse de vitamine C chez le rat.** **Réglé le 23 décembre 2026** : 26 mg/kg/jour (Burns 1954) et 58 (Salomon et Stubbs 1961), soit 1,8 à 4 g par jour pour 70 kg. Page corrigée.
+- 4a8. **Vidéo Vitamine C, une phrase à changer.** Elle affiche « It is calibrated to prevent scurvy », que la source de la page contredit. Texte proposé : décision G1, `_audit/verification/SECONDE-LECTURE-2026-12-24.md`. **À trancher par Perig avant le lancement.**
+- 4a9. **Sources des pages des vidéos relues** le 24 décembre 2026 (253 appels), sauf l'article *Where Is the List?*, qui n'a pas encore de fiches.
 
 ### 4b. Préparer le site à recevoir les visiteurs
 

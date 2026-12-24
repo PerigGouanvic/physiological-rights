@@ -134,7 +134,15 @@ def main():
     for t in meta["pub_types"]:
         if re.search(r"retract|correct|erratum|expression of concern", t, re.I):
             status.append(t)
-    meta["status"] = "; ".join(status) or f"no retraction or correction found (Crossref, Europe PMC, {meta['fetched']})"
+    # PubMed lists errata that Crossref and Europe PMC miss (23 cases found on 2026-12-24)
+    if pmid and not status:
+        x = get(f"{EU}/efetch.fcgi?db=pubmed&id={pmid}&retmode=xml") or ""
+        for ref, inner in re.findall(r'<CommentsCorrections RefType="(ErratumIn|RetractionIn|ExpressionOfConcernIn|CorrectedandRepublishedIn)">(.*?)</CommentsCorrections>', x, re.S):
+            src = re.search(r"<RefSource>(.*?)</RefSource>", inner, re.S)
+            found = re.search(r"doi: (\S+?)\.?$", src[1].strip()) if src else None
+            kind = {"ErratumIn": "erratum", "RetractionIn": "retraction", "ExpressionOfConcernIn": "expression of concern"}.get(ref, "corrected and republished")
+            status.append(f"{kind} ({found[1] if found else strip(src[1]) if src else 'PubMed'})")
+    meta["status"] = "; ".join(status) or f"no retraction or correction found (Crossref, Europe PMC, PubMed, {meta['fetched']})"
     meta["log"] = log
 
     TXT.mkdir(parents=True, exist_ok=True)

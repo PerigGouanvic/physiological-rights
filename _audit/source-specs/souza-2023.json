@@ -21,6 +21,14 @@
     "Most of the ATP within cells is found as Mg-ATP complexes, representing its biologically active form",
     "Magnesium is crucial for catalyzing all reactions involving ATP"
    ]
+  },
+  {
+   "key": "stores",
+   "where": "Magnesium homeostasis",
+   "anchor": "bone and tissue stores assist in maintaining",
+   "marks": [
+    "bone and tissue stores assist in maintaining"
+   ]
   }
  ]
 }

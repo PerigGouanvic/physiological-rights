@@ -21,6 +21,23 @@
    "marks": [
     "routine serum magnesium determination is recommended in patients with chronic obstructive lung disease taking diuretic drugs or corticosteroids"
    ]
+  },
+  {
+   "key": "refining",
+   "where": "Magnesium in foods",
+   "anchor": "Since 1940 there has been a tremendous decline in the micronutrient density of foods",
+   "marks": [
+    "whole milk (−21%) and vegetables (−24%)",
+    "white flour (−82%), polished rice (−83%), starch (−97%) and white sugar (−99%)"
+   ]
+  },
+  {
+   "key": "causes",
+   "where": "Box 2, Causes of magnesium deficiency (one line of the list)",
+   "anchor": "Ciclosporin.163",
+   "marks": [
+    "Ciclosporin."
+   ]
   }
  ]
 }
