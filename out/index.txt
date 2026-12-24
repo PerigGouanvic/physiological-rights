@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-24 21:41 UTC
+# Generated: 2026-12-24 21:47 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -1087,6 +1087,7 @@ researchers: Michael Auerbach · Sant-Rayn Pasricha · Clara Camaschella · Toma
   · Elizabeta Nemeth · Zuguo Mei · James D. Cook · John L. Beard
 status: published
 title: Right to Adequate Iron Status
+levels: ferritin-blood-levels
 ---
 
 # Right to Adequate Iron Status
@@ -1301,6 +1302,7 @@ researchers: Jean Durlach · Mildred Seelig · James J. DiNicolantonio · Caroly
   · Andrea Rosanoff
 status: published
 title: Right to Adequate Magnesium Levels
+levels: magnesium-blood-levels
 ---
 
 # Right to Adequate Magnesium Levels
@@ -1501,6 +1503,7 @@ researchers: Irwin H. Rosenberg · Alfonso J. Cruz-Jentoft · Richard N. Baumgar
   · Robert R. Wolfe · William J. Evans · Roger A. Fielding · Anne B. Newman
 status: published
 title: Right to Adequate Muscle Mass
+levels: [ferritin-blood-levels]
 ---
 
 # Right to Adequate Muscle Mass
@@ -1989,6 +1992,7 @@ researchers: Broda O. Barnes · Antonio C. Bianco · JoAnn E. Manson · Jerilynn
   M. Reaven · Benjamin Bikman
 status: published
 title: Right to Adequate Hormonal Levels
+levels: [testosterone-blood-levels, ferritin-blood-levels]
 ---
 
 # Right to Adequate Hormonal Levels
@@ -2085,7 +2089,7 @@ Organic hypogonadism is recognised and treated. Klinefelter's syndrome, panhypop
 
 ### What medicine does badly
 
-The reference range for total testosterone in most jurisdictions is roughly 300 to 1000 ng/dL (or a metric equivalent), with wide variation: among 134 clinical laboratories in Mexico City, the lower limit ran from 84 to 470 ng/dL and the upper from 400 to 1,719.{% include cite.html id="gonzalez-carranza-2025" ex="range,high" %} It is drawn from cohorts of mixed ages that include men in their sixties and seventies whose testosterone has already declined substantially. The Baltimore Longitudinal Study of Aging, in a paper by Harman and colleagues (*Journal of Clinical Endocrinology and Metabolism*, 2001), documented a longitudinal decline of testosterone with age (0.124 nmol/L per year on average), with hypogonadal total testosterone in about 20 % of men over 60, 30 % over 70, and 50 % over 80{% include cite.html id="harman-2001" ex="abstract" %}. Total testosterone at the bottom of the reference band, in a symptomatic man in his fifties with fatigue, loss of morning erections, loss of muscle mass, and loss of drive, is read as normal.
+The reference range for total testosterone in most jurisdictions is roughly 300 to 1000 ng/dL (or a metric equivalent), with wide variation: among 134 clinical laboratories in Mexico City, the lower limit ran from 84 to 470 ng/dL and the upper from 400 to 1,719.{% include cite.html id="gonzalez-carranza-2025" ex="range,high" %} It is drawn from cohorts of mixed ages that include men in their sixties and seventies whose testosterone has already declined substantially. The Baltimore Longitudinal Study of Aging, in a paper by Harman and colleagues (*Journal of Clinical Endocrinology and Metabolism*, 2001), documented a longitudinal decline of testosterone with age (<span class="no-level">0.124 nmol/L</span> per year on average), with hypogonadal total testosterone in about 20 % of men over 60, 30 % over 70, and 50 % over 80{% include cite.html id="harman-2001" ex="abstract" %}. Total testosterone at the bottom of the reference band, in a symptomatic man in his fifties with fatigue, loss of morning erections, loss of muscle mass, and loss of drive, is read as normal.
 
 Total testosterone is also insufficient as a measurement. Most circulating testosterone is bound to sex hormone-binding globulin (SHBG) and is not bioavailable to tissue. SHBG rises with age. The bioavailable testosterone (free plus loosely-bound albumin fraction) can be substantially below the young-adult mean while the total remains within range. The calculated free or bioavailable testosterone requires the SHBG measurement, which is not routinely ordered.
 
@@ -2300,6 +2304,7 @@ researchers: George Meneely · Walter Kempner · Lot Page · Graham MacGregor ·
   He · Paul Whelton · Horacio Adrogué · Tommaso Filippini
 status: published
 title: Right to Adequate Potassium Status
+levels: [potassium-blood-levels, magnesium-blood-levels]
 ---
 
 # Right to Adequate Potassium Status
@@ -2341,7 +2346,7 @@ Official advice to the population continues to be "eat a balanced diet."
 
 ### 98 % vs 2 %
 
-Roughly **98 % of total body potassium is intracellular**, locked inside muscle cells, red blood cells, neurons, and other tissues, at concentrations near **150 mmol/L**. The remaining ~2 % circulates in the extracellular fluid and plasma at **3.5–5.0 mmol/L**. That tiny extracellular fraction is the compartment measured by the standard serum potassium test.{% include cite.html id="gumz-2015" ex="distribution" %}
+Roughly **98 % of total body potassium is intracellular**, locked inside muscle cells, red blood cells, neurons, and other tissues, at concentrations near <span class="no-level">**140 mmol/L**</span>. The remaining ~2 % circulates in the extracellular fluid and plasma at **3.5–5.0 mmol/L**.{% include cite.html id="al-qusairi-2026" ex="gradient" %} That tiny extracellular fraction is the compartment measured by the standard serum potassium test.{% include cite.html id="gumz-2015" ex="distribution" %}
 
 This small compartment is also **homeostatically defended**. The kidney, the adrenal cortex, and the sodium-potassium pump on every cell membrane cooperate to keep serum K within a narrow band, because cardiac and skeletal excitability depend on it. When intake falls or losses rise, the cells, above all those of muscle, **release potassium** to buffer the fall in the serum value.{% include cite.html id="mcdonough-2017" ex="muscle" %} Frank hypokalemia (serum K below 3.5 mmol/L) appears only when this defence is overwhelmed.
 
@@ -3858,7 +3863,7 @@ related:
   url: /critique/john-68-a-model-case/
 status: published
 title: A Litigation Brief for Physiological Rights
-levels: [homocysteine-blood-levels, vitamin-d-blood-levels, b12-blood-levels]
+levels: [homocysteine-blood-levels, vitamin-d-blood-levels, b12-blood-levels, ferritin-blood-levels]
 ---
 
 # A Litigation Brief for Physiological Rights
@@ -4015,7 +4020,7 @@ The reply is that judicial review is the reserve mechanism where the executive a
 
 **Class construction.** Individual claims are procedurally lighter and produce narrower jurisprudence. Class claims produce broader precedent but require more organisational infrastructure and evidentiary preparation. Public interest litigation combines the two in jurisdictions that permit it. A first-wave litigation strategy might file one individual case on John's shape (an uncontested anchor together with parameters never ordered) and one class or PIL case on the systematic failure to order ferritin in symptomatic menstruating women, a failure that does not depend on any threshold and on which the specialty literature has already supplied the scientific record.
 
-**Timing.** Litigate after regulatory failure, not before. Courts prefer to see administrative pathways exhausted. Litigate when the scientific consolidation is unambiguous in the frame of the claim (ferritin at or below 30, D below 20 ng/mL, etc.); the contested-threshold litigation follows. Coordinate with public communication strategy: a well-timed media presence around a filing multiplies its doctrinal impact.
+**Timing.** Litigate after regulatory failure, not before. Courts prefer to see administrative pathways exhausted. Litigate when the scientific consolidation is unambiguous in the frame of the claim (ferritin at or below 30, 25-OH-D below 20 ng/mL, etc.); the contested-threshold litigation follows. Coordinate with public communication strategy: a well-timed media presence around a filing multiplies its doctrinal impact.
 
 **Evidentiary preparation.** Expert affidavits from clinicians who understand the functional-threshold argument and can articulate it to a court unfamiliar with the physiology. Comparative documentation from jurisdictions where the correction is standard practice. Cost-benefit modelling in the form courts of the venue accept. Patient testimony calibrated to the doctrinal question (John's family's account, Jane's file). Documentation of the funding architecture argument, drawing on the RBM piece and its underlying sources.
 
@@ -4353,6 +4358,7 @@ related:
   url: /rights/vitamin-d/
 status: published
 title: Deficiency, Function by Function
+levels: [vitamin-d-blood-levels]
 ---
 
 # Deficiency, Function by Function
@@ -4978,6 +4984,7 @@ related:
   url: /rights/iron/
 status: published
 title: Behind Every Test, an Industry
+levels: [ferritin-blood-levels]
 ---
 
 # Behind Every Test, an Industry
@@ -5171,6 +5178,7 @@ related:
   url: /critique/john-68-a-model-case/
 status: published
 title: Calibrated for Nothing
+levels: [vitamin-d-blood-levels]
 ---
 
 # Calibrated for Nothing
@@ -5301,6 +5309,7 @@ related:
   url: /rights/iron/
 status: published
 title: 'Ferritin 24: A Model Case'
+levels: ferritin-blood-levels
 ---
 
 # Ferritin 24: A Model Case
@@ -5389,7 +5398,7 @@ The jurisdictional map is a map of the doctrinal preparedness of each system, no
 
 ## A threshold that has moved
 
-Ferritin is the one parameter on which the frame has already given way. In 2021, scientists at the US CDC, working from NHANES, placed the onset of iron-deficient erythropoiesis in non-pregnant women at a ferritin of about 25 μg/L, and recalled that the WHO threshold of 15 had been "developed on the basis of expert opinion".{% include cite.html id="mei-2021" ex="abstract" %} The same year, the *Lancet* seminar on iron deficiency argued for 30.{% include cite.html id="pasricha-2021" ex="abstract" %} In 2026 the American Society of Hematology made it a guideline: a ferritin of 30 μg/L or less for the diagnosis of iron deficiency in menstruating individuals and in adults generally, and a suggestion against the threshold of 15, both conditional and resting on low-certainty evidence.{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} In the diagnostic-accuracy data the panel pooled, the old threshold detected 41 % of iron-deficient adults.{% include cite.html id="ash-2026-iron" ex="accuracy" %} For decades, the number printed on the report missed most of the people it was meant to find.
+Ferritin is the one parameter on which the frame has already given way. In 2021, scientists at the US CDC, working from NHANES, placed the onset of iron-deficient erythropoiesis in non-pregnant women at a ferritin of about 25 μg/L, and recalled that the WHO threshold of 15 had been "developed on the basis of expert opinion".{% include cite.html id="mei-2021" ex="abstract" %} A 2025 review in *JAMA* gave 30 as the usual cut-off in people without inflammation.{% include cite.html id="auerbach-2025" ex="abstract" %} In 2026 the American Society of Hematology made it a guideline: a ferritin of 30 μg/L or less for the diagnosis of iron deficiency in menstruating individuals and in adults generally, and a suggestion against the threshold of 15, both conditional and resting on low-certainty evidence.{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} In the diagnostic-accuracy data the panel pooled, the old threshold detected 41 % of iron-deficient adults.{% include cite.html id="ash-2026-iron" ex="accuracy" %} For decades, the number printed on the report missed most of the people it was meant to find.
 
 The panel's own figures leave room above the new line. At 30, the pooled sensitivity was 0.67; at 50, it was 0.89. The panel chose 30 over 50 out of concern for false positives and for the thin data on clinical outcomes, not because 50 failed to detect deficiency.{% include cite.html id="ash-2026-iron" ex="accuracy,fifty" %} The argument of the [iron](/rights/iron/) fiche for functional targets above the diagnostic threshold stands where it stood.
 
@@ -6443,7 +6452,7 @@ related:
   url: /critique/john-68-a-model-case/
 status: published
 title: The Hunger We Don't See
-levels: [vitamin-e-blood-levels]
+levels: [vitamin-e-blood-levels, magnesium-blood-levels, potassium-blood-levels]
 ---
 
 # The Hunger We Don't See
@@ -6484,7 +6493,7 @@ Each item on this list is a decision (usually inherited, rarely deliberate) not 
 
 For a small set of parameters, the body itself has installed the blindness. Serum concentrations of potassium, magnesium, calcium, and sodium are defended within narrow bands by endocrine and renal machinery. The body will draw on cellular and skeletal reserves for months or years to keep the serum value looking normal.
 
-Potassium is the paradigmatic case: 98% of the body's stock is intracellular{% include cite.html id="gumz-2015" ex="distribution" %} at ~140 mmol/L; the ~2% that circulates extracellularly is defended within 3.5–5.0 mmol/L{% include cite.html id="al-qusairi-2026" ex="gradient" %}, and it is that fraction alone that the routine test reports (see [Potassium](/rights/potassium/)).
+Potassium is the paradigmatic case: 98% of the body's stock is intracellular{% include cite.html id="gumz-2015" ex="distribution" %} at <span class="no-level">~140 mmol/L</span>; the ~2% that circulates extracellularly is defended within 3.5–5.0 mmol/L{% include cite.html id="al-qusairi-2026" ex="gradient" %}, and it is that fraction alone that the routine test reports (see [Potassium](/rights/potassium/)).
 
 For magnesium, in the words of a 2017 clinical review by Gerry Schwalfenberg and Stephen Genuis: an individual *may be profoundly deficient in total body or intracellular Mg required for various cellular biochemical processes yet have a [serum magnesium concentration] within normal range*{% include cite.html id="schwalfenberg-2017" ex="serum" %} (see [Magnesium](/rights/magnesium/)). In one series of treated hypertensive patients, 80% abnormally retained a magnesium load, a sign of depletion, despite normal serum values{% include cite.html id="seelig-cb-1990" ex="abstract" %}.
 
@@ -6684,6 +6693,7 @@ related:
   url: /editorials/deficiency-as-rights-violation/
 status: published
 title: The Workup They Do Not Order
+levels: [ferritin-blood-levels]
 ---
 
 # The Workup They Do Not Order
@@ -7502,6 +7512,7 @@ related:
   url: /critique/the-hunger-we-dont-see/
 status: published
 title: The Ferritin Threshold
+levels: ferritin-blood-levels
 ---
 
 # The Ferritin Threshold
@@ -7617,6 +7628,7 @@ related:
   url: /critique/john-68-a-model-case/
 status: published
 title: The Life We Call Normal
+levels: [ferritin-blood-levels, vitamin-d-blood-levels]
 ---
 
 # The Life We Call Normal
@@ -8125,6 +8137,7 @@ related:
   url: /definitions/physiological-rights/
 status: published
 title: The Textbook Body
+levels: [vitamin-d-blood-levels, ferritin-blood-levels]
 ---
 
 # The Textbook Body
