@@ -1,0 +1,2 @@
+const { seg, eo, eio, lerp } = kit, A = [.7, 2.8, 5, 7.2, 9.3];
+kit.scene('things', { init(kit) { this.H = W.hyg(kit, 'th', 'things'); this.s = W.say(kit, ['Air.', 'Food and drink.', 'Movement and rest.', 'Sleep.', 'The passions of the soul.'].map((w, i) => [w, A[i], A[i + 1]])); }, render(t, kit) { this.s(t); this.H.set(kit.start + t, { word: lerp(2, .92, eio(seg(t, .1, 1))), items: i => eo(seg(t, A[i] + .1, A[i] + .9)) }); } });
