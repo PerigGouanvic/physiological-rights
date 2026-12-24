@@ -1,0 +1,37 @@
+---
+sid: "bonhof-2022"
+title: "BOND study: a randomised double-blind, placebo-controlled trial over 12 months to assess the effects of benfotiamine on morphometric, neurophysiological and clinical measures in patients with type 2 diabetes with symptomatic polyneuropathy"
+short: "Bönhof et al., 2022"
+authors:
+  - "Bönhof GJ"
+  - "Sipola G"
+  - "Strom A"
+  - "Herder C"
+  - "Strassburger K"
+  - "Knebel B"
+  - "Reule C"
+  - "Wollmann JC"
+  - "Icks A"
+  - "Al-Hasani H"
+  - "Roden M"
+  - "Kuss O"
+  - "Ziegler D"
+container: "BMJ open"
+year: "2022"
+volume: "12"
+issue: "2"
+pages: "e057142"
+doi: "10.1136/bmjopen-2021-057142"
+pmid: "35115359"
+pmcid: "PMC8814806"
+access: "full text (PMC)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "dose"
+    where: "Text"
+    marks:
+      - "The recommended daily dose of benfotiamine for the treatment of neuropathies is 300 mg, but doses as high as 900 mg/day were delivered for 3 months"
+    paras:
+      - "The recommended daily dose of benfotiamine for the treatment of neuropathies is 300 mg, but doses as high as 900 mg/day were delivered for 3 months,19 while doses of 300 mg/day were administered for 2 years.14 In the BENDIP study,50 a benfotiamine dose of 300 mg two times a day (600 mg/day), but not 300 mg four times a day (1200 mg/day) was associated with an improvement of neuropathic symptoms after 5 weeks. Therefore, to ensure adequate dosing of benfotiamine throughout the entire trial period, a fixed dose of benfotiamine 300 mg two times a day over 12 months was chosen."
+---

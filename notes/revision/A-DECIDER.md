@@ -2,9 +2,9 @@
 
 24 décembre 2026. Un seul endroit pour tout ce qui reste en attente après la relecture du site. Rien ici n'est appliqué. Les textes complets, avec leurs appels de source, sont dans `a-decider.json`.
 
-**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 115.
+**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 116.
 
-- **71 à 115 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
+- **71 à 116 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
 - **1 à 70 : des évidences** que Claude hésitait à retirer. Rien ne presse.
 
 # Ce qui touche au sens
@@ -476,6 +476,18 @@ La FAO et l'OMS mettent les bienfaits du poisson devant le risque du mercure ; c
 La page dit que l'échelle normale vient d'hommes de tous âges, dont le taux a déjà baissé. Or depuis 2017 une échelle tirée d'hommes de 19 à 39 ans donne presque la même borne basse (264 ng/dL). Un lecteur averti le dira. L'argument le plus fort est ailleurs : d'un laboratoire à l'autre, la borne basse va de 84 à 470 ng/dL. C'est maintenant dans la page.
 
 > **Proposition :** retirer la phrase « It is drawn from cohorts of mixed ages… » et garder l'écart entre laboratoires.
+
+## 116. Une phrase prêtée à Alain Vadeboncoeur ⚠️ avant le lancement
+
+`_editorials/deficiency-as-rights-violation.md`
+
+La page met entre guillemets, dans la bouche d'Alain Vadeboncoeur, « la prise de sang avec 20 cases cochées ». Dans l'extrait gardé, la phrase est dans l'introduction de l'article, sans guillemets ni nom : elle semble être de l'Agence Science-Presse. Le site est hors de portée de la séance. À vérifier dans l'entrevue : https://pieuvre.ca/?p=17320
+
+> **Si la phrase n'est pas de lui, avant :** "The blood test with twenty boxes ticked" is useless in people without symptoms, says Alain Vadeboncoeur, an emergency physician who has argued publicly against the routine checkup
+>
+> **Après :** "The blood test with twenty boxes ticked" is useless in people without symptoms, answered Agence Science-Presse in 2018, in an article on the routine checkup
+
+La note « Said in French, in an interview » et « Within his frame » seraient à corriger aussi.
 
 # Évidences : retirer ou garder ?
 

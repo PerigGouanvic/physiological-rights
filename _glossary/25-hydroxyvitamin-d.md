@@ -9,7 +9,7 @@ short: "The form of vitamin D that circulates in the blood as a reserve, and the
 
 Vitamin D made in the skin or swallowed with food or a supplement (the "parent compound") does not stay long in the blood. The liver converts it into **25-hydroxyvitamin D**, also called calcidiol and written **25(OH)D**. This is the reserve form, and its blood level reflects what skin, food and supplements have supplied over the preceding weeks. That is why the vitamin D test measures it.
 
-From 25(OH)D, the body makes the hormone **1,25-dihydroxyvitamin D**, also called calcitriol and written **1,25(OH)₂D**. The kidney makes the hormone that circulates in the blood and governs calcium. Many other tissues, immune cells among them, make their own for local use: Hollis and Wagner stress that **"many tissues participate in this activation process-be it endocrine or autocrine"**, and that the parent compound itself likely serves as their substrate.{% include cite.html id="hollis-wagner-2013" ex="abstract" %}
+From 25(OH)D, the body makes the hormone **1,25-dihydroxyvitamin D**, also called calcitriol and written **1,25(OH)₂D**. The kidney makes the hormone that circulates in the blood and governs calcium. Many other tissues, immune cells among them{% include cite.html id="liu-2006" ex="abstract" %}, make their own for local use: Hollis and Wagner stress that **"many tissues participate in this activation process-be it endocrine or autocrine"**, and that the parent compound itself likely serves as their substrate.{% include cite.html id="hollis-wagner-2013" ex="abstract" %}
 
 The blood level of the hormone is held within a narrow band by the body and says little about supply, so it is not used to judge vitamin D status.
 

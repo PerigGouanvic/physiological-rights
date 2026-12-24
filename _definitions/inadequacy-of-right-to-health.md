@@ -18,7 +18,7 @@ title: Inadequacy of the Right to Health
 
 # Inadequacy of the Right to Health
 
-The **right to health** is a pillar of human rights, recognised in numerous international instruments, notably the International Covenant on Economic, Social and Cultural Rights (ICESCR){% include cite.html id="icescr-1966" ex="art12" %}. It obliges States to guarantee access to quality health services, promote prevention, and create conditions conducive to good health.
+The **right to health** is a pillar of human rights, recognised in numerous international instruments, notably the International Covenant on Economic, Social and Cultural Rights (ICESCR){% include cite.html id="icescr-1966" ex="art12" %}. It obliges States to guarantee access to quality health services{% include cite.html id="cescr-gc14" ex="quality,p43" %}, promote prevention{% include cite.html id="cescr-gc14" ex="p44" %}, and create conditions conducive to good health.
 
 However, this right is typically framed as an **obligation of means** rather than an **obligation of results**. The State must put health systems and prevention policies in place, but it is not required to guarantee that each individual achieves or maintains an adequate physiological state.
 

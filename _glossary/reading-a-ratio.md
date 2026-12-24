@@ -7,7 +7,7 @@ short: "Three ways of comparing how often something happens in a treated group a
 <figcaption>Four results from vitamin D trials cited on this resource. The dot is the estimate; the line is its 95% confidence interval. Log scale: 0.5 (half as many events) and 2 (twice as many) sit at the same distance from 1.</figcaption>
 </figure>
 
-**How to read the number.** A ratio of 0.78 means the event happened about 22% less often in the treated group than in the control group, over the course of the trial. A ratio of 1.15 means about 15% more often.
+**How to read the number.** A ratio of 0.78 means the event happened about 22% less often in the treated group than in the control group, over the course of the trial{% include cite.html id="hahn-2022" ex="abstract" %}. A ratio of 1.15 means about 15% more often{% include cite.html id="sanders-2010" ex="abstract" %}.
 
 **The three kinds.** A *relative risk* compares the proportions of people who had the event. An *odds ratio* compares odds (people with the event divided by people without); when the event is rare, it is close to the relative risk. A *hazard ratio* compares the rate at which events occur over time. They are read the same way.
 

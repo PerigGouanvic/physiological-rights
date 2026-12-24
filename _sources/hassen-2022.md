@@ -1,0 +1,37 @@
+---
+sid: "hassen-2022"
+title: "Clinical Implications of Herbal Supplements in Conventional Medical Practice: A US Perspective"
+short: "Hassen et al., 2022"
+authors:
+  - "Hassen G"
+  - "Belete G"
+  - "Carrera KG"
+  - "Iriowen RO"
+  - "Araya H"
+  - "Alemu T"
+  - "Solomon N"
+  - "Bam DS"
+  - "Nicola SM"
+  - "Araya ME"
+  - "Debele T"
+  - "Zouetr M"
+  - "Jain N"
+container: "Cureus"
+year: "2022"
+volume: "14"
+issue: "7"
+pages: "e26893"
+doi: "10.7759/cureus.26893"
+pmid: "35978741"
+pmcid: "PMC9375827"
+access: "full text (PMC)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "prescription"
+    where: "Text"
+    marks:
+      - "that are available without a prescription"
+    paras:
+      - "Herbal supplements (HS) are one type of dietary supplement (DS) containing one or more herbs that are available without a prescription. According to the Dietary Supplement Health and Education Act (DSHEA) of 1994, dietary supplements are broadly defined as products containing one or more dietary ingredients, including vitamins, minerals, herbs or other botanicals, amino acids, enzymes, tissues from organs or glands, or extracts of these which supplement the diet and taken by mouth (such as a tablet, capsule, powder, or liquid) [13,14]. There are different alternative terms used to describe herbal supplements such as botanicals, herbal products, herbal medicines, herbal remedies, and phytotherapy [14-16]. Herbal supplements in the form of tablets, capsules, powders, teas, extracts, and fresh or dried plants are sold and consumed to maintain or improve health [16]."
+---

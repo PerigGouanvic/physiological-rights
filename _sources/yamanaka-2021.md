@@ -1,0 +1,36 @@
+---
+sid: "yamanaka-2021"
+title: "Experimental and Clinical Evidence of the Effectiveness of Riboflavin on Migraines"
+short: "Yamanaka et al., 2021"
+authors:
+  - "Yamanaka G"
+  - "Suzuki S"
+  - "Morishita N"
+  - "Takeshita M"
+  - "Kanou K"
+  - "Takamatsu T"
+  - "Morichi S"
+  - "Ishida Y"
+  - "Watanabe Y"
+  - "Go S"
+  - "Oana S"
+  - "Kawashima H"
+container: "Nutrients"
+year: "2021"
+volume: "13"
+issue: "8"
+pages: "2612"
+doi: "10.3390/nu13082612"
+pmid: "34444772"
+pmcid: "PMC8401857"
+access: "full text (PMC)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "interest"
+    where: "Text"
+    marks:
+      - "riboflavin is inexpensive and of no commercial interest to the pharmaceutical industry"
+    paras:
+      - "Although there is currently no strong clinical evidence to support the use of riboflavin, the findings from the existing studies are encouraging. Larger RCTs are warranted, but are difficult to implement because riboflavin is inexpensive and of no commercial interest to the pharmaceutical industry. Considering its efficacy and safety, riboflavin may be used for migraine prophylaxis."
+---

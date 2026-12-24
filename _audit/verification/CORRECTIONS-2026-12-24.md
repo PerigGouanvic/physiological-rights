@@ -2885,3 +2885,173 @@ Pour revenir sur une correction, donner la page et le numéro.
    - Avant : coordinated by four cysteines each.
    - Après : coordinated by four cysteines each.[tan-2015]
 - `_rights/thiamine-b1.md`, sulbutiamine : synthèse et premières études au Japon au milieu des années 1960, lancement français dans les années 1970 (la page disait « developed in France in the 1960s »). [starling-soares-2020]
+
+# Suite : lot 5 (définitions, éditoriaux, étiquettes, glossaire)
+
+## `_definitions/all-medicine-is-preventive.md`
+
+- L'extrait Wiktionary déjà cité (sain) donne la racine « healthy; whole; active; vigorous » ; « uncorrupted » n'y est pas. Sanare = guérir, connaissance de dictionnaire.
+   - Avant : descend from Latin *sanus*, whole and uncorrupted, of the same family as *sanare*, to make whole
+   - Après : descend from Latin *sanus*, traced to a root meaning healthy, whole, active, of the same family as *sanare*, to heal
+- Texte intégral d'Abt 1931 lu : traductions dans toutes les langues d'Europe et faveur de Goethe, rien sur Kant ni sur un rang de lecture.
+   - Avant : which reformulated the doctrine for its own age and became one of the most widely read medical books of its century, admired by Kant and Goethe.
+   - Après : which reformulated the doctrine for its own age and was translated, during his lifetime, into all European languages[hufeland-1931].
+- La revue citée (texte intégral) ne parle que du spermatozoïde actif et de l'ovule passif. L'image de l'usine est dans le livre de Martin, qu'aucune source ouvrable ne cite sur ce point.
+   - Avant : the egg is a passive target, the uterus is a factory whose failures require external correction{%
+   - Après : the egg is a passive target{%
+- Résumé lu : nomme le fer dextran de bas poids moléculaire, l'isomaltoside et le carboxymaltose ferrique.
+   - Avant : is administered in severe iron-deficiency anaemia when
+   - Après : is administered[auerbach-macdougall-2017] in severe iron-deficiency anaemia when
+- Texte intégral (PMC) : prophylaxie par facteurs VIII et IX recombinants.
+   - Avant : factor VIII or factor IX is administered to prevent or arrest bleeding{%
+   - Après : factor VIII or factor IX is administered to prevent or arrest bleeding[alvarez-roman-2023]{%
+- Résumé de la méta-analyse d'essais randomisés sur le magnésium intraveineux dans la crise de migraine.
+   - Avant : and in acute migraine. Doses
+   - Après : and in acute migraine[chiu-2016]. Doses
+- Texte intégral : sans insuline, risque de mort « within a few days » dans le diabète de type 1.
+   - Avant : because the alternative is death within days.
+   - Après : because the alternative is death within days[boulton-2025].
+- Résumés lus : la relation n'est pas proportionnelle ; les taux bas ET les taux hauts sont associés à la mortalité.
+   - Avant : The critically ill have plasma glutamine concentrations that fall in proportion to their mortality risk.
+   - Après : The critically ill often have low plasma glutamine concentrations, and concentrations outside the normal range, low or high, go with a higher mortality[smedberg-2021][tsujimoto-2017].
+
+## `_definitions/a-litigation-brief.md`
+
+- Texte intégral de Forman 2013 : Colombie et Costa Rica appliquent le noyau minimal, l'Inde ne le cite pas directement ; rien de tel pour le Brésil.
+   - Avant : The doctrine has been developed extensively in Colombian, Indian, and Brazilian jurisprudence, and Colombia
+   - Après : The doctrine has been taken up by the Colombian and Costa Rican courts, and the Supreme Court of India, without citing it, has reasoned from an "essential minimum"[forman-2013]; Colombia
+- La source ne donne que l'objet et le vote. L'article 196 est rattaché aux recours individuels, où il ne fait pas débat ; le texte de l'arrêt n'a pas pu être ouvert.
+   - Avant : Established constitutional protection for the therapeutic use of embryonic stem cells[protection-genetic-2012], in the frame of the right to health under Article 196. The subsequent line of individual-treatment cases in Brazil has produced
+   - Après : Upheld, by six votes to five, the use of human embryos for stem cell research and therapy[protection-genetic-2012]. The line of individual-treatment cases brought in Brazil under the constitutional right to health (Article 196) has produced
+
+## `_definitions/inadequacy-of-right-to-health.md`
+
+- Fiche existante de l'Observation générale 14 : qualité, accès, vaccination contre les maladies infectieuses parmi les obligations.
+   - Avant : access to quality health services, promote prevention, and create
+   - Après : access to quality health services[cescr-gc14], promote prevention[cescr-gc14], and create
+
+## `_definitions/self-medication-as-a-codified-right.md`
+
+- Résumés OMS de 2019 et 2021, et texte intégral de Shenoy pour la révision de 2022. Le titre de 2019 porte sur la santé sexuelle et reproductive.
+   - Avant : its first *Consolidated Guideline on Self-Care Interventions for Health*, subsequently expanded in 2021 and 2022.
+   - Après : its first *Consolidated Guideline on Self-Care Interventions for Health*[who-self-care-2019], expanded in 2021[who-self-care-2021] and revised in 2022[shenoy-galhotra-2024].
+- La fiche OMS dit « does not replace the health system but complements it », sans parler des pays pauvres ; le texte de 2021 lui donne même un rôle là où les services manquent.
+   - Avant : The WHO does not present self-care as a substitute for insufficient services in low-resource settings. It presents it as a complement to the care given in formal health facilities. It
+   - Après : The WHO presents self-care as a complement to the health system, not as a replacement for it[who-self-care]. It
+- Texte intégral de Raimondi 2026 : l'article 5 y est cité avec « consent to it », comme sur la page. Le site du Conseil de l'Europe est refusé par le réseau.
+   - Avant : [oviedo-art5]
+   - Après : [raimondi-2026][oviedo-art5]
+- Texte intégral : suppléments « available without a prescription », définis selon le DSHEA de 1994.
+   - Avant : consume supplements without prescription{%
+   - Après : consume supplements without prescription[hassen-2022]{%
+
+## `_definitions/the-instruments-already-exist.md`
+
+- Fiche existante : l'idée est au paragraphe 6, pas au 8 ; citation mot pour mot.
+   - Avant : specifies at paragraph 8 that adequacy of food is not calorific sufficiency. It requires food *"in
+   - Après : specifies at paragraph 6 that the right is not to be equated with "a minimum package of calories, proteins and other specific nutrients"[cescr-gc12]. Paragraph 8 requires food *"in
+- Texte intégral : normes Sphere, au moins 10 à 12 % de l'énergie en protéines.
+   - Avant : protein-to-energy ratios in emergency rations. These
+   - Après : protein-to-energy ratios in emergency rations[basdogan-2025]. These
+
+## `_editorials/a-second-medical-nemesis.md`
+
+- Texte intégral de Tsulukidze 2023 : croissance rapide et public engagé, sans rang ni chiffre d'audience.
+   - Avant : Andrew Huberman built the largest scientific podcast on the internet by explaining, in careful and often overlong detail, the mechanisms by which the human body works. A population of tens of millions of adults, mostly outside medicine, listens for hours a week to a Stanford neurobiologist explaining
+   - Après : Andrew Huberman built a fast-growing audience on the internet by explaining, in careful and often overlong detail, the mechanisms by which the human body works[tsulukidze-2023]. Adults, mostly outside medicine, listen for hours to a Stanford neurobiologist explaining
+- L'extrait ne donne que le livre. Clinique et abonnement introuvables dans une source ouvrable ; la phrase générale sur les abonnements reste plus loin.
+   - Avant : , a clinic, a subscription. Thomas
+   - Après : . Thomas
+- Personne vivante : l'extrait montre la critique publique de Rory Collins, pas un coût professionnel.
+   - Avant : with a persistence that has cost him professional standing.
+   - Après : with a persistence that has drawn sharp criticism from senior colleagues[malhotra-wikipedia].
+- Texte intégral de l'article de 2026, qui le décrit comme « an MD-PhD » ; Harvard est dans les deux articles.
+   - Avant : He is a Harvard-trained physician-scientist, publishes
+   - Après : He is a Harvard-trained MD-PhD[norwitz-2026], publishes
+
+## `_editorials/deficiency-as-rights-violation.md`
+
+- Texte intégral de Gonzalez-Chica 2019 : mesures pour réduire ces dosages au Canada, aux États-Unis, au Royaume-Uni et en Australie, dépistage déconseillé.
+   - Avant : in people without symptoms or risk factors[pilz-testing-2019], and
+   - Après : in people without symptoms or risk factors[pilz-testing-2019][gonzalez-chica-2019], and
+- Texte intégral d'Essig 2020 : les listes Choosing Wisely des États-Unis et du Canada déconseillent ce dosage.
+   - Avant : has made the reduction of such tests one of its causes.
+   - Après : has made the reduction of such tests one of its causes[essig-2020].
+
+## `_editorials/ethical-limits-of-rcts.md`
+
+- Textes intégraux : tribunaux militaires américains de Nuremberg (Ghooi), août 1947 et juges américains (Capili).
+   - Avant : in its judgment of the Doctors' Trial in August 1947, requires
+   - Après : in its judgment of the Doctors' Trial in August 1947[ghooi-2011][capili-2024], requires
+
+## `_editorials/the-store-that-sells-the-right.md`
+
+- L'article de presse de 1986 décrit quatre comprimés et des cristaux de vitamine C, sans niacine à dose pharmaceutique.
+   - Avant : Ascorbate crystals in bulk, niacin at pharmaceutical dose, high-dose B-complex, none of it
+   - Après : Vitamin C crystals and ordinary vitamin tablets, none of it
+- L'article rapporte le conseil de Pauling, pas l'argument chimique ; celui-ci est sourcé à part (texte intégral de Naidu 2003).
+   - Avant : His justification was chemical: the body knows the molecule, not the label; ascorbate is ascorbate whether it was crystallized from a fermentation vat or extracted from a rose hip; the price differential between the two carries no biological information[veitch-1986-pauling].
+   - Après : The so-called natural vitamins, he said, are no better than the less expensive ones[veitch-1986-pauling]. The chemistry agrees: ascorbate is ascorbate whether it was crystallized from a fermentation vat or extracted from a rose hip[naidu-2003]; the price differential between the two carries no biological information.
+- Texte intégral : riboflavine bon marché et « of no commercial interest to the pharmaceutical industry ».
+   - Avant : unchanged, uninteresting, unmarketed.{%
+   - Après : unchanged, uninteresting, unmarketed.[yamanaka-2021]{%
+
+## `_critique/what-the-label-cannot-say.md`
+
+- Texte intégral : pas d'approbation préalable, avis à la FDA dans les 30 jours de la mise en marché.
+   - Avant : is notified to the agency within thirty days of first use and
+   - Après : is notified to the agency within thirty days of marketing[hoffmann-2014] and
+- Résumés des avis de l'EFSA (2012, 2014) et texte intégral de Spacova. Glucosamine et canneberge relèvent de demandes postérieures à l'évaluation initiale.
+   - Avant : Notable rejections included probiotic claims for immune function, glucosamine claims for joint maintenance, cranberry claims for urinary tract health, and a long list of botanical claims left unresolved
+   - Après : Rejections, then and in later applications, included hundreds of probiotic claims[spacova-2023], glucosamine claims for joint cartilage[efsa-glucosamine-2012] and cranberry claims for urinary tract infection[efsa-cranberry-2014], and a long list of botanical claims was left unresolved
+- Texte intégral de Li 2018, qui présente la liste comme à venir ; la source de 2025 montre la liste en vigueur. Sites australiens refusés par le réseau.
+   - Avant : A 2018 reform tightened the framework by publishing a formal list of Permitted Indications from which listed medicines must draw their claims
+   - Après : A reform announced by 2018[li-2018-tcm] tightened the framework: listed medicines must now draw their claims from a formal list of permitted indications
+- Texte intégral de Jost 2025 : Japon, premier pays à établir un cadre réglementaire, avec FOSHU.
+   - Avant : on non-medicinal foods[shimizu-2003],
+   - Après : on non-medicinal foods[shimizu-2003][jost-2025],
+- Texte intégral : approbation préalable par la Consumer Affairs Agency et logo. Shimizu 2003 décrit l'état antérieur (ministère de la Santé).
+   - Avant : and approved products bear a distinct seal. A second
+   - Après : and approved products bear a distinct seal[intrasook-2024]. A second
+
+## `_glossary/25-hydroxyvitamin-d.md`
+
+- Fiche existante : les macrophages humains activés expriment l'enzyme qui fabrique l'hormone.
+   - Avant : Many other tissues, immune cells among them, make
+   - Après : Many other tissues, immune cells among them[liu-2006], make
+
+## `_glossary/standard-of-care.md`
+
+- Texte intégral : ce qui constitue le soin établi « may differ between countries » ; rien sur les systèmes de santé.
+   - Avant : it differs between countries and between health systems. In trial
+   - Après : it can differ between countries[berdel-2026]. In trial
+
+## `_editorials/interventions-that-show-themselves.md`
+
+- Texte intégral : 300 mg recommandés, jusqu'à 900 mg par jour donnés pendant trois mois. La dose de thiamine (100 à 500 mg) reste celle des cliniciens cités, dans la fourchette donnée à la fiche thiamine.
+   - Avant : or benfotiamine at 300 to 900 milligrams daily**,
+   - Après : or benfotiamine at 300 to 900 milligrams daily**[bonhof-2022],
+- Résumé : carence sous 200, taux limites de 200 à 400 pg/mL. C'est la définition de cette étude, pas un seuil universel.
+   - Avant : (serum below 400 picograms per milliliter, or
+   - Après : (serum below 400 picograms per milliliter[nikoleishvili-2026], or
+- Fiche existante : 3 à 5 g par jour, dose bien établie.
+   - Avant : **Creatine**, at three to five grams daily, has
+   - Après : **Creatine**, at three to five grams daily[antonio-2021], has
+
+## `_editorials/the-life-we-call-normal.md`
+
+- Fiches existantes de l'OMS et de 2025, texte intégral de Weaver 2018. La fourchette mêlait des recommandations, dont l'une a été abaissée : le dire.
+   - Avant : against a physiological adequacy in the range of 3 500–4 700 mg.
+   - Après : against recommended intakes that run from 3 510 mg (World Health Organization)[who-2012-potassium] to 4 700 mg (the former US and Canadian figure)[weaver-2018]; the current US figures are lower, 3 400 mg for men and 2 600 mg for women[vitamins-cancer-2025].
+
+## `_editorials/the-seventy-years-task-force.md`
+
+- Texte intégral : approbation en 1999, retrait le 30 septembre 2004.
+   - Avant : stay on the market for five years while
+   - Après : stay on the market for five years[ortiz-2004] while
+
+## `_glossary/reading-a-ratio.md`
+
+- Fiches existantes des deux essais d'où viennent les exemples, 0,78 et 1,15.
+   - Avant : over the course of the trial. A ratio of 1.15 means about 15% more often.
+   - Après : over the course of the trial[hahn-2022]. A ratio of 1.15 means about 15% more often[sanders-2010].
