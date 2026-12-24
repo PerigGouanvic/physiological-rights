@@ -61,20 +61,20 @@ This resource documents the population figures for a handful of nutrients, each 
 - **Omega-3**: nearly all, 97.6 % of American adults, below an Omega-3 Index of 8 % in the first national measurement (NHANES 2021–2023).{% include cite.html id="powers-2026" ex="results,abstract" %}
 - **Choline**: about nine in ten below the Adequate Intake.{% include cite.html id="wallace-fulgoni-2016" ex="abstract" %}
 - **Vitamin E**: roughly eight to nine in ten below requirement from diet alone.{% include cite.html id="reider-2020" ex="abstract" %}{% include cite.html id="traber-2014" ex="abstract" %}
-- **Functional B12**: about one in ten, more with age, metformin, or acid suppression.{% include cite.html id="mineva-2021" ex="abstract" %}
+- **Functional B12**: about one in seventeen by methylmalonic acid{% include cite.html id="mineva-2021" ex="abstract" %}, more with age{% include cite.html id="allen-2009-b12" ex="abstract" %}, metformin, or acid suppression.
 
 Now ask what fraction of adults is short on none of them, on exactly one, on two, and so on. If the seven shortfalls were independent events, the answer is a simple calculation, and it looks like this.
 
-<figure class="deficit-histogram" role="img" aria-label="Distribution of the number of simultaneous shortfalls among seven nutrients, assuming independence. Zero: under 0.01 percent. One: 0.02 percent. Two: 0.5 percent. Three: 5.3 percent. Four: 23.7 percent. Five: 42.3 percent. Six: 25.8 percent. Seven: 2.4 percent.">
+<figure class="deficit-histogram" role="img" aria-label="Distribution of the number of simultaneous shortfalls among seven nutrients, assuming independence. Zero: under 0.01 percent. One: 0.02 percent. Two: 0.5 percent. Three: 5.5 percent. Four: 24.5 percent. Five: 43.0 percent. Six: 25.0 percent. Seven: 1.4 percent.">
   <div class="dh-plot">
     <div class="dh-col" title="0 shortfalls: under 0.01 %"><span class="dh-val">&lt;0.01 %</span><span class="dh-bar" style="height:0.0%"></span><span class="dh-x">0</span></div>
     <div class="dh-col" title="1 shortfall: 0.02 %"><span class="dh-val">0.02 %</span><span class="dh-bar" style="height:0.0%"></span><span class="dh-x">1</span></div>
-    <div class="dh-col" title="2 shortfalls: 0.5 %"><span class="dh-val">0.5 %</span><span class="dh-bar" style="height:1.2%"></span><span class="dh-x">2</span></div>
-    <div class="dh-col" title="3 shortfalls: 5.3 %"><span class="dh-val">5.3 %</span><span class="dh-bar" style="height:12.6%"></span><span class="dh-x">3</span></div>
-    <div class="dh-col" title="4 shortfalls: 23.7 %"><span class="dh-val">23.7 %</span><span class="dh-bar" style="height:56.0%"></span><span class="dh-x">4</span></div>
-    <div class="dh-col" title="5 shortfalls: 42.3 %"><span class="dh-val">42.3 %</span><span class="dh-bar" style="height:100%"></span><span class="dh-x">5</span></div>
-    <div class="dh-col" title="6 shortfalls: 25.8 %"><span class="dh-val">25.8 %</span><span class="dh-bar" style="height:61.0%"></span><span class="dh-x">6</span></div>
-    <div class="dh-col" title="7 shortfalls: 2.4 %"><span class="dh-val">2.4 %</span><span class="dh-bar" style="height:5.6%"></span><span class="dh-x">7</span></div>
+    <div class="dh-col" title="2 shortfalls: 0.5 %"><span class="dh-val">0.5 %</span><span class="dh-bar" style="height:1.3%"></span><span class="dh-x">2</span></div>
+    <div class="dh-col" title="3 shortfalls: 5.5 %"><span class="dh-val">5.5 %</span><span class="dh-bar" style="height:12.8%"></span><span class="dh-x">3</span></div>
+    <div class="dh-col" title="4 shortfalls: 24.5 %"><span class="dh-val">24.5 %</span><span class="dh-bar" style="height:56.9%"></span><span class="dh-x">4</span></div>
+    <div class="dh-col" title="5 shortfalls: 43.0 %"><span class="dh-val">43.0 %</span><span class="dh-bar" style="height:100%"></span><span class="dh-x">5</span></div>
+    <div class="dh-col" title="6 shortfalls: 25.0 %"><span class="dh-val">25.0 %</span><span class="dh-bar" style="height:58.1%"></span><span class="dh-x">6</span></div>
+    <div class="dh-col" title="7 shortfalls: 1.4 %"><span class="dh-val">1.4 %</span><span class="dh-bar" style="height:3.3%"></span><span class="dh-x">7</span></div>
   </div>
   <p class="dh-axis">Number of simultaneous shortfalls, out of seven nutrients</p>
   <figcaption>Share of adults by number of shortfalls among magnesium, potassium, vitamin D, omega-3, choline, vitamin E and functional B12, computed from the prevalence figures above as if the shortfalls were independent. The textbook body sits at zero. The patient of the single-nutrient trial sits at one. Both columns are empty.</figcaption>
@@ -82,7 +82,7 @@ Now ask what fraction of adults is short on none of them, on exactly one, on two
 
 The textbook body, the person adequate on all seven, is about one adult in several hundred thousand. The person with exactly one shortfall is about one in five thousand. The middle of the distribution, the ordinary adult, the person who tells you they are fine, carries **five**.
 
-Add iron for a menstruating woman (ferritin under 30 μg/L in about a third of them{% include cite.html id="auerbach-2025" ex="abstract" %}) and the peak moves further right: one woman in ten is short on seven or eight of the eight. Add zinc, iodine, selenium, vitamin K2, taurine, glycine, and the curve keeps walking right. It never walks back.
+Add iron for a menstruating woman (nearly four in ten are iron-deficient, before counting those already anaemic{% include cite.html id="auerbach-2025" ex="abstract" %}) and the peak moves further right: about one woman in eight is short on seven or eight of the eight. Add zinc, iodine, selenium, vitamin K2, taurine, glycine, and the curve keeps walking right. It never walks back.
 
 ---
 

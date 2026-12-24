@@ -1,6 +1,6 @@
 ---
 category: vitamin
-description: 'The right to adequate vitamin C status: access to intakes consistent with mammalian biochemistry, not with the minimal dose that merely prevents overt scurvy.'
+description: 'The right to adequate vitamin C status: access to intakes consistent with mammalian biochemistry, and sufficient for every function that depends on ascorbate.'
 last_revised: December 2026
 layout: default
 name: Vitamin C
@@ -30,7 +30,7 @@ The historical, biographical, and archival material that would otherwise swell t
 
 Discussion of vitamin C intake has been systematically fogged by collapsing four biologically distinct dose regimes into a single argument about "megadoses." They are not the same thing.
 
-1. **Anti-scorbutic doses (RDA).** Roughly 75 to 200 mg per day across jurisdictions. The ceiling, not the floor. Designed to prevent overt scurvy, not to supply every function that depends on ascorbate. Spreads a deficiency short of scurvy across tissues while maintaining a "normal" serum reading.
+1. **Recommended intakes (RDA).** Roughly 75 to 200 mg per day across jurisdictions. In the United States the figure is based on what vitamin C does in white blood cells, and is much higher than the amount that protects from deficiency disease{% include cite.html id="ods-vitamin-c" ex="rda" %}. It was not set to supply every function that depends on ascorbate. Spreads a deficiency short of scurvy across tissues while maintaining a "normal" serum reading.
 2. **Great-ape doses.** 2 to 6 grams per day, or more. What our closest living primate relatives actually consume in the wild, and by inference what our evolutionary line likely received. Roughly 20 to 65 times the 90 mg RDA. These are Katharine Milton's estimates (*Nutrition*, 1999), for animals that can be larger than we are: a mountain gorilla of 100 to 160 kg takes in 2 to 4 grams or more, or 20 to 30 mg per kilogram{% include cite.html id="milton-1999" ex="table-5" %}. She adds that wild primates appear to live with "generous amounts of fresh vitamin C continuously present in the body"{% include cite.html id="milton-1999" ex="apes" %}.
 3. **Mammalian doses.** Grams per day, made by the animal itself. I. B. Chatterjee (*Science*, 1973) calculated 40 mg per kilogram per day for cats and dogs, 150 for the rat, 190 for the goat, 275 for the mouse{% include cite.html id="chatterjee-1973" ex="note-10" %}. In proportion to a 70 kg body, that is about 3 grams at the low end, 13 for the goat, 19 for the mouse. These are calculations from tissue in vitro, and a later review puts a 70 kg goat at 2 to 4 grams{% include cite.html id="marik-2018" ex="goat" %}. Whatever the exact figure, the liver releases it straight into the blood, with none of the losses of a dose that has to cross the gut. Production rises sharply under stress, infection, trauma, or toxic insult. This is the level Linus Pauling pointed to when he remarked that he would trust the biochemistry of a goat over the opinion of a doctor.
 4. **Therapeutic doses.** Grams to decagrams, oral or intravenous, used to reach a diseased tissue with a pharmacologically active concentration. Cathcart's bowel-tolerance titration{% include cite.html id="cathcart-1981" ex="abstract" %}, Hoffer and Riordan's oncology work, Padayatty's IV pharmacokinetics{% include cite.html id="padayatty-2004" ex="abstract" %} all operate here. This is the register in which conventional medicine itself routinely operates when it administers 1 g of amoxicillin or 500 mg of metformin.
@@ -95,7 +95,7 @@ Vitamin C does not merely scavenge; it regenerates other reduced species that ha
 
 Reading the inventory in one sitting makes a point that no single entry can make alone. A molecule that participates in collagen synthesis, carnitine synthesis, norepinephrine synthesis, neuropeptide activation, DNA demethylation, histone demethylation, DNA repair, oxygen sensing, vitamin E regeneration, glutathione sparing, tetrahydrobiopterin regeneration, iron absorption, and millimolar neural redox buffering is not a vitamin in the ordinary English sense. It is a general-purpose biochemical infrastructure that the human body, unlike that of most mammals, has to acquire from outside because the GULO gene, nonfunctional in our species{% include cite.html id="nishikimi-1994" ex="abstract" %}, prevents us from making our own.
 
-The practical consequence is that a dose level sufficient to prevent overt scurvy (level 1 above) does not come close to supplying this infrastructure. Scurvy of the elbow, scurvy of the brain, scurvy of the kidney, scurvy of the tissue of your choice follows from the same cause: the tap is open, the pool is empty.
+The practical consequence is that a dose level set on white blood cells (level 1 above) does not come close to supplying this infrastructure. Scurvy of the elbow, scurvy of the brain, scurvy of the kidney, scurvy of the tissue of your choice follows from the same cause: the tap is open, the pool is empty.
 
 ---
 

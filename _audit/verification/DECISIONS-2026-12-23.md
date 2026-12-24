@@ -2,11 +2,11 @@
 
 Cette liste remplace, comme point d'entrée, les 82 décisions des dossiers précédents : ce qui attendait une source l'a reçue, ce qui était une erreur de fait nette a été corrigé, et il reste ici ce qui touche la thèse, une recommandation ou un souvenir que seul Perig a. Répondre par numéro. Le détail, avec les DOI, est dans `rapports-2026-12-23/`.
 
-Sept décisions de plus, G1 à G7, dans `SECONDE-LECTURE-2026-12-24.md`. La plus pressée est G1 (avec A1) : elle touche une vidéo du lancement.
+Décisions de la seconde lecture (G1 et suivantes) : `SECONDE-LECTURE-2026-12-24.md`. **A1, G1, G2 et G3 sont tranchées et appliquées** (24 décembre 2026).
 
 ## A. La thèse ou l'argument
 
-**A1. Vitamine C, l'apport recommandé comme « seuil anti-scorbut ».** Pages : vignette *Humans, anthropoid primates…* et fiche *Vitamin C*.
+**A1. ✅ Appliquée le 24 décembre 2026.** **Vitamine C, l'apport recommandé comme « seuil anti-scorbut ».** Pages : vignette *Humans, anthropoid primates…* et fiche *Vitamin C*.
 - La page : « The RDA is a scurvy-prevention threshold. »
 - La source (NIH, Office of Dietary Supplements) : l'apport recommandé repose sur les fonctions de la vitamine C dans les globules blancs et dépasse de beaucoup ce qui protège de la carence. Un lecteur hostile réfute la phrase en une citation.
 - Proposition : « The RDA is set from the saturation of white blood cells, far below what a goat of our size is estimated to make. » L'argument reste : l'apport n'est pas calé sur ce que le corps fabriquerait.

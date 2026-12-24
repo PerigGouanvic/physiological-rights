@@ -31,13 +31,13 @@ Aucune citation inventée. Environ cinquante phrases corrigées. Les plus import
 
 ## 3. Décisions pour Perig
 
-**G1. Vidéo Vitamine C, avant le lancement (rejoint A1).** Elle affiche « It is calibrated to prevent scurvy ». La source de la page dit que l'apport recommandé repose sur les fonctions de la vitamine C dans les globules blancs et dépasse de beaucoup ce qui protège de la carence.
+**G1. ✅ Accord de Perig, appliquée le 24 décembre 2026. Vidéo Vitamine C, avant le lancement (rejoint A1).** Elle affiche « It is calibrated to prevent scurvy ». La source de la page dit que l'apport recommandé repose sur les fonctions de la vitamine C dans les globules blancs et dépasse de beaucoup ce qui protège de la carence.
 - Proposition pour l'écran : « It was never set to match what the body would produce on its own ». Même changement sur la page et sur la fiche *Vitamin C*.
 
-**G2. *The Textbook Body*, la B12.** La page dit « about one in ten ». L'étude citée (Mineva 2021) donne 6 % par l'acide méthylmalonique, 8,4 % par l'homocystéine, 2,7 % par l'indice combiné, et ne trouve pas de lien entre cet indice et l'âge.
+**G2. ✅ Accord de Perig, appliquée le 24 décembre 2026. *The Textbook Body*, la B12.** La page dit « about one in ten ». L'étude citée (Mineva 2021) donne 6 % par l'acide méthylmalonique, 8,4 % par l'homocystéine, 2,7 % par l'indice combiné, et ne trouve pas de lien entre cet indice et l'âge.
 - Proposition : « about one in seventeen by methylmalonic acid », en refaisant l'histogramme. Il bouge à peine : cinq manques restent le cas le plus fréquent (43,0 % au lieu de 42,3), un seul manque passe d'environ un adulte sur 5 000 à un sur 4 600.
 
-**G3. *The Textbook Body*, le fer.** La page dit « about a third » des femmes réglées. La source donne 38 % sans anémie, et 13 % avec anémie.
+**G3. ✅ Accord de Perig, appliquée le 24 décembre 2026. *The Textbook Body*, le fer.** La page dit « about a third » des femmes réglées. La source donne 38 % sans anémie, et 13 % avec anémie.
 - Proposition : « nearly four in ten, before counting those already anaemic ». Une femme sur huit, et non une sur dix, aurait alors sept ou huit manques sur huit.
 
 **G4. *Magnesium*, le magnésium des globules rouges.** La page le range parmi les « more reliable tools ». La source citée (Workinger 2018) dit qu'il n'est pas assez validé pour être jugé fiable. D'autres pages le recommandent.

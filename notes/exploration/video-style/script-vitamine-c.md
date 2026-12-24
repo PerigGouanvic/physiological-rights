@@ -10,7 +10,7 @@ Validé par Perig, avec sa phrase de fin (9). Vidéo fabriquée, code dans `vita
 6. They eat it leaf by leaf, so it is always in their body. (Milton : « generous amounts of fresh vitamin C continuously present in the body »)
 7. Swallowed all at once, much of a dose is lost. In small portions, more gets in. (Yung 1981 : 1 g en une fois 40 %, en 8 portions 66 %, trois adultes)
 8. Our recommended intake is 75 to 90 milligrams. (*Did you know*, l. 17)
-9. It is calibrated to prevent scurvy, not to match what the body would produce on its own, or what our ancestors ate, and our cousins still eat. (*Did you know*, l. 17 ; fin de Perig ; Milton p. 492 pour les ancêtres)
+9. It was never set to match what the body would produce on its own, or what our ancestors ate, and our cousins still eat. (*Did you know*, l. 17 ; fin de Perig ; Milton p. 492 pour les ancêtres)
 10. physiological-rights.org
 
 ## Ajout du 23 décembre : le foie et l'intestin

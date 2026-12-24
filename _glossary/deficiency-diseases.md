@@ -24,7 +24,7 @@ Recognising these diseases is not guaranteed even today. In an Australian study 
 
 ### What the resource's pages argue
 
-The editorial [No One Is Coming](/editorials/no-one-is-coming/) argues that public-health instruments such as recommended intakes and fortification targets are designed to avoid these frank diseases, and not to name the intermediate zone in which a person is depleted without having one of them. The [vitamin C page](/rights/vitamin-c/) makes the same argument for scurvy.
+The editorial [No One Is Coming](/editorials/no-one-is-coming/) argues that public-health instruments such as recommended intakes and fortification targets are designed to avoid these frank diseases, and not to name the intermediate zone in which a person is depleted without having one of them. For vitamin C, the recommended intake is set well above the dose that prevents scurvy, and the [vitamin C page](/rights/vitamin-c/) argues that it still falls short of what every tissue needs.
 
 ### See also
 

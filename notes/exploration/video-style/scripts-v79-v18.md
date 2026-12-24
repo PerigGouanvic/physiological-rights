@@ -21,7 +21,7 @@
 1. « I'm fine. Well, apart from my asthma. » (l. 34)
 2. In the textbook, every enzyme has its cofactor. (l. 2)
 3. How many such people exist? (l. 50)
-4. Take seven nutrients. (l. 56) Magnesium: half of us fall short. Potassium: nine in ten. Vitamin D: two in three. Omega-3: nearly all. Choline: nine in ten. Vitamin E: eight to nine in ten. B12: one in ten. (l. 58 à 64)
+4. Take seven nutrients. (l. 56) Magnesium: half of us fall short. Potassium: nine in ten. Vitamin D: two in three. Omega-3: nearly all. Choline: nine in ten. Vitamin E: eight to nine in ten. B12: one in seventeen (corrigé le 24 décembre 2026). (l. 58 à 64)
 5. If these shortfalls were independent, this is how they would add up. (l. 66)
 6. Short on none: almost nobody. (l. 83)
 7. Short on just one: 1 adult in 5,000. (l. 83)

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Humans, anthropoid primates, guinea pigs, and many bats are the only mammals that do not make their own vitamin C"
-short_form: "The vast majority of mammals synthesize their own vitamin C. Estimates for a 155-pound goat run from 2 to 13 grams per day. Extrapolated from the synthesis rate in rats, the equivalent human production would be about 2 to 4 grams per day, if the enzyme were not broken. The 90 mg RDA is calibrated to prevent scurvy, not to match what the body would make on its own."
+short_form: "The vast majority of mammals synthesize their own vitamin C. Estimates for a 155-pound goat run from 2 to 13 grams per day. Extrapolated from the synthesis rate in rats, the equivalent human production would be about 2 to 4 grams per day, if the enzyme were not broken. The 90 mg RDA was never set to match what the body would make on its own."
 tags:
   - vitamin-c
   - ascorbic-acid
@@ -9,13 +9,13 @@ tags:
   - kidney-stones-myth
   - dietary-reference
 date: 2026-09-09
-description: "Only humans and other anthropoid primates, guinea pigs, and many bats among mammals cannot synthesize vitamin C. The enzyme L-gulonolactone oxidase is inactivated by a mutation. J. J. Burns identified the missing step in Nature in 1957. A goat of human size produces an estimated 2 to 13 g of vitamin C per day. The human RDA of 90 mg is calibrated to prevent scurvy, not to match endogenous production."
+description: "Only humans and other anthropoid primates, guinea pigs, and many bats among mammals cannot synthesize vitamin C. The enzyme L-gulonolactone oxidase is inactivated by a mutation. J. J. Burns identified the missing step in Nature in 1957. A goat of human size produces an estimated 2 to 13 g of vitamin C per day. The human RDA of 90 mg was never set to match what the body would make on its own."
 last_revised: December 2026
 ---
 
 # Did you know…
 
-**Almost every mammal on the planet makes its own vitamin C, in quantities that dwarf the human daily recommended intake.** By one calculation, a 155-pound goat produces roughly 13 grams per day{% include cite.html id="chatterjee-1973" ex="note-10" %}; a later review puts it at 2 to 4 grams{% include cite.html id="marik-2018" ex="goat" %}. A rat synthesizes about 26 mg per kg of body weight per day in one study{% include cite.html id="burns-1954" ex="rate" %} and 58 in another{% include cite.html id="salomon-1961" ex="rate" %}. Extrapolated to human body weight, if the enzyme were not broken by a mutation, our own liver would produce about 2 to 4 grams per day. The current US RDA is 75 to 90 mg.{% include cite.html id="ods-vitamin-c" ex="rda" %} It is calibrated to prevent scurvy, not to match what the body would produce on its own.
+**Almost every mammal on the planet makes its own vitamin C, in quantities that dwarf the human daily recommended intake.** By one calculation, a 155-pound goat produces roughly 13 grams per day{% include cite.html id="chatterjee-1973" ex="note-10" %}; a later review puts it at 2 to 4 grams{% include cite.html id="marik-2018" ex="goat" %}. A rat synthesizes about 26 mg per kg of body weight per day in one study{% include cite.html id="burns-1954" ex="rate" %} and 58 in another{% include cite.html id="salomon-1961" ex="rate" %}. Extrapolated to human body weight, if the enzyme were not broken by a mutation, our own liver would produce about 2 to 4 grams per day. The current US RDA is 75 to 90 mg.{% include cite.html id="ods-vitamin-c" ex="rda" %} It was never set to match what the body would produce on its own.
 
 ## The claim, in the reference of comparative physiology
 
@@ -29,7 +29,7 @@ The clinical folk-wisdom that high-dose vitamin C causes kidney stones by produc
 
 ## What the RDA is calibrated for
 
-The RDA is a scurvy-prevention threshold. It is not a functional optimization for immune, connective-tissue, or antioxidant demand. Whether the difference matters clinically is a question the field has not resolved, but the framing that treats 90 mg as the physiological target is a framing that ignores what the mammalian liver would say if it could speak.
+The RDA is based on what vitamin C does in white blood cells, and it is much higher than the amount that protects from deficiency disease.{% include cite.html id="ods-vitamin-c" ex="rda" %} It was not set on the demands of connective tissue, or on what a mammalian liver makes. Whether the difference matters clinically is a question the field has not resolved, but the framing that treats 90 mg as the physiological target is a framing that ignores what the mammalian liver would say if it could speak.
 
 ---
 
