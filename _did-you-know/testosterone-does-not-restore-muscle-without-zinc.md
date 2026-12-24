@@ -27,7 +27,7 @@ Ai and colleagues published in 1997, in the Chinese journal *Wei Sheng Yan Jiu*,
 
 The finding: **one leg muscle weighed less, another held less total RNA, and testosterone restored neither**; it further reduced the animals' own testosterone synthesis and aggravated the atrophy of the testes. Muscle DNA, actin and total protein were not markedly changed. The authors concluded that the loss of anabolism in zinc-deficient rats "is not related to the low level of T".{% include cite.html id="ai-1997" ex="abstract" %} The reading proposed here, that the block is transcriptional, goes one step further.
 
-The **androgen receptor** contains two zinc-finger motifs in its DNA-binding domain, coordinated by four cysteines each. Without zinc coordination, the receptor cannot dimerize and cannot bind DNA. Every muscle-relevant androgen-response gene depends structurally on the availability of the mineral at the right place at the right time.
+The **androgen receptor** contains two zinc-finger motifs in its DNA-binding domain, coordinated by four cysteines each.{% include cite.html id="tan-2015" ex="zinc" %} Without zinc coordination, the receptor cannot dimerize and cannot bind DNA. Every muscle-relevant androgen-response gene depends structurally on the availability of the mineral at the right place at the right time.
 
 ## Why this matters beyond bodybuilding
 

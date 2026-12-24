@@ -2,9 +2,9 @@
 
 24 décembre 2026. Un seul endroit pour tout ce qui reste en attente après la relecture du site. Rien ici n'est appliqué. Les textes complets, avec leurs appels de source, sont dans `a-decider.json`.
 
-**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 112.
+**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 115.
 
-- **71 à 112 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
+- **71 à 115 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
 - **1 à 70 : des évidences** que Claude hésitait à retirer. Rien ne presse.
 
 # Ce qui touche au sens
@@ -448,6 +448,34 @@ De l'étude de 2000 à la recommandation de 2017, il y a dix-sept ans, pas vingt
 > **Avant :** Vitamin B12: the depletion that guidelines took twenty years to name
 >
 > **Après :** Vitamin B12: the depletion that guidelines were slow to name
+
+## 113. Benfotiamine, TTFD : ce que les études montrent
+
+`_rights/thiamine-b1.md`
+
+La phrase dit plus que les études. Aucune ne compare les deux directement dans le cerveau. À savoir aussi : en 2026, l'Autorité européenne de sécurité des aliments a jugé que l'innocuité de la benfotiamine en supplément ne pouvait pas être établie, faute de données ; la page ne le dit pas.
+
+> **Avant :** Benfotiamine reaches peripheral tissues: nerve, kidney, retina, muscle. TTFD and sulbutiamine reach the central nervous system. The distinction is well documented in the practitioner literature and largely absent from routine clinical education.
+>
+> **Après :** Benfotiamine raises thiamine in blood and liver, not in the brain of mice; TTFD and sulbutiamine raise it in the brain of rodents. The distinction is largely absent from routine clinical education.
+
+## 114. Oméga-3 : « risk alone »
+
+`_rights/omega-3.md`
+
+La FAO et l'OMS mettent les bienfaits du poisson devant le risque du mercure ; ce sont les guides nationaux qui font l'inverse.
+
+> **Avant :** Yet consumption recommendations remain constructed on **risk alone**.
+>
+> **Après :** Yet most national recommendations remain constructed largely on **risk**.
+
+## 115. Testostérone : l'argument des âges mélangés
+
+`_rights/optimal-hormonal-levels.md`
+
+La page dit que l'échelle normale vient d'hommes de tous âges, dont le taux a déjà baissé. Or depuis 2017 une échelle tirée d'hommes de 19 à 39 ans donne presque la même borne basse (264 ng/dL). Un lecteur averti le dira. L'argument le plus fort est ailleurs : d'un laboratoire à l'autre, la borne basse va de 84 à 470 ng/dL. C'est maintenant dans la page.
+
+> **Proposition :** retirer la phrase « It is drawn from cohorts of mixed ages… » et garder l'écart entre laboratoires.
 
 # Évidences : retirer ou garder ?
 

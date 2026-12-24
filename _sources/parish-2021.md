@@ -1,0 +1,38 @@
+---
+sid: "parish-2021"
+title: "International Society for the Study of Women's Sexual Health Clinical Practice Guideline for the Use of Systemic Testosterone for Hypoactive Sexual Desire Disorder in Women"
+short: "Parish et al., 2021"
+authors:
+  - "Parish SJ"
+  - "Simon JA"
+  - "Davis SR"
+  - "Giraldi A"
+  - "Goldstein I"
+  - "Goldstein SW"
+  - "Kim NN"
+  - "Kingsberg SA"
+  - "Morgentaler A"
+  - "Nappi RE"
+  - "Park K"
+  - "Stuenkel CA"
+  - "Traish AM"
+  - "Vignozzi L"
+container: "Journal of women's health (2002)"
+year: "2021"
+volume: "30"
+issue: "4"
+pages: "474-491"
+doi: "10.1089/jwh.2021.29037"
+pmid: "33797277"
+pmcid: "PMC8064950"
+access: "full text (PMC)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "tenth"
+    where: "Text"
+    marks:
+      - "it is reasonable to prescribe off-label an approved male formulation6 at approximately one-tenth of the male dose"
+    paras:
+      - "Despite data supporting the efficacy of transdermal testosterone for the treatment of HSDD without evidence of serious adverse effects, testosterone formulations that deliver a therapeutic dose appropriate for women have generally not been approved by national drug regulatory authorities. When implementing testosterone treatment for postmenopausal women with HSDD, and an approved female formulation is not available, it is reasonable to prescribe off-label an approved male formulation6 at approximately one-tenth of the male dose. Compounded products lack evidence for efficacy and safety and may have variability in testosterone concentration leading to concerns about quality. In concurrence with the recent report from the National Academies of Science, Engineering, and Medicine, compounded products cannot be recommended for the treatment of HSDD.6,137,138"
+---

@@ -25,7 +25,7 @@ title: Right to Adequate Omega-3 Status (EPA/DHA)
 
 ## The dual architectural and diplomatic role
 
-Each of your 37 trillion cells is surrounded by a membrane, a **living, liquid, dynamic film** whose fluidity depends directly on its fatty acid composition. Long-chain omega-3 fatty acids (EPA and DHA) are curved, flexible molecules. Incorporated into membranes, they ensure that receptors move correctly within them, that ion channels open and close at the right moment, that chemical signals pass with fidelity. A membrane poor in omega-3 is like a window whose mechanism is rusting: it can still open, but with delay, incompletely, at an angle.{% include cite.html id="peet-stokes-2005" ex="abstract" %}
+Each of your 37 trillion cells{% include cite.html id="bianconi-2013" ex="abstract" %} is surrounded by a membrane, a **living, liquid, dynamic film** whose fluidity depends directly on its fatty acid composition. Long-chain omega-3 fatty acids (EPA and DHA) are curved, flexible molecules. Incorporated into membranes, they ensure that receptors move correctly within them, that ion channels open and close at the right moment, that chemical signals pass with fidelity. A membrane poor in omega-3 is like a window whose mechanism is rusting: it can still open, but with delay, incompletely, at an angle.{% include cite.html id="peet-stokes-2005" ex="abstract" %}
 
 The second role of omega-3 is that of **inflammation diplomat**. From EPA and DHA, the body manufactures molecules called **resolvins, protectins, and maresins**: specialised pro-resolving mediators. These molecules do not inhibit inflammation as a classical anti-inflammatory would: they **actively signal the end of hostilities**, order the clearance of cellular debris, and organise tissue repair. They are thought to facilitate the resolving phase of acute inflammation.{% include cite.html id="moro-2016" ex="abstract" %}
 
@@ -73,7 +73,7 @@ The paradox of government recommendations on fish consumption illustrates how **
 
 The fatty fish richest in EPA and DHA are indeed contaminated to varying degrees by: **methylmercury** (neurotoxic, teratogenic), **PCBs** (endocrine disruptors), **dioxins**, and **PFAS** depending on species and fishing zones.
 
-The typical institutional response (Health Canada, the FDA, the WHO) consists of setting mercury thresholds and issuing consumption advisories for pregnant women and children.{% include cite.html id="health-canada-2007" ex="counteract" %}
+The typical national response consists of consumption advisories for pregnant women. A 2018 review of nineteen national guidelines found them based largely on the mercury content of fish, with far less consideration given to the benefits of its nutrients,{% include cite.html id="taylor-2018" ex="hg" %} and noted that careful compliance would nearly always mean keeping a tally of species over one or more weeks.{% include cite.html id="taylor-2018" ex="tally" %} The FAO and the WHO differ: they state that the benefits of DHA from fish outweigh the adverse effects of methylmercury.{% include cite.html id="taylor-2018" ex="fao-who" %}{% include cite.html id="health-canada-2007" ex="counteract" %}
 
 ### What these recommendations avoid saying
 
@@ -95,7 +95,7 @@ The most elegant solution to this dilemma is rapidly developing, but remains vir
 
 Fish do not *produce* omega-3. They **accumulate** them by eating marine microalgae, which synthesise EPA and DHA from scratch.{% include cite.html id="quadra-algae" ex="producers" %}
 
-Marine microalgae (notably *Schizochytrium*, *Nannochloropsis*, *Isochrysis*, and *Phaeodactylum*) can be cultivated in **closed bioreactors**, in sterile conditions, without seawater or a polluted food chain.{% include cite.html id="corbion-algaprime" ex="fermentation" %}
+Some marine microorganisms, notably *Schizochytrium*,{% include cite.html id="qin-2023" ex="schizochytrium" %} can be grown in **closed fermentation tanks**, without light, on plant sugars, away from any polluted food chain.{% include cite.html id="qin-2023" ex="fermentation" %}{% include cite.html id="corbion-algaprime" ex="fermentation" %} Photosynthetic microalgae need light, which makes their closed photobioreactors harder to design.{% include cite.html id="qin-2023" ex="light" %}
 
 **Documented advantages:**
 - **No marine food chain**, hence none of its mercury, PCBs or dioxins; in a feeding trial in gilthead seabream, algal oil diets gave lower dioxins and PCBs in the fish than a fish oil diet (a trend for dioxins and dioxin-like PCBs, p = 0.056), while mercury levels did not change{% include cite.html id="santigosa-2021" ex="contaminants,results,discussion" %}
@@ -180,7 +180,7 @@ Established data:
 
 > *"Epidemiological studies indicate an association between depression and low dietary intake of omega-3 fatty acids, and biochemical studies have shown reduced levels of omega-3 fatty acids in red blood cell membranes in both depressive and schizophrenic patients."* — Peet and Stokes, 2005{% include cite.html id="peet-stokes-2005" ex="abstract" %}
 
-In mainstream psychiatry, patients receive antidepressants, antipsychotics, and mood stabilisers without their DHA/EPA status ever having been assessed, and without EPA supplementation being offered as an adjunct, despite the evidence.{% include cite.html id="guu-2019" ex="abstract" %}
+In mainstream psychiatry, patients receive antidepressants, antipsychotics, and mood stabilisers without their DHA/EPA status ever having been assessed, and without EPA supplementation being offered as an adjunct, although an expert practice guideline has given doses for it in major depression since 2019.{% include cite.html id="guu-2019" ex="abstract" %}
 
 ### Cardiovascular disease: the paradox of negative studies
 
@@ -206,7 +206,7 @@ The authors report a **time effect** for omega-3 in an analysis that also counte
 |---|---|
 | Alzheimer's disease (MCI stage) | DHA membrane levels, amyloid-β phagocytosis by blood immune cells, resolvin D1{% include cite.html id="fiala-2015" ex="abstract" %} |
 | ADHD in children | Small-to-modest symptom reductions with omega-3 in trials{% include cite.html id="bozzatello-2016" ex="adhd" %} |
-| Perinatal depression | Pregnancy draws maternal DHA toward the fetus{% include cite.html id="burdge-calder-2005" ex="abstract" %} |
+| Perinatal depression | Mothers transfer DHA to the fetus; across countries, more seafood and more DHA in breast milk go with less postpartum depression{% include cite.html id="hibbeln-2002" ex="abstract" %}; in a trial of 2399 women, DHA in pregnancy did not lower it{% include cite.html id="makrides-2010" ex="abstract" %} |
 | Inflammatory bowel disease | Gut tissues take up EPA and DHA in proportion to intake (animal data); resolvin role under study{% include cite.html id="ibd-mouse-2014" ex="abstract" %} |
 | Metabolic syndrome | SPMs play a role in the resolution of adipose inflammation (rodent data){% include cite.html id="kwon-2020" ex="abstract" %} |
 | Macular degeneration (AMD) | DHA is particularly abundant in retinal tissue{% include cite.html id="arterburn-2006" ex="abstract" %} |
@@ -230,8 +230,8 @@ The authors report a **time effect** for omega-3 in an analysis that also counte
 
 - **Dr William S. Harris, PhD** (University of South Dakota, OmegaQuant): creator of the Omega-3 Index (2004), lead author of the 17-cohort pooled analysis on mortality, advocating for twenty years for the index to be integrated into standard cardiovascular panels.{% include cite.html id="harris-vonschacky-2004" ex="abstract" %}{% include cite.html id="harris-2021" ex="abstract" %}
 - **Dr Clemens von Schacky, MD** (Ludwig-Maximilian University, Munich; director of Omegametrix): co-developer of the Omega-3 Index, co-author of the paper that proposed it.{% include cite.html id="harris-vonschacky-2004" ex="abstract" %}
-- **Dr Charles N. Serhan, PhD** (Harvard Medical School): discoverer of resolvins, protectins, and maresins. His work has revolutionized the understanding of inflammation resolution.{% include cite.html id="fiala-2015" ex="abstract" %}{% include cite.html id="moro-2016" ex="abstract" %}
-- **Dr Joseph Hibbeln, MD** (NIH): specialist in the link between omega-3 and psychiatric disorders, violence, and suicide; international epidemiological studies on fatty fish consumption and depression prevalence.{% include cite.html id="peet-stokes-2005" ex="abstract" %}
+- **Dr Charles N. Serhan, PhD** (Harvard Medical School): discoverer of resolvins, protectins, and maresins. His work has revolutionized the understanding of inflammation resolution.{% include cite.html id="serhan-2014" ex="abstract" %}
+- **Dr Joseph Hibbeln, MD** (NIH): specialist in the link between omega-3 and psychiatric disorders, violence, and suicide; international epidemiological studies on seafood consumption and depression prevalence.{% include cite.html id="hibbeln-2002" ex="abstract" %}{% include cite.html id="hibbeln-gow-2014" ex="title" %}{% include cite.html id="hallahan-2016" ex="abstract" %}
 - **Dr Artemis Simopoulos, MD** (Center for Genetics, Nutrition and Health): specialist in the omega-6/omega-3 ratio, about **1:1** in the diet on which humans evolved, **15:1 to 16.7:1** in Western diets.{% include cite.html id="simopoulos-2002" ex="abstract" %}
 
 ---
@@ -255,7 +255,7 @@ Clinical advantages:
 - Membrane incorporation is **measurable and reproducible** (Omega-3 Index)
 - Documented benefits cover the **full spectrum**: heart, brain, immunity, inflammation, mental health, fertility, vision
 - Clean sources (algae, small fatty fish, molecularly distilled oils) **avoid contaminants**
-- EPA+DHA supplementation at **2 to 4 g/day** is considered safe (FDA and EFSA up to 5 g/day), although two later trials found that 4 g/day slightly increased the risk of atrial fibrillation in people with or at high risk of cardiovascular disease{% include cite.html id="ods-omega3" ex="safety" %}
+- EPA+DHA supplementation at **2 to 4 g/day** is considered safe (FDA and EFSA up to 5 g/day), although two later trials found that 4 g/day slightly increased the risk of atrial fibrillation in people with or at high risk of cardiovascular disease{% include cite.html id="ods-omega3" ex="safety" %}; in a meta-analysis of seven trials, the risk rose by 12% at 1 g/day or less and by 49% above 1 g/day{% include cite.html id="gencer-2021" ex="abstract" %}
 - Return to an index of 8% is **achievable within 3 to 6 months** of consistent supplementation
 
 An Omega-3 Index test (available by mail order from [OmegaQuant](https://omegaquant.com) or through certain private Canadian and European laboratories) can reveal within weeks whether cell membranes are being built under the right conditions, or whether they have been functioning in degraded mode for years.

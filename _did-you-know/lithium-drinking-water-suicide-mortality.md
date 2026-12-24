@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Trace lithium in drinking water is inversely associated with suicide mortality"
-short_form: "Two independent studies, one in 27 Texas counties (Schrauzer 1990) and one in 18 Japanese municipalities (Ohgami 2009), found that populations drinking water with higher trace lithium levels had significantly lower suicide rates. Subsequent meta-analyses have confirmed the association. Lithium is a nutrient before it is a medication, and its nutritional dose is 1,000-fold lower than the psychiatric dose."
+short_form: "Two independent studies, one in 27 Texas counties (Schrauzer 1990) and one in 18 Japanese municipalities (Ohgami 2009), found that populations drinking water with higher trace lithium levels had significantly lower suicide rates. Subsequent meta-analyses have confirmed the association. Lithium is a nutrient before it is a medication, and the dose drunk in such water is roughly 500 to 1,000 times lower than the psychiatric dose."
 tags:
   - lithium
   - trace-element
@@ -16,7 +16,7 @@ last_revised: December 2026
 
 # Did you know…
 
-**Populations drinking water with higher natural trace levels of lithium have lower suicide rates.** This has been documented in two independent large studies, in Texas in 1990 and in Japan in 2009, and supported by subsequent meta-analyses. Lithium is a nutrient before it is a medication. Its nutritional dose in mineral water and food is roughly 1,000-fold lower than the psychiatric dose used to treat bipolar disorder. The two doses do not sit on the same scale of risk.
+**Populations drinking water with higher natural trace levels of lithium have lower suicide rates.** This has been documented in two independent large studies, in Texas in 1990 and in Japan in 2009, and supported by subsequent meta-analyses. Lithium is a nutrient before it is a medication. The dose drunk in such water is roughly 500 to 1,000 times lower than the psychiatric dose used to treat bipolar disorder. The two doses do not sit on the same scale of risk.
 
 ## The claim, in the reference of population psychiatry
 
@@ -36,7 +36,7 @@ Two 2020 systematic reviews with meta-analysis supported the pooled inverse asso
 
 ## The two doses are not the same drug
 
-The psychiatric dose of lithium (for bipolar mood stabilization) is 600 to 1,200 mg per day of lithium carbonate, which delivers about 110-225 mg of elemental lithium. The trace nutritional exposure in drinking water containing 100 μg/L, with 2 L of daily consumption, delivers 0.2 mg of elemental lithium: roughly a thousandth of the psychiatric dose. At the nutritional scale, the known toxicities of the psychiatric dose (renal, thyroid, tremor) do not apply. The physiological question is whether a population-level restoration of trace lithium to the food and water system, at the levels ancestral human populations were probably exposed to, would prevent measurable numbers of suicides.
+The psychiatric dose of lithium (for bipolar mood stabilization) is 600 to 1,200 mg per day of lithium carbonate{% include cite.html id="luca-2022" ex="dose" %}, which delivers about 110-225 mg of elemental lithium. The trace nutritional exposure in drinking water containing 100 μg/L, within the range of the Texas counties with the most lithium,{% include cite.html id="schrauzer-shrestha-1990" ex="abstract" %} with 2 L of daily consumption, delivers 0.2 mg of elemental lithium: roughly one five-hundredth to one thousandth of the psychiatric dose. At the nutritional scale, the known toxicities of the psychiatric dose (renal, thyroid, tremor) do not apply. The physiological question is whether a population-level restoration of trace lithium to the food and water system, at the levels ancestral human populations were probably exposed to, would prevent measurable numbers of suicides.
 
 ## What no jurisdiction has tested prospectively
 

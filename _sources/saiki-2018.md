@@ -1,0 +1,35 @@
+---
+sid: "saiki-2018"
+title: "Thiamine tetrahydrofurfuryl disulfide promotes voluntary activity through dopaminergic activation in the medial prefrontal cortex"
+short: "Saiki et al., 2018"
+authors:
+  - "Saiki M"
+  - "Matsui T"
+  - "Soya M"
+  - "Kashibe T"
+  - "Shima T"
+  - "Shimizu T"
+  - "Naruto T"
+  - "Kitayoshi T"
+  - "Akimoto K"
+  - "Ninomiya S"
+  - "Soya H"
+container: "Scientific reports"
+year: "2018"
+volume: "8"
+issue: "1"
+pages: "10469"
+doi: "10.1038/s41598-018-28462-2"
+pmid: "29992990"
+pmcid: "PMC6041333"
+access: "full text (PMC)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "dopamine"
+    where: "Abstract"
+    marks:
+      - "In vivo microdialysis revealed that TTFD-enhanced locomotor activity was synchronized with dopamine release in the medial prefrontal cortex (mPFC)."
+    paras:
+      - "A physically active lifestyle is associated with better health in body and mind, and it is urgent that supporting agents for such lifestyles be developed. In rodents, voluntary locomotor activity as an active physical behavior may be mediated by dopaminergic neurons (DNs). Thiamine phosphate esters can stimulate DNs, and we thus hypothesized that thiamine tetrahydrofurfuryl disulfide (TTFD), a thiamine derivative, promotes locomotor activity via DNs in rats. Acute i.p. administration of TTFD enhanced rat locomotor activity in a normal cage. In vivo microdialysis revealed that TTFD-enhanced locomotor activity was synchronized with dopamine release in the medial prefrontal cortex (mPFC). Antagonism of the dopamine D1 receptor, but not D2 receptor, in the mPFC fully suppressed TTFD-enhanced locomotor activity. Finally, we found a TTFD dose-dependent increase in voluntary wheel running. Our findings demonstrate that DNs in the mPFC mediates TTFD-enhanced locomotor activity, suggesting the potential of TTFD to induce active physical behavior."
+---

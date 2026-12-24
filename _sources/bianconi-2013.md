@@ -1,0 +1,36 @@
+---
+sid: "bianconi-2013"
+title: "An estimation of the number of cells in the human body"
+short: "Bianconi et al., 2013"
+authors:
+  - "Bianconi E"
+  - "Piovesan A"
+  - "Facchin F"
+  - "Beraudi A"
+  - "Casadei R"
+  - "Frabetti F"
+  - "Vitale L"
+  - "Pelleri MC"
+  - "Tassani S"
+  - "Piva F"
+  - "Perez-Amodio S"
+  - "Strippoli P"
+  - "Canaider S"
+container: "Annals of human biology"
+year: "2013"
+volume: "40"
+issue: "6"
+pages: "463-471"
+doi: "10.3109/03014460.2013.807878"
+pmid: "23829164"
+access: "abstract (PubMed)"
+status: "CORRECTION, see notes"
+verified: "2026-12-24"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "These partial data correspond to a total number of 3.72 × 10(13)."
+    paras:
+      - "A current estimation of human total cell number calculated for a variety of organs and cell types is presented. These partial data correspond to a total number of 3.72 × 10(13).Conclusions"
+---

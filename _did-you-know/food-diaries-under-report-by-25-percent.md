@@ -41,7 +41,7 @@ The 24-hour recall was designed for large population-level surveillance of gross
 
 ## What the biological alternatives would give
 
-Red-cell magnesium reflects intracellular status over months. Omega-3 index reflects membrane composition over the previous 90 days. Holotranscobalamin captures functional B12 status. Ferritin reflects iron stores. Each of these bypasses the memory and honesty of the patient and reads what the tissue has actually integrated. They are not part of standard nutritional assessment.
+Red-cell magnesium reflects intracellular status over months. Omega-3 index reflects omega-3 status over about the previous 120 days{% include cite.html id="flanagan-2026" ex="days" %}. Holotranscobalamin captures functional B12 status. Ferritin reflects iron stores. Each of these bypasses the memory and honesty of the patient and reads what the tissue has actually integrated. They are not part of standard nutritional assessment.
 
 ---
 

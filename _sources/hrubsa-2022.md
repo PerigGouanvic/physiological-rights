@@ -1,0 +1,37 @@
+---
+sid: "hrubsa-2022"
+title: "Biological Properties of Vitamins of the B-Complex, Part 1: Vitamins B&lt;sub&gt;1&lt;/sub&gt;, B&lt;sub&gt;2&lt;/sub&gt;, B&lt;sub&gt;3&lt;/sub&gt;, and B&lt;sub&gt;5&lt;/sub&gt;"
+short: "Hrubša et al., 2022"
+authors:
+  - "Hrubša M"
+  - "Siatka T"
+  - "Nejmanová I"
+  - "Vopršalová M"
+  - "Kujovská Krčmová L"
+  - "Matoušová K"
+  - "Javorská L"
+  - "Macáková K"
+  - "Mercolini L"
+  - "Remião F"
+  - "Máťuš M"
+  - "Mladěnka P"
+  - "On Behalf Of The Oemonom"
+container: "Nutrients"
+year: "2022"
+volume: "14"
+issue: "3"
+pages: "484"
+doi: "10.3390/nu14030484"
+pmid: "35276844"
+pmcid: "PMC8839250"
+access: "full text (PMC)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "heat"
+    where: "Text"
+    marks:
+      - "it is susceptible to heat"
+    paras:
+      - "Free thiamine is a base that is stable at acidic pH, but it is decomposed by ultraviolet light and gamma irradiation, and it is susceptible to heat. In alkaline solutions, and in the presence of oxidizing agents, thiamine is converted into thiochrome, a fluorescent substance, that is used to determine the vitamin levels in food and drugs [3]."
+---

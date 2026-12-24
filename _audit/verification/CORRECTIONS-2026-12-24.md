@@ -2720,3 +2720,168 @@ Pour revenir sur une correction, donner la page et le numéro.
    - Avant : By 2021 the American Diabetes Association had reached the verb "consider".[infante-2021]
    - Après : By 2017 the American Diabetes Association had reached the verb "consider",[ada-2017] and in 2021 it was still there.[infante-2021]
 - `_drugs/ace-inhibitors.md`, tableau, ligne 2001 : « No confirmatory trial » contredisait le corps (Bhalla 2011) ; devenu « A second small study in 2011; no larger trial found ».
+
+# Suite : lot 2 (thiamine, oméga-3, hormones, Did you know)
+
+## `_rights/thiamine-b1.md`
+
+- Texte intégral de Hrubša 2022 (thiamine sensible à la chaleur, pertes à la mouture et à la cuisson). Le stress est ramené à celui de la maladie, seul dit par Marrs et Lonsdale 2021 (texte intégral ; extrait à ajouter à leur fiche).
+   - Avant : numerous modern factors destroy or deplete B1: cereal refining, high-temperature cooking, coffee/tea compounds that oxidise thiamine, alcohol, diuretics, metformin, PPIs, stress, and chronic hyperglycaemia.
+   - Après : numerous modern factors destroy or deplete B1: cereal refining and cooking,[hrubsa-2022] coffee/tea compounds that oxidise thiamine, alcohol, diuretics, metformin, PPIs, the stress of illness, and chronic hyperglycaemia.
+- Lonsdale 2009 lu en texte intégral, Lonsdale 2018 et Blitshteyn 2017 au résumé. Le tronc cérébral, la tachycardie et les attaques de panique y sont ; le brouillard mental et l'intolérance à l'effort n'y sont pas. Le POTS reçoit son chiffre réel, modeste (6 %).
+   - Avant : which can cause dysautonomia (POTS, tachycardia, exercise intolerance, vasomotor disturbances), anxiety, and brain fog, according to practitioners who treat it.[eonutrition-sibo]
+   - Après : which can cause dysautonomia (tachycardia, excessive sweating, panic attacks), according to Derrick Lonsdale.[lonsdale-2018-thiamin][lonsdale-2009-dysautonomia] In a clinic's records of 65 patients with postural tachycardia syndrome (POTS), 6% had vitamin B1 deficiency, and one of the four deficient patients improved significantly with oral B1.[blitshteyn-2017]
+- Notice bibliographique Crossref ouverte : le chapitre 3 du livre, signé Lonsdale et Marrs, Elsevier, 2017.
+   - Avant : *Thiamine Deficiency Disease, Dysautonomia, and High Calorie Malnutrition*.[lonsdale-wikipedia][lonsdale-2006]
+   - Après : *Thiamine Deficiency Disease, Dysautonomia, and High Calorie Malnutrition*.[lonsdale-wikipedia][lonsdale-marrs-2017]
+- Le livre et la revue sont appuyés. « Hundreds of clinical cases » est retiré : le site hormonesmatter.com est refusé par le réseau. « Founder » reste, sans source ouverte, plausible.
+   - Avant : co-author of the reference book and founder of HormonesMatter.com, a platform documenting hundreds of clinical cases and thiamine effects.[marrs-lonsdale-2021]
+   - Après : co-author of the book and of the 2021 review *Hiding in Plain Sight*,[lonsdale-marrs-2017][marrs-lonsdale-2021] and founder of HormonesMatter.com.
+- Overton 2025 (Frontiers in Nutrition) lu en texte intégral. Les protocoles eux-mêmes n'ont pas pu être ouverts : site eonutrition refusé par le réseau.
+   - Avant : functional medicine practitioner who developed and publishes high-dose thiamine protocols.[eonutrition-sibo]
+   - Après : functional medicine practitioner who works with high-dose thiamine, lead author of a 2025 review of thiamine in gastrointestinal beriberi.[eonutrition-sibo][overton-2025]
+- Avis EFSA 2026 lu en texte intégral : il dit sang et tissus, sans nommer muscle, nerf, rein ni rétine, et note qu'aucune étude n'a comparé des doses orales équimolaires, ce que la page affirmait.
+   - Avant : The route delivers substantially higher intracellular thiamine concentrations in muscle, nerve, kidney, and retina than equimolar oral thiamine HCl. Its penetration of the central nervous system, however, is limited.
+   - Après : The route gives higher absorption, and higher thiamine concentrations in blood and tissues, than water-soluble thiamine.[efsa-2026-benfotiamine] As the European Food Safety Authority noted in 2026, no study has compared equimolar oral doses. Its penetration of the central nervous system, however, is limited.
+- Gibson 2020 lu en texte intégral (PMC7880246) : un seul essai, 34 + 36 patients, deux fois 300 mg, Burke affilié à Weill Cornell. Feldman 2024, protocole, texte intégral. Extrait à ajouter à la fiche gibson-2020.
+   - Avant : Small trials at Weill Cornell Medicine, led by Gary Gibson, have tested high-dose benfotiamine in mild cognitive impairment and early Alzheimer's disease, on the mechanistic hypothesis that thiamine-dependent enzymes are impaired in the Alzheimer brain.[gibson-2020] Results are preliminary and mixed but sufficient to sustain a research programme.
+   - Après : A trial in 70 patients at the Burke Neurological Institute, an affiliate of Weill Cornell Medicine, led by Gary Gibson, tested benfotiamine at 600 mg a day in mild cognitive impairment and early Alzheimer's disease, on the mechanistic hypothesis that thiamine-dependent enzymes are impaired in the Alzheimer brain.[gibson-2020] Results are preliminary and mixed but sufficient to sustain a research programme: a larger trial is testing 600 and 1200 mg a day.[feldman-2024]
+- Points 46, 50 et A4. Hills 2012 et Baker 1976 lus au résumé, Volvert 2008 et Saiki 2018 en texte intégral. Le « substantially better » n'est montré par aucune comparaison directe. Les protocoles d'Overton et de Marrs n'ont pas pu être ouverts ; la préférence des praticiens reste, sans noms.
+   - Avant : TTFD crosses the blood-brain barrier substantially better than benfotiamine and is the derivative of choice when central nervous system involvement (dysautonomia, fatigue, cognitive symptoms, mood dysregulation) is prominent. The practitioner protocols developed by Overton and by Marrs use TTFD as the primary agent for these presentations.[lonsdale-2006]
+   - Après : Taken by mouth, TTFD raised thiamine in the whole brain of young mice[hills-2012] and, in people, thiamine activity in the cerebrospinal fluid,[baker-frank-1976] whereas oral benfotiamine did not raise brain thiamine in mice.[volvert-2008] No study found here compares the two directly in the brain, and it was still unclear in 2008 whether TTFD has specific effects on brain function.[volvert-2008] In rats, injected TTFD has since been shown to release dopamine in the prefrontal cortex.[saiki-2018] Practitioners prefer it when central nervous system involvement (dysautonomia, fatigue, cognitive symptoms, mood dysregulation) is prominent.
+- Dates tirées de la page (depuis 1973) et de la revue de 2021, déjà citées. PubMed a aussi un titre de 1969 sur une dépendance à la vitamine B1 (PMID 5778846), sans résumé, donc sans fiche possible.
+   - Avant : more than 50 years of work on thiamine
+   - Après : nearly 50 years of publications on thiamine, from 1973 to 2021
+- Bozic et Lavrnja 2023 lus en texte intégral : travail fait surtout au Japon, années 1950 et 1960. Volvert 2008 date la première description de la benfotiamine de 1961.
+   - Avant : a synthetic S-acyl derivative of thiamine, developed in Japan in the 1950s.
+   - Après : a synthetic S-acyl derivative of thiamine, one of a series developed mostly in Japan in the 1950s and 1960s.[bozic-lavrnja-2023]
+- Lonsdale 2004 (résumé) date la découverte de 1951 ; Biro 2018 (texte intégral) cite Fujiwara 1954 pour l'isolement et le nom. 1954 est l'année d'une publication, pas de la découverte.
+   - Avant : the naturally occurring compound isolated by Fujiwara in 1954 from garlic bulbs stored with thiamine.
+   - Après : the compound discovered in garlic in Japan in 1951[lonsdale-2004-ttfd] and described by Fujiwara and colleagues in 1954.[biro-2018-allithiamine]
+
+## `_rights/omega-3.md`
+
+- Taylor 2018 lu en texte intégral. Il appuie l'argument de la page pour les autorités nationales, mais contredit la mention de l'OMS, qui est donc séparée.
+   - Avant : The typical institutional response (Health Canada, the FDA, the WHO) consists of setting mercury thresholds and issuing consumption advisories for pregnant women and children.[health-canada-2007]
+   - Après : The typical national response consists of consumption advisories for pregnant women. A 2018 review of nineteen national guidelines found them based largely on the mercury content of fish, with far less consideration given to the benefits of its nutrients,[taylor-2018] and noted that careful compliance would nearly always mean keeping a tally of species over one or more weeks.[taylor-2018] The FAO and the WHO differ: they state that the benefits of DHA from fish outweigh the adverse effects of methylmercury.[taylor-2018][health-canada-2007]
+- Qin 2023 lu en texte intégral : la fermentation sans lumière vaut pour les hétérotrophes comme Schizochytrium. Rien n'appuie « sans eau de mer » ni « stérile » pour les trois autres genres, retirés.
+   - Avant : Marine microalgae (notably *Schizochytrium*, *Nannochloropsis*, *Isochrysis*, and *Phaeodactylum*) can be cultivated in **closed bioreactors**, in sterile conditions, without seawater or a polluted food chain.[corbion-algaprime]
+   - Après : Some marine microorganisms, notably *Schizochytrium*,[qin-2023] can be grown in **closed fermentation tanks**, without light, on plant sugars, away from any polluted food chain.[qin-2023][corbion-algaprime] Photosynthetic microalgae need light, which makes their closed photobioreactors harder to design.[qin-2023]
+- L'observation sur la pratique est celle de l'auteur, aucune enquête trouvée. L'appel porte maintenant sur ce que dit le guide (résumé : 1 à 2 g d'EPA net par jour).
+   - Avant : without EPA supplementation being offered as an adjunct, despite the evidence.[guu-2019]
+   - Après : without EPA supplementation being offered as an adjunct, although an expert practice guideline has given doses for it in major depression since 2019.[guu-2019]
+- Hibbeln 2002 et Makrides 2010 lus au résumé. Le lien est écologique, et le grand essai (DOMInO) est négatif : les deux sont dits.
+   - Avant : | Perinatal depression | Pregnancy draws maternal DHA toward the fetus[burdge-calder-2005] |
+   - Après : | Perinatal depression | Mothers transfer DHA to the fetus; across countries, more seafood and more DHA in breast milk go with less postpartum depression[hibbeln-2002]; in a trial of 2399 women, DHA in pregnancy did not lower it[makrides-2010] |
+- Fiche existante serhan-2014, article dont Serhan est l'auteur, qui nomme les trois familles.
+   - Avant : His work has revolutionized the understanding of inflammation resolution.[fiala-2015][moro-2016]
+   - Après : His work has revolutionized the understanding of inflammation resolution.[serhan-2014]
+- Trois articles de Hibbeln lus au résumé : dépression post-partum dans 23 pays, régimes militaires (dépression, suicide, agressivité impulsive), méta-analyse sur la dépression. « Fatty fish » devient « seafood », mot de l'étude.
+   - Avant : international epidemiological studies on fatty fish consumption and depression prevalence.[peet-stokes-2005]
+   - Après : international epidemiological studies on seafood consumption and depression prevalence.[hibbeln-2002][hibbeln-gow-2014][hallahan-2016]
+- Bianconi 2013, résumé : 3,72 × 10^13 cellules.
+   - Avant : Each of your 37 trillion cells is surrounded
+   - Après : Each of your 37 trillion cells[bianconi-2013] is surrounded
+- Gencer 2021 lu au résumé : 1,12 (≤ 1 g/j) contre 1,49 (> 1 g/j), interaction p < 0,001.
+   - Avant : in people with or at high risk of cardiovascular disease[ods-omega3]
+   - Après : in people with or at high risk of cardiovascular disease[ods-omega3]; in a meta-analysis of seven trials, the risk rose by 12% at 1 g/day or less and by 49% above 1 g/day[gencer-2021]
+
+## `_rights/optimal-hormonal-levels.md`
+
+- Le résumé dit un groupe de dix experts, sans nommer son président. Premier auteur est visible sur la fiche.
+   - Avant : Shalender Bhasin, at Brigham and Women's Hospital, chaired the Endocrine Society task force that produced the 2018 clinical practice guideline
+   - Après : Shalender Bhasin, at Brigham and Women's Hospital, is first author of the Endocrine Society's 2018 clinical practice guideline
+- Même correction dans la chronologie.
+   - Avant : | 2018 | Bhasin-chaired Endocrine Society testosterone guideline
+   - Après : | 2018 | Endocrine Society testosterone guideline (Bhasin and colleagues)
+- Fiche existante kraft-about. Pour le second volet, la fiche crofts-2016 nomme Kraft J parmi les auteurs : rien à changer.
+   - Avant : Joseph R. Kraft, a pathologist at St Joseph Hospital in Chicago, performed
+   - Après : Joseph R. Kraft, a pathologist at St Joseph Hospital in Chicago,[kraft-about] performed
+- Les deux résumés ne parlent pas de molécules bio-identiques. Ce qu'ils disent est cité ; l'existence du protocole reste une phrase de l'auteur, appuyée ailleurs dans la page (NICE NG23).
+   - Avant : The North American Menopause Society position statement of 2022 and the International Menopause Society consensus of 2016[baber-2016] have made available a defensible bioidentical protocol.
+   - Après : The North American Menopause Society position statement of 2022 finds the benefit-risk ratio favourable for bothersome vasomotor symptoms and bone loss in women under 60 or within 10 years of menopause without contraindications,[nams-2022] and the International Menopause Society issued its own recommendations in 2016.[baber-2016] A defensible bioidentical protocol exists.
+- C'est ce que dit le résumé de Manson 2013. La réanalyse par âge existe dès 2007 (Rossouw).
+   - Avant : | 2013 | Manson et al. begin the WHI re-analyses
+   - Après : | 2013 | Manson et al. publish the extended follow-up of the two WHI hormone trials
+- Rossouw 2007 lu au résumé : première analyse selon l'âge et les années depuis la ménopause.
+   - Avant : The WHI re-analyses themselves (JoAnn Manson and colleagues, since 2013) concern
+   - Après : The WHI re-analyses themselves (Rossouw and colleagues in 2007,[rossouw-2007] then JoAnn Manson and colleagues) concern
+- Shreibati 2018, texte intégral : 7 303 sur 16 608 et 4 943 sur 10 739, soit 12 246 sur 27 347 (44,8 %, calcul fait ici). Villa 2019, texte intégral : 12 ans en moyenne.
+   - Avant : (with a substantial fraction over 65 and 70), most of whom were more than a decade past their natural menopause.
+   - Après : (about 45% were 65 or older[shreibati-2018]), and who were on average 12 years past menopause.[villa-2019]
+- Aucune source ne borne la période à 2003 et 2018. La phrase vit sans ces dates.
+   - Avant : An entire cohort of women reaching menopause between 2003 and 2018 was told
+   - Après : Women reaching menopause in the years after 2002 were told
+- Gonzalez-Carranza 2025 lu en texte intégral. L'ordre de grandeur est appuyé et la dispersion renforce l'argument. Voir SENS pour la suite de la phrase.
+   - Avant : is roughly 300 to 1000 ng/dL (or a metric equivalent), and it is drawn
+   - Après : is roughly 300 to 1000 ng/dL (or a metric equivalent), with wide variation: among 134 clinical laboratories in Mexico City, the lower limit ran from 84 to 470 ng/dL and the upper from 400 to 1,719.[gonzalez-carranza-2025] It is drawn
+- Fiche existante. L'année 2008 du livre est une donnée de catalogue, déjà dans la bibliographie de la page.
+   - Avant : Kraft classified the response patterns into five types.
+   - Après : Kraft classified the response patterns into five types.[dinicolantonio-2017-insulin]
+- Guide de l'ISSWSH (Parish 2021) lu en texte intégral : environ un dixième de la dose masculine.
+   - Avant : (roughly a tenth of the male replacement dose)
+   - Après : (roughly a tenth of the male replacement dose[parish-2021])
+
+## `_did-you-know/insulin-cardiovascular-patients-simply-undiagnosed.md`
+
+- Seule la phrase de Kraft est montrée (fiche kraft-book-site). Aucun décompte chez les patients cardiaques n'a été trouvé. En-tête, donc sans appel.
+   - Avant : He found that people with cardiovascular disease who had not been identified as diabetic were, on his glucose-tolerance-plus-insulin test, hyperinsulinemic almost without exception. His conclusion was one line: they are not spared, they are undiagnosed.
+   - Après : In the book he drew from them, he wrote that people with cardiovascular disease not identified with diabetes are simply undiagnosed.
+- Ni le prix ni les « cinq chercheurs » ne sont montrés ; la phrase vit sans eux. 1979 à 2026 fait bien plus de quatre décennies.
+   - Avant : It costs a few dollars and requires the same blood draw as a glucose test. In 2026, four decades and five researchers of first rank later,
+   - Après : It requires the same blood draw as a glucose test. In 2026, more than four decades later,
+
+## `_critique/the-blunder-they-called-a-refutation.md`
+
+- Fiche existante hersh-2004 : premier semestre 2003 contre premier semestre 2002.
+   - Avant : Prescriptions collapsed within eighteen months.
+   - Après : Prescriptions collapsed within a year, by 66% for Prempro and 33% for Premarin[hersh-2004].
+- Obiorah et Jordan 2013 lus en texte intégral : 17β-estradiol 0,8 %, estrone 59,2 %, équiline 26,9 %. Bhavnani 2014 (résumé) compte dix estrogènes.
+   - Avant : It contains almost no estradiol, which is
+   - Après : It contains almost no estradiol (17β-estradiol is 0.8% of the mixture in one published breakdown[obiorah-2013]), which is
+- Rossouw 2007 lu au résumé, avec sa réserve et l'AVC, qui va contre la page. Villa 2019 donne la moyenne de 12 ans.
+   - Avant : most of them a decade or more past menopause.
+   - Après : with women on average 12 years past menopause.[villa-2019] In the investigators' own analysis of 2007, the hazard ratio for coronary heart disease was 0.76 within 10 years of menopause and 1.28 at 20 years or more, a trend that did not meet their criterion for significance; the excess risk of stroke did not vary with time since menopause.[rossouw-2007]
+
+## `_critique/john-68-a-model-case.md`
+
+- Fiches existantes harris-vonschacky-2004 et harris-2008, qui donnent les deux seuils.
+   - Avant : is a measurement whose functional target is above eight percent. Below four percent, the epidemiological association with cardiovascular mortality is well established.
+   - Après : is a measurement whose functional target is above eight percent. Eight percent or more goes with the greatest protection against death from coronary heart disease, four percent or less with the least.[harris-vonschacky-2004][harris-2008]
+
+## `_did-you-know/depression-bipolar-real-chemical-imbalances.md`
+
+- Aucun compte de doses quotidiennes trouvé. L'argument tient sans le chiffre.
+   - Avant : justified prescribing tens of millions of doses per day of medications named for the neurotransmitter.
+   - Après : justified prescribing medications named for the neurotransmitter.
+- « The majority of psychiatric inpatients » n'est plus dans la page. Seiler 2022 (PMID 36469622), lu au résumé, ajoute la fourchette réelle.
+   - Avant : in cohort studies the lowest levels went with about twice the risk of depression.[anglin-2013]
+   - Après : in cohort studies the lowest levels went with about twice the risk of depression.[anglin-2013] In a systematic review of 18 studies, vitamin D deficiency was found in 29 to 96% of psychiatric inpatients.[seiler-2022]
+
+## `_did-you-know/food-diaries-under-report-by-25-percent.md`
+
+- Flanagan et Ryan 2026, texte intégral : 120 jours, durée de vie du globule rouge. La page oméga-3 dit déjà trois à quatre mois.
+   - Avant : Omega-3 index reflects membrane composition over the previous 90 days.
+   - Après : Omega-3 index reflects omega-3 status over about the previous 120 days[flanagan-2026].
+
+## `_did-you-know/lithium-drinking-water-suicide-mortality.md`
+
+- Calcul de la page refait : 0,2 mg contre 113 à 225 mg, soit 1/560 à 1/1 130. « And food » retiré : les aliments apportent plus que l'eau ; Schrauzer 2002 (résumé) propose 1 mg par jour.
+   - Avant : Its nutritional dose in mineral water and food is roughly 1,000-fold lower than the psychiatric dose used to treat bipolar disorder.
+   - Après : The dose drunk in such water is roughly 500 to 1,000 times lower than the psychiatric dose used to treat bipolar disorder.
+- Même correction dans l'en-tête.
+   - Avant : and its nutritional dose is 1,000-fold lower than the psychiatric dose.
+   - Après : and the dose drunk in such water is roughly 500 to 1,000 times lower than the psychiatric dose.
+- Luca 2022 lu en texte intégral pour 600 à 1 200 mg. Les 110 à 225 mg sont un calcul de masse molaire (18,8 % de lithium), les 0,2 mg une multiplication.
+   - Avant : is 600 to 1,200 mg per day of lithium carbonate, which delivers
+   - Après : is 600 to 1,200 mg per day of lithium carbonate[luca-2022], which delivers
+- Les 100 µg/L sont dans la fourchette 70 à 170 de Schrauzer 1990. Le rapport est aligné sur le calcul.
+   - Avant : The trace nutritional exposure in drinking water containing 100 μg/L, with 2 L of daily consumption, delivers 0.2 mg of elemental lithium: roughly a thousandth of the psychiatric dose.
+   - Après : The trace nutritional exposure in drinking water containing 100 μg/L, within the range of the Texas counties with the most lithium,[schrauzer-shrestha-1990] with 2 L of daily consumption, delivers 0.2 mg of elemental lithium: roughly one five-hundredth to one thousandth of the psychiatric dose.
+
+## `_did-you-know/testosterone-does-not-restore-muscle-without-zinc.md`
+
+- Tan 2015 lu en texte intégral : deux doigts de zinc, quatre cystéines chacun.
+   - Avant : coordinated by four cysteines each.
+   - Après : coordinated by four cysteines each.[tan-2015]
+- `_rights/thiamine-b1.md`, sulbutiamine : synthèse et premières études au Japon au milieu des années 1960, lancement français dans les années 1970 (la page disait « developed in France in the 1960s »). [starling-soares-2020]
