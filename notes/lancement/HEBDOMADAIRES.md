@@ -10,7 +10,11 @@
 
 ## B. Règles de la file
 
-1. **Fabriquer dans l'ordre**, une vidéo à la fois, l'envoyer à Perig, passer à la suivante sans attendre sa réponse. S'il répond, corriger d'abord.
+1. **Deux agents travaillent en même temps (Perig, 24 décembre 2026).** L'agent A continue dans l'ordre, à partir de H5. L'agent B part de la fin, H14, puis H13, H12, etc. Une vidéo à la fois, l'envoyer à Perig, passer à la suivante sans attendre sa réponse. S'il répond, corriger d'abord.
+   - 1a. **Réserver avant de commencer.** `git pull`, relire la ligne « État » de la vidéo. Si elle dit « à faire », écrire « en cours, agent A » (ou B), pousser tout de suite, puis fabriquer. Si elle est réservée ou montrée, ne pas y toucher.
+   - 1b. **Si le push de la réservation est refusé**, faire `git pull --no-rebase`, relire l'état, et céder la vidéo si l'autre l'a prise entre-temps.
+   - 1c. **S'arrêter quand les deux se rejoignent**, c'est-à-dire quand plus aucune vidéo n'est « à faire ». Ne pas entamer la réserve (partie C) sans l'accord de Perig.
+   - 1d. **Fichiers communs.** Chacun travaille dans le dossier de son film. Un dessin nouveau reste dans ce dossier. Ne modifier ni `modele/` ni `outils/` pendant que l'autre travaille, sauf pour réparer une panne, et le pousser aussitôt.
 2. Les scripts sont de Claude, à partir du site. Perig ne les a pas encore vus et n'a pas choisi l'ordre : il tranche sur pièces.
 3. Sans musique fournie dans la session, livrer muet (README, partie 7).
 4. Les sources citées ici ont été relues dans `_sources/` le 23 décembre 2026, au résumé sauf mention contraire. Ne pas ajouter un chiffre sans le relire à la source.
