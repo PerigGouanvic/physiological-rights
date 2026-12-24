@@ -28,4 +28,4 @@ Corrigé au passage : « The joke does the work in three words » ; le titre en 
 
 Perig : « Il y a vraiment un truc avec les évidences, qui va plus loin que ces trois points. Le fait qu'on prémâche la pensée, ça a un effet soporifique. »
 
-Brouillon complet : `god-does-not-fund-research-brouillon.md` (environ 15 % de mots en moins, aucun fait ni source retirés). Attend son accord. La phrase fondue en 3 de la première moitié y disparaît : fondue, elle restait une évidence.
+Brouillon (environ 15 % de mots en moins, aucun fait ni source retirés). ✅ Accepté et mis en ligne le 24 décembre 2026. La phrase fondue en 3 de la première moitié y disparaît : fondue, elle restait une évidence.
