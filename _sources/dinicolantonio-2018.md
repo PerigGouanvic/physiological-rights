@@ -18,6 +18,7 @@ url: "https://openheart.bmj.com/content/5/1/e000668"
 license: "Open access, CC BY-NC."
 access: "full text (PMC)"
 status: "correction (10.1136/openhrt-2017-000668corr1)"
+note: "Correction read (doi:10.1136/openhrt-2017-000668corr1): one word of the abstract ('suboptimal' should be 'subclinical')."
 verified: "2026-12-24"
 excerpts:
   - key: "abstract"

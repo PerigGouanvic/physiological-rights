@@ -23,6 +23,7 @@ doi: "10.1136/bmj.g7015"
 pmid: "25498121"
 access: "abstract (PubMed)"
 status: "correction (10.1136/bmj.g7666)"
+note: "Correction read (doi:10.1136/bmj.g7666): a typing error in the titles of figures 2 and 3."
 verified: "2026-12-02"
 excerpts:
   - key: "abstract"

@@ -15,6 +15,7 @@ pmcid: "PMC10465717"
 license: "cc by"
 access: "full text (PMC)"
 status: "erratum (10.1016/s2352-3026(23)00283-1); erratum (10.1016/s2352-3026(23)00373-3)"
+note: "Both corrections read (doi:10.1016/S2352-3026(23)00283-1 and 00373-3): an affiliation and the author list only."
 verified: "2026-12-23"
 excerpts:
   - key: "prevalence"

@@ -25,6 +25,7 @@ doi: "10.1017/S0007114523000454"
 pmid: "36805853"
 access: "abstract (PubMed)"
 status: "correction (10.1017/s0007114524001156)"
+note: "Corrigendum read (doi:10.1017/S0007114524001156): author affiliations only."
 verified: "2026-12-02"
 excerpts:
   - key: "abstract"
