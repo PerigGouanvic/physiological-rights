@@ -1,0 +1,36 @@
+---
+sid: "gonzabay-parrales-2025"
+title: "The cost of healthy eating in two major cities in Ecuador: a comparative analysis"
+short: "Gonzabay-Parrales et al., 2025"
+authors:
+  - "Gonzabay-Parrales L"
+  - "Alay Chimborazo L"
+  - "Altamirano Flores G"
+  - "Ocaña Grijalva D"
+  - "Arias Cárdenas D"
+  - "Gómez Rubiano J"
+  - "Hernández Andrade V"
+  - "Pérez Molina N"
+  - "Terán Navas M"
+  - "Contero Gómez C"
+  - "Romo Guaranda F"
+  - "García Ríos CA"
+  - "Leon-Rojas JE"
+container: "Frontiers in nutrition"
+year: "2025"
+volume: "12"
+pages: "1516106"
+doi: "10.3389/fnut.2025.1516106"
+pmid: "41080171"
+pmcid: "PMC12513202"
+access: "full text (PMC)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "spoon"
+    where: "Text"
+    marks:
+      - "is depicted in the shape of a wooden spoon"
+    paras:
+      - "The representation of a healthy plate, according to food-based dietary guidelines of Ecuador (GABA, according to its acronym in English), is depicted in the shape of a wooden spoon, symbolizing the integration of essential foods for a balanced and culturally appropriate diet that promotes healthy eating habits. This spoon visually illustrates the 11 recommendations for a healthy diet and lifestyle (6). The spoon bowl is divided into four sections: the green section (approximately 50%) corresponds to fruits and vegetables such as bananas and tomatoes; the blue section (approximately 20%) emphasizes grains and cereals like rice and potatoes; the purple section (approximately 20%) represents protein sources like eggs and chicken; and the beige section (approximately 10%) depicts fat-rich foods like avocado (6). Additionally, the handle of the spoon emphasizes commensality, promoting Ecuadorian food production, as well as the importance of safe drinking water. The outer edge of the spoon promotes physical activity, including running and swimming. Besides, a separate circular area highlights foods that should be avoided, such as candies. Some of these characteristics of the spoon, along with the 11 recommendations, were considered in the development of our diet (6). In this regard, we created our healthy diet model based on the following standard nutritional recommendations: 2000 kcal per day divided into 55% carbohydrates, 20% protein and 25% fat (13, 14). The portion sizes in the diet were established from the WHO, other international agencies and food-based dietary guidelines of Ecuador (GABA) whose portions are shown in Table 2 (15–18)."
+---

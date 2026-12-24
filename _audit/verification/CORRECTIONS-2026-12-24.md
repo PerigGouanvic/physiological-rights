@@ -2459,3 +2459,83 @@ Pour revenir sur une correction, donner la page et le numéro.
 - L'article a depuis été lu (fiche vernay-2012) : la mention est périmée.
    - Avant : *BEH*. 2012;16-17:189-94 (cité d'après une synthèse secondaire ; article non consulté directement).
    - Après : *BEH*. 2012;16-17:189-94.
+
+# Suite : Where Is the List? (brouillon)
+
+## `_inbox/operative-word/draft.md`
+
+- Pacte de 1966, article 11, fiche existante du site. Appel ajouté, le brouillon n'en avait pas.
+   - Avant : recognised in a treaty, and
+   - Après : recognised in a treaty[icescr-1966], and
+- Fiche existante, sans le paragraphe 2 où le Comité rapporte la demande des États : appel sans clé, clé p2 à ajouter. Texte de l'ONU non rouvert (hrlibrary, ohchr, undocs, digitallibrary refusés) ; la date du 12 mai 1999 est confirmée par WebSearch.
+   - Avant : *The right to adequate food*.[s1]
+   - Après : *The right to adequate food*.[cescr-gc12]
+- Paragraphe 6, passage mot pour mot dans la fiche ; revu dans PMC1481608, qui reproduit le paragraphe.
+   - Avant : "a minimum package of calories, proteins and other specific nutrients".
+   - Après : "a minimum package of calories, proteins and other specific nutrients".[cescr-gc12]
+- Paragraphe 7, relevé dans le README du dossier, absent de la fiche : appel sans clé, clé p7 à ajouter. Non revu à la source aujourd'hui.
+   - Avant : "prevailing social, economic, cultural, climatic, ecological and other conditions".
+   - Après : "prevailing social, economic, cultural, climatic, ecological and other conditions".[cescr-gc12]
+- Paragraphe 8, mot pour mot dans la fiche existante.
+   - Avant : "satisfy the dietary needs of individuals".
+   - Après : "satisfy the dietary needs of individuals".[cescr-gc12]
+- Paragraphe 9, mot pour mot dans la fiche existante ; revu dans PMC1481608.
+   - Avant : "a mix of nutrients", and there
+   - Après : "a mix of nutrients"[cescr-gc12], and there
+- Paragraphe 11, lu mot pour mot dans PMC1481608, qui le reproduit (comme les paragraphes 10 et 12, conformes au texte). Absent de la fiche : clé p11 à ajouter.
+   - Avant : "non nutrient-based values".
+   - Après : "non nutrient-based values".[cescr-gc12]
+- Paragraphe 13, accessibilité économique, lu mot pour mot dans PMC1481608. Absent de la fiche : clé p13 à ajouter.
+   - Avant : "an adequate diet", and
+   - Après : "an adequate diet"[cescr-gc12], and
+- Paragraphe 29 (et 24 pour les experts), relevés dans le README du dossier, non revus à la source aujourd'hui. Clé p29 à ajouter.
+   - Avant : "verifiable benchmarks", and
+   - Après : "verifiable benchmarks"[cescr-gc12], and
+- Texte intégral lu : l'article cite la définition du Sommet de 1996 mot pour mot. Source secondaire : la page de la FAO (w3613e00) est refusée par le réseau.
+   - Avant : "to meet their dietary needs".[s2]
+   - Après : "to meet their dietary needs".[ayala-meier-2017]
+- Chapitre lu en entier (NBK599644, API Europe PMC). La citation est exacte ; le chapitre l'emprunte lui-même à GAIN 2017.
+   - Avant : "e.g., protein, vitamins, minerals".[s3]
+   - Après : "e.g., protein, vitamins, minerals".[neufeld-2023]
+- Texte intégral lu : 87 % des pays publient un guide en image, en majorité pyramides, assiettes ou formes culturelles (panier, maison, ananas ; pot, tambour, muscade au tableau 3), d'après le répertoire de la FAO. Un corrigendum existe (PMC6628853), dont le texte n'est pas téléchargeable.
+   - Avant : most of them are pictures.[s4]
+   - Après : most of them are pictures.[herforth-2019]
+- Texte intégral lu : le guide de l'Équateur a la forme d'une cuillère de bois.
+   - Avant : Ecuador a wooden spoon,
+   - Après : Ecuador a wooden spoon[gonzabay-parrales-2025],
+- Texte intégral lu : le guide des Émirats est le Burj Khalifa. Que ce soit la plus haute tour du monde est un fait notoire, que l'article ne dit pas.
+   - Avant : the tallest tower in the world.
+   - Après : the tallest tower in the world.[al-jawaldeh-2025]
+- Texte intégral lu : l'article cite le paragraphe 8 de l'Observation générale 4 mot pour mot. Source secondaire, texte de l'ONU inaccessible.
+   - Avant : "site drainage".[s5]
+   - Après : "site drainage".[bradley-putnick-2012]
+- Texte intégral lu : « Referring states to WHO guidelines, GC15 states… ». Source secondaire.
+   - Avant : the guidelines of the World Health Organization.
+   - Après : the guidelines of the World Health Organization.[palmer-2018]
+- Fiche existante : paragraphe 43 b et d, et paragraphe 47 pour les obligations auxquelles aucun État ne peut se soustraire.
+   - Avant : a few lines apart.[s6]
+   - Après : a few lines apart.[cescr-gc14]
+- La note 5 est attachée au paragraphe 12 a, pas à la colonne du paragraphe 43, qui n'a pas de note à cet endroit. Paragraphe 43 vu dans la fiche ; emplacement et texte de la note d'après le README, appel de note en 12 a confirmé par WebSearch ; document de l'ONU non rouvert.
+   - Avant : and a footnote gives you the edition.
+   - Après : and an earlier footnote gives you the edition.
+- Texte intégral et tableau 1 lus : la liste de la FDA, 30 nutriments, chacun avec son minimum. La phrase « An infant formula shall contain the following nutrients » n'est pas dans l'article ; WebSearch n'en donne que la paraphrase d'après l'eCFR. eCFR, govinfo et law.cornell.edu sont refusés.
+   - Avant : regulation,[s7] and
+   - Après : regulation,[abrams-bergner-2023] and
+- Tableau 1, note 3, attachée à la biotine, à la choline et à l'inositol. Les trente lignes et leurs minimums sont confirmés.
+   - Avant : when the formula is not made from milk.)
+   - Après : when the formula is not made from milk.)[abrams-bergner-2023]
+- Texte intégral lu : deux laits de soja d'un même fabricant, sel supprimé, dans le climat des conseils de réduction du sodium ; cas signalés en 1978 et 1979.
+   - Avant : eat less sodium.[s8]
+   - Après : eat less sodium.[abrams-2026-formula]
+- La source dit « poor weight gain despite adequate caloric intake, diminished appetite » : assez de calories, pas n'importe quelle quantité.
+   - Avant : failed to gain weight however many calories they were given,
+   - Après : failed to gain weight even when they took in enough calories[abrams-2026-formula],
+- Même article, texte intégral : loi publique 96-359, 1980, exigences de nutriments.
+   - Avant : Congress passed the Infant Formula Act in 1980.
+   - Après : Congress passed the Infant Formula Act in 1980.[abrams-2026-formula]
+- Le riz était du riz blanc poli, privé de son (bran) ; un riz qui n'a perdu que sa balle (hull) est du riz complet, qui protège. Wilson 2020 et Mozaffarian 2018 lus en texte intégral (Mozaffarian écrit « hulk of unprocessed rice »).
+   - Avant : It happened to sailors at sea, and to chickens fed on rice that had lost its hull.[s9]
+   - Après : It happened to sailors at sea[mozaffarian-2018], and to chickens fed on rice that had lost its bran.[wilson-2020-beriberi]
+- Paragraphe 9, mot pour mot dans la fiche existante.
+   - Avant : at all stages throughout the life cycle
+   - Après : at all stages throughout the life cycle[cescr-gc12]

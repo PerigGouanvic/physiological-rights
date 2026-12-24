@@ -2,9 +2,9 @@
 
 24 décembre 2026. Un seul endroit pour tout ce qui reste en attente après la relecture du site. Rien ici n'est appliqué. Les textes complets, avec leurs appels de source, sont dans `a-decider.json`.
 
-**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 106.
+**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 107.
 
-- **71 à 106 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
+- **71 à 107 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
 - **1 à 70 : des évidences** que Claude hésitait à retirer. Rien ne presse.
 
 # Ce qui touche au sens
@@ -390,6 +390,20 @@ La page publique dit quelles personnes approcher, avec le pour et le contre de c
 La réponse parle maintenant des plafonds de toxicité, mais pas des médicaments ni du rein.
 
 > **Ajouter à la fin de la réponse :** A diagnosed disease, a pregnancy, a kidney problem or a prescribed drug calls for a check on interactions first.
+
+## 107. *Where Is the List?* : deux phrases à protéger
+
+`_inbox/operative-word/draft.md` (brouillon). Les deux objections viennent d'extraits de recherche, pas des textes ouverts.
+
+L'Union européenne impose aussi une liste de vitamines et de minéraux aux repas de substitution complets (règlement 2017/1798). Et certains laits spéciaux, pour des maladies rares, peuvent s'écarter de la liste américaine.
+
+> **Avant :** There is one kind of food for which the law has done the whole job.
+>
+> **Après :** In American law there is one kind of food for which the whole job has been done.
+
+> **Avant :** Since then nobody has been free to sell a mother a tin with a name missing.
+>
+> **Après :** Since then nobody has been free to sell a mother an ordinary tin with a name missing.
 
 # Évidences : retirer ou garder ?
 

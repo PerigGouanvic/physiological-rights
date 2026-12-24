@@ -30,4 +30,34 @@ excerpts:
       - "in compliance with human physiological needs at all stages throughout the life cycle and according to gender and occupation"
     paras:
       - "9. Dietary needs implies that the diet as a whole contains a mix of nutrients for physical and mental growth, development and maintenance, and physical activity that are in compliance with human physiological needs at all stages throughout the life cycle and according to gender and occupation. Measures may therefore need to be taken to maintain, adapt or strengthen dietary diversity and appropriate consumption and feeding patterns, including breast-feeding, while ensuring that changes in availability and access to food supply as a minimum do not negatively affect dietary composition and intake."
+  - key: "p2"
+    where: "Paragraph 2 (fragment)"
+    marks:
+      - "a better definition of the rights relating to food"
+    paras:
+      - "[…] a better definition of the rights relating to food […]"
+  - key: "p7"
+    where: "Paragraph 7 (fragment)"
+    marks:
+      - "prevailing social, economic, cultural, climatic, ecological and other conditions"
+    paras:
+      - "The precise meaning of \"adequacy\" is to a large extent determined by prevailing social, economic, cultural, climatic, ecological and other conditions […]"
+  - key: "p11"
+    where: "Paragraph 11"
+    marks:
+      - "non nutrient-based values"
+    paras:
+      - "11. Cultural or consumer acceptability implies the need also to take into account, as far as possible, perceived non nutrient-based values attached to food and food consumption and informed consumer concerns regarding the nature of accessible food supplies."
+  - key: "p13"
+    where: "Paragraph 13 (excerpt)"
+    marks:
+      - "an adequate diet"
+    paras:
+      - "Economic accessibility implies that personal or household financial costs associated with the acquisition of food for an adequate diet should be at a level such that the attainment and satisfaction of other basic needs are not threatened or compromised."
+  - key: "p29"
+    where: "Paragraph 29 (fragment)"
+    marks:
+      - "verifiable benchmarks"
+    paras:
+      - "[…] States should set verifiable benchmarks […]"
 ---
