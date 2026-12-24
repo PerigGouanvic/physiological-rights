@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-24 07:11 UTC
+# Generated: 2026-12-24 07:22 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -1317,11 +1317,11 @@ title: Right to Adequate Magnesium Levels
 
 ## A century of ignored warnings
 
-The history of magnesium deficiency is the history of a slow-motion scandal. As early as **1926**, magnesium was recognized as an essential nutrient for life.{% include cite.html id="durlach-1988" ex="abstract" %} In **1936**, the US Senate printed as *Senate Document 264* a magazine article by Rex Beach, first published in *Cosmopolitan* and entered into the record by Senator Duncan Fletcher, on the work of Dr Charles Northen. It already raised the alarm: agricultural soils were losing their minerals, and the foods they produced were no longer properly nourishing the population; magnesium appears in it by name, in children "deficient in magnesia".{% include cite.html id="senate-doc-264" ex="soils,magnesia" %} That warning is 90 years old. Nothing structural has changed.
+As early as **1926**, magnesium was recognized as an essential nutrient for life.{% include cite.html id="durlach-1988" ex="abstract" %} In **1936**, the US Senate printed as *Senate Document 264* a magazine article by Rex Beach, first published in *Cosmopolitan* and entered into the record by Senator Duncan Fletcher, on the work of Dr Charles Northen. It already raised the alarm: agricultural soils were losing their minerals, and the foods they produced were no longer properly nourishing the population; magnesium appears in it by name, in children "deficient in magnesia".{% include cite.html id="senate-doc-264" ex="soils,magnesia" %}
 
 In **1971**, Professor **Jean Durlach** (1925–2017), of the Université Pierre et Marie Curie in Paris, organized the first International Symposium on Magnesium in Vittel and founded the **SDRM** (*Société pour le Développement de la Recherche sur le Magnésium*).{% include cite.html id="rayssiguier-2017" ex="obituary" %} In **1980**, Dr **Mildred Seelig** published her monumental work *Magnesium Deficiency in the Pathogenesis of Disease*, in which she meticulously documented the role of magnesium deficiency in cardiovascular, renal, neuromuscular, and immune diseases.{% include cite.html id="seelig-1980-preface" ex="inferential" %}
 
-In **2018**, DiNicolantonio and colleagues published in *Open Heart* (BMJ) a paper whose title says it all: *"Subclinical magnesium deficiency: a principal driver of cardiovascular disease and a public health crisis."*{% include cite.html id="dinicolantonio-2018" ex="abstract" %} In **2024**, a modelling study in *The Lancet Global Health* estimated that **2.4 billion people**, 31% of the world's population, do not get enough magnesium from their food, measured against the average requirement, a lower bar than the recommended intake.{% include cite.html id="passarelli-2024" ex="findings,methods" %} A 2025 global review repeated the figure.{% include cite.html id="zhang-zhao-2025" ex="prevalence" %} A century of warnings. And the world keeps sleeping.
+In **2018**, DiNicolantonio and colleagues published in *Open Heart* (BMJ) a paper titled *"Subclinical magnesium deficiency: a principal driver of cardiovascular disease and a public health crisis."*{% include cite.html id="dinicolantonio-2018" ex="abstract" %} In **2024**, a modelling study in *The Lancet Global Health* estimated that **2.4 billion people**, 31% of the world's population, do not get enough magnesium from their food, measured against the average requirement, a lower bar than the recommended intake.{% include cite.html id="passarelli-2024" ex="findings,methods" %} A 2025 global review repeated the figure.{% include cite.html id="zhang-zhao-2025" ex="prevalence" %}
 
 ---
 
@@ -1329,9 +1329,9 @@ In **2018**, DiNicolantonio and colleagues published in *Open Heart* (BMJ) a pap
 
 ### The pool and the tap
 
-To understand the testing problem, imagine the body as a large house with an enormous underground pool (the cells, bones, muscles) and a tiny tap running outside (the blood). The standard blood test, **serum magnesium**, only measures the water from the tap. Yet **less than 1% of total body magnesium** circulates in the blood. The remaining 99% is locked inside cells, bones, and muscles.{% include cite.html id="jahnen-dechent-2012" ex="distribution,testing" %}
+Imagine the body as a large house with an enormous underground pool (the cells, bones, muscles) and a tiny tap running outside (the blood). The standard blood test, **serum magnesium**, only measures the water from the tap. Yet **less than 1% of total body magnesium** circulates in the blood. The remaining 99% is locked inside cells, bones, and muscles.{% include cite.html id="jahnen-dechent-2012" ex="distribution,testing" %}
 
-Worse still: the body is programmed to maintain a "normal" blood level at all costs. When blood magnesium begins to fall, the organism **draws on its bone and muscle reserves** to refill the tap. Result: a person can be **profoundly deficient** in their cells, bones, and muscles, and yet show a "normal" result on their blood test.{% include cite.html id="rosanoff-2022" ex="clmd" %}{% include cite.html id="souza-2023" ex="stores" %}
+The body is programmed to maintain a "normal" blood level at all costs. When blood magnesium begins to fall, the organism **draws on its bone and muscle reserves** to refill the tap. A person can be **profoundly deficient** in their cells, bones, and muscles, and yet show a "normal" result on their blood test.{% include cite.html id="rosanoff-2022" ex="clmd" %}{% include cite.html id="souza-2023" ex="stores" %}
 
 ### What the numbers say
 
@@ -1341,11 +1341,11 @@ Gerry Schwalfenberg, of the University of Alberta, and Stephen Genuis put it pla
 
 One study of patients treated for hypertension for at least six months showed that **80% of them** abnormally retained a magnesium load, a sign of depletion, even though their serum magnesium was **normal**.{% include cite.html id="seelig-cb-1990" ex="abstract" %} In 104 patients admitted to an intensive cardiac care unit, **53%** had low magnesium inside their blood cells, while only **7.7%** had low serum magnesium.{% include cite.html id="ryzen-1986" ex="abstract" %}
 
-In 1990, Whang and Ryder measured magnesium systematically in 1,033 serum samples sent for electrolyte analysis. Physicians had requested magnesium for only 7% of them, and those requests caught **only 48 of the 487 cases of hypomagnesaemia**, about 10%.{% include cite.html id="whang-1990" ex="abstract" %} The other 90% surfaced only because the researchers tested everything. In other words, physicians are not even looking.
+In 1990, Whang and Ryder measured magnesium systematically in 1,033 serum samples sent for electrolyte analysis. Physicians had requested magnesium for only 7% of them, and those requests caught **only 48 of the 487 cases of hypomagnesaemia**, about 10%.{% include cite.html id="whang-1990" ex="abstract" %} The other 90% surfaced only because the researchers tested everything.
 
 ### Real tests exist, but are not used
 
-More reliable tools exist: the **magnesium loading test** (intravenous injection followed by urinary collection), **erythrocyte (red blood cell) magnesium**, **mononuclear cell magnesium**, **muscle biopsy**, and **NMR spectroscopy**. But these tests are more expensive, more complex, and above all, they are **not routinely available** to most clinicians.{% include cite.html id="schwalfenberg-2017" ex="serum" %}{% include cite.html id="workinger-2018" ex="rbc" %} The result is a vicious circle: you cannot diagnose what you are not looking for, with a tool that shows nothing anyway.
+More reliable tools exist: the **magnesium loading test** (intravenous injection followed by urinary collection), **erythrocyte (red blood cell) magnesium**, **mononuclear cell magnesium**, **muscle biopsy**, and **NMR spectroscopy**. But these tests are more expensive, more complex, and above all, they are **not routinely available** to most clinicians.{% include cite.html id="schwalfenberg-2017" ex="serum" %}{% include cite.html id="workinger-2018" ex="rbc" %}
 
 ---
 
@@ -1353,23 +1353,21 @@ More reliable tools exist: the **magnesium loading test** (intravenous injection
 
 ### The real figure: up to 800
 
-The phrase "magnesium is involved in more than 300 enzymatic reactions" has become a mindlessly repeated mantra. But it is **outdated**. Current enzyme databases show that magnesium is a cofactor in **more than 600 enzymatic reactions** and may activate **200 more enzymes**.{% include cite.html id="souza-2023" ex="enzymes" %} Up to 800 enzymatic processes that involve this single mineral. A 2012 annotation of the human proteome by Piovesan and colleagues found **3,751 human proteins** with putative magnesium-binding sites.{% include cite.html id="piovesan-2012" ex="results" %}
+The phrase "magnesium is involved in more than 300 enzymatic reactions" is **outdated**. Current enzyme databases show that magnesium is a cofactor in **more than 600 enzymatic reactions** and may activate **200 more enzymes**.{% include cite.html id="souza-2023" ex="enzymes" %} A 2012 annotation of the human proteome by Piovesan and colleagues found **3,751 human proteins** with putative magnesium-binding sites.{% include cite.html id="piovesan-2012" ex="results" %}
 
-To put this in perspective: without its enzyme, one step in making the building blocks of DNA and RNA would proceed with a half-life of **78 million years**;{% include cite.html id="radzicka-wolfenden-1995" ex="abstract" %} one step in making haem, the iron-carrying core of haemoglobin, **2.3 billion years**, half the age of the Earth.{% include cite.html id="lewis-wolfenden-2008" ex="abstract" %} Enzymes are the accelerators of all the chemistry of life. Those two happen to work without any metal; but the kinases that transfer phosphate and the polymerases that copy DNA and RNA cannot work without magnesium bound to their nucleotide substrates.{% include cite.html id="souza-2023" ex="atp" %} Magnesium is the key that starts an enormous number of these accelerators.
+Without its enzyme, one step in making the building blocks of DNA and RNA would proceed with a half-life of **78 million years**;{% include cite.html id="radzicka-wolfenden-1995" ex="abstract" %} one step in making haem, the iron-carrying core of haemoglobin, **2.3 billion years**, half the age of the Earth.{% include cite.html id="lewis-wolfenden-2008" ex="abstract" %} The enzymes that speed up those two steps happen to work without any metal, but the kinases that transfer phosphate and the polymerases that copy DNA and RNA cannot work without magnesium bound to their nucleotide substrates.{% include cite.html id="souza-2023" ex="atp" %}
 
 ### ATP: the currency of life's energy
 
 **ATP** (adenosine triphosphate) is the molecule that every cell in the body uses as its "energy currency." Every time a muscle contracts, a neuron transmits a signal, a cell divides, or a protein is manufactured, it is ATP that provides the necessary energy.
 
-Here is the crucial fact that almost no one communicates to the general public: **ATP does not exist in its active form without magnesium**. The ATP molecule is unstable on its own. To function, it must bind to a magnesium ion, forming the **Mg-ATP complex**. It is this complex, not free ATP, that the kinases and ATPases actually bind and use. In practice, nearly every enzymatic reaction that spends ATP has an **absolute requirement for magnesium**.{% include cite.html id="souza-2023" ex="atp" %}{% include cite.html id="kothari-2024" ex="atp" %}
+**ATP does not exist in its active form without magnesium**. The ATP molecule is unstable on its own. To function, it must bind to a magnesium ion, forming the **Mg-ATP complex**. It is this complex, not free ATP, that the kinases and ATPases actually bind and use. In practice, nearly every enzymatic reaction that spends ATP has an **absolute requirement for magnesium**.{% include cite.html id="souza-2023" ex="atp" %}{% include cite.html id="kothari-2024" ex="atp" %}
 
-Imagine ATP as a banknote. Without magnesium, this note is not recognized by the cellular "cash registers." It is there, but unusable.
+Imagine ATP as a banknote. Without magnesium, this note is not recognized by the cellular "cash registers."
 
 ---
 
 ## A staggering inventory of associated diseases
-
-The list of medical conditions linked to magnesium deficiency is so long that it becomes difficult to believe. Yet each of these associations is documented in peer-reviewed scientific literature.
 
 An association is not a causal claim. A magnesium deficit is one etiology among several to explore for each of the conditions below, not the sole one. What the inventory shows is that the routine serum test does not name the deficit when it is present, so the etiology never enters the differential. Each row below draws on the clinical review of Schwalfenberg and Genuis, which grades every indication by level of evidence.{% include cite.html id="schwalfenberg-2017" ex="levelone,cardio,neuro,pregnancy,asthma,stones,eyes,skin,cancer" %}
 
@@ -1408,9 +1406,9 @@ Magnesium is necessary for the conversion of tryptophan to serotonin (the "feel-
 
 ### "Eat a balanced diet": advice that has become hollow
 
-Since 1940, the magnesium content of foods has dropped dramatically. Comparing successive editions of McCance and Widdowson's British food composition tables, David Thomas found that vegetables lost **24% of their magnesium** between 1940 and 1991,{% include cite.html id="thomas-2003" ex="abstract" %}{% include cite.html id="thomas-chiro" ex="veg" %} and that between 1940 and 2002 whole milk lost 21%,{% include cite.html id="thomas-guardian-2006" ex="milk" %}{% include cite.html id="dinicolantonio-2018" ex="refining" %} cheddar cheese 38% and parmesan 70%.{% include cite.html id="thomas-guardian-2006" ex="dairy" %}{% include cite.html id="thomas-2007" ex="abstract" %} Refining compounds the loss: white flour retains about a fifth of the wheat's magnesium (**82%** lost), polished rice loses 83%, white sugar 99% (figures from Marier's 1986 review, as reported by DiNicolantonio and colleagues).{% include cite.html id="dinicolantonio-2018" ex="refining" %}{% include cite.html id="marier-1986" ex="abstract" %}{% include cite.html id="workinger-2018" ex="processing" %} Intensive agriculture compounds it again: high-yield harvests export magnesium from the soil, while the standard fertilizers supply nitrogen, phosphorus and potassium, not magnesium.{% include cite.html id="cazzola-2020" ex="fertilizers" %}
+Comparing successive editions of McCance and Widdowson's British food composition tables, David Thomas found that vegetables lost **24% of their magnesium** between 1940 and 1991,{% include cite.html id="thomas-2003" ex="abstract" %}{% include cite.html id="thomas-chiro" ex="veg" %} and that between 1940 and 2002 whole milk lost 21%,{% include cite.html id="thomas-guardian-2006" ex="milk" %}{% include cite.html id="dinicolantonio-2018" ex="refining" %} cheddar cheese 38% and parmesan 70%.{% include cite.html id="thomas-guardian-2006" ex="dairy" %}{% include cite.html id="thomas-2007" ex="abstract" %} Refining compounds the loss: white flour retains about a fifth of the wheat's magnesium (**82%** lost), polished rice loses 83%, white sugar 99% (figures from Marier's 1986 review, as reported by DiNicolantonio and colleagues).{% include cite.html id="dinicolantonio-2018" ex="refining" %}{% include cite.html id="marier-1986" ex="abstract" %}{% include cite.html id="workinger-2018" ex="processing" %} Intensive agriculture compounds it again: high-yield harvests export magnesium from the soil, while the standard fertilizers supply nitrogen, phosphorus and potassium, not magnesium.{% include cite.html id="cazzola-2020" ex="fertilizers" %}
 
-To say today "eat a balanced diet" for magnesium is to tell someone to fill a bucket with a tap whose flow has been halved. Even a diet rich in fruits, vegetables, and whole grains **no longer necessarily provides the same magnesium intake as it did 70 years ago**.
+To say today "eat a balanced diet" for magnesium is to tell someone to fill a bucket with a tap whose flow keeps shrinking.
 
 ### The financial cost of inaction
 
@@ -1434,15 +1432,11 @@ Professor of nutrition and preventive medicine, Mildred Seelig devoted more than
 
 > *"Until magnesium clinical methodology is improved and made available, the importance of correcting magnesium deficiency in man's diet and of preventing intensification of a deficit when needs are increased by physiologic or pathologic processes and drugs will have to be inferential-based on experimental and epidemiologic observations."*{% include cite.html id="seelig-1980-preface" ex="inferential" %}
 
-**That warning was issued more than 45 years ago.**
-
 ### Prof Jean Durlach (1925–2017): The founder
 
 French neurologist and biochemist, Durlach created the international scientific infrastructure for the study of magnesium. He wrote in 2004:
 
 > *"About 20% of the population consumes less than two-thirds of the RDA for Mg. Women, particularly, have low intakes."*{% include cite.html id="durlach-2004-gestational" ex="abstract" %}
-
-**He issued warnings for more than 45 years. He died in 2017 without the world having acted.**
 
 ### Dr James J. DiNicolantonio: The call for urgency
 
@@ -1452,7 +1446,7 @@ Preventive cardiology researcher at Saint Luke's Mid America Heart Institute, Di
 
 ### Drs Schwalfenberg & Genuis (University of Alberta)
 
-Their 2017 review, *The Importance of Magnesium in Clinical Healthcare*, concludes that **Level I evidence** (the highest in evidence-based medicine) supports the use of magnesium in the prevention and treatment of migraine, metabolic syndrome, diabetes, hyperlipidaemia, asthma, premenstrual syndrome, pre-eclampsia, and various arrhythmias.{% include cite.html id="schwalfenberg-2017" ex="levelone" %} Despite this, the knowledge does not translate into clinical practice.
+Their 2017 review, *The Importance of Magnesium in Clinical Healthcare*, concludes that **Level I evidence** (the highest in evidence-based medicine) supports the use of magnesium in the prevention and treatment of migraine, metabolic syndrome, diabetes, hyperlipidaemia, asthma, premenstrual syndrome, pre-eclampsia, and various arrhythmias.{% include cite.html id="schwalfenberg-2017" ex="levelone" %}
 
 ### The MaGNet Network: Reference values are wrong
 
@@ -1462,7 +1456,7 @@ The international MaGNet group argues that current thresholds (from 0.58 to 0.78
 
 Recommendation: set the minimum threshold at **0.85 mmol/L**. In their own survey, 41 of 43 institutional cut-offs were below it.{% include cite.html id="rosanoff-2022" ex="survey" %}
 
-A century of warnings, a nutrient whose deficit the routine test hides by construction, and a food supply whose magnesium content has fallen against a background of intensifying medical demand: magnesium is a right in the sense [this resource uses the word](/definitions/physiological-rights/).
+Magnesium is a right in the sense [this resource uses the word](/definitions/physiological-rights/).
 
 ---
 
@@ -3046,7 +3040,7 @@ Rickets appeared in Northern Europe with the industrial revolution, in children 
 
 By the turn of the twentieth century, **"upwards of 80–90% of children living in Northern Europe and in Northeastern United States had evidence of rickets"**. Steenbock and Black then showed that ultraviolet irradiation gave foods antirachitic activity in rodents. By the early 1930s essentially all milk in the United States, and in most industrialised countries, Britain included, was fortified, and a US government agency founded in 1931 promoted sensible sun exposure for young children. **"Within a few years these interventions essentially eradicated rickets."**{% include cite.html id="wacker-holick-2013" ex="history" %}
 
-The enthusiasm went far. In the 1930s and 1940s vitamin D was added to **"soda pop, beer, hot dogs, custard and even soap and shaving cream"**.{% include cite.html id="wacker-holick-2013" ex="fortified" %}
+In the 1930s and 1940s vitamin D was added to **"soda pop, beer, hot dogs, custard and even soap and shaving cream"**.{% include cite.html id="wacker-holick-2013" ex="fortified" %}
 
 ### The 1950s ban, and what it was based on
 
@@ -3058,7 +3052,7 @@ In 2011, Schlingmann and colleagues, starting from **"the increased incidence of
 
 ### The pandemic that followed
 
-Wacker and Holick's review ends where the history leads: **"The lack of appreciation of the importance of sensible sun exposure for providing children and adults with their vitamin D requirement has led to a worldwide vitamin D deficiency pandemic."** In the United States, the CDC reported that **"32% of children and adults have a circulating concentration of 25(OH)D < 20 ng/mL"** (50 nmol/L).{% include cite.html id="wacker-holick-2013" ex="pandemic" %} In France, the national nutrition survey ENNS (2006–2007) found **80.1%** of adults not taking vitamin D medication below 30 ng/mL (75 nmol/L), **42.5%** below 20 ng/mL and **4.8%** below 10 ng/mL; for that severe deficiency, being born outside Europe multiplied the odds more than tenfold (adjusted odds ratio **10.7**).{% include cite.html id="vernay-2012" ex="abstract,resume" %}
+Wacker and Holick's review concludes: **"The lack of appreciation of the importance of sensible sun exposure for providing children and adults with their vitamin D requirement has led to a worldwide vitamin D deficiency pandemic."** In the United States, the CDC reported that **"32% of children and adults have a circulating concentration of 25(OH)D < 20 ng/mL"** (50 nmol/L).{% include cite.html id="wacker-holick-2013" ex="pandemic" %} In France, the national nutrition survey ENNS (2006–2007) found **80.1%** of adults not taking vitamin D medication below 30 ng/mL (75 nmol/L), **42.5%** below 20 ng/mL and **4.8%** below 10 ng/mL; for that severe deficiency, being born outside Europe multiplied the odds more than tenfold (adjusted odds ratio **10.7**).{% include cite.html id="vernay-2012" ex="abstract,resume" %}
 
 ---
 
@@ -3070,7 +3064,7 @@ Solar radiation between **290 and 315 nm** reaches the living cells of the epide
 
 The supply is large when it runs. Hollis: **"a 10-15 min whole-body exposure to peak summer sun will generate and release up to 20,000 IU vitamin D-3 into the circulation."**{% include cite.html id="hollis-2005" ex="abstract" %} Vieth placed the physiological ceiling of sun exposure at about **10,000 IU a day**.{% include cite.html id="vieth-1999" ex="abstract" %}
 
-It also stops. On cloudless days in Boston (42.2°N), skin exposed from November through February **"produced no previtamin D3"**; in Edmonton (52°N) the ineffective period ran from October through March.{% include cite.html id="webb-1988" ex="abstract" %} Webb, Kline and Holick describe a **"vitamin D winter"** that lengthens with latitude. At these latitudes and above, for several months a year, sunlight on the skin produces none.
+It also stops. On cloudless days in Boston (42.2°N), skin exposed from November through February **"produced no previtamin D3"**; in Edmonton (52°N) the ineffective period ran from October through March.{% include cite.html id="webb-1988" ex="abstract" %} Webb, Kline and Holick describe a **"vitamin D winter"** that lengthens with latitude.
 
 ### Who makes less
 
@@ -3084,7 +3078,7 @@ How much the body uses when the skin is silent can be estimated from controlled 
 
 ### A reference point outside the clinic
 
-Luxwolda and colleagues measured, by liquid chromatography and mass spectrometry, the 25(OH)D of Maasai pastoralists and Hadzabe hunter-gatherers in Tanzania: people with skin type VI who spend most of the day outdoors and avoid direct sun when they can. Mean values were **119 and 109 nmol/L**, and **"People with traditional lifestyles, living in the cradle of mankind, have a mean circulating 25(OH)D concentration of 115 nmol/l"** (46 ng/mL). The authors add that whether this is optimal under Western conditions **"is uncertain"**.{% include cite.html id="luxwolda-2012" ex="abstract" %} It is a reference point, not a prescription; it is also more than double the 50 nmol/L on which North American recommendations are built.
+Luxwolda and colleagues measured, by liquid chromatography and mass spectrometry, the 25(OH)D of Maasai pastoralists and Hadzabe hunter-gatherers in Tanzania: people with skin type VI who spend most of the day outdoors and avoid direct sun when they can. Mean values were **119 and 109 nmol/L**, and **"People with traditional lifestyles, living in the cradle of mankind, have a mean circulating 25(OH)D concentration of 115 nmol/l"** (46 ng/mL). The authors add that whether this is optimal under Western conditions **"is uncertain"**.{% include cite.html id="luxwolda-2012" ex="abstract" %} It is more than double the 50 nmol/L on which North American recommendations are built.
 
 ---
 
@@ -3110,7 +3104,7 @@ The same year, Cannell and colleagues proposed that vitamin D might be the **"se
 
 ## A usable marker, disputed thresholds, restricted access
 
-Serum 25(OH)D reflects stores far better than serum magnesium reflects the body's magnesium. The problems lie elsewhere: in where the line is drawn, in which laboratory draws it, and in whether the test is offered at all. (The critique [Behind Every Test, an Industry](/critique/behind-every-test-an-industry/) discusses what the standard immunoassay leaves out.)
+Serum 25(OH)D reflects stores far better than serum magnesium reflects the body's magnesium. (The critique [Behind Every Test, an Industry](/critique/behind-every-test-an-industry/) discusses what the standard immunoassay leaves out.)
 
 ### Where the line was drawn
 
@@ -3118,7 +3112,7 @@ The first "normal" ranges were set by sampling apparently healthy people and tak
 
 Heaney placed the whole physiological range of vitamin D, expressed as serum 25(OH)D, **"from about 25 to 225 nmol/L (10 to 90 ng/mL)"**.{% include cite.html id="heaney-2014" ex="range" %} One of his examples of a functional threshold: in a large cohort with a broad range of status, the transition from higher to lower insulin resistance **"was found to occur in the 25(OH)D range between 40 and 90 nmol/L (16 and 36 ng/mL)"**.{% include cite.html id="heaney-2014" ex="threshold" %}
 
-Three thresholds have been proposed: 50 nmol/L (20 ng/mL) for the Institute of Medicine, 75 nmol/L (30 ng/mL) for the Endocrine Society's 2011 guideline, 100 nmol/L (40 ng/mL) for the GrassrootsHealth group.{% include cite.html id="heaney-2015" ex="letter" %} The French health authority's working group held in 2013 that a minimum of **60 nmol/L** must be reached in people treated for fracture risk, while the report notes that this value, observed in people over 65, **"est issue d’une seule étude observationnelle"** (comes from a single observational study).{% include cite.html id="has-2013" ex="fracture,results" %} The same result reads "normal" under one threshold and "deficient" under the next. The {% include term.html id="vitamin-d-blood-levels" text="reference table of blood levels" %} puts these thresholds and the levels measured in the studies on one scale.
+Three thresholds have been proposed: 50 nmol/L (20 ng/mL) for the Institute of Medicine, 75 nmol/L (30 ng/mL) for the Endocrine Society's 2011 guideline, 100 nmol/L (40 ng/mL) for the GrassrootsHealth group.{% include cite.html id="heaney-2015" ex="letter" %} The French health authority's working group held in 2013 that a minimum of **60 nmol/L** must be reached in people treated for fracture risk, while the report notes that this value, observed in people over 65, **"est issue d’une seule étude observationnelle"** (comes from a single observational study).{% include cite.html id="has-2013" ex="fracture,results" %} The {% include term.html id="vitamin-d-blood-levels" text="reference table of blood levels" %} puts these thresholds and the levels measured in the studies on one scale.
 
 ### Which laboratory draws it
 
@@ -3130,9 +3124,9 @@ In 2011 the Endocrine Society, considering that **"vitamin D deficiency is very 
 
 In France, the restriction came a decade earlier. The number of tests had risen **"de 250 %"** between 2007 and 2009 and tenfold since 2005; in 2012 it reached **8.1 million** tests, for **€144 million** reimbursable.{% include cite.html id="has-2013" ex="volume" %} The HAS concluded that the data **"ne permettent pas de démontrer l’utilité clinique du dosage de vitamine D"** (do not demonstrate the clinical utility of the test), and that neither the literature nor its working group allowed a therapeutic target to be defined for a list of conditions that includes autoimmune and infectious diseases.{% include cite.html id="has-2013" ex="conclusion,results" %} The reimbursement framework that followed, reviewed by the HAS in 2014, states that outside six listed clinical situations (suspected rickets or osteomalacia, repeated falls in older people, bariatric surgery and others) **"il n’y a pas d’utilité prouvée à doser la vitamine D"** (there is no proven usefulness in measuring vitamin D), and the HAS inserted a sentence of its own: **"Une supplémentation en vitamine D peut ainsi être instaurée et suivie sans dosage de la vitamine D"** (supplementation can be started and monitored without testing).{% include cite.html id="has-2014-referentiel" ex="annex" %}
 
-The French position is more coherent than a summary suggests. It does not say vitamin D is useless. It says that no data compare supplementation with and without a prior test, because the meta-analyses that showed the efficacy of vitamin D with calcium **"reposent sur des études où cette supplémentation a été réalisée sans dosage préalable"** (rest on studies where supplementation was given without prior testing).{% include cite.html id="has-2013" ex="nodata" %} For falls in people over sixty, the HAS found that supplementation, with or without calcium, **"réduit significativement le risque de chute […] indépendamment de la concentration initiale"**, and in institutions it should be given **"de manière pragmatique, sans dosage préalable"**.{% include cite.html id="has-2013" ex="falls" %} "Without testing" is not "without medical advice", and the HAS does not say otherwise.
+The HAS does not say vitamin D is useless. It says that no data compare supplementation with and without a prior test, because the meta-analyses that showed the efficacy of vitamin D with calcium **"reposent sur des études où cette supplémentation a été réalisée sans dosage préalable"** (rest on studies where supplementation was given without prior testing).{% include cite.html id="has-2013" ex="nodata" %} For falls in people over sixty, the HAS found that supplementation, with or without calcium, **"réduit significativement le risque de chute […] indépendamment de la concentration initiale"**, and in institutions it should be given **"de manière pragmatique, sans dosage préalable"**.{% include cite.html id="has-2013" ex="falls" %} "Without testing" is not "without medical advice", and the HAS does not say otherwise.
 
-The tension remains. A public authority that restricts reimbursement of the test while endorsing supplementation without it takes from most people the routine means of knowing their own status, and hands the decision to whoever prescribes, or does not prescribe, the supplement. Restricting the measurement removes the observation; the physiology it observed is still there. The 80.1% figure from ENNS was obtained with the test whose reimbursement is now restricted.
+A public authority that restricts reimbursement of the test while endorsing supplementation without it takes from most people the routine means of knowing their own status, and hands the decision to whoever prescribes, or does not prescribe, the supplement. The 80.1% figure from ENNS was obtained with the test whose reimbursement is now restricted.
 
 ---
 
@@ -3166,17 +3160,17 @@ Within those limits, VITAL's secondary results are not empty. Cancer deaths: {% 
 
 ### D-Health (2022): monthly bolus, replete placebo group
 
-D-Health gave **60,000 IU once a month**, a {% include term.html id="bolus-dose" text="bolus" %}, or placebo for five years to **21,315** unscreened Australians aged 60 and over. In sampled participants, mean 25(OH)D was **77 nmol/L in the placebo group** and 115 nmol/L in the vitamin D group. All-cause mortality: **HR 1.04**. The authors themselves write that the regimen **"might not be appropriate in people who are vitamin D-replete"**, and report that point estimates and exploratory analyses excluding the early follow-up were **"consistent with an increased risk of death from cancer"**.{% include cite.html id="neale-2022" ex="abstract" %} This deserves to be stated plainly: a monthly bolus in replete older people did not help, and may not be neutral.
+D-Health gave **60,000 IU once a month**, a {% include term.html id="bolus-dose" text="bolus" %}, or placebo for five years to **21,315** unscreened Australians aged 60 and over. In sampled participants, mean 25(OH)D was **77 nmol/L in the placebo group** and 115 nmol/L in the vitamin D group. All-cause mortality: **HR 1.04**. The authors themselves write that the regimen **"might not be appropriate in people who are vitamin D-replete"**, and report that point estimates and exploratory analyses excluding the early follow-up were **"consistent with an increased risk of death from cancer"**.{% include cite.html id="neale-2022" ex="abstract" %} A monthly bolus in replete older people did not help, and may not be neutral.
 
 ### ViDA (2017) and the annual bolus (2010)
 
 ViDA gave **200,000 IU** then **100,000 IU a month** to adults aged 50 to 84 in Auckland, New Zealand, with a mean baseline of **26.5 ng/mL**; cardiovascular disease: **HR 1.02**. The authors themselves wrote: **"The effects of daily or weekly dosing require further study."**{% include cite.html id="scragg-2017" ex="abstract" %}
 
-Sanders and colleagues gave **2,256** community-dwelling women aged 70 or over, at high risk of fracture, **"a single annual dose of 500,000 IU of cholecalciferol"**. Women in the vitamin D group had **171 fractures against 135** on placebo (rate ratio **1.26**) and fell more often (rate ratio **1.15**); in a post hoc analysis, the excess of falls was highest in the first three months after each dose (**1.31**).{% include cite.html id="sanders-2010" ex="abstract" %} This is a harm signal, and it belongs on any page that defends adequate status: an annual megadose produced the opposite of what was sought. Together with the *CYP24A1* infants above, it shows that **how** vitamin D is given matters, as well as how much.
+Sanders and colleagues gave **2,256** community-dwelling women aged 70 or over, at high risk of fracture, **"a single annual dose of 500,000 IU of cholecalciferol"**. Women in the vitamin D group had **171 fractures against 135** on placebo (rate ratio **1.26**) and fell more often (rate ratio **1.15**); in a post hoc analysis, the excess of falls was highest in the first three months after each dose (**1.31**).{% include cite.html id="sanders-2010" ex="abstract" %} An annual megadose produced the opposite of what was sought. Together with the *CYP24A1* infants above, it shows that **how** vitamin D is given matters, as well as how much.
 
 ### Daily dosing, deficient participants: where effects appear
 
-When trials are pooled by dosing pattern and baseline status, the picture changes.
+These results come from trials pooled by dosing pattern and baseline status.
 
 - **Acute respiratory infection.** Martineau and colleagues' individual-participant meta-analysis found an overall **adjusted odds ratio of 0.88 (0.81 to 0.96)**. With daily or weekly dosing without bolus: **0.81 (0.72 to 0.91)**. With one or more bolus doses: **0.97 (0.86 to 1.10)**. Among those on daily or weekly dosing who started below 25 nmol/L: **0.30 (0.17 to 0.53)**.{% include cite.html id="martineau-2017" ex="abstract" %} The 2021 update, with 37 studies, found an overall **0.92 (0.86 to 0.99)** and, for daily dosing, **0.78 (0.65 to 0.94)**; in this update, subgroups by baseline status showed no significant effect.{% include cite.html id="jolliffe-2021" ex="abstract" %} The baseline finding is therefore unstable across the two analyses; the dosing finding held.
 - **Cancer mortality.** Keum and colleagues: no effect on cancer incidence (**RR 0.98**), a reduction in cancer mortality (**RR 0.87, 0.79 to 0.96**), **"largely attributable to interventions with daily dosing (as opposed to infrequent bolus dosing)"**.{% include cite.html id="keum-2019" ex="abstract" %} The Cochrane review of Bjelakovic and colleagues, whose trials mostly included women over 70: vitamin D3 reduced cancer mortality (**RR 0.88**) and all-cause mortality (**RR 0.94**, about 150 people treated over five years to prevent one death); combined with calcium it increased kidney stones (**RR 1.17**).{% include cite.html id="bjelakovic-2014" ex="abstract" %}
@@ -3227,7 +3221,7 @@ In 2014, Veugelers and Ekwaru, of the University of Alberta, reanalysed the IOM'
 
 Heaney, Garland and colleagues checked the result on a different cohort of **3,657** people with intakes up to more than 10,000 IU a day. They found that about 3,875 IU of supplemental vitamin D was needed for 97.5% to reach 50 nmol/L, and, since this cohort already received more than 3,000 IU a day from food and sun, called for an RDA of **"approximately 7000 IU per day from all sources"**.{% include cite.html id="heaney-2015" ex="letter" %} To this resource's knowledge, the 2011 RDA has not been revised.
 
-The dispute is not settled in one direction. Rupprecht and colleagues, in a 2023 meta-analysis of **49 studies and 7,320 subjects**, estimated that **"appr. 25 μg of vitamin D (1000 IU) daily would raise serum 25(OH)D levels in 95% of the population to ≥50 nmol/L"** in healthy European adults, with the response **"decreasing with increasing vitamin D doses and with increasing baseline serum levels"**.{% include cite.html id="rupprecht-2023" ex="abstract" %} The targets differ (95% against 97.5%), as do the populations and methods. This page records the disagreement and does not resolve it. Even the lowest of these estimates is above the RDA of 600 IU.
+Rupprecht and colleagues, in a 2023 meta-analysis of **49 studies and 7,320 subjects**, estimated that **"appr. 25 μg of vitamin D (1000 IU) daily would raise serum 25(OH)D levels in 95% of the population to ≥50 nmol/L"** in healthy European adults, with the response **"decreasing with increasing vitamin D doses and with increasing baseline serum levels"**.{% include cite.html id="rupprecht-2023" ex="abstract" %} The targets differ (95% against 97.5%), as do the populations and methods. Even the lowest of these estimates is above the RDA of 600 IU.
 
 ### The safety ceiling
 
@@ -3265,7 +3259,7 @@ Vieth's 1999 review grounded the safety debate in published cases with known dos
 
 > *"Official public health pronouncements about sun exposure and vitamin D can be summarized as follows: First, there is no such thing as a safe tan. Therefore, avoid exposing the skin to sunshine. Second, in the absence of sunshine, a daily intake of 800 IU/day (20 mcg/d) vitamin D or less is sufficient for the health needs of almost all members of the population."*{% include cite.html id="vieth-2022" ex="abstract" %}
 
-His own reading: a threshold of **"at least 75 nmol/l (30 ng/ml)"**, which for all adults requires a total input **"of at least 4,000 IU/d (100 mcg/d)"**. That keeping to the threshold lowers mortality rests, he writes, on **"Strong, although not Level-1, evidence"**. The last phrase is his, and it is honest about the state of the evidence.{% include cite.html id="vieth-2022" ex="abstract" %}
+His own reading: a threshold of **"at least 75 nmol/l (30 ng/ml)"**, which for all adults requires a total input **"of at least 4,000 IU/d (100 mcg/d)"**. That keeping to the threshold lowers mortality rests, he writes, on **"Strong, although not Level-1, evidence"**.{% include cite.html id="vieth-2022" ex="abstract" %}
 
 ### Bruce W. Hollis and Carol L. Wagner (Medical University of South Carolina): Daily, stable, measured
 
@@ -3287,7 +3281,7 @@ In 1980 the Garland brothers studied the geographic distribution of colon cancer
 
 ---
 
-A cure for rickets found around 1920, a fortification ban built on a misreading in the 1950s, a winter in which the skin at high latitudes makes nothing, a normal range drawn from people short of sun, a recommended intake built on a statistical error, large trials run in largely replete people or with bolus schedules the pharmacology argued against, and a test whose access was then restricted: vitamin D is a right in the sense [this resource uses the word](/definitions/physiological-rights/).
+Vitamin D is a right in the sense [this resource uses the word](/definitions/physiological-rights/).
 
 ---
 
@@ -4587,11 +4581,11 @@ title: Rights-Based Medicine vs Evidence-Based Medicine
 
 # Rights-Based Medicine vs Evidence-Based Medicine
 
-*Why "there is no evidence" is not a scientific verdict but a discretionary refusal. The COVID demonstration of the fracture line, the funding loop that makes the demand for evidence self-fulfilling, and the two questions rights-based medicine hands back to those who invoke it.*
+*Why "there is no evidence" is not a scientific verdict but a discretionary refusal.*
 
-The pivotal fact about a modern refusal to correct a documented physiological deficit is that it is always phrased as a scientific statement. *There is no conclusive evidence that this nutrient prevents this disease.* The person carrying the deficit hears it as a scientific verdict on their body. It is nothing of the kind. It is a discretionary ceiling installed above their physiology, dressed in the language of the discipline that is supposed to serve them.
+A modern refusal to correct a documented physiological deficit is phrased as a scientific statement. *There is no conclusive evidence that this nutrient prevents this disease.* The person carrying the deficit hears a verdict on their body. It is a discretionary ceiling installed above their physiology.
 
-Rights-based medicine was named to refuse this move. Its polemical purpose is not to displace evidence-based medicine as a method of comparing interventions between themselves. It is to refuse the extension of that method into a jurisdiction it was never designed to occupy: the jurisdiction of what a person is owed.
+Rights-based medicine was named to refuse this move. It leaves evidence-based medicine its method of comparing interventions, and refuses its extension to a question it was never designed to answer: what a person is owed.
 
 ---
 
@@ -4599,29 +4593,27 @@ Rights-based medicine was named to refuse this move. Its polemical purpose is no
 
 When the sentence *there is no conclusive evidence for vitamin D against COVID-19* was pronounced in 2020 and 2021 by public health authorities, mainstream press, and the science-communication class, three moves were being made in one utterance{% include cite.html id="govuk-ari-2020" ex="covid" %}.
 
-First, the question was displaced. It moved from *does this person have adequate vitamin D?* to *does vitamin D prevent this specific disease?* The physiological substrate was replaced by a disease endpoint. The person was replaced by a hypothesis.
+First, the question was displaced. It moved from *does this person have adequate vitamin D?* to *does vitamin D prevent this specific disease?* The person was replaced by a hypothesis.
 
 Second, an evidentiary standard was imported. The standard was the large randomised controlled trial with a specific disease outcome, powered on a specific effect size. That standard has never been met for most established public health advice, and was never applied retrospectively to the recommendations already in force. It was activated selectively for the intervention that had no economic sponsor.
 
-Third, absence of that specific evidence was treated as a positive ground for withholding correction. The correction was not withheld pending investigation. It was withheld because the specific investigation had not been undertaken. Non-evidence became a reason to leave a documented deficiency in place.
+Third, absence of that specific evidence was treated as a positive ground for withholding correction. The correction was not withheld pending investigation. It was withheld because the specific investigation had not been undertaken.
 
 ---
 
 ## The COVID demonstration
 
-The pandemic offered the clearest instance in living memory of the frame at work. Populations known to be at high risk of vitamin D deficiency (people with darker pigmented skin, people with high body mass, people over seventy, people who spent long months indoors) were also disproportionately affected by severe COVID-19{% include cite.html id="govuk-vitd-2020" ex="advice" %}{% include cite.html id="wortsman-2000" ex="abstract" %}{% include cite.html id="williamson-2020-opensafely" ex="summary" %}{% include cite.html id="williamson-2020-opensafely" ex="obesity" %}. The correlation was mechanistic before it was epidemiological. Vitamin D is required for the immune response to respiratory infection. The receptors are known. The pathways are known{% include cite.html id="liu-2006" ex="abstract" %}{% include cite.html id="gombart-2005" ex="abstract" %}. The deficiencies were known and had been known for decades.
-
-Two responses formed side by side.
+The pandemic offered the clearest instance in living memory of the frame at work. Populations known to be at high risk of vitamin D deficiency (people with darker pigmented skin, people with high body mass, people over seventy, people who spent long months indoors) were also disproportionately affected by severe COVID-19{% include cite.html id="govuk-vitd-2020" ex="advice" %}{% include cite.html id="wortsman-2000" ex="abstract" %}{% include cite.html id="williamson-2020-opensafely" ex="summary" %}{% include cite.html id="williamson-2020-opensafely" ex="obesity" %}. The correlation was mechanistic before it was epidemiological. Vitamin D is required for the immune response to respiratory infection. The receptors and the pathways are known{% include cite.html id="liu-2006" ex="abstract" %}{% include cite.html id="gombart-2005" ex="abstract" %}, and the deficiencies had been known for decades.
 
 At the government level in England, the Department of Health and Social Care offered 400 IU a day of vitamin D to more than 2.5 million clinically extremely vulnerable people and care-home residents for the winter of 2020-2021{% include cite.html id="govuk-vitd-2020" ex="offer" %}{% include cite.html id="govuk-vitd-cev" ex="dose" %}. The gesture was modest, the dose was calibrated to bone-health baselines rather than to the actual replacement needs of pigmented or obese populations, and the programme was opt-in for the clinically vulnerable at home. It nonetheless recognised in principle that a physiological deficit is a matter for institutional response.
 
 At the community level, organisations closer to affected populations went further. The Caribbean and African Health Network distributed 2000 IU tablets to African-Caribbean communities in the United Kingdom{% include cite.html id="cahn-vitd-campaign" ex="tablets" %}, on the biologically correct premise that darker pigmented skin blocks the ultraviolet-B synthesis{% include cite.html id="clemens-1982" ex="abstract" %}. The dose was five times the government's; the target was calibrated to physiology, not to a population-averaged floor.
 
-In one North American jurisdiction, advocates for targeted distribution to darker-pigmented, obese, and elderly residents were met with the sentence *there is no conclusive evidence*, and were in some cases treated as adjacent to conspiratorial claims about the pandemic. In India, where roughly 490 million people are vitamin D deficient{% include cite.html id="amrein-2020" ex="india" %}, no national distribution programme was launched. A subcontinent's deficit was left in place.
+In one North American jurisdiction, advocates for targeted distribution to darker-pigmented, obese, and elderly residents were met with the sentence *there is no conclusive evidence*, and were in some cases treated as adjacent to conspiratorial claims about the pandemic. In India, where roughly 490 million people are vitamin D deficient{% include cite.html id="amrein-2020" ex="india" %}, no national distribution programme was launched.
 
 Zinc followed the same pattern. Its role in innate antiviral immunity is textbook. Its deficiency is common{% include cite.html id="read-2019-zinc" ex="abstract" %}. Its distribution as a matter of preparedness was refused on the same procedural grounds. Other parameters plausibly implicated in the modulation of viral outcomes (selenium, magnesium, vitamin K, adequate protein) received the same silence.
 
-The lesson was not epidemiological. It was institutional. The system's default response to a request that it correct a documented physiological deficiency is to require an evidence class that was never applied to its own recommendations and that no funder had ever provided.
+The system's default response to a request that it correct a documented physiological deficiency is to require an evidence class that was never applied to its own recommendations and that no funder had ever provided.
 
 ---
 
@@ -4629,19 +4621,19 @@ The lesson was not epidemiological. It was institutional. The system's default r
 
 Well-designed trials of nutrients rarely produce results as clean as trials of patented molecules. The reason is not that nutrients are less effective{% include cite.html id="heaney-2014" ex="purposes" %}. The reason is that the trials are not built at the same scale. Nutrient trials are most often small, underpowered, single-centre. Trials of new molecules are large, multi-centre, industry-financed, prospective, tightly designed on populations chosen to maximise effect size.
 
-Funding is what makes the difference, and funding follows economic return. A molecule the body already makes cannot, as such, be patented{% include cite.html id="ovcharenko-2024" ex="natural" %}{% include cite.html id="ovcharenko-2024" ex="costs" %}. A vitamin cannot be repriced. A mineral cannot be branded. The engine that produces gold-standard trial evidence has no reason to point itself at substrates that are already, in principle, available at low cost. It points itself elsewhere.
+Funding is what makes the difference, and funding follows economic return. A molecule the body already makes cannot, as such, be patented{% include cite.html id="ovcharenko-2024" ex="natural" %}{% include cite.html id="ovcharenko-2024" ex="costs" %}. A vitamin cannot be repriced. A mineral cannot be branded. The engine that produces gold-standard trial evidence has no reason to point itself at substrates that are already, in principle, available at low cost.
 
-The demand that nutrients meet a standard of evidence that only industry-financed molecules can produce is therefore not a scientific demand. It is a demand for evidence the funding architecture does not produce. Absence of that evidence is then invoked as ground for withholding correction. This is a closed loop, and it forecloses a class of physiological interventions on procedural grounds, not on grounds of biological plausibility.
+Nutrients are asked to meet a standard of evidence that only industry-financed molecules can produce, and the absence of that evidence is then the ground for withholding correction.
 
 ---
 
 ## The reason to give a person a nutrient
 
-The reason to give a person a nutrient is not that a trial has shown the nutrient prevents a specific disease. The reason is that the person needs the nutrient. The therapeutic effect of correcting the deficit, on any specific disease or on none, is a downstream and desirable byproduct.
+The reason to give a person a nutrient is that the person needs it. The effect of correcting the deficit, on any specific disease or on none, is a desirable byproduct.
 
-Rights-based medicine returns to this axis. What is owed is what the physiology requires. The disease-specific trial is a tool for comparing interventions in the space of contested treatments. It is not a tool for determining what a body is owed. When it is used as such a tool, it is being asked to do something it was not designed to do.
+The disease-specific trial is a tool for comparing contested treatments. It cannot determine what a body is owed.
 
-Once several parameters are restored together, the effects include improvements in conditions no single-nutrient, single-endpoint trial can be designed to test. This is not a mystical addition to the argument. It is the ordinary result of restoring a body to something like the state in which its systems are meant to function. The RCT design is a filter that excludes the multi-parameter case by construction. That the filter is called "the gold standard" is a fact about the sociology of the profession, not about the biology of the person on the receiving end.
+Once several parameters are restored together, the effects include improvements in conditions no single-nutrient, single-endpoint trial can be designed to test. This is the ordinary result of restoring a body to something like the state in which its systems are meant to function. The RCT design is a filter that excludes the multi-parameter case by construction. That the filter is called "the gold standard" is a fact about the sociology of the profession, not about the biology of the person on the receiving end.
 
 ---
 
@@ -4649,9 +4641,7 @@ Once several parameters are restored together, the effects include improvements 
 
 The charge of unscientific practice was, throughout the pandemic, aimed at those who wanted to correct documented deficiencies without waiting for a COVID-specific trial. The reverse charge is more grounded.
 
-To leave a documented deficiency in place because a specific trial has not been done is not scientific conservatism. It is failure to treat what is treatable. When several such deficits are left untouched in the same person, in the same clinic, over years, the failure is not conservatism either. It is negligence at the physiological level, spread across the professional cohort trained not to see it.
-
-Once the frame is inverted, the accusation of anti-science is where the frame's operator sits, not where the person asking for correction sits.
+To leave a documented deficiency in place because a specific trial has not been done is failure to treat what is treatable. When several such deficits are left untouched in the same person, in the same clinic, over years, it is negligence at the physiological level, spread across the professional cohort trained not to see it.
 
 ---
 
@@ -4663,11 +4653,9 @@ Two questions are owed to any professional, institution, or communicator that re
 
 **How many rights do you infringe when you assemble a cohort of measurably deficient people, randomise them, and give half of them a placebo to test what would relieve them?**
 
-These are not rhetorical. They are the questions any doctrine that calls itself evidence-based has to answer before it can be received as a doctrine, and not as a preference for a certain kind of ignorance.
-
 ---
 
-Rights-based medicine is not the opposite of evidence-based medicine. It is the frame in which evidence-based medicine can be a discipline for comparing treatments rather than a discretionary ceiling installed above human physiology. Everything the discipline has been asked to be that lies above that ceiling belongs to a different jurisdiction. That jurisdiction has a name. Its instruments already exist. See [The Instruments Already Exist](/definitions/the-instruments-already-exist/) for the doctrinal architecture on which the argument rests.
+The doctrinal architecture on which this argument rests is set out in [The Instruments Already Exist](/definitions/the-instruments-already-exist/).
 ====END: _definitions/rights-based-vs-evidence-based.md====
 
 ====FILE: _definitions/self-medication-as-a-codified-right.md====
@@ -8264,7 +8252,7 @@ That sentence has a shape, and the shape comes from a book. Every biology and ph
 
 People believe they live in the first part of the book. They grant themselves one or two chapters from the back, for realism.
 
-They do not live in that book. Nobody does.
+Nobody lives in that book.
 
 ---
 
@@ -8272,9 +8260,9 @@ They do not live in that book. Nobody does.
 
 Look at what the textbook body requires to work as drawn. The Krebs cycle needs iron-sulfur clusters, thiamine, riboflavin, niacin, pantothenic acid, lipoic acid, magnesium. The membrane that holds a neuron's charge needs choline for its phospholipids and omega-3 fatty acids for its fluidity. The pump that keeps potassium inside the cell and sodium outside it, and that consumes roughly a fifth to a quarter of the ATP you make at rest doing so{% include cite.html id="rolfe-brown-1997" ex="abstract" %}, needs magnesium to run and potassium to move. Every arrow on every diagram is a cofactor somebody had to eat.
 
-The diagram does not say so. It shows the arrow, and the arrow is always drawn as if it were paid for. That is the first chapter's quiet assumption, and it is the assumption the reader carries out of the classroom, into the clinic, into the conversation about how they are doing: that the machinery is stocked by default, and that whatever goes wrong goes wrong *on top of* a complete body.
+On the diagram, the arrow is always drawn as if it were paid for. The reader carries that assumption out of the classroom, into the clinic, into the conversation about how they are doing: whatever goes wrong goes wrong *on top of* a complete body.
 
-The body that the textbook describes is not a description. It is a hypothesis about a person who has been fed on every front at once. The interesting question, then, is how many such people exist.
+The textbook body is a hypothesis about a person who has been fed on every front at once. How many such people exist?
 
 ---
 
@@ -8309,7 +8297,7 @@ Now ask what fraction of adults is short on none of them, on exactly one, on two
 
 The textbook body, the person adequate on all seven, is about one adult in several hundred thousand. The person with exactly one shortfall is about one in five thousand. The middle of the distribution, the ordinary adult, the person who tells you they are fine, carries **five**.
 
-Add iron for a menstruating woman (nearly four in ten are iron-deficient, before counting those already anaemic{% include cite.html id="auerbach-2025" ex="abstract" %}) and the peak moves further right: about one woman in eight is short on seven or eight of the eight. Add zinc, iodine, selenium, vitamin K2, taurine, glycine, and the curve keeps walking right. It never walks back.
+Add iron for a menstruating woman (nearly four in ten are iron-deficient, before counting those already anaemic{% include cite.html id="auerbach-2025" ex="abstract" %}) and the peak moves further right: about one woman in eight is short on seven or eight of the eight. Add zinc, iodine, selenium, vitamin K2, taurine, glycine, and the curve keeps walking right.
 
 ---
 
@@ -8329,9 +8317,7 @@ A science organised around a patient who does not exist will, with great rigour 
 
 ## The shortfalls travel together
 
-The calculation above assumed independence. Reality is worse, and in an instructive direction.
-
-Shortfalls are not dealt at random. The same refined grain strips magnesium, B vitamins and vitamin E at once. The same absence of fish removes omega-3 and selenium and iodine. The same proton-pump inhibitor lowers B12, magnesium, iron and zinc together{% include cite.html id="heidelbaugh-2013" ex="abstract" %}{% include cite.html id="ozutemiz-2002" ex="abstract" %}. The same obesity sequesters vitamin D and comes with documented shortfalls in thiamine, folate, B12, iron and magnesium, before any surgery{% include cite.html id="wortsman-2000" ex="abstract" %}{% include cite.html id="astrup-bugel-2019" ex="abstract" %}{% include cite.html id="kerns-2015" ex="abstract" %}. The same poverty, the same institution, the same night shift, the same diuretic.
+The calculation above assumed independence, and shortfalls are not dealt at random. The same refined grain strips magnesium, B vitamins and vitamin E at once. The same absence of fish removes omega-3 and selenium and iodine. The same proton-pump inhibitor lowers B12, magnesium, iron and zinc together{% include cite.html id="heidelbaugh-2013" ex="abstract" %}{% include cite.html id="ozutemiz-2002" ex="abstract" %}. The same obesity sequesters vitamin D and comes with documented shortfalls in thiamine, folate, B12, iron and magnesium, before any surgery{% include cite.html id="wortsman-2000" ex="abstract" %}{% include cite.html id="astrup-bugel-2019" ex="abstract" %}{% include cite.html id="kerns-2015" ex="abstract" %}. The same poverty, the same institution, the same night shift, the same diuretic.
 
 So the deficiencies concentrate. A small minority (well fed, sunlit, unmedicated, attentive, often supplemented) is adequate on more fronts than the independent model predicts. Everyone else carries more than it predicts, piled onto the same bodies. If you belong to that minority, you probably know it, because it is rarely reached by accident. The ordinary adult carries five. The adult your health system worries about least, because they have no diagnosis yet, may well carry eight. (The full portrait of the composite is in [The Life We Call Normal](/editorials/the-life-we-call-normal/).)
 
@@ -8339,13 +8325,11 @@ So the deficiencies concentrate. A small minority (well fed, sunlit, unmedicated
 
 ## What the real body does instead
 
-Here is the part the textbook never tells you, and it is the most remarkable thing about you.
-
 The body short on five things does not stop. It triages. When magnesium runs low, it is pulled out of bone to keep the heart rhythm and the nerve membrane going, and the bone pays later{% include cite.html id="jahnen-dechent-2012" ex="distribution" %}. When cysteine is scarce, it is sent to glutathione for today's defence at the cost of tomorrow's protein. When vitamin K is short, the clotting factors are served first and the proteins that keep calcium out of the arteries and in the bone are left unactivated{% include cite.html id="mccann-ames-2009" ex="abstract" %}. The late Bruce Ames called this triage: short-term survival purchased with long-term repair, an exchange the organism makes silently, every day, for decades{% include cite.html id="ames-2006" ex="abstract" %}.
 
-That is why the person carrying five shortfalls feels *fine*. The body is a genius at hiding the bill. It keeps every number on the routine panel in range by spending reserves that no routine panel measures. What you call your health is, quite often, the body's competence at concealing its debts.
+That is why the person carrying five shortfalls feels *fine*. It keeps every number on the routine panel in range by spending reserves that no routine panel measures. What you call your health is, quite often, the body's competence at concealing its debts.
 
-And when the debts come due, they come due one at a time, each with a name from the back of the book. Hypertension. Insulin resistance. Osteoporosis. Depression. Atrial fibrillation. Early cognitive decline. Each chapter, in its turn, treated as a localised failure in an otherwise flawless machine.
+And when the debts come due, they come due one at a time, each with a name from the back of the book. Hypertension. Insulin resistance. Osteoporosis. Depression. Atrial fibrillation. Early cognitive decline.
 
 ---
 
@@ -8363,11 +8347,11 @@ Feeling fine, in an industrialised population, is not evidence of adequacy. It i
 
 ## Why nobody told you
 
-Because nobody looked, and because the instruments for looking were set not to see.
+Because nobody looked.
 
 The tests that would show the composite are rarely ordered: not red-cell magnesium, not the Omega-3 Index, not choline, not tissue potassium, not methylmalonic acid ([The Workup They Do Not Order](/critique/the-workup-they-do-not-order/)). The ones that are ordered are read against reference ranges drawn from the very population that carries the shortfalls, so the shortfall becomes the norm by construction ([Ferritin 24](/critique/ferritin-24-a-model-case/), [The False Negative of Serum Potassium](/rights/potassium/#a-false-negative-by-construction)). And each specialty owns one chapter at the back of the book. The cardiologist reads the potassium; nobody reads the person.
 
-The result is a population that has been told, accurately by the standards applied, that it is fine. The standards are the textbook body. The population is the histogram.
+The result is a population that has been told, accurately by the standards applied, that it is fine.
 
 ---
 
@@ -8375,11 +8359,9 @@ The result is a population that has been told, accurately by the standards appli
 
 *You can't diagnose people online.* That is true, and it is not what this page does.
 
-The rule that forbids diagnosis at a distance concerns the individual, named patient about whom the clinician has insufficient information. It is a rule against reckless certainty about a specific person. It is not, and has never been, a rule against publishing the population-level probability that applies to any reader who belongs to that population. A public-health bulletin that reports the share of adults short of vitamin D diagnoses no one. It publishes the prior against which any individual assessment must then be read.
+The rule that forbids diagnosis at a distance concerns the individual, named patient about whom the clinician has insufficient information. A public-health bulletin that reports the share of adults short of vitamin D diagnoses no one. It publishes the prior against which any individual assessment must then be read.
 
 This page publishes the priors. Applying them to yourself is the arithmetic a competent clinician would do if you walked into their consulting room, before ordering the tests, read at the right thresholds, that would confirm or refute it. That your own clinician will most likely not order those tests, or will read them at the wrong number, is the failure described above. (In the sense this resource gives the word, to diagnose a deficiency is to make it legible; the reading of your own case remains yours. See [This Resource IS Indeed Intended to Diagnose](/editorials/this-resource-is-indeed-intended/).)
-
-The false position is not to publish the priors. It is to withhold them: to let the reader imagine being the exception, and to defer to a testing regime that has already declined to look.
 
 ---
 
@@ -8387,13 +8369,11 @@ The false position is not to publish the priors. It is to withhold them: to let 
 
 This resource argues that the right to food, already written into international law, has a clinical content that has never been specified: the physiological parameters a body actually needs, the tests that would detect their absence, and thresholds set to detect it rather than to hide it. That specification is what we call [physiological rights](/definitions/physiological-rights/).
 
-Seen from the histogram, the right is not exotic. It is the demand to be measured as the body you are, not as the body in the first chapter. It is the demand that the composite be assessed as a composite, and corrected as one. And it is the refusal of a science that keeps testing one letter at a time on people missing five, then publishing the silence as a finding.
+Seen from the histogram, it is the right to be measured as the body you are, and the refusal of a science that keeps testing one letter at a time on people missing five, then publishing the silence as a finding.
 
 That you are very likely depleted, in a combination of your own, is enough to give you rights before any test confirms it: the right to know it, the right to be tested against thresholds that reflect tissue function rather than the bottom of your local population's distribution, and the right no longer to be treated as the exception who escaped the numbers.
 
 The individual rights are set out one by one in [Rights](/rights/): [magnesium](/rights/magnesium/), [potassium](/rights/potassium/), [omega-3](/rights/omega-3/), [choline](/rights/choline/), [vitamin E](/rights/vitamin-e/), [iron](/rights/iron/), and more. If you want to know where to go next, whether you come as a jurist, a clinician or someone looking after yourself, start [here](/where-to-start/).
-
-The pieces on this resource were written about you.
 
 ---
 
