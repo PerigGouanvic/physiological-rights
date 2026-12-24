@@ -152,7 +152,7 @@ Attention : la citation exacte est « cannot be interpreted as a marker of calci
 
 ## H7. Soap (environ 35 s) · V25
 
-État : à faire.
+État : en cours, agent B.
 Page : `_critique/the-fall-of-hygiene.md`. Aucune donnée.
 
 1. (5) “Hygiene once named a whole art of living.”
@@ -213,7 +213,7 @@ Attention : modèle expérimental sur peu de volontaires (deux dans l'article de
 
 ## H10. Look at Her Tongue (environ 60 s) · V13
 
-État : en cours, agent B. La plus utile aux proches et aux soignants.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h10-look-at-her-tongue/`. La plus utile aux proches et aux soignants.
 Page : `_rights/water.md`, l. 76, 86 à 104. Sources : `_sources/hooper-2015.md`, `_sources/el-sharkawy-2015.md`, `_sources/bunn-2019.md`.
 
 1. (7) “Is she drinking enough? Someone looks at her tongue. Someone pinches her skin.”
