@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-24 03:26 UTC
+# Generated: 2026-12-24 03:27 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -971,7 +971,7 @@ This is a critical parallel of *[Behind Every Test, an Industry](/critique/behin
 
 ## The measurement exists, and the obstacle is not technical
 
-Insulin is measured by enzyme-linked immunosorbent assay (ELISA), a mature laboratory technique available in essentially every clinical biochemistry laboratory in the world. The first immunoassay of insulin in man, a radioimmunoassay, dates from 1960{% include cite.html id="yalow-1960" ex="summary" %}. What is missing is harmonisation: an American Diabetes Association workgroup found that commercial methods still disagree with one another, by a median of 24 %, and that a common reference preparation did not correct it{% include cite.html id="marcovina-2007" ex="abstract" %}.
+Insulin is measured by enzyme-linked immunosorbent assay (ELISA), a mature laboratory technique available in essentially every clinical biochemistry laboratory in the world. The first immunoassay of insulin in man, a radioimmunoassay, dates from 1960{% include cite.html id="yalow-1960" ex="summary" %}. What is missing is harmonisation: an American Diabetes Association workgroup found that commercial methods still disagree with one another, by a median of 24 %, and that a common reference preparation did not correct it{% include cite.html id="marcovina-2007" ex="abstract" %}. The same workgroup later reported that most assays can agree once they are calibrated against mass spectrometry{% include cite.html id="staten-2010" ex="harmonisation" %}.
 
 **Dried blood spot (DBS)** collection, in use since the 1960s for newborn screening (the Guthrie test for phenylketonuria, congenital hypothyroidism, and other conditions), has been validated for insulin: in a study that went on to test some 13 000 children, agreement between paired blood spots and serum was 0.90, and the insulin in the spots was stable for a week at 30 °C{% include cite.html id="martin-2012" ex="abstract" %}. **Capillary micro-sampling devices** (Tasso, Mitra, and their generation) are already in use in telemedicine for a range of analytes and could be adapted to insulin with no fundamental technical innovation required.
 
