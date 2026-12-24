@@ -106,4 +106,13 @@ Méthode : premier tri par six agents, un script vérifie que leurs citations ex
 
 1. Vingt-cinq errata dont le contenu reste illisible d'ici ; dix ont été lus.
 2. L'article *Where Is the List?*, sans fiches.
-3. Le glossaire et les fils du moment : évidences pas encore retirées.
+
+## 8. Pages « Currents » : erreurs corrigées
+
+Sans relecture complète de leurs sources, qui sont surtout des pages web.
+
+1. *Emily Ho* : doctorat à Ohio State, postdoctorat à Berkeley, direction de l'Institut depuis 2020 et non 2017 (résultats de recherche sur les pages d'Oregon State, non ouvertes).
+2. *Christiane Druml* et *Vienna Declaration* : elle est première auteure du guide ESPEN de 2016, dernière auteure de celui de 2026 (PubMed 26923519, 41895152).
+3. *ResAP(2003)3* : les trois textes comptés par l'article de 2021 ne peuvent pas inclure Vienne 2022. Le deuxième est Cancún 2008 (texte de la déclaration de Vienne, en extrait) ; Cartagena 2019 est déduit, pas lu.
+4. *Vienna Declaration* : de 2008 à 2022, quatorze ans et non onze.
+5. *Tlaleng Mofokeng* : la liste des rapports n'était pas complète ; la taxe sud-africaine sur les boissons sucrées n'est pas la première d'Afrique, Maurice en avait une (document du Trésor sud-africain, 2016).

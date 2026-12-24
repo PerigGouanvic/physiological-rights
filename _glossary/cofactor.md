@@ -12,7 +12,7 @@ An **enzyme** is a protein that makes one chemical reaction in the body go fast 
 
 Most B vitamins are not used in the form in which they are eaten. The body first converts them into an **active form**, and that form is what sits in the enzyme: thiamine becomes thiamine pyrophosphate (also written TPP or TDP), riboflavin becomes FAD and FMN, vitamin B6 becomes pyridoxal phosphate. These conversions are themselves carried out by enzymes, some of which need other cofactors, so a shortage of one nutrient can slow steps that seem to belong to another.
 
-Some cofactors serve a very wide range of enzymes. A 2023 review describes magnesium as **"a cofactor in over 600 enzymatic reactions"**, and says it may act as an activator for some 200 more.{% include cite.html id="souza-2023" ex="enzymes" %} Vitamin C, often thought of only as an antioxidant, is also **"a specific co-factor for a large family of enzymes"**.{% include cite.html id="kuiper-vissers-2014" ex="abstract" %}
+A 2023 review describes magnesium as **"a cofactor in over 600 enzymatic reactions"**, and says it may act as an activator for some 200 more.{% include cite.html id="souza-2023" ex="enzymes" %} Vitamin C, often thought of only as an antioxidant, is also **"a specific co-factor for a large family of enzymes"**.{% include cite.html id="kuiper-vissers-2014" ex="abstract" %}
 
 Because a cofactor's job is to make an enzyme work, one way to judge whether there is enough of it is to measure the enzyme's activity in a blood sample before and after adding the cofactor in the laboratory. A large rise suggests the enzyme was short of its partner. This is the principle behind several {% include term.html id="functional-tests" text="functional tests" %}.
 

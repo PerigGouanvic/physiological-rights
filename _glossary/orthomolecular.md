@@ -10,7 +10,7 @@ match: ["orthomolecular"]
 
 *Orthomolecular* joins the Greek *ortho-*, straight or correct, to *molecular*. Linus Pauling used it in the title of a 1968 paper in *Science*, "Orthomolecular psychiatry". There he described orthomolecular therapy as **"the provision for the individual person of the optimum concentrations of important normal constituents of the brain"**, and argued that **"The optimum concentrations of these substances for a person may differ greatly from the concentrations provided by his normal diet and genetic machinery."**{% include cite.html id="pauling-1968" ex="abstract" %}
 
-Two features of the definition stand out. The substances are ones the body normally contains (vitamins, minerals, amino acids and similar molecules), not foreign drugs. And the target is an optimum for the individual, which may differ from what an ordinary diet provides.
+The substances are ones the body normally contains (vitamins, minerals, amino acids and similar molecules), not foreign drugs. And the target is an optimum for the individual, which may differ from what an ordinary diet provides.
 
 The word has since been used more widely, for orthomolecular medicine as a whole and for the community of clinicians who practise it, often with doses well above dietary intakes. Its reputation is disputed: for some it names a neglected line of clinical work, for others it is associated with claims that go beyond the evidence. This entry describes the term; the arguments are on the pages below.
 

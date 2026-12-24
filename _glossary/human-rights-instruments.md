@@ -18,7 +18,7 @@ match: ["ICESCR", "International Covenant on Economic, Social and Cultural Right
 
 A General Comment is not a treaty and is not, by itself, formally binding. It carries the authority of the body charged with monitoring the Covenant, and governments, UN bodies and courts cite it when they interpret the treaty. How much weight it has in a given dispute depends on the forum and on the country's courts.
 
-A General Comment can be specific. General Comment 15, as quoted by Meier and colleagues, states that **"the human right to water entitles everyone to sufficient, safe, acceptable, physically accessible and affordable water for personal and domestic uses"**.{% include cite.html id="meier-2014" ex="gc15" %} The [water page](/rights/water/) notes that every adjective in that sentence describes the water or the way to it, and none the person who drinks it.
+General Comment 15, as quoted by Meier and colleagues, states that **"the human right to water entitles everyone to sufficient, safe, acceptable, physically accessible and affordable water for personal and domestic uses"**.{% include cite.html id="meier-2014" ex="gc15" %} The [water page](/rights/water/) notes that every adjective in that sentence describes the water or the way to it, and none the person who drinks it.
 
 ### What the resource's pages argue
 

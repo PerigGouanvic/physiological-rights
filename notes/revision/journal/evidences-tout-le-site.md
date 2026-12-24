@@ -1336,3 +1336,151 @@ Fait par Claude dans la nuit du 24 décembre 2026, à la demande de Perig (« un
 7. ~~The doctrinal line inside the UN system already exists to receive the argument of physiological rights.~~
 8. ~~The doctrinal work required is not the invention of new rights. It is the demonstration~~ → The doctrinal work required is the demonstration
 9. ~~The legal architecture, to a considerable degree, is already in place. What is missing~~ → What is missing
+# Glossaire et fils du moment
+
+Ajouté le même jour. Les cas douteux ont été laissés en place.
+
+## Absolute and relative risk, number needed to treat
+
+`_glossary/absolute-and-relative-risk.md`, 1 coupes, 1330 mots → 1326.
+
+1. ~~Both numbers are needed. The relative figure~~ → The relative figure
+
+## Absorption and bioavailability
+
+`_glossary/absorption-and-bioavailability.md`, 1 coupes, 593 mots → 586.
+
+1. ~~B12 shows how many steps can fail.~~
+
+## Blood compartments: serum, plasma, red cells, tissue stores
+
+`_glossary/blood-compartments.md`, 1 coupes, 550 mots → 542.
+
+1. ~~This does not apply to every nutrient equally.~~
+
+## Body composition: DEXA, BIA, lean mass, sarcopenia
+
+`_glossary/body-composition.md`, 1 coupes, 553 mots → 548.
+
+1. ~~This is a live tension.~~
+
+## Cofactor, coenzyme, active form
+
+`_glossary/cofactor.md`, 1 coupes, 540 mots → 531.
+
+1. ~~Some cofactors serve a very wide range of enzymes.~~
+
+## Fortification
+
+`_glossary/fortification.md`, 1 coupes, 488 mots → 483.
+
+1. ~~The results can be large.~~
+
+## Genetic polymorphism, heterozygous, homozygous
+
+`_glossary/genetic-polymorphism.md`, 1 coupes, 518 mots → 513.
+
+1. ~~Choline shows the same pattern.~~
+
+## ICESCR, the UN Committee and its General Comments
+
+`_glossary/human-rights-instruments.md`, 1 coupes, 637 mots → 631.
+
+1. ~~A General Comment can be specific.~~
+
+## Methylation and the methionine cycle
+
+`_glossary/methylation.md`, 1 coupes, 560 mots → 556.
+
+1. ~~The demand is large.~~
+
+## Orthomolecular
+
+`_glossary/orthomolecular.md`, 1 coupes, 436 mots → 429.
+
+1. ~~Two features of the definition stand out.~~
+
+## Prevalence and incidence
+
+`_glossary/prevalence-and-incidence.md`, 1 coupes, 461 mots → 454.
+
+1. ~~The number alone does not say which.~~
+
+## Receptors and transporters
+
+`_glossary/receptors-and-transporters.md`, 0 coupes, 566 mots → 566.
+
+
+## Standard of care
+
+`_glossary/standard-of-care.md`, 1 coupes, 517 mots → 515.
+
+1. ~~adds a practical point: where the informative~~ → adds that where the informative
+
+## Statistical significance, p-value, null result
+
+`_glossary/statistical-significance.md`, 0 coupes, 563 mots → 563.
+
+
+## Subgroup analysis, post hoc analysis
+
+`_glossary/subgroup-analysis.md`, 0 coupes, 513 mots → 513.
+
+
+## Christiane Druml
+
+`_currents/christiane-druml.md`, 7 coupes, 1178 mots → 1097.
+
+1. ~~That filiation matters: Druml is not a physician who moved into ethics but a lawyer trained in the Ermacora tradition who moved~~ → Druml is a lawyer who moved
+2. ~~This is not incidental to the nutritional-care file: her authority~~ → Her authority
+3. ~~Cárdenas is now first author; Druml keeps the anchoring last-author position.~~
+4. ~~The two authorship poles are the two hinges of the argument.~~
+5. ~~The Josephinum is not a routine museum. It houses~~ → The Josephinum houses
+6. ~~Three points.~~
+7. ~~That is why, in an authorship structure that is otherwise dominated by clinicians and dietitians, her position at the anchoring last-author slot is not honorific but load-bearing.~~
+
+## Council of Europe Resolution ResAP(2003)3
+
+`_currents/council-of-europe-resap-2003-3.md`, 4 coupes, 2281 mots → 2239.
+
+1. ~~The document is published in both official languages of the Council of Europe.~~
+2. ~~The resolution was not written in response to a scandal. It was written in response~~ → The resolution was written in response
+3. ~~That is the explicit extension of ResAP(2003)3 from the hospital to the care home and to home care.~~
+4. ~~Three points.~~
+
+## Diana Cárdenas
+
+`_currents/diana-cardenas.md`, 6 coupes, 1366 mots → 1309.
+
+1. ~~The Pelluchon filiation is the philosophical spine of the human-right-to-nutritional-care programme.~~
+2. ~~That regional-UNESCO passage is decisive: it gives her~~ → That regional-UNESCO passage gives her
+3. ~~The Cartagena Declaration is the Latin American test bed. What Vienna 2022 does is to translate its formulation to the intercontinental level and to have it signed~~ → Vienna 2022 translates the Cartagena formulation to the intercontinental level and has it signed
+4. ~~It is the moment at which the argument enters the clinical practice standard.~~
+5. ~~Three points.~~
+6. ~~The philosophical apparatus she has built is the one that this resource inherits and specifies.~~
+
+## Emily Ho
+
+`_currents/emily-ho.md`, 2 coupes, 1138 mots → 1117.
+
+1. ~~should be addressed. Three points.~~ → should be addressed.
+2. ~~The Micronutrient Information Center is not a marketing document, not an industry text, and not calibrated to the prevention of acute deficiency. Its monographs are~~ → The Micronutrient Information Center's monographs are
+
+## Tlaleng Mofokeng
+
+`_currents/tlaleng-mofokeng.md`, 5 coupes, 3155 mots → 3103.
+
+1. ~~Four passages carry the argument.~~
+2. ~~Three points on the relation.~~
+3. ~~She does name specific micronutrients, and she does so more than once: vitamins~~ → She does name specific micronutrients: vitamins
+4. ~~Her period of formal institutional influence has closed. But the body~~ → But the body
+5. ~~To engage her work now, and to bring the physiological rights argument into productive tension with it, is to engage the mandate as she has left it.~~
+
+## Vienna Declaration on the Human Right to Nutritional Care
+
+`_currents/vienna-declaration-nutritional-care.md`, 4 coupes, 2278 mots → 2246.
+
+1. ~~The Vienna Declaration is not a fresh formulation. It is the international~~ → The Vienna Declaration is the international
+2. ~~The Declaration has an author. Its argument, its formulations and its dating all trace back to one figure. She warrants a fiche of her own and will get one; the sketch here is minimal.~~ → The Declaration's argument, its formulations and its dating all trace back to one figure.
+3. ~~Two silences deserve note.~~
+4. ~~Three points.~~

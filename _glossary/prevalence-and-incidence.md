@@ -18,7 +18,7 @@ Trials usually report incidence: how many new events occurred in each group duri
 
 A prevalence of deficiency counts the people below a cutoff, so it moves with the cutoff. In one national survey, the share of Americans aged one and over **"at risk of vitamin D deficiency or inadequacy was 5.0% (95% CI: 4.1%, 6.2%) and 18.3% (95% CI: 16.2%, 20.6%)"**, the first figure for levels below 30 nmol/L and the second for levels of 30 to 49 nmol/L.{% include cite.html id="herrick-2019" ex="abstract" %} Much of this resource argues about where such thresholds should sit (see [reference range](/glossary/reference-range/)).
 
-A falling prevalence can mean fewer new cases, shorter illness, or more deaths. A rising one can mean more screening. The number alone does not say which.
+A falling prevalence can mean fewer new cases, shorter illness, or more deaths. A rising one can mean more screening.
 
 ### See also
 - [Folate](/rights/folate/)

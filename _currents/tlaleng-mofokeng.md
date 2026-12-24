@@ -16,9 +16,9 @@ Medical doctor from QwaQwa, South Africa. Graduate of the Nelson R. Mandela Scho
 
 In July 2020, at the 44th session of the Human Rights Council, appointed [Special Rapporteur on the right of everyone to the enjoyment of the highest attainable standard of physical and mental health](https://www.ohchr.org/en/special-procedures/sr-health/tlaleng-mofokeng), the first woman and first African to hold the mandate. Two three-year terms; mandate concluded in June 2026.
 
-## The complete series of thematic reports
+## The thematic reports
 
-Two reports per year across the mandate, one to the Human Rights Council in June, one to the General Assembly in October. Cumulatively, a self-contained body of work on the right to health that will remain the primary reference for the mandate for the next decade.
+The mandate reports twice a year, one to the Human Rights Council in June, one to the General Assembly in October. The reports listed here are those from 2022 on. Cumulatively, a self-contained body of work on the right to health that will remain the primary reference for the mandate for the next decade.
 
 - **A/77/197 (2022)** — [Racism and the right to health](https://www.ohchr.org/en/documents/thematic-reports/a77197-report-special-rapporteur-right-everyone-enjoyment-highest). Establishes that structural racism, and not only its acute manifestations, is a determinant of the right to health, and that state obligations under Article 12 ICESCR extend to the dismantling of the arrangements that produce racialized health outcomes.
 - **A/78/185 (2023)** — [Food, nutrition and the right to health](https://www.ohchr.org/en/documents/thematic-reports/a78185-food-nutrition-and-right-health-report-special-rapporteur-right). The mandate's first thematic report on nutrition. Full PDF: [globalfoodlaws.georgetown.edu (PDF)](https://globalfoodlaws.georgetown.edu/wp-content/uploads/2024/01/SpRap-Health-2023.pdf). Extended treatment below.
@@ -46,7 +46,7 @@ The report notes that more than 2.4 billion people lack regular access to adequa
 
 ### Legal framework and state obligations
 
-The report reads Article 12 of the International Covenant on Economic, Social and Cultural Rights, and its authoritative interpretation in General Comment 14 of the Committee on Economic, Social and Cultural Rights, as generating positive obligations on states with respect to food environments. Four passages carry the argument.
+The report reads Article 12 of the International Covenant on Economic, Social and Cultural Rights, and its authoritative interpretation in General Comment 14 of the Committee on Economic, Social and Cultural Rights, as generating positive obligations on states with respect to food environments.
 
 On the obligation to protect against corporate interference (paragraph 12):
 
@@ -97,7 +97,7 @@ The report catalogues specific state instruments as commendable practice. This i
 - **Barbados** — tax on sweetened beverages at the WHO-recommended threshold; original rate raised from 10 per cent to 20 per cent, with an early reported 4.3 per cent drop in sugary beverage sales and a 5 to 7.5 per cent rise in the sale of unsweetened beverages and water.
 - **Pakistan** — March 2023 increase in excise on carbonated beverages from 13 per cent to 20 per cent, plus a new 10 per cent tax on fruit juices, syrups and squashes.
 - **Peru** — 2018 increase in the tax on high-sugar beverages from 17 per cent to 25 per cent.
-- **South Africa** — April 2018 introduction of the health promotion levy, the first sugar-sweetened beverage tax in Africa.
+- **South Africa** — April 2018 introduction of the health promotion levy, one of the first sugar-sweetened beverage taxes in Africa.
 - **Colombia** — tax on ultra-processed sugar-sweetened beverages and foods (dairy items, cereals, jellies, condiments, ice creams and other high-sugar, high-sodium, high-saturated-fat products), tiered by content, rising in phases from 10 per cent in 2023 to 20 per cent in 2025 (Law 2277, December 2022).
 - **Spain** — draft regulations from the Ministry of Consumer Affairs to limit the advertising of processed products aimed at children, with reported pushback from industry.
 - **Malawi** — 2013 to 2017 integration of nutritional assessment with HIV testing protocols, significantly increasing case identification and connection to treatment that included nutritional counselling and support.
@@ -144,7 +144,7 @@ The O'Neill Institute at Georgetown [published a brief](https://oneill.law.georg
 
 ## On racism and the right to health (A/77/197)
 
-Her second report to the General Assembly, in 2022, systematized the argument that racism is a determinant of health rather than a modifier of it. From her extended interview with the *Stanford Social Innovation Review* on the same theme:
+Her 2022 report to the General Assembly systematized the argument that racism is a determinant of health rather than a modifier of it. From her extended interview with the *Stanford Social Innovation Review* on the same theme:
 
 > *Racism is not a factory fault; it was designed to yield these very inequalities we are facing.*
 >
@@ -166,12 +166,12 @@ Her second report to the General Assembly, in 2022, systematized the argument th
 
 ## Why she matters here
 
-Her food and nutrition report is the single most consequential opening, in twenty years of UN thematic work on the right to health, for the argument this resource develops. Three points on the relation.
+Her food and nutrition report is the single most consequential opening, in twenty years of UN thematic work on the right to health, for the argument this resource develops.
 
 **First**, on the door she has already opened. Article 12 of the ICESCR names the right to the highest attainable standard of physical and mental health. General Comment 14 of the Committee on Economic, Social and Cultural Rights, and the mandate of the Special Rapporteur, have historically operationalized that right on the side of health systems and health care access. A/78/185 is the report that pulls food and nutrition into the same framework, treating unhealthy dietary environments as a failure of state obligation rather than as a matter of individual behavior. The physiological rights argument developed in this resource is downstream of that move.
 
-**Second**, on the gap her report leaves open. She does name specific micronutrients, and she does so more than once: vitamins A, C and E, and the minerals zinc, iron and iodine (paragraph 33); carotenes, ascorbic acid and vitamin D as dietary antioxidants (paragraph 46); folic acid, vitamin D and iron in relation to preconception and pregnancy (paragraph 49). What her frame does not yet do is descend from the aggregate level (two billion people deficient) to the level at which the physiological rights argument operates: individual reference ranges, the failure of serum tests to detect tissue depletion, individual variation in requirement, the multi-decade translational lag that separates the specialist literature on physiologically native molecules from any routine clinical operationalization of it. Her frame is regulatory and industry-facing; it stops at food environments, marketing, labeling, fiscal instruments, procurement. The physiological rights framing extends her logic by one order of specificity, from the food environment to the physiological status of the individual within it.
+**Second**, on the gap her report leaves open. She does name specific micronutrients: vitamins A, C and E, and the minerals zinc, iron and iodine (paragraph 33); carotenes, ascorbic acid and vitamin D as dietary antioxidants (paragraph 46); folic acid, vitamin D and iron in relation to preconception and pregnancy (paragraph 49). What her frame does not yet do is descend from the aggregate level (two billion people deficient) to the level at which the physiological rights argument operates: individual reference ranges, the failure of serum tests to detect tissue depletion, individual variation in requirement, the multi-decade translational lag that separates the specialist literature on physiologically native molecules from any routine clinical operationalization of it. Her frame is regulatory and industry-facing; it stops at food environments, marketing, labeling, fiscal instruments, procurement. The physiological rights framing extends her logic by one order of specificity, from the food environment to the physiological status of the individual within it.
 
-**Third**, on the strategic import. She is no longer the mandate holder as of June 2026, and her successor has not yet been named. Her period of formal institutional influence has closed. But the body of thematic reports she produced is now the durable reference for her mandate, and A/78/185 is a text on which any subsequent argument on nutritional adequacy at the UN level will be built. To engage her work now, and to bring the physiological rights argument into productive tension with it, is to engage the mandate as she has left it.
+**Third**, on the strategic import. She is no longer the mandate holder as of June 2026, and her successor has not yet been named. But the body of thematic reports she produced is now the durable reference for her mandate, and A/78/185 is a text on which any subsequent argument on nutritional adequacy at the UN level will be built.
 
 She is, additionally, the natural bridge to the O'Neill Institute at Georgetown, where the leadership of English-language scholarship on the right to health resides, and to Alicia Ely Yamin at Harvard's Petrie-Flom Center. The three institutional addresses (Geneva mandate, Georgetown, Harvard) are the three at which the argument, if it is to be heard at all at the level of international law, will be heard.

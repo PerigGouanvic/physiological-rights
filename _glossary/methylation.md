@@ -12,7 +12,7 @@ A **methyl group** is a single carbon atom carrying three hydrogens (CH₃). **M
 
 Almost all these reactions draw their methyl group from the same molecule, **S-adenosylmethionine** (SAMe or SAM), made from the amino acid methionine. Once it has given its methyl group away, SAMe becomes SAH, then **homocysteine**. Homocysteine is turned back into methionine in one of two ways: by a methyl group from folate in its active form (5-MTHF), with vitamin B12 as cofactor, or by betaine, which the body makes from choline. Vitamin B6 handles the other exit, which carries homocysteine on to cysteine. Riboflavin (B2) is needed by MTHFR, the enzyme that makes 5-MTHF.
 
-The demand is large. Brosnan and colleagues estimated that making creatine alone uses **"approximately 40% of all of the labile methyl groups"**.{% include cite.html id="brosnan-2011" ex="abstract" %}
+Brosnan and colleagues estimated that making creatine alone uses **"approximately 40% of all of the labile methyl groups"**.{% include cite.html id="brosnan-2011" ex="abstract" %}
 
 When one link is short, homocysteine tends to accumulate in the blood. That is why the [folate page](/rights/folate/) presents plasma homocysteine as a signal of a methyl cycle that is not keeping up, whatever the missing link, and argues that serum folate alone does not show it.
 

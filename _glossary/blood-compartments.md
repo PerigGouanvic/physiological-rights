@@ -14,7 +14,7 @@ For some nutrients the fluid holds a small share of the total. About 99% of the 
 
 Red cells offer a slower view. For folate, serum gives **"information on the short-term folate status"**, while **"RBC folate is a sensitive indicator of long-term folate status"**.{% include cite.html id="bailey-bond-2015" ex="serum,rbc" %}
 
-This does not apply to every nutrient equally. The [vitamin D page](/rights/vitamin-d/) notes that serum 25(OH)D reflects stores far better than serum magnesium reflects the body's magnesium. The [potassium page](/rights/potassium/#a-false-negative-by-construction) argues that where the blood value is held steady by the body, a normal result cannot rule out a depleted store.
+The [vitamin D page](/rights/vitamin-d/) notes that serum 25(OH)D reflects stores far better than serum magnesium reflects the body's magnesium. The [potassium page](/rights/potassium/#a-false-negative-by-construction) argues that where the blood value is held steady by the body, a normal result cannot rule out a depleted store.
 
 ### See also
 - [The standard magnesium test measures less than 1% of the body's magnesium](/did-you-know/magnesium-serum-test-misses-99-percent/)

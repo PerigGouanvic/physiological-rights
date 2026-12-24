@@ -23,8 +23,6 @@ Official title: *Resolution ResAP(2003)3 on food and nutritional care in hospita
 - **Full-text mirror (English, 12 pages)**: [nutritionDay.org](https://www.nutritionday.org/cms/upload/pdf/11.resolution/Resolution_of_the_Council_of_Europe.pdf).
 - **British synthesis with core dispositive text**: [BAPEN Alliance leaflet](https://www.bapen.org.uk/pdfs/coe_leaflet.pdf).
 
-The document is published in both official languages of the Council of Europe.
-
 ## Structure
 
 A short one-page resolution followed by a substantial appendix. The resolution itself contains three operative recommendations to the governments of the states party to the Partial Agreement. The appendix, of roughly twelve pages, is organized into **five broad areas** and contains, according to the BAPEN Alliance synthesis, more than one hundred detailed recommendations:
@@ -93,17 +91,17 @@ Fürst and Melchior are the ESPEN figures. Ovesen and Beck are the Danish operat
 
 ## The epidemiological ground
 
-The resolution was not written in response to a scandal. It was written in response to two decades of accumulating data on the prevalence of undernutrition in European hospitals, at rates of 20 to 50 percent depending on the institution and the definition. The genealogy of that finding runs from Butterworth's *The Skeleton in the Hospital Closet* (1974) and Bistrian's late-1970s work in the United States, through the BAPEN UK 1994 report *Organisation of Nutritional Support Within Hospitals*, through Naber's 1997 data from the Netherlands, McWhirter and Pennington's 1994 UK data, Kondrup's 2002 development of the *Nutritional Risk Screening 2002* (NRS-2002), and the national European surveys of the late 1990s. The Council of Europe working group identified five recurrent institutional causes: absence of clearly defined responsibilities, insufficient training, no patient influence on their own food, poor cooperation between staff categories, and no involvement of hospital administration.
+The resolution was written in response to two decades of accumulating data on the prevalence of undernutrition in European hospitals, at rates of 20 to 50 percent depending on the institution and the definition. The genealogy of that finding runs from Butterworth's *The Skeleton in the Hospital Closet* (1974) and Bistrian's late-1970s work in the United States, through the BAPEN UK 1994 report *Organisation of Nutritional Support Within Hospitals*, through Naber's 1997 data from the Netherlands, McWhirter and Pennington's 1994 UK data, Kondrup's 2002 development of the *Nutritional Risk Screening 2002* (NRS-2002), and the national European surveys of the late 1990s. The Council of Europe working group identified five recurrent institutional causes: absence of clearly defined responsibilities, insufficient training, no patient influence on their own food, poor cooperation between staff categories, and no involvement of hospital administration.
 
 ## Impact and implementation
 
-- **United Kingdom**: the Council of Europe Alliance was formed to translate the resolution into the *10 Key Characteristics of good nutritional care in hospitals*, formally adopted by NHS England in 2015 and taken up by the *Hospital Food Standards Panel Report* (2014) and the *National Standards for Healthcare Food and Drink* (2022). The BAPEN leaflet is the archive of the Alliance.
+- **United Kingdom**: the Council of Europe Alliance was formed to translate the resolution into the *10 Key Characteristics of good nutritional care in hospitals*, taken up by the *Hospital Food Standards Panel Report* (2014), formally adopted by NHS England in 2015, and taken up again by the *National Standards for Healthcare Food and Drink* (2022). The BAPEN leaflet is the archive of the Alliance.
 - **Denmark**: documented follow-up by Mikkelsen and Beck, *European Journal of Clinical Nutrition* 2006, tracking national compliance 1995-2003.
 - **Spain**: basis for the *consenso multidisciplinar sobre el abordaje de la desnutrición hospitalaria*, García de Lorenzo et al., *Nutrición Hospitalaria* 26(4), 2011.
 - **France**: referenced in the *GEMRCN* (Groupe d'étude des marchés de restauration collective et nutrition) and in the SFNCM 2019 recommendations.
 - **Belgium**: basis of the Belgian National Food and Health Plan, which in turn produced the Brussels Forum of November 2007 as the follow-up to the resolution.
 
-The Brussels Forum of 22-23 November 2007, organized by the Belgian Federal Public Service of Health, Food Chain Safety and Environment, produced the sub-committee report of December 2008 and, ultimately, the Council of Europe book *Nutrition in Care Homes and Home Care, From Recommendations to Action* (Strasbourg, 2009). That is the explicit extension of ResAP(2003)3 from the hospital to the care home and to home care.
+The Brussels Forum of 22-23 November 2007, organized by the Belgian Federal Public Service of Health, Food Chain Safety and Environment, produced the sub-committee report of December 2008 and, ultimately, the Council of Europe book *Nutrition in Care Homes and Home Care, From Recommendations to Action* (Strasbourg, 2009).
 
 **No formal Council of Europe implementation report at five, ten, fifteen or twenty years exists**. The follow-up is carried by ESPEN and by the **nutritionDay** project directed by Michael Hiesmayr at the Medical University of Vienna, which since 2006 has acted as the *de facto* international audit of the resolution's implementation.
 
@@ -138,11 +136,9 @@ Diana Cárdenas and her working group treat ResAP(2003)3 as the **first of three
 
 > *Since 2003, the human rights-based approach has been introduced in the field of clinical nutrition through three key international non-legally binding documents.*
 
-The three are ResAP(2003)3, the Cartagena Declaration (FELANPE, 2019) and the Vienna Declaration (2022). The Vienna Declaration cites the resolution by number in its preamble, placing it fourth in a cascade of fifteen instruments, immediately after the UDHR, the ICESCR and General Comment 14 and before all the clinical-nutrition-society texts. (The Vienna text contains a typographical error, *ResAP(2003)2*, that is nevertheless universally understood to refer to ResAP(2003)3, a small symptom of how rarely the underlying instrument is re-read.)
+The three are ResAP(2003)3, the Cancún Declaration (2008) and the Cartagena Declaration (FELANPE, 2019). The Vienna Declaration (2022) followed. The Vienna Declaration cites the resolution by number in its preamble, placing it fourth in a cascade of fifteen instruments, immediately after the UDHR, the ICESCR and General Comment 14 and before all the clinical-nutrition-society texts. (The Vienna text contains a typographical error, *ResAP(2003)2*, that is nevertheless universally understood to refer to ResAP(2003)3, a small symptom of how rarely the underlying instrument is re-read.)
 
 ## Why this matters here
-
-Three points.
 
 **First**, on precedent. The formulation *access to a safe and healthy variety of food is a fundamental human right* was adopted by an intergovernmental body in 2003 and applied to the hospital setting. The physiological-rights argument developed in this resource does not invent that formulation; it extends its scope from the hospital to the general population and from *variety of food* to *specificity of physiological requirement*.
 

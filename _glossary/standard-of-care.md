@@ -17,7 +17,7 @@ last_revised: December 2026
 
 The model case [Ferritin 24](/critique/ferritin-24-a-model-case/) starts from that consequence: each of the physicians the patient saw "acted within the standard of care of their jurisdiction", so a claim of medical error will not carry her. The [litigation brief](/definitions/a-litigation-brief/) therefore frames a physiological-rights complaint as a claim "that the standard of care of the health system fails the right the claimant is owed", distinct from a claim of medical error against an individual physician. It expects the defence that "the standard of care was met", and replies that adherence to a standard does not shield the standard from review under the [AAAQ framework](/glossary/aaaq-and-core-obligations/).
 
-[The Hunger We Don't See](/critique/the-hunger-we-dont-see/) adds a practical point: where the informative tests are rarely reimbursed, "following the standard of care means following the reimbursement code".
+[The Hunger We Don't See](/critique/the-hunger-we-dont-see/) adds that where the informative tests are rarely reimbursed, "following the standard of care means following the reimbursement code".
 
 ### See also
 

@@ -12,7 +12,7 @@ Fortification means adding a nutrient to a food that most people eat, so that th
 
 ### Results and choices
 
-The results can be large. After folic acid fortification of cereal products became mandatory in Canada, the prevalence of neural tube defects showed **"a 46% reduction (95% confidence interval, 40 to 51)"**.{% include cite.html id="dewals-2007" ex="abstract" %} **"Currently about 80 countries have adopted folic acid fortification."**{% include cite.html id="wald-2022-nd" ex="countries" %}
+After folic acid fortification of cereal products became mandatory in Canada, the prevalence of neural tube defects showed **"a 46% reduction (95% confidence interval, 40 to 51)"**.{% include cite.html id="dewals-2007" ex="abstract" %} **"Currently about 80 countries have adopted folic acid fortification."**{% include cite.html id="wald-2022-nd" ex="countries" %}
 
 The choice of vehicle decides who is reached. **"Beginning January 1, 1991 bread-making flour in Australia was fortified with thiamine"**, to prevent Wernicke-Korsakoff syndrome, which is concentrated among heavy drinkers. Adding thiamine to beer was considered; **"fortification was ultimately limited to flour and cereals"**.{% include cite.html id="jedamzik-2025" ex="workshop,abstract" %} The [critique of that decision](/critique/recognised-when-it-hinders/) is on this resource.
 

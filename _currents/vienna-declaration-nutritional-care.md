@@ -16,7 +16,7 @@ Adopted on 5 September 2022 at the 44th ESPEN Congress in Vienna. Signed at the 
 
 The full text is available as a five-page [PDF from ESPEN](https://www.espen.org/files/Vienna-Declaration-2022.pdf) and as an eight-page annotated version [from DGEM](https://www.dgem.de/sites/default/files/PDFs/Vienna%20Declaration%20%20FINAL%205_2022.pdf). Formal publication followed in *Clinical Nutrition* (Cárdenas et al., 2023, [DOI 10.1016/j.clnu.2023.04.009](https://doi.org/10.1016/j.clnu.2023.04.009)) and in *Nutrition in Clinical Practice* (Cárdenas et al., 2023, [DOI 10.1002/ncp.11004](https://doi.org/10.1002/ncp.11004)).
 
-The text is non-binding. Its normative weight rests on the coordinated adoption by all four continental societies and by the national bodies that answer to them, and on the fact that its central formulation ("nutritional care as a human right intrinsically linked to the right to food and the right to health") had already been the object of an eleven-year internal argument within the clinical-nutrition field, from Cancún 2008 through Cartagena 2019 to Vienna 2022.
+The text is non-binding. Its normative weight rests on the coordinated adoption by all four continental societies and by the national bodies that answer to them, and on the fact that its central formulation ("nutritional care as a human right intrinsically linked to the right to food and the right to health") had already been the object of a fourteen-year internal argument within the clinical-nutrition field, from Cancún 2008 through Cartagena 2019 to Vienna 2022.
 
 ## What the text says
 
@@ -48,7 +48,7 @@ The five principles that structure Article 3, in their own words:
 
 ## The chain that led to the text
 
-The Vienna Declaration is not a fresh formulation. It is the international consolidation of a formula first articulated at the Cartagena Declaration of FELANPE in 2019, itself the culmination of an argument begun at Cancún in 2008. The chain, dated:
+The Vienna Declaration is the international consolidation of a formula first articulated at the Cartagena Declaration of FELANPE in 2019, itself the culmination of an argument begun at Cancún in 2008. The chain, dated:
 
 - **1948** — Universal Declaration of Human Rights, Article 25 (standard of living adequate for health, including food).
 - **1966** — International Covenant on Economic, Social and Cultural Rights, Articles 11 (adequate food, freedom from hunger) and 12 (highest attainable standard of health).
@@ -70,7 +70,7 @@ The Vienna Declaration is not a fresh formulation. It is the international conso
 
 ## Diana Cárdenas as the intellectual architect
 
-The Declaration has an author. Its argument, its formulations and its dating all trace back to one figure. She warrants a fiche of her own and will get one; the sketch here is minimal.
+The Declaration's argument, its formulations and its dating all trace back to one figure.
 
 Diana Cárdenas holds an MD from Universidad El Bosque in Bogotá, a Master in metabolism and nutrition from Paris-Diderot, a Master in political science and international relations from Lyon, and a **PhD in philosophy from the Université de Franche-Comté**. She is currently in the Nutrition Unit at the **Institut Gustave Roussy** in Villejuif and a professor at Universidad El Bosque. She was previously responsible for the bioethics programme at the UNESCO regional office for Central America. She is Editor-in-Chief of the *Revista de Nutrición Clínica y Metabolismo* and Associate Editor of *Clinical Nutrition ESPEN*. She has coordinated the International Working Group for Patients' Right to Nutritional Care since its creation in 2020.
 
@@ -93,7 +93,7 @@ The Declaration was drafted, according to the *Nutrition in Clinical Practice* 2
 - **Olle Ljungqvist** (Örebro University; historically associated with the Prague Declaration 2009).
 - **Winai Ungpinitpong** (Surin Hospital, Thailand; PENSA representation).
 
-Two names should be added on the trajectory towards the 2026 ESPEN Practical Guideline: **Christiane Druml** (chair of the Austrian Bioethics Commission and director of the Josephinum in Vienna; last author of the 2016 ESPEN ethical guideline that the 2026 text updates), and **Rosa Burgos** (Vall d'Hebron, Barcelona; second author of the 2026 guideline).
+Two names should be added on the trajectory towards the 2026 ESPEN Practical Guideline: **Christiane Druml** (chair of the Austrian Bioethics Commission and director of the Josephinum in Vienna; first author of the 2016 ESPEN ethical guideline that the 2026 text updates), and **Rosa Burgos** (Vall d'Hebron, Barcelona; second author of the 2026 guideline).
 
 ## Where the text still stops, and what is missing
 
@@ -101,15 +101,11 @@ The Declaration's scope, as stated in Article 1, is limited to *patients with di
 
 It does not, however, extend to what the physiological-rights argument makes central: the specificity of individual micronutrient adequacy in ostensibly well-fed populations, the failure of serum tests to detect tissue depletion, the multi-decade translational lag that separates the specialist literature on physiologically native molecules from any routine clinical operationalization of it. The Declaration is a document on disease-related malnutrition. It is not yet a document on the physiological rights of the whole population.
 
-Two silences deserve note.
-
 **First**, the Declaration is not cited by the UN Special Rapporteurs on the right to health or the right to food. Tlaleng Mofokeng's [A/78/185 report on food, nutrition and the right to health](/currents/tlaleng-mofokeng/), the closest UN text to the subject, does not cite Vienna, Cárdenas, Cartagena or the ESPEN 2021 position paper. Michael Fakhri's reports as Special Rapporteur on the right to food do not cite them either. The clinical-nutrition-rights argument and the UN right-to-food apparatus have proceeded in parallel and have not yet met.
 
 **Second**, the Declaration is not cited by the leading legal scholars on the right to health or on food law. It is absent from the corpus of Alicia Ely Yamin, of Lawrence Gostin, of Katharina Ó Cathaoir and of the second-circle European legal scholarship on the normative content of the right to adequate food. The clinical-nutrition-rights argument has, so far, remained internal to the clinical-nutrition field.
 
 ## Why this matters here
-
-Three points.
 
 **First**, on the precedent. The Declaration is the single largest institutional consensus ever assembled around a human right specific to nutrition in the clinical setting. Four continental societies, more than seventy national societies, a European Commission endorsement, a WHO Europe endorsement, a fully articulated argument from Cancún 2008 through Cartagena 2019 to Vienna 2022, and a genealogy that traces through General Comment 14 and Council of Europe Resolution ResAP(2003)3 back to Article 12 of the ICESCR. The physiological-rights argument developed in this resource has a precedent that it did not have to invent.
 

@@ -12,7 +12,7 @@ Between the mouth and the cell, a nutrient passes through several gates. **Absor
 
 ### The B12 example
 
-B12 shows how many steps can fail. **"Gastric acid is needed to remove B12 from dietary protein for intestinal absorption"**, whereas **"the form of vitamin B12 in fortified foods and dietary supplements does not require gastric acid"**.{% include cite.html id="mohn-2018" ex="b12" %} The stomach also makes *intrinsic factor*, the protein B12 must bind to before **"uptake by ileal cell surface receptors"** at the end of the small intestine.{% include cite.html id="bauman-2000" ex="abstract" %}
+**"Gastric acid is needed to remove B12 from dietary protein for intestinal absorption"**, whereas **"the form of vitamin B12 in fortified foods and dietary supplements does not require gastric acid"**.{% include cite.html id="mohn-2018" ex="b12" %} The stomach also makes *intrinsic factor*, the protein B12 must bind to before **"uptake by ileal cell surface receptors"** at the end of the small intestine.{% include cite.html id="bauman-2000" ex="abstract" %}
 
 In *pernicious anaemia*, an autoimmune reaction destroys the intrinsic factor supply, and oral B12 is poorly absorbed by that path; injected B12 is the standard treatment (see [routes of administration](/glossary/routes-of-administration/)). In *achlorhydria*, the stomach makes little or no acid, whether from atrophic gastritis or from acid-suppressing drugs. In one study of healthy men, omeprazole at 20 mg a day for two weeks lowered the absorption of protein-bound cyanocobalamin from 3.2% to 0.9%.{% include cite.html id="marcuard-1994" ex="abstract" %}
 
