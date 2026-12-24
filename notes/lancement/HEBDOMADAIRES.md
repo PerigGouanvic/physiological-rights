@@ -118,7 +118,7 @@ Attention : la mention de la scène 8 est obligatoire, et doit rester lisible (a
 
 ## H5. The Slow Line (environ 25 s) · V23
 
-État : en cours, agent B.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h5-the-slow-line/`.
 Page : `_editorials/the-invisible-medical-emergency.md`, l. 20 à 29. Aucune donnée.
 
 1. (6) “One line crosses the threshold. The alarm rings.”
