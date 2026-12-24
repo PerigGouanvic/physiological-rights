@@ -14,7 +14,7 @@ description: "James DiNicolantonio and colleagues wrote in Open Heart (BMJ) in 2
 
 # Did you know…
 
-**Magnesium deficiency that serum tests miss is the subject of a peer-reviewed statement in a BMJ journal that names it a public health crisis.** The paper was published in 2018. In 2024, a modelling study of intakes in *The Lancet Global Health* estimated, and a 2025 review repeated, that 2.4 billion people, 31% of the world's population, still do not meet the average requirement for magnesium from food, a lower bar than the recommended intake.{% include cite.html id="passarelli-2024" ex="findings,methods" %}{% include cite.html id="zhang-zhao-2025" ex="prevalence" %}
+**Magnesium deficiency that serum tests miss is the subject of a peer-reviewed statement in a BMJ journal that names it a public health crisis.** The paper was published in 2018. In 2024, a modelling study of intakes in *The Lancet Global Health* estimated, and a 2025 review repeated, that 2.4 billion people, 31% of the world's population, did not meet in 2018 the average requirement for magnesium from food, a lower bar than the recommended intake.{% include cite.html id="passarelli-2024" ex="findings,methods" %}{% include cite.html id="zhang-zhao-2025" ex="prevalence" %}
 
 ## The claim, in the words of a peer-reviewed BMJ paper
 
@@ -24,7 +24,7 @@ James DiNicolantonio, cardiovascular research scientist at Saint Luke's Mid Amer
 >
 > — DiNicolantonio et al., *Open Heart* (BMJ), 2018{% include cite.html id="dinicolantonio-2018" ex="abstract" %}
 
-The same authors, in the same paper, wrote the diagnostic diagnosis that has been ignored by every reference laboratory that continues to print the old ranges:
+The same authors, in the same paper, named the diagnostic failure, ignored by every reference laboratory that continues to print the old ranges:
 
 > *"Because serum magnesium does not reflect intracellular magnesium, the latter making up more than 99% of total body magnesium, most cases of magnesium deficiency are undiagnosed."*
 >
@@ -32,7 +32,7 @@ The same authors, in the same paper, wrote the diagnostic diagnosis that has bee
 
 ## What the cost estimate looks like
 
-In the United States, the magnesium-water campaigner Paul Mason put the cost of inaction on magnesium deficiency at more than **$86 billion per year**.{% include cite.html id="life-extension-2005" ex="mason" %} In Israel, a Taub Center study estimated that adding magnesium to desalinated water, enough to raise intake by 50 mg a day, would save **83 to 188 million shekels per year in 2025, rising to 110 to 253 million by 2040**, by reducing type 2 diabetes and ischaemic stroke.{% include cite.html id="taub-2024" ex="savings" %} Magnesium supplementation costs a few cents per day.
+In the United States, the magnesium-water campaigner Paul Mason put the cost of inaction on magnesium deficiency at more than **$86 billion per year**.{% include cite.html id="life-extension-2005" ex="mason" %} In Israel, a Taub Center study estimated that adding magnesium to desalinated water, enough to raise intake by 50 mg a day, would save, in direct healthcare expenses, **83 to 188 million shekels per year in 2025, rising to 110 to 253 million by 2040**, by reducing type 2 diabetes and ischaemic stroke.{% include cite.html id="taub-2024" ex="savings" %} Magnesium supplementation costs a few cents per day.
 
 ## Why nothing has moved
 

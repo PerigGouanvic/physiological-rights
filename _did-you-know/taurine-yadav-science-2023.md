@@ -29,7 +29,7 @@ The specific numbers: **a median lifespan 10 to 12% longer**, in both sexes, sta
 
 ## The honest caveat
 
-In 2025, a National Institute on Aging analysis challenged the human biomarker claim: in the NIA cohort, blood taurine did not consistently fall with age (it rose or stayed flat),{% include cite.html id="fernandez-2025" ex="abstract" %}{% include cite.html id="eurekalert-taurine-2025" ex="blsa" %}{% include cite.html id="eurekalert-taurine-2025" ex="funding" %} which weakens the argument that low taurine is a marker of the aging state in humans. The animal intervention data are not affected by this. Whether declining taurine is a driver of human aging, or whether taurine supplementation extends human lifespan, are separate questions the field has not resolved.
+In 2025, a National Institute on Aging analysis challenged the human biomarker claim: in three human cohorts, as well as in monkeys and mice, blood taurine did not fall with age (it rose or stayed unchanged),{% include cite.html id="fernandez-2025" ex="abstract" %}{% include cite.html id="eurekalert-taurine-2025" ex="blsa" %}{% include cite.html id="eurekalert-taurine-2025" ex="funding" %} which weakens the argument that low taurine is a marker of the aging state in humans. The animal intervention data are not affected by this. Whether declining taurine is a driver of human aging, or whether taurine supplementation extends human lifespan, are separate questions the field has not resolved.
 
 ## What is not measured, and what is not asked
 

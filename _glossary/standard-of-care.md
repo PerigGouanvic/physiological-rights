@@ -9,9 +9,9 @@ last_revised: December 2026
 <figcaption>Two different questions. The litigation brief on this resource argues that a physiological-rights claim asks the second.</figcaption>
 </figure>
 
-**In clinical use**, the standard of care is the approach to diagnosis and treatment that the profession accepts as appropriate for a given situation: what guidelines recommend and what a reasonably competent practitioner would ordinarily do{% include cite.html id="moffett-2011" ex="modern" %}. It changes over time, and it differs between countries and between health systems. In trial design the phrase has a narrower use: the treatment a control group receives when a new intervention is compared with current practice.
+**In clinical use**, the standard of care is the approach to diagnosis and treatment that the profession accepts as appropriate for a given situation: frequently put by courts as what a minimally competent practitioner in the same field would do in the same situation with the same resources{% include cite.html id="moffett-2011" ex="modern" %}. It changes over time, and it differs between countries and between health systems. In trial design the phrase has a narrower use: the treatment a control group receives when a new intervention is compared with current practice.
 
-**In law**, it is the benchmark in negligence (malpractice) claims. A claimant generally has to show that the care received fell below the standard and that this caused harm{% include cite.html id="moffett-2011" ex="elements" %}. The exact test varies by jurisdiction{% include cite.html id="moffett-2011" ex="states" %}. A consequence follows: a clinician who acts within the standard is, as a rule, protected, even if the standard itself is outdated or blind to a problem.
+**In law**, it is the benchmark in negligence (malpractice) claims. A claimant generally has to show that the care received fell below the standard and that this caused harm{% include cite.html id="moffett-2011" ex="elements" %}. The exact test varies by jurisdiction{% include cite.html id="moffett-2011" ex="states" %}. A consequence follows: a clinician who acts within the standard is often protected, even if the standard itself is outdated or blind to a problem, although some courts have held a physician liable for not doing what was reasonable beyond the standard.
 
 ### What the resource's pages argue
 

@@ -10,13 +10,13 @@ match: ["prevalence", "incidence", "incidence rates?", "new cases"]
 
 **Prevalence** is the proportion of a population that has a condition at a given time: a stock. **Incidence** is the number of new cases that appear over a period among people who did not have the condition: a flow. The two are linked by duration. A short illness can have a high incidence and a low prevalence; a lasting deficiency accumulates.
 
-Many figures about deficiency on this resource are prevalences, often from cross-sectional surveys (see [observational study](/glossary/observational-study/)). In American women, the prevalence of folate insufficiency **"decreased from 2007-2010 (23.2%) to 2011-2016 (18.6%)"**.{% include cite.html id="pfeiffer-2019" ex="abstract" %} In older people, **"Cross-sectional studies suggest a water-loss dehydration prevalence of 20-30%"**.{% include cite.html id="hooper-2014" ex="abstract" %}
+Many figures about deficiency on this resource are prevalences, often from cross-sectional surveys (see [observational study](/glossary/observational-study/)). In American women aged 12 to 49, the prevalence of folate insufficiency **"decreased from 2007-2010 (23.2%) to 2011-2016 (18.6%)"**.{% include cite.html id="pfeiffer-2019" ex="abstract" %} In older people, **"Cross-sectional studies suggest a water-loss dehydration prevalence of 20-30%"**.{% include cite.html id="hooper-2014" ex="abstract" %}
 
-Trials usually report incidence: how many new events occurred in each group during follow-up. The ATBC trial reported **"a higher incidence of lung cancer among the men who received beta carotene"**.{% include cite.html id="atbc-1994" ex="abstract" %}
+Trials usually report incidence: how many new events occurred in each group during follow-up. The ATBC trial, in male smokers, reported **"a higher incidence of lung cancer among the men who received beta carotene"**.{% include cite.html id="atbc-1994" ex="abstract" %}
 
 ### A prevalence depends on its threshold
 
-A prevalence of deficiency counts the people below a cutoff, so it moves with the cutoff. In one national survey, the share of Americans aged one and over **"at risk of vitamin D deficiency or inadequacy was 5.0% (95% CI: 4.1%, 6.2%) and 18.3% (95% CI: 16.2%, 20.6%)"**, depending on which of the two thresholds is used.{% include cite.html id="herrick-2019" ex="abstract" %} Much of this resource argues about where such thresholds should sit (see [reference range](/glossary/reference-range/)).
+A prevalence of deficiency counts the people below a cutoff, so it moves with the cutoff. In one national survey, the share of Americans aged one and over **"at risk of vitamin D deficiency or inadequacy was 5.0% (95% CI: 4.1%, 6.2%) and 18.3% (95% CI: 16.2%, 20.6%)"**, the first figure for levels below 30 nmol/L and the second for levels of 30 to 49 nmol/L.{% include cite.html id="herrick-2019" ex="abstract" %} Much of this resource argues about where such thresholds should sit (see [reference range](/glossary/reference-range/)).
 
 A falling prevalence can mean fewer new cases, shorter illness, or more deaths. A rising one can mean more screening. The number alone does not say which.
 

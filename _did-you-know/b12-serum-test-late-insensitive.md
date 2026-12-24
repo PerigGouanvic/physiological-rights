@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "The standard serum B12 test is late, insensitive, and unspecific for deficiency"
-short_form: "Total serum B12 is a late, relatively insensitive and unspecific biomarker of deficiency. The functional markers (holotranscobalamin and methylmalonic acid) detect deficiency earlier and more reliably, and they are almost never ordered in first-line workup."
+short_form: "Total serum B12 is a late, relatively insensitive and unspecific biomarker of deficiency. Two other markers (holotranscobalamin and methylmalonic acid) can detect deficiency earlier, and they are almost never ordered in first-line workup."
 tags:
   - b12
   - cobalamin
@@ -14,7 +14,7 @@ description: "Total serum B12 is a late and unspecific biomarker of B12 deficien
 
 # Did you know…
 
-**The standard blood test for vitamin B12 deficiency is a late, relatively insensitive, and unspecific biomarker.** The functional markers that detect deficiency earlier and more reliably exist, are validated, and are almost never ordered in first-line clinical workup.
+**The standard blood test for vitamin B12 deficiency is a late, relatively insensitive, and unspecific biomarker.** Markers that can detect deficiency earlier exist, are validated, and are almost never ordered in first-line clinical workup.
 
 ## The claim, in the reference of laboratory medicine
 

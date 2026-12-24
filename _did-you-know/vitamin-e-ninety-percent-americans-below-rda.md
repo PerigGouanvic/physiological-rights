@@ -14,7 +14,7 @@ description: "Maret Traber of Oregon State University, a member of the Institute
 
 # Did you know…
 
-**More than 90% of Americans do not consume enough vitamin E to meet the estimated average requirement, and the standard blood test does not establish that status is adequate.** The claim comes from Maret Traber, the researcher who helped set the reference in the first place.
+**An estimated more than 90% of Americans do not consume enough vitamin E to meet the estimated average requirement, and the standard blood test does not establish that status is adequate.** The claim comes from Maret Traber, the researcher who helped set the reference in the first place.
 
 ## The claim, in the words of a member of the Institute of Medicine panel
 
@@ -32,7 +32,7 @@ There are eight members of the vitamin E family: four tocopherols (alpha, beta, 
 >
 > — Sen, Khanna & Roy, *Life Sciences*, 2006{% include cite.html id="sen-2006" ex="abstract" %}
 
-Alpha-tocopherol taken alone depletes gamma-tocopherol, whose plasma values fell to 30-50% of baseline in one supplementation study.{% include cite.html id="handelman-1985" ex="abstract" %} And no laboratory in ordinary use measures tocotrienols.
+Alpha-tocopherol taken alone lowers plasma gamma-tocopherol, whose values typically fell to 30-50% of initial ones in eight volunteers given 1200 IU a day for 8 weeks.{% include cite.html id="handelman-1985" ex="abstract" %} And no laboratory in ordinary use measures tocotrienols.
 
 ## What has been explored, and what has not
 

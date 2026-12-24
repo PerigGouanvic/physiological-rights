@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "The chemical imbalance in the pitch was a hoax. The imbalances in the tissue are certain, and treatable."
-short_form: "The chemical imbalance that sold four decades of antidepressants was overturned by a peer-reviewed umbrella review in 2022. The chemical imbalances that actually correlate with depression, anxiety, and bipolar disorder (omega-3, folate, B12, magnesium, vitamin D) are measurable in an ordinary blood draw, correctable with cheap intervention, and never named at the consultation."
+short_form: "The chemical imbalance that sold four decades of antidepressants was overturned by a peer-reviewed umbrella review in 2022. The chemical imbalances that actually correlate with depression (omega-3, folate, B12, magnesium, vitamin D) are measurable in an ordinary blood draw, correctable with cheap intervention, and never named at the consultation."
 tags:
   - depression
   - bipolar
@@ -33,20 +33,20 @@ And more comprehensively:
 >
 > — Moncrieff et al., 2022{% include cite.html id="moncrieff-2023" ex="basis" %}
 
-The review examined every major line of serotonin research (receptor binding studies, receptor gene studies, tryptophan depletion studies, animal studies, and cerebrospinal fluid serotonin metabolite studies) and found none of them supported the causal claim that had, for four decades, justified prescribing tens of millions of doses per day of medications named for the neurotransmitter.
+The review examined every major line of serotonin research (serotonin and its metabolite in blood and cerebrospinal fluid, receptor and transporter binding studies, tryptophan depletion studies, and transporter gene studies) and found none of them supported the causal claim that had, for four decades, justified prescribing tens of millions of doses per day of medications named for the neurotransmitter.
 
 ## The imbalances that are measurable, and are measurably low
 
-Patients with depression, anxiety, and bipolar disorder show a high prevalence of specific nutritional deficits that are directly relevant to mood regulation and are measurable in an ordinary blood draw:
+Depression goes with lower levels of specific nutrients that are directly relevant to mood regulation and are measurable in an ordinary blood draw:
 
-- **Omega-3 fatty acids**: EPA-dominant supplementation produces the strongest and most consistent effect on depression across randomized trials.{% include cite.html id="sublette-2011" ex="abstract" %}
-- **Folate (0.8 mg/day) and vitamin B12 (1 mg/day)**: proposed doses to improve treatment outcome in depression, by way of one-carbon metabolism.{% include cite.html id="coppen-2005" ex="abstract" %}
-- **Magnesium**: in published case histories, 125 to 300 mg with each meal and at bedtime was followed by rapid recovery from major depression, in under seven days.{% include cite.html id="eby-2006" ex="abstract" %} A 1990 open pilot study of nine rapid-cycling bipolar patients found magnesium at least equivalent to lithium in about half of them.{% include cite.html id="chouinard-1990" ex="abstract" %}
-- **Vitamin D**: chronically deficient in the majority of psychiatric inpatients, with documented effect on mood.
+- **Omega-3 fatty acids**: in a meta-analysis of 14 studies, EPA, DHA and total omega-3 levels were lower in depressed patients than in controls.{% include cite.html id="lin-2010" ex="abstract" %} in a meta-analysis of 15 randomized trials, supplements with at least 60% EPA improved depression scores, while those with less EPA did not.{% include cite.html id="sublette-2011" ex="abstract" %}
+- **Folate and vitamin B12**: low status of both has been found in studies of depressed patients. The doses proposed to improve treatment outcome, by way of one-carbon metabolism, are 0.8 mg of folic acid and 1 mg of B12 a day.{% include cite.html id="coppen-2005" ex="abstract" %}
+- **Magnesium**: in a meta-analysis of 11 studies, serum magnesium was lower in depressed patients than in controls, a difference not found in plasma or cerebrospinal fluid.{% include cite.html id="you-2018" ex="abstract" %} In published case histories, 125 to 300 mg with each meal and at bedtime was followed by rapid recovery from major depression, in under seven days.{% include cite.html id="eby-2006" ex="abstract" %} A 1990 open pilot study of nine rapid-cycling bipolar patients found magnesium at least equivalent to lithium in about half of them.{% include cite.html id="chouinard-1990" ex="abstract" %}
+- **Vitamin D**: in a meta-analysis, levels were lower in people with depression than in controls, and in cohort studies the lowest levels went with about twice the risk of depression.{% include cite.html id="anglin-2013" ex="abstract" %}
 
 ## What the psychiatric visit currently produces
 
-A depressed patient in a standard consultation in 2026 receives a diagnostic label, a screening rating scale, and a prescription for a drug named after the neurotransmitter whose alleged imbalance was retired by peer-reviewed umbrella review three years earlier. They do not receive an omega-3 index, a red-cell folate, a holotranscobalamin, a red-cell magnesium, or a serum vitamin D. The chemical imbalance the prescription addresses was not there to begin with.
+A depressed patient in a standard consultation in 2026 receives a diagnostic label, a screening rating scale, and a prescription for a drug named after the neurotransmitter whose alleged imbalance was retired by peer-reviewed umbrella review four years earlier. They do not receive an omega-3 index, a red-cell folate, a holotranscobalamin, a red-cell magnesium, or a serum vitamin D. The chemical imbalance the prescription addresses was not there to begin with.
 
 ---
 

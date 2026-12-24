@@ -23,7 +23,7 @@ title: The Physiological Rights Dispensary
 
 # The Physiological Rights Dispensary
 
-*Three events, one absent institution. The events are historical, or plausibly so. The institution is not.*
+*Three events, one absent institution. Two of the events are historical and one is imagined. The institution does not exist.*
 
 ## Reston in Peking
 
@@ -59,7 +59,7 @@ A Physiological Rights Dispensary is an institution that does three things ordin
 
 Each of these functions is already carried out somewhere in the medical system for someone. What does not currently exist is the institution that carries out all three, for the general population, as a matter of right rather than of privilege or research participation.
 
-The institutional form is not the standalone private clinic, and it is not the branch office of a public health ministry. It is the model universities have used to house their world-class research centers for a century. A center in a major university receives funding from the state and from private philanthropy at once. The state pays the base. The philanthropy sets the direction. Johns Hopkins built its school of public health on Rockefeller money{% include cite.html id="jhsph-wikipedia" ex="founding" %}. MD Anderson opened its doors on Anderson money{% include cite.html id="boutwell-balch-mdanderson" ex="match" %}. The Karolinska concentration of Nobel physiology derives from a similar architecture. Every serious medical research center in the world was seeded, at its origin, by a private gift with a specific direction attached, and was then absorbed into a public system that recognized what the gift had built.
+The institutional form is not the standalone private clinic, and it is not the branch office of a public health ministry. It is the model universities have used to house their world-class research centers for a century. A center in a major university receives funding from the state and from private philanthropy at once. The state pays the base. The philanthropy sets the direction. Johns Hopkins built its school of public health on Rockefeller money{% include cite.html id="jhsph-wikipedia" ex="founding" %}. MD Anderson opened its doors on Anderson money{% include cite.html id="boutwell-balch-mdanderson" ex="match" %}. In both cases a private gift with a specific direction attached helped create the institution, and at MD Anderson it was offered to match the money voted by the legislature.
 
 Suppose the fictional Buffett of the second event, having drawn his own conclusion from his own panel, distributes the physiological-rights component of his estate across a dozen universities on three continents. Each grant funds a physiological-rights unit inside an existing medical school or public-health faculty. Each unit combines a research arm (the panels, the interpretive frameworks, the outcome tracking), a diagnostic arm (the panel administered to the walk-in patient), and a clinical arm (repletion, counseling, follow-up). Each unit trains the next generation of clinicians who will carry the framework outward. Each unit publishes its data.
 
@@ -73,4 +73,4 @@ None of the above requires a new instrument, a new molecule or a scientific brea
 
 The three events in this piece are meant to make the absence of that door concrete rather than abstract. A columnist's operation moved acupuncture through a door that had held for a century, on the weight of a single first-person report from a channel the profession respected. An imagined billionaire's panel could move physiological rights through the door that has held since the reform of medical education at the beginning of the twentieth century, on the same kind of first-person weight, from a channel the profession would find equally hard to dismiss. An orbital photograph gave the planet a face, and the face changed everything the planet could subsequently mean. The complete panel would give the modern body one.
 
-The dispensary can exist tomorrow. The pieces are all in the room. What is missing is the gesture that puts them in the same room.
+The dispensary can exist tomorrow. The pieces all exist. What is missing is the gesture that puts them in the same room.

@@ -13,7 +13,7 @@ match: ["NHANES", "NHANES III", "National Health and Nutrition Examination Surve
 Examples:
 
 - Omega-3: in a cross-sectional NHANES analysis, **"The mean O3I in the United States population ≥20 y was 4.25%"** and **"97.6% of adults had an O3I <8%"**.{% include cite.html id="powers-2026" ex="results" %} (See the [omega-3 page](/rights/omega-3/).)
-- Metformin and B12: **"Biochemical B12 deficiency was present in 5.8% of those with diabetes using metformin compared with 2.4% of those not using metformin (P = 0.0026) and 3.3% of those without diabetes (P = 0.0002)."**{% include cite.html id="reinstatler-2012" ex="abstract" %} (See [Metformin](/drugs/metformin/).)
+- Metformin and B12, in adults aged 50 and over: **"Biochemical B12 deficiency was present in 5.8% of those with diabetes using metformin compared with 2.4% of those not using metformin (P = 0.0026) and 3.3% of those without diabetes (P = 0.0002)."**{% include cite.html id="reinstatler-2012" ex="abstract" %} (See [Metformin](/drugs/metformin/).)
 - Iron: an NHANES analysis notes that the WHO serum ferritin thresholds **"were developed on the basis of expert opinion"**.{% include cite.html id="mei-2021" ex="abstract" %} (See [Iron](/rights/iron/).)
 
 ### What it can and cannot say

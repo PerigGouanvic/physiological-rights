@@ -12,7 +12,7 @@ A **free radical** is a molecule with an unpaired electron, which makes it react
 
 An **antioxidant** neutralises a radical by giving it an electron, and is itself oxidised in the process. To work again it must be restored. This is why antioxidants act as a chain rather than one by one. Vitamin E, which sits in membranes, stops the chain reaction in membrane fats; Buettner notes that **"vitamin C is able to recycle vitamin E"**.{% include cite.html id="buettner-1993" ex="abstract" %} Vitamin C is in turn restored with the help of glutathione, and oxidised glutathione is restored by glutathione reductase, an enzyme that needs riboflavin.
 
-The [glutathione page](/rights/glutathione/) argues from this that adequate glutathione depends on its building blocks and cofactors (cysteine, glycine, selenium, riboflavin), and that a shortage of any one can weaken the whole cycle. Glutathione itself taken by mouth reaches the blood poorly: a 1992 study in humans found that **"the systemic availability of glutathione is negligible in man"**.{% include cite.html id="witschi-1992" ex="abstract" %}
+The [glutathione page](/rights/glutathione/) argues from this that adequate glutathione depends on its building blocks and cofactors (cysteine, glycine, selenium, riboflavin), and that a shortage of any one can weaken the whole cycle. Glutathione itself taken by mouth reaches the blood poorly: a 1992 study of single doses in seven healthy volunteers suggested that **"the systemic availability of glutathione is negligible in man"**.{% include cite.html id="witschi-1992" ex="abstract" %}
 
 ### See also
 - [Right to Adequate Glutathione](/rights/glutathione/)

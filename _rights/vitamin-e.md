@@ -53,7 +53,7 @@ Imagine a household of eight siblings, each with a different talent. Alpha-tocop
 
 Gamma-tocopherol is the quiet sibling with a unique skill the eldest lacks: it neutralises **reactive nitrogen species** (peroxynitrites), toxic molecules that alpha ignores entirely. It is also a natural anti-inflammatory via pathways alpha does not use.{% include cite.html id="jiang-2022" ex="abstract" %}
 
-Tocotrienols are the **acrobats** of the family: more agile, faster, able to reach membrane corners that tocopherols, too rigid, cannot access. Alpha-tocotrienol is the most potent neuroprotector in the entire family: it protects neurons at **nanomolar concentrations**, far lower than any concentration at which alpha-tocopherol has that effect.{% include cite.html id="sen-2000" ex="abstract" %}
+Tocotrienols are the **acrobats** of the family: more agile, faster, able to reach membrane corners that tocopherols, too rigid, cannot access. Alpha-tocotrienol is the most potent neuroprotector in the entire family: it protects cultured neuronal cells at **nanomolar concentrations**, at which alpha-tocopherol does not have that effect.{% include cite.html id="sen-2000" ex="abstract" %}
 
 Medicine and industry decided that only the eldest mattered. By massively supplementing with the eldest, the gamma sibling is actively displaced from the body, driven down to 30–50% of its initial level. And no one measures tocotrienols.{% include cite.html id="handelman-1985" ex="abstract" %}
 
@@ -75,7 +75,7 @@ Swiss chemists synthesised the molecule. The synthetic version (dl-alpha-tocophe
 
 ### 2000: The RDA Set at 15 mg
 
-Maret Traber, a member of the Institute of Medicine panel, contributed to setting the Recommended Dietary Allowance (RDA) at **15 mg/day of alpha-tocopherol**, an amount that over 90% of Americans do not reach through diet alone, as Traber herself later wrote.{% include cite.html id="traber-2014" ex="abstract" %}
+Maret Traber, a member of the Institute of Medicine panel, contributed to setting the Recommended Dietary Allowance (RDA) at **15 mg/day of alpha-tocopherol**, and Traber herself later wrote that over 90% of Americans do not consume enough through diet to meet even the estimated average requirement.{% include cite.html id="traber-2014" ex="abstract" %}
 
 ### 2001–2011: The SELECT Disaster
 
@@ -85,7 +85,7 @@ The trial was stopped early in 2008: no benefit observed. Worse: the extended fo
 
 ### Why SELECT Was Structurally Flawed
 
-The study used the synthetic form (dl-alpha) at a high dose (400 IU), **without gamma-tocopherol, without delta-tocopherol, and without any tocotrienols**. Yet it was already documented since 1985 that alpha-tocopherol supplementation **lowers plasma gamma-tocopherol to 30–50% of its initial level**. And a Johns Hopkins study (Helzlsouer and colleagues, 2000) had shown that men with the highest gamma-tocopherol levels had a **fivefold reduction** in prostate cancer risk, and that the protective associations of selenium and alpha-tocopherol appeared only when gamma-tocopherol was also high.{% include cite.html id="handelman-1985" ex="abstract" %}{% include cite.html id="helzlsouer-2000" ex="abstract" %}
+The study used the synthetic form (dl-alpha) at a high dose (400 IU), **without gamma-tocopherol, without delta-tocopherol, and without any tocotrienols**. Yet it was already documented since 1985 that alpha-tocopherol supplementation at 1,200 IU per day **lowers plasma gamma-tocopherol to 30–50% of its initial level**. And a Johns Hopkins study (Helzlsouer and colleagues, 2000) had shown that men with the highest gamma-tocopherol levels had a **fivefold reduction** in prostate cancer risk, and that the protective associations of selenium and alpha-tocopherol reached statistical significance only when gamma-tocopherol was also high.{% include cite.html id="handelman-1985" ex="abstract" %}{% include cite.html id="helzlsouer-2000" ex="abstract" %}
 
 The Johns Hopkins authors had drawn the conclusion themselves, in 2000, before SELECT began enrolling: *"The use of combined alpha- and gamma- tocopherol supplements should be considered in upcoming prostate cancer prevention trials."*{% include cite.html id="helzlsouer-2000" ex="abstract" %}
 
@@ -115,7 +115,7 @@ The standard references maintain that clinical vitamin E deficiency is "rare" in
 
 ### The Conceptual Gap
 
-1. **The definition of "deficiency" is too narrow.** The clinical deficiency threshold (< 5 mcg/mL or < 12 µmol/L) captures only frank cases with manifest neuropathy and haemolysis. The adequacy threshold (30 µmol/L), associated with lowest mortality risk in the ATBC study, is much higher, and most of the population sits between the two, deficient by the adequacy threshold, in a zone that nobody monitors.{% include cite.html id="mcburney-2015" ex="abstract" %}{% include cite.html id="wright-2006" ex="abstract" %}
+1. **The definition of "deficiency" is too narrow.** The clinical deficiency threshold (< 5 mcg/mL or < 12 µmol/L) captures only frank cases with manifest neuropathy and haemolysis. The adequacy threshold (30 µmol/L), associated with lowest mortality risk in older male smokers in the ATBC study, is much higher, and most of the population sits between the two, deficient by the adequacy threshold, in a zone that nobody monitors.{% include cite.html id="mcburney-2015" ex="abstract" %}{% include cite.html id="wright-2006" ex="abstract" %}
 
 2. **Only alpha-tocopherol is measured.** No population survey measures gamma-tocopherol, delta-tocopherol, or any tocotrienol. "Vitamin E deficiency" as defined structurally excludes any deficiency in the other seven members of the family.
 
@@ -129,8 +129,8 @@ The standard references maintain that clinical vitamin E deficiency is "rare" in
 
 The standard test, serum alpha-tocopherol measurement, has serious limitations known since the 1980s:{% include cite.html id="thurnham-1986" ex="abstract" %}
 
-- **Blood lipids** (cholesterol, triglycerides) carry alpha-tocopherol. When lipids rise (with age, obesity, dyslipidaemias), serum alpha-tocopherol rises artificially **without tissues receiving more**.{% include cite.html id="traber-2014" ex="assessment" %}
-- The **alpha-tocopherol/total lipid ratio** (deficiency threshold: < 0.8 mg/g total lipids) must be used for reliable assessment. When applied in one laboratory series, **47% of "low" results proved normal and 58% of "high" results proved normal or low**: among results that fall outside the reference range, the raw test is wrong about half the time.{% include cite.html id="winbauer-1999" ex="abstract" %}{% include cite.html id="thurnham-1986" ex="abstract" %}
+- **Blood lipids** (cholesterol, triglycerides) carry alpha-tocopherol. When lipids rise (with age, obesity, dyslipidaemias), serum alpha-tocopherol rises artificially **without tissues necessarily receiving more**.{% include cite.html id="traber-2014" ex="assessment" %}
+- The **alpha-tocopherol/total lipid ratio** (deficiency threshold: < 0.8 mg/g total lipids) must be used for reliable assessment. When a ratio to cholesterol plus triglycerides was applied in one laboratory series, **47% of "low" results proved normal and 58% of "high" results proved normal or low**: among results that fall outside the reference range, the raw test is wrong about half the time.{% include cite.html id="winbauer-1999" ex="abstract" %}{% include cite.html id="thurnham-1986" ex="abstract" %}
 - This corrected ratio is rarely calculated in routine clinical practice.
 
 ### What Is Not Measured At All
@@ -161,7 +161,7 @@ As with thiamine (SLC19A2/A3) and riboflavin (SLC52A2/A3) transporters, heterozy
 
 ### Unique Properties, Ignored by Guidelines
 
-Gamma-tocopherol (γ-T) is the **dominant form of vitamin E in the Western diet**, abundant in soybean, corn, and canola oils and in nuts. Paradoxically, it is the least abundant form in blood, because hepatic α-TTP eliminates it in favour of alpha.{% include cite.html id="jiang-2001" ex="abstract" %}{% include cite.html id="jiang-2022" ex="abstract" %}
+Gamma-tocopherol (γ-T) is the **dominant form of vitamin E in the US diet**, abundant in soybean, corn, and canola oils and in nuts. Paradoxically, it comes only second to alpha in blood, because hepatic α-TTP favours alpha and gamma is more extensively metabolised.{% include cite.html id="jiang-2001" ex="abstract" %}{% include cite.html id="jiang-2022" ex="abstract" %}
 
 Its specific properties, absent in alpha-tocopherol:
 - **Neutralisation of reactive nitrogen species (RNS)**: peroxynitrites, implicated in cardiovascular, neurodegenerative, and cancerous diseases, are trapped by gamma-T but not by alpha-T{% include cite.html id="jiang-2022" ex="abstract" %}
@@ -185,10 +185,10 @@ Millions of people taking an "alpha-tocopherol only" vitamin E supplement are **
 
 The work of **Professor Chandan K. Sen** (then at Ohio State University) demonstrated from 2000 that alpha-tocotrienol is the **most potent neuroprotector in the entire vitamin E family**. His findings include:{% include cite.html id="sen-2000" ex="abstract" %}{% include cite.html id="sen-2006" ex="abstract" %}
 
-- Protection against glutamate neurotoxicity at **nanomolar concentrations**, far below those required for tocopherols{% include cite.html id="sen-2000" ex="abstract" %}
+- Protection of cultured neuronal cells against glutamate neurotoxicity at **nanomolar concentrations**, at which alpha-tocopherol does not protect{% include cite.html id="sen-2000" ex="abstract" %}
 - Inhibition of **12-lipoxygenase** and **c-Src kinase** in neurons: mechanisms entirely distinct from classical antioxidation{% include cite.html id="khanna-2003" ex="abstract" %}{% include cite.html id="sen-2000" ex="abstract" %}
 - In a canine stroke model, prophylactically administered tocotrienols **significantly reduced brain lesion volume** and improved cerebral collateral circulation (arteriogenesis){% include cite.html id="rink-2011" ex="abstract" %}
-- Activation of the MRP1 gene, which eliminates intracellular oxidised glutathione, a toxin that accumulates during stroke and triggers cell death{% include cite.html id="park-2011" ex="abstract" %}
+- In mice, activation of the MRP1 gene, which eliminates intracellular oxidised glutathione, a toxin that accumulates during stroke and triggers cell death{% include cite.html id="park-2011" ex="abstract" %}
 
 ### The Clinical Trial on White Matter Lesions
 
@@ -206,7 +206,7 @@ Tocotrienols, particularly **delta-tocotrienol**, inhibit the proliferation of b
 
 ### Cardiovascular Effects
 
-Tocotrienols inhibit **HMG-CoA reductase** (the statin target enzyme) by a distinct post-transcriptional mechanism, reducing hepatic cholesterol synthesis without statins' muscular side effects. They are also cardioprotective against ischaemia-reperfusion and possess antiplatelet properties.{% include cite.html id="ramanathan-2018" ex="hmg" %}
+Tocotrienols inhibit **HMG-CoA reductase** (the statin target enzyme) by a distinct post-transcriptional mechanism, reducing hepatic cholesterol synthesis, with no major side effects described. They have also been reported to be cardioprotective in cell culture, animal and human studies.{% include cite.html id="ramanathan-2018" ex="hmg" %}
 
 ---
 
@@ -219,10 +219,10 @@ Tocotrienols inhibit **HMG-CoA reductase** (the statin target enzyme) by a disti
 Most supplements contain **dl-alpha-tocopheryl acetate**: synthetic form (8 stereoisomers, only four maintained in the body), alpha only (excluding gamma, delta, and all tocotrienols), and in acetate form (requiring intestinal conversion to become active). Taking this supplement is like hiring an orchestra of 8 musicians where 4 barely play.{% include cite.html id="ods-vitamin-e" ex="stereoisomers" %}{% include cite.html id="lpi-vitamin-e" ex="forms" %}
 
 **Layer 3: The right supplement sabotages another family member.**
-Even natural d-alpha-tocopherol, taken alone at high dose, **depletes gamma-tocopherol**, depriving the body of unique anti-inflammatory and anticancer properties.{% include cite.html id="handelman-1985" ex="abstract" %}
+Alpha-tocopherol taken alone at high dose (1,200 IU of the synthetic form in the 1985 trial) **depletes gamma-tocopherol**, depriving the body of unique anti-inflammatory and anticancer properties.{% include cite.html id="handelman-1985" ex="abstract" %}
 
 **Layer 4: The studies that "proved" it didn't work tested the wrong molecule.**
-SELECT used the synthetic form, at high dose, without gamma, without tocotrienols, and concluded that "vitamin E increases prostate cancer." This conclusion has become medical dogma.{% include cite.html id="klein-2011-select" ex="abstract" %}
+SELECT used the synthetic form, at high dose, without gamma, without tocotrienols, and concluded that "dietary supplementation with vitamin E significantly increased the risk of prostate cancer among healthy men." This conclusion has become medical dogma.{% include cite.html id="klein-2011-select" ex="abstract" %}
 
 **Layer 5: Tests measure only one eighth of the family.**
 Standard serum testing measures only alpha-tocopherol, is distorted by blood lipids, does not reflect tissue stores, and has no validated functional marker.{% include cite.html id="traber-2014" ex="assessment" %}
@@ -236,7 +236,7 @@ RDAs are expressed solely in mg of alpha-tocopherol. Tocotrienols, gamma- and de
 
 **Dr Maret G. Traber** (Linus Pauling Institute, Oregon State University): biochemist trained at UC Berkeley, she developed stable isotope methods to assess vitamin E status in humans. A member of the Institute of Medicine panel that set the RDA in 2000, she demonstrated with a zebrafish model that vitamin E is **critical for brain and spinal cord formation**.{% include cite.html id="traber-2014" ex="abstract" %}
 
-**Dr Barrie Tan, PhD** (formerly University of Massachusetts; co-founder of American River Nutrition): a leading developer of tocotrienol extraction, with an evident commercial stake in the field. He discovered and developed the commercial extraction of tocotrienols from three plant sources: palm oil (1992), rice bran (1998), and **annatto/achiote** (2002),{% include cite.html id="benson-2019-tan" ex="discoveries,affiliation" %} the only known natural source of **tocotrienols without alpha-tocopherol**.{% include cite.html id="hansen-2015" ex="abstract" %} His product DeltaGold® (pure annatto delta- and gamma-tocotrienols) represents the first formulation allowing tocotrienol supplementation without alpha-tocopherol interference.{% include cite.html id="shen-2018-annatto" ex="deltagold" %}
+**Dr Barrie Tan, PhD** (formerly University of Massachusetts; founder of American River Nutrition): a leading developer of tocotrienol extraction, with an evident commercial stake in the field. He discovered and developed the commercial extraction of tocotrienols from three plant sources: palm oil (1992), rice bran (1998), and **annatto/achiote** (2002),{% include cite.html id="benson-2019-tan" ex="discoveries,affiliation" %} the only known natural source of **tocotrienols without alpha-tocopherol**.{% include cite.html id="hansen-2015" ex="abstract" %} His product DeltaGold® (an annatto extract of delta- and gamma-tocotrienols) allows tocotrienol supplementation without alpha-tocopherol interference.{% include cite.html id="shen-2018-annatto" ex="deltagold" %}
 
 **Prof. Chandan K. Sen, PhD** (formerly Ohio State University): his laboratory discovered in 2000 the neuroprotective capacity of alpha-tocotrienol at nanomolar concentrations. His work demonstrated three distinct mechanisms by which tocotrienols protect the brain against stroke. His group has pursued clinical studies in people at risk of stroke.{% include cite.html id="sen-2000" ex="abstract" %}{% include cite.html id="rink-2011" ex="abstract" %}{% include cite.html id="park-2011" ex="abstract" %}
 
@@ -265,13 +265,13 @@ RDAs are expressed solely in mg of alpha-tocopherol. Tocotrienols, gamma- and de
 - Request a **lipid-corrected** serum measurement (α-T/cholesterol+triglycerides ratio) rather than the raw figure
 - Choose supplements containing a **full spectrum**: natural mixed tocopherols (d-alpha, gamma, delta) **and** tocotrienols
 - Avoid isolated synthetic alpha-tocopherol supplements (dl-alpha)
-- For specific neuroprotection: consider pure annatto tocotrienols (delta + gamma-T3, without alpha-tocopherol){% include cite.html id="hansen-2015" ex="abstract" %}{% include cite.html id="shen-2018-annatto" ex="deltagold" %}{% include cite.html id="nakaso-2016" ex="abstract" %}
+- For specific neuroprotection: consider pure annatto tocotrienols (delta + gamma-T3, without alpha-tocopherol ; neuroprotection shown for delta-tocotrienol in a mouse model){% include cite.html id="hansen-2015" ex="abstract" %}{% include cite.html id="shen-2018-annatto" ex="deltagold" %}{% include cite.html id="nakaso-2016" ex="abstract" %}
 - Food sources rich in full spectrum: wheat germ (tocopherols), red palm oil (tocotrienols), rice bran (mixed), varied nuts and seeds
 
 **For medicine:**
 - Integrate gamma-tocopherol measurement in nutritional panels, at minimum for patients at cardiovascular and oncological risk
 - Recognise that SELECT results apply only to isolated synthetic alpha-tocopherol, not to "vitamin E" as a family
-- Consider tocotrienols as potential prophylactic agents in high-risk stroke patients (post-TIA){% include cite.html id="gopalan-2014" ex="abstract" %}
+- Consider tocotrienols as potential prophylactic agents in adults with cardiovascular risk factors and white matter lesions{% include cite.html id="gopalan-2014" ex="abstract" %}
 
 **For health authorities:**
 - Revise RDAs to include recommendations for non-alpha forms, particularly gamma-tocopherol and tocotrienols

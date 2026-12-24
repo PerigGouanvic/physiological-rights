@@ -85,7 +85,7 @@ Insulin resistance is diagnosed, when it is diagnosed at all, only after it has 
 
 ### What triglycerides and HDL can tell in the meantime
 
-For a person whose ordinary panel does not include insulin, the **triglyceride-to-HDL ratio** provides a practical proxy, as do triglycerides alone. In overweight adults without diabetes, the optimal cut-point was **3.0** in conventional US units (mg/dL), given as **1.8** in SI units, with a sensitivity of 64 % and a specificity of 68 %{% include cite.html id="mclaughlin-2003" ex="abstract" %}. The proxy is not universal: in African Americans the ratio did not identify insulin resistance, where fasting insulin did{% include cite.html id="sumner-2005" ex="abstract" %}. This is not a substitute for a fasting insulin, only what a person can extract from the panel they are already given.
+For a person whose ordinary panel does not include insulin, the **triglyceride-to-HDL ratio** provides a practical proxy, as do triglycerides alone. In overweight adults without diabetes, the best cut-point was **3.0** with both values in mg/dL, about **1.3** with both in mmol/L (the article's abstract prints 1.8, which does not match the conversion), with a sensitivity of 64 % and a specificity of 68 %{% include cite.html id="mclaughlin-2003" ex="abstract" %}. The proxy is not universal: in African Americans the ratio did not identify insulin resistance, where fasting insulin did{% include cite.html id="sumner-2005" ex="abstract" %}. This is not a substitute for a fasting insulin, only what a person can extract from the panel they are already given.
 
 ---
 
@@ -202,8 +202,8 @@ Naming a pathology whose central variable is not measured is possible in medicin
 - **2000** — CESCR General Comment 14 on the right to health.
 - **2008** — Joseph R. Kraft: *Diabetes Epidemic and You*, popular summary of thirty years of data.
 - **2020** — Benjamin Bikman: *Why We Get Sick*, mainstream synthesis.
-- **2024** — Continuous glucose monitors released over-the-counter in the United States (Stelo, Lingo){% include cite.html id="fda-stelo-2024" ex="otc" %}.
 - **2021** — The US Preventive Services Task Force lists the screening tests for prediabetes and type 2 diabetes: fasting glucose, HbA1c, oral glucose tolerance. Fasting insulin is not among them{% include cite.html id="uspstf-prediabetes-web" ex="tests" %}.
+- **2024** — Continuous glucose monitors released over-the-counter in the United States (Stelo, Lingo){% include cite.html id="fda-stelo-2024" ex="otc" %}.
 
 ---
 

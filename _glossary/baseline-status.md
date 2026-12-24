@@ -17,7 +17,7 @@ An example the [vitamin D page](/rights/vitamin-d/) examines: in VITAL, **"the m
 
 ### What the data show, and where they disagree
 
-In respiratory infections, an individual-participant meta-analysis found protection **"stronger in those with baseline 25-hydroxyvitamin D levels <25 nmol/L"**.{% include cite.html id="martineau-2017" ex="abstract" %} A later meta-analysis found no significant effect **"for any of the subgroups defined by baseline 25(OH)D concentration"**.{% include cite.html id="jolliffe-2021" ex="abstract" %} The rule follows from the shape of the curve; whether a given dataset shows it depends on how the trials were built (see [subgroup analysis](/glossary/subgroup-analysis/)). The [omega-3 page](/rights/omega-3/) makes the same argument about the Omega-3 Index.
+In respiratory infections, an individual-participant meta-analysis found, among people given daily or weekly doses without boluses, protection **"stronger in those with baseline 25-hydroxyvitamin D levels <25 nmol/L"**.{% include cite.html id="martineau-2017" ex="abstract" %} A later meta-analysis found no significant effect **"for any of the subgroups defined by baseline 25(OH)D concentration"**.{% include cite.html id="jolliffe-2021" ex="abstract" %} The rule follows from the shape of the curve; whether a given dataset shows it depends on how the trials were built (see [subgroup analysis](/glossary/subgroup-analysis/)). The [omega-3 page](/rights/omega-3/) makes the same argument about the Omega-3 Index.
 
 ### See also
 - [Vitamin D](/rights/vitamin-d/)

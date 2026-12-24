@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Thiamine deficiency is not a disease of the past — it is hiding in plain sight"
-short_form: "Thiamine deficiency is not a disease of the tropics or of alcoholism. It affects psychiatric patients, pregnant women, emergency department patients, diabetics, the elderly, dialysis patients, and children raised on ultra-processed food. No developed country has current data on how prevalent it is, because thiamine is not being measured."
+short_form: "Thiamine deficiency is not a disease of the tropics or of alcoholism. It affects psychiatric patients, pregnant women, emergency department patients, diabetics, the elderly, dialysis patients, and children raised on ultra-processed food. The United States has no current data on how prevalent it is, because thiamine is not being measured."
 tags:
   - thiamine
   - b1
@@ -14,17 +14,17 @@ description: "A 2021 review in the journal Nutrients titled 'Hiding in Plain Sig
 
 # Did you know…
 
-**Thiamine deficiency is not a disease of the past, of the tropics, or of alcoholism.** It is documented in psychiatric patients, pregnant women, emergency department patients, obese individuals, dialysis patients, heart failure patients on diuretics, the elderly, people with chronic illness, and children raised on ultra-processed products. And no developed country has current data on how prevalent it actually is, because thiamine is almost never measured.
+**Thiamine deficiency is not a disease of the past, of the tropics, or of alcoholism.** It is documented in psychiatric patients, pregnant women, emergency department patients, obese individuals, dialysis patients, heart failure patients on diuretics, the elderly, people with chronic illness, and children raised on ultra-processed products. And the United States, for one, has no current data on how prevalent it is, because thiamine is almost never measured.
 
 ## The claim, in the words of a Nutrients review
 
-A 2021 review by Chandler Marrs and Derrick Lonsdale is titled *"Hiding in Plain Sight: Modern Thiamine Deficiency."* Its opening premise:
+A 2021 review by Chandler Marrs and Derrick Lonsdale is titled *"Hiding in Plain Sight: Modern Thiamine Deficiency."* On the general population, it states:
 
-> *"TD is believed to be rare in developed, food-secure countries. [...] As a result of this perception, thiamine is not consistently assessed in healthcare practice or in the nutritional surveys that guide policy."*
+> *"TD is believed to be rare in developed, food-secure countries, except in certain populations or medical situations. As a result of this perception, thiamine is not consistently assessed in healthcare practice or in the nutritional surveys that guide policy."*
 >
 > — Marrs & Lonsdale, 2021{% include cite.html id="marrs-lonsdale-2021" ex="rare" %}
 
-Another review of the same year (Gomes and colleagues), having examined the case literature, concluded on the population question:
+Another review of the same year (Gomes and colleagues), having collected 81 adult cases from 17 reports, concluded:
 
 > *"The number and variety of symptomatic thiamine-deficient adults identified in this review demonstrates that thiamine deficiency is not exclusive to LMICs and, in high-income settings, is not exclusive to alcoholic patients."*
 >

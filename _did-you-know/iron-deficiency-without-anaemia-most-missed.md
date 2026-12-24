@@ -24,9 +24,9 @@ Michael Auerbach has treated patients with intravenous iron in Baltimore across 
 >
 > — Michael Auerbach & John W. Adamson, *American Journal of Hematology*, 2016{% include cite.html id="auerbach-adamson-2016" ex="abstract" %}
 
-The *Lancet* seminar on iron deficiency says the same in five words of its own: impairments "can occur in the absence of anaemia."{% include cite.html id="pasricha-2021" ex="abstract" %}
+The *Lancet* seminar on iron deficiency says the same: clinical and functional impairments "can occur in the absence of anaemia."{% include cite.html id="pasricha-2021" ex="abstract" %}
 
-In randomised trials of non-anaemic women with low ferritin, fatigue fell more with iron than with placebo, most clearly in those whose ferritin was lowest.{% include cite.html id="verdon-2003" ex="abstract" %}{% include cite.html id="vaucher-2012" ex="abstract" %}{% include cite.html id="krayenbuehl-2011" ex="abstract" %}
+In randomised trials of non-anaemic women with unexplained fatigue, fatigue fell more with iron than with placebo in those with low or borderline ferritin; in the intravenous trial the difference was not significant overall and was found with ferritin of 15 ng/mL or less.{% include cite.html id="verdon-2003" ex="abstract" %}{% include cite.html id="vaucher-2012" ex="abstract" %}{% include cite.html id="krayenbuehl-2011" ex="abstract" %}
 
 ## What the woman receives instead
 
@@ -34,7 +34,7 @@ A menstruating woman with symptomatic iron deficiency without anaemia typically 
 
 ## The reference range is calibrated on a depleted population
 
-Reference ranges reflect the statistical distribution of the sampled population. The WHO's own threshold of 15 μg/L for women was, in the words of CDC scientists, "developed on the basis of expert opinion"; their physiological analysis of NHANES data puts the point where iron-deficient erythropoiesis begins at about 25 μg/L.{% include cite.html id="mei-2021" ex="abstract" %} The patient told she is "normal" learns, in that moment, only that she resembles her equally depleted neighbours.
+Reference ranges reflect the statistical distribution of the sampled population. The WHO's own threshold of 15 μg/L for women was, in the words of CDC scientists, "developed on the basis of expert opinion"; their physiological analysis of NHANES data puts the point where iron-deficient erythropoiesis begins in non-pregnant women aged 15 to 49 at about 25 μg/L.{% include cite.html id="mei-2021" ex="abstract" %} The patient told she is "normal" learns, in that moment, only that she resembles her equally depleted neighbours.
 
 ---
 

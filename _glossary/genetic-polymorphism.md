@@ -14,7 +14,7 @@ Most polymorphisms have no visible effect. Some change an enzyme so that it work
 
 The best-known case on this resource is **MTHFR 677C>T**, a variant of the enzyme that makes the active form of folate. A US medical genetics summary estimates that **"more than 25% of Hispanics and around 10-15% of North America Caucasians"** are homozygous.{% include cite.html id="medline-mthfr" ex="abstract" %} The enzyme needs riboflavin. In a trial of riboflavin, homocysteine **"responded only in the TT group"**, and **"markedly so (by 40%) in those with lower riboflavin status"**.{% include cite.html id="mcnulty-2006" ex="abstract" %}
 
-Choline shows the same pattern. In a study of the human choline requirement, **"18 of 23 carriers"** of one common variant developed organ dysfunction,{% include cite.html id="dacosta-2006" ex="abstract" %} and the [choline page](/rights/choline/) argues that a single recommended intake for everyone cannot reflect requirements that vary this much between people.
+Choline shows the same pattern. In a study in which people were fed a diet low in choline, **"18 of 23 carriers"** of one common variant developed organ dysfunction,{% include cite.html id="dacosta-2006" ex="abstract" %} and the [choline page](/rights/choline/) argues that a single recommended intake for everyone cannot reflect requirements that vary this much between people.
 
 ### See also
 - [Right to Adequate Riboflavin (Vitamin B2) Status](/rights/riboflavin-b2/)

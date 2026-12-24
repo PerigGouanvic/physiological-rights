@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Human biology evolved on far more potassium than sodium. Modern diets have inverted the ratio."
-short_form: "Before agriculture, humans consumed more than four times the potassium of a modern diet, and far more potassium than sodium. Every homeostatic mechanism we possess for sodium and potassium is calibrated to that supply. Modern intakes have inverted it, and three decades of dietary guidance have not moved the median."
+short_form: "Before agriculture, humans consumed more than four times the potassium of a modern diet, and far more potassium than sodium. Every homeostatic mechanism we possess for sodium and potassium is calibrated to that supply. Modern intakes have inverted it, and dietary guidance has not moved the average since the mid-1990s."
 tags:
   - potassium
   - sodium
@@ -14,15 +14,15 @@ description: "Before agriculture, human diets delivered far more potassium and f
 
 # Did you know…
 
-**Before agriculture, human diets delivered many times the potassium of modern ones.** Sebastian and colleagues, reconstructing 159 Stone Age diets, put intake at about 400 mEq, some 15 grams per day.{% include cite.html id="sebastian-2006" ex="abstract" %} Frassetto, Sebastian and colleagues describe what followed agriculture as an inversion of the potassium-to-sodium ratio.{% include cite.html id="frassetto-2001" ex="abstract" %} Human kidneys and vascular biology evolved under the ancestral supply. Every homeostatic mechanism we possess for sodium and potassium is calibrated to it. Three decades of dietary guidance have not moved the median.
+**Before agriculture, human diets delivered many times the potassium of modern ones.** Sebastian and colleagues, reconstructing 159 Stone Age diets, put intake at about 400 mEq, some 15 grams per day.{% include cite.html id="sebastian-2006" ex="abstract" %} Frassetto, Sebastian and colleagues describe what followed agriculture as an inversion of the potassium-to-sodium ratio.{% include cite.html id="frassetto-2001" ex="abstract" %} Human kidneys and vascular biology evolved under the ancestral supply. Every homeostatic mechanism we possess for sodium and potassium is calibrated to it. Dietary guidance has not moved the average since the mid-1990s.
 
 ## The claim, in the reference of population physiology
 
-The largest and most-cited multi-population study on the sodium-potassium-blood-pressure relationship is INTERSALT (Intersalt Cooperative Research Group, 1988), covering 10,079 participants in 52 centres. Four remote populations (Yanomami, Xingu, rural Kenya, Papua New Guinea highlands) showed low blood pressure and little or no rise with age.{% include cite.html id="intersalt-1988" ex="abstract" %} That finding is a physiological demonstration that the vascular disease of ageing is not universal to the species but a specific response to a specific diet.
+The largest and most-cited multi-population study on the sodium-potassium-blood-pressure relationship is INTERSALT (Intersalt Cooperative Research Group, 1988), covering 10,079 participants in 52 centres. Four remote populations (Yanomami, Xingu, rural Kenya, Papua New Guinea highlands) showed very low sodium excretion, low blood pressure and little or no rise with age, while across centres potassium excretion had no consistent association with blood pressure.{% include cite.html id="intersalt-1988" ex="abstract" %} That finding is a physiological demonstration that the vascular disease of ageing is not universal to the species but a specific response to a specific diet.
 
 ## The recent authoritative call
 
-Filippini and colleagues, in the *Journal of the American Heart Association* in 2020, restated the case that four decades of ignored evidence had not translated into practice:
+Filippini and colleagues, pooling 32 randomized trials of potassium and blood pressure in the *Journal of the American Heart Association* in 2020, found that the benefit weakened and then reversed at high doses, and wrote that their findings underscore:
 
 > *"[...] the need to carefully address and manage potassium intake within comprehensive efforts to prevent CVD in both the general population and high-risk subgroups."*
 >

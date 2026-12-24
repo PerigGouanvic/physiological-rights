@@ -27,7 +27,7 @@ title: Right to Adequate Omega-3 Status (EPA/DHA)
 
 Each of your 37 trillion cells is surrounded by a membrane, a **living, liquid, dynamic film** whose fluidity depends directly on its fatty acid composition. Long-chain omega-3 fatty acids (EPA and DHA) are curved, flexible molecules. Incorporated into membranes, they ensure that receptors move correctly within them, that ion channels open and close at the right moment, that chemical signals pass with fidelity. A membrane poor in omega-3 is like a window whose mechanism is rusting: it can still open, but with delay, incompletely, at an angle.{% include cite.html id="peet-stokes-2005" ex="abstract" %}
 
-The second role of omega-3 is that of **inflammation diplomat**. From EPA and DHA, the body manufactures molecules called **resolvins, protectins, and maresins**: specialised pro-resolving mediators. These molecules do not inhibit inflammation as a classical anti-inflammatory would: they **actively signal the end of hostilities**, order the clearance of cellular debris, and organise tissue repair. Without them, inflammation resolves incompletely, and becomes chronic.{% include cite.html id="moro-2016" ex="abstract" %}
+The second role of omega-3 is that of **inflammation diplomat**. From EPA and DHA, the body manufactures molecules called **resolvins, protectins, and maresins**: specialised pro-resolving mediators. These molecules do not inhibit inflammation as a classical anti-inflammatory would: they **actively signal the end of hostilities**, order the clearance of cellular debris, and organise tissue repair. They are thought to facilitate the resolving phase of acute inflammation.{% include cite.html id="moro-2016" ex="abstract" %}
 
 ---
 
@@ -52,16 +52,16 @@ The plant industry's argument is that since ALA is the "precursor" of EPA and DH
 
 Reviews from three decades agree on the pattern: conversion to EPA is restricted, conversion to DHA is severely restricted, and women convert better than men.{% include cite.html id="gerster-1998" ex="abstract" %}{% include cite.html id="arterburn-2006" ex="abstract" %}{% include cite.html id="baker-2016" ex="abstract" %}{% include cite.html id="burdge-calder-2005" ex="abstract" %}
 
-For an adult man, at the conversion rates measured in tracer studies, 5 g of ALA (about 10 g of flaxseed oil) yields at most a few milligrams of DHA. The brain itself turns over only about 4 mg of DHA a day, with a half-life of some two and a half years,{% include cite.html id="umhau-2009" ex="abstract" %} so the issue is not the brain's daily ration but the stock built over years in every membrane: in feeding studies, ALA does not raise plasma DHA at all.{% include cite.html id="arterburn-2006" ex="abstract" %} An older review found conversion cut by 40 to 50% on a diet rich in omega-6,{% include cite.html id="gerster-1998" ex="abstract" %} the defining characteristic of the Western diet.
+For an adult man, estimates of the conversion of ALA to DHA in tracer studies run from undetectable to a few percent. The brain itself turns over only about 4 mg of DHA a day, with a half-life of some two and a half years,{% include cite.html id="umhau-2009" ex="abstract" %} so the issue is not the brain's daily ration but the stock built over years in every membrane: in feeding studies, ALA does not appreciably raise plasma DHA.{% include cite.html id="arterburn-2006" ex="abstract" %} An older review found conversion cut by 40 to 50% on a diet rich in omega-6,{% include cite.html id="gerster-1998" ex="abstract" %} the defining characteristic of the Western diet.
 
-The newest data complicate the picture. In the NuEva study (2025), 3 g a day of ALA from flaxseed oil for nine months, on top of nutrient-optimised menus, raised red-cell EPA by 27 to 41% and **DHA by 13 to 26%** in omnivores, flexitarians, vegetarians and vegans alike; the gain was largest in those who started lowest, and, against the older review, did not depend on linoleic acid intake.{% include cite.html id="frontiers-2025-flax" ex="results" %} A planned, supplemented plant diet can move DHA. An unplanned one, or a label that says "omega-3" on a biscuit, is another matter.
+The newest data complicate the picture. In the NuEva study (2025), at least 3 g a day of ALA (4.6 to 5.8 g on average) with flaxseed oil for nine months, on top of nutrient-optimised menus, raised red-cell EPA by 27 to 41% and **DHA by 13 to 26%** in omnivores, flexitarians, vegetarians and vegans alike; the gain was largest in those who started lowest, and, against the older review, did not depend on linoleic acid intake.{% include cite.html id="frontiers-2025-flax" ex="results" %} A planned, supplemented plant diet can move DHA. An unplanned one, or a label that says "omega-3" on a biscuit, is another matter.
 
 **What the industry does:**
 - Labels products "rich in omega-3" as soon as they contain ALA (flaxseed oil added to cereals, omega-3 in vegan biscuits)
 - Uses the term "omega-3" generically, without distinguishing ALA, EPA, and DHA
 - Promotes vegan diets as nutritionally complete for omega-3 without supplementation
 
-Result: millions of people (vegetarians, vegans, consumers of "omega-3-enriched" plant foods) believe themselves protected while they may be in **chronic functional deficiency in DHA and EPA**.{% include cite.html id="baker-2016" ex="abstract" %}
+Vegetarians, vegans and consumers of "omega-3-enriched" plant foods may believe themselves protected, although the conversion of plant omega-3 to DHA is limited in most humans.{% include cite.html id="baker-2016" ex="abstract" %}
 
 ---
 
@@ -77,7 +77,7 @@ The typical institutional response (Health Canada, the FDA, the WHO) consists of
 
 ### What these recommendations avoid saying
 
-Health Canada's own 2007 assessment notes *"limited experimental studies suggesting that the nutritional benefits of selenium and omega 3 fatty acids, both commonly found in fish and/or marine mammals, might counteract the adverse effects of methylmercury to some degree."*{% include cite.html id="health-canada-2007" ex="counteract" %} Yet consumption recommendations remain constructed on **risk alone**.
+Health Canada's own 2007 assessment notes *"limited experimental studies suggesting that the nutritional benefits of selenium and omega 3 fatty acids, both commonly found in fish and/or marine mammals, might counteract the adverse effects of methylmercury to some degree."*{% include cite.html id="health-canada-2007" ex="counteract" %} The same passage adds that the animal work on selenium used high doses and that its significance for human diets is not clear. Yet consumption recommendations remain constructed on **risk alone**.
 
 An analysis published in *Environmental Health Perspectives* (2011) is direct:
 
@@ -98,7 +98,7 @@ Fish do not *produce* omega-3. They **accumulate** them by eating marine microal
 Marine microalgae (notably *Schizochytrium*, *Nannochloropsis*, *Isochrysis*, and *Phaeodactylum*) can be cultivated in **closed bioreactors**, in sterile conditions, without seawater or a polluted food chain.{% include cite.html id="corbion-algaprime" ex="fermentation" %}
 
 **Documented advantages:**
-- **No marine food chain**, hence none of its mercury, PCBs or dioxins; in aquaculture trials, replacing fish oil with algal oil lowers PCBs and dioxins in the farmed fish, while mercury levels did not change{% include cite.html id="santigosa-2021" ex="contaminants,results,discussion" %}
+- **No marine food chain**, hence none of its mercury, PCBs or dioxins; in a feeding trial in gilthead seabream, algal oil diets gave lower dioxins and PCBs in the fish than a fish oil diet (a trend for dioxins and dioxin-like PCBs, p = 0.056), while mercury levels did not change{% include cite.html id="santigosa-2021" ex="contaminants,results,discussion" %}
 - Production of DHA and, depending on the strain, EPA{% include cite.html id="algamega" ex="dha-epa" %}
 - Lower carbon footprint than traditional fish oil, according to the manufacturers' own life-cycle assessments{% include cite.html id="corbion-algaprime" ex="lca" %}
 - Independent of the state of fish stocks
@@ -106,7 +106,7 @@ Marine microalgae (notably *Schizochytrium*, *Nannochloropsis*, *Isochrysis*, an
 
 Companies such as **Corbion** (AlgaPrime™ DHA),{% include cite.html id="corbion-aqua" ex="feed,aqua" %} **DSM-Firmenich**,{% include cite.html id="evonik-veramaris" ex="jv,feed" %}{% include cite.html id="dsm-lifesomega" ex="product" %} and **Algamega** already have products on the market, primarily in aquaculture animal feed but increasingly in direct human nutrition.{% include cite.html id="algamega" ex="product,softgel" %}
 
-> *"Marine microalgae are the original source of marine long-chain Omega-3s DHA and EPA. By growing marine microalgae via fermentation, we produce AlgaPrime™ DHA, an efficient, clean, and sustainable source of long-chain Omega-3s."* — Corbion{% include cite.html id="corbion-algaprime" ex="claim" %}
+> *"Microalgae are the original source of marine long-chain Omega-3s DHA (docosahexaenoic acid) and EPA (eicosapentaenoic acid). And by growing marine microalgae via fermentation, we produce AlgaPrime™ DHA, an efficient, clean, and sustainable source of long-chain Omega-3s."* — Corbion{% include cite.html id="corbion-algaprime" ex="claim" %}
 
 **What governments could do** but don't: subsidize and regulate access to DHA/EPA supplements from algae cultivated in controlled environments, eliminating the fish-contaminant dilemma for the entire population.
 
@@ -121,7 +121,7 @@ Since the pioneering work of Dr **Charles Serhan** (Harvard Medical School) in t
 - **Protectins/Neuroprotectins** (from DHA): NPD1
 - **Maresins** (from DHA in macrophages): MaR1, MaR2
 
-These molecules instruct macrophages to **switch phenotype** (from pro-inflammatory to pro-resolving), stimulate **efferocytosis** (digestion of dead neutrophils and cellular debris), reduce pro-inflammatory cytokines (TNF-α, IL-1β, IL-6), and promote tissue repair.{% include cite.html id="fiala-2015" ex="abstract" %}
+Resolvin D1 and other mediators instruct macrophages to **switch phenotype** (from inflammatory to tissue-protective and pro-resolving) and increase their phagocytosis of amyloid-β.{% include cite.html id="fiala-2015" ex="abstract" %}
 
 > *"Resolvins are thought to be the active metabolites of ω-3 PUFA, and are responsible for facilitating the resolving phase of acute inflammation. Clinically, resolvins have been associated with resolution of acute kidney injury and acute lung injury, micro and macro vascular response to injury, and inhibition of microglia-activated inflammation in neurodegenerative disorders."* — Moro and colleagues, 2016{% include cite.html id="moro-2016" ex="abstract" %}
 
@@ -169,7 +169,7 @@ Association is not causation. An omega-3 deficit is one etiology among several t
 
 ### Psychiatry: solid evidence, persistent indifference
 
-DHA is the **major lipid constituent of the prefrontal cortex and grey matter**, and its abundance in neuronal membranes shapes how membrane receptors work.{% include cite.html id="peet-stokes-2005" ex="abstract" %}
+DHA is a **major structural component of neuronal membranes**, and its abundance in neuronal membranes shapes how membrane receptors work.{% include cite.html id="peet-stokes-2005" ex="abstract" %}
 
 Established data:
 - Depressed patients have **reduced EPA and DHA membrane levels** in their red blood cells and platelets
@@ -186,29 +186,29 @@ In mainstream psychiatry, patients receive antidepressants, antipsychotics, and 
 
 Randomized trials on fish oils have sometimes produced negative results (ORIGIN 2012, with 1 g a day,{% include cite.html id="origin-2012" ex="abstract" %} and some 2018 meta-analyses), interpreted as "omega-3 don't work" by a large fraction of cardiology.
 
-What these studies failed to measure: **the baseline Omega-3 Index**. If participants start with an index of 6–7% (typical European or Japanese population), modest supplementation will make little difference. The absence of baseline status measurement is, as Superko and colleagues argue, a large part of the reason for contradictory results in the cardiovascular literature.{% include cite.html id="superko-2014" ex="abstract" %}
+What these studies failed to measure: **the baseline Omega-3 Index**. If participants start with an index of 6–7% (typical European or Japanese population), modest supplementation will make little difference. Superko and colleagues argue that the wide variation between people in the blood levels reached on a fixed dose helps explain contradictory results in the cardiovascular literature.{% include cite.html id="superko-2014" ex="abstract" %}
 
-**REDUCE-IT (2019)**, with 4 g/day of pure EPA (icosapentaenoic acid at high dose, Vascepa) in hypertriglyceridemic patients, showed a **25% reduction in major cardiovascular events**,{% include cite.html id="bhatt-2019-reduceit" ex="abstract" %} leading the FDA to approve Vascepa for this indication.
+**REDUCE-IT (2019)**, with 4 g/day of pure EPA (icosapentaenoic acid at high dose, Vascepa) in statin-treated patients with raised triglycerides and either cardiovascular disease or diabetes with other risk factors, showed a **25% reduction in major cardiovascular events**,{% include cite.html id="bhatt-2019-reduceit" ex="abstract" %} leading the FDA to approve Vascepa for this indication.
 
 ### Autoimmune diseases: the VITAL data
 
 The **VITAL** randomized trial (25,871 participants, median follow-up 5.3 years), published in the *BMJ* in 2022, evaluated the effect of vitamin D3 and omega-3 on the incidence of autoimmune diseases:{% include cite.html id="hahn-2022" ex="abstract" %}
 
-- **Vitamin D3 alone**: 22% reduction (p=0.05)
-- **Omega-3 alone**: 15% reduction (trend, p=0.19)
+- **Vitamin D3, with or without omega-3**: 22% reduction (p=0.05)
+- **Omega-3, with or without vitamin D3**: 15% reduction (not significant, p=0.19)
 - **Compared with double placebo**: vitamin D3 plus omega-3, **31% reduction**; vitamin D3 alone, 32%; omega-3 alone, 26% (confidence interval crossing 1)
 
-The authors highlight a **time effect** for omega-3: the benefit appears to grow with duration, consistent with the notion that progressive membrane incorporation is the active mechanism. A dose of 1,000 mg/day is also low; protection would likely be more pronounced with doses targeting an index of 8%.{% include cite.html id="hahn-2022" ex="abstract" %}
+The authors report a **time effect** for omega-3 in an analysis that also counted probable cases: an 18% lower rate, with the effect increasing over time. The trial tested only one dose, 1,000 mg/day, which is low for reaching an index of 8%.{% include cite.html id="hahn-2022" ex="abstract" %}
 
 ### Other documented domains
 
 | Condition | Mechanism involved |
 |---|---|
-| Alzheimer's disease (MCI stage) | DHA membrane levels, amyloid plaque phagocytosis via resolvin D1{% include cite.html id="fiala-2015" ex="abstract" %} |
+| Alzheimer's disease (MCI stage) | DHA membrane levels, amyloid-β phagocytosis by blood immune cells, resolvin D1{% include cite.html id="fiala-2015" ex="abstract" %} |
 | ADHD in children | Small-to-modest symptom reductions with omega-3 in trials{% include cite.html id="bozzatello-2016" ex="adhd" %} |
 | Perinatal depression | Pregnancy draws maternal DHA toward the fetus{% include cite.html id="burdge-calder-2005" ex="abstract" %} |
 | Inflammatory bowel disease | Gut tissues take up EPA and DHA in proportion to intake (animal data); resolvin role under study{% include cite.html id="ibd-mouse-2014" ex="abstract" %} |
-| Metabolic syndrome | SPMs play a role in the resolution of adipose inflammation{% include cite.html id="kwon-2020" ex="abstract" %} |
+| Metabolic syndrome | SPMs play a role in the resolution of adipose inflammation (rodent data){% include cite.html id="kwon-2020" ex="abstract" %} |
 | Macular degeneration (AMD) | DHA is particularly abundant in retinal tissue{% include cite.html id="arterburn-2006" ex="abstract" %} |
 | Fertility | Sperm and oocyte membranes are rich in DHA |
 
@@ -216,11 +216,11 @@ The authors highlight a **time effect** for omega-3: the benefit appears to grow
 
 ## Why medicine does not act: institutional mechanisms
 
-**1. The absence of a lucrative patent.** Omega-3 fatty acids are natural molecules that cannot be patented in their standard dietary form. The pharmaceutical industry has no interest in funding mega-trials on fish oil or algae oil. The trials that have been funded were primarily by companies such as **AMARIN** (for its patentable purified EPA, Vascepa), hence the bias toward expensive molecules rather than accessible dietary oils.{% include cite.html id="bhatt-2019-reduceit" ex="abstract" %}
+**1. The absence of a lucrative patent.** Omega-3 fatty acids are natural molecules that cannot be patented in their standard dietary form. The pharmaceutical industry has no interest in funding mega-trials on fish oil or algae oil. REDUCE-IT, for example, was funded by **AMARIN**, for its purified EPA, Vascepa.{% include cite.html id="bhatt-2019-reduceit" ex="abstract" %}
 
 **2. Medicine of unmeasured biomarkers.** Medicine treats what it measures. Cholesterol is measured → statins are prescribed. The omega-3 index is not in blood panels → omega-3 are not prescribed.
 
-**3. Guidelines built on poorly designed studies.** The major negative studies were conducted without measuring baseline status or the level achieved after supplementation, making causal interpretation impossible. The conclusion "it doesn't work" became medical orthodoxy without any real basis.{% include cite.html id="superko-2014" ex="abstract" %}
+**3. Guidelines built on poorly designed studies.** On a fixed dose, often 1 g a day, the blood level reached varies so much from one person to the next that a trial leaves some of its participants short of any protective level. The conclusion "it doesn't work" does not follow from such trials.{% include cite.html id="superko-2014" ex="abstract" %}
 
 **4. Capture of recommendations by polluting interests.** Fish consumption limitation recommendations protect the industries that pollute the oceans rather than the consumers who need EPA and DHA.
 
@@ -255,7 +255,7 @@ Clinical advantages:
 - Membrane incorporation is **measurable and reproducible** (Omega-3 Index)
 - Documented benefits cover the **full spectrum**: heart, brain, immunity, inflammation, mental health, fertility, vision
 - Clean sources (algae, small fatty fish, molecularly distilled oils) **avoid contaminants**
-- EPA+DHA supplementation at **2 to 4 g/day** is considered safe (FDA and EFSA up to 5 g/day){% include cite.html id="ods-omega3" ex="safety" %}
+- EPA+DHA supplementation at **2 to 4 g/day** is considered safe (FDA and EFSA up to 5 g/day), although two later trials found that 4 g/day slightly increased the risk of atrial fibrillation in people with or at high risk of cardiovascular disease{% include cite.html id="ods-omega3" ex="safety" %}
 - Return to an index of 8% is **achievable within 3 to 6 months** of consistent supplementation
 
 An Omega-3 Index test (available by mail order from [OmegaQuant](https://omegaquant.com) or through certain private Canadian and European laboratories) can reveal within weeks whether cell membranes are being built under the right conditions, or whether they have been functioning in degraded mode for years.

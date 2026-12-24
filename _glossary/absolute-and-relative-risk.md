@@ -14,7 +14,7 @@ The **number needed to treat** (NNT) is the number of people who must receive th
 
 ### Examples on this resource
 
-- Folic acid with methotrexate: a Cochrane review reports, for withdrawal from the drug, a **"60.8% relative (15.2% absolute) risk reduction"**.{% include cite.html id="shea-2013" ex="abstract" %}
+- Folic or folinic acid with methotrexate in rheumatoid arthritis: a Cochrane review reports, for withdrawal from the drug, a **"60.8% relative (15.2% absolute) risk reduction"**.{% include cite.html id="shea-2013" ex="abstract" %}
 - Statins and muscle symptoms: **"a 7% relative increase in muscle pain or weakness (1·07; 1·04–1·10), corresponding to an absolute excess rate of 11 (6–16) events per 1000 person-years"** during the first year.{% include cite.html id="ctt-2022" ex="abstract" %}
 - Metformin and B12: in the HOME trial, **"The absolute risk of vitamin B-12 deficiency"** at the end of the study **"was 7.2 percentage points higher in the metformin group than in the placebo group"**.{% include cite.html id="de-jager-2010" ex="abstract" %}
 

@@ -1,8 +1,8 @@
 ---
 category: endogenous tripeptide / cellular metabolite
 description: 'The right to adequate glutathione: the master antioxidant of the cell
-  is a tripeptide the body synthesizes and destroys internally, at concentrations
-  no oral supplement can reproduce. The right therefore falls on the substrates: cysteine
+  is a tripeptide the body synthesizes and destroys internally, and absorbs poorly
+  when it is swallowed. The right therefore falls on the substrates: cysteine
   (via N-acetylcysteine), glycine, selenium, riboflavin. The clinical infrastructure
   that would measure, provision, and monitor these substrates does not exist in ordinary
   medicine, and the trajectory that follows their deficiency is the trajectory
@@ -30,7 +30,7 @@ title: Right to Adequate Glutathione
 
 Glutathione was first isolated by the French chemist Joseph de Rey-Pailhade in 1888, who named it *philothion* for its avidity for sulfur. Frederick Gowland Hopkins isolated and characterised it in Cambridge in 1921, eight years before receiving the Nobel Prize. The structure was established in the following decade as the tripeptide **γ-glutamyl-cysteinyl-glycine**, the atypical γ-peptide bond between glutamate and cysteine distinguishing it from all other physiological peptides. This unusual bond is the reason the tripeptide is resistant to ordinary peptidases and can accumulate to millimolar concentrations inside the cell, and it is also the reason **oral glutathione is poorly absorbed**: intestinal γ-glutamyltransferase and dipeptidases hydrolyse it to its constituent amino acids before it reaches the circulation intact{% include cite.html id="witschi-1992" ex="abstract" %}. The result is from a single dose; taken daily for six months, oral glutathione raised blood, erythrocyte, and lymphocyte levels in a randomized trial{% include cite.html id="richie-2015" ex="abstract" %}.
 
-The cell synthesizes GSH in two ATP-dependent steps. The first, catalysed by **glutamate-cysteine ligase (γ-GCL)**, joins glutamate to cysteine via the γ-linkage and is the rate-limiting step{% include cite.html id="griffith-1999" ex="abstract" %}. The second, catalysed by **glutathione synthetase**, adds glycine. The substrate whose supply governs the pathway is cysteine, because intracellular glutamate concentration greatly exceeds the *Km* of the ligase{% include cite.html id="lu-2013" ex="synthesis" %}, and because glycine, although also required, is generally available.
+The cell synthesizes GSH in two ATP-dependent steps. The first, catalysed by **glutamate-cysteine ligase (γ-GCL)**, joins glutamate to cysteine via the γ-linkage and is the rate-limiting step{% include cite.html id="griffith-1999" ex="abstract" %}. The second, catalysed by **glutathione synthetase**, adds glycine. The substrate whose supply governs the pathway is cysteine, because intracellular glutamate concentration greatly exceeds the *Km* of the ligase{% include cite.html id="lu-2013" ex="synthesis" %}, and because glycine, although also required, is not usually the limiting substrate. In older adults it runs short as well{% include cite.html id="sekhar-2011" ex="abstract" %}.
 
 GSH reaches concentrations of one to ten millimolar in most tissues, higher in the liver, the intestinal enterocyte, and the erythrocyte. The whole-body pool turns over on the order of hours. The cell is continuously spending glutathione to reduce H₂O₂, to conjugate electrophiles, to buffer the redox state, and continuously rebuilding it.
 
@@ -135,7 +135,7 @@ The functional index most accessible in ordinary medicine is γ-GT, and it is es
 
 ## What the right to glutathione requires
 
-- Recognition that a [right to an endogenous molecule the body cannot receive from outside](/definitions/physiological-rights/) is operationally the right to its **substrates and cofactors**: cysteine (via NAC or diet), glycine, selenium, riboflavin. The classical objection that glutathione cannot be supplemented is not against the right, it is the form of the right.
+- Recognition that a [right to a molecule the body makes for itself and absorbs poorly from outside](/definitions/physiological-rights/) is operationally the right to its **substrates and cofactors**: cysteine (via NAC or diet), glycine, selenium, riboflavin. The classical objection that glutathione is poorly absorbed is not against the right, it is the form of the right.
 - Access to functional measurement (RBC GSH, GSH/GSSG ratio, pyroglutamate) in the assessment of chronic disease, fatigue, cognitive complaints, and iatrogenic exposure.
 - Consideration of glutathione substrate status in chronic acetaminophen users, patients on multiple xenobiotic-conjugating drugs, and populations with high environmental oxidant burden. See *[Behind Every Test, an Industry](/critique/behind-every-test-an-industry/)* for the structural logic of why the substrates of an endogenous tripeptide, with no industry aligned with a testable end-product, remain outside the routine panel.
 - Inclusion of glutathione substrate provision in the trajectory of aging, on the strength of the Sekhar body of work, as a modifiable component of what this resource names in *[The Life We Call Normal](/editorials/the-life-we-call-normal/)*.

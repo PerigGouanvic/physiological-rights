@@ -14,7 +14,7 @@ description: "Ai and colleagues (1997) reported that in zinc-depleted rats, supp
 
 # Did you know…
 
-**Testosterone circulating in a body deficient in zinc cannot activate the transcriptional programme it exists to activate.** In an experiment in zinc-depleted rats, supplementing the testosterone that fell with the deficiency did not restore the weight of the muscle examined nor its RNA content.{% include cite.html id="ai-1997" ex="abstract" %} The androgen receptor requires zinc to bind DNA.
+**Testosterone circulating in a body deficient in zinc cannot activate the transcriptional programme it exists to activate.** In an experiment in zinc-depleted rats, supplementing the testosterone that fell with the deficiency did not restore the weight of one leg muscle (extensor digitorum longus) nor the RNA content of another (in the quadriceps).{% include cite.html id="ai-1997" ex="abstract" %} The androgen receptor requires zinc to bind DNA.
 
 ## The claim, in the reference of zinc-anabolism biochemistry
 
@@ -25,7 +25,7 @@ Ai and colleagues published in 1997, in the Chinese journal *Wei Sheng Yan Jiu*,
 - Some received a testosterone supplement.
 - The weight of a hind-limb muscle and the RNA, DNA and protein content of muscle were then compared to zinc-replete controls.
 
-The finding: **the muscle weighed less and held less total RNA, and testosterone restored neither**; it further reduced the animals' own testosterone synthesis and aggravated the atrophy of the testes. Muscle DNA, actin and total protein were not markedly changed. The authors concluded that the loss of anabolism in zinc-deficient rats "is not related to the low level of T".{% include cite.html id="ai-1997" ex="abstract" %} The reading proposed here, that the block is transcriptional, goes one step further.
+The finding: **one leg muscle weighed less, another held less total RNA, and testosterone restored neither**; it further reduced the animals' own testosterone synthesis and aggravated the atrophy of the testes. Muscle DNA, actin and total protein were not markedly changed. The authors concluded that the loss of anabolism in zinc-deficient rats "is not related to the low level of T".{% include cite.html id="ai-1997" ex="abstract" %} The reading proposed here, that the block is transcriptional, goes one step further.
 
 The **androgen receptor** contains two zinc-finger motifs in its DNA-binding domain, coordinated by four cysteines each. Without zinc coordination, the receptor cannot dimerize and cannot bind DNA. Every muscle-relevant androgen-response gene depends structurally on the availability of the mineral at the right place at the right time.
 

@@ -9,21 +9,21 @@ tags:
   - folate
   - bariatric
 date: 2026-09-09
-description: "Obese patients are simultaneously overfed in calories and undernourished in essential micronutrients. In bariatric surgery candidates, vitamin D deficiency reaches 42-74% and selenium 34%, along with substantial deficits in folate (33%), iron (32%), and B12 (10%). The International Journal of Obesity review titled 'Overfed but undernourished' names the paradox directly."
+description: "Obese patients are simultaneously overfed in calories and undernourished in essential micronutrients. In bariatric surgery candidates, vitamin D deficiency reaches 74.5% in one cohort and severe deficiency (below 10 ng/mL) 42% in another, selenium deficiency 34%, along with substantial deficits in folate (33%), iron (32%), and B12 (10%). The International Journal of Obesity review titled 'Overfed but undernourished' names the paradox directly."
 last_revised: December 2026
 ---
 
 # Did you know…
 
-**Obese patients are simultaneously overfed in calories and undernourished in essential micronutrients.** The condition is misnutrition, not overnutrition. The most common documented deficiencies in this population are **vitamin A, thiamine (B1), folate (B9), cobalamin (B12), vitamin D, iron, calcium, and magnesium**.{% include cite.html id="astrup-bugel-2019" ex="abstract" %}{% include cite.html id="kerns-2015-thiamine-obesity" ex="abstract" %}{% include cite.html id="pereira-santos-2015" ex="abstract" %} And these are measured before any bariatric surgery, in patients whose daily caloric intake is often well above requirements.
+**Many people with obesity are simultaneously overfed in calories and undernourished in essential micronutrients.** The condition is misnutrition, not overnutrition. Deficiencies or inadequate intakes documented in this population include **vitamin A, thiamine (B1), folate (B9), cobalamin (B12), vitamin D, iron, calcium, and magnesium**.{% include cite.html id="astrup-bugel-2019" ex="abstract" %}{% include cite.html id="kerns-2015-thiamine-obesity" ex="abstract" %}{% include cite.html id="pereira-santos-2015" ex="abstract" %} And these are measured before any bariatric surgery, in patients whose daily caloric intake is often well above requirements.
 
 ## The claim, in the words of the field
 
-The review published in *International Journal of Obesity* (online 2018, in print 2019) is titled with the paradox: *"Overfed but undernourished: recognizing nutritional inadequacies/deficiencies in patients with overweight or obesity."* The premise the authors defend is that obesity, in the modern nutritional environment, is systematically accompanied by micronutrient inadequacy that ordinary primary care does not detect. The authors list inadequate intakes of iron, calcium, magnesium, zinc, copper, folate and vitamins A and B12.{% include cite.html id="astrup-bugel-2019" ex="abstract" %}
+The review published in *International Journal of Obesity* (online 2018, in print 2019) is titled with the paradox: *"Overfed but undernourished: recognizing nutritional inadequacies/deficiencies in patients with overweight or obesity."* The premise the authors defend is that obesity, in the modern nutritional environment, is often accompanied by micronutrient inadequacy that clinicians need to be aware of. The authors list inadequate intakes of iron, calcium, magnesium, zinc, copper, folate and vitamins A and B12.{% include cite.html id="astrup-bugel-2019" ex="abstract" %}
 
 In pre-bariatric assessment (the population studied because the intervention forces the workup), the specific magnitudes are:
 
-- **Vitamin D deficiency: 42 to 74%** of candidates, depending on the cohort{% include cite.html id="pellegrini-2021" ex="results" %}{% include cite.html id="coskun-2026" ex="results" %}
+- **Vitamin D deficiency: 74.5%** of candidates below 20 ng/mL in one cohort, and **42%** severely deficient, below 10 ng/mL, in another{% include cite.html id="pellegrini-2021" ex="results" %}{% include cite.html id="coskun-2026" ex="results" %}
 - **Selenium deficiency: 34%**{% include cite.html id="coskun-2026" ex="results" %}
 - **Folate deficiency: 33.5%**{% include cite.html id="pellegrini-2021" ex="results" %}
 - **Iron deficiency: 32%**{% include cite.html id="pellegrini-2021" ex="results" %}

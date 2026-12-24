@@ -30,7 +30,7 @@ The physiological deficit is present, documented, biologically consequential. Th
 
 ## Not from the medical community
 
-Physicians are trained to respond to diagnosis, not to deficit. What is not on the diagnostic list is not on the therapeutic list. The medical community has spent forty years being taught that restoring what the body no longer produces is the paradigmatic error of a pre-scientific medicine. The founding exemplar of that lesson is the Women's Health Initiative, and its reading has been thorough. A physician who names a physiological deficit outside of a listed disease is a physician who has departed from the standard of care. The economic architecture reinforces the training. Consultations are billed for diagnoses, and deficit is not a diagnosis.
+Physicians are trained to respond to diagnosis, not to deficit. What is not on the diagnostic list is not on the therapeutic list. The medical community has spent more than twenty years being taught that restoring what the body no longer produces is the paradigmatic error of a pre-scientific medicine. The founding exemplar of that lesson is the Women's Health Initiative, and its reading has been thorough. A physician who names a physiological deficit outside of a listed disease is a physician who has departed from the standard of care. The economic architecture reinforces the training. Consultations are billed for diagnoses, and deficit is not a diagnosis.
 
 ---
 
@@ -42,7 +42,7 @@ The wellness industry sells hope. It cannot sell a right. A right is universal, 
 
 ## Not from the nutritionists
 
-The nutritionists are accredited by curricula built on national dietary guidelines. Those guidelines are written by committees whose members have ties to the food industries whose products the guidelines endorse{% include cite.html id="mialon-2022" ex="abstract" %}. A nutritionist who publicly names what the balanced diet does not deliver risks the professional recognition without which the practice cannot exist. The frame of the profession is that the balanced diet is sufficient, that supplementation is at best insurance, and that the person who is missing something has probably not been eating well. The profession is not organised to answer the question of what the balanced diet cannot provide in principle.
+The nutritionists are accredited by curricula built on national dietary guidelines. In the United States, 95 percent of the members of the committee behind the 2020–2025 guidelines had conflicts of interest with the food or pharmaceutical industries{% include cite.html id="mialon-2022" ex="abstract" %}. A nutritionist who publicly names what the balanced diet does not deliver risks the professional recognition without which the practice cannot exist. The frame of the profession is that the balanced diet is sufficient, that supplementation is at best insurance, and that the person who is missing something has probably not been eating well. The profession is not organised to answer the question of what the balanced diet cannot provide in principle.
 
 ---
 

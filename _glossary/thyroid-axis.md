@@ -12,7 +12,7 @@ The thyroid axis is a chain of command. The hypothalamus, at the base of the bra
 
 ### From T4 to T3
 
-Most of the T3 the tissues use is made outside the gland, by enzymes called **deiodinases** that remove one iodine atom from T4. Depending on which atom is removed, T4 becomes active T3 or **reverse T3**, which does not activate the receptor. Deiodinases depend on selenium: Berry and colleagues showed that the message for the type I enzyme **"contains a UGA codon for selenocysteine which is necessary for maximal enzyme activity"**.{% include cite.html id="berry-1991" ex="abstract" %} A variant of the type 2 enzyme (Ala92), studied in cells and mice, **"generated less T3"**.{% include cite.html id="jo-2019" ex="abstract" %}
+Most of the T3 the tissues use is made outside the gland, by enzymes called **deiodinases** that remove one iodine atom from T4. Depending on which atom is removed, T4 becomes active T3 or **reverse T3**, which does not activate the receptor. The type I deiodinase depends on selenium: Berry and colleagues showed, from rat liver, that the message for this enzyme **"contains a UGA codon for selenocysteine which is necessary for maximal enzyme activity"**.{% include cite.html id="berry-1991" ex="abstract" %} A variant of the type 2 enzyme (Ala92), studied in cells and mice, **"generated less T3"**.{% include cite.html id="jo-2019" ex="abstract" %}
 
 **Free T4** and **free T3** are the fractions not bound to carrier proteins in the blood, the part available to tissues. **TPO antibodies** are directed against thyroid peroxidase, the enzyme the gland uses to build its hormone; they are the usual marker of Hashimoto's thyroiditis, an autoimmune disease of the gland.
 

@@ -16,7 +16,7 @@ The **confidence interval** gives the range of effects compatible with the data.
 
 ### Null results and underpowered trials
 
-A **null result** is one that is not significant. It can mean that there is no effect, or that the trial was **underpowered**: too small, or too short, to detect an effect of plausible size. A trial of vitamin D with calcium **"did not result in a significantly lower risk of all-type cancer at 4 years"**, with a hazard ratio of **0.70 (95% CI, 0.47 to 1.02)**:{% include cite.html id="lappe-2017" ex="abstract" %} an interval that runs from a large reduction to a slight increase.
+A **null result** is one that is not significant. It can mean that there is no effect, or that the trial was **underpowered**: too small, or too short, to detect an effect of plausible size. A trial of vitamin D with calcium in healthy postmenopausal women **"did not result in a significantly lower risk of all-type cancer at 4 years"**, with a hazard ratio of **0.70 (95% CI, 0.47 to 1.02)**:{% include cite.html id="lappe-2017" ex="abstract" %} an interval that runs from a large reduction to a slight increase.
 
 Absence of evidence is not evidence of absence. Heaney asked that a null trial be reported **"not as ‘nutrient X had no effect on system Y,’ but, instead as, ‘change in status of nutrient X from level A to level B had no effect on outcome Y.’"**{% include cite.html id="heaney-2014" ex="wording" %} [Rights-Based Medicine vs Evidence-Based Medicine](/definitions/rights-based-vs-evidence-based/) argues that nutrient trials are often small and underpowered, and that the resulting absence of evidence is then used as a reason to withhold correction.
 

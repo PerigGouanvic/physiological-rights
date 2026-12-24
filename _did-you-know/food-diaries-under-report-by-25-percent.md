@@ -15,7 +15,7 @@ last_revised: December 2026
 
 # Did you know…
 
-**The dietary assessment methods that nutritionists and clinicians rely on to estimate a patient's nutrient intake under-report actual intake by roughly one quarter.** Self-reported energy intake, validated against doubly labelled water, the biological gold standard,{% include cite.html id="nci-recovery-biomarkers" ex="recovery" %} falls short by 15% with a single 24-hour recall and 28% with a food-frequency questionnaire in a pooled analysis of five studies.{% include cite.html id="freedman-2014" ex="abstract" %} Food diaries are similarly biased. Yet these instruments guide dietary policy, population surveillance, and individual clinical assessment.
+**The dietary assessment methods that nutritionists and clinicians rely on to estimate a patient's nutrient intake under-report actual energy intake, by 15 to 28% on average in pooled validation studies of US adults, and protein by less.** Self-reported energy intake, validated against doubly labelled water, the biological gold standard,{% include cite.html id="nci-recovery-biomarkers" ex="recovery" %} falls short by 15% with a single 24-hour recall and 28% with a food-frequency questionnaire in a pooled analysis of five studies.{% include cite.html id="freedman-2014" ex="abstract" %} Food diaries are similarly biased. Yet these instruments guide dietary policy, population surveillance, and individual clinical assessment.
 
 ## The claim, in the reference of measurement-error research
 
@@ -31,7 +31,7 @@ In a validation of an online recall in ninety-eight UK adults against doubly lab
 >
 > — Foster et al., *Journal of Nutritional Science*, 2019{% include cite.html id="foster-2019" ex="abstract" %}
 
-The size of the error varies with the method. In Danish adults, a seven-day food diary fell short of measured expenditure (9.5 against 11.5 MJ a day), while two interviewer-style 24-hour recalls matched it on average.{% include cite.html id="biltoft-jensen-2023" ex="abstract" %}
+The size of the error varies with the method. In Danish adults, a seven-day food diary fell short of measured expenditure (9.5 against 11.5 MJ a day), while two 24-hour recalls matched it on average.{% include cite.html id="biltoft-jensen-2023" ex="abstract" %}
 
 Where it occurs, that under-report is not a marginal correction: in the Danish diaries, 2 MJ, almost 500 kcal per day, were absent from the record.
 

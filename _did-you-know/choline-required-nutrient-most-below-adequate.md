@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Choline is a required nutrient, and most people do not consume enough"
-short_form: "Choline is a required nutrient for humans: it must be consumed in the diet to maintain health. Yet current intakes for most people are well below the levels considered adequate. This finding comes from Steven Zeisel, the researcher whose work established choline's essentiality in the first place."
+short_form: "Choline is a required nutrient for humans: it must be consumed in the diet to maintain health. Yet in the United States only 6.6% of adults reach the adequate intake. Its essentiality was established by the work of Steven Zeisel."
 tags:
   - choline
   - essential-nutrient
@@ -9,7 +9,7 @@ tags:
   - vagal-tone
   - deficiency
 date: 2026-09-08
-description: "Steven Zeisel, whose laboratory work established choline as an essential nutrient in humans, wrote in the Annual Review of Nutrition in 2006 that choline is required and must be consumed in the diet, yet current intakes for most people are well below the levels considered adequate. Choline is not measured in ordinary primary care."
+description: "Steven Zeisel, whose laboratory work established choline as an essential nutrient in humans, wrote in the Annual Review of Nutrition in 2006 that most men and postmenopausal women deprived of dietary choline developed organ dysfunction. Only 6.6% of US adults reach the adequate intake. Choline is not measured in ordinary primary care."
 ---
 
 # Did you know…
@@ -20,7 +20,7 @@ description: "Steven Zeisel, whose laboratory work established choline as an ess
 
 Steven Zeisel of the University of North Carolina at Chapel Hill did the laboratory work that led the Institute of Medicine to classify choline as an essential nutrient in 1998. In the *Annual Review of Nutrition* in 2006, he wrote:
 
-> *"Choline is a required nutrient for humans; it must be consumed in the diet to maintain health. Yet current dietary intakes for most people are well below the levels considered adequate."*
+> *"Choline is an essential nutrient needed for the structural integrity and signaling functions of cell membranes [...]. When deprived of dietary choline, most men and postmenopausal women developed signs of organ dysfunction (fatty liver or muscle damage), while less than half of premenopausal women developed such signs."*
 >
 > — Steven Zeisel, *Annual Review of Nutrition*, 2006{% include cite.html id="zeisel-2006" ex="abstract" %}
 

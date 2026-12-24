@@ -8,7 +8,7 @@ match: ["insulin resistance", "insulin[- ]resistant", "hyperinsulin(a)?emi(a|c)"
 <figcaption>Schematic: two people with similar glucose curves during a glucose tolerance test, one of whom needs far more insulin, for longer, to produce it. Shapes only, not measured values.</figcaption>
 </figure>
 
-Insulin moves glucose from the blood into muscle, liver and fat cells. In **insulin resistance**, these tissues respond less to a given amount of insulin. The pancreas compensates by releasing more, and the resulting excess of insulin in the blood is called **hyperinsulinaemia**. As long as the compensation holds, blood glucose stays in the normal range. Following the children of diabetic parents, Warram and colleagues found that **"one to two decades before type II diabetes is diagnosed, reduced glucose clearance is already present. This reduced clearance is accompanied by compensatory hyperinsulinemia"**.{% include cite.html id="warram-1990" ex="abstract" %}
+Insulin moves glucose from the blood into muscle, liver and fat cells. In **insulin resistance**, these tissues respond less to a given amount of insulin. The pancreas compensates by releasing more, and the resulting excess of insulin in the blood is called **hyperinsulinaemia**. As long as the compensation holds, blood glucose stays in the normal range. Following people whose two parents had type 2 diabetes, Warram and colleagues found that **"one to two decades before type II diabetes is diagnosed, reduced glucose clearance is already present. This reduced clearance is accompanied by compensatory hyperinsulinemia"**.{% include cite.html id="warram-1990" ex="abstract" %}
 
 ### The tests
 

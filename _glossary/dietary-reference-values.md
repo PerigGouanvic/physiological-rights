@@ -19,7 +19,7 @@ Expert bodies publish intake figures for each nutrient, by age and sex. In the U
 
 These values describe groups of healthy people. They do not say what one person needs, and illness, medication or poor absorption lie outside their frame. Intake is not status either: in a study of young women in Vancouver, only 7% ate less riboflavin than the EAR, while 40% were biochemically deficient.{% include cite.html id="aljaadi-2021" ex="results" %}
 
-The figures can also be disputed on their own terms. The IOM's vitamin D RDA of 600 IU a day was meant to bring nearly everyone to a 25(OH)D of at least 50 nmol/L.{% include cite.html id="ross-2011" ex="rda" %} Veugelers and Ekwaru recalculated that 600 IU **"achieves that 97.5% of individuals will have serum 25(OH)D values above 26.8 nmol/L rather than above 50 nmol/L"**.{% include cite.html id="veugelers-2014" ex="error" %} The [vitamin D page](/rights/vitamin-d/) records this dispute and the estimates on both sides.
+The figures can also be disputed on their own terms. The IOM's vitamin D RDA of 600 IU a day for ages 1 to 70 was meant to bring nearly everyone to a 25(OH)D of at least 50 nmol/L.{% include cite.html id="ross-2011" ex="rda" %} Veugelers and Ekwaru recalculated that 600 IU **"achieves that 97.5% of individuals will have serum 25(OH)D values above 26.8 nmol/L rather than above 50 nmol/L"**.{% include cite.html id="veugelers-2014" ex="error" %} The [vitamin D page](/rights/vitamin-d/) records this dispute and the estimates on both sides.
 
 The critique [Two Doses, One Molecule](/critique/two-doses-one-molecule/) argues that the RDA is a prevention target for people who were never depleted, and says nothing about the dose needed to restore someone who already is.
 

@@ -22,7 +22,7 @@ last_revised: December 2026
 
 **Schrauzer and Shrestha (1990)**, using data for 27 Texas counties from 1978-1987, published in *Biological Trace Element Research*:
 
-> *"[...] the incidence rates of suicide, homicide, and rape are significantly higher in counties whose drinking water supplies contain little or no lithium than in counties with water lithium levels ranging from 70-170 μg/L. The differences remain statistically significant (p < 0.01) after corrections for population density."*
+> *"[...] the incidence rates of suicide, homicide, and rape are significantly higher in counties whose drinking water supplies contain little or no lithium than in counties with water lithium levels ranging from 70-170 micrograms/L; the differences remain statistically significant (p less than 0.01) after corrections for population density."*
 >
 > — Schrauzer & Shrestha, *Biological Trace Element Research*, 1990{% include cite.html id="schrauzer-shrestha-1990" ex="abstract" %}
 

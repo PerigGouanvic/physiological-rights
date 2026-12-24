@@ -14,7 +14,7 @@ A **dose-response** relation describes how a result changes as the dose changes.
 
 When absorption and transport run through carriers of limited capacity, and the kidney excretes what exceeds a threshold, the curve rises steeply at low intakes and then flattens. Vitamin C is the textbook case: **"Oral vitamin C produces plasma concentrations that are tightly controlled."**{% include cite.html id="padayatty-2004" ex="abstract" %} In one study, white blood cells **"saturated at 100 mg daily and contained concentrations at least 14-fold higher than plasma"**.{% include cite.html id="levine-1996" ex="abstract" %}
 
-For vitamin D, an analysis pooling 49 studies found the response of 25(OH)D **"decreasing with increasing vitamin D doses and with increasing baseline serum levels"**.{% include cite.html id="rupprecht-2023" ex="abstract" %}
+For vitamin D, an analysis pooling 49 studies in healthy European adults found the response of 25(OH)D **"decreasing with increasing vitamin D doses and with increasing baseline serum levels"**.{% include cite.html id="rupprecht-2023" ex="abstract" %}
 
 ### Two consequences
 

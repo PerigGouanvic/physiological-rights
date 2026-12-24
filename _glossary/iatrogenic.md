@@ -14,7 +14,7 @@ match: ["iatrogen(ic|esis|eses)"]
 
 Calling a harm iatrogenic is a causal claim, and needs the same care as any other. The strongest evidence in a single patient is withdrawal and re-exposure. In patients with low magnesium on proton pump inhibitors (PPIs), **"Discontinuation of PPIs resulted in fast recovery from PPIH in 4 days and re-challenge led to reoccurrence within 4 days"**, and the reviewers note that **"identification of its causation was only possible through withdrawal of the PPI"**.{% include cite.html id="hess-2012" ex="abstract" %} (PPIH: PPI-induced hypomagnesaemia.)
 
-Where that test is not available, the link remains an association. Wile and Toth found more severe neuropathy in people with diabetes taking metformin, a drug known to lower vitamin B12, and concluded that **"Metformin exposure may be an iatrogenic cause for exacerbation of peripheral neuropathy in patients with type 2 diabetes"**. They added that metformin **"has not been systematically studied as a potential iatrogenic cause of or contributor to DPN"** (diabetic peripheral neuropathy).{% include cite.html id="wile-2010" ex="conclusion,unstudied" %}
+Where that test is not available, the link remains an association. Wile and Toth found, among people with type 2 diabetes and peripheral neuropathy, more severe neuropathy in those taking metformin, a drug known to lower vitamin B12, and concluded that **"Metformin exposure may be an iatrogenic cause for exacerbation of peripheral neuropathy in patients with type 2 diabetes"**. They added that metformin **"has not been systematically studied as a potential iatrogenic cause of or contributor to DPN"** (diabetic peripheral neuropathy).{% include cite.html id="wile-2010" ex="conclusion,unstudied" %}
 
 ### On this resource
 

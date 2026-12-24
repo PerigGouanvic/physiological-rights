@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Vitamin K2 intake predicts arterial calcification and cardiac mortality. K1 does not."
-short_form: "The Rotterdam Study of 4,807 subjects with no history of myocardial infarction at baseline showed that dietary vitamin K2 intake was inversely associated with aortic calcification and with cardiovascular mortality. Vitamin K1 was not linked with any of these outcomes. Yet the K1 form is what fortification programs and standard supplementation address."
+short_form: "The Rotterdam Study of 4,807 subjects with no history of myocardial infarction at baseline showed that dietary vitamin K2 intake was inversely associated with aortic calcification and with coronary heart disease mortality. Vitamin K1 was not linked with any of these outcomes. Yet the K1 form is what fortification programs and standard supplementation address."
 tags:
   - vitamin-k2
   - menaquinone
@@ -29,7 +29,7 @@ The specific magnitudes: **odds ratio 0.48 for severe aortic calcification, rela
 
 ## The mechanism, in one sentence
 
-Matrix Gla Protein (MGP) is a small vitamin-K-dependent protein secreted by vascular smooth muscle cells that, when carboxylated by vitamin K, binds calcium and redirects it away from arterial walls.{% include cite.html id="theuwissen-2012" ex="abstract" %} Uncarboxylated MGP, which is what circulates in vitamin K2 deficiency, cannot bind calcium.
+Matrix Gla Protein (MGP) is a small vitamin-K-dependent protein secreted by vascular smooth muscle cells that, when carboxylated by vitamin K, binds calcium and redirects it away from arterial walls.{% include cite.html id="theuwissen-2012" ex="abstract" %} Uncarboxylated MGP, which is what appears when vitamin K is lacking, cannot bind calcium.
 
 ## What the standard fortification does
 

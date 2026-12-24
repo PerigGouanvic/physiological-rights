@@ -24,7 +24,7 @@ title: Right to Adequate Riboflavin (Vitamin B2) Status
 
 ## B2: the electron shuttle of cellular life
 
-Riboflavin is the precursor of two fundamental coenzymes: **FMN** (flavin mononucleotide) and **FAD** (flavin adenine dinucleotide). These two molecules participate in dozens of oxidation-reduction reactions in the mitochondria, the respiratory chain, the synthesis of steroid hormones, iron mobilisation, and the folate cycle.{% include cite.html id="mosegaard-2020" ex="abstract" %}{% include cite.html id="mcnulty-2023" ex="abstract" %}
+Riboflavin is the precursor of two fundamental coenzymes: **FMN** (flavin mononucleotide) and **FAD** (flavin adenine dinucleotide). These two molecules participate in dozens of oxidation-reduction reactions in the mitochondria, the respiratory chain, cholesterol metabolism, iron mobilisation, and the folate cycle.{% include cite.html id="mosegaard-2020" ex="abstract" %}{% include cite.html id="mcnulty-2023" ex="abstract" %}
 
 Imagine a cellular assembly line where workers must constantly deposit and collect loads (electrons) from one station to another. B2 is this universal shuttle worker. If it is missing from its post, **the entire production line slows**, without any specific alarm going off, because each station adapts as best it can. This is what makes B2 deficiency without the classic signs so difficult to spot.{% include cite.html id="mcnulty-2023" ex="abstract" %}
 
@@ -54,8 +54,8 @@ The standard discourse is that B2 is abundantly found in dairy products, meat, e
 - **Prolonged cooking**: degrades riboflavin, particularly in boiled vegetables
 - **Declining consumption of dairy products and offal** (organs extremely rich in B2) in modern habits, particularly among adolescent girls
 - **Vegan diets** without specific attention to B2: structurally poor
-- **Alcohol**: reduces intestinal absorption{% include cite.html id="lpi-riboflavin" ex="alcohol" %}
-- **Oral contraceptives and certain antidepressants** (tricyclics, phenothiazines): alter riboflavin metabolism{% include cite.html id="lpi-riboflavin" ex="drugs" %}
+- **Alcohol**: raises the risk of deficiency, likely through lower intake and lower absorption{% include cite.html id="lpi-riboflavin" ex="alcohol" %}
+- **Certain antipsychotics and antidepressants** (phenothiazines such as chlorpromazine, tricyclics): inhibit the conversion of riboflavin to FAD and FMN{% include cite.html id="lpi-riboflavin" ex="drugs" %}
 - **Intense physical exercise**: stresses the metabolic pathways that use riboflavin{% include cite.html id="ods-riboflavin" ex="athletes" %}
 
 ---
@@ -92,7 +92,7 @@ Loss-of-function mutations in SLC52A2 and SLC52A3 cause **RTD** (*Riboflavin Tra
 
 The **MTHFR 677C>T polymorphism affects 30 to 60% of the population** depending on ethnicity, making it one of the most clinically relevant genetic interactions linked to B2.
 
-The MTHFR enzyme (methylenetetrahydrofolate reductase) is **riboflavin-dependent**: it needs FAD (derived from B2) as a cofactor to function. The 677C>T variant modifies the enzyme's structure, reducing its affinity for FAD. Result: in carriers (heterozygous CT or homozygous TT), **the MTHFR enzyme functions poorly, particularly when riboflavin status is low**.{% include cite.html id="mcnulty-2006" ex="abstract" %}
+The MTHFR enzyme (methylenetetrahydrofolate reductase) is **riboflavin-dependent**: it needs FAD (derived from B2) as a cofactor to function. The 677C>T variant modifies the enzyme's structure, reducing its affinity for FAD. Result: in homozygous TT carriers, **the MTHFR enzyme functions poorly, particularly when riboflavin status is low**.{% include cite.html id="mcnulty-2006" ex="abstract" %}
 
 The consequences:
 
@@ -101,7 +101,7 @@ The consequences:
 - Riboflavin supplementation (1.6 mg/day for 12 weeks) lowered homocysteine by **22%** in TT carriers overall and by **40%** in those with lower riboflavin status; it did nothing in the other genotypes{% include cite.html id="mcnulty-2006" ex="abstract" %}
 - In these individuals, **folate supplementation alone is insufficient**: without adequate B2, the enzyme remains defective regardless of the folate dose
 
-In the same TT carriers, riboflavin at 1.6 mg a day also lowered blood pressure, an effect confirmed four years later in a follow-up trial.{% include cite.html id="wilson-2012" ex="abstract" %}
+In patients with cardiovascular disease who have the TT genotype, riboflavin at 1.6 mg a day lowered blood pressure, an effect confirmed four years later in a follow-up trial.{% include cite.html id="wilson-2012" ex="abstract" %}
 
 In practice, millions of people carrying the MTHFR polymorphism and taking methylated folate supplements are not getting the expected results, simply because their underlying B2 deficiency has not been identified and corrected.
 
@@ -109,11 +109,11 @@ In practice, millions of people carrying the MTHFR polymorphism and taking methy
 
 ## Frequent diagnostic confusions
 
-**Chronic migraine**: the neuronal mitochondria is hyperactivated during an attack. B2 is a cofactor of complexes I and II of the mitochondrial respiratory chain, and underlying mitochondrial defects have been documented in migraineurs. In a randomised trial, **400 mg/day of riboflavin** for three months halved migraine days in 59% of patients, against 15% on placebo.{% include cite.html id="schoenen-1998" ex="abstract" %}
+**Migraine**: a deficit of mitochondrial energy metabolism may play a role in its pathogenesis. B2 is a cofactor of complexes I and II of the mitochondrial respiratory chain. In a randomised trial, **400 mg/day of riboflavin** for three months at least halved headache days in 59% of patients, against 15% on placebo.{% include cite.html id="schoenen-1998" ex="abstract" %}
 
 **"Unexplained" anaemia**: B2 is necessary for iron mobilisation and erythropoietin production; deficiency can cause a normocytic or microcytic anaemia that **does not respond to iron**, mimicking refractory iron-deficiency anaemia; correcting riboflavin deficiency raised haemoglobin in a UK trial.{% include cite.html id="powers-2011" ex="abstract" %}
 
-**Cardiovascular disease and hypertension**: via homocysteine accumulation in MTHFR carriers, riboflavin deficiency directly increases cardiovascular risk, a documented mechanism rarely mentioned in clinical consultations.{% include cite.html id="mcnulty-2023" ex="abstract" %}{% include cite.html id="mcnulty-2006" ex="abstract" %}{% include cite.html id="wilson-2012" ex="abstract" %}
+**Cardiovascular disease and hypertension**: in people with the MTHFR 677TT genotype, homocysteine and blood pressure, two cardiovascular risk markers, respond to riboflavin.{% include cite.html id="mcnulty-2023" ex="abstract" %}{% include cite.html id="mcnulty-2006" ex="abstract" %}{% include cite.html id="wilson-2012" ex="abstract" %}
 
 **Other frequent confusions**: cataracts and glaucoma, peripheral neuropathies (often attributed to diabetes or B12 without measuring B2), chronic fatigue, and depression.
 
@@ -131,7 +131,7 @@ EGRAC (erythrocyte glutathione reductase activation coefficient) is the function
 
 - **Unusable** in people with G6PD deficiency (common in some African, Mediterranean, and Asian populations): this deficiency artificially increases the enzyme's affinity for FAD, giving a **falsely normal** result
 - **Lack of international standardization** of thresholds (IOM considers EGRAC <1.2 as acceptable, 1.2–1.4 as low, >1.4 as deficient, but these thresholds are contested)
-- In RTD cases, cells can be **starved of B2 with a normal EGRAC** because the defect lies in transport into the cell, not in the circulating quantity{% include cite.html id="nord-rtd" ex="cells" %}
+- In RTD cases, cells can be **starved of B2 while blood levels appear normal** because the defect lies in transport into the cell, not in the circulating quantity{% include cite.html id="nord-rtd" ex="cells" %}
 
 ---
 
@@ -169,7 +169,7 @@ For carriers of the MTHFR 677 TT polymorphism, correcting low B2 status can:
 - Reduce the cardiovascular risk associated with the polymorphism
 - Improve overall methylation (mood, cognition, detoxification)
 
-For migraineurs with mitochondrial dysfunction, **400 mg/day of riboflavin** has an efficacy profile comparable to prophylactic medications, with no serious side effects in the trial.{% include cite.html id="schoenen-1998" ex="abstract" %}
+In a three-month trial in 55 people with migraine, **400 mg/day of riboflavin** was superior to placebo, with no serious side effects; it had not been compared with an established prophylactic drug.{% include cite.html id="schoenen-1998" ex="abstract" %}
 
 For people unknowingly carrying an MTHFR variant, or simply following a modern diet poor in dairy products and offal, **1.6 to 3 mg/day of riboflavin** can represent a significant metabolic shift.
 

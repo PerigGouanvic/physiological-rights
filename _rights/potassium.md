@@ -103,7 +103,7 @@ Potassium is the **principal intracellular cation** and the substrate on which m
 
 ### Membrane potential and excitability
 
-Every excitable cell in the body (every cardiac myocyte, every neuron, every skeletal muscle fibre) maintains its resting membrane potential through a potassium gradient stabilised by the Na⁺/K⁺-ATPase pump. Deviations in tissue potassium, even small ones, alter the excitability of these cells: subtle rises in arrhythmic threshold, delayed repolarisation, blunted muscle response, changes in autonomic tone. Chronic sub-clinical depletion can present not as a dramatic crisis but as a slow drift toward symptoms that get catalogued under other names: palpitations, post-exertional weakness, fatigue, cramps, anxiety, poor stress tolerance.
+Every excitable cell in the body (every cardiac myocyte, every neuron, every skeletal muscle fibre) maintains its resting membrane potential through a potassium gradient stabilised by the Na⁺/K⁺-ATPase pump. Deviations in tissue potassium, even small ones, alter the excitability of these cells: a slightly lower threshold for arrhythmia, delayed repolarisation, blunted muscle response, changes in autonomic tone. Chronic sub-clinical depletion can present not as a dramatic crisis but as a slow drift toward symptoms that get catalogued under other names: palpitations, post-exertional weakness, fatigue, cramps, anxiety, poor stress tolerance.
 
 ### Vascular function and blood pressure
 

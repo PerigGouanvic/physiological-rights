@@ -15,7 +15,7 @@ last_revised: December 2026
 
 # Did you know…
 
-**Glutathione is to the inside of your cells what vitamin C is to the outside: the master antioxidant, present in every cell, controlling redox balance, detoxification, and immune function{% include cite.html id="forman-2009" ex="abstract" %}{% include cite.html id="frei-1989" ex="abstract" %}.** It is not measured in ordinary clinical care. Its rate of synthesis depends on cysteine availability, which is often the limiting factor{% include cite.html id="griffith-1999" ex="abstract" %}. And its role in cancer is one of the more nuanced stories in cellular biology: essential in healthy tissue, exploited by tumors to resist chemotherapy.
+**Glutathione is to the inside of your cells what vitamin C is to the outside: the master antioxidant, present in every cell, controlling redox balance, detoxification, and immune function{% include cite.html id="forman-2009" ex="abstract" %}{% include cite.html id="frei-1989" ex="abstract" %}.** It is not measured in ordinary clinical care. Its rate of synthesis is limited by the enzyme gamma-glutamylcysteine synthetase and is also modulated by the availability of its substrates, primarily cysteine{% include cite.html id="griffith-1999" ex="abstract" %}. And its role in cancer is one of the more nuanced stories in cellular biology: essential in healthy tissue, exploited by tumors to resist chemotherapy.
 
 ## The claim, in the reference of redox biology
 
@@ -27,8 +27,8 @@ Its functions extend to drug detoxification (phase II conjugation), clearance of
 
 The peer-reviewed picture is:
 
-- **In healthy cells**, glutathione is crucial for the removal and detoxification of carcinogens{% include cite.html id="balendiran-2004" ex="abstract" %}. Low intracellular GSH increases oxidative damage and mutagenesis{% include cite.html id="traverso-2013" ex="abstract" %}.
-- **In tumor cells**, elevated glutathione is associated with tumor progression and increased resistance to chemotherapeutic drugs{% include cite.html id="balendiran-2004" ex="abstract" %}. Cisplatin, for example, is conjugated to GSH and exported from the cell, and elevated GSH in tumor cells correlates with cisplatin resistance{% include cite.html id="traverso-2013" ex="cisplatin" %}.
+- **In healthy cells**, glutathione is crucial for the removal and detoxification of carcinogens{% include cite.html id="balendiran-2004" ex="abstract" %}. A GSH deficiency increases susceptibility to oxidative stress, which is implicated in the progression of cancer{% include cite.html id="traverso-2013" ex="abstract" %}.
+- **In tumor cells**, elevated glutathione is associated with tumor progression and increased resistance to chemotherapeutic drugs{% include cite.html id="balendiran-2004" ex="abstract" %}. For cisplatin, for example, GSH has been proposed to help pump the drug out of the cell, and many cisplatin-resistant cells overexpress GSH{% include cite.html id="traverso-2013" ex="cisplatin" %}.
 
 The clinical implication is not "always supplement glutathione." It is: understand the tissue context. Supplementing during active chemotherapy may reduce drug efficacy. Supporting synthesis in the general population as part of oxidative defence is a different question with a different answer.
 

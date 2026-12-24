@@ -18,7 +18,7 @@ Deficiency diseases are the named, end-stage states of lacking one nutrient. Eac
 
 ### From history
 
-By one estimate reported by Wacker and Holick, **"upwards of 80–90% of children living in Northern Europe and in Northeastern United States had evidence of rickets"**. Ultraviolet light and then sunlight were shown to improve rachitic children; vitamin D was added to milk and sun exposure was promoted, and **"within a few years these interventions essentially eradicated rickets"**.{% include cite.html id="wacker-holick-2013" ex="history" %} The nutrient alone is not always enough: **"Rickets with hypomagnesaemia will not respond to massive doses of vitamin D."**{% include cite.html id="schwalfenberg-2017" ex="vitd" %}
+By one estimate for the turn of the twentieth century, reported by Wacker and Holick, **"upwards of 80–90% of children living in Northern Europe and in Northeastern United States had evidence of rickets"**. Ultraviolet light and then sunlight were shown to improve rachitic children; vitamin D was added to milk and sun exposure was promoted, and **"within a few years these interventions essentially eradicated rickets"**.{% include cite.html id="wacker-holick-2013" ex="history" %} The nutrient alone is not always enough: **"Rickets with hypomagnesaemia will not respond to massive doses of vitamin D."**{% include cite.html id="schwalfenberg-2017" ex="vitd" %}
 
 Recognising these diseases is not guaranteed even today. In an Australian study of the cases of Wernicke-Korsakoff syndrome it identified, **"Only four cases (16%) had been diagnosed during life."** The same study found that the syndrome had become less common since thiamine was added to bread flour.{% include cite.html id="harper-1998" ex="abstract" %}
 

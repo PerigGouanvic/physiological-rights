@@ -31,7 +31,7 @@ title: Right to Adequate Thiamine (Vitamin B1) Status
 
 Imagine that every cell in your body is a factory running on electricity. Thiamine (B1) is not the fuel: it is the electrical transformer that makes the fuel usable. Without it, the mitochondrial power plant slows, overruns, or partially breaks down, depending on the organs affected.
 
-Thiamine is the limiting cofactor of three fundamental enzymes of energy metabolism: pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase, and transketolase.{% include cite.html id="marrs-lonsdale-2021" ex="halflife" %}
+Thiamine is a limiting cofactor of several enzymes of energy metabolism, among them pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase, and transketolase.{% include cite.html id="marrs-lonsdale-2021" ex="halflife" %}
 
 ---
 
@@ -39,17 +39,17 @@ Thiamine is the limiting cofactor of three fundamental enzymes of energy metabol
 
 Thiamine deficiency has been known since the era of beriberi linked to polished rice, documented from the late 19th century in Asia.
 
-From the 1970s–2000s, Dr Derrick Lonsdale published dozens of papers showing that thiamine deficiency without the classic signs of beriberi is widespread in the United States and linked to behavioural disorders, developmental problems, and chronic disease, while remaining largely ignored.{% include cite.html id="lonsdale-2006" ex="abstract" %}
+From 1973 on, Dr Derrick Lonsdale published some thirty papers on thiamine. His 2006 review discussed the unusual manifestations of its deficiency and its potential role in modern nutrition, arguing that excessive intake of simple carbohydrates increases the need for the vitamin.{% include cite.html id="lonsdale-2006" ex="abstract" %}
 
 In 2021, a review in *Nutrients* by Chandler Marrs and Derrick Lonsdale (*Hiding in Plain Sight: Modern Thiamine Deficiency*) pointed out that the NIH itself states that no current data on thiamine deficiency rates in the United States are available, not because the problem has been resolved, but because thiamine is not being measured.{% include cite.html id="marrs-lonsdale-2021" ex="rare" %}
 
-> *"TD is believed to be rare in developed, food-secure countries […] As a result of this perception, thiamine is not consistently assessed in healthcare practice or in the nutritional surveys that guide policy."*{% include cite.html id="marrs-lonsdale-2021" ex="rare" %}
+> *"TD is believed to be rare in developed, food-secure countries, except in certain populations or medical situations. As a result of this perception, thiamine is not consistently assessed in healthcare practice or in the nutritional surveys that guide policy."*{% include cite.html id="marrs-lonsdale-2021" ex="rare" %}
 
 ---
 
 ## Demystifying: B1 is not "easy to obtain"
 
-Officially, the recommended intake (≈1.1–1.2 mg/day) would be easily achieved through diet, but numerous modern factors destroy or deplete B1: cereal refining, high-temperature cooking, coffee/tea containing thiaminases, alcohol, diuretics, metformin, PPIs, stress, and chronic hyperglycaemia.{% include cite.html id="marrs-lonsdale-2021" ex="drugs" %}{% include cite.html id="gomes-2021" ex="abstract" %}
+Officially, the recommended intake (≈1.1–1.2 mg/day) would be easily achieved through diet, but numerous modern factors destroy or deplete B1: cereal refining, high-temperature cooking, coffee/tea compounds that oxidise thiamine, alcohol, diuretics, metformin, PPIs, stress, and chronic hyperglycaemia.{% include cite.html id="marrs-lonsdale-2021" ex="drugs" %}{% include cite.html id="gomes-2021" ex="abstract" %}
 
 Thiamine has a very short half-life and limited storage capacity, so any increase in demand (infection, pregnancy, surgery, high carbohydrate intake) can unmask functional deficiency within weeks.{% include cite.html id="marrs-lonsdale-2021" ex="halflife" %}
 
@@ -69,7 +69,7 @@ This phenomenon particularly affects type 2 diabetics, obese individuals in "hig
 
 A person in chronic hyperinsulinemia and central adiposity carries a metabolism running at high throughput between meals as well as during them. Compensatory hyperinsulinemia drives sustained glycolytic flux. Adipose tissue is engaged in continuous cycles of lipolysis, re-esterification, and gluconeogenesis from released glycerol and free fatty acids. Muscle work at a higher body weight imposes a higher basal energetic cost. Each of these engages the thiamine-dependent enzymes of central carbon metabolism. The overweight metabolism is thiamine-hungry in a way that eating white bread only reproduces episodically.
 
-The pharmaceutical load that often accompanies the metabolic phenotype compounds the depletion. Metformin, loop and thiazide diuretics for hypertension, proton pump inhibitors, and higher-than-average coffee intake all lower thiamine stores by the mechanisms flagged above.
+The pharmaceutical load that often accompanies the metabolic phenotype compounds the depletion. Loop and thiazide diuretics for hypertension, proton pump inhibitors, and higher-than-average coffee intake lower thiamine stores by the mechanisms flagged above, and metformin competes with thiamine for its transporters.
 
 The clinical consequence is that fatigue, cognitive fog, and the sense of running on empty in overweight adults are not always primarily a caloric or macronutrient problem. They can express a thiamine deficit driven by a body doing too much of the work of glycolysis and lipid recycling at once. In the practitioner case literature, the energy response to thiamine repletion in this population is often rapid and subjectively pronounced. It belongs to the small class of nutritional [interventions that show themselves](/editorials/interventions-that-show-themselves/) to the person taking them, on a short time scale, without a laboratory test.
 
@@ -77,7 +77,7 @@ The clinical consequence is that fatigue, cognitive fog, and the sense of runnin
 
 ## Who is really at risk?
 
-Measurable deficits have been observed in: psychiatric patients, pregnant women, emergency department patients, obese individuals (especially pre-bariatric surgery), dialysis patients, heart failure patients on diuretics, the elderly, people with chronic illness, and patients on artificial nutrition.{% include cite.html id="gomes-2021" ex="abstract" %}
+Confirmed non-alcoholic deficiency has been reported in adults with cancer, gastrointestinal diseases, heart failure or obesity, and after bariatric surgery, chronic diuretic use, repeated vomiting, parenteral nutrition lacking thiamine, food insecurity or restrictive diets.{% include cite.html id="gomes-2021" ex="abstract" %}
 
 > *"The number and variety of symptomatic thiamine-deficient adults identified in this review demonstrates that thiamine deficiency is not exclusive to LMICs and, in high-income settings, is not exclusive to alcoholic patients."*{% include cite.html id="gomes-2021" ex="abstract" %}
 
@@ -85,7 +85,7 @@ Measurable deficits have been observed in: psychiatric patients, pregnant women,
 
 ## Genetics: when B1 meets its transporters
 
-Rare loss-of-function mutations in the SLC19A2 and SLC19A3 genes (THTR1 and THTR2 transporters) can reduce absorption or utilization of thiamine and cause early-onset diabetes (SLC19A2){% include cite.html id="jungtrakoon-2019" ex="abstract" %} or neurological disorders (SLC19A3).{% include cite.html id="szabo-2025" ex="mutations" %} Common SLC19A3 variants are not more frequent in patients with type 2 diabetes, but one of them goes with higher insulin resistance and HbA1c in those who carry it.{% include cite.html id="szabo-2025" ex="glucose" %}
+Rare loss-of-function mutations in the SLC19A2 and SLC19A3 genes (THTR1 and THTR2 transporters) can reduce absorption or utilization of thiamine and cause early-onset diabetes (SLC19A2){% include cite.html id="jungtrakoon-2019" ex="abstract" %} or neurological disorders (SLC19A3).{% include cite.html id="szabo-2025" ex="mutations" %} Common SLC19A3 variants are not more frequent in patients with type 2 diabetes, but one of them goes with higher insulin resistance and HbA1c in the patients with diabetes who carry it.{% include cite.html id="szabo-2025" ex="glucose" %}
 
 In these individuals, a "normal" intake may be insufficient, lowering the clinical deficiency threshold and modifying the response to supplementation.
 
@@ -95,7 +95,7 @@ In these individuals, a "normal" intake may be insufficient, lowering the clinic
 
 The brainstem and autonomic nervous system, highly dependent on mitochondrial ATP, are particularly vulnerable to thiamine deficiency, which can cause dysautonomia (POTS, tachycardia, exercise intolerance, vasomotor disturbances), anxiety, and brain fog, according to practitioners who treat it.{% include cite.html id="eonutrition-sibo" ex="gut" %}
 
-At the digestive level, B1 is necessary for acetylcholine synthesis for the vagus nerve; its deficiency can lead to gastroparesis, constipation, reflux, and presentations confused with SIBO or IBS.{% include cite.html id="eonutrition-sibo" ex="ach" %}
+At the digestive level, B1 is necessary for acetylcholine synthesis for the vagus nerve; according to a practitioner, its deficiency can lead to gastroparesis, constipation, reflux, and presentations confused with SIBO or IBS.{% include cite.html id="eonutrition-sibo" ex="ach" %}
 
 > *"The gastrointestinal tract is one of the main systems that can be affected by a deficiency of thiamine […] often non-responsive to antimicrobial treatments. Yet, sometimes the issues improve greatly with vitamin B1 repletion."* — Elliot Overton, practitioner{% include cite.html id="eonutrition-sibo" ex="gut" %}
 
@@ -105,17 +105,17 @@ At the digestive level, B1 is necessary for acetylcholine synthesis for the vagu
 
 Serum thiamine poorly reflects tissue stores{% include cite.html id="jones-2021-etkac" ex="plasma" %} and can remain "normal" despite functional deficiency, as in a case of Wernicke encephalopathy with a normal serum thiamine level.{% include cite.html id="ono-2023" ex="abstract" %}
 
-Measurement of TDP (thiamine diphosphate) in whole blood is more relevant but remains limited by the absence of standardised thresholds and inter-laboratory variations;{% include cite.html id="jones-2021-etkac" ex="whole-blood" %} some data also suggest increased vulnerability of certain populations (e.g. Black subjects) at lower concentrations.{% include cite.html id="zahr-2024" ex="abstract" %}
+Measurement of TDP (thiamine diphosphate) in whole blood is more relevant but remains limited by the absence of standardised thresholds and inter-laboratory variations;{% include cite.html id="jones-2021-etkac" ex="whole-blood" %} some data also show lower whole blood TDP concentrations in Black participants than in White participants, with a clinical significance that remains to be determined.{% include cite.html id="zahr-2024" ex="abstract" %}
 
 Functional tests such as ETKAC also have important technical limitations; a study in thiamine-responsive children showed that no biomarker could reliably identify them individually.{% include cite.html id="hess-2024" ex="conclusion" %}
 
-In practice, several authors conclude that it is often rational to supplement empirically when the clinical picture is compatible, since thiamine is very safe and inexpensive.{% include cite.html id="gomes-2021" ex="abstract" %}
+In practice, when deficiency is suspected, some authors recommend collecting blood and starting thiamine immediately without waiting for the result, since thiamine is safe and inexpensive.{% include cite.html id="gomes-2021" ex="abstract" %}
 
 ---
 
 ## Health authorities vs scientific reality
 
-Official fact sheets (NIH, WHO, national agencies) state that thiamine deficiency is rare in developed countries and easily prevented through diet and fortification, but acknowledge not having recent data on actual deficiency rates.{% include cite.html id="marrs-lonsdale-2021" ex="rare" %}
+Thiamine deficiency is believed to be rare in developed, food-secure countries, and the NIH fact sheet states that no current data on deficiency rates in the United States are available.{% include cite.html id="marrs-lonsdale-2021" ex="rare" %}
 
 Independent reviews show on the contrary that modern deficiency is widely underestimated and poorly measured.{% include cite.html id="marrs-lonsdale-2021" ex="rare" %}{% include cite.html id="gomes-2021" ex="abstract" %}{% include cite.html id="bourassa-2021" %}
 
@@ -135,13 +135,13 @@ Thiamine hydrochloride, the standard supplement form, is water-soluble. It is ab
 
 ### Benfotiamine: chemistry and mechanism
 
-Benfotiamine (S-benzoylthiamine O-monophosphate) is a synthetic S-acyl derivative of thiamine, developed in Japan in the 1950s. Unlike thiamine hydrochloride, it crosses the intestinal wall by facilitated diffusion, is dephosphorylated at the brush border, and enters the circulation as S-benzoylthiamine. Once in the bloodstream it is hydrolysed to free thiamine, which is then taken up into tissues and phosphorylated to thiamine diphosphate, the active cofactor. The route delivers substantially higher intracellular thiamine concentrations in muscle, nerve, kidney, and retina than equimolar oral thiamine HCl. Its penetration of the central nervous system, however, is limited.{% include cite.html id="volvert-2008" ex="conclusion" %}{% include cite.html id="balakumar-2010" ex="abstract" %}
+Benfotiamine (S-benzoylthiamine O-monophosphate) is a synthetic S-acyl derivative of thiamine, developed in Japan in the 1950s. Unlike thiamine hydrochloride, it is dephosphorylated at the brush border to the more lipophilic S-benzoylthiamine, which diffuses across the intestinal cells into the circulation. Once in the bloodstream it is hydrolysed to free thiamine, which is then taken up into tissues and phosphorylated to thiamine diphosphate, the active cofactor. The route delivers substantially higher intracellular thiamine concentrations in muscle, nerve, kidney, and retina than equimolar oral thiamine HCl. Its penetration of the central nervous system, however, is limited.{% include cite.html id="volvert-2008" ex="conclusion" %}{% include cite.html id="balakumar-2010" ex="abstract" %}
 
-The mechanistic case for benfotiamine in metabolic disease was made in 2003 by Hans-Peter Hammes and colleagues in *Nature Medicine*.{% include cite.html id="hammes-2003" ex="abstract" %} Chronic hyperglycemia was known to drive four biochemical pathways of tissue damage: the polyol pathway, the hexosamine pathway, protein kinase C activation, and the formation of advanced glycation end products (AGEs). Hammes showed that benfotiamine, by activating the thiamine-dependent enzyme transketolase, shunts excess glycolytic intermediates into the pentose phosphate pathway and thereby blocks three of the four pathways at once. The finding gave a single molecule plausibly capable of preventing the microvascular complications of diabetes, at a cost of pennies per day. It also opened a broader hypothesis relevant to the [right to measure insulin](/rights/insulin/): any state of chronic hyperinsulinemia and hyperglycemia, well before frank diabetes, engages the same damage pathways, and the same transketolase intervention may partially interrupt them.
+The mechanistic case for benfotiamine in metabolic disease was made in 2003 by Hans-Peter Hammes and colleagues in *Nature Medicine*.{% include cite.html id="hammes-2003" ex="abstract" %} Chronic hyperglycemia was known to drive four biochemical pathways of tissue damage: the polyol pathway, the hexosamine pathway, protein kinase C activation, and the formation of advanced glycation end products (AGEs). Hammes showed that, in the retinas of diabetic animals, benfotiamine, by activating the thiamine-dependent enzyme transketolase, shunts excess glycolytic intermediates into the pentose phosphate pathway and thereby blocks three of the four pathways at once. The finding gave a single molecule plausibly capable of preventing the microvascular complications of diabetes, at a cost of pennies per day. It also opened a broader hypothesis relevant to the [right to measure insulin](/rights/insulin/): any state of chronic hyperinsulinemia and hyperglycemia, well before frank diabetes, engages the same damage pathways, and the same transketolase intervention may partially interrupt them.
 
 ### The neuropathy trials: two decades of consistent signals, no phase III sponsor
 
-The most substantial clinical evidence base for benfotiamine is in painful diabetic peripheral neuropathy. Winkler and colleagues, in 1999, reported in a six-week open trial of 36 patients that a benfotiamine–B-vitamin combination at 320 mg/day of benfotiamine improved pain and vibration sense more than lower doses.{% include cite.html id="winkler-1999" ex="abstract" %} The BEDIP study (Haupt, Ledermann, Köpcke, 2005) confirmed the finding in a three-week placebo-controlled pilot.{% include cite.html id="haupt-2005" ex="abstract" %} The BENDIP trial (Stracke and colleagues, 2008), a three-arm randomised double-blind study in 165 patients over six weeks, found an improvement in the Neuropathy Symptom Score that was significant per protocol (p = 0.033) and just short of significance by intention to treat (p = 0.055), more pronounced at 600 mg/day.{% include cite.html id="stracke-2008" ex="abstract" %} The trials are not large by pharmaceutical standards, but they are directionally consistent, mechanistically anchored, and use validated neuropathy endpoints. What they lack is the multi-thousand-patient phase III replication that would justify guideline inclusion. In the two decades since Hammes, no commercial actor has funded that trial.
+The most substantial clinical evidence base for benfotiamine is in painful diabetic peripheral neuropathy. Winkler and colleagues, in 1999, reported in a six-week open trial of 36 patients that a benfotiamine–B-vitamin combination at 320 mg/day of benfotiamine improved pain and vibration sense more than lower doses.{% include cite.html id="winkler-1999" ex="abstract" %} The BEDIP study (Haupt, Ledermann, Köpcke, 2005) confirmed the finding in a three-week placebo-controlled pilot.{% include cite.html id="haupt-2005" ex="abstract" %} The BENDIP trial (Stracke and colleagues, 2008), a three-arm randomised double-blind study in 165 patients over six weeks, found an improvement in the Neuropathy Symptom Score that was significant per protocol (p = 0.033) and just short of significance by intention to treat (p = 0.055), more pronounced at 600 mg/day; the Total Symptom Score showed no significant difference.{% include cite.html id="stracke-2008" ex="abstract" %} The trials are not large by pharmaceutical standards, but they are directionally consistent, mechanistically anchored, and use validated neuropathy endpoints. What they lack is the multi-thousand-patient phase III replication that would justify guideline inclusion. In the two decades since Hammes, no commercial actor has funded that trial.
 
 ### Beyond neuropathy
 
@@ -165,7 +165,7 @@ In most of Europe and in North America, benfotiamine is sold as a food supplemen
 
 ## The hope: a simple, safe, often transformative intervention
 
-Thiamine combines three rare properties: high safety even at elevated doses, very low cost, and the potential for rapid reversibility of sometimes debilitating symptoms (extreme fatigue, mild to moderate dysautonomia, functional digestive disorders, paradoxical anxiety).{% include cite.html id="gomes-2021" ex="abstract" %}
+Thiamine combines three rare properties: high safety even at elevated doses, very low cost, and in confirmed deficiency treated intravenously, partial or complete recovery from cardiac, neurologic, and metabolic symptoms.{% include cite.html id="gomes-2021" ex="abstract" %}
 
 > *"Treatment with intravenous thiamine resulted in partial or complete recovery from the symptoms (cardiac, neurologic, and metabolic disorders) for most patients."* — Gomes and colleagues, 2021{% include cite.html id="gomes-2021" ex="abstract" %}
 
