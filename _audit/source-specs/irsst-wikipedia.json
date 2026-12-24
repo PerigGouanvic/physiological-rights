@@ -1,0 +1,20 @@
+{
+ "sid": "irsst-wikipedia",
+ "short": "Wikipédia",
+ "title": "Institut de recherche Robert-Sauvé en santé et en sécurité du travail",
+ "authors": [
+  "Contributeurs de Wikipédia"
+ ],
+ "container": "fr.wikipedia.org",
+ "url": "https://fr.wikipedia.org/wiki/Institut_de_recherche_Robert-Sauv%C3%A9_en_sant%C3%A9_et_en_s%C3%A9curit%C3%A9_du_travail",
+ "excerpts": [
+  {
+   "key": "founding",
+   "where": "Introduction",
+   "anchor": "fondé en 1980",
+   "marks": [
+    "L’Institut de recherche Robert-Sauvé en santé et en sécurité du travail (IRSST) est un centre de recherche québécois fondé en 1980 et spécialisé dans la santé et la sécurité du travail[1],[2]."
+   ]
+  }
+ ]
+}

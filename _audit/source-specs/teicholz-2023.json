@@ -1,0 +1,32 @@
+{
+ "sid": "teicholz-2023",
+ "short": "Teicholz, 2023",
+ "excerpts": [
+  {
+   "key": "hypothesis",
+   "where": "A short history of saturated fat",
+   "anchor": "The diet-heart hypothesis was first proposed",
+   "marks": [
+    "The diet-heart hypothesis was first proposed in the 1950s by Ancel Keys"
+   ],
+   "to": "cause heart attacks [2]."
+  },
+  {
+   "key": "aha",
+   "where": "The American Heart Association adopts the hypothesis",
+   "anchor": "The second authority that came to adopt",
+   "marks": [
+    "Thus, from 1961 on, the AHA recommended that all men (and subsequently women) decrease their consumption of saturated fat, replacing these fats whenever possible with polyunsaturated vegetable oils, as the most promising measure of protection against heart disease [6]."
+   ]
+  },
+  {
+   "key": "guidelines",
+   "where": "United States dietary guidelines",
+   "anchor": "The Dietary Goals led to the establishment",
+   "marks": [
+    "The inaugural edition of the guidelines included advice to ‘Avoid too much fat, saturated fat, and cholesterol’ but did not include a specific numerical cap on saturated fats."
+   ]
+  }
+ ],
+ "note": "The publisher has issued a correction to this article (10.1097/01.med.0001118356.22843.75)."
+}

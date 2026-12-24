@@ -1,0 +1,16 @@
+{
+  "sid": "beard-1989",
+  "short": "Beard, Tobin & Green, 1989",
+  "container": "Journal of Nutrition",
+  "note": "Study in rats.",
+  "excerpts": [
+    {
+      "key": "abstract",
+      "where": "Abstract (full text not consulted)",
+      "anchor": "abstract",
+      "marks": [
+        "decreased rates of T3 production in iron-deficient anemic rats, as documented by turnover studies, may be related to decreased deiodinase activity and reduced peripheral formation of T3"
+      ]
+    }
+  ]
+}

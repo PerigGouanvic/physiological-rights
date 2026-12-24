@@ -1,0 +1,31 @@
+{
+ "sid": "politifact-2011-buffett",
+ "short": "PolitiFact, 2011",
+ "title": "Does a secretary pay higher taxes than a millionaire?",
+ "authors": [
+  "PolitiFact"
+ ],
+ "container": "PolitiFact",
+ "year": "2011",
+ "url": "https://www.politifact.com/article/2011/sep/21/does-secretary-pay-higher-taxes-millionaire/",
+ "excerpts": [
+  {
+   "key": "oped",
+   "where": "Buffett's op-ed, quoted",
+   "anchor": "We fact-checked",
+   "marks": [
+    "that’s actually a lower percentage than was paid by any of the other 20 people in our office"
+   ],
+   "to": "We rated the statement True."
+  },
+  {
+   "key": "secretary",
+   "where": "Buffett vs. his secretary",
+   "anchor": "who was mentioned by Obama but not by Buffett",
+   "marks": [
+    "We don’t know the taxes paid by Buffett’s secretary, who was mentioned by Obama but not by Buffett."
+   ],
+   "to": "not by Buffett."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "sid": "epa-origins",
+  "short": "US EPA",
+  "title": "The Origins of EPA",
+  "authors": [
+    "U.S. Environmental Protection Agency"
+  ],
+  "container": "epa.gov",
+  "url": "https://www.epa.gov/history/origins-epa",
+  "excerpts": [
+    {
+      "key": "birth",
+      "where": "The Origins of EPA",
+      "anchor": "Administrator Ruckelshaus was confirmed by the Senate",
+      "until": "Five months earlier, in July 1970",
+      "marks": [
+        "which is the traditional date we use as the birth of the agency",
+        "in July 1970, President Nixon had signed Reorganization Plan No. 3 calling for the establishment of EPA"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "sid": "moize-2024",
+ "short": "Moize et al., 2024",
+ "excerpts": [
+  {
+   "key": "supplements",
+   "where": "After bariatric surgery: supplementation",
+   "anchor": "A preoperative nutritional assessment is crucial",
+   "marks": [
+    "it is recommended to take a complete multivitamin and mineral supplement daily"
+   ]
+  },
+  {
+   "key": "deficiency",
+   "where": "After bariatric surgery: deficiency risk",
+   "anchor": "reduced acid secretion due to gastric resection",
+   "marks": [
+    "Although the degree of impact on nutrition absorption may vary among different surgical procedures, all of them have been shown to negatively impact serum levels of iron, vitamin B1 (thiamin), folate, vitamin B12, and vitamin D, increasing deficiency risk (92)."
+   ]
+  }
+ ]
+}

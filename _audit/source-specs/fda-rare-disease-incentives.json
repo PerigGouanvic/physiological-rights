@@ -1,0 +1,21 @@
+{
+  "sid": "fda-rare-disease-incentives",
+  "short": "FDA",
+  "title": "Medical Products for Rare Diseases and Conditions",
+  "authors": [
+    "U.S. Food and Drug Administration"
+  ],
+  "container": "fda.gov",
+  "url": "https://www.fda.gov/industry/medical-products-rare-diseases-and-conditions",
+  "excerpts": [
+    {
+      "key": "incentives",
+      "where": "Incentive programs",
+      "anchor": "Orphan Drug Designation program provides orphan status",
+      "marks": [
+        "Tax credits for qualified clinical trials Exemption from user fees Potential for seven years of market exclusivity after approval"
+      ],
+      "until": "Potential for seven years of market exclusivity"
+    }
+  ]
+}

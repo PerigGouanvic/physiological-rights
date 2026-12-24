@@ -1,0 +1,21 @@
+{
+ "sid": "jhsph-wikipedia",
+ "short": "Wikipedia",
+ "title": "Johns Hopkins Bloomberg School of Public Health",
+ "authors": [
+  "Wikipedia contributors"
+ ],
+ "container": "en.wikipedia.org",
+ "url": "https://en.wikipedia.org/wiki/Johns_Hopkins_Bloomberg_School_of_Public_Health",
+ "excerpts": [
+  {
+   "key": "founding",
+   "where": "History",
+   "anchor": "In 1913, the Rockefeller Foundation sponsored",
+   "marks": [
+    "In June 1916, the executive committee of the Rockefeller Foundation approved the plan to organize an institute or school of public health at Johns Hopkins University"
+   ],
+   "until": "In June 1916, the executive committee"
+  }
+ ]
+}

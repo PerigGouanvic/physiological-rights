@@ -1,0 +1,25 @@
+{
+ "sid": "fermaglich-miller-2023",
+ "short": "Fermaglich & Miller, 2023",
+ "title": "A comprehensive study of the rare diseases and conditions targeted by orphan drug designations and approvals over the forty years of the Orphan Drug Act",
+ "authors": [
+  "Fermaglich LJ",
+  "Miller KL"
+ ],
+ "container": "Orphanet Journal of Rare Diseases",
+ "year": "2023",
+ "volume": "18",
+ "pages": "163",
+ "doi": "10.1186/s13023-023-02790-7",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10290406/",
+ "excerpts": [
+  {
+   "key": "approvals",
+   "where": "Results",
+   "anchor": "There were 882 initial approvals",
+   "marks": [
+    "There were 882 initial approvals (first approval falling under one orphan designation) representing 392 rare diseases."
+   ]
+  }
+ ]
+}

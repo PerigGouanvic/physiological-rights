@@ -1,0 +1,50 @@
+{
+ "sid": "daa-starvation-syndrome",
+ "short": "Dietitians Australia, The starvation syndrome",
+ "excerpts": [
+  {
+   "key": "physical",
+   "where": "Effects during the Minnesota study: physical",
+   "anchor": "Weight loss up to 25% of original",
+   "marks": [
+    "Decreased body temperature",
+    "Decreases in heart rate and respiration",
+    "Reduction in basal metabolic rate",
+    "Impaired immune system"
+   ]
+  },
+  {
+   "key": "behaviour",
+   "where": "Effects during the Minnesota study: food and social life",
+   "anchor": "Food preoccupation - constant thoughts",
+   "marks": [
+    "Food preoccupation - constant thoughts about food and eating; food as the dominating topic of conversation, reading and daydreaming; new interest in reading cookbooks and menus Binge eating followed by self-criticism."
+   ]
+  },
+  {
+   "key": "libido",
+   "where": "Effects during the Minnesota study: social",
+   "anchor": "Social withdrawal and isolation.",
+   "marks": [
+    "Reduced libido (sex-drive)"
+   ]
+  },
+  {
+   "key": "mood",
+   "where": "Effects during the Minnesota study: psychological",
+   "anchor": "Depression and anxiety.",
+   "marks": [
+    "Depression and anxiety.",
+    "Mood swings, irritability and outbursts of anger."
+   ]
+  }
+ ],
+ "title": "The starvation syndrome",
+ "authors": [
+  "Dietitians Australia"
+ ],
+ "container": "Dietitians Australia (patient handout, after Garner 1997)",
+ "year": "2021",
+ "url": "https://member.dietitiansaustralia.org.au/Common/Uploaded%20files/DAA/Resource_Library/2021/The_starvation_syndrome.pdf",
+ "note": "Secondary source: a two-page handout summarising the Minnesota study."
+}

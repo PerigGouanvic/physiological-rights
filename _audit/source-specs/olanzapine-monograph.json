@@ -1,0 +1,22 @@
+{
+ "sid": "olanzapine-monograph",
+ "short": "Olanzapine product monograph, 2020",
+ "title": "Product monograph: Olanzapine tablets",
+ "authors": [
+  "Jubilant Generics Limited; Pharmapar Inc."
+ ],
+ "year": "2020",
+ "container": "Health Canada Drug Product Database",
+ "excerpts": [
+  {
+   "key": "weight",
+   "where": "Warnings and precautions, weight changes",
+   "anchor": "In 13 placebo-controlled olanzapine monotherapy studies",
+   "marks": [
+    "22.2% of olanzapine-treated"
+   ],
+   "from": "In 13 placebo-controlled",
+   "to": "(BMI) categories."
+  }
+ ]
+}

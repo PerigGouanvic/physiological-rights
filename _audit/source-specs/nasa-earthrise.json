@@ -1,0 +1,20 @@
+{
+ "sid": "nasa-earthrise",
+ "short": "NASA Science",
+ "title": "Earthrise",
+ "authors": [
+  "NASA"
+ ],
+ "container": "NASA Science",
+ "url": "https://science.nasa.gov/solar-system/earthrise/",
+ "excerpts": [
+  {
+   "key": "date",
+   "where": "Earthrise",
+   "anchor": "The famous color photograph known as Earthrise",
+   "marks": [
+    "They were taken on December 24, 1968 by the crew of Apollo 8"
+   ]
+  }
+ ]
+}

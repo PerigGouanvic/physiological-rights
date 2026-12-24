@@ -1,0 +1,22 @@
+{
+ "sid": "orphan-drug-act-findings",
+ "short": "Orphan Drug Act, findings",
+ "title": "Orphan Drug Act (Public Law 97-414, as amended): relevant excerpts",
+ "authors": [
+  "U.S. Congress"
+ ],
+ "container": "U.S. Food and Drug Administration",
+ "year": "1983",
+ "url": "https://www.fda.gov/industry/designating-orphan-product-drugs-and-biological-products/orphan-drug-act-relevant-excerpts",
+ "excerpts": [
+  {
+   "key": "findings",
+   "where": "Congressional findings",
+   "anchor": "The Congress finds that",
+   "marks": [
+    "because so few individuals are affected by any one rare disease or condition"
+   ],
+   "until": "(6) it is in the public interest"
+  }
+ ]
+}

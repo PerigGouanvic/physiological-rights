@@ -1,0 +1,30 @@
+{
+ "sid": "mcgill-oss-minnesota",
+ "short": "Schwarcz, 2021 (McGill OSS)",
+ "excerpts": [
+  {
+   "key": "design",
+   "where": "On the experiment",
+   "anchor": "After three months their food intake was cut",
+   "marks": [
+    "After three months their food intake was cut to1570 calories a day while the same activity regimen was maintained.",
+    "typical of what would have been available in meagre amounts to the hungry of Europe during the war"
+   ]
+  },
+  {
+   "key": "weight",
+   "where": "On the experiment",
+   "anchor": "At the end of the six-month period",
+   "from": "At the end of the six-month period",
+   "marks": [
+    "At the end of the six-month period, the men had lost twenty-five percent of their body weight."
+   ]
+  }
+ ],
+ "title": "Rutabagas and Weight Loss",
+ "authors": [
+  "Joe Schwarcz"
+ ],
+ "container": "McGill University, Office for Science and Society",
+ "year": "2021"
+}

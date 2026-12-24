@@ -1,0 +1,21 @@
+{
+ "sid": "reston-wikipedia",
+ "short": "Wikipedia",
+ "title": "James Reston",
+ "authors": [
+  "Wikipedia contributors"
+ ],
+ "container": "en.wikipedia.org",
+ "url": "https://en.wikipedia.org/wiki/James_Reston",
+ "note": "Reston's own column (New York Times, 26 July 1971) is behind a subscription and was not read.",
+ "excerpts": [
+  {
+   "key": "operation",
+   "where": "China visit",
+   "anchor": "Reston wrote for the Times that in July 1971",
+   "marks": [
+    "After his appendix was removed through conventional surgery at the Anti-Imperialist Hospital in Beijing, his post-operative pain was treated by Li Chang-yuan with acupuncture"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "sid": "hhmi-history",
+ "short": "HHMI",
+ "title": "HHMI history",
+ "authors": [
+  "Howard Hughes Medical Institute"
+ ],
+ "container": "hhmi.org",
+ "url": "https://www.hhmi.org/about/history",
+ "excerpts": [
+  {
+   "key": "founded",
+   "where": "History",
+   "anchor": "founded in 1953",
+   "marks": [
+    "The Howard Hughes Medical Institute (HHMI) is a private biomedical research institution founded in 1953."
+   ]
+  }
+ ]
+}

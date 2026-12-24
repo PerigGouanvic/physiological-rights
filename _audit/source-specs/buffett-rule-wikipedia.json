@@ -1,0 +1,21 @@
+{
+ "sid": "buffett-rule-wikipedia",
+ "short": "Wikipedia",
+ "title": "Buffett Rule",
+ "authors": [
+  "Wikipedia contributors"
+ ],
+ "container": "en.wikipedia.org",
+ "url": "https://en.wikipedia.org/wiki/Buffett_Rule",
+ "excerpts": [
+  {
+   "key": "name",
+   "where": "Buffett Rule",
+   "anchor": "The Buffett Rule is named after",
+   "marks": [
+    "The Buffett Rule is named after American investor Warren Buffett"
+   ],
+   "to": "voiced support for increased income taxes on the wealthy."
+  }
+ ]
+}

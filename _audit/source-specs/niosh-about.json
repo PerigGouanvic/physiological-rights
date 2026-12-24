@@ -1,0 +1,20 @@
+{
+ "sid": "niosh-about",
+ "short": "CDC, NIOSH",
+ "title": "About NIOSH",
+ "authors": [
+  "National Institute for Occupational Safety and Health"
+ ],
+ "container": "cdc.gov",
+ "url": "https://www.cdc.gov/niosh/about/index.html",
+ "excerpts": [
+  {
+   "key": "act",
+   "where": "About NIOSH",
+   "anchor": "The Occupational Safety and Health Act of 1970 established",
+   "marks": [
+    "The Occupational Safety and Health Act of 1970 established the National Institute for Occupational Safety and Health (NIOSH) as a research institute"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "sid": "wellcome-history",
+ "short": "Wellcome",
+ "title": "The origins of the Wellcome Trust",
+ "authors": [
+  "Wellcome"
+ ],
+ "container": "wellcome.org",
+ "url": "https://wellcome.org/about-us/history",
+ "excerpts": [
+  {
+   "key": "will",
+   "where": "The origins of the Wellcome Trust",
+   "anchor": "The Wellcome Trust was formed in 1936",
+   "marks": [
+    "The Wellcome Trust was formed in 1936 in accordance with the will of Henry Wellcome"
+   ],
+   "from": "The Wellcome Trust was formed"
+  }
+ ]
+}

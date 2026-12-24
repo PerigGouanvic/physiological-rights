@@ -1,0 +1,31 @@
+{
+ "sid": "who-gaza-famine-2025",
+ "short": "FAO, UNICEF, WFP, WHO, 2025",
+ "excerpts": [
+  {
+   "key": "famine",
+   "where": "Joint news release, 22 August 2025",
+   "anchor": "More than half a million people in Gaza are trapped in famine",
+   "marks": [
+    "More than half a million people in Gaza are trapped in famine, marked by widespread starvation, destitution and preventable deaths, according to a new Integrated Food Security Phase Classification (IPC) analysis released today."
+   ]
+  },
+  {
+   "key": "conflict",
+   "where": "Joint news release, 22 August 2025",
+   "anchor": "Almost two years of conflict",
+   "marks": [
+    "Almost two years of conflict, repeated displacement, and severe restrictions on humanitarian access, compounded by repeated interruptions and impediments to access to food, water, medical aid, support to agriculture, livestock and fisheries and the collapse of health, sanitation, and market systems, have pushed people into starvation."
+   ]
+  }
+ ],
+ "title": "Famine confirmed for first time in Gaza",
+ "authors": [
+  "FAO",
+  "UNICEF",
+  "WFP",
+  "WHO"
+ ],
+ "container": "World Health Organization",
+ "year": "2025"
+}
