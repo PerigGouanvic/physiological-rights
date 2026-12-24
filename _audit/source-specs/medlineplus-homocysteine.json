@@ -1,0 +1,20 @@
+{
+ "sid": "medlineplus-homocysteine",
+ "short": "MedlinePlus, Homocysteine Test",
+ "title": "Homocysteine Test",
+ "authors": [
+  "MedlinePlus, US National Library of Medicine"
+ ],
+ "container": "medlineplus.gov",
+ "url": "https://medlineplus.gov/lab-tests/homocysteine-test/",
+ "excerpts": [
+  {
+   "key": "routine",
+   "where": "What is it used for?",
+   "anchor": "Routine homocysteine testing to screen for heart disease risk",
+   "marks": [
+    "Routine homocysteine testing to screen for heart disease risk isn't recommended for everyone."
+   ]
+  }
+ ]
+}

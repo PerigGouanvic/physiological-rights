@@ -26,5 +26,5 @@ Because the body makes these substances, they are rarely measured. [The Hunger W
 - [One Missing Letter](/critique/one-missing-letter/)
 - [Choline](/rights/choline/)
 - [Coenzyme Q10](/rights/coenzyme-q10/)
-- [Humans, primates, guinea pigs, and one fruit bat are the only mammals that do not make their own vitamin C](/did-you-know/vitamin-c-humans-among-few-mammals-not-synthesizing/)
+- [Humans, anthropoid primates, guinea pigs, and many bats are the only mammals that do not make their own vitamin C](/did-you-know/vitamin-c-humans-among-few-mammals-not-synthesizing/)
 - [Drug-nutrient depletion](/glossary/drug-nutrient-depletion/), [Mevalonate pathway](/glossary/mevalonate-pathway/), [Genetic polymorphism](/glossary/genetic-polymorphism/)

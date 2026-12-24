@@ -1,0 +1,15 @@
+{
+ "sid": "becher-2021",
+ "short": "Becher et al., 2021 (Swedish HF Registry)",
+ "note": "Heart failure patients only. An erratum is listed in PubMed (doi:10.1002/ejhf.2472); it was not read.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "In this nationwide HF registry, ID testing occurred in only about a quarter of the patients."
+   ]
+  }
+ ]
+}

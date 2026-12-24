@@ -1,0 +1,15 @@
+{
+ "sid": "li-2011",
+ "short": "Li et al., 2011",
+ "note": "A mouse xenograft study of one human lung cancer cell line, comparing three tocopherols. Tocotrienols were not tested.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "We designed the present study",
+   "marks": [
+    "δ-Tocopherol also effectively decreased oxidative DNA damage and nitrotyrosine formation and enhanced apoptosis in tumor cells"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "sid": "myokines-review-2025",
+ "short": "Dobre et al., 2025",
+ "excerpts": [
+  {
+   "key": "list",
+   "where": "Abstract",
+   "anchor": "alterations in myokines such as myostatin",
+   "marks": [
+    "In obesity, diabetes, MASLD, and thyroid dysfunction, alterations in myokines such as myostatin, irisin, fibroblast growth factor 21 (FGF-21), apelin, brain-derived neurotrophic factor (BDNF), interleukin-6 (IL-6), and interleukin-15 (IL-15) influence glucose uptake, lipid oxidation, mitochondrial function, and systemic inflammation."
+   ],
+   "from": "In obesity, diabetes",
+   "to": "systemic inflammation."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+---
+sid: "shen-2018-annatto"
+title: "A 12-week evaluation of annatto tocotrienol supplementation for postmenopausal women: safety, quality of life, body composition, physical activity, and nutrient intake"
+short: "Shen et al., 2018"
+authors:
+  - "Shen CL"
+  - "Wang S"
+  - "Yang S"
+  - "Tomison MD"
+  - "Abbasi M"
+  - "Hao L"
+  - "Scott S"
+  - "Khan MS"
+  - "Romero AW"
+  - "Felton CK"
+  - "Mo H"
+container: "BMC complementary and alternative medicine"
+year: "2018"
+volume: "18"
+issue: "1"
+pages: "198"
+doi: "10.1186/s12906-018-2263-0"
+pmid: "29954374"
+pmcid: "PMC6022510"
+note: "A bone-health trial; the supplement was supplied by American River Nutrition, Dr Barrie Tan's company."
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "deltagold"
+    where: "Methods"
+    marks:
+      - "DeltaGold 70, an extract from annatto seed with 70% purity, consisted of 90% delta-tocotrienol and 10% gamma-tocotrienol."
+    paras:
+      - "Placebo and tocotrienol supplementof the same lot were supplied by American River Nutrition, Inc., Hadley, MA (US Food and Drug Aministation, Investigational New Drug (IND) number 120,761). Placebo softgels were made of the same size and color as the tocotrienol softgelts for identifical appearance and taste. DeltaGold 70, an extract from annatto seed with 70% purity, consisted of 90% delta-tocotrienol and 10% gamma-tocotrienol."
+---

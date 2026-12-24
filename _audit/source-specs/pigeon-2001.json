@@ -1,0 +1,22 @@
+{
+ "sid": "pigeon-2001",
+ "short": "Pigeon et al., 2001",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Taken together, our data strongly suggest that the product of the new liver-specific gene HEPC might play a specific role during iron overload and exhibit additional functions distinct from its antimicrobial activity."
+   ]
+  },
+  {
+   "key": "affiliation",
+   "where": "Author information",
+   "anchor": "INSERM U522",
+   "marks": [
+    "Author information: (1)INSERM U522, CHRU Pontchaillou, Rennes, France. christelle.pigeon@rennes.inserm.fr"
+   ]
+  }
+ ]
+}

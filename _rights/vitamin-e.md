@@ -41,7 +41,7 @@ Vitamin E is a generic term for eight fat-soluble molecules divided into two sub
 
 The key structural distinction: tocopherols have a saturated, rigid side chain; tocotrienols have an unsaturated chain with three double bonds, making them more mobile in cell membranes. This seemingly minor difference produces radically different biological behaviours.{% include cite.html id="sen-2006" ex="abstract" %}
 
-The hepatic alpha-tocopherol transfer protein (α-TTP) is the central "gatekeeper" of vitamin E metabolism. This protein **preferentially selects** RRR-alpha-tocopherol (the natural form) and directs the other forms toward degradation and excretion. It was this biological selectivity that led researchers, from the 1960s onward, to equate "vitamin E" with "alpha-tocopherol." But that equation, understandable at the time, is today a manifest scientific error.{% include cite.html id="traber-2012" ex="abstract" %}{% include cite.html id="sen-2006" ex="abstract" %}
+The hepatic alpha-tocopherol transfer protein (α-TTP) is the central "gatekeeper" of vitamin E metabolism. This protein **preferentially selects** RRR-alpha-tocopherol (the natural form) and directs the other forms toward degradation and excretion.{% include cite.html id="ods-vitamin-e" ex="ttp" %}{% include cite.html id="lpi-vitamin-e" ex="ttp" %} It was this biological selectivity that led researchers, from the 1960s onward, to equate "vitamin E" with "alpha-tocopherol." But that equation, understandable at the time, is today a manifest scientific error.{% include cite.html id="sen-2006" ex="abstract" %}
 
 > *"Current developments in vitamin E research clearly indicate that members of the vitamin E family are not redundant with respect to their biological functions."* — Chandan Sen, Savita Khanna and Sashwati Roy, *Life Sciences*, 2006{% include cite.html id="sen-2006" ex="abstract" %}
 
@@ -71,7 +71,7 @@ Evans, with Oliver H. Emerson and Gladys Anderson Emerson, isolated the active c
 
 ### 1938: Synthesis and the Beginning of Confusion
 
-Swiss chemists synthesised the molecule. The synthetic version (dl-alpha-tocopherol) is a racemic mixture of **eight stereoisomers**, of which only one corresponds to the natural form (d-alpha or RRR-alpha). The α-TTP transfer protein recognises only the natural form efficiently; the other seven isomers have reduced or negligible biological activity. This distinction would be massively ignored in subsequent decades.{% include cite.html id="traber-2012" ex="abstract" %}
+Swiss chemists synthesised the molecule. The synthetic version (dl-alpha-tocopherol) is a racemic mixture of **eight stereoisomers**, of which only one corresponds to the natural form (d-alpha or RRR-alpha). Serum and tissues maintain only four of the eight, the 2R forms, natural one included; the other four are not usable by the body. This distinction would be massively ignored in subsequent decades.{% include cite.html id="ods-vitamin-e" ex="stereoisomers" %}{% include cite.html id="lpi-vitamin-e" ex="forms" %}
 
 ### 2000: The RDA Set at 15 mg
 
@@ -139,7 +139,7 @@ The standard test, serum alpha-tocopherol measurement, has serious limitations k
 
 No standard panel measures:
 - **Gamma-tocopherol**, despite its distinct anticancer and anti-inflammatory properties{% include cite.html id="jiang-2022" ex="abstract" %}
-- **Delta-tocopherol**, potentially the most potent apoptosis inducer in certain cancers{% include cite.html id="aggarwal-2019" ex="delta" %}
+- **Delta-tocopherol**, potentially the most potent apoptosis inducer in certain cancers{% include cite.html id="li-2011" ex="abstract" %}
 - **Tocotrienols** (alpha, gamma, delta): neuroprotective, cardioprotective, anticancer{% include cite.html id="sen-2006" ex="abstract" %}{% include cite.html id="aggarwal-2019" ex="delta" %}
 - **Urinary metabolites** (α-CEHC), which could serve as functional biomarkers but have not been broadly studied{% include cite.html id="traber-2014" ex="assessment" %}
 
@@ -220,7 +220,7 @@ Tocotrienols inhibit **HMG-CoA reductase** (the statin target enzyme) by a disti
 "Vitamin E" designates eight molecules. Saying "I take vitamin E" is as imprecise as saying "I take an antibiotic" without specifying which one. Everyone (doctors, patients, authorities, industry) uses the term in the singular. The conversation starts on the wrong foot from the first syllable.
 
 **Layer 2: The standard supplement is the wrong one.**
-Most supplements contain **dl-alpha-tocopheryl acetate**: synthetic form (8 stereoisomers, only one biologically active), alpha only (excluding gamma, delta, and all tocotrienols), and in acetate form (requiring intestinal conversion to become active). Taking this supplement is like hiring an orchestra of 8 musicians where 7 barely play.{% include cite.html id="traber-2012" ex="abstract" %}
+Most supplements contain **dl-alpha-tocopheryl acetate**: synthetic form (8 stereoisomers, only four maintained in the body), alpha only (excluding gamma, delta, and all tocotrienols), and in acetate form (requiring intestinal conversion to become active). Taking this supplement is like hiring an orchestra of 8 musicians where 4 barely play.{% include cite.html id="ods-vitamin-e" ex="stereoisomers" %}{% include cite.html id="lpi-vitamin-e" ex="forms" %}
 
 **Layer 3: The right supplement sabotages another family member.**
 Even natural d-alpha-tocopherol, taken alone at high dose, **depletes gamma-tocopherol**, depriving the body of unique anti-inflammatory and anticancer properties.{% include cite.html id="handelman-1985" ex="abstract" %}
@@ -240,7 +240,7 @@ RDAs are expressed solely in mg of alpha-tocopherol. Tocotrienols, gamma- and de
 
 **Dr Maret G. Traber** (Linus Pauling Institute, Oregon State University): biochemist trained at UC Berkeley, she developed stable isotope methods to assess vitamin E status in humans. A member of the Institute of Medicine panel that set the RDA in 2000, she demonstrated with a zebrafish model that vitamin E is **critical for brain and spinal cord formation**.{% include cite.html id="traber-2014" ex="abstract" %}
 
-**Dr Barrie Tan, PhD** (formerly University of Massachusetts; co-founder of American River Nutrition): a leading developer of tocotrienol extraction, with an evident commercial stake in the field. He discovered and developed the commercial extraction of tocotrienols from three plant sources: palm oil (1992), rice bran (1998), and **annatto/achiote** (2002), the only natural source containing **exclusively tocotrienols with no tocopherols**. His product DeltaGold® (pure annatto delta- and gamma-tocotrienols) represents the first formulation allowing tocotrienol supplementation without alpha-tocopherol interference.{% include cite.html id="benson-2019-tan" %}
+**Dr Barrie Tan, PhD** (formerly University of Massachusetts; co-founder of American River Nutrition): a leading developer of tocotrienol extraction, with an evident commercial stake in the field. He discovered and developed the commercial extraction of tocotrienols from three plant sources: palm oil (1992), rice bran (1998), and **annatto/achiote** (2002),{% include cite.html id="benson-2019-tan" ex="discoveries,affiliation" %} the only natural source containing **exclusively tocotrienols with no tocopherols**.{% include cite.html id="hansen-2015" ex="abstract" %} His product DeltaGold® (pure annatto delta- and gamma-tocotrienols) represents the first formulation allowing tocotrienol supplementation without alpha-tocopherol interference.{% include cite.html id="shen-2018-annatto" ex="deltagold" %}
 
 **Prof. Chandan K. Sen, PhD** (formerly Ohio State University): his laboratory discovered in 2000 the neuroprotective capacity of alpha-tocotrienol at nanomolar concentrations. His work demonstrated three distinct mechanisms by which tocotrienols protect the brain against stroke. His group has pursued clinical studies in people at risk of stroke.{% include cite.html id="sen-2000" ex="abstract" %}{% include cite.html id="rink-2011" ex="abstract" %}{% include cite.html id="park-2011" ex="abstract" %}
 
@@ -269,7 +269,7 @@ RDAs are expressed solely in mg of alpha-tocopherol. Tocotrienols, gamma- and de
 - Request a **lipid-corrected** serum measurement (α-T/cholesterol+triglycerides ratio) rather than the raw figure
 - Choose supplements containing a **full spectrum**: natural mixed tocopherols (d-alpha, gamma, delta) **and** tocotrienols
 - Avoid isolated synthetic alpha-tocopherol supplements (dl-alpha)
-- For specific neuroprotection: consider pure annatto tocotrienols (delta + gamma-T3, without alpha-tocopherol){% include cite.html id="benson-2019-tan" %}
+- For specific neuroprotection: consider pure annatto tocotrienols (delta + gamma-T3, without alpha-tocopherol){% include cite.html id="hansen-2015" ex="abstract" %}{% include cite.html id="shen-2018-annatto" ex="deltagold" %}{% include cite.html id="nakaso-2016" ex="abstract" %}
 - Food sources rich in full spectrum: wheat germ (tocopherols), red palm oil (tocotrienols), rice bran (mixed), varied nuts and seeds
 
 **For medicine:**

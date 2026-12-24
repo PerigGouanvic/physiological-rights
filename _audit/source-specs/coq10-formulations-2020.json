@@ -1,0 +1,16 @@
+{
+ "sid": "coq10-formulations-2020",
+ "short": "Pastor-Maldonado et al., 2020",
+ "title": "Coenzyme Q10: Novel Formulations and Medical Trends",
+ "excerpts": [
+  {
+   "key": "fat",
+   "where": "Formulations and bioavailability",
+   "anchor": "absorption is enhanced when taken with a meal",
+   "marks": [
+    "its absorption is enhanced when taken with a meal having a high oil/fat content"
+   ],
+   "to": "high oil/fat content."
+  }
+ ]
+}

@@ -28,4 +28,10 @@ excerpts:
       - "these are not generally considered a risk in healthy individuals"
     paras:
       - "In general, vitamin C has low toxicity, and high intakes of vitamin C do not cause serious adverse effects. However, high doses of vitamin C can lead to diarrhea, nausea, abdominal cramps, and other gastrointestinal disturbances. There are some concerns surrounding high vitamin C intakes, such as the formation of kidney stones and excess iron absorption, but these are not generally considered a risk in healthy individuals. The Tolerable Upper Intake Level for vitamin C ranges from 400 to 2,000 mg, depending on age."
+  - key: "iron"
+    where: "Health Risks from Excessive Vitamin C"
+    marks:
+      - "chronic consumption of high doses of vitamin C could exacerbate iron overload and result in tissue damage"
+    paras:
+      - "Due to the enhancement of nonheme iron absorption by vitamin C, a theoretical concern is that high vitamin C intakes might cause excess iron absorption. In healthy individuals, this does not appear to be a concern [8]. However, in individuals with hereditary hemochromatosis, chronic consumption of high doses of vitamin C could exacerbate iron overload and result in tissue damage [4,8]."
 ---

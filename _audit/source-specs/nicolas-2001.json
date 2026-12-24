@@ -1,0 +1,22 @@
+{
+ "sid": "nicolas-2001",
+ "short": "Nicolas et al., 2001",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "a complete defect in hepcidin expression is responsible for progressive tissue iron overload"
+   ]
+  },
+  {
+   "key": "affiliation",
+   "where": "Author information",
+   "anchor": "Institut Cochin",
+   "marks": [
+    "Author information: (1)Institut National de la Santé et de la Recherche Médicale 129, Departement Genetique Developpement et Pathologie Moléculaire, Institut Cochin de Genetique Moléculaire, Faculté de Médecine Cochin-Port Royal, 75014 Paris, France."
+   ]
+  }
+ ]
+}

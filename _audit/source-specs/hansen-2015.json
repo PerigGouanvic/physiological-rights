@@ -1,0 +1,15 @@
+{
+ "sid": "hansen-2015",
+ "short": "Hansen et al., 2015",
+ "note": "A feeding study in laying hens. The statement about annatto is from its introduction in the abstract.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Annatto is the only known source of T3s without the presence of α-tocopherol"
+   ]
+  }
+ ]
+}

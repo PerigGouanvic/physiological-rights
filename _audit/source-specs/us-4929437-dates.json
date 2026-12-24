@@ -1,0 +1,23 @@
+{
+ "sid": "us-4929437-dates",
+ "short": "US patent 4,929,437 (Merck), record",
+ "title": "Coenzyme Q10 with HMG-CoA reductase inhibitors",
+ "authors": [
+  "Tobert JA"
+ ],
+ "year": "1990",
+ "url": "https://patents.google.com/patent/US4929437A/en",
+ "container": "US patent 4,929,437, assigned to Merck & Co., Inc.",
+ "excerpts": [
+  {
+   "key": "dates",
+   "where": "Patent record",
+   "anchor": "Filing date 1989-02-02",
+   "marks": [
+    "Filing date 1989-02-02",
+    "Publication date 1990-05-29"
+   ],
+   "until": "Publication date 1990-05-29"
+  }
+ ]
+}

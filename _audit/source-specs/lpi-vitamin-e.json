@@ -1,0 +1,29 @@
+{
+ "sid": "lpi-vitamin-e",
+ "short": "Linus Pauling Institute, Vitamin E",
+ "title": "Vitamin E",
+ "authors": [
+  "Linus Pauling Institute, Oregon State University"
+ ],
+ "container": "lpi.oregonstate.edu",
+ "url": "https://lpi.oregonstate.edu/mic/vitamins/vitamin-E",
+ "excerpts": [
+  {
+   "key": "forms",
+   "where": "Forms and Function",
+   "anchor": "only the forms in the R-conformation at position 2",
+   "marks": [
+    "only the forms in the R-conformation at position 2 (noted 2R) meet the vitamin E requirements in humans"
+   ]
+  },
+  {
+   "key": "ttp",
+   "where": "Metabolism and bioavailability",
+   "anchor": "only α-tocopherol is preferentially secreted from the liver",
+   "marks": [
+    "All dietary tocochromanols are absorbed and delivered to the liver in chylomicrons, but only α-tocopherol is preferentially secreted from the liver."
+   ],
+   "to": "vitamin E deficiency in both humans and animals."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "sid": "ods-vitamin-e",
+ "short": "NIH ODS, Vitamin E",
+ "title": "Vitamin E: Fact Sheet for Health Professionals",
+ "authors": [
+  "NIH Office of Dietary Supplements"
+ ],
+ "container": "ods.od.nih.gov",
+ "url": "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/",
+ "excerpts": [
+  {
+   "key": "ttp",
+   "where": "Introduction",
+   "anchor": "The liver preferentially resecretes alpha-tocopherol",
+   "marks": [
+    "The liver preferentially resecretes alpha-tocopherol via the hepatic alpha-tocopherol transfer protein [1]; the liver metabolizes and excretes the other vitamin E forms [2]."
+   ]
+  },
+  {
+   "key": "stereoisomers",
+   "where": "Sources of Vitamin E: Dietary supplements",
+   "anchor": "serum and tissues maintain only four of these stereoisomers",
+   "marks": [
+    "synthetically produced alpha-tocopherol contains equal amounts of its eight possible stereoisomers; serum and tissues maintain only four of these stereoisomers",
+    "A given amount of synthetic alpha-tocopherol (all rac-alpha-tocopherol; commonly labeled as DL or dl) is therefore only half as active as the same amount (by weight in mg) of the natural form (RRR-alpha-tocopherol; commonly labeled as D or d)."
+   ]
+  }
+ ]
+}

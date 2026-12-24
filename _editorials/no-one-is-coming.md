@@ -5,7 +5,7 @@ description: Why physiological rights will not be defended by any of the guilds 
   and the science communicators are each, in different ways, integral to the structure
   that produces the invisibility of physiological deficit. They will not defend what
   they are structurally arranged to hide.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: All Medicine Is Preventive
@@ -42,7 +42,7 @@ The wellness industry sells hope. It cannot sell a right. A right is universal, 
 
 ## Not from the nutritionists
 
-The nutritionists are accredited by curricula built on national dietary guidelines. Those guidelines are constructed with, and in many cases directly written by, the food industries whose products the guidelines endorse. A nutritionist who publicly names what the balanced diet does not deliver risks the professional recognition without which the practice cannot exist. The frame of the profession is that the balanced diet is sufficient, that supplementation is at best insurance, and that the person who is missing something has probably not been eating well. The profession is not organised to answer the question of what the balanced diet cannot provide in principle. The defence of a physiological right requires that question to be answered.
+The nutritionists are accredited by curricula built on national dietary guidelines. Those guidelines are constructed with{% include cite.html id="mialon-2022" ex="abstract" %}, and in many cases directly written by, the food industries whose products the guidelines endorse. A nutritionist who publicly names what the balanced diet does not deliver risks the professional recognition without which the practice cannot exist. The frame of the profession is that the balanced diet is sufficient, that supplementation is at best insurance, and that the person who is missing something has probably not been eating well. The profession is not organised to answer the question of what the balanced diet cannot provide in principle. The defence of a physiological right requires that question to be answered.
 
 ---
 
@@ -72,7 +72,7 @@ The popularisers, the health journalists, the skeptics, the debunkers, the mythb
 
 ## Only jurists can break this silence
 
-The list could be extended. Insurers reimburse what medicine codes, and code nothing else. Patient associations are often financed by the industry whose products treat the disease around which the association organises. Professional boards enforce guidelines and sanction deviation. In each case the reasoning is the same. The actor is either economically dependent on the frame that produces the invisibility, or professionally trained to reproduce it, or reputationally positioned to defend it.
+The list could be extended. Insurers reimburse what medicine codes, and code nothing else. Patient associations are often financed by the industry whose products treat the disease around which the association organises{% include cite.html id="fabbri-2020" ex="abstract" %}. Professional boards enforce guidelines and sanction deviation. In each case the reasoning is the same. The actor is either economically dependent on the frame that produces the invisibility, or professionally trained to reproduce it, or reputationally positioned to defend it.
 
 What remains?
 

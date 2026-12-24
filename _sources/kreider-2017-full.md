@@ -1,0 +1,35 @@
+---
+sid: "kreider-2017-full"
+title: "International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine"
+short: "Kreider et al., 2017 (ISSN, full text)"
+authors:
+  - "Richard B Kreider"
+  - "Douglas S Kalman"
+  - "Jose Antonio"
+  - "Tim N Ziegenfuss"
+  - "Robert Wildman"
+  - "Rick Collins"
+  - "Darren G Candow"
+  - "Susan M Kleiner"
+  - "Anthony L Almada"
+  - "Hector L Lopez"
+container: "Journal of the International Society of Sports Nutrition"
+year: "2017"
+volume: "14"
+pages: "18"
+doi: "10.1186/s12970-017-0173-z"
+pmid: "28615996"
+pmcid: "PMC5469049"
+license: "cc by"
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "older"
+    where: "Ergogenic benefit"
+    marks:
+      - "A large body of evidence now indicates that creatine supplementation increases muscle availability of creatine and PCr and can therefore enhance acute exercise capacity and training adaptations in adolescents [62–66], younger adults [61, 67–77] and older individuals [5, 40, 43, 78–85]."
+      - "These adaptations would allow an athlete to do more work over a series of sets or sprints leading to greater gains in strength, muscle mass, and/or performance due to an improvement in the quality of training."
+    paras:
+      - "Table 1 presents the reported ergogenic benefits of creatine supplementation. A large body of evidence now indicates that creatine supplementation increases muscle availability of creatine and PCr and can therefore enhance acute exercise capacity and training adaptations in adolescents [62–66], younger adults [61, 67–77] and older individuals [5, 40, 43, 78–85]. These adaptations would allow an athlete to do more work over a series of sets or sprints leading to greater gains in strength, muscle mass, and/or performance due to an improvement in the quality of training."
+---

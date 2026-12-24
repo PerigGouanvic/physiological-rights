@@ -1,0 +1,31 @@
+{
+ "sid": "evonik-veramaris",
+ "short": "Evonik (Elements magazine), Veramaris",
+ "title": "Veramaris: algae oil for aquaculture",
+ "authors": [
+  "Evonik"
+ ],
+ "container": "elements.evonik.com",
+ "url": "https://elements.evonik.com/en/articles/OnlineOnly/veramaris.html",
+ "note": "Manufacturer's own publication.",
+ "excerpts": [
+  {
+   "key": "jv",
+   "where": "Article",
+   "anchor": "The joint venture between Evonik and dsm-firmenich",
+   "marks": [
+    "The joint venture between Evonik and dsm-firmenich (DSM) produces an algae oil"
+   ]
+  },
+  {
+   "key": "feed",
+   "where": "Article",
+   "anchor": "demand from feed manufacturers",
+   "marks": [
+    "In addition to salmon, shrimp are also being fed with the algae oil",
+    "The demand from feed manufacturers far exceeds production volumes."
+   ],
+   "to": "exceeds production volumes."
+  }
+ ]
+}

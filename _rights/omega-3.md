@@ -98,13 +98,13 @@ The most elegant solution to this dilemma exists and is rapidly developing, but 
 Marine microalgae (notably *Schizochytrium*, *Nannochloropsis*, *Isochrysis*, and *Phaeodactylum*) can be cultivated in **closed bioreactors**, in sterile conditions, without seawater or a polluted food chain.{% include cite.html id="corbion-algaprime" ex="fermentation" %}
 
 **Documented advantages:**
-- **No marine food chain**, hence none of its mercury, PCBs or dioxins; in aquaculture trials, replacing fish oil with algal oil lowers these contaminants in the farmed fish{% include cite.html id="santigosa-2021" ex="contaminants" %}
+- **No marine food chain**, hence none of its mercury, PCBs or dioxins; in aquaculture trials, replacing fish oil with algal oil lowers PCBs and dioxins in the farmed fish, while mercury levels did not change{% include cite.html id="santigosa-2021" ex="contaminants,results,discussion" %}
 - Production of DHA and, depending on the strain, EPA{% include cite.html id="algamega" ex="dha-epa" %}
 - Lower carbon footprint than traditional fish oil, according to the manufacturers' own life-cycle assessments{% include cite.html id="corbion-algaprime" ex="lca" %}
 - Independent of the state of fish stocks
 - Bioavailability of algae DHA **equivalent** to that of fish DHA in a direct comparison with cooked salmon{% include cite.html id="arterburn-2008" ex="abstract" %}
 
-Companies such as **Corbion** (AlgaPrime™ DHA), **DSM-Firmenich**, and **Algamega** already have products on the market, primarily in aquaculture animal feed but increasingly in direct human nutrition.{% include cite.html id="algamega" ex="product,softgel" %}
+Companies such as **Corbion** (AlgaPrime™ DHA),{% include cite.html id="corbion-aqua" ex="feed,aqua" %} **DSM-Firmenich**,{% include cite.html id="evonik-veramaris" ex="jv,feed" %}{% include cite.html id="dsm-lifesomega" ex="product" %} and **Algamega** already have products on the market, primarily in aquaculture animal feed but increasingly in direct human nutrition.{% include cite.html id="algamega" ex="product,softgel" %}
 
 > *"Marine microalgae are the original source of marine long-chain Omega-3s DHA and EPA. By growing marine microalgae via fermentation, we produce AlgaPrime™ DHA, an efficient, clean, and sustainable source of long-chain Omega-3s."* — Corbion{% include cite.html id="corbion-algaprime" ex="claim" %}
 
@@ -182,7 +182,7 @@ Established data:
 
 > *"Epidemiological studies indicate an association between depression and low dietary intake of omega-3 fatty acids, and biochemical studies have shown reduced levels of omega-3 fatty acids in red blood cell membranes in both depressive and schizophrenic patients."* — Peet and Stokes, 2005{% include cite.html id="peet-stokes-2005" ex="abstract" %}
 
-In mainstream psychiatry, no blood panel measures omega-3. Patients receive antidepressants, antipsychotics, and mood stabilisers without their DHA/EPA status ever having been assessed, and without EPA supplementation being offered as an adjunct, despite the evidence.{% include cite.html id="nasir-2019" ex="abstract" %}
+In mainstream psychiatry, no blood panel measures omega-3. Patients receive antidepressants, antipsychotics, and mood stabilisers without their DHA/EPA status ever having been assessed, and without EPA supplementation being offered as an adjunct, despite the evidence.{% include cite.html id="guu-2019" ex="abstract" %}
 
 ### Cardiovascular disease: the paradox of negative studies
 
@@ -240,7 +240,7 @@ The authors highlight a **time effect** for omega-3: the benefit appears to grow
 
 ## What the state of the oceans requires us to reconsider
 
-The contamination of wild fish is not an immutable constant: it is the result of specific industrial policies. Small fatty fish (sardines, anchovies, herring, mackerel) have far lower contaminant bioaccumulation than large predators (bluefin tuna, swordfish, shark) and remain the best dietary sources of EPA and DHA with a favourable risk-benefit ratio for the vast majority of the population.{% include cite.html id="abera-2024" %}{% include cite.html id="health-canada-2007" ex="counteract" %}
+The contamination of wild fish is not an immutable constant: it is the result of specific industrial policies. Small fatty fish (sardines, anchovies, herring, Atlantic mackerel) have far lower contaminant bioaccumulation than large predators (bluefin tuna, swordfish, shark) and remain the best dietary sources of EPA and DHA with a favourable risk-benefit ratio for the vast majority of the population.{% include cite.html id="fda-fish-advice" ex="best,king" %}{% include cite.html id="abera-2024" ex="low-contaminant,predators,smaller-fish" %}{% include cite.html id="health-canada-2007" ex="counteract" %}
 
 The systemic solution requires three simultaneous approaches:
 1. **Active ocean decontamination** and strict regulation of industrial mercury discharges

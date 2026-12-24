@@ -1,0 +1,28 @@
+{
+ "sid": "ods-folate",
+ "short": "NIH ODS, Folate",
+ "title": "Folate: Fact Sheet for Health Professionals",
+ "authors": [
+  "NIH Office of Dietary Supplements"
+ ],
+ "container": "ods.od.nih.gov",
+ "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/",
+ "excerpts": [
+  {
+   "key": "deficiency",
+   "where": "Folate Deficiency",
+   "anchor": "Megaloblastic anemia, which is characterized",
+   "marks": [
+    "Its symptoms include weakness, fatigue, difficulty concentrating, irritability, headache, heart palpitations, and shortness of breath"
+   ]
+  },
+  {
+   "key": "hcy-cvd",
+   "where": "Cardiovascular disease and stroke",
+   "anchor": "An elevated homocysteine level has been associated",
+   "marks": [
+    "An elevated homocysteine level has been associated with an increased risk of cardiovascular disease"
+   ]
+  }
+ ]
+}

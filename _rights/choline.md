@@ -5,7 +5,7 @@ description: 'The right to adequate choline: a molecule officially recognized as
   from routine testing, and the material substrate of membranes, hepatic lipid export,
   methyl donation, biliary flow, renal osmoregulation, and the parasympathetic nervous
   system.'
-last_revised: November 2026
+last_revised: December 2026
 layout: default
 name: Choline
 related:
@@ -43,7 +43,7 @@ Most nutrient descriptions open with a list of what the nutrient does. What is m
 
 ### Membrane architecture
 
-**Phosphatidylcholine** is the dominant phospholipid of animal cell membranes, representing between forty and fifty per cent of total membrane phospholipid in most tissues. **Sphingomyelin**, another choline-bearing phospholipid, is the principal sphingolipid of the plasma membrane and, in the central and peripheral nervous system, of the myelin sheath. Every membrane through which a nutrient enters a cell, every membrane across which a receptor signals, every membrane that isolates a mitochondrial compartment from its cytosol, contains choline as a structural component. When dietary choline is inadequate, the cell breaks down its own phosphatidylcholine reserves to release free choline for the synthesis of acetylcholine, at the cost of membrane integrity. Richard Wurtman named this the *autocannibalism hypothesis*.{% include cite.html id="wurtman-1985" ex="abstract" %} The name is not gentle, and it is not intended to be.
+**Phosphatidylcholine** is the dominant phospholipid of animal cell membranes, representing between forty and fifty per cent of total membrane phospholipid in most tissues. **Sphingomyelin**, another choline-bearing phospholipid, is the principal sphingolipid of the plasma membrane and, in the central and peripheral nervous system, of the myelin sheath. Every membrane through which a nutrient enters a cell, every membrane across which a receptor signals, every membrane that isolates a mitochondrial compartment from its cytosol, contains choline as a structural component. When the choline around it runs short, the cholinergic neuron breaks down its own phosphatidylcholine reserves to release free choline for the synthesis of acetylcholine, at the cost of membrane integrity. Richard Wurtman named this the *autocannibalism hypothesis*.{% include cite.html id="wurtman-1985" ex="abstract" %} The name is not gentle, and it is not intended to be.
 
 ### Hepatic lipid export
 

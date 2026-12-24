@@ -1,0 +1,16 @@
+{
+ "sid": "angier-1945",
+ "short": "Angier et al., 1945",
+ "access": "bibliographic record (PubMed title); full text not consulted",
+ "note": "Title only: no abstract is indexed and the full text was not consulted. The L. casei factor of the title is the compound later called folic acid.",
+ "excerpts": [
+  {
+   "key": "title",
+   "where": "Title (PubMed record; full text not consulted)",
+   "anchor": "SYNTHESIS OF A COMPOUND IDENTICAL WITH THE L. CASEI FACTOR ISOLATED FROM LIVER.",
+   "marks": [
+    "SYNTHESIS OF A COMPOUND IDENTICAL WITH THE L. CASEI FACTOR ISOLATED FROM LIVER."
+   ]
+  }
+ ]
+}

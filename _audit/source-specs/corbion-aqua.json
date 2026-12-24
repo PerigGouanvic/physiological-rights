@@ -1,0 +1,29 @@
+{
+ "sid": "corbion-aqua",
+ "short": "Corbion (manufacturer), AlgaPrime DHA",
+ "title": "An alternative to fish oil (applications)",
+ "authors": [
+  "Corbion"
+ ],
+ "container": "corbion.com",
+ "url": "https://www.corbion.com/solutions/algae/an-alternative-to-fish-oil",
+ "note": "Manufacturer's own claims.",
+ "excerpts": [
+  {
+   "key": "feed",
+   "where": "Web page",
+   "anchor": "a pressing challenge for feed manufacturers",
+   "marks": [
+    "As a result, the growing demand for sustainable omega-3 fatty acids is a pressing challenge for feed manufacturers and farmers."
+   ]
+  },
+  {
+   "key": "aqua",
+   "where": "Web page, applications",
+   "anchor": "Algae has the potential to answer many challenges aquaculture",
+   "marks": [
+    "Algae has the potential to answer many challenges aquaculture"
+   ]
+  }
+ ]
+}

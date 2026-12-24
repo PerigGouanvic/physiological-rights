@@ -1,0 +1,31 @@
+{
+ "sid": "fda-fish-advice",
+ "short": "FDA & EPA, Advice about Eating Fish",
+ "title": "Advice about Eating Fish",
+ "authors": [
+  "U.S. Food and Drug Administration",
+  "U.S. Environmental Protection Agency"
+ ],
+ "container": "fda.gov",
+ "url": "https://www.fda.gov/food/consumers/advice-about-eating-fish",
+ "note": "The lists rank fish by mercury.",
+ "excerpts": [
+  {
+   "key": "best",
+   "where": "Lists of fish",
+   "anchor": "Anchovy Best Choice",
+   "marks": [
+    "Atlantic mackerel Best Choice"
+   ],
+   "until": "Sardine Best Choice"
+  },
+  {
+   "key": "king",
+   "where": "Lists of fish",
+   "anchor": "King mackerel Choice to Avoid",
+   "marks": [
+    "King mackerel Choice to Avoid: HIGHEST MERCURY LEVELS"
+   ]
+  }
+ ]
+}

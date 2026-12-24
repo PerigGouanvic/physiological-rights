@@ -38,7 +38,7 @@ title: Right to Adequate Iron Status
 
 Iron is the oldest recognised nutritional deficiency in Western medicine. The pallor and lassitude of young women whose menstrual losses exceeded what their diet returned was named, from the sixteenth century, **chlorosis** (the "green sickness"), and treated, from the seventeenth century onward, with iron filings dissolved in wine. In **1832**, the French physician Pierre Blaud formulated **Blaud's pill**, a compressed dose of ferrous sulphate and potassium carbonate that reliably restored colour and vigour to young women who had, until then, been dismissed as constitutionally weak. The therapeutic effect of iron on anaemia was thus one of the earliest reproducible interventions in the history of medicine.
 
-In **1937**, the Czech biochemist Vilém Laufberger isolated **ferritin** from horse spleen, giving science its first molecular grip on iron storage. In **1972** and **1973**, **Allan Jacobs**, **Mark Worwood** and colleagues measured ferritin in human serum and showed that it tracks storage iron,{% include cite.html id="addison-1972" ex="abstract" %}{% include cite.html id="jacobs-1972" ex="abstract" %}{% include cite.html id="walters-1973" ex="abstract" %} and **James D. Cook** and colleagues at the University of Washington established it as a clinical marker of body iron stores: a landmark that made non-invasive assessment of iron status possible.{% include cite.html id="cook-1974" ex="title" %}{% include cite.html id="lipschitz-1974" ex="title" %}{% include cite.html id="fillet-cook-finch-1974" ex="affiliation" %} From **2001**, **Tomas Ganz** and **Elizabeta Nemeth**, at UCLA, established **hepcidin** as the master regulatory hormone of systemic iron homeostasis,{% include cite.html id="ganz-nemeth-2012" ex="abstract" %} closing the loop between inflammation and iron availability that had puzzled clinicians for a century.
+In **1937**, the Czech biochemist Vilém Laufberger isolated **ferritin** from horse spleen, giving science its first molecular grip on iron storage. In **1972** and **1973**, **Allan Jacobs**, **Mark Worwood** and colleagues measured ferritin in human serum and showed that it tracks storage iron,{% include cite.html id="addison-1972" ex="abstract" %}{% include cite.html id="jacobs-1972" ex="abstract" %}{% include cite.html id="walters-1973" ex="abstract" %} and **James D. Cook** and colleagues at the University of Washington established it as a clinical marker of body iron stores: a landmark that made non-invasive assessment of iron status possible.{% include cite.html id="cook-1974" ex="title" %}{% include cite.html id="lipschitz-1974" ex="title" %}{% include cite.html id="fillet-cook-finch-1974" ex="affiliation" %} From **2001**, **Tomas Ganz** and **Elizabeta Nemeth**, at UCLA, established **hepcidin** as the master regulatory hormone of systemic iron homeostasis,{% include cite.html id="park-2001" ex="abstract" %}{% include cite.html id="nemeth-2004" ex="abstract" %}{% include cite.html id="ganz-nemeth-2012" ex="abstract" %} closing the loop between inflammation and iron availability that had puzzled clinicians for a century.
 
 Each of these advances refined the *tool*. None of them corrected the *interpretation*. In **2016**, **Michael Auerbach**, whose clinical practice with intravenous iron spans four decades, and John Adamson reminded haematologists that in adults iron deficiency causes fatigue in the absence of anaemia, along with restless legs and pica;{% include cite.html id="auerbach-adamson-2016" ex="abstract" %} in practice those symptoms are routinely attributed to depression, anxiety, deconditioning, or the ordinary tiredness of being alive. In **2021**, **Sant-Rayn Pasricha** and colleagues published the *Lancet* seminar on iron deficiency, arguing for a diagnostic threshold of **30 µg/L** for serum ferritin: twice the value still printed on most laboratory reports.{% include cite.html id="pasricha-2021" ex="abstract" %} In **2026**, the **American Society of Hematology** made 30 its guideline for adults and menstruating individuals, and recommended against 15;{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} in the diagnostic-accuracy data its panel pooled, the old threshold had detected 41 % of the iron-deficient.{% include cite.html id="ash-2026-iron" ex="accuracy" %}
 
@@ -88,15 +88,15 @@ Iron is a structural component of the **cytochromes** of the mitochondrial elect
 
 ### Dopamine and the brain
 
-**Tyrosine hydroxylase**, the rate-limiting enzyme in dopamine synthesis, requires iron as a cofactor. Iron is also essential for the **dopamine D2 receptor** and for myelin synthesis by oligodendrocytes. **John L. Beard** and colleagues at Penn State documented, across two decades of work,{% include cite.html id="beard-2001" ex="abstract" %} the cognitive and behavioural consequences of iron deficiency in infants, adolescents, and adults: effects that persist even after ferritin is restored, if the deficit occurred during a developmental window. Restless legs syndrome is now understood as a disorder of brain iron availability, treated at ferritin thresholds far above what primary care considers deficient.{% include cite.html id="allen-2018" ex="abstract" %}
+**Tyrosine hydroxylase**, the rate-limiting enzyme in dopamine synthesis, requires iron as a cofactor.{% include cite.html id="daubner-2011" ex="limiting,iron" %} Iron is also essential for the **dopamine D2 receptor**{% include cite.html id="erikson-2001" ex="abstract" %}{% include cite.html id="unger-2008" ex="abstract" %} and for myelin synthesis by oligodendrocytes.{% include cite.html id="todorich-2009" ex="abstract" %} **John L. Beard** and colleagues at Penn State{% include cite.html id="beard-2008" ex="affiliation" %} documented, across two decades of work, the cognitive and behavioural consequences of iron deficiency in infants, adolescents, and adults: effects that persist even after ferritin is restored, if the deficit occurred during a developmental window.{% include cite.html id="beard-connor-2003" ex="abstract" %}{% include cite.html id="beard-2008" ex="abstract" %} Restless legs syndrome is now understood as a disorder of brain iron availability, treated at ferritin thresholds far above what primary care considers deficient.{% include cite.html id="allen-2018" ex="abstract" %}
 
 ### Thyroid function
 
-**Thyroid peroxidase (TPO)**, the enzyme responsible for the iodination of thyroglobulin and thus the synthesis of thyroid hormones, is a haem-dependent enzyme. Iron deficiency reduces circulating T4 and T3 and blunts the response to iodine repletion. A patient with concurrent iron deficiency and mild hypothyroidism cannot be adequately treated for one without the other.{% include cite.html id="zimmermann-kohrle-2002" ex="abstract" %}
+**Thyroid peroxidase (TPO)**, the enzyme responsible for the iodination of thyroglobulin and thus the synthesis of thyroid hormones, is a haem-dependent enzyme. Iron deficiency reduces circulating T4 and T3{% include cite.html id="beard-1990" ex="abstract" %} and blunts the response to iodine repletion.{% include cite.html id="zimmermann-kohrle-2002" ex="abstract" %} A patient with concurrent iron deficiency and mild hypothyroidism cannot be adequately treated for one without the other.{% include cite.html id="cinemre-2009" ex="abstract" %}
 
 ### Immune function
 
-The relationship between iron and infection is not linear. **Eugene Weinberg**, of Indiana University, spent his career documenting the concept of **nutritional immunity**: the withholding of iron from pathogens by the host as a defence mechanism, orchestrated in modern understanding by hepcidin.{% include cite.html id="weinberg-1984" ex="title" %}{% include cite.html id="ganz-nemeth-2012" ex="abstract" %} This complexity is real, and it is the reason iron repletion in the setting of active infection requires clinical judgment. It is not, however, a reason to withhold iron from the non-infected symptomatic patient at ferritin 8.
+The relationship between iron and infection is not linear. **Eugene Weinberg**, of Indiana University, spent his career documenting the concept of **nutritional immunity**: the withholding of iron from pathogens by the host as a defence mechanism, orchestrated in modern understanding by hepcidin.{% include cite.html id="weinberg-1984" ex="title" %}{% include cite.html id="weinberg-2009" ex="abstract,affiliation" %}{% include cite.html id="cassat-2013" ex="abstract" %}{% include cite.html id="ganz-nemeth-2012" ex="abstract" %} This complexity is real, and it is the reason iron repletion in the setting of active infection requires clinical judgment. It is not, however, a reason to withhold iron from the non-infected symptomatic patient at ferritin 8.
 
 ---
 
@@ -104,7 +104,7 @@ The relationship between iron and infection is not linear. **Eugene Weinberg**, 
 
 The list of conditions in which iron deficiency has been documented as a contributor is long enough to be received as implausible. Each association is peer-reviewed.
 
-Association is not causation. An iron deficit is one etiology among several to explore for each of the conditions below, not the sole one. What the inventory documents is that current standard care rarely puts a complete iron panel on the workup when the presentation would warrant it, so the deficit is never named even where it is a modifiable factor.{% include cite.html id="cappellini-2020" ex="abstract" %}{% include cite.html id="munoz-2011" ex="abstract" %}
+Association is not causation. An iron deficit is one etiology among several to explore for each of the conditions below, not the sole one. What the inventory documents is that current standard care rarely puts a complete iron panel on the workup when the presentation would warrant it, so the deficit is never named even where it is a modifiable factor.{% include cite.html id="becher-2021" ex="abstract" %}
 
 | System affected | Conditions associated with iron deficiency |
 |---|---|
@@ -128,7 +128,7 @@ The International Restless Legs Syndrome Study Group guidelines consider oral ir
 
 ### The developmental window
 
-Beard's work established that iron deficiency during infancy, adolescence, and pregnancy produces effects on cognitive and motor development that **do not fully reverse** after ferritin is repleted.{% include cite.html id="lozoff-georgieff-2006" ex="abstract" %} The threshold problem is thus not merely a matter of adult symptomatic burden. It is a matter of what a generation loses when the number printed on the lab report is set at the wrong place.
+Beard's work established that iron deficiency during gestation and infancy produces effects on cognitive and motor development that **do not fully reverse** after ferritin is repleted.{% include cite.html id="beard-connor-2003" ex="abstract" %}{% include cite.html id="beard-2008" ex="abstract" %}{% include cite.html id="lozoff-georgieff-2006" ex="abstract" %} The threshold problem is thus not merely a matter of adult symptomatic burden. It is a matter of what a generation loses when the number printed on the lab report is set at the wrong place.
 
 ---
 
@@ -158,13 +158,13 @@ The consistency of this narrative across thousands of individual accounts is dat
 
 ### Michael Auerbach: Four decades of clinical intravenous iron
 
-Auerbach's practice in Baltimore has treated patients with intravenous iron across the arc of the field's evolution. His reviews argue consistently for treating symptomatic iron deficiency, with intravenous iron where oral iron fails or is not tolerated:{% include cite.html id="auerbach-ballard-2010" ex="abstract" %}
+Auerbach's practice in Baltimore has treated patients with intravenous iron across the arc of the field's evolution. His reviews argue consistently for treating symptomatic iron deficiency, with intravenous iron where oral iron fails or is not tolerated:{% include cite.html id="auerbach-ballard-2010" ex="abstract" %}{% include cite.html id="auerbach-2025" ex="abstract" %}
 
 > *"In adults, ID is associated with fatigue in the absence of anemia, restless legs syndrome, pica and, in neonates, delayed growth and development."*{% include cite.html id="auerbach-adamson-2016" ex="abstract" %}
 
 ### Sant-Rayn Pasricha: The Lancet seminar
 
-Head of the Population Health and Immunity Division at WEHI in Melbourne, Pasricha led the *Lancet* 2021 seminar on iron deficiency, which places the diagnostic threshold at a ferritin of 30 µg/L in the absence of inflammation.{% include cite.html id="pasricha-2021" ex="abstract" %}
+Head of the Population Health and Immunity Division at WEHI in Melbourne, Pasricha led the *Lancet* 2021 seminar on iron deficiency, which places the diagnostic threshold at a ferritin of 30 µg/L in the absence of inflammation.{% include cite.html id="pasricha-2021" ex="abstract" %}{% include cite.html id="auerbach-2025" ex="abstract" %}
 
 The value has been in the literature for years. It has not migrated into the laboratory reference ranges.
 
@@ -176,11 +176,11 @@ Mei and colleagues, using NHANES data, established that iron-dependent haematolo
 
 ### Clara Camaschella: Physiology and pathology of iron
 
-Camaschella, at San Raffaele in Milan, has written the modern reference reviews on iron disorders for *New England Journal of Medicine* and *Blood*. Her work is the standard clinical reference for iron-refractory iron deficiency anaemia (IRIDA) and for the hepcidin-driven anaemia of chronic disease.{% include cite.html id="camaschella-2015" ex="title" %}{% include cite.html id="camaschella-2017" ex="abstract" %}
+Camaschella, at San Raffaele in Milan, has written the modern reference reviews on iron disorders for *New England Journal of Medicine* and *Blood*. Her work is the standard clinical reference for iron-refractory iron deficiency anaemia (IRIDA) and for the hepcidin-driven anaemia of chronic disease.{% include cite.html id="camaschella-2015" ex="title" %}{% include cite.html id="camaschella-2017" ex="abstract" %}{% include cite.html id="de-falco-2013" ex="abstract" %}
 
 ### Tomas Ganz and Elizabeta Nemeth: Hepcidin
 
-The 2001 identification of hepcidin's role as the master regulator of systemic iron homeostasis, at UCLA, reframed a century of clinical observation about iron and inflammation. Ganz and Nemeth's continuing work at the UCLA Center for Iron Disorders remains the reference on the physiology.{% include cite.html id="ganz-nemeth-2012" ex="abstract" %}
+The identification of hepcidin's role as the master regulator of systemic iron homeostasis, begun in 2001 in Rennes and Paris{% include cite.html id="pigeon-2001" ex="abstract,affiliation" %}{% include cite.html id="nicolas-2001" ex="abstract,affiliation" %} and carried to its mechanism at UCLA in 2004,{% include cite.html id="nemeth-2004" ex="abstract,affiliation" %} reframed a century of clinical observation about iron and inflammation. Ganz and Nemeth's continuing work at the UCLA Center for Iron Disorders remains the reference on the physiology.{% include cite.html id="ganz-nemeth-2012" ex="abstract" %}
 
 ### James D. Cook: Ferritin as a clinical marker
 
@@ -188,7 +188,7 @@ Cook's work at the University of Washington in the 1970s, following that of Jaco
 
 ### John L. Beard: Iron and the brain
 
-Beard's twenty years of work at Penn State documented that iron deficiency in developmental windows produces cognitive and behavioural effects that persist after biochemical repletion: a finding that transforms the threshold question from a question of adult symptom control into a question of generational damage.{% include cite.html id="beard-2001" ex="abstract" %}{% include cite.html id="lozoff-georgieff-2006" ex="abstract" %}
+Beard's twenty years of work at Penn State documented that iron deficiency in developmental windows produces cognitive and behavioural effects that persist after biochemical repletion: a finding that transforms the threshold question from a question of adult symptom control into a question of generational damage.{% include cite.html id="beard-2008" ex="abstract,affiliation" %}{% include cite.html id="beard-connor-2003" ex="abstract" %}{% include cite.html id="lozoff-georgieff-2006" ex="abstract" %}
 
 An honest multi-marker panel, read against a threshold set at the bottom of a deficient population's own distribution, delivers a false reassurance to a substantial fraction of the people it examines. Iron status, read at a threshold that reflects tissue function, is a right in the sense [this resource uses the word](/definitions/physiological-rights/).
 
@@ -204,7 +204,7 @@ An honest multi-marker panel, read against a threshold set at the bottom of a de
 | 1937 | Laufberger isolates ferritin | The molecular basis of iron storage becomes accessible |
 | 1972–1974 | Jacobs and Worwood, then Cook, establish serum ferritin as a clinical marker{% include cite.html id="jacobs-1972" ex="abstract" %}{% include cite.html id="cook-1974" ex="title" %}{% include cite.html id="lipschitz-1974" ex="title" %} | Non-invasive assessment becomes possible |
 | 1990s | WHO fixes 15 µg/L as the deficiency threshold | The number is set at the bottom of the population's tail |
-| 2001 | Ganz and Nemeth's group characterises hepcidin{% include cite.html id="ganz-nemeth-2012" ex="abstract" %} | Systemic iron regulation is understood |
+| 2001 | Ganz's group characterises hepcidin{% include cite.html id="park-2001" ex="abstract" %} | Systemic iron regulation is understood |
 | 2016 | Auerbach & Adamson: iron deficiency causes fatigue without anaemia{% include cite.html id="auerbach-adamson-2016" ex="abstract" %} | Clinical warning issued |
 | 2021 | Mei et al. (CDC): physiological threshold about 25 µg/L in women{% include cite.html id="mei-2021" ex="abstract" %} | Not adopted by routine laboratories |
 | 2021 | Pasricha *Lancet* seminar: 30 µg/L{% include cite.html id="pasricha-2021" ex="abstract" %} | Adopted by specialty guidelines; not by primary care |

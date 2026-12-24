@@ -1,0 +1,36 @@
+---
+sid: "becher-2021"
+title: "Phenotyping heart failure patients for iron deficiency and use of intravenous iron therapy: data from the Swedish Heart Failure Registry"
+short: "Becher et al., 2021 (Swedish HF Registry)"
+authors:
+  - "Peter Moritz Becher"
+  - "Benedikt Schrage"
+  - "Lina Benson"
+  - "Marat Fudim"
+  - "Carin Corovic Cabrera"
+  - "Ulf Dahlström"
+  - "Giuseppe M C Rosano"
+  - "Ewa A Jankowska"
+  - "Stefan D Anker"
+  - "Lars H Lund"
+  - "Gianluigi Savarese"
+container: "European journal of heart failure"
+year: "2021"
+volume: "23"
+issue: "11"
+pages: "1844-1854"
+doi: "10.1002/ejhf.2338"
+pmid: "34476878"
+license: "cc by-nc"
+note: "Heart failure patients only. An erratum is listed in PubMed (doi:10.1002/ejhf.2472); it was not read."
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "In this nationwide HF registry, ID testing occurred in only about a quarter of the patients."
+    paras:
+      - "AIMS: Iron deficiency (ID) is associated with poor prognosis regardless of anaemia. Intravenous iron improves quality of life and outcomes in patients with ID and heart failure (HF) with reduced ejection fraction (HFrEF). In the Swedish HF registry, we assessed (i) frequency and predictors of ID testing; (ii) prevalence and outcomes of ID with/without anaemia; (iii) use of ferric carboxymaltose (FCM) and its predictors in patients with ID. METHODS AND RESULTS: We used multivariable logistic regressions to assess patient characteristics independently associated with ID testing/FCM use, and Cox regressions to assess risk of outcomes associated with ID. Of 21 496 patients with HF and any ejection fraction enrolled in 2017-2018, ID testing was performed in 27%. Of these, 49% had ID and more specifically 36% had ID-/anaemia-, 15% ID-/anaemia+, 29% ID+/anaemia-, and 20% ID+/anaemia+ (48%, 39%, 13%, 30% and 18% in HFrEF, respectively). Risk of recurrent all-cause hospitalizations was higher in patients with ID regardless of anaemia. Of 1959 patients with ID, 19% received FCM (24% in HFrEF). Important independent predictors of ID testing and FCM use were anaemia, higher New York Heart Association class, having HFrEF, and referral to HF specialty care. CONCLUSION: In this nationwide HF registry, ID testing occurred in only about a quarter of the patients. Among tested patients, ID was present in one half, but only one in five patients received FCM indicating low adherence to current guidelines on screening and treatment."
+---

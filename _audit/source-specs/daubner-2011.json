@@ -1,0 +1,25 @@
+{
+ "sid": "daubner-2011",
+ "short": "Daubner, Le & Wang, 2011",
+ "excerpts": [
+  {
+   "key": "limiting",
+   "where": "Introduction",
+   "anchor": "is the rate-limiting enzyme of catecholamine synthesis",
+   "marks": [
+    "Tyrosine hydroxylase (TyrH) is the rate-limiting enzyme of catecholamine synthesis."
+   ],
+   "to": "(1)."
+  },
+  {
+   "key": "iron",
+   "where": "Structure",
+   "anchor": "with a bound iron atom",
+   "marks": [
+    "They all use diatomic oxygen and reduced biopterin in a reaction with a bound iron atom.",
+    "The iron atom is held in place in the active site cleft by two histidine residues and a glutamate residue, and it must be in the ferrous state to carry out catalysis."
+   ],
+   "to": "to carry out catalysis."
+  }
+ ]
+}

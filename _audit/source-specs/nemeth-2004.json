@@ -1,0 +1,22 @@
+{
+ "sid": "nemeth-2004",
+ "short": "Nemeth et al., 2004",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "hepcidin bound to ferroportin in tissue culture cells. After binding, ferroportin was internalized and degraded"
+   ]
+  },
+  {
+   "key": "affiliation",
+   "where": "Author information",
+   "anchor": "David Geffen School of Medicine",
+   "marks": [
+    "Author information: (1)Department of Medicine, David Geffen School of Medicine, University of California, Los Angeles, CA, USA."
+   ]
+  }
+ ]
+}

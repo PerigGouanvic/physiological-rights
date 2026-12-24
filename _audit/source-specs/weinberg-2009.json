@@ -1,0 +1,22 @@
+{
+ "sid": "weinberg-2009",
+ "short": "Weinberg, 2009",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "hosts possess an array of iron withholding devices whereby they can suppress or abort microbial invasions"
+   ]
+  },
+  {
+   "key": "affiliation",
+   "where": "Author information",
+   "anchor": "Indiana University",
+   "marks": [
+    "Author information: (1)Department of Biology and Program in Medical Sciences Indiana University, Bloomington, Indiana, IN 47405 USA. eweinber@indiana.edu"
+   ]
+  }
+ ]
+}

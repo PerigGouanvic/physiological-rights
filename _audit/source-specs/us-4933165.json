@@ -1,0 +1,40 @@
+{
+ "sid": "us-4933165",
+ "short": "US patent 4,933,165 (Merck)",
+ "title": "Coenzyme Q10 with HMG-CoA reductase inhibitors",
+ "authors": [
+  "Brown MS"
+ ],
+ "year": "1990",
+ "url": "https://patents.google.com/patent/US4933165A/en",
+ "container": "US patent 4,933,165, assigned to Merck & Co., Inc.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "counteracting HMG-CoA reductase inhibitor-associated myopathy is disclosed. The method",
+   "marks": [
+    "counteracting HMG-CoA reductase inhibitor-associated myopathy"
+   ]
+  },
+  {
+   "key": "dates",
+   "where": "Patent record",
+   "anchor": "Filing date 1989-01-18",
+   "marks": [
+    "Filing date 1989-01-18",
+    "Publication date 1990-06-12"
+   ],
+   "until": "Publication date 1990-06-12"
+  },
+  {
+   "key": "pathway",
+   "where": "Background of the invention",
+   "anchor": "A branch of the mevalonate cholesterol biosynthetic",
+   "marks": [
+    "A branch of the mevalonate cholesterol biosynthetic pathway in mammalian cells leads to the formation of CoQ 10"
+   ],
+   "to": "leads to the formation of CoQ 10 ."
+  }
+ ]
+}

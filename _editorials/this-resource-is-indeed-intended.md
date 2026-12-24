@@ -22,7 +22,7 @@ title: This Resource IS Indeed Intended to Diagnose, Treat, Cure, and Prevent De
 
 # This Resource IS Indeed Intended to Diagnose, Treat, Cure, and Prevent Deficiencies
 
-Under American law, every structure-function claim on a supplement label must carry the same sentence: *this product is not intended to diagnose, treat, cure, or prevent any disease*. Other jurisdictions reach the same silence by other routes, through lists of authorised claims rather than a disclaimer, and the result on the shelf is much the same (see [What the Label Cannot Say](/critique/what-the-label-cannot-say/)). The sentence is the price of shelf space.
+Under American law, every structure-function claim on a supplement label must carry the same sentence: *this product is not intended to diagnose, treat, cure, or prevent any disease*{% include cite.html id="usc-21-343" ex="disclaimer" %}. Other jurisdictions reach the same silence by other routes, through lists of authorised claims rather than a disclaimer, and the result on the shelf is much the same (see [What the Label Cannot Say](/critique/what-the-label-cannot-say/)). The sentence is the price of shelf space.
 
 This resource is not a product, and it does not carry that disclaimer. It is a resource on physiological rights, and it does the opposite of what the disclaimer disclaims. It IS indeed intended to diagnose, treat, cure, and prevent deficiencies.
 

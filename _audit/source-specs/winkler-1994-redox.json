@@ -1,0 +1,15 @@
+{
+  "sid": "winkler-1994-redox",
+  "short": "Winkler, Orselli & Rex, 1994",
+  "container": "Free Radical Biology and Medicine",
+  "excerpts": [
+    {
+      "key": "abstract",
+      "where": "Abstract (full text not consulted)",
+      "anchor": "abstract",
+      "marks": [
+        "exogenous dehydroascorbic acid is transported into cells where it is reduced to ascorbic acid by glutathione"
+      ]
+    }
+  ]
+}

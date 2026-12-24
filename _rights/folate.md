@@ -45,7 +45,7 @@ In **2024**, an analysis published in *The Lancet Global Health* estimated that 
 
 ### Countries without fortification: classical, invisible deficiency
 
-In non-fortified or incompletely fortified countries, the majority of the planet, folate deficiency remains massive and silent. Initial symptoms (fatigue, irritability, concentration difficulties) are non-specific and attributed to other causes. Megaloblastic anaemia, a late stage of deficiency, is diagnosed when tissue stores have already been depleted for months. Women of childbearing age are the most exposed, but they are not the only ones.
+In non-fortified or incompletely fortified countries, the majority of the planet, folate deficiency remains massive and silent. Initial symptoms (fatigue, irritability, concentration difficulties) are non-specific and attributed to other causes{% include cite.html id="ods-folate" ex="deficiency" %}. Megaloblastic anaemia, a late stage of deficiency, is diagnosed when tissue stores have already been depleted for months. Women of childbearing age are the most exposed, but they are not the only ones.
 
 Folate deficiency that serum tests miss (plasma levels "within the normal range" but too low for the functions that depend on folate) affects a considerable proportion of the world's population. Cohort studies show that serum levels classified as "low-normal" (≥ 1.5 and ≤ 5.9 ng/mL, within official reference limits) are associated with a **1.3-fold higher risk of cognitive disorders** in the elderly, and that a decline toward this low-normal range over 4 years multiplies the incident risk of dementia by 2.4{% include cite.html id="jang-2019" ex="results" %}. Deficiency is not binary, nor a single continuum: each function that depends on folate has its own threshold, and most of the deficiency occurs above the one that produces megaloblastic anaemia.
 
@@ -67,7 +67,7 @@ More troubling still: among **Canadian children with sickle cell disease** suppl
 
 **Erythrocyte folate** (in red blood cells) reflects average status over the preceding 2–3 months, analogous to HbA1c for glucose; it is a far more stable marker, sensitive to long-term status{% include cite.html id="bailey-bond-2015" ex="rbc" %}. The *Medscape* laboratory reference states that approximately **5% of people with normal serum folate** may have deficiency when tested by red-cell folate{% include cite.html id="medscape-folate" ex="five" %}.
 
-But the most neglected diagnostic tool remains the measurement of **plasma homocysteine**. Homocysteine is an intermediate product whose accumulation directly signals a failure of the methyl cycle, whatever the defective link (folate, B12, B6, MTHFR){% include cite.html id="reynolds-2006" ex="abstract" %}. In routine clinical practice, this measurement is only ordered at the explicit request of a physician, and it does **not appear in standard blood panels**. Yet longitudinal studies on high-functioning adults show that individuals in the lowest quartile of folate have a **1.6-fold higher risk** of being in the worst quartile of cognitive decline over 7 years, independently of homocysteine, suggesting a direct effect of folate on the brain, beyond the homocysteine proxy alone{% include cite.html id="kado-2005" ex="abstract" %}.
+But the most neglected diagnostic tool remains the measurement of **plasma homocysteine**. Homocysteine is an intermediate product whose accumulation directly signals a failure of the methyl cycle, whatever the defective link (folate, B12, B6, MTHFR){% include cite.html id="reynolds-2006" ex="abstract" %}. In routine clinical practice, this measurement is only ordered at the explicit request of a physician, and it does **not appear in standard blood panels**{% include cite.html id="medlineplus-homocysteine" ex="routine" %}. Yet longitudinal studies on high-functioning adults show that individuals in the lowest quartile of folate have a **1.6-fold higher risk** of being in the worst quartile of cognitive decline over 7 years, independently of homocysteine, suggesting a direct effect of folate on the brain, beyond the homocysteine proxy alone{% include cite.html id="kado-2005" ex="abstract" %}.
 
 The official surveillance system speaks in terms of "serum folate" and declares victory when anaemic deficiency disappears. It does not speak of **methyl flux**, SAM/SAH ratio, 5-MTHF bioavailability, or DHFR saturation. This is not a technical detail: it is the difference between measuring tyre pressure and measuring tread wear.
 
@@ -127,16 +127,16 @@ Association is not causation. Folate deficiency at the tissue level is one etiol
 
 | System affected | Conditions associated with folate deficiency at the tissue level |
 |---|---|
-| **Neurological/cognitive** | Cognitive decline, dementia, Alzheimer's disease, slowed processing speed, reduced working memory, **including in the non-demented normal population** |
-| **Psychiatric** | Treatment-resistant depression, anxiety, stress vulnerability, mood alteration |
-| **Vascular/cardiovascular** | Hyperhomocysteinaemia, atherosclerosis, venous thrombosis, myocardial infarction, stroke |
-| **Hepatic** | Non-alcoholic fatty liver disease (NAFLD), fibrosis, methyl cycle dysregulation, impaired phosphatidylcholine synthesis |
-| **Oncological** | Colorectal cancer (DNA hypomethylation, uracil misincorporation), breast cancer, lung cancer (2025), lymphoma |
-| **Epigenetic** | Transmissible DNA methylation alterations, chromatin dysregulation, accelerated epigenetic ageing |
-| **Immunological** | Reduced NK cell cytotoxicity, increased susceptibility to viruses and cancer |
-| **Fetal neurodevelopment** | Spina bifida, anencephaly, **only partially preventable if the active form is available** |
-| **Reproductive** | Recurrent miscarriage, pre-eclampsia |
-| **Metabolic** | Insulin resistance, obesity linked to fetal excess folate exposure |
+| **Neurological/cognitive** | Cognitive decline, dementia, Alzheimer's disease, slowed processing speed, reduced working memory, **including in the non-demented normal population**{% include cite.html id="jang-2019" ex="results" %}{% include cite.html id="kado-2005" ex="abstract" %} |
+| **Psychiatric** | Treatment-resistant depression, anxiety, stress vulnerability, mood alteration{% include cite.html id="gilbody-2007" ex="abstract" %} |
+| **Vascular/cardiovascular** | Hyperhomocysteinaemia, atherosclerosis, venous thrombosis, myocardial infarction, stroke{% include cite.html id="ods-folate" ex="hcy-cvd" %}{% include cite.html id="den-heijer-2005" ex="abstract" %} |
+| **Hepatic** | Non-alcoholic fatty liver disease (NAFLD), fibrosis, methyl cycle dysregulation, impaired phosphatidylcholine synthesis{% include cite.html id="radziejewska-2020" ex="abstract" %}{% include cite.html id="leclerc-2024" ex="abstract" %} |
+| **Oncological** | Colorectal cancer (DNA hypomethylation, uracil misincorporation), breast cancer, lung cancer (2025), lymphoma{% include cite.html id="blount-1997" ex="abstract" %}{% include cite.html id="burgos-2025-news" ex="mice" %} |
+| **Epigenetic** | Transmissible DNA methylation alterations, chromatin dysregulation, accelerated epigenetic ageing{% include cite.html id="crider-2012" ex="abstract" %} |
+| **Immunological** | Reduced NK cell cytotoxicity, increased susceptibility to viruses and cancer{% include cite.html id="troen-2006" ex="abstract" %} |
+| **Fetal neurodevelopment** | Spina bifida, anencephaly, **only partially preventable if the active form is available**{% include cite.html id="mrc-1991" ex="abstract" %} |
+| **Reproductive** | Recurrent miscarriage, pre-eclampsia{% include cite.html id="nelen-2000" ex="abstract" %} |
+| **Metabolic** | Insulin resistance, obesity linked to fetal excess folate exposure{% include cite.html id="yajnik-2008" ex="abstract" %} |
 
 ### Cancer: defective epigenetics
 
@@ -196,7 +196,7 @@ But fortification also served as a shield. It allowed institutions to declare th
 
 Worse still: UMFA binds to **folate receptors (FOLR) with 6 to 10 times greater affinity than 5-MTHF**{% include cite.html id="maruvada-2020" ex="folr" %}. This means synthetic folic acid competes with the active form for access to the cerebral, placental, and renal transporter, without necessarily being converted once inside. The receptor is occupied by a purported nutrient that is biologically inert.
 
-Fortification made synthetic folic acid the *de facto* universal standard for folate supplementation, while **the only biologically active form, 5-MTHF, is available and directly usable**. This choice is not justified by physiology. It is justified by history (folic acid was the compound synthesizable in 1945), economics (cheaper), and a regulatory inertia that conflates "improved blood levels" with "normalized cellular biochemistry."
+Fortification made synthetic folic acid the *de facto* universal standard for folate supplementation, while **the only biologically active form, 5-MTHF, is available and directly usable**{% include cite.html id="prinz-langenohl-2009" ex="abstract" %}. This choice is not justified by physiology. It is justified by history (folic acid was the compound synthesizable in 1945{% include cite.html id="angier-1945" ex="title" %}), economics (cheaper), and a regulatory inertia that conflates "improved blood levels" with "normalized cellular biochemistry."
 
 ---
 
@@ -228,7 +228,7 @@ This study was published 20 years ago. It remains ignored by virtually all clini
 
 ### Karen Christensen & Rima Rozen: The pseudo-deficiency created by excess
 
-The team of Rima Rozen at McGill University (Montreal), pioneers in the study of the human MTHFR variant, showed in 2015 that **high folic acid consumption creates a pseudo-MTHFR deficiency** with liver lesions in mice{% include cite.html id="christensen-2015" ex="abstract" %}. Conclusion of the paper:
+The team of Rima Rozen at McGill University (Montreal), pioneers in the study of the human MTHFR variant{% include cite.html id="frosst-1995" ex="abstract" %}, showed in 2015 that **high folic acid consumption creates a pseudo-MTHFR deficiency** with liver lesions in mice{% include cite.html id="christensen-2015" ex="abstract" %}. Conclusion of the paper:
 
 > *"We suggest that high folic acid consumption reduces MTHFR protein and activity levels, creating a pseudo-MTHFR deficiency. This deficiency results in hepatocyte degeneration, suggesting a 2-hit mechanism whereby mutant hepatocytes cannot accommodate the lipid disturbances and altered membrane integrity arising from changes in phospholipid/lipid metabolism. These preliminary findings may have clinical implications for individuals consuming high-dose folic acid supplements, particularly those who are MTHFR deficient."*
 

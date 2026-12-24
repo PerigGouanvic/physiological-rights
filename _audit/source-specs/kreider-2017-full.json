@@ -1,0 +1,16 @@
+{
+ "sid": "kreider-2017-full",
+ "short": "Kreider et al., 2017 (ISSN, full text)",
+ "excerpts": [
+  {
+   "key": "older",
+   "where": "Ergogenic benefit",
+   "anchor": "Table 1 presents the reported ergogenic",
+   "marks": [
+    "A large body of evidence now indicates that creatine supplementation increases muscle availability of creatine and PCr and can therefore enhance acute exercise capacity and training adaptations in adolescents [62–66], younger adults [61, 67–77] and older individuals [5, 40, 43, 78–85].",
+    "These adaptations would allow an athlete to do more work over a series of sets or sprints leading to greater gains in strength, muscle mass, and/or performance due to an improvement in the quality of training."
+   ],
+   "to": "quality of training."
+  }
+ ]
+}

@@ -9,7 +9,29 @@
   {
    "key": "contaminants",
    "where": "Contaminants",
-   "anchor": "The amount of arsenic, mercury, and dioxins or dioxin-like PCBs was compared"
+   "anchor": "The amount of arsenic, mercury, and dioxins or dioxin-like PCBs was compared",
+   "marks": [
+    "The amount of arsenic, mercury, and dioxins or dioxin-like PCBs was compared"
+   ]
+  },
+  {
+   "key": "results",
+   "where": "3.4. Heavy Metals, Dioxins and DL-PCBs",
+   "anchor": "Dioxin and dioxin-like PCBs were trending",
+   "marks": [
+    "Arsenic and mercury were detected at comparable quantities taken from the PC, 3.5AO or 0.7AO feed (Table 4).",
+    "Dioxin and dioxin-like PCBs were trending to lower quantities in both AO feeds and fillet of fish fed with either AO diet (F2,8 = 4.82, p = 0.056; Table 4)."
+   ]
+  },
+  {
+   "key": "discussion",
+   "where": "Discussion",
+   "anchor": "specimens reared on feeds using microalgal oils bioaccumulated",
+   "marks": [
+    "No differences were found in the levels of heavy metals among treatments.",
+    "bioaccumulated substantially fewer toxic chemical compounds such as dioxins and PCBs"
+   ],
+   "to": "safer alternative for the customer."
   }
  ]
 }

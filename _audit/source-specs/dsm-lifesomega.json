@@ -1,0 +1,23 @@
+{
+ "sid": "dsm-lifesomega",
+ "short": "dsm-firmenich (manufacturer), life's OMEGA",
+ "title": "life's OMEGA brochure",
+ "authors": [
+  "dsm-firmenich"
+ ],
+ "container": "dsm-firmenich.com",
+ "url": "https://www.dsm-firmenich.com/content/dam/dsm-firmenich/health-nutrition-care/human-nutrition/pdfs/HNC_lifesOMEGA_Brochure.pdf",
+ "note": "Manufacturer's marketing brochure for business customers.",
+ "excerpts": [
+  {
+   "key": "product",
+   "where": "Brochure",
+   "anchor": "Made from fermented non-GMO algae",
+   "marks": [
+    "Made from fermented non-GMO algae, life’s®OMEGA is a pure and potent form of both EPA",
+    "The enhanced life’s®OMEGA portfolio provides an exciting innovation opportunity for brands looking to meet trending consumer health needs and create accessible products with purpose."
+   ],
+   "to": "accessible products with purpose."
+  }
+ ]
+}
