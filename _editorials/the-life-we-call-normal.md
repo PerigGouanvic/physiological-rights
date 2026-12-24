@@ -23,9 +23,9 @@ title: The Life We Call Normal
 
 *A composite of shortfalls that most Western adults carry, and mistake for the human condition.*
 
-If you sit an average Western adult down and run the tests that would actually characterise their biochemical state (not the panel their doctor ordered, but the panel that would answer the biological question), you will find, in almost every case, not one deficiency but a **cluster of them, mutually amplifying, individually calibrated to that person's ancestry, sex, medications, and losses.** The single-nutrient deficiency, isolated and correctable, is a construct of the textbook. In the actual population, deficiencies come in coalitions.
+If you sit an average Western adult down and run the tests that would actually characterise their biochemical state (not the panel their doctor ordered, but the panel that would answer the biological question), you will find, in almost every case, not one deficiency but a **cluster of them, mutually amplifying, individually calibrated to that person's ancestry, sex, medications, and losses.** The single-nutrient deficiency, isolated and correctable, is a construct of the textbook.
 
-This is not a claim about the poor, or the malnourished in the classical sense. It is a claim about the salaried, the housed, the fed, the medically insured. The forty-year-old office worker who runs out of energy after lunch. The mother of two who can no longer remember the third item on her grocery list. The retired teacher whose sleep never quite refills. The athlete whose performance has been sliding for eighteen months. The teenager whose mood collapses in November and does not return until March. These are not, in most cases, the pictures of disease that a specialist textbook describes. They are the pictures of the composite shortfall: several essential inputs missing at once, none of them measured, each one aggravating the others.
+This is a claim about the salaried, the housed, the fed, the medically insured, not about the poor or the malnourished in the classical sense. The forty-year-old office worker who runs out of energy after lunch. The mother of two who can no longer remember the third item on her grocery list. The retired teacher whose sleep never quite refills. The athlete whose performance has been sliding for eighteen months. The teenager whose mood collapses in November and does not return until March. These are, in most cases, not the pictures of disease that a specialist textbook describes but those of the composite shortfall: several essential inputs missing at once, none of them measured, each one aggravating the others.
 
 The thesis of this piece is that **an enormous fraction of what we describe as "normal life" (daily fatigue, stress, poor sleep, brain fog, the slow slippage we call ageing) is the visible face of unmet nutritional demand**, distributed across combinations of nutrients that vary from person to person but that follow a legible pattern in the aggregate.
 
@@ -54,13 +54,13 @@ Each individual number is contested. The pattern in aggregate is not. **The moda
 
 The reason a person rarely has *one* deficiency is that the losses and displacements are structurally coupled. A diet that displaces green leaves also displaces potassium, magnesium, folate, and K1; a diet that displaces oily fish also displaces omega-3, iodine, vitamin D, and selenium; a life inside offices displaces vitamin D and (in temperate zones) melatonin regulation; a course of proton-pump inhibitors depletes B12, magnesium, iron, calcium, and zinc simultaneously{% include cite.html id="heidelbaugh-2013" ex="abstract" %}{% include cite.html id="ozutemiz-2002" ex="abstract" %}; a course of metformin depletes B12 and folate{% include cite.html id="wulffele-2003" ex="abstract" %}; a hormonal contraceptive depletes B6, folate, magnesium, and zinc{% include cite.html id="palmery-2013" ex="abstract" %}; chronic sympathetic activation increases urinary loss of magnesium, potassium, and B-vitamin cofactors.
 
-The nutritional profile is not a set of independent variables. It is a **linked deficit** in which one shortfall opens the door to others by weakening the systems that would have compensated.
+The nutritional profile is a **linked deficit** in which one shortfall opens the door to others by weakening the systems that would have compensated.
 
 ---
 
 ## The interactions that turn each shortfall into a compounding one
 
-Deficiencies do not sit in parallel. They **feed each other**. A handful of the most consequential interactions:
+A handful of the most consequential ways in which deficiencies **feed each other**:
 
 - **Magnesium is required to activate vitamin D.** The two hydroxylations of vitamin D (25-hydroxylation in the liver and 1-α-hydroxylation in the kidney) are magnesium-dependent{% include cite.html id="uwitonze-2018" ex="abstract" %}. A person deficient in magnesium supplements vitamin D and sees no clinical response, because the substrate cannot be converted. The reverse is also true: correcting vitamin D in a magnesium-depleted patient can precipitate symptomatic hypocalcaemia by driving substrate demand a system without cofactor cannot meet.
 - **Vitamin K2 directs calcium toward bone rather than vasculature.** Osteocalcin (in bone) and matrix Gla protein (in the arterial wall) must be carboxylated by a K2-dependent step to bind calcium correctly. Without K2, dietary and supplemental calcium accumulates preferentially in soft tissue, including coronary arteries and heart valves. The myocardial-infarction signal in trials of calcium given without vitamin D{% include cite.html id="bolland-2010" ex="abstract" %} is legible in this frame.
@@ -71,7 +71,7 @@ Deficiencies do not sit in parallel. They **feed each other**. A handful of the 
 - **Potassium and magnesium interact at the cellular level.** Intracellular potassium cannot be maintained without adequate magnesium, because the Na⁺/K⁺-ATPase requires magnesium as a cofactor. Repletion of potassium without concomitant magnesium repletion is often ineffective, which is why intractable arrhythmias in magnesium-depleted patients resist potassium replacement until magnesium is corrected.
 - **Iodine, selenium, and iron together support thyroid function.** Iodine is the substrate, selenium is the cofactor for the deiodinases that convert T4 to the biologically active T3, and iron is required for thyroid peroxidase activity. A person can be functionally hypothyroid on the basis of any one of these deficiencies, and their combination produces the composite fatigue, weight gain, cold intolerance, and cognitive slowing that so many Western adults now describe as their default state (see [Adequate Hormonal Levels](/rights/optimal-hormonal-levels/)).
 
-These are a small selection of the coupled dependencies. There are many more. **The nutritional state of the modern adult is a network, and its failure modes are network failures.**
+These are a small selection of the coupled dependencies. **The nutritional state of the modern adult is a network, and its failure modes are network failures.**
 
 ---
 
@@ -79,7 +79,7 @@ These are a small selection of the coupled dependencies. There are many more. **
 
 When these deficiencies cluster in characteristic combinations, they produce clinical pictures that are so widespread they have been absorbed into the definition of ordinary experience. A partial map of these composites:
 
-**The chronic stress cluster.** Magnesium, potassium, B-complex (especially B1, B5, B6), zinc, and vitamin C are all depleted by sustained sympathetic activation and all serve as cofactors for HPA-axis regulation and mitochondrial energy production. The subjective picture: irritability, poor stress tolerance, muscle tension, tension headache, disrupted sleep, palpitations, difficulty relaxing at the end of the day. Most Western adults believe this to be their personality or the consequence of their workload. It is often the biochemical signature of the composite shortfall.
+**The chronic stress cluster.** Magnesium, potassium, B-complex (especially B1, B5, B6), zinc, and vitamin C are all depleted by sustained sympathetic activation and all serve as cofactors for HPA-axis regulation and mitochondrial energy production. The subjective picture: irritability, poor stress tolerance, muscle tension, tension headache, disrupted sleep, palpitations, difficulty relaxing at the end of the day. Most Western adults believe this to be their personality or the consequence of their workload.
 
 **The cardiovascular cluster.** Magnesium, potassium, omega-3 (Omega-3 Index), vitamin K2, and vitamin D collectively govern vascular tone, cardiac electrical stability, endothelial function, and calcium partitioning between bone and vessel wall. The picture: rising blood pressure with age, occasional palpitations, cold extremities, atrial ectopy on Holter monitoring, progressive coronary calcification. Every one of these is classed as "normal ageing" and is the target of an entire pharmacology, none of which addresses the underlying shortfalls.
 
@@ -87,7 +87,7 @@ When these deficiencies cluster in characteristic combinations, they produce cli
 
 **The mood cluster.** Omega-3, vitamin D, folate (methylated), B12, magnesium, iron, iodine, and zinc govern serotonin, dopamine, GABA, and thyroid function: the entire monoaminergic and thyroid basis of affect regulation. The picture: seasonal mood decline, low motivation, anhedonia in the range that stops short of clinical depression, anxiety that answers stimuli disproportionately. A large fraction of what is currently treated with SSRIs is likely composite deficiency responding poorly to a serotonin-reuptake intervention because the substrate for serotonin, and the cofactors for its synthesis, are absent.
 
-**The fatigue cluster.** Iron (in menstruating women particularly), B12, folate, magnesium, CoQ10 (endogenous synthesis compromised by statins), thyroid function (iodine, selenium, iron). The picture: unrefreshing sleep, mid-afternoon collapse, exercise intolerance, slow recovery from exertion, reliance on caffeine to maintain function. Most people accept this as adult life.
+**The fatigue cluster.** Iron (in menstruating women particularly), B12, folate, magnesium, CoQ10 (endogenous synthesis compromised by statins), thyroid function (iodine, selenium, iron). The picture: unrefreshing sleep, mid-afternoon collapse, exercise intolerance, slow recovery from exertion, reliance on caffeine to maintain function.
 
 **The bone and musculoskeletal cluster.** Vitamin D, K2, magnesium, potassium (via acid-base buffering), boron, protein sufficiency, and hormonal status. The picture: creeping osteopenia, joint discomfort, slow healing of minor injuries, muscle cramps, restless legs at night. Most of this is attributed to age. Little of it is investigated at the nutritional level.
 
@@ -101,7 +101,7 @@ Each of these composites is legible in the *same* population data that shows the
 
 ## Why the same profile expresses itself differently in different people
 
-Two people can carry the same list of deficiencies and present with different syndromes. The differences are not random. They track:
+Two people can carry the same list of deficiencies and present with different syndromes. The differences track:
 
 - **Genetic vulnerabilities in cofactor pathways.** MTHFR polymorphisms determine the ability to convert folic acid to methylfolate, meaning a fortificant that helps one person masks a deficit in another. BCMO1 polymorphisms determine the ability to convert beta-carotene to retinol. HFE polymorphisms determine iron loading. VDBP polymorphisms (Gc1s, Gc1f, Gc2) determine bioavailable vitamin D at any given total 25-OH-D. Detoxification polymorphisms (CYP, GST, COMT) determine which nutrient shortfalls fall hardest on which organ system.
 - **Sex, hormonal status, and reproductive history.** Menstruation, pregnancy, lactation, hormonal contraception, and menopause each redistribute the demand for iron, folate, magnesium, B6, and iodine. A woman across her lifespan will hit different combinations of deficiency at different reproductive phases.
@@ -109,25 +109,25 @@ Two people can carry the same list of deficiencies and present with different sy
 - **Losses driven by lifestyle.** Endurance sport, chronic alcohol use, high caffeine intake, cannabis (which depletes some cofactors), tobacco or vape use (which raises oxidative demand), disrupted sleep (which raises demand for magnesium and B-vitamins).
 - **Cumulative exposures.** Heavy metal exposures (mercury, cadmium) compete for the same binding sites as essential minerals. Chronic exposure to environmental toxicants raises demand for glutathione and its precursors (glycine, cysteine, selenium).
 
-The result is that a nutritional deficit that expresses as anxiety in one person, as palpitations in another, as chronic fatigue in a third, and as vascular calcification in a fourth, can arise from the same underlying set of shortfalls. The composite deficit is common. The phenotype it produces in a given individual is idiosyncratic. This idiosyncrasy is one of the reasons the phenomenon has been so hard for the medical system to see: it looks like a hundred different diseases, but the underlying arithmetic is often the same.
+The result is that a nutritional deficit that expresses as anxiety in one person, as palpitations in another, as chronic fatigue in a third, and as vascular calcification in a fourth, can arise from the same underlying set of shortfalls. This idiosyncrasy is one of the reasons the phenomenon has been so hard for the medical system to see: it looks like a hundred different diseases.
 
 ---
 
 ## Ageing as accumulated visibility
 
-What is called "normal ageing" is, in a large part, the point at which the composite shortfall becomes clinically undeniable. Gastric acid production declines after 40, reducing B12 and mineral absorption. Renal reserve declines. Muscle mass declines, which reduces creatine, glycine, and taurine reservoirs. Sex hormone production declines. Mitochondrial biogenesis slows. And, crucially, **new medications are added**, one by one, each with its own cofactor cost.
+What is called "normal ageing" is, in a large part, the point at which the composite shortfall becomes clinically undeniable. Gastric acid production declines after 40, reducing B12 and mineral absorption. Renal reserve declines. Muscle mass declines, which reduces creatine, glycine, and taurine reservoirs. Sex hormone production declines. Mitochondrial biogenesis slows. And **new medications are added**, one by one, each with its own cofactor cost.
 
 The shortfalls that could be compensated at 25 by a resilient organism become visible at 55. The palpitations that were absorbed by youthful reserve declare themselves. The cognitive load that used to feel manageable produces fog. The recovery from a common cold takes two weeks instead of three days. The night's sleep that used to restore now leaves residual fatigue.
 
-This is not the biology of ageing per se. It is the biology of ageing **against a background of unmet nutritional demand accumulated over decades**. A well-nourished organism ages, but does not present the specific profile the modal Western adult presents in their sixth and seventh decades. That profile is the visible face of the composite deficit, revealed by the erosion of the reserves that used to conceal it.
+This is the biology of ageing **against a background of unmet nutritional demand accumulated over decades**, not of ageing per se. A well-nourished organism ages, but does not present the specific profile the modal Western adult presents in their sixth and seventh decades.
 
 ---
 
 ## Two consequences
 
-First, the ordinary suffering that most people accept as the price of being alive (the fatigue, the anxiety, the poor sleep, the fog, the palpitations, the seasonal mood decline, the slow slippage) is not evidence about the human condition. It is evidence about **a specific historically situated failure of the food and medical systems to supply and monitor the biochemical inputs the human body requires**. The condition it describes is not human. It is *modern Western*, and, increasingly, exported globally with the industrial food system.
+First, the ordinary suffering that most people accept as the price of being alive (the fatigue, the anxiety, the poor sleep, the fog, the palpitations, the seasonal mood decline, the slow slippage) is not evidence about the human condition. It is evidence about **a specific historically situated failure of the food and medical systems to supply and monitor the biochemical inputs the human body requires**. The condition it describes is *modern Western*, and, increasingly, exported globally with the industrial food system.
 
-Second, the framework that responds to this ordinary suffering (a specialty for the fatigue, a prescription for the sleep, another prescription for the mood, another for the blood pressure, another for the cholesterol, an anti-inflammatory for the joints, an antacid for the reflux which then produces a new set of deficiencies) is not addressing the underlying arithmetic. It is treating the phenotype while the composite deficit continues, and often worsening it through the cofactor costs of the medications themselves. **The map that would fix this begins with tests that no one is ordering**, and with the recognition that the "normal" against which patients are measured is itself the deficit.
+Second, the framework that responds to this ordinary suffering (a specialty for the fatigue, a prescription for the sleep, another prescription for the mood, another for the blood pressure, another for the cholesterol, an anti-inflammatory for the joints, an antacid for the reflux which then produces a new set of deficiencies) is treating the phenotype while the composite deficit continues, and often worsening it through the cofactor costs of the medications themselves. **The map that would fix this begins with tests that no one is ordering**, and with the recognition that the "normal" against which patients are measured is itself the deficit.
 
 The physiological rights framework holds that everyone (not the person who can afford a private laboratory panel, not the person who has stumbled onto a functional-medicine practitioner, but everyone) has the right to be assessed against the biological parameters that actually determine function, and to have the deficits corrected. Until that becomes ordinary, the life we call normal will continue to be the life of the composite shortfall, mistaken for the human condition.
 

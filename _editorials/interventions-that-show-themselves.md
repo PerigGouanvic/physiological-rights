@@ -24,17 +24,15 @@ title: Interventions That Show Themselves
 
 The general rule that repletion is slow is important because it warns against unrealistic expectations, and against the practitioner shrug that a single trial of a supplement, unfelt after a week, disposes of the question. Most correction of chronic tissue deficiency takes months of sustained intake, adjusted upward for the losses that continue to occur.
 
-But some interventions do not obey the general rule. They produce, in a subject whose physiology is genuinely calling for them, a subjective response within days or hours. The response is rapid enough that no laboratory follow-up is required to recognize it. Energy returns, or fog lifts, or sleep changes shape, or muscle cramps stop, or the sense of running on empty is replaced by the sense of running.
+But some interventions produce, in a subject whose physiology is genuinely calling for them, a subjective response within days or hours. The response is rapid enough that no laboratory follow-up is required to recognize it. Energy returns, or fog lifts, or sleep changes shape, or muscle cramps stop, or the sense of running on empty is replaced by the sense of running.
 
-Naming the exceptions matters for two reasons at once.
+The first reason to name the exceptions is practical. A person attempting to correct a chronic tissue deficit needs at least one entry point that provides feedback quickly enough to sustain the effort. Most physiological restoration will not deliver that feedback on the timescale of ordinary attention. A subject who begins the work with an intervention that does provide it gains a foothold: proof, in their own body, that the framework is not empty.
 
-The first is practical. A person attempting to correct a chronic tissue deficit needs at least one entry point that provides feedback quickly enough to sustain the effort. Most physiological restoration will not deliver that feedback on the timescale of ordinary attention. A subject who begins the work with an intervention that does provide it gains a foothold: proof, in their own body, that the framework is not empty.
-
-The second is epistemic. There is a large population of readers who have absorbed, from decades of authoritative dismissal, the position that vitamins and minerals produce no perceptible clinical effect. The claim is often stated with the confidence of settled science, though the studies most often cited to defend it are studies of unselected subjects who were not deficient in the first place. For a reader who holds this position honestly, the argument on the page will not move them. What can move them is the experience, in their own physiology, of an intervention that a few days of trial cannot easily explain away.
+The second is epistemic. There is a large population of readers who have absorbed, from decades of authoritative dismissal, the position that vitamins and minerals produce no perceptible clinical effect. The claim is often stated with the confidence of settled science, though the studies most often cited to defend it are studies of unselected subjects who were not deficient in the first place. What can move a reader who holds this position honestly is not the argument on the page but the experience, in their own physiology, of an intervention that a few days of trial cannot easily explain away.
 
 ## What makes an intervention fast
 
-The interventions listed below share a small number of structural features. They are worth naming, because the pattern itself is what distinguishes real replenishment from wishful supplementation.
+The interventions listed below share a small number of structural features, and the pattern itself is what distinguishes real replenishment from wishful supplementation.
 
 *The gap between tissue depletion and functional demand is large.* Where a subject has been operating for years below the level a physiological process actually requires, the process resumes visibly the moment the substrate is delivered in a form the body can use.
 
@@ -43,8 +41,6 @@ The interventions listed below share a small number of structural features. They
 *The substrate is a metabolite the system was directly missing, with no bottleneck upstream.* Delivering the finished molecule short-circuits a chain of dependencies that might otherwise stall repletion.
 
 *The substrate restores a cofactor at the core of a pathway held by it alone.* Where a single molecule is the limiting reagent for a physiologically central reaction, restoring it releases the reaction and, with it, the downstream cascade.
-
-Not every deficiency is corrected by a fast intervention. But the ones that are, are worth naming, because they are the ones whose effect a reader can verify without an instrument.
 
 ## The candidates
 
@@ -64,10 +60,8 @@ Not every deficiency is corrected by a fast intervention. But the ones that are,
 
 ## The auto-verification claim
 
-The interventions above have a property in common that is not shared by most of the physiological work this resource describes. They can be verified by the person doing the trial, in their own physiology, on a timescale short enough that the trial is memorable. Nothing about this makes them a substitute for the sustained work of restoration described elsewhere on this resource. They are not the answer. They are answers to the question of whether the framework has purchase in the body of the specific reader.
+Unlike most of the physiological work this resource describes, the interventions above can be verified by the person doing the trial, in their own physiology, on a timescale short enough that the trial is memorable. Nothing about this makes them a substitute for the sustained work of restoration described elsewhere on this resource. They answer the question of whether the framework has purchase in the body of the specific reader.
 
-For the reader who arrives at this resource already convinced that nothing in this catalogue does anything, the offer this piece extends is not an argument. It is an invitation: pick one, on the profile indicated, try it at the dose the practitioner literature describes, for the two to eight weeks that make a real trial. If the effect is real, it will make itself known without a test. If it is not, the reader has still learned something about their own body, for the price of a few weeks.
-
-That is what the interventions in this catalogue can do. It is not the whole of what the resource claims. It is the part the reader can test.
+For the reader who arrives at this resource already convinced that nothing in this catalogue does anything, this piece extends an invitation: pick one, on the profile indicated, try it at the dose the practitioner literature describes, for the two to eight weeks that make a real trial. If the effect is real, it will make itself known without a test. If it is not, the reader has still learned something about their own body, for the price of a few weeks.
 
 > **Worth knowing before choosing.** These substances are sold over the counter, on the premise that an adult can choose, and that premise is sound. Potassium and magnesium are not for anyone whose kidneys are failing, and potassium is not for anyone on a drug that retains it, whether it comes from a capsule or a salt shaker. Iron is taken on a measured ferritin, not on a guess. Alpha-lipoic acid can lower blood sugar, which matters to anyone already taking a drug that does. The rest is the reader's to try.

@@ -23,9 +23,9 @@ title: A Litigation Brief for Physiological Rights
 
 *How the claim is filed. Standing, justiciability, remedies, and the defenses to expect. Anchored on the two sample cases (John, 68, and Ferritin 24) and on the doctrinal ground of The Instruments Already Exist. A working document for jurists, to be adapted by counsel with the jurisdictional expertise the resource does not claim.*
 
-This resource is written by a clinician-adjacent researcher, not by a jurist. This document is a proto-brief, offered as material for those who do the doctrinal and litigation work. Nothing here substitutes for the jurisdictional adaptation, procedural drafting, and strategic assessment that only counsel with a live matter can supply. What is offered is a map of the claim, its defensible perimeter, the defenses that will be raised against it, and the precedent architecture already in place to support it.
+This resource is written by a clinician-adjacent researcher, not by a jurist. Nothing here substitutes for the jurisdictional adaptation, procedural drafting, and strategic assessment that only counsel with a live matter can supply. What is offered is a map of the claim, its defensible perimeter, the defenses that will be raised against it, and the precedent architecture already in place to support it.
 
-The two sample cases anchor the argument in patients whose files a jurist can visualise. [John, 68: A Model Case](/critique/john-68-a-model-case/) develops the multi-parameter cognitive-decline case in an elderly man whose six substrate deficits were never examined and whose "early Alzheimer's" diagnosis rested on that omission. It is the shape of a first-wave filing. [Ferritin 24: A Model Case](/critique/ferritin-24-a-model-case/) develops the ordinary iron-deficiency case in a menstruating woman whose parameter was never ordered. Ferritin is the one parameter on which the threshold has moved, and Jane's file is the demonstration of what that movement revealed. The doctrinal foundation is developed in [The Instruments Already Exist](/definitions/the-instruments-already-exist/). The polemical position is developed in [Rights-Based Medicine vs Evidence-Based Medicine](/definitions/rights-based-vs-evidence-based/).
+[John, 68: A Model Case](/critique/john-68-a-model-case/) develops the multi-parameter cognitive-decline case in an elderly man whose six substrate deficits were never examined and whose "early Alzheimer's" diagnosis rested on that omission. It is the shape of a first-wave filing. [Ferritin 24: A Model Case](/critique/ferritin-24-a-model-case/) develops the ordinary iron-deficiency case in a menstruating woman whose parameter was never ordered. Ferritin is the one parameter on which the threshold has moved, and Jane's file is the demonstration of what that movement revealed. The doctrinal foundation is developed in [The Instruments Already Exist](/definitions/the-instruments-already-exist/). The polemical position is developed in [Rights-Based Medicine vs Evidence-Based Medicine](/definitions/rights-based-vs-evidence-based/).
 
 The rest of the piece assumes those pieces have been read.
 
@@ -45,7 +45,7 @@ Any physiological rights complaint contains five elements.
 
 **Five**, a relief sought calibrated to the systemic character of the omission. Individual damages are secondary. The primary relief is an order compelling the system to test and correct the class of parameters at issue, in the class of patients presenting with the claimant's clinical picture.
 
-The complaint is not a claim of medical error against an individual physician. It is a claim that the standard of care of the health system fails the right the claimant is owed. The distinction is doctrinally load-bearing and returns at every point of the defense analysis.
+The complaint is not a claim of medical error against an individual physician. It is a claim that the standard of care of the health system fails the right the claimant is owed.
 
 ---
 
@@ -67,8 +67,6 @@ Non-governmental organisations, patient advocacy groups, and human rights instit
 
 ## Justiciability
 
-Two objections dominate the justiciability analysis and must be met at the threshold of any physiological rights claim.
-
 **The political question / separation of powers objection.** The State will argue that the setting of clinical standards, of drug reimbursement lists, of testing protocols, is properly the executive's function, and that a court intruding on this domain violates the separation of powers.
 
 The reply is that the court is not being asked to design the health system. It is being asked to determine whether the existing standard fails a right. Courts do this regularly in fields as complex as environmental regulation, competition law, and constitutional review of administrative action. *Minister of Health v. Treatment Action Campaign* (South Africa, 2002) rejected this defense in the strongest possible terms{% include cite.html id="tac-2002" ex="intrusion" %}. The Constitutional Court held that the State's refusal to make nevirapine available for prevention of mother-to-child HIV transmission was not shielded by executive discretion and could be directly compelled by judicial order{% include cite.html id="tac-2002" ex="powers" %}. The methodology developed there for evaluating whether State policy is a "reasonable measure" under Section 27 is directly transferable to the physiological rights claim.
@@ -77,13 +75,11 @@ The reply is that the court is not being asked to design the health system. It i
 
 The reply, developed in General Comment 3 (1990) and reinforced in General Comment 14 (2000), is that a **minimum core** of obligations is immediate and not subject to progressive realisation{% include cite.html id="cescr-gc3" ex="p10" %}{% include cite.html id="cescr-gc14" ex="p47" %}. General Comment 14, at paragraph 43, identifies core obligations including provision of essential drugs (as defined by the WHO Model List) and equitable distribution of health facilities and services{% include cite.html id="cescr-gc14" ex="p43" %}. Testing and correcting a documented deficiency in a substance on the Model List, at cost trivial relative to any State health budget, sits inside the minimum core, not inside the progressively-realizable zone. The doctrine has been developed extensively in Colombian, Indian, and Brazilian jurisprudence, and Colombia's court treats the core as immediately enforceable{% include cite.html id="yamin-parra-vera-2009" ex="core" %}. South Africa is the exception: in *TAC* the Constitutional Court declined to read the minimum core as a self-standing right{% include cite.html id="tac-2002" ex="core" %} and asked whether the State's measures were reasonable, so a claim filed there is pleaded on reasonableness.
 
-Additional considerations. The claim can be framed at the level where scientific consensus is unambiguous (ferritin at or below 30 μg/L since the 2026 guidelines of the American Society of Hematology, 25-OH-D below 20 ng/mL, homocysteine above 15 μmol/L).{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} The contested-threshold zone can be reserved for later litigation. This scoping choice removes the "the parameters are contested" defense from the first wave of cases.
+The claim can be framed at the level where scientific consensus is unambiguous (ferritin at or below 30 μg/L since the 2026 guidelines of the American Society of Hematology, 25-OH-D below 20 ng/mL, homocysteine above 15 μmol/L).{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} The contested-threshold zone can be reserved for later litigation. This scoping choice removes the "the parameters are contested" defense from the first wave of cases.
 
 ---
 
 ## Remedies
-
-The remedies architecture available in a physiological rights case ranges from the narrow individual order to the structural systemic order. Selection is strategic.
 
 **Individual relief.** An order compelling the health system to test and correct the specific claimant's parameters. Simple, discrete, high probability of success in receptive jurisdictions. Sets a precedent that can be built upon but does not, on its own, change the standard.
 
@@ -95,7 +91,7 @@ The remedies architecture available in a physiological rights case ranges from t
 
 **Damages.** Where jurisdictionally permitted, damages for the harm attributable to the omission. Iatrogenic harm (the cholinesterase inhibitor prescribed to John in place of B-vitamin correction, with the risks and costs the drug carries) can ground a specific damages claim where the omission and the alternative can both be documented. Damages are usually secondary to the corrective and structural remedies.
 
-The strongest first-wave litigation strategy combines an individual or familial claim with a request for structural relief that extends beyond the claimant. This is the shape TAC took. It is the shape the Colombian tutela jurisprudence has consolidated. It is the shape Grootboom and its progeny have made possible in South African housing law.
+The strongest first-wave litigation strategy combines an individual or familial claim with a request for structural relief that extends beyond the claimant. This is the shape TAC took, the Colombian tutela jurisprudence has consolidated, and Grootboom and its progeny have made possible in South African housing law.
 
 ---
 
@@ -107,7 +103,7 @@ Seven defenses are near-certain to be raised. Each has a reply that has been dev
 
 The State will argue that the intervention has not been proven effective in randomised controlled trials against the specific disease endpoint the claimant invokes. This is the standard reflex analysed at length in [Rights-Based Medicine vs Evidence-Based Medicine](/definitions/rights-based-vs-evidence-based/).
 
-The reply operates at two levels. At the level of the claim, the physiological rights argument does not depend on the intervention preventing a specific disease. It depends on the physiological need being documented and the correction being technically available. Both are uncontested. At the level of the evidence base, the RCT-of-disease-endpoint standard is a standard the funding architecture cannot meet for substances that cannot be exclusively licensed. Its absence is a feature of the funding structure, not of the physiology. The court is not being asked to grade the biomedical evidence; it is being asked to determine whether a documented deficit at a substance on the WHO Model List, correctable at low cost, falls within the core obligations of the right to health.
+At the level of the claim, the physiological rights argument does not depend on the intervention preventing a specific disease. It depends on the physiological need being documented and the correction being technically available. Both are uncontested. At the level of the evidence base, the RCT-of-disease-endpoint standard is a standard the funding architecture cannot meet for substances that cannot be exclusively licensed. Its absence is a feature of the funding structure, not of the physiology. The court is not being asked to grade the biomedical evidence; it is being asked to determine whether a documented deficit at a substance on the WHO Model List, correctable at low cost, falls within the core obligations of the right to health.
 
 **Defense two: the standard of care was met.**
 
@@ -117,7 +113,7 @@ The reply is that the physiological rights claim is not a medical error claim. I
 
 **Defense three: resource constraints and progressive realization.**
 
-Already addressed under justiciability. The minimum-core doctrine is the pivot. In addition, the cost-benefit direction of the correction (Jane's ferric maltol against her decade of lost working capacity; John's B-vitamins against his residential-care trajectory) can be documented in cost-benefit modelling submitted as evidence. In every credible model, the correction saves the State money.
+The minimum-core doctrine, addressed under justiciability, is the pivot. In addition, the cost-benefit direction of the correction (Jane's ferric maltol against her decade of lost working capacity; John's B-vitamins against his residential-care trajectory) can be documented in cost-benefit modelling submitted as evidence. In every credible model, the correction saves the State money.
 
 **Defense four: clinical autonomy.**
 
@@ -135,9 +131,9 @@ The reply is that TAC took the objection on board and ruled anyway. The Constitu
 
 The State will argue that the functional thresholds proposed by the claimant (ferritin 50 or more rather than 30, 25-OH-D 40 ng/mL rather than 20, homocysteine 8 rather than 15) are contested in the scientific literature, and that a court is not competent to arbitrate the scientific debate.
 
-The reply is scoping. The claim can be framed at the level where the scientific consensus is unambiguous: ferritin at or below 30 μg/L, the threshold the American Society of Hematology adopted in 2026 for menstruating individuals and adults generally,{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} 25-OH-D below 20 ng/mL, homocysteine above 15 μmol/L, Omega-3 Index below 4 %. These thresholds are not contested. The claim, framed in the uncontested zone, is defensible on the scientific merits at every jurisdiction. The contested zone follows the first wave, once the doctrinal architecture has been established.
+The reply is scoping. The claim can be framed at the level where the scientific consensus is unambiguous: ferritin at or below 30 μg/L, the threshold the American Society of Hematology adopted in 2026 for menstruating individuals and adults generally,{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} 25-OH-D below 20 ng/mL, homocysteine above 15 μmol/L, Omega-3 Index below 4 %. The claim so framed is defensible on the scientific merits at every jurisdiction. The contested zone follows the first wave, once the doctrinal architecture has been established.
 
-The scoping has a cost that the claimant should see clearly. The uncontested zone is, by definition, the zone the system already accepts. On iron, the floor itself has moved: in 2026 the specialty society raised it from 15 to 30. A case that pleads only ferritin at or below 30 pleads what the specialty has already conceded, and what the State can concede by changing the number on the printout and nothing else it does. The floor wins cases. It does not, on its own, name the right. The scoping is therefore a sequencing device, not the object of the litigation. A first-wave file should combine an uncontested anchor with parameters the system does not look at (methylmalonic acid, red-cell magnesium, the Omega-3 Index), so that what the court orders is a change in what is examined, not only the correction of what was already visible. John's file has this shape: a 25-OH-D of 18 ng/mL and a homocysteine of 18 μmol/L sit inside the uncontested zone, the rest of his workup was never ordered. Jane's ferritin of 24 now sits inside the floor; her file is the case the system can concede, which is why it demonstrates the frame rather than carrying the first wave.
+The scoping has a cost: the uncontested zone is, by definition, the zone the system already accepts. On iron, the floor itself has moved: in 2026 the specialty society raised it from 15 to 30. A case that pleads only ferritin at or below 30 pleads what the specialty has already conceded, and what the State can concede by changing the number on the printout and nothing else it does. The floor wins cases, but it does not, on its own, name the right. A first-wave file should therefore combine an uncontested anchor with parameters the system does not look at (methylmalonic acid, red-cell magnesium, the Omega-3 Index), so that what the court orders is a change in what is examined, not only the correction of what was already visible. John's file has this shape: a 25-OH-D of 18 ng/mL and a homocysteine of 18 μmol/L sit inside the uncontested zone, the rest of his workup was never ordered. Jane's ferritin of 24 now sits inside the floor; her file is the case the system can concede, which is why it demonstrates the frame rather than carrying the first wave.
 
 **Defense seven: this is a legislative or regulatory matter, not a judicial one.**
 
@@ -148,8 +144,6 @@ The reply is that judicial review is the reserve mechanism where the executive a
 ---
 
 ## Precedent architecture
-
-The following precedents form the architecture on which the physiological rights claim rests. Each has been developed in the receptive jurisdictions and is available for citation.
 
 **Minister of Health v. Treatment Action Campaign (South Africa Constitutional Court, 2002).** The paradigm case for judicial enforcement of positive obligations under the right of access to health services. The Court unanimously ordered the government to make nevirapine available to prevent mother-to-child HIV transmission, and to develop a comprehensive national plan for the rollout{% include cite.html id="tac-2002" ex="order" %}. TAC established that Section 27 of the Constitution is directly justiciable, that structural orders are within the court's competence, that separation of powers does not shield State inaction, and that the reasonableness of State policy is judicially reviewable. Every physiological rights claim in South Africa builds on TAC. Its methodology transfers to any jurisdiction whose constitution recognises a right of access to health services.
 
@@ -177,9 +171,9 @@ The following precedents form the architecture on which the physiological rights
 
 **Venue selection.** In the first wave, litigate where the doctrinal ground is prepared. South Africa (TAC methodology directly applicable), Colombia (tutela mechanism, T-760 architecture), Brazil (individual pharmaceutical order jurisprudence), India (PIL tradition). Second wave: European Court of Human Rights on Article 8 grounds building on Urgenda methodology; Council of Europe Committee of Social Rights on Article 11 grounds. Third wave: Canadian Section 7, French constitutional review, other jurisdictions in which the doctrine requires extension of existing lines rather than direct application.
 
-**Class construction.** Individual claims are procedurally lighter and produce narrower jurisprudence. Class claims produce broader precedent but require more organisational infrastructure and evidentiary preparation. Public interest litigation combines the two in jurisdictions that permit it. A first-wave litigation strategy might file one individual case on John's shape (an uncontested anchor together with parameters never ordered) and one class or PIL case on the systematic failure to order ferritin in symptomatic menstruating women, a failure that does not depend on any threshold and on which the specialty literature has already supplied the scientific record. The individual case establishes the doctrinal foundation; the class case extends it.
+**Class construction.** Individual claims are procedurally lighter and produce narrower jurisprudence. Class claims produce broader precedent but require more organisational infrastructure and evidentiary preparation. Public interest litigation combines the two in jurisdictions that permit it. A first-wave litigation strategy might file one individual case on John's shape (an uncontested anchor together with parameters never ordered) and one class or PIL case on the systematic failure to order ferritin in symptomatic menstruating women, a failure that does not depend on any threshold and on which the specialty literature has already supplied the scientific record.
 
-**Timing.** Litigate after regulatory failure, not before. Courts prefer to see administrative pathways exhausted. Litigate when the scientific consolidation is unambiguous in the frame of the claim (ferritin at or below 30, D below 20 ng/mL, etc.); the contested-threshold litigation follows. The floor is the point of entry, not the destination. Coordinate with public communication strategy: a well-timed media presence around a filing multiplies its doctrinal impact.
+**Timing.** Litigate after regulatory failure, not before. Courts prefer to see administrative pathways exhausted. Litigate when the scientific consolidation is unambiguous in the frame of the claim (ferritin at or below 30, D below 20 ng/mL, etc.); the contested-threshold litigation follows. Coordinate with public communication strategy: a well-timed media presence around a filing multiplies its doctrinal impact.
 
 **Evidentiary preparation.** Expert affidavits from clinicians who understand the functional-threshold argument and can articulate it to a court unfamiliar with the physiology. Comparative documentation from jurisdictions where the correction is standard practice. Cost-benefit modelling in the form courts of the venue accept. Patient testimony calibrated to the doctrinal question (John's family's account, Jane's file). Documentation of the funding architecture argument, drawing on the RBM piece and its underlying sources.
 
@@ -189,8 +183,6 @@ The following precedents form the architecture on which the physiological rights
 
 ## An invitation, not a prescription
 
-This document is a beginning. Every element in it is available for adaptation by counsel with knowledge of the specific jurisdiction, the specific court, the specific procedural rules, and the specific factual configuration of a live matter. Nothing here forecloses the strategic choices that must be made in the drafting room and the courtroom.
-
-The physiological substrate has been done, or is being done, in the [rights](/rights/) collection of this resource. The doctrinal ground is developed in [The Instruments Already Exist](/definitions/the-instruments-already-exist/). The sample cases give the operational shape. What remains is the work of counsel who will translate this material into filings that a court can act on.
+The physiological substrate has been done, or is being done, in the [rights](/rights/) collection of this resource. What remains is the work of counsel who will translate this material into filings that a court can act on.
 
 The invitation is direct. The instruments exist. The claim is defensible. The precedents are in place. What has been missing is the ally who will file. This document is written to lower one of the barriers between the argument and the filing. The others fall to the jurists who take it up.

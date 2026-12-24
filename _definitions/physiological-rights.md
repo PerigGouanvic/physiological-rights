@@ -21,7 +21,7 @@ title: Physiological Rights
 
 **Physiological rights** are the rights of every person to have their essential biological parameters measured, maintained, and restored, regardless of whether those parameters fall within the clinical threshold of recognised disease.
 
-They rest on a simple but radical premise: **the human organism has quantifiable needs**. When those needs are chronically unmet (whether through inaccessible testing, unreimbursed correction, or institutional indifference), a rights violation occurs, not merely a clinical gap.
+They rest on a premise: **the human organism has quantifiable needs**. When those needs are chronically unmet (whether through inaccessible testing, unreimbursed correction, or institutional indifference), a rights violation occurs, not merely a clinical gap.
 
 <figure style="margin: 2.5rem 0;">
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-labelledby="venn-title venn-desc" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
@@ -63,7 +63,7 @@ For a right to be justiciable (actionable before a court or oversight body), it 
 - **Measurable**: can compliance be assessed?
 - **Attributable**: can a responsible party be identified?
 
-Physiological rights satisfy all three conditions. A serum ferritin level, a 25-OH vitamin D concentration, a TSH value: these are not clinical opinions. They are objective measurements. When an institution systematically refuses to test, correct, or reimburse correction of such parameters, the failure is identifiable, documentable, and attributable.
+Physiological rights satisfy all three conditions. A serum ferritin level, a 25-OH vitamin D concentration, a TSH value: these are objective measurements. When an institution systematically refuses to test, correct, or reimburse correction of such parameters, the failure is identifiable, documentable, and attributable.
 
 This is what distinguishes physiological rights from vague aspirational health rights: they are **operationalisable**.
 
@@ -78,6 +78,6 @@ Current documented domains include: essential micronutrients (vitamins, minerals
 
 ## Relation to Existing Rights Frameworks
 
-Physiological rights do not replace existing instruments. They operate as a **concrete layer** beneath the right to health (ICESCR Art. 12), the right to life (ICCPR Art. 6), and the right to benefit from scientific progress (ICESCR Art. 15){% include cite.html id="icescr-1966" ex="art12,art15" %}. Where those instruments speak in systemic and aspirational terms, physiological rights specify what is owed to the individual body, and when that obligation has been breached.
+Physiological rights operate as a **concrete layer** beneath the right to health (ICESCR Art. 12), the right to life (ICCPR Art. 6), and the right to benefit from scientific progress (ICESCR Art. 15){% include cite.html id="icescr-1966" ex="art12,art15" %}. Where those instruments speak in systemic and aspirational terms, physiological rights specify what is owed to the individual body, and when that obligation has been breached.
 
 The applicable normative core is the WHO Constitution 1948 (right to the highest *attainable* standard){% include cite.html id="who-constitution" ex="preamble,adoption" %}, specified by General Comment 14 (2000) on ICESCR Art. 12, whose AAAQ framework (availability, accessibility, acceptability, quality) and core obligations already contain the material for a physiological reading{% include cite.html id="cescr-gc14" ex="acceptability,quality,p43" %}, and by General Comment 12 (1999) on ICESCR Art. 11, whose definition of food adequacy is calibrated to the individual's nutritional needs{% include cite.html id="cescr-gc12" ex="p8,p9" %}. The full doctrinal bridge is developed in [The Instruments Already Exist](/definitions/the-instruments-already-exist/).
