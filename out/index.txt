@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-24 16:46 UTC
+# Generated: 2026-12-24 20:33 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -5603,7 +5603,7 @@ The Bredesen protocol, described by Bredesen in *Aging* in 2014 and subsequent p
 
 ## What happened to John
 
-John's family, having obtained the six-parameter workup at their expense, brought the results to a private physician who prescribed a corrective regimen calibrated to bring each parameter into a functional range. The regimen included intramuscular hydroxocobalamin followed by daily methylcobalamin and methylfolate, oral cholecalciferol at 5000 IU per day with vitamin K2 and magnesium glycinate, a trial of low-dose T3 substitution alongside selenium, EPA + DHA at 3 g per day, and an anti-inflammatory dietary pattern.
+John's family, having obtained the six-parameter workup at their expense, brought the results to a private physician who prescribed a corrective regimen calibrated to bring each parameter into a functional range. The regimen included intramuscular hydroxocobalamin followed by daily methylcobalamin and methylfolate, oral cholecalciferol at 5000 IU per day with vitamin K2 and magnesium glycinate, a trial of low-dose T3 substitution alongside selenium, EPA + DHA at 3 g per day, and an anti-inflammatory dietary pattern. Two trials found that omega-3 at 4 g per day slightly increased the risk of atrial fibrillation in people with cardiovascular disease or at high risk of it{% include cite.html id="ods-omega3" ex="safety" %}, so the prescriber asked about heart rhythm before starting.
 
 At the three-month reassessment: methylmalonic acid had returned to normal, homocysteine had fallen to 9 μmol/L, 25-OH-D had risen to 44 ng/mL, fT3 was in the upper third of the reference range, Omega-3 Index was 6.1 %, red-cell magnesium at the fortieth percentile. John's gait had normalised. His afternoon naps had shortened. His wife reported that he was again participating in evening conversation.
 
