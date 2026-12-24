@@ -257,7 +257,7 @@ Attention : 2 079 sur 4 185, soit 49,7 %, que l'article appelle « just over hal
 
 ## H12. Eight Glasses (environ 50 s) · V59
 
-État : à faire.
+État : en cours, agent B.
 Page : `_rights/water.md`, l. 60, 112 et 151 à 153. Sources : `_sources/valtin-2002.md`, `_sources/almond-2005.md`, `_sources/phillips-1984.md`, résumés.
 
 1. (5) “Drink eight glasses of water a day.”
@@ -276,7 +276,7 @@ Attention : « Many had drunk too much » résume une association avec la prise 
 
 ## H13. The Antidote (environ 45 s) · V47
 
-État : en cours, agent B.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h13-the-antidote/`.
 Page : `_rights/glutathione.md`, l. 87. Source : `_sources/prescott-1979.md`, résumé.
 
 1. (6) “An overdose of acetaminophen can destroy a liver.”
