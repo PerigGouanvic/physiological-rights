@@ -1,6 +1,6 @@
 ---
 sid: "chapman-2016"
-title: "Association between metformin and vitamin B&lt;sub&gt;12&lt;/sub&gt; deficiency in patients with type 2 diabetes: A systematic review and meta-analysis"
+title: "Association between metformin and vitamin B12 deficiency in patients with type 2 diabetes: A systematic review and meta-analysis"
 short: "Chapman et al., 2016"
 authors:
   - "L E Chapman"

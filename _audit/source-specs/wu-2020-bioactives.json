@@ -1,0 +1,25 @@
+{
+ "sid": "wu-2020-bioactives",
+ "short": "Wu, 2020",
+ "excerpts": [
+  {
+   "key": "creatine-synthesis",
+   "where": "Creatine: synthesis in humans (full text)",
+   "anchor": "A 70-kg healthy adult synthesizes 1.7 g creatine per day",
+   "to": "their daily dietary intakes.",
+   "marks": [
+    "A 70-kg healthy adult synthesizes 1.7 g creatine per day from 2.3 g arginine, 1.0 g glycine, and 2.0 g methionine (Wu and Morris 1998), which represent 46%, 36% and 87%, respectively, of their daily dietary intakes."
+   ]
+  },
+  {
+   "key": "pept1",
+   "where": "Carnosine: absorption and transport (full text)",
+   "anchor": "Dietary carnosine is absorbed by the enterocytes",
+   "to": "(including carnosine and its methylated analogs).",
+   "marks": [
+    "Dietary carnosine is absorbed by the enterocytes of the small intestine across their apical membrane via peptide transporter-1 (PepT1) (Fig. 1).",
+    "PepT1, PHT1 and PHT2 are members of the proton-coupled oligopeptide transporter family (POT-family or SLC15), and have a broad specificity for di- and tri-peptides (including carnosine and its methylated analogs)."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "sid": "kanis-2012",
+ "short": "Kanis et al., 2012 (IOF)",
+ "excerpts": [
+  {
+   "key": "highest",
+   "where": "Results: hip fracture rates (full text)",
+   "anchor": "The highest rates were observed in Denmark (574/100,000)",
+   "from": "The highest rates were observed in Denmark (574/100,000)",
+   "to": "and Austria (501).",
+   "marks": [
+    "The highest rates were observed in Denmark (574/100,000), Norway (563), Sweden (539) and Austria (501)."
+   ]
+  },
+  {
+   "key": "usa",
+   "where": "Results: countries coded by risk (full text)",
+   "anchor": "If ethnic-specific rates were considered in USA, then Hispanic",
+   "from": "If ethnic-specific rates were considered in USA, then Hispanic",
+   "to": "coded at high risk.",
+   "marks": [
+    "If ethnic-specific rates were considered in USA, then Hispanic, Asian and Black populations would be colour coded green but Caucasian women coded at high risk."
+   ]
+  }
+ ]
+}

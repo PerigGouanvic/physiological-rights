@@ -4,11 +4,21 @@
  "excerpts": [
   {
    "key": "abstract",
-   "where": "Abstract (full text not consulted)",
+   "where": "Abstract",
    "anchor": "abstract",
    "marks": [
     "The oxidative pathway leads to production of taurine and sulfate in a ratio of approximately 2:1."
    ]
+  },
+  {
+   "key": "serine",
+   "where": "Transsulfuration (full text)",
+   "anchor": "Although the transsulfuration pathway converts Met/Hcy carbon and nitrogen",
+   "to": "a new thiol-containing amino acid, Cys.",
+   "marks": [
+    "Although the transsulfuration pathway converts Met/Hcy carbon and nitrogen into products that enter central pathways of fuel metabolism and nitrogen disposal, the sulfur atom is simply transferred to serine to form a new thiol-containing amino acid, Cys."
+   ]
   }
- ]
+ ],
+ "access": "full text (PMC), consulted in part"
 }

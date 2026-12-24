@@ -139,7 +139,7 @@ The standard test, serum alpha-tocopherol measurement, has serious limitations k
 
 No standard panel measures:
 - **Gamma-tocopherol**, despite its distinct anticancer and anti-inflammatory properties{% include cite.html id="jiang-2022" ex="abstract" %}
-- **Delta-tocopherol**, potentially the most potent apoptosis inducer in certain cancers{% include cite.html id="li-2011" ex="abstract" %}
+- **Delta-tocopherol**, the most active of the tocopherols in triggering apoptosis in certain tumour models{% include cite.html id="li-2011" ex="abstract" %}
 - **Tocotrienols** (alpha, gamma, delta): neuroprotective, cardioprotective, anticancer{% include cite.html id="sen-2006" ex="abstract" %}{% include cite.html id="aggarwal-2019" ex="delta" %}
 - **Urinary metabolites** (α-CEHC), which could serve as functional biomarkers but have not been broadly studied{% include cite.html id="traber-2014" ex="assessment" %}
 
@@ -240,7 +240,7 @@ RDAs are expressed solely in mg of alpha-tocopherol. Tocotrienols, gamma- and de
 
 **Dr Maret G. Traber** (Linus Pauling Institute, Oregon State University): biochemist trained at UC Berkeley, she developed stable isotope methods to assess vitamin E status in humans. A member of the Institute of Medicine panel that set the RDA in 2000, she demonstrated with a zebrafish model that vitamin E is **critical for brain and spinal cord formation**.{% include cite.html id="traber-2014" ex="abstract" %}
 
-**Dr Barrie Tan, PhD** (formerly University of Massachusetts; co-founder of American River Nutrition): a leading developer of tocotrienol extraction, with an evident commercial stake in the field. He discovered and developed the commercial extraction of tocotrienols from three plant sources: palm oil (1992), rice bran (1998), and **annatto/achiote** (2002),{% include cite.html id="benson-2019-tan" ex="discoveries,affiliation" %} the only natural source containing **exclusively tocotrienols with no tocopherols**.{% include cite.html id="hansen-2015" ex="abstract" %} His product DeltaGold® (pure annatto delta- and gamma-tocotrienols) represents the first formulation allowing tocotrienol supplementation without alpha-tocopherol interference.{% include cite.html id="shen-2018-annatto" ex="deltagold" %}
+**Dr Barrie Tan, PhD** (formerly University of Massachusetts; co-founder of American River Nutrition): a leading developer of tocotrienol extraction, with an evident commercial stake in the field. He discovered and developed the commercial extraction of tocotrienols from three plant sources: palm oil (1992), rice bran (1998), and **annatto/achiote** (2002),{% include cite.html id="benson-2019-tan" ex="discoveries,affiliation" %} the only known natural source of **tocotrienols without alpha-tocopherol**.{% include cite.html id="hansen-2015" ex="abstract" %} His product DeltaGold® (pure annatto delta- and gamma-tocotrienols) represents the first formulation allowing tocotrienol supplementation without alpha-tocopherol interference.{% include cite.html id="shen-2018-annatto" ex="deltagold" %}
 
 **Prof. Chandan K. Sen, PhD** (formerly Ohio State University): his laboratory discovered in 2000 the neuroprotective capacity of alpha-tocotrienol at nanomolar concentrations. His work demonstrated three distinct mechanisms by which tocotrienols protect the brain against stroke. His group has pursued clinical studies in people at risk of stroke.{% include cite.html id="sen-2000" ex="abstract" %}{% include cite.html id="rink-2011" ex="abstract" %}{% include cite.html id="park-2011" ex="abstract" %}
 

@@ -92,7 +92,7 @@ Iron is a structural component of the **cytochromes** of the mitochondrial elect
 
 ### Thyroid function
 
-**Thyroid peroxidase (TPO)**, the enzyme responsible for the iodination of thyroglobulin and thus the synthesis of thyroid hormones, is a haem-dependent enzyme. Iron deficiency reduces circulating T4 and T3{% include cite.html id="beard-1990" ex="abstract" %} and blunts the response to iodine repletion.{% include cite.html id="zimmermann-kohrle-2002" ex="abstract" %} A patient with concurrent iron deficiency and mild hypothyroidism cannot be adequately treated for one without the other.{% include cite.html id="cinemre-2009" ex="abstract" %}
+**Thyroid peroxidase (TPO)**, the enzyme responsible for the iodination of thyroglobulin and thus the synthesis of thyroid hormones, is a haem-dependent enzyme. Iron-deficiency anaemia reduces circulating T4 and T3{% include cite.html id="beard-1990" ex="abstract" %} and blunts the response to iodine repletion.{% include cite.html id="zimmermann-kohrle-2002" ex="abstract" %} A patient with concurrent iron deficiency and mild hypothyroidism cannot be adequately treated for one without the other.{% include cite.html id="cinemre-2009" ex="abstract" %}
 
 ### Immune function
 

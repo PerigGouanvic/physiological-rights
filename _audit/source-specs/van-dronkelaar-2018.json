@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "serum selenium (n = 1) and calcium intake (n = 1) were significantly associated with muscle mass"
+   ]
   }
  ]
 }

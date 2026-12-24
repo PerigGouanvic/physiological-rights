@@ -104,7 +104,7 @@ The clinical result of the WHI dissemination was catastrophic. Prescriptions col
 
 ### What medicine does not do at all
 
-Transdermal estradiol combined with oral micronised progesterone, the bioidentical protocol whose safety profile is now the reference in menopause societies internationally, is not offered in most primary care encounters. The clinician defers to gynecology ; gynecology defers to specialist menopause clinics ; specialist menopause clinics have waiting lists that eliminate the window in which the intervention would work best.
+Transdermal estradiol combined with oral micronised progesterone, the bioidentical protocol in which the estrogen passes through the skin and carries a lower risk of venous thrombosis than oral estrogen{% include cite.html id="nice-ng23" ex="vte" %}, is not offered in most primary care encounters. The clinician defers to gynecology ; gynecology defers to specialist menopause clinics ; specialist menopause clinics have waiting lists that eliminate the window in which the intervention would work best.
 
 Progesterone deficiency in the reproductive years, particularly luteal insufficiency in women whose menstrual cycles have shortened or whose premenstrual symptomatology has become disabling, is not addressed. Jerilynn C. Prior at the University of British Columbia has argued since the 1990s (*Endocrine Reviews*, 1990{% include cite.html id="prior-1990" ex="abstract" %} ; *Estrogen's Storm Season*, 2005) that progesterone is a physiological substrate whose deficit is clinically consequential and whose measurement and replacement are absent from the standard protocol. The argument has been partly absorbed by North American menopause practice at the specialist end and has not moved into primary care.
 

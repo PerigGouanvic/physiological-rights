@@ -42,7 +42,7 @@ The wellness industry sells hope. It cannot sell a right. A right is universal, 
 
 ## Not from the nutritionists
 
-The nutritionists are accredited by curricula built on national dietary guidelines. Those guidelines are constructed with{% include cite.html id="mialon-2022" ex="abstract" %}, and in many cases directly written by, the food industries whose products the guidelines endorse. A nutritionist who publicly names what the balanced diet does not deliver risks the professional recognition without which the practice cannot exist. The frame of the profession is that the balanced diet is sufficient, that supplementation is at best insurance, and that the person who is missing something has probably not been eating well. The profession is not organised to answer the question of what the balanced diet cannot provide in principle. The defence of a physiological right requires that question to be answered.
+The nutritionists are accredited by curricula built on national dietary guidelines. Those guidelines are written by committees whose members have ties to the food industries whose products the guidelines endorse{% include cite.html id="mialon-2022" ex="abstract" %}. A nutritionist who publicly names what the balanced diet does not deliver risks the professional recognition without which the practice cannot exist. The frame of the profession is that the balanced diet is sufficient, that supplementation is at best insurance, and that the person who is missing something has probably not been eating well. The profession is not organised to answer the question of what the balanced diet cannot provide in principle. The defence of a physiological right requires that question to be answered.
 
 ---
 

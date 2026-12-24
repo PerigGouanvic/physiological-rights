@@ -4,12 +4,32 @@
  "excerpts": [
   {
    "key": "abstract",
-   "where": "Abstract (full text not consulted)",
+   "where": "Abstract",
    "anchor": "abstract",
    "marks": [
     "The effect of zinc deficiency on thymulin activity and IL-2 mRNA was seen within eight to twelve weeks of the institution of zinc-deficient diet in human volunteers",
     "plasma zinc decreased in 24 weeks after instituting zinc-deficient diet"
    ]
+  },
+  {
+   "key": "shiraz",
+   "where": "Introduction (full text, PMC)",
+   "anchor": "I went to Shiraz, Iran, in 1958.",
+   "until": "Within three weeks of my arrival in Shiraz",
+   "marks": [
+    "I went to Shiraz, Iran, in 1958. I had finished my training as a Medical Scientist under the guidance of Prof.",
+    "Within three weeks of my arrival in Shiraz, my Chief Resident showed me a 21 yr old male who was extremely growth retarded, had no secondary sexual characteristics, and had hypogonadism, hepatosplenomegaly, rough skin, and mental lethargy [7]."
+   ]
+  },
+  {
+   "key": "rda",
+   "where": "Introduction (full text, PMC)",
+   "anchor": "The recommended dietary allowance for zinc was established in 1974",
+   "to": "National Research Council [11].",
+   "marks": [
+    "established in 1974 by the US National Academy of Science, National Research Council"
+   ]
   }
- ]
+ ],
+ "access": "full text (PMC), consulted in part"
 }

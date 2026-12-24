@@ -55,7 +55,7 @@ None of these criteria has anything to do with the biology of the molecule. They
 
 The consequence, once one starts to see it, is difficult to unsee. Anthocyanin from the Lac-Saint-Jean blueberry, whose essentiality to any human physiological function has never been demonstrated{% include cite.html id="flavonoids-2026" ex="essential" %}, occupies a rhetorical position superior to ascorbic acid, an enzymatic cofactor without which the connective tissues of the human body dissolve in weeks{% include cite.html id="peterkofsky-1991" ex="abstract" %}. The blueberry molecule has a producer, a chair, a marketing budget, and a story. The vitamin has none of these. It has, instead, the more modest quality of being what the human body actually requires. Under the current hierarchy of respectability, this is a disadvantage.
 
-The same hierarchy applies to the 5-HT2A ligands. The anthocyanin has a chair. The vitamin C has no chair, though it has a body of thousands of studies extending seventy years. The mescaline has no chair either, and a legal prohibition on top. All three have identifiable pharmacological actions, at ordinary dietary or physiological doses, on human tissues. Only one of them is respectable.
+The same hierarchy applies to the 5-HT2A ligands. The anthocyanin has a chair. The vitamin C has no chair, though it has a body of thousands of studies extending over ninety years. The mescaline has no chair either, and a legal prohibition on top. All three have identifiable pharmacological actions, at ordinary dietary or physiological doses, on human tissues. Only one of them is respectable.
 
 ## The version of the argument that is coherent
 

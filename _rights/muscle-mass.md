@@ -158,7 +158,7 @@ Evans (Berkeley and Duke), Fielding (Tufts), and Newman (Pittsburgh) are three o
 
 ### The parameter absent from public health
 
-No national public health framework treats muscle mass as an explicit objective of population surveillance. Body mass index, blood pressure, cholesterol, glycaemia are the four parameters that appear in every screening protocol, in every occupational health check, in every insurance underwriting form. Muscle mass appears nowhere. The comparison is instructive because muscle mass has, on any credible reading of the evidence, a comparable predictive strength for mortality and for autonomy.
+No national public health framework treats muscle mass as an explicit objective of population surveillance. Body mass index, blood pressure, cholesterol, glycaemia are the four parameters that appear in every screening protocol, in every occupational health check, in every insurance underwriting form. Muscle mass appears nowhere. The comparison is instructive because muscle strength, the functional face of the same tissue, has predicted mortality better than systolic blood pressure{% include cite.html id="leong-2015" ex="abstract" %}.
 
 ### The categorical exclusion of the middle years
 

@@ -1,0 +1,18 @@
+{
+ "sid": "walkinlab-insulin",
+ "short": "Walk-In Lab, fasting insulin",
+ "title": "Insulin Fasting Blood Test (product page)",
+ "authors": [
+  "Walk-In Lab"
+ ],
+ "excerpts": [
+  {
+   "key": "test",
+   "where": "Product page",
+   "anchor": "measures the concentration of insulin in your blood after a period of fasting",
+   "marks": [
+    "measures the concentration of insulin in your blood after a period of fasting"
+   ]
+  }
+ ]
+}

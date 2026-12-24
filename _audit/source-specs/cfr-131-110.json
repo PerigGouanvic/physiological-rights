@@ -15,6 +15,14 @@
    "marks": [
     "(b) Vitamin addition (Optional). (1) If added, vitamin A shall be present in such quantity that each quart of the food contains not less than 2000 International Units"
    ]
+  },
+  {
+   "key": "vitd",
+   "where": "Paragraph (b)(2)",
+   "anchor": "(2) If added, vitamin D shall be present",
+   "marks": [
+    "(2) If added, vitamin D shall be present in such quantity that each quart of the food contains 400 International Units thereof within limits of good manufacturing practice."
+   ]
   }
  ]
 }

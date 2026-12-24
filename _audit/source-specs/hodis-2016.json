@@ -1,0 +1,22 @@
+{
+ "sid": "hodis-2016",
+ "short": "Hodis et al., 2016",
+ "excerpts": [
+  {
+   "key": "methods",
+   "where": "Abstract, methods",
+   "anchor": "A total of 643 healthy postmenopausal women",
+   "marks": [
+    "were randomly assigned to receive either oral 17β-estradiol (1 mg per day, plus progesterone [45 mg] vaginal gel"
+   ]
+  },
+  {
+   "key": "conclusions",
+   "where": "Abstract, conclusions",
+   "anchor": "Oral estradiol therapy was associated with less progression",
+   "marks": [
+    "Oral estradiol therapy was associated with less progression of subclinical atherosclerosis (measured as CIMT) than was placebo when therapy was initiated within 6 years after menopause but not when it was initiated 10 or more years after menopause."
+   ]
+  }
+ ]
+}

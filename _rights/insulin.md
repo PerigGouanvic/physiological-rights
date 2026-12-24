@@ -142,7 +142,7 @@ Insulin is measured by enzyme-linked immunosorbent assay (ELISA), a mature labor
 
 A ten-sample home-collected insulin panel, mailed to a central laboratory, is realisable with the technology of the 1990s. It is not offered as a routine consumer product in essentially any jurisdiction. The blockage is not physical. It is:
 
-1. **Prescription gating.** In most jurisdictions, an insulin assay requires a physician order, including at direct-to-consumer laboratories that offer other panels without a script.
+1. **Prescription gating.** In most jurisdictions, an insulin assay requires a physician order. A few direct-to-consumer laboratories sell a single fasting value, with the order supplied{% include cite.html id="walkinlab-insulin" ex="test" %} or on a mailed blood-spot card{% include cite.html id="zrt-blood-spot-kit" ex="kit" %}.
 2. **The absence of a commercial actor.** The pharmaceutical and device industries built around insulin exist for the treatment of established diabetes, not for the detection of pre-diabetic hyperinsulinemia. There is no drug tied to a fasting insulin measurement in the general population, no glucose meter analogue for insulin, no lobbying voice that pushes for the test to be routine.
 3. **The absence of a continuous sensor.** Unlike glucose, insulin has no wearable continuous sensor. Research toward one has been active for over fifteen years without a product{% include cite.html id="psoma-2023" ex="abstract" %}. This is a genuine technological limitation, but it is a limitation on continuous monitoring, not on intermittent measurement.
 
