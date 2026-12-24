@@ -133,7 +133,7 @@ Attention : une seule idée, pas de chiffre. L'essentiel est l'attente de la sc�
 
 ## H6. The Perfect Calcium (environ 35 s) · V4
 
-État : en cours, agent B.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h6-perfect-calcium/`.
 Page : `_critique/behind-every-test-an-industry.md`, l. 105. Source : `_sources/calcium-status-2022.md`, passages lus (accès libre).
 
 1. (5) “Calcium, 2.35. Perfect.”
