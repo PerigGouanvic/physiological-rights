@@ -1,6 +1,6 @@
 # Évidences retirées dans tout le site
 
-Fait par Claude dans la nuit du 24 décembre 2026, à la demande de Perig (« un travail que tu pourrais faire de manière autonome et que je pourrais regarder par la suite »). ✅ En ligne. Un sous-agent a préparé chaque lot avec la règle Évidences de `decisions-style.md`, Claude a relu chaque coupe et en a écarté une vingtaine. Pour rétablir un passage, il suffit de donner la page et son numéro. « ° » marque un appel de source, conservé. Les passages en attente sont dans `evidences-en-attente.md`.
+Fait par Claude dans la nuit du 24 décembre 2026, à la demande de Perig (« un travail que tu pourrais faire de manière autonome et que je pourrais regarder par la suite »). ✅ En ligne. Un sous-agent a préparé chaque lot avec la règle Évidences de `decisions-style.md`, Claude a relu chaque coupe et en a écarté une vingtaine. Pour rétablir un passage, il suffit de donner la page et son numéro. « ° » marque un appel de source, conservé. Les passages en attente sont dans `notes/revision/A-DECIDER.md`.
 
 ## Right to Adequate Potassium Status
 

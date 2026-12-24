@@ -97,7 +97,7 @@ The brainstem and autonomic nervous system, highly dependent on mitochondrial AT
 
 At the digestive level, B1 is necessary for acetylcholine synthesis for the vagus nerve; according to a practitioner, its deficiency can lead to gastroparesis, constipation, reflux, and presentations confused with SIBO or IBS.{% include cite.html id="eonutrition-sibo" ex="ach" %}
 
-> *"The gastrointestinal tract is one of the main systems that can be affected by a deficiency of thiamine […] often non-responsive to antimicrobial treatments. Yet, sometimes the issues improve greatly with vitamin B1 repletion."* — Elliot Overton, practitioner{% include cite.html id="eonutrition-sibo" ex="gut" %}
+> *"The gastrointestinal tract is one of the main systems that can be affected by a deficiency of thiamine […]. People with this condition often experience negligible benefits from gut-focused protocols, probiotics or anti-microbial treatments."* — Elliot Overton, practitioner{% include cite.html id="eonutrition-sibo" ex="gut" %}
 
 ---
 

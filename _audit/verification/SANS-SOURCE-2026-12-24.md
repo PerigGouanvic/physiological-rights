@@ -1,0 +1,213 @@
+# Ce qui reste sans source sur le site
+
+24 décembre 2026, après la relecture de tous les appels de source. Rien ici n'est jugé faux : la source citée ne le montre pas, ou il n'y en a pas. Les numéros de ligne sont ceux de la relecture ; chercher les mots cités.
+
+## Affirmations que la source citée ne couvre pas
+
+- `_rights/choline.md`, l. 34 : « reversible on repletion » et « The reversibility was the criterion » ; le résumé de Zeisel 1991 dit que la choline a été redonnée, pas que les signes ont régressé.
+- `_rights/choline.md`, l. 96 : mort subite et mortalité toutes causes sans maladie cardiaque préalable, ainsi qu'ARIC ; le résumé de Tsuji ne porte que sur les événements cardiaques.
+- `_rights/coenzyme-q10.md`, l. 132 : la comparaison avec les « crystalline powders » est absente du résumé de López-Lluch.
+- `_rights/folate.md`, l. 105 : histones, ADN neuronal, phospholipides de la myéline et monoamines sont absents du résumé de Reynolds.
+- `_rights/folate.md`, l. 130 : Alzheimer, vitesse de traitement et mémoire de travail sont absents des extraits de Jang et de Kado.
+- `_rights/folate.md`, l. 135 : altérations transmissibles et vieillissement épigénétique accéléré sont absents du résumé de Crider.
+- `_rights/folate.md`, l. 143 : activation des proto-oncogènes et extinction des gènes suppresseurs sont absentes du résumé de Crider.
+- `_rights/folate.md`, l. 145 : les « genetic changes found in several human cancers » ne sont pas dans l'extrait de Burgos.
+- `_rights/riboflavin-b2.md` l.37 : « classé résolu » et « données largement ignorées », non appuyés par le résumé.
+- `_rights/riboflavin-b2.md` l.99 : risques thrombotique et neurotoxique de l'homocystéine, absents du résumé.
+- `_rights/riboflavin-b2.md` l.114 : anémie qui ne répond pas au fer et rôle dans l'érythropoïétine ; Powers 2011 n'est lu qu'au résumé.
+- `_rights/riboflavin-b2.md` l.146 : l'absence de MTHFR dans la fiche du NIH ne se vérifie pas sur les sources fournies.
+- `_rights/thiamine-b1.md` l.52 : cuisson à haute température et stress comme facteurs.
+- `_rights/thiamine-b1.md` l.96 : POTS, anxiété, brouillard mental et tronc cérébral, absents de l'extrait du praticien.
+- `_rights/thiamine-b1.md` l.126 à 128 : le livre cosigné, Marrs fondatrice de HormonesMatter et les protocoles d'Overton.
+- `_rights/thiamine-b1.md` l.138 : concentrations supérieures dans muscle, nerf, rein et rétine par rapport au chlorhydrate.
+- `_rights/thiamine-b1.md` l.148 : Weill Cornell et « haute dose ».
+- `_rights/thiamine-b1.md` l.152 : TTFD passant mieux la barrière hémato-encéphalique et protocoles Overton et Marrs ; le résumé de Lonsdale 2006 n'en dit rien.
+- `_rights/iron.md` l.43, l.63, l.165, l.206 : le seuil de 30 µg/L attribué à Pasricha n'est pas dans le résumé (Auerbach 2025 donne bien « <30 »).
+- `_rights/iron.md` l.89 : effets cognitifs documentés chez l'adolescent et l'adulte.
+- `_rights/iron.md` l.183 : la part de Cook dans la corrélation ferritine et réserves ; seuls les titres sont lus.
+- `_rights/muscle-mass.md` l.41 et l.135 : Tufts, l'argument pour une catégorie diagnostique, la conférence et les actes de 1989.
+- `_rights/muscle-mass.md` l.151 : Fielding parmi les investigateurs de LIFE.
+- `_rights/omega-3.md` l.76 : la réponse type de Santé Canada, de la FDA et de l'OMS.
+- `_rights/omega-3.md` l.98 : culture sans eau de mer des quatre genres nommés.
+- `_rights/omega-3.md` l.183 : la pratique psychiatrique courante ; la source est un guide de pratique.
+- `_rights/omega-3.md` l.209 : lien avec la dépression périnatale.
+- `_rights/omega-3.md` l.233 et l.234 : Serhan et Hibbeln ne sont pas nommés dans les résumés cités.
+- `_rights/optimal-hormonal-levels.md` l.127 : l'extrait Bhasin ne dit pas que Bhasin a présidé le groupe de travail.
+- `_rights/optimal-hormonal-levels.md` l.177 : Kraft pathologiste à St Joseph (Chicago), et co-auteur de la réanalyse Crofts : le résumé ne donne ni l'un ni l'autre.
+- `_rights/optimal-hormonal-levels.md` l.253 : les résumés NAMS 2022 et IMS 2016 ne parlent pas d'un protocole « bioidentical ».
+- `_rights/optimal-hormonal-levels.md` l.283 : « begin the WHI re-analyses » en 2013 n'est pas établi par Manson 2013.
+- `_rights/vitamin-e.md` l.42 : la mobilité des tocotriénols due à la chaîne insaturée n'est pas dans le résumé de Sen 2006.
+- `_rights/vitamin-e.md` l.78 et l.237 : Traber au panel de l'Institute of Medicine, la RDA de 15 mg, la formation à Berkeley, les isotopes stables et le poisson-zèbre ne sont pas dans le résumé.
+- `_rights/vitamin-e.md` l.84 : l'arrêt de SELECT en 2008 n'est pas dans le résumé.
+- `_rights/vitamin-e.md` l.88 : le rattachement de l'étude Helzlsouer à Johns Hopkins n'est pas dans le résumé.
+- `_rights/vitamin-e.md` l.152 : l'absorption normale et les taux sanguins presque indétectables (AVED) ne sont pas dans le résumé d'Ouahchi.
+- `_rights/vitamin-e.md` l.219 : l'extrait ODS dit que les suppléments contiennent surtout de l'alpha, pas surtout de l'acétate de dl-alpha.
+- `_rights/vitamin-e.md` l.241 : les études cliniques du groupe de Sen chez des personnes à risque d'AVC ne sont pas dans les trois sources citées.
+- `_drugs/ace-inhibitors.md` l.29 et l.61 : les noms des auteurs de Pinargote et la Mayo Clinic ne sont pas dans le dossier.
+- `_drugs/ace-inhibitors.md` l.73 et l.107 : Séoul, Delhi et le laboratoire de Schrier ne sont pas dans les extraits.
+- `_drugs/ace-inhibitors.md` l.198 et l.201 : « Human thirst never studied outside dialysis » et « No larger trial follows » ne sont appuyés par aucune source.
+- _drugs/metformin.md, L61 : « Hong Kong » (ting-2006) ; l'extrait ne nomme pas le lieu.
+- _drugs/metformin.md, L61 : « Korean » (étude de Kim via infante-2021) ; pays absent de l'extrait et non trouvé dans le texte intégral.
+- _drugs/metformin.md, L83 : David Bell, « endocrinologist in Birmingham, Alabama » ; absent du résumé.
+- _drugs/proton-pump-inhibitors.md, L47 : lettre au NEJM d'Epstein, McGrath et Law ; gommers-2022 ne donne que « first reported in 2006 » dans l'extrait.
+- _drugs/proton-pump-inhibitors.md, L47, L79 et L118 : « In Rotterdam », « King's College London », prénoms (Carol Hutchinson, Barbara Farrell) ; absents des résumés.
+- _drugs/proton-pump-inhibitors.md, L81 : « returned to Kaiser data » ; le résumé de lam-2017 dit seulement « community-based ».
+- _drugs/proton-pump-inhibitors.md, L116 : « people with no reflux at all » ; le résumé dit « healthy volunteers ».
+- _drugs/statins.md, L53, L61, L65 et L67 : Mainz, Kobe, Nagoya City University, « five Japanese co-authors », Cleveland Clinic.
+- _drugs/statins.md, L67 : « a correction to it was published the same year ».
+- _drugs/statins.md, L87 : cohorte « Finnish » ; le mot n'est pas dans le résumé de cederberg-2015.
+- calibrated-for-nothing, l.42 : rapports de Lonsdale, « five decades » et Texas pour Ellis sans appui dans les sources fournies.
+- ferritin-24-a-model-case, l.89 : « Article 196 » absent des extraits.
+- ferritin-24-a-model-case, l.95 : « three judges » (Chaoulli) absent de la source.
+- ferritin-24-a-model-case, l.107 : affiliation CDC de Mei et « argued for 30 » (Pasricha) absents des résumés.
+- otherwise-healthy, l.27 : « Every subsequent step has a similar list » sans source.
+- otherwise-healthy, l.55 : définition du bilan de dépistage et de la liste de médicaments absente de Zimmerman et Cipriani.
+- otherwise-healthy, l.61 : cooccurrence de plusieurs carences comme fréquence de base, sans source.
+- recognised-when-it-hinders, l.100 : groupe de Newcastle absent du résumé.
+- recognised-when-it-hinders, l.104 : la signature de Langsjoen n'est pas montrée.
+- recognised-when-it-hinders, l.114-115 : « Contraindication, label, pharmacist warning » et « Timing rules at every prescription » absents des sources.
+- the-hunger-we-dont-see, l.60 : « ~150 mmol/L » et « 3.5–5.0 mmol/L » non retrouvés.
+- the-hunger-we-dont-see, l.71 : affection fréquente chez les populations africaines, méditerranéennes, asiatiques : absent de l'extrait.
+- the-hunger-we-dont-see, l.80 : phase aiguë, obésité, foie absents du résumé de Cappellini.
+- the-hunger-we-dont-see, l.139 : « anaemic mill worker … in Bombay » absent de l'extrait (Inde seulement).
+- voluntary-famines, l.26 : Bengale 1943 et Ukraine 1932 sans source.
+- voluntary-famines, l.32 : « commissioned by the Selective Service » absent du résumé de Kalm.
+- voluntary-famines, l.36 : « Bone thins » et l'effondrement hormonal persistant sans appui.
+- voluntary-famines, l.52 : « low intake of essential fatty acids » sans source.
+- voluntary-famines, l.54 : attribution à Volek, Phinney et Bikman et « dense fat » non couverts par l'extrait.
+- voluntary-famines, l.58 : supplémentation « permanent » avec fer, B12, calcium, vitamine D, thiamine, folate : l'extrait ne parle que d'une multivitamine quotidienne ; le caractère permanent n'a pas été retrouvé.
+- two-doses-one-molecule, l.86 : la perte de potassium n'est pas couverte par l'appel à Rieck (thiamine seulement).
+- two-doses-one-molecule, l.88 : « downregulated in response to sufficiency » absent de l'extrait.
+- two-doses-one-molecule, l.92 : boucles folate/B12 et glutathion sans source.
+- all-medicine-is-preventive.md, 46 : « whole and uncorrupted » et la parenté avec *sanare* ne sont pas dans les extraits Wiktionary.
+- all-medicine-is-preventive.md, 56 : « admired by Kant and Goethe » et « one of the most widely read » ne sont pas établis ; le texte sur Hufeland parle de la faveur de Goethe et des traductions, pas de Kant.
+- all-medicine-is-preventive.md, 64 : l'image de l'utérus comme usine chez Martin n'est pas dans l'extrait.
+- all-medicine-is-preventive.md, 100 : les noms des formes de fer intraveineux ne sont pas dans les résumés.
+- all-medicine-is-preventive.md, 112 : « recombinant » n'est pas dans l'extrait sur l'hémophilie.
+- a-litigation-brief.md, 76 : jurisprudence indienne et brésilienne sur le noyau minimal ; l'extrait ne porte que sur la Colombie et l'Afrique du Sud.
+- a-litigation-brief.md, 158 : article 196 et protection « dans le cadre du droit à la santé » pour l'ADI 3510 ; la source donne seulement une décision favorable à six contre cinq.
+- a-litigation-brief.md, 162 : « four to three » et « three of the four » (Chaoulli) absents de la source.
+- inadequacy-of-right-to-health.md, 21 : les obligations (services de qualité, prévention) ne sont pas dans l'extrait de l'article 12, paragraphe 1.
+- deficiency-function-by-function.md, 30 : « McCollum Award lecture » absent du dossier.
+- self-medication-as-a-codified-right.md, 43 : « Consolidated Guideline », les extensions de 2021 et 2022, et le refus de présenter le self-care comme substitut dans les pays pauvres.
+- self-medication-as-a-codified-right.md, 47 : la page cite « consent to it », la revue citée s'arrête à « consent » ; à comparer au texte officiel de l'article 5.
+- self-medication-as-a-codified-right.md, 49 : l'extrait de 21 U.S.C. 343 porte sur les allégations et l'avertissement, pas sur l'achat sans ordonnance par des adultes, ni sur le DSHEA.
+- the-instruments-already-exist.md, 52 : « not calorific sufficiency » au paragraphe 8 n'est pas dans les extraits p8 et p9.
+- `_editorials/a-second-medical-nemesis.md`, l.67 : « largest scientific podcast » et « tens of millions » absents de la source.
+- Même page, l.77 et 87 : clinique et abonnement d'Attia, coût professionnel pour Malhotra, absents des extraits.
+- Même page, l.97 : « physician-scientist » ; la source de 2024 dit étudiant en médecine et chercheur en doctorat.
+- `_editorials/deficiency-as-rights-violation.md`, l.24 : la source dit « consensus » sans nommer les États-Unis, le Royaume-Uni, le Canada ni l'Australie.
+- Même ligne : Choosing Wisely et la réduction des dosages de vitamine D, absents de la source.
+- Même ligne : l'attribution de la citation à Vadeboncoeur n'apparaît pas dans l'extrait.
+- `_editorials/ethical-limits-of-rcts.md`, l.29 : « American military tribunal » et « August 1947 » absents de l'extrait.
+- `_editorials/the-store-that-sells-the-right.md`, l.54 : niacine à dose pharmaceutique, justification chimique et exemple du cynorhodon absents de l'article de presse cité.
+- `_critique/strength-they-measure-mass-they-miss.md`, l.37 : « without training, caloric restriction erodes muscle » prêté aux auteurs, absent du résumé.
+- Même page, l.45 : « sarcopenia without obesity » absent du résumé.
+- Même page, l.53 : les fourchettes chiffrées de Ma, la citation entre guillemets et l'absence de critère de rémission ne sont pas dans le résumé, seul disponible.
+- `_critique/the-workup-they-do-not-order.md`, l.56 : « hair thinning » absent de l'extrait.
+- Même page, l.62 : le mécanisme de l'olanzapine est absent de l'extrait de la monographie.
+- `_critique/what-the-label-cannot-say.md`, l.53 : « thirty days » et l'absence d'approbation préalable absents des extraits.
+- Même page, l.65 : rejets (probiotiques, glucosamine, canneberge) absents de l'extrait.
+- Même page, l.83 : la réforme de 2018 n'est pas dans la source, datée de 2025.
+- Même page, l.89 : « first national system anywhere » et l'approbation par la Consumer Affairs Agency ne sont pas dans Shimizu 2003, qui dit ministère de la Santé.
+- choline, l. 21 : travaux de Zeisel menant au classement de 1998 par l'Institute of Medicine.
+- creatine-methylation-budget.md, l. 27 : la baisse correspondante du renouvellement de la bétaïne et des folates et B12.
+- insulin-cardiovascular-patients-simply-undiagnosed.md, l. 4 : hyperinsulinémie « almost without exception » chez les cardiaques non identifiés diabétiques.
+- iron-deficiency-without-anaemia-most-missed.md, l. 37 : les auteurs de Mei 2021 présentés comme des « CDC scientists ».
+- potassium-ancestral-ratio-inverted.md, l. 21 : les noms des quatre populations (le résumé ne nomme que les Yanomami).
+- muscle-loss-strongest-predictor-frailty.md, l. 22 : terme présenté en 1988 et publié l'année suivante dans l'AJCN.
+- magnesium-subclinical-public-health-crisis.md, l. 21 : l'affiliation de DiNicolantonio.
+- vitamin-k2-arterial-calcification-rotterdam.md, l. 32 : la MGP « binds calcium and redirects it ».
+- `_glossary/25-hydroxyvitamin-d.md`, ligne 12 : « immune cells among them » n'est pas dans le résumé de Hollis et Wagner, seul texte fourni.
+- `_glossary/standard-of-care.md`, ligne 12 : « it differs between countries and between health systems » n'a pas d'appel, et l'extrait de Moffett ne parle que des États-Unis d'après les passages lus.
+
+## Chiffres précis sans source
+
+- `_rights/choline.md`, l. 36 : « 550 mg per day for men and 425 mg per day for women », « 450 mg during pregnancy ».
+- `_rights/choline.md`, l. 36 : « 400 mg per day for adults and 480 mg during pregnancy » (EFSA 2016).
+- `_rights/choline.md`, l. 46 : « between forty and fifty per cent of total membrane phospholipid ».
+- `_rights/choline.md`, section « Acetylcholine and the vagus » : « about four in five, are afferent ».
+- `_rights/coenzyme-q10.md`, l. 98 : « forty million people take a drug that depletes a nutrient ». La l. 34 est corrigée à environ 39 millions d'adultes de 40 ans et plus en 2012-2013 ; cette reprise est à aligner.
+- `_rights/coenzyme-q10.md`, l. 132 : « 100 mg/day (general adequacy) ».
+- `_rights/folate.md`, l. 68 : « over the preceding 2–3 months ».
+- `_rights/riboflavin-b2.md` l.35 : « isolated in 1926–1933 », « described in the 1940s ».
+- `_rights/riboflavin-b2.md` l.37 : « fortification in the 1950s–60s ».
+- `_rights/riboflavin-b2.md` l.126 : « preceding 48–72 hours ».
+- `_rights/thiamine-b1.md` l.126 : « more than 50 years of work ».
+- `_rights/thiamine-b1.md` l.138 : « developed in Japan in the 1950s » (le Japon est appuyé, pas la décennie).
+- `_rights/thiamine-b1.md` l.152 : « isolated by Fujiwara in 1954 ».
+- `_rights/iron.md` l.63 : « 10, 12 µg/L ».
+- `_rights/muscle-mass.md` l.47 : « a full quarter-century after ».
+- `_rights/muscle-mass.md` l.123 : « 3 to 5 g per day » (dose non présente dans l'extrait cité).
+- `_rights/omega-3.md` l.28 : « 37 trillion cells ».
+- `_rights/omega-3.md` l.55 : « about 10 g of flaxseed oil ».
+- `_rights/optimal-hormonal-levels.md` l.97 : « with a substantial fraction over 65 and 70 », « more than a decade past their natural menopause ».
+- `_rights/optimal-hormonal-levels.md` l.101 : « between 2003 and 2018 ».
+- `_rights/optimal-hormonal-levels.md` l.123 : « roughly 300 to 1000 ng/dL ».
+- `_rights/optimal-hormonal-levels.md` l.177 : « five types », « *Diabetes Epidemic and You* (2008) ».
+- `_rights/optimal-hormonal-levels.md` l.231 : testostérone féminine à « roughly a tenth of the male replacement dose ».
+- `_rights/vitamin-e.md` l.150 : « More than **20 mutations** have since been identified ».
+- `_critique/the-blunder-they-called-a-refutation.md` l.28 : « Prescriptions collapsed within eighteen months ».
+- `_critique/the-blunder-they-called-a-refutation.md` l.40 : la composition de Premarin, « contains almost no estradiol ».
+- _drugs/proton-pump-inhibitors.md, L35 : « a gradient of roughly a million to one » et « a pH between 1 and 2 ».
+- _drugs/proton-pump-inhibitors.md, L89 : avertissement de la FDA sur les fractures « in 2010 » (la page dit elle-même ne pas avoir retrouvé la communication).
+- _drugs/proton-pump-inhibitors.md, L178 : « FDA safety communications on fractures (2010) and low magnesium (2011) ».
+- _drugs/statins.md, L43 : brevets Merck « of 1989–1990 » (sans appel à cet endroit).
+- _drugs/statins.md, L57 : « twenty years after its publication ».
+- _drugs/statins.md, L150 : « Karl Folkers (1906–1997) » et l'élucidation de la structure de la CoQ10.
+- calibrated-for-nothing, l.42 : « within days » (niacinamide, B12).
+- calibrated-for-nothing, l.44 : « within hours » (vitamine K).
+- calibrated-for-nothing, l.46 : « within hours » (potassium).
+- calibrated-for-nothing, l.48 : « within hours » (NAC), « within weeks » (CoQ10).
+- ferritin-24-a-model-case, l.91 : « hundreds of millions of women ».
+- john-68-a-model-case, l.85 : Omega-3 Index « above eight percent », « below four percent ».
+- the-hunger-we-dont-see, l.98 : seuil de carence « < 5 mcg/mL ».
+- voluntary-famines, l.34 : « Several needed longer than a year… Two never quite did ».
+- two-doses-one-molecule, l.56 : « oral loading of comparable magnitude ».
+- two-doses-one-molecule, l.90 : « within hours », « weeks or months ».
+- all-medicine-is-preventive.md, 94 : « and in acute migraine » (usage du magnésium, sans appel).
+- all-medicine-is-preventive.md, 104 : « death within days ».
+- all-medicine-is-preventive.md, 150 : « plasma glutamine concentrations that fall in proportion to their mortality risk ».
+- a-litigation-brief.md, 134 : « Omega-3 Index below 4 % ».
+- the-instruments-already-exist.md, 64 : « protein-to-energy ratios in emergency rations ».
+- `_editorials/interventions-that-show-themselves.md`, l.49 : « 100 to 500 milligrams daily », « 300 to 900 milligrams daily ».
+- Même page, l.55 : « serum below 400 picograms per milliliter ».
+- Même page, l.57 : « three to five grams daily ».
+- `_editorials/the-life-we-call-normal.md`, l.39 : « 3 500–4 700 mg » ; le résumé de la source citée juste avant donne un apport suffisant de 3400 et 2600 mg.
+- `_editorials/the-store-that-sells-the-right.md`, l.42 : tous les prix mensuels.
+- `_editorials/the-seventy-years-task-force.md`, l.80 : « five years » sur le marché.
+- b12-serum-test-late-insensitive.md, l. 36 : « roughly 80% that is bound to haptocorrin ».
+- depression-bipolar-real-chemical-imbalances.md, l. 36 : « tens of millions of doses per day ».
+- depression, l. 45 : vitamine D basse chez « the majority of psychiatric inpatients ».
+- food-diaries-under-report-by-25-percent.md, l. 44 : « previous 90 days » (index oméga-3).
+- insulin, l. 30 : « costs a few dollars » et « five researchers of first rank ».
+- lithium-drinking-water-suicide-mortality.md, l. 19 : « roughly 1,000-fold lower ».
+- lithium, l. 39 : « 600 to 1,200 mg », « 110-225 mg », « 100 μg/L », « 0.2 mg ».
+- lithium, l. 43 : « thirty-five years ».
+- magnesium-subclinical, l. 35 : « a few cents per day ».
+- oxidative-stress-biomarkers-exist-but-absent-from-care.md, l. 29 : « since the 1990s », « for two decades ».
+- oxidative-stress, l. 17 : « half a century ».
+- selenium-deiodinase-t4-t3-conversion.md, l. 27 : « 100-fold more efficient ».
+- taurine-yadav-science-2023.md, l. 18 : « three to four extra months, equivalent to about seven or eight human years ».
+- testosterone-does-not-restore-muscle-without-zinc.md, l. 30 : « two zinc-finger motifs », « four cysteines each ».
+- vitamin-e-ninety-percent-americans-below-rda.md, l. 21 : siège au comité de l'Institute of Medicine et « 15 mg/day ».
+- vitamin-e, l. 39 : « roughly one eighth ».
+- vitamin-k2, l. 36 : « for sixty years ».
+- `_glossary/reading-a-ratio.md`, ligne 10 : « 0.78 … about 22% less often » et « 1.15 … about 15% more often » n'ont pas d'appel à cet endroit. Ce sont des exemples de lecture, dont les valeurs correspondent à des essais cités plus bas.
+- Les chiffres dessinés dans les figures SVG n'ont pas été contrôlés.
+
+## Citation sans fiche
+
+- `_rights/vitamin-e.md` : la citation du magazine *Life Extension* (2012) sur l'essai SELECT, sans lien ni fiche.
+- `_rights/thiamine-b1.md` : « TTFD crosses the blood-brain barrier substantially better » ; la fiche volvert-2008 dit que l'effet de la fursultiamine sur le cerveau n'est pas clair.
+
+## Sources à ajouter
+
+- Metformine et carence en thiamine, déclarations à la FDA : PMID 41864862, 29415360, 35135918.
+- Vitamine D en psychiatrie : PMID 36469622. Zinc et muscle, résultat contraire : PMID 27811170. Maret 2025 : PMC11934285.
+- Benfotiamine, essais négatifs : PMID 22446172, 41571333 (décision 72 de `notes/revision/A-DECIDER.md`).
+- Oméga-3 et fibrillation auriculaire : PMID 34612056. Taux par pays : PMID 27216485.
+- Riboflavine et tension : PMID 41123035 (Cochrane 2025, preuves très incertaines). Femmes irlandaises et britanniques : PMID 41735095.
+- Fer : PMID 11916761 (carence sans anémie), 40235279 (coût du dépistage). Vitamines B et démence, coût : PMID 29067302.
+- Hormones, risque selon l'âge : PMID 17405972. Vitamine D, Endocrine Society : PMID 38828961.
+- Vitamine E, découverte : PMID 34756995. Niacine : PMC2651433. Thiamine, histoire : PMC1375232. Metformine et B12, standards 2017 : PMC5241768.

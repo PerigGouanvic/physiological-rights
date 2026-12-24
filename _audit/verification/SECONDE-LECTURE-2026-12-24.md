@@ -92,8 +92,18 @@ Méthode : premier tri par six agents, un script vérifie que leurs citations ex
 - *Behind Every Test* : chiffres aux l. 51, 72, 105 et 113.
 - *Potassium* : globules rouges et neurones (l. 68), présidences de comités (l. 180). *Insulin* : Lingo (l. 155).
 
-## 6. Suite
+## 6. Le reste du site : 1 815 appels relus
 
-1. Les autres fiches de droits, `_critique/`, `_glossary/`.
-2. Les dix-neuf errata au contenu inconnu.
-3. L'article *Where Is the List?*, sans fiches.
+1. **Tout le site est relu** : fiches de droits, médicaments, critiques, éditoriaux, définitions, vignettes, glossaire. Seule exception : `_glossary/vitamin-d-blood-levels.md`, dont les appels passent par une autre écriture.
+2. **538 corrections sur 100 pages, dont 60 graves**, toutes en ligne : `CORRECTIONS-2026-12-24.md`, avant, après et raison.
+3. **Deux citations n'existaient pas telles quelles.** Celle de Steven Zeisel sur la choline est introuvable ; elle est remplacée par une phrase de son résumé de 2006. La seconde moitié de celle d'Irwin Rosenberg sur le muscle est retirée. Une troisième, d'Elliot Overton, est ramenée à la partie vérifiée.
+4. **Toutes les citations entre guillemets** de plus de 45 caractères (538) ont ensuite été comparées aux fiches par script. Celles qui ne s'y trouvaient pas ont été vérifiées ou corrigées, sauf une : *Life Extension*, sur la vitamine E.
+5. **Limites.** Beaucoup de fiches ne contiennent que le résumé : une affirmation absente du résumé peut se trouver dans l'article. Les sites de PMC, de Legifrance et d'EUR-Lex refusent les séances ; les API officielles ont servi quand elles donnaient le texte. Les figures n'ont pas été contrôlées.
+6. **Sans source, laissé en place** : `SANS-SOURCE-2026-12-24.md`.
+7. **Ce qui touche au sens** attend Perig : `notes/revision/A-DECIDER.md`.
+
+## 7. Suite
+
+1. Vingt-cinq errata dont le contenu reste illisible d'ici ; dix ont été lus.
+2. L'article *Where Is the List?*, sans fiches.
+3. Le glossaire et les fils du moment : évidences pas encore retirées.

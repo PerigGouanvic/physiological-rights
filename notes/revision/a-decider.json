@@ -1,0 +1,242 @@
+[
+ {
+  "page": "_rights/thiamine-b1.md",
+  "avant": "that would justify guideline inclusion is still missing.",
+  "apres": "that would justify guideline inclusion is still missing. Two longer placebo-controlled trials raised blood thiamine without a significant effect on the nerve: 300 mg/day for 24 months in 67 patients with type 1 diabetes (Fraser and colleagues, 2012), and 600 mg/day for 12 months in 57 patients with type 2 diabetes (the BOND study, 2026, sponsored by Wörwag Pharma).",
+  "raison": "Résumés lus : Fraser 2012, PMID 22446172 ; Ziegler 2026 (BOND), PMID 41571333, promoteur lu dans PMC12829400. Les taire expose la page à une réfutation en une citation. Fiches à créer avant publication."
+ },
+ {
+  "page": "_rights/thiamine-b1.md",
+  "avant": "a mature, cheap, mechanistically targeted intervention with two decades of clinical trial data, structurally excluded from routine practice by the absence of a commercial actor with a stake in its adoption.",
+  "apres": "a cheap, mechanistically targeted intervention whose trials have stayed too small to settle whether it works, for want of an actor with a stake large enough to fund one that would.",
+  "raison": "Suite de la décision précédente : la thèse du financement tient, mais « structurally excluded » par la seule absence d’intérêt commercial ne tient plus devant deux essais longs négatifs, dont un payé par un fabricant."
+ },
+ {
+  "page": "_rights/optimal-hormonal-levels.md",
+  "avant": "Half a century later, the DIO2 polymorphism has vindicated a substantial portion of what Barnes described, without the vindication translating into a change in the primary diagnostic algorithm.",
+  "apres": "Half a century later, the DIO2 polymorphism offers a possible mechanism for part of what Barnes described, still to be confirmed in patients, and the primary diagnostic algorithm has not changed.",
+  "raison": "Contredit par la même section (réplication demandée, fiche panicker-2009 ; quatorze essais sans bénéfice constant, fiche jonklaas-2021). Une proposition voisine attend déjà dans _audit/verification/rapports-2026-12-23/decisions-2.md."
+ },
+ {
+  "page": "_rights/optimal-hormonal-levels.md",
+  "avant": "The man in his fifties whose testosterone has declined from 700 to 350 over fifteen years, who has lost",
+  "apres": "The man in his fifties whose testosterone reads 350, within the printed range, and whose level at thirty was never recorded, who has lost",
+  "raison": "Calcul : 0,124 nmol/L par an (fiche harman-2001) = environ 3,6 ng/dL, soit 54 ng/dL en quinze ans, contre 350 dans le cas type."
+ },
+ {
+  "page": "_rights/omega-3.md",
+  "avant": "**4. Capture of recommendations by polluting interests.** Fish consumption limitation recommendations protect the industries that pollute the oceans rather than the consumers who need EPA and DHA.",
+  "apres": "**4. The burden shifted to the consumer.** Recommendations to limit fish ask the consumer to adapt to the contamination. They leave the polluting industries out of the picture, along with the consumers who need EPA and DHA.",
+  "raison": "Aucune source n’établit une capture. La formule proposée reprend ce que la page démontre plus haut (« burden of risk is transferred to the citizen »)."
+ },
+ {
+  "page": "_did-you-know/depression-bipolar-real-chemical-imbalances.md",
+  "avant": "title: \"The chemical imbalance in the pitch was a hoax. The imbalances in the tissue are certain, and treatable.\"",
+  "apres": "title: \"The chemical imbalance in the pitch was a hoax. The imbalances in the blood are measurable, and treatable.\"",
+  "raison": "« Certain » et « in the tissue » se réfutent par une fiche du site : you-2018 conclut à la prudence pour le magnésium, et anglin-2013 et gilbody-2007 disent que la causalité reste à établir. Les mesures sont sanguines."
+ },
+ {
+  "page": "_rights/potassium.md",
+  "avant": "| Reference values lowered to match failure |",
+  "apres": "| Reference values lowered; average intake still below them |",
+  "raison": "La fiche hoy-2022 donne les nouvelles valeurs et la moyenne (2 496 mg), aucun motif de la baisse. Le résumé du rapport (PMID 30844154, lu) n’en donne pas non plus."
+ },
+ {
+  "page": "_critique/ai-mirror-medical-information-zinc.md",
+  "avant": "The two positions converge on a common practical implication: aging Western bodies under inflammaging need zinc supplementation, alongside anti-inflammatory intervention, and they need it now. The transcript takes those converging positions and rewrites them as a stalemate.",
+  "apres": "The two positions share a practical implication: aging Western bodies under inflammaging need a zinc assessment that serum cannot give, and a zinc deficit treated together with the oxidative stress that accompanies it. They differ on the order, since Maret asks that oxidative distress be ruled out before zinc is supplemented. The transcript takes two largely compatible positions and rewrites them as a stalemate.",
+  "raison": "Maret 2025 (PMC11934285, lu) : « before considering zinc supplementation, the absence of oxidative distress should be ascertained ». Il ne conclut pas que les personnes âgées ont besoin d’un supplément « now » ; dans un cas de détresse oxydative, il dit que le supplément peut aggraver l’état."
+ },
+ {
+  "page": "_critique/ai-mirror-medical-information-zinc.md",
+  "avant": "has multiple contributors, but zinc-dependent mTOR activation is one of them, and it can be functionally deficient in a body whose serum zinc reads within reference range.",
+  "apres": "has multiple contributors. Reduced zinc-dependent mTOR activation is a plausible one, and zinc can be functionally deficient in a body whose serum zinc reads within reference range.",
+  "raison": "Même vérification. La phrase porte l’argument pratique de la page (le muscle des personnes âgées), d’où la catégorie."
+ },
+ {
+  "page": "_critique/the-blunder-they-called-a-refutation.md",
+  "avant": "The exemplar refuted a scarecrow made of\n  patents, and generations",
+  "apres": "The exemplar refuted a scarecrow made of\n  brand names, and generations",
+  "raison": "Le mot « patents » porte un argument (le brevet explique le choix), mais rien ne montre que les deux produits étaient encore sous brevet dans les années 1990 (Premarin date de 1942 selon la page)."
+ },
+ {
+  "page": "_critique/the-blunder-they-called-a-refutation.md",
+  "avant": "The molecules were chosen for supply and patent life.",
+  "apres": "The molecules were chosen because they were the combination most commonly prescribed in the United States{% include cite.html id=\"rossouw-2002\" ex=\"abstract\" %}.",
+  "raison": "Fiche rossouw-2002 : « the most commonly used combined hormone preparation in the United States ». La raison « patent life » n'a pas de source."
+ },
+ {
+  "page": "_critique/the-voluntary-famines-of-an-overweight-civilization.md",
+  "avant": "A policy of extermination pursued through the food supply, as in the Bengal of 1943, the Ukraine of 1932, or the successive famines of Gaza from the blockade of 2007",
+  "apres": "A famine made or left to happen by policy, as in the Bengal of 1943, the Ukraine of 1932, or the hunger imposed on Gaza from the blockade of 2007",
+  "raison": "L'intention d'extermination est discutée par des historiens, surtout pour le Bengale, et la page ne source que Gaza (blocus et famine, sans l'intention). La formule proposée garde la responsabilité politique. Pour Gaza elle reprend la proposition C5 de DECISIONS-2026-12-23 (l'OMS dit que la famine de 2025 est la première confirmée)."
+ },
+ {
+  "page": "_critique/the-voluntary-famines-of-an-overweight-civilization.md",
+  "avant": "A civilization whose members are twenty or thirty kilograms above the weight\n  at which they were designed to operate, spends",
+  "apres": "A civilization whose members are, on average, well above the weight\n  at which their bodies work best, spends",
+  "raison": "Chiffre sans source, déjà soumis à Perig (C5). Aucune mesure trouvée pour l'ensemble de l'Occident."
+ },
+ {
+  "page": "_critique/the-voluntary-famines-of-an-overweight-civilization.md",
+  "avant": "A civilization whose members are, on average, twenty or thirty kilograms above the weight at which they were designed to operate, spends",
+  "apres": "A civilization whose members are, on average, well above the weight at which their bodies work best, spends",
+  "raison": "Idem, dans le corps du texte."
+ },
+ {
+  "page": "_critique/the-workup-they-do-not-order.md",
+  "avant": "to look for them when a patient's weight goes up.\n",
+  "apres": "to look for them when a patient's weight goes up. The five patients below are composites, drawn from documented presentations.\n",
+  "raison": "Prénoms, âges et valeurs se lisent comme des cas réels, alors que les pages de John et de Jane disent qu'ils sont composés. DECISIONS-2026-12-23 (C6) les traite déjà comme des « cas composés », mais seul Perig peut confirmer."
+ },
+ {
+  "page": "_critique/the-workup-they-do-not-order.md",
+  "avant": "If weight were governed by intake minus expenditure, a drug that made people less interested in food would be a nutritional aid at best. Instead, a drug that acts on the regulatory machinery produced",
+  "apres": "The drug does lower intake, and it does so by restoring a signal, not by teaching the patient to count. A drug that acts on the regulatory machinery produced",
+  "raison": "Un critique répondra que la perte de poids passe par la baisse de l'apport, ce que dit la fiche drucker-2018 (« inhibits gastric emptying and food intake »). La version proposée concède l'apport et garde l'argument : c'est la régulation qui décide."
+ },
+ {
+  "page": "_critique/the-workup-they-do-not-order.md",
+  "avant": "The paradigm has been refuted at population scale, and the industry",
+  "apres": "What has been refuted at population scale is the idea that the patient's will was the missing variable, and the industry",
+  "raison": "Suite de la précédente. Le bilan énergétique n'est pas réfuté par le sémaglutide ; l'explication par la volonté l'est (même intervention sur le mode de vie dans les deux groupes, -14,9 % contre -2,4 %, fiche wilding-2021)."
+ },
+ {
+  "page": "_critique/what-the-label-cannot-say.md",
+  "avant": "Yet the bottle of B2 sold in North America or in Europe cannot say that.",
+  "apres": "Yet the bottle of B2 sold in the United States or in Europe cannot say that.",
+  "raison": "Non vérifié pour le Canada : la base des monographies de Santé Canada et archive.org sont inaccessibles depuis la session. La page dit elle-même que les monographies canadiennes autorisent des allégations. Restreindre aux États-Unis et à l'Europe évite le risque."
+ },
+ {
+  "page": "_critique/strength-they-measure-mass-they-miss.md",
+  "avant": "What contrasts a phenotype at metabolic risk from one that is protected is muscle mass, and not the strength that muscle can produce in a test.",
+  "apres": "Strength does predict mortality in older adults, and better than muscle size does{% include cite.html id=\"newman-2006\" ex=\"abstract\" %}. The metabolic question is a different one, and it turns on the amount of muscle, not on the force that muscle can produce in a test.",
+  "raison": "L'objection est réelle et documentée sur le site : newman-2006 (Health ABC, 2 292 participants : « Both quadriceps and grip strength were strongly related to mortality [...] Muscle size [...] was not strongly related to mortality »), bhasin-2020. La fiche Muscle Mass la reconnaît déjà ; cette page l'ignorait. L'affirmation sur le risque métabolique reste sans source."
+ },
+ {
+  "page": "_critique/john-68-a-model-case.md",
+  "avant": "John is not fictional in any particular. Every element of his trajectory has been observed in the clinical literature and in the case series published under the multi-parameter protocols cited above. What is composite about John is only that all of the elements are combined in one person.",
+  "apres": "No single patient lived this file. Every element of John's trajectory has been observed in the clinical literature and in the case series published under the multi-parameter protocols cited above. What is composite about John is that all of the elements are combined in one person.",
+  "raison": "« Not fictional in any particular » côtoie une évolution chiffrée à 3 et 12 mois que personne n'a vécue telle quelle. Un juriste adverse citera la phrase seule."
+ },
+ {
+  "page": "_critique/ferritin-24-a-model-case.md",
+  "avant": "It was not ordered. It was not considered. It fell below",
+  "apres": "It was not prescribed. At the second visit iron was suggested over the counter, without a measurement, a dose or a follow-up. It fell below",
+  "raison": "La 2e visite « prompts [...] a suggestion of over-the-counter iron » : « not considered » se réfute avec la page elle-même. La plaidoirie (correction « calibrated [...] was not offered ») reste vraie. Autre solution : retirer la suggestion de fer de la 2e visite."
+ },
+ {
+  "page": "_critique/recognised-when-it-hinders.md",
+  "avant": "In none of these cases was the nutrient given because the patient was owed it.",
+  "apres": "In each of these cases the deficit was counted as a problem of the treatment: a complication, a withdrawal, an unstable INR, a raised transaminase, an arrhythmia. Isoniazid comes closest to a nutrient given for the patient's own sake, and even there the indication is the drug's complication, not the patient's B6 status.",
+  "raison": "La pyridoxine évite au patient une neuropathie douloureuse, et la page ne montre pas en quoi celle-ci menace le médicament. La version proposée concède le point et garde la règle."
+ },
+ {
+  "page": "_editorials/the-seventy-years-task-force.md",
+  "avant": "In the uchronic timeline the Advocate General goes one step further. He accepts",
+  "apres": "In the uchronic timeline the Advocate General offers the Court a remedy less drastic than invalidity. He accepts",
+  "raison": "Fiche geelhoed-2005-opinion : il avait déjà conclu « It is, therefore, invalid ». La présomption réfutable est donc plus modérée, pas un pas de plus. Ressort du récit de Perig, d'autres solutions existent."
+ },
+ {
+  "page": "_definitions/a-litigation-brief.md",
+  "avant": "The claim can be framed at the level where scientific consensus is unambiguous (ferritin at or below 30 μg/L in non-pregnant adults, a conditional recommendation in the 2026 guidelines of the American Society of Hematology, 25-OH-D below 20 ng/mL, homocysteine above 15 μmol/L).",
+  "apres": "The claim can be framed at the level where the threshold is one medicine has set for itself (ferritin at or below 30 μg/L in non-pregnant adults, a conditional recommendation in the 2026 guidelines of the American Society of Hematology, 25-OH-D below 20 ng/mL, the level the Institute of Medicine attached to its recommended intake in 2011{% include cite.html id=\"ross-2011\" ex=\"rda\" %}, homocysteine above 15 μmol/L).",
+  "raison": "Le consensus n'est pas unanime sur la vitamine D : en 2024 l'Endocrine Society n'a trouvé aucune valeur cible démontrée (fiche demay-2024) et a retiré ses définitions de 2011 pour 20-30 et 30 ng/mL (PMID 38828961, résumé). Le seuil de 20 vient de l'Institute of Medicine (fiche ross-2011)."
+ },
+ {
+  "page": "_definitions/a-litigation-brief.md",
+  "avant": "This scoping choice removes the \"the parameters are contested\" defense from the first wave of cases.",
+  "apres": "This scoping choice takes most of the force out of the \"the parameters are contested\" defense in the first wave of cases.",
+  "raison": "Suite : la défense est affaiblie, pas supprimée."
+ },
+ {
+  "page": "_definitions/a-litigation-brief.md",
+  "avant": "The claim can be framed at the level where the scientific consensus is unambiguous: ferritin",
+  "apres": "The claim can be framed at the level where the threshold is one medicine has set for itself: ferritin",
+  "raison": "Même formule, défense six."
+ },
+ {
+  "page": "_definitions/a-litigation-brief.md",
+  "avant": "The contested zone follows the first wave, once the doctrinal architecture has been established.",
+  "apres": "On vitamin D, the State will cite the 2024 guideline of the Endocrine Society, which advises against routine testing{% include cite.html id=\"demay-2024\" ex=\"abstract\" %}; the reply is that the guideline excludes from its scope the people who have an established indication for testing or treatment. The contested zone follows the first wave, once the doctrinal architecture has been established.",
+  "raison": "Prépare la réponse à l'objection la plus prévisible. Résumé de PMID 38828931 relu : « nor do they apply to people with established indications for vitamin D treatment or 25(OH)D testing »."
+ },
+ {
+  "page": "_definitions/a-litigation-brief.md",
+  "avant": "Litigate when the scientific consolidation is unambiguous in the frame of the claim (ferritin",
+  "apres": "Litigate where medicine has set the threshold itself (ferritin",
+  "raison": "Même formule, section Timing."
+ },
+ {
+  "page": "_definitions/a-litigation-brief.md",
+  "avant": "In every credible model, the correction saves the State money.",
+  "apres": "Such modelling can show how little the correction costs for the health it restores, and where it saves the State money.",
+  "raison": "Faux tel quel : pour la ferritine au seuil de 25, un modèle américain donne un coût de 680 $ par QALY, donc une dépense nette, très rentable (PMID 40235279, résumé). Pour les vitamines B chez les plus de 60 ans, un modèle britannique donne bien une économie (PMID 29067302, résumé)."
+ },
+ {
+  "page": "_definitions/a-litigation-brief.md",
+  "avant": "Colombian tutela permits any person to file on behalf of another.",
+  "apres": "Colombian tutela permits a person to file on behalf of another who cannot act in their own defense.",
+  "raison": "Restriction de l'agencia oficiosa, de connaissance générale : aucune source accessible n'a permis de la relire. La version restreinte suffit au cas de John."
+ },
+ {
+  "page": "_definitions/self-medication-as-a-codified-right.md",
+  "avant": "These international instruments are received in national law in various forms.",
+  "apres": "National law recognizes the same entitlement in various forms, whether or not it derives from these instruments.",
+  "raison": "Une loi américaine de 1994 sur les suppléments ne transpose pas ces textes. La non-ratification du Pacte par les États-Unis est de connaissance générale, non relue."
+ },
+ {
+  "page": "_definitions/self-medication-as-a-codified-right.md",
+  "avant": "The mirror of that principle is that the person is entitled to withhold consent to an intervention proposed to them, and to substitute an alternative. Bioethics has recognized this for half a century. The subject who refuses a course of statins and elects instead to address their apolipoprotein B by dietary and micronutrient means is exercising a right that the doctrine of consent has already granted them.",
+  "apres": "The mirror of that principle is that the person is entitled to withhold consent to an intervention proposed to them. Bioethics has recognized this for half a century. The subject who refuses a course of statins is exercising a right that the doctrine of consent has already granted them, and in choosing to address their apolipoprotein B by dietary and micronutrient means they exercise the \"right to control one's health and body\" named by General Comment 14{% include cite.html id=\"cescr-gc14\" ex=\"p8\" %}.",
+  "raison": "L'article 5 (fiche oviedo-art5) fonde le consentement et le refus, pas le choix d'une autre intervention. Ce choix s'appuie mieux sur le paragraphe 8 de l'Observation générale 14 (fiche cescr-gc14)."
+ },
+ {
+  "page": "_definitions/care-of-self-as-ground.md",
+  "avant": "Kantian *Achtung*, respect, is not a sentiment. It is the recognition, by reason, of the dignity of the rational being.",
+  "apres": "Kantian *Achtung*, respect, is not a sentiment received from inclination. It is a feeling that reason itself produces, in recognizing the dignity of the rational being.",
+  "raison": "Note célèbre des Fondements (Ak. 4:401), de connaissance générale : Gutenberg et archive.org n'ont pas pu être lus. L'argument de la page y gagne : ce respect ne dépend pas de l'humeur."
+ },
+ {
+  "page": "_definitions/care-of-self-as-ground.md",
+  "avant": "wrote the formula that a secular tradition of rationalist derivation has never contested.",
+  "apres": "wrote a formula that he derived from reason alone.",
+  "raison": "« Never contested » est une affirmation absolue sans source, et fausse de connaissance générale (Schopenhauer) ; pas de source relue."
+ },
+ {
+  "page": "_definitions/physiological-rights.md",
+  "avant": "- Scientific consensus establishes a functional range",
+  "apres": "- The international literature identifies a functional range",
+  "raison": "Le critère du consensus exclurait les seuils que le site défend. Formule reprise du mémoire (« a functional threshold identified in the international literature »)."
+ },
+ {
+  "page": "_definitions/inadequacy-of-right-to-health.md",
+  "avant": "by imposing an **obligation of results** for measurable physiological parameters, guaranteeing that every person has access to the interventions necessary to maintain or restore their organism's normal physiological balance.",
+  "apres": "by imposing an **obligation of results**: that each person's measurable parameters be brought within a range compatible with full function.",
+  "raison": "Un accès garanti est une obligation de moyens. Définition reprise mot pour mot de la page Physiological Rights."
+ },
+ {
+  "page": "_definitions/inadequacy-of-right-to-health.md",
+  "avant": "their right to health is technically not violated.",
+  "apres": "the right to health, as it is usually applied, registers no violation.",
+  "raison": "La même page dit plus bas que cette dérive « is not required by the text », et le mémoire plaide que l'omission viole déjà l'Observation générale 14."
+ },
+ {
+  "page": "_definitions/the-instruments-already-exist.md",
+  "avant": "These thresholds function as legally significant triggers. Their existence proves that specific physiological measurements are legally cognisable when the institutional will exists to make them so.",
+  "apres": "These thresholds are operational criteria: they decide who is treated as malnourished. Their existence shows that an entitlement can be tied to specific physiological measurements when the institutional will exists to do so.",
+  "raison": "Les fiches ced-1988 et optima-drc-2022 montrent des critères de classement et d'admission, aucune portée juridique."
+ },
+ {
+  "page": "_did-you-know/muscle-loss-strongest-predictor-frailty.md",
+  "avant": "No decline of aging predicts frailty better than muscle mass loss",
+  "apres": "No decline of aging may be more dramatic than muscle mass loss, and it is rarely measured",
+  "raison": "sans source"
+ },
+ {
+  "page": "_did-you-know/muscle-loss-strongest-predictor-frailty.md",
+  "avant": "The single strongest predictor of impaired mobility, altered energy balance, and loss of vitality with age is the loss of muscle mass.",
+  "apres": "Irwin Rosenberg, who named sarcopenia, wrote that there is probably no decline with age more dramatic than the loss of muscle mass.",
+  "raison": "sans source ; chapeau, corps et description"
+ }
+]
