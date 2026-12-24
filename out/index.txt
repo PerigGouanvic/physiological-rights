@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-24 02:58 UTC
+# Generated: 2026-12-24 02:59 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -911,8 +911,8 @@ The routine laboratory panel offered in ordinary primary care includes fasting g
 
 Each of these omissions has a specific consequence:
 
-- **No fasting insulin** means the compensatory hyperinsulinemia that precedes diabetes, by one to two decades in the offspring of diabetic parents{% include cite.html id="warram-1990" ex="abstract" %}, is not seen.
-- **No HOMA-IR** means the standard research proxy for insulin resistance{% include cite.html id="matthews-1985" ex="abstract" %}, calculable from fasting glucose and fasting insulin with no additional test, is not calculated.
+- **No fasting insulin** means the compensatory hyperinsulinemia that precedes diabetes, by one to two decades in the offspring of diabetic parents{% include cite.html id="warram-1990" ex="abstract" %}, is not seen{% include cite.html id="dankner-2009" ex="abstract" %}.
+- **No HOMA-IR** means the standard research proxy for insulin resistance{% include cite.html id="matthews-1985" ex="abstract" %}{% include cite.html id="wallace-2004" ex="abstract" %}, calculable from fasting glucose and fasting insulin with no additional test, is not calculated.
 - **No post-load insulin** means Kraft's patterns cannot be identified even in a person who is given an OGTT for glucose alone.
 - **No C-peptide** means the distinction between endogenous insulin production and injected insulin cannot be made in ambiguous cases.
 
@@ -931,7 +931,7 @@ Hyperinsulinemia advertises itself. The set of symptoms and signs commonly prese
 - **Central adiposity**, particularly a waist circumference disproportionate to overall body mass.
 - **Hypertension**, often resistant to lifestyle intervention that does not address insulin directly.
 - **Dyslipidemia**: elevated triglycerides, low HDL, small dense LDL particles.
-- **Non-alcoholic fatty liver disease**, increasingly the leading cause of chronic liver pathology in the industrialised world.
+- **Non-alcoholic fatty liver disease**, increasingly the leading cause of chronic liver pathology in the industrialised world{% include cite.html id="younossi-2019" ex="abstract" %}.
 - **Reactive hypoglycemia** two to four hours after a carbohydrate-rich meal, with the associated symptoms of tremor, sweating, anxiety, and craving for further carbohydrate.
 - **Postprandial somnolence**, the strong desire to sleep within an hour of eating.
 - **Cognitive symptoms**: difficulty concentrating, mental fog, memory lapses.
@@ -979,7 +979,7 @@ A ten-sample home-collected insulin panel, mailed to a central laboratory, is re
 
 1. **Prescription gating.** In most jurisdictions, an insulin assay requires a physician order, including at direct-to-consumer laboratories that offer other panels without a script.
 2. **The absence of a commercial actor.** The pharmaceutical and device industries built around insulin exist for the treatment of established diabetes, not for the detection of pre-diabetic hyperinsulinemia. There is no drug tied to a fasting insulin measurement in the general population, no glucose meter analogue for insulin, no lobbying voice that pushes for the test to be routine.
-3. **The absence of a continuous sensor.** Unlike glucose, insulin has no wearable continuous sensor. Research toward one has been active for over fifteen years without a product. This is a genuine technological limitation, but it is a limitation on continuous monitoring, not on intermittent measurement.
+3. **The absence of a continuous sensor.** Unlike glucose, insulin has no wearable continuous sensor. Research toward one has been active for over fifteen years without a product{% include cite.html id="psoma-2023" ex="abstract" %}. This is a genuine technological limitation, but it is a limitation on continuous monitoring, not on intermittent measurement.
 
 The measurement that would change the clinical picture is not the one that requires the future. It is the one that already exists and has never been extended to the population that needs it.
 
@@ -1030,7 +1030,7 @@ Naming a pathology whose central variable is not measured is possible in medicin
 ## Timeline
 
 - **1922** — Banting, Best, Macleod, Collip: isolation of insulin, University of Toronto.
-- **1960** — Rosalyn Yalow and Solomon Berson: radioimmunoassay for insulin in man{% include cite.html id="yalow-1960" ex="summary" %} (Nobel Prize to Yalow, 1977).
+- **1960** — Rosalyn Yalow and Solomon Berson: radioimmunoassay for insulin in man{% include cite.html id="yalow-1960" ex="summary" %} (Nobel Prize to Yalow, 1977{% include cite.html id="nobel-yalow-1977" ex="prize" %}).
 - **1975** — Joseph R. Kraft: first publications on the five-pattern OGTT with insulin.
 - **1979** — Ralph DeFronzo: hyperinsulinemic-euglycemic clamp technique{% include cite.html id="defronzo-1979" ex="abstract" %}.
 - **1987**: Ralph DeFronzo, Lilly Lecture, "The Triumvirate"{% include cite.html id="defronzo-1988" ex="title" %}.
@@ -1040,14 +1040,14 @@ Naming a pathology whose central variable is not measured is possible in medicin
 - **2008** — Joseph R. Kraft: *Diabetes Epidemic and You*, popular summary of thirty years of data.
 - **2020** — Benjamin Bikman: *Why We Get Sick*, mainstream synthesis.
 - **2024** — Continuous glucose monitors released over-the-counter in the United States (Stelo, Lingo){% include cite.html id="fda-stelo-2024" ex="otc" %}.
-- **2026** — Fasting insulin remains outside the default primary-care panel in essentially all jurisdictions.
+- **2026** — Fasting insulin remains outside the default primary-care panel in essentially all jurisdictions{% include cite.html id="uspstf-prediabetes-web" ex="tests" %}.
 
 ---
 
 ## Books and historical sources
 
 - Banting FG, Best CH. *The internal secretion of the pancreas.* J Lab Clin Med. 1922;7:251–266.
-- Kraft JR. *Detection of Diabetes Mellitus In Situ (Occult Diabetes).* Lab Med. 1975;6(2):10–22.
+- Kraft JR. *Detection of Diabetes Mellitus In Situ (Occult Diabetes).* Lab Med. 1975;6(2):10–22. [doi:10.1093/labmed/6.2.10](https://doi.org/10.1093/labmed/6.2.10)
 - Kraft JR. *Diabetes Epidemic and You.* Trafford Publishing, 2008.
 - Crofts C, Zinn C, Wheldon M, Schofield G. *Hyperinsulinemia: a unifying theory of chronic disease?* Diabesity. 2015;1(4):34–43.
 - Bikman B. *Why We Get Sick: The Hidden Epidemic at the Root of Most Chronic Disease.* BenBella Books, 2020.
@@ -1532,7 +1532,7 @@ The recognition of muscle loss as a distinct clinical entity is remarkably recen
 
 The **quantification** of the parameter followed. In **1998**, Richard N. Baumgartner and colleagues, in *American Journal of Epidemiology*, proposed the *appendicular skeletal muscle mass index* (ASMI), predicted by an anthropometric equation built on a measured subsample, and adjusted for height squared{% include cite.html id="baumgartner-1998" ex="abstract" %}. The New Mexico Elder Health Survey that anchored the paper became the reference cohort for the field, and the ASMI thresholds derived from it are still cited in most current definitions.
 
-The **operationalization** as a clinical diagnosis came later still. In **2010**, the *European Working Group on Sarcopenia in Older People* (EWGSOP), chaired by Alfonso J. Cruz-Jentoft, published in *Age and Ageing* the first European consensus definition, which required the combination of low muscle mass and low muscle function{% include cite.html id="cruz-jentoft-2010" ex="abstract" %}. In **2019**, the same group revised the definition (EWGSOP2), placing muscle strength at the centre of the algorithm and treating muscle mass as the confirmatory rather than the primary criterion{% include cite.html id="cruz-jentoft-2019" ex="abstract" %}. The **Asian Working Group for Sarcopenia** (AWGS) issued a parallel consensus in 2014 and updated it in 2020, with thresholds calibrated to Asian body morphology{% include cite.html id="chen-2020" ex="abstract" %}. The **Sarcopenia Definition and Outcomes Consortium** (SDOC), a North American initiative led by Shalender Bhasin and colleagues, published in 2020 in the *Journal of the American Geriatrics Society* a position statement that anchored diagnosis in low grip strength and low gait speed{% include cite.html id="bhasin-2020" ex="abstract" %}. It went further: lean mass measured by DXA, it found, was not associated with adverse outcomes in older adults living in the community. The page you are reading defends a parameter which that position statement set aside.
+The **operationalization** as a clinical diagnosis came later still. In **2010**, the *European Working Group on Sarcopenia in Older People* (EWGSOP), chaired by Alfonso J. Cruz-Jentoft, published in *Age and Ageing* the first European consensus definition, which required the combination of low muscle mass and low muscle function{% include cite.html id="cruz-jentoft-2010" ex="abstract" %}. In **2019**, the same group revised the definition (EWGSOP2), placing muscle strength at the centre of the algorithm and treating muscle mass as the confirmatory rather than the primary criterion{% include cite.html id="cruz-jentoft-2019" ex="abstract" %}. The **Asian Working Group for Sarcopenia** (AWGS) issued a parallel consensus in 2014{% include cite.html id="chen-awgs-2014" ex="abstract" %} and updated it in 2020, with thresholds calibrated to Asian body morphology{% include cite.html id="chen-2020" ex="abstract" %}. The **Sarcopenia Definition and Outcomes Consortium** (SDOC), a North American initiative led by Shalender Bhasin and colleagues, published in 2020 in the *Journal of the American Geriatrics Society* a position statement that anchored diagnosis in low grip strength and low gait speed{% include cite.html id="bhasin-2020" ex="abstract" %}. It went further: lean mass measured by DXA, it found, was not associated with adverse outcomes in older adults living in the community. The page you are reading defends a parameter which that position statement set aside.
 
 For the specific case of **sarcopenic obesity**, the wait was longer still. It was only in **2022**, in *Obesity Facts*, that the *European Society for Clinical Nutrition and Metabolism* (ESPEN) and the *European Association for the Study of Obesity* (EASO) jointly published a consensus definition of the entity{% include cite.html id="donini-2022" ex="abstract" %}, a full quarter-century after the co-occurrence of low muscle mass and excess adiposity had been described as a phenotype at particularly poor prognosis.
 
@@ -1544,7 +1544,7 @@ The chronology is instructive. It took thirty years, from Rosenberg's 1988 namin
 
 ### The measurement exists
 
-Muscle mass can be measured by dual-energy X-ray absorptiometry (DEXA), which is the reference modality in most clinical studies, by bioelectrical impedance analysis (BIA), which is cheap and portable, by magnetic resonance imaging (MRI), which is expensive but discriminating, by peripheral quantitative computed tomography, and, in research settings, by D3-creatine dilution, which measures functional muscle mass rather than lean mass in general. Muscle function is measurable by hand-grip dynamometry, by the timed chair-rise test, by usual gait speed, by the timed up-and-go test, by the Short Physical Performance Battery (SPPB). None of these tools requires specialized training beyond what a primary care nurse can be given in an afternoon.
+Muscle mass can be measured by dual-energy X-ray absorptiometry (DEXA), which is the reference modality in most clinical studies, by bioelectrical impedance analysis (BIA), which is cheap and portable, by magnetic resonance imaging (MRI), which is expensive but discriminating, by peripheral quantitative computed tomography, and, in research settings, by D3-creatine dilution, which measures functional muscle mass rather than lean mass in general{% include cite.html id="evans-2019" ex="abstract" %}. Muscle function is measurable by hand-grip dynamometry, by the timed chair-rise test, by usual gait speed, by the timed up-and-go test, by the Short Physical Performance Battery (SPPB). None of these tools requires specialized training beyond what a primary care nurse can be given in an afternoon.
 
 ### The measurement is not ordered
 
@@ -1562,7 +1562,7 @@ The reason the parameter matters at ages long before mobility is threatened is t
 
 ### The metabolic role
 
-Skeletal muscle is the principal tissue of insulin-mediated glucose uptake, disposing of the greater part of an ingested carbohydrate load in the postprandial hours. It is also the principal contributor to resting energy expenditure, which is why lean mass, not fat mass, is the largest determinant of basal metabolic rate. It is the principal reservoir of free amino acids in states of catabolic stress, fasting, sepsis, surgery, cancer, and its depletion in those states directly predicts recovery. Robert R. Wolfe, in a 2006 paper in *American Journal of Clinical Nutrition* titled *The underappreciated role of muscle in health and disease*, laid the foundation for reading muscle as a metabolic buffer whose adequacy is not decorative{% include cite.html id="wolfe-2006" ex="abstract" %}.
+Skeletal muscle is the principal tissue of insulin-mediated glucose uptake, disposing of the greater part of an ingested carbohydrate load in the postprandial hours{% include cite.html id="defronzo-tripathy-2009" ex="uptake" %}. It is also a major determinant of resting energy expenditure{% include cite.html id="zurlo-1990" ex="abstract" %}, and lean mass, not fat mass, is the largest determinant of basal metabolic rate{% include cite.html id="johnstone-2005" ex="abstract" %}. It is the principal reservoir of free amino acids in states of catabolic stress, fasting, sepsis, surgery, cancer, and its depletion in those states directly predicts recovery. Robert R. Wolfe, in a 2006 paper in *American Journal of Clinical Nutrition* titled *The underappreciated role of muscle in health and disease*, laid the foundation for reading muscle as a metabolic buffer whose adequacy is not decorative{% include cite.html id="wolfe-2006" ex="abstract" %}.
 
 ### The endocrine role
 
@@ -1610,13 +1610,13 @@ The right this page defends is not a right to a specific protocol. It is a right
 
 **Protein intake above the current RDA.** The current recommended dietary allowance for protein (0.8 g/kg/day in most jurisdictions) was set as the minimum to avoid nitrogen balance loss in a healthy young adult. It is not a target adequate for the older adult, and it is not a target adequate for the subject seeking to rebuild depleted muscle. The PROT-AGE Study Group, in a 2013 position paper in *Journal of the American Medical Directors Association*, recommended 1.0 to 1.2 g/kg/day for healthy older adults and 1.2 to 1.5 g/kg/day for older adults with acute or chronic illness, with an exception for severe kidney disease without dialysis{% include cite.html id="bauer-2013" ex="abstract" %}. The distribution of the intake across the day, with a sufficient dose of high-quality protein per meal, may matter as well: PROT-AGE judged the evidence on timing and quality not yet sufficient for specific recommendations{% include cite.html id="bauer-2013" ex="abstract" %}, while older men needed more protein per meal than young men to stimulate synthesis maximally{% include cite.html id="moore-2015" ex="abstract" %}. The current RDA is the same kind of institutional artefact as the ferritin cutoff of 15 μg/L: a threshold set to avoid a categorical deficiency, mistaken for a threshold of adequacy.
 
-**Leucine and essential amino acids.** The anabolic response to a meal is triggered largely by leucine, an essential amino acid whose intracellular concentration activates the mTOR pathway. Older adults show *anabolic resistance*, a blunted response to a given protein dose, which is one of the reasons the older adult's protein requirement is higher than the young adult's. Whey protein, which is leucine-rich and rapidly digested, is one of the tools that address this specifically.
+**Leucine and essential amino acids.** The anabolic response to a meal is triggered largely by leucine, an essential amino acid whose intracellular concentration activates the mTOR pathway. Older adults show *anabolic resistance*, a blunted response to a given protein dose{% include cite.html id="katsanos-2006" ex="abstract" %}, which is one of the reasons the older adult's protein requirement is higher than the young adult's. Whey protein, which is leucine-rich and rapidly digested, is one of the tools that address this specifically.
 
 **Creatine.** Long framed as a supplement for competitive athletes, creatine monohydrate has an evidence base for muscle mass and strength that extends squarely into the older adult population. The International Society of Sports Nutrition position stand of 2017 and subsequent literature support its use{% include cite.html id="kreider-2017" ex="abstract" %} ; in older adults in resistance training, a meta-analysis of 22 trials found 1.37 kg more lean tissue than placebo{% include cite.html id="chilibeck-2017" ex="abstract" %}. The usual dose is 3 to 5 g per day, in the ordinary generic monohydrate form. The physiological logic is the same as for the other substrates documented on this resource: a naturally occurring molecule, produced endogenously in insufficient quantity for the ambition of restoration, safely supplementable at generic cost.
 
 **Vitamin D and testosterone where deficient.** Both are permissive factors for muscle protein synthesis and for the anabolic response to training. Correcting a documented deficit is part of the intervention; substituting for the absence of it is not.
 
-**Sleep, and the absence of chronic inflammation.** Muscle protein synthesis is a nocturnal process. Chronic inflammation, chronic stress, poor sleep are all conditions that shift the tissue toward catabolism. The restorative intervention has to be delivered into a body that is metabolically permitting it.
+**Sleep, and the absence of chronic inflammation.** Muscle protein synthesis depends on sleep: a single night of total sleep deprivation lowered it by 18 % in healthy young adults{% include cite.html id="lamon-2021" ex="abstract" %}. Chronic inflammation, chronic stress, poor sleep are all conditions that shift the tissue toward catabolism. The restorative intervention has to be delivered into a body that is metabolically permitting it.
 
 ---
 
@@ -1640,7 +1640,7 @@ Wolfe's 2006 paper in *American Journal of Clinical Nutrition*, *The underapprec
 
 ### William J. Evans, Roger A. Fielding, Anne B. Newman: the field-builders
 
-Evans (Berkeley and Duke), Fielding (Tufts), and Newman (Pittsburgh) are three of the researchers who translated Rosenberg's concept into a clinical field over the following three decades, through the Health ABC cohort, the LIFE trial (Fielding as PI), and the successive editions of geriatric nutrition guidelines. Their combined bibliography is one of the pillars on which any serious contemporary muscle-mass literature rests.
+Evans (Berkeley and Duke), Fielding (Tufts), and Newman (Pittsburgh) are three of the researchers who translated Rosenberg's concept into a clinical field over the following three decades, through the Health ABC cohort, the LIFE trial (Fielding among its investigators){% include cite.html id="pahor-2014" ex="abstract" %}, and the successive editions of geriatric nutrition guidelines. Their combined bibliography is one of the pillars on which any serious contemporary muscle-mass literature rests.
 
 ---
 
@@ -1684,19 +1684,19 @@ The claim of the present page is, in one sense, the extension of Mayer's argumen
 | 2010 | EWGSOP1 European consensus definition | Clinical operationalization begins |
 | 2012 | Pedersen & Febbraio in *Nature Reviews Endocrinology* on muscle as secretory organ | The endocrine case is stated |
 | 2013 | PROT-AGE position paper on protein intake in older adults | The nutrition case is stated |
-| 2014 | Srikanthan & Karlamangla: muscle mass predicts mortality independently of BMI | The public-health case is stated |
+| 2014 | Srikanthan & Karlamangla: muscle mass predicts mortality independently of central obesity{% include cite.html id="srikanthan-2014" ex="abstract" %} | The public-health case is stated |
 | 2019 | EWGSOP2 revised European consensus | Grip strength placed at the front of the algorithm |
 | 2020 | SDOC (US) and AWGS (Asia) consensus updates | Field alignment |
 | 2022 | ESPEN/EASO consensus on sarcopenic obesity | The co-occurrence acquires a definition, a quarter-century after the phenotype was named |
 | 2025 | Polo-Ferrero et al.: 35.7% remission of sarcopenic obesity criteria under power training | The binary endpoint is posed for the first time in the sarcopenic-obesity literature |
-| 2026 | Ma et al. umbrella review in *Frontiers in Nutrition* on 33 primary trials | The binary endpoint is still not extracted at the umbrella level |
+| 2026 | Ma et al. umbrella review in *Frontiers in Nutrition* on 33 primary trials{% include cite.html id="ma-2026" ex="abstract" %} | The binary endpoint is still not extracted at the umbrella level |
 | – | – | No national public health framework treats muscle mass as an explicit objective |
 
 ---
 
 ## Historical sources
 
-- Rosenberg IH. *Summary comments.* American Journal of Clinical Nutrition. 1989;50:1231-1233. (First published use of the term *sarcopenia*.)
+- Rosenberg IH. *Summary comments.* American Journal of Clinical Nutrition. 1989;50:1231-1233. [doi:10.1093/ajcn/50.5.1231](https://doi.org/10.1093/ajcn/50.5.1231) (First published use of the term *sarcopenia*.)
 - Ma X, Sun G, Liu C, Yan X, Liang W, Ma Z. *Exercise-based interventions for sarcopenic obesity in middle-aged and older adults: an umbrella review of systematic reviews with pairwise meta-analyses and network meta-analyses.* Frontiers in Nutrition. 2026. [doi:10.3389/fnut.2026.1859967](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1859967/full)
 - Mayer J. *Les droits physiologiques de l'homme.* Address to the Société française de nutrition, 1979. Republished in this resource: [Physiologie et condition humaine, J. Mayer (1979)](/resources/01f26f96/)
 
@@ -2088,7 +2088,7 @@ Transdermal estradiol combined with oral micronised progesterone, the bioidentic
 
 Progesterone deficiency in the reproductive years, particularly luteal insufficiency in women whose menstrual cycles have shortened or whose premenstrual symptomatology has become disabling, is not addressed. Jerilynn C. Prior at the University of British Columbia has argued since the 1990s (*Endocrine Reviews*, 1990{% include cite.html id="prior-1990" ex="abstract" %} ; *Estrogen's Storm Season*, 2005) that progesterone is a physiological substrate whose deficit is clinically consequential and whose measurement and replacement are absent from the standard protocol. The argument has been partly absorbed by North American menopause practice at the specialist end and has not moved into primary care.
 
-Testosterone in women, whose ovarian and adrenal production begins to decline in the thirties and continues through and past the menopausal transition, is rarely measured and almost never offered as replacement, despite the 2019 Global Consensus Position Statement on the Use of Testosterone Therapy for Women, endorsed by the International Menopause Society and the Endocrine Society of Australia among others, which supports its use for hypoactive sexual desire disorder in postmenopausal women, and finds the data insufficient for any other symptom or condition{% include cite.html id="davis-2019" ex="hsdd" %}.
+Testosterone in women, whose ovarian and adrenal production declines steeply from the early reproductive years{% include cite.html id="davison-2005" ex="abstract" %} and continues to fall through and past the menopausal transition, is rarely measured and almost never offered as replacement, despite the 2019 Global Consensus Position Statement on the Use of Testosterone Therapy for Women, endorsed by the International Menopause Society and the Endocrine Society of Australia among others, which supports its use for hypoactive sexual desire disorder in postmenopausal women, and finds the data insufficient for any other symptom or condition{% include cite.html id="davis-2019" ex="hsdd" %}.
 
 The doctrinal ground for all of this is the analogy explicit in [*All Medicine Is Preventive*](/definitions/all-medicine-is-preventive/): the postmenopausal woman receiving bioidentical estradiol and micronised progesterone is meeting a physiological requirement whose endogenous source has ceased. The distinction between this and the Type 1 diabetic taking exogenous insulin is one of degree, not of kind.
 
@@ -2130,17 +2130,17 @@ Between the Addisonian floor and the Cushing ceiling lies a wide clinical middle
 
 The test that is offered, when a test is offered at all, is a single morning cortisol at 8 a.m., which captures a point on a diurnal curve and reveals nothing about the rhythm or its flattening. The reference range for the single-point measurement is wide enough that most sub-clinically dysregulated patients fall within it.
 
-Chronic prescription of exogenous corticosteroids (inhaled for asthma, topical for skin conditions, oral for autoimmune conditions) suppresses the HPA axis to a degree that is systematically under-monitored: a meta-analysis of 74 studies found no form, dose or duration for which adrenal insufficiency can be excluded with certainty{% include cite.html id="broersen-2015" ex="abstract" %}. The tapering protocols are known ; the monitoring during and after chronic use is patchy.
+Chronic prescription of exogenous corticosteroids (inhaled for asthma, topical for skin conditions, oral for autoimmune conditions) suppresses the HPA axis to a degree that is systematically under-monitored: a meta-analysis of 74 studies found no form, dose or duration for which adrenal insufficiency can be excluded with certainty{% include cite.html id="broersen-2015" ex="abstract" %}. The tapering protocols are known{% include cite.html id="beuschlein-2024" ex="taper" %} ; the monitoring during and after chronic use is patchy.
 
 Hans Selye at McGill University, in the 1936 *Nature* paper that introduced the concept of the general adaptation syndrome{% include cite.html id="selye-1936" ex="title" %}{% include cite.html id="elsenbruch-2017" ex="nature" %} and in the subsequent monograph *The Stress of Life* (1956), placed the HPA response at the centre of physiological adaptation to chronic environmental demand. His framework anticipated the very middle band that current endocrinology has no diagnostic category for. Nine decades later, the biochemical infrastructure to characterise the middle band exists and is not deployed.
 
 ### What medicine does not do at all
 
-The four-point salivary cortisol curve (waking, +30 minutes, midday, evening), which reveals the diurnal rhythm and its flattening (associated with poorer health across 80 studies, with a small average effect{% include cite.html id="adam-2017" ex="abstract" %}), is a research and functional-medicine instrument. It is not part of routine care. The DUTCH (dried urine test for comprehensive hormones) panel, which measures cortisol along with its metabolites and gives a picture of adrenal output and metabolism, is not reimbursed by any major insurer.
+The four-point salivary cortisol curve (waking, +30 minutes, midday, evening), which reveals the diurnal rhythm and its flattening (associated with poorer health across 80 studies, with a small average effect{% include cite.html id="adam-2017" ex="abstract" %}), is a research and functional-medicine instrument. It is not part of routine care{% include cite.html id="bcbstx-salivary-2024" ex="coverage" %}. The DUTCH (dried urine test for comprehensive hormones) panel, which measures cortisol along with its metabolites and gives a picture of adrenal output and metabolism, is not reimbursed by any major insurer.
 
 The term *adrenal fatigue*, popularised outside of mainstream endocrinology in the late 1990s, was rejected in a 2016 systematic review by Cadegiani and Kater in *BMC Endocrine Disorders*, which notes that no endocrinology society recognises it{% include cite.html id="cadegiani-2016" ex="abstract" %}. The rejection was defensible against the specific claim (a discrete pathological entity distinct from other HPA states) and was catastrophic in its clinical consequences: it removed the vocabulary in which sub-clinical HPA dysregulation could be discussed, without providing a replacement. The result is that the endocrinologist can say what the patient does not have (Addison's, Cushing's) and cannot name what she does have.
 
-DHEA and its sulfate (DHEA-S), the adrenal steroids that decline steeply with age and that mark HPA reserve, are measured infrequently and almost never supplemented in primary care despite generic availability. Pregnenolone as the upstream precursor is treated as a supplement rather than as a substrate whose administration is physiologically motivated.
+DHEA and its sulfate (DHEA-S), the adrenal steroids that decline steeply with age{% include cite.html id="labrie-1997" ex="abstract" %}{% include cite.html id="orentreich-1984" ex="abstract" %} and that mark HPA reserve, are measured infrequently and almost never supplemented in primary care despite generic availability. Pregnenolone as the upstream precursor is treated as a supplement rather than as a substrate whose administration is physiologically motivated.
 
 ---
 
@@ -2154,7 +2154,7 @@ Type 1 diabetes is diagnosed and treated with exogenous insulin, which is bioide
 
 The diagnosis of the disease that leads to Type 2 diabetes is calibrated on the wrong molecule. What actually characterises the pre-diabetic and early metabolic-syndrome state is not glucose. It is insulin. In the earliest phase of insulin resistance, the pancreatic beta cells compensate for the reduced peripheral sensitivity by producing more insulin. The fasting glucose remains normal for years, sometimes decades. The fasting insulin, and the postprandial insulin response, are markedly elevated across the same interval. The HbA1c, which reflects average glycaemia over three months, also remains normal.
 
-The standard diabetes screen (fasting glucose, HbA1c) diagnoses the disease when the compensation fails, which is to say, in the offspring of diabetic parents, one to two decades after the physiological derangement began{% include cite.html id="warram-1990" ex="abstract" %}. During those 10 to 20 years the person is metabolically ill, is accumulating adipose tissue, is developing hypertension and dyslipidaemia, is at rising cardiovascular risk, and is told that the labs are normal. The labs are indeed normal for the molecule they measure. The molecule they should measure is not on the panel.
+The standard diabetes screen (fasting glucose, HbA1c) diagnoses the disease when the compensation fails, which is to say, in the offspring of diabetic parents, one to two decades after the physiological derangement began{% include cite.html id="warram-1990" ex="abstract" %}{% include cite.html id="sagesaka-2018" ex="abstract" %}. During those 10 to 20 years the person is metabolically ill, is accumulating adipose tissue, is developing hypertension and dyslipidaemia, is at rising cardiovascular risk, and is told that the labs are normal. The labs are indeed normal for the molecule they measure. The molecule they should measure is not on the panel.
 
 Joseph R. Kraft, a pathologist at St Joseph Hospital in Chicago, performed from the 1970s to the 1990s thousands of oral glucose tolerance tests with insulin assay, and published his findings in *Diabetes Epidemic and You* (2008). A re-analysis of his data, of which he is a co-author, found hyperinsulinaemia in about half of the subjects with normal glucose tolerance{% include cite.html id="crofts-2016" ex="abstract" %}. Kraft classified the response patterns into five types. The Kraft assay, or a simplified version of it, is essentially not performed in modern primary care.
 
@@ -2210,11 +2210,11 @@ The right this page defends is a right to have the axis measured, named, and whe
 
 **Thyroid.** Levothyroxine (T4) titrated against TSH and free T4 is the first-line replacement. In the DIO2-affected subgroup, and more broadly in patients with residual symptoms on adequate T4 dosing, combination therapy adds liothyronine (T3) at a small physiological dose, or replaces the T4-only regimen with desiccated thyroid extract (Armour, Nature-Throid, or equivalent), which contains both hormones in a fixed ratio close to the physiological output of the human gland. Monitoring includes free T3, and adjustment is symptom-informed as well as laboratory-informed. Cofactors (iron, selenium, zinc, iodine, riboflavin) are corrected in parallel.
 
-**Female sex hormones.** Transdermal estradiol (patch or gel) delivers bioidentical 17β-estradiol at physiological doses without the first-pass hepatic exposure that drove the thromboembolic signal of oral conjugated equine estrogens. Oral micronised progesterone at bedtime provides bioidentical endometrial protection in women with an intact uterus, and has independent benefits on sleep and mood. Vaginal estradiol (cream, tablet, or ring) addresses genito-urinary syndrome of menopause with negligible systemic absorption. Testosterone, at a female-physiological dose (roughly a tenth of the male replacement dose), addresses hypoactive sexual desire and adjuvant symptoms. The protocol is well established at the specialist end and remains under-diffused in primary care.
+**Female sex hormones.** Transdermal estradiol (patch or gel) delivers bioidentical 17β-estradiol at physiological doses without the first-pass hepatic exposure that drove the thromboembolic signal of oral conjugated equine estrogens{% include cite.html id="nice-ng23" ex="vte" %}. Oral micronised progesterone at bedtime provides bioidentical endometrial protection in women with an intact uterus, and has independent benefits on sleep and mood. Vaginal estradiol (cream, tablet, or ring) addresses genito-urinary syndrome of menopause with negligible systemic absorption. Testosterone, at a female-physiological dose (roughly a tenth of the male replacement dose), addresses hypoactive sexual desire and adjuvant symptoms. The protocol is well established at the specialist end and remains under-diffused in primary care.
 
 **Andropause.** Testosterone replacement is delivered by intramuscular injection (testosterone cypionate or enantate, typically 100 to 200 mg weekly or biweekly), by transdermal gel, or by long-acting undecanoate injection. The target is a mid-range young-adult total testosterone with a bioavailable fraction within range. Monitoring includes haematocrit, PSA, and lipid panel. In the man with primary hypogonadism this is uncontroversial. In the man with age-related decline whose calculated free testosterone is below the young-adult range and whose symptom picture is congruent, the same intervention is defensible on physiological grounds, and is refused administratively in most primary care.
 
-**Cortisol.** The restoration is not a molecule at first pass ; it is the removal of the chronic stressor that drove the axis into dysregulation. Sleep repair, workload reduction, resolution of the caregiving or occupational load, HPA-supporting cofactors (magnesium, ascorbate, adaptogens such as ashwagandha and rhodiola in the functional-medicine literature) are the first line. In the person with documented flattened diurnal cortisol and clinical decompensation, low-dose bioidentical hydrocortisone titrated to a physiological rhythm has been used since the work of William McK. Jefferies (*Safe Uses of Cortisol*, 1981) at Case Western Reserve. The protocol is not standard endocrinological practice ; it exists.
+**Cortisol.** The restoration is not a molecule at first pass ; it is the removal of the chronic stressor that drove the axis into dysregulation. Sleep repair, workload reduction, resolution of the caregiving or occupational load, HPA-supporting cofactors (magnesium, ascorbate, adaptogens such as ashwagandha and rhodiola in the functional-medicine literature) are the first line. In the person with documented flattened diurnal cortisol and clinical decompensation, low-dose bioidentical hydrocortisone titrated to a physiological rhythm has been used since the work of William McK. Jefferies (*Safe Uses of Cortisol*, 1981) at Case Western Reserve{% include cite.html id="jefferies-1994" ex="abstract" %}. The protocol is not standard endocrinological practice ; it exists.
 
 **Insulin.** The physiological correction of hyperinsulinaemia is not caloric restriction. It is the reduction of the insulin signal itself, which is achieved primarily by reducing dietary carbohydrate load, by restoring circadian eating windows, by resistance training that recruits skeletal muscle as the largest sink for glucose disposal, and by weight loss when it occurs as a consequence of these. Pharmacological support (metformin, GLP-1 agonists, and in advanced insulin-resistant states insulin sensitisers) has a place, and does not substitute for the physiological intervention. The distinction between eating less and reducing the insulin signal is the distinction between fighting the physiological dial and turning it down.
 
@@ -2232,9 +2232,9 @@ The doctrinal root of the physiological-rights framework this resource defends i
 
 Reimbursement architecture largely determines which of the tests above make it into the primary care encounter. In most jurisdictions, the standard thyroid panel reimburses TSH and free T4 and refuses free T3 without a specialist referral. The standard metabolic panel reimburses fasting glucose and HbA1c and refuses fasting insulin. Total testosterone is reimbursed ; SHBG and calculated free testosterone require a diagnostic hypothesis to be pre-declared. Salivary cortisol curves are not reimbursed anywhere in the OECD as first-line assessment. The reimbursement infrastructure operationalises the diagnostic algorithm, and the diagnostic algorithm is a generation behind the physiology.
 
-Testosterone in men is regulated as a controlled substance in the United States (Schedule III) and in analogous frameworks elsewhere. The regulatory frame was designed to control androgen abuse in athletic and body-building settings. It has been applied without modification to the therapeutic use of testosterone in symptomatic hypogonadism and in andropause. The consequence is that the prescription is administratively burdensome and, in many practices, refused rather than defended.
+Testosterone in men is regulated as a controlled substance in the United States (Schedule III{% include cite.html id="cfr-21-1308-13" ex="steroids,testosterone" %}) and in analogous frameworks elsewhere. The regulatory frame was designed to control androgen abuse in athletic and body-building settings. It has been applied without modification to the therapeutic use of testosterone in symptomatic hypogonadism and in andropause. The consequence is that the prescription is administratively burdensome and, in many practices, refused rather than defended.
 
-Menopausal hormone therapy has recovered slowly from the 2002 WHI headlines. The North American Menopause Society position statement of 2022 and the International Menopause Society consensus of 2016 have made available a defensible bioidentical protocol. Primary care uptake remains partial. The physiological substrate (transdermal estradiol, oral micronised progesterone, in some cases testosterone) is generic and affordable. The barrier is training and clinical culture, not molecule availability.
+Menopausal hormone therapy has recovered slowly from the 2002 WHI headlines. The North American Menopause Society position statement of 2022 and the International Menopause Society consensus of 2016{% include cite.html id="baber-2016" ex="abstract" %} have made available a defensible bioidentical protocol. Primary care uptake remains partial. The physiological substrate (transdermal estradiol, oral micronised progesterone, in some cases testosterone) is generic and affordable. The barrier is training and clinical culture, not molecule availability.
 
 Insulin, in its Type 1 diabetes application, is at the centre of a widely covered access scandal. In its diagnostic application, as a fasting measurement to detect insulin resistance decades before the glucose-based diagnostic algorithm would name Type 2 diabetes, insulin is a simple laboratory test whose reagents are inexpensive and whose interpretation is a two-line calculation. The gap between what is possible and what is offered is not a matter of infrastructure.
 
@@ -2250,7 +2250,7 @@ The landscape assembled here is provisional. Each of the five axes deserves the 
 
 | Year | Event | Axis |
 |---|---|---|
-| 1890s | Desiccated thyroid enters medicine as replacement therapy | Thyroid |
+| 1890s | Desiccated thyroid enters medicine as replacement therapy{% include cite.html id="mcaninch-2016" ex="era" %} | Thyroid |
 | 1921 | Banting and Best isolate insulin | Insulin |
 | 1936 | Selye names the general adaptation syndrome in *Nature* | Cortisol |
 | 1944 | Heller and Myers describe the male climacteric in *JAMA* | Andropause |
@@ -2280,7 +2280,7 @@ The landscape assembled here is provisional. Each of the five axes deserves the 
 - Bianco AC. *Rethinking Hypothyroidism.* University of Chicago Press, 2022.
 - Wilson RA. *Feminine Forever.* M. Evans and Company, 1966.
 - Prior JC. *Estrogen's Storm Season.* Centre for Menstrual Cycle and Ovulation Research, 2005.
-- Heller CG, Myers GB. *The male climacteric: its symptomatology, diagnosis and treatment.* JAMA. 1944;126(8):472-477.
+- Heller CG, Myers GB. *The male climacteric: its symptomatology, diagnosis and treatment.* JAMA. 1944;126(8):472-477. [doi:10.1001/jama.1944.02850430006003](https://doi.org/10.1001/jama.1944.02850430006003)
 - Selye H. *The Stress of Life.* McGraw-Hill, 1956.
 - Kraft JR. *Diabetes Epidemic and You.* Trafford Publishing, 2008.
 - Bikman B. *Why We Get Sick.* BenBella Books, 2020.
