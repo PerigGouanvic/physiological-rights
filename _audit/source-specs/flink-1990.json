@@ -1,0 +1,15 @@
+{
+  "sid": "flink-1990",
+  "short": "Flink, 1990",
+  "container": "West Virginia Medical Journal",
+  "excerpts": [
+    {
+      "key": "abstract",
+      "where": "Abstract (full text not consulted)",
+      "anchor": "abstract",
+      "marks": [
+        "Although clinical deficiency was first reported in 1934, it was not until the 1950s that interest in clinical magnesium deficiency developed rapidly."
+      ]
+    }
+  ]
+}

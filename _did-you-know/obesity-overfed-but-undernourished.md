@@ -10,11 +10,12 @@ tags:
   - bariatric
 date: 2026-09-09
 description: "Obese patients are simultaneously overfed in calories and undernourished in essential micronutrients. In bariatric surgery candidates, vitamin D deficiency reaches 42-74% and selenium 34%, along with substantial deficits in folate (33%), iron (32%), and B12 (10%). The International Journal of Obesity review titled 'Overfed but undernourished' names the paradox directly."
+last_revised: December 2026
 ---
 
 # Did you know…
 
-**Obese patients are simultaneously overfed in calories and undernourished in essential micronutrients.** The condition is not overnutrition. It is misnutrition. The most common documented deficiencies in this population are **vitamin A, thiamine (B1), folate (B9), cobalamin (B12), vitamin D, iron, calcium, and magnesium**. And these are measured before any bariatric surgery, in patients whose daily caloric intake is often well above requirements.
+**Obese patients are simultaneously overfed in calories and undernourished in essential micronutrients.** The condition is not overnutrition. It is misnutrition. The most common documented deficiencies in this population are **vitamin A, thiamine (B1), folate (B9), cobalamin (B12), vitamin D, iron, calcium, and magnesium**.{% include cite.html id="astrup-bugel-2019" ex="abstract" %}{% include cite.html id="kerns-2015-thiamine-obesity" ex="abstract" %}{% include cite.html id="pereira-santos-2015" ex="abstract" %} And these are measured before any bariatric surgery, in patients whose daily caloric intake is often well above requirements.
 
 ## The claim, in the words of the field
 
@@ -22,12 +23,12 @@ The review published in *International Journal of Obesity* (online 2018, in prin
 
 In pre-bariatric assessment (the population studied because the intervention forces the workup), the specific magnitudes are striking:
 
-- **Vitamin D deficiency: 42 to 74%** of candidates, depending on the cohort
-- **Selenium deficiency: 34%**
-- **Folate deficiency: 33.5%**
-- **Iron deficiency: 32%**
-- **Calcium deficiency: 13%**
-- **Vitamin B12 deficiency: 10%**
+- **Vitamin D deficiency: 42 to 74%** of candidates, depending on the cohort{% include cite.html id="pellegrini-2021" ex="results" %}{% include cite.html id="coskun-2026" ex="results" %}
+- **Selenium deficiency: 34%**{% include cite.html id="coskun-2026" ex="results" %}
+- **Folate deficiency: 33.5%**{% include cite.html id="pellegrini-2021" ex="results" %}
+- **Iron deficiency: 32%**{% include cite.html id="pellegrini-2021" ex="results" %}
+- **Calcium deficiency: 13%**{% include cite.html id="pellegrini-2021" ex="results" %}
+- **Vitamin B12 deficiency: 10%**{% include cite.html id="pellegrini-2021" ex="results" %}
 
 ## Why this ends the "calories in, calories out" frame
 

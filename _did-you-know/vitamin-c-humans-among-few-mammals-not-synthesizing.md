@@ -18,7 +18,7 @@ description: "Only humans, other primates, guinea pigs, and one fruit bat among 
 
 ## The claim, in the reference of comparative physiology
 
-The enzyme that makes vitamin C from glucose in the liver of most mammals is L-gulonolactone oxidase (GLO). In humans, other primates, guinea pigs, and one fruit bat, the enzyme is missing. J. J. Burns identified the missing step in *Nature* in 1957,{% include cite.html id="burns-1957" %} and Nishikimi and colleagues later described the human gene, so altered that it can no longer code for an enzyme.{% include cite.html id="nishikimi-1994" ex="abstract" %}
+The enzyme that makes vitamin C from glucose in the liver of most mammals is L-gulonolactone oxidase (GLO). In humans, other primates, guinea pigs, and one fruit bat, the enzyme is missing. J. J. Burns identified the missing step in *Nature* in 1957,{% include cite.html id="burns-1957" ex="title" %} and Nishikimi and colleagues later described the human gene, so altered that it can no longer code for an enzyme.{% include cite.html id="nishikimi-1994" ex="abstract" %}
 
 The reference for what a mammalian liver produces when GLO is intact is not obscure. In 1954 Burns and colleagues followed radioactive ascorbic acid through four normal rats and found that they made 26 mg per kg of body weight per day.{% include cite.html id="burns-1954" ex="rate" %} Scaled to a 70 kg human, that gives about 1.8 grams per day. In 1961 Salomon and Stubbs, with the same kind of tracer, found 0.24 mg per hour per 100 g of body weight,{% include cite.html id="salomon-1961" ex="rate" %} or 58 mg per kg per day. Scaled the same way, that gives 4 grams.
 

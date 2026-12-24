@@ -5,7 +5,7 @@ description: 'The right to adequate iron status: access to a proper multi-marker
   correction) read against thresholds that reflect tissue function rather than the
   bottom of the local population''s distribution. The most honest test in modern nutritional
   medicine, defeated by the number chosen to interpret it.'
-last_revised: November 2026
+last_revised: December 2026
 layout: default
 name: Iron
 related:
@@ -38,7 +38,7 @@ title: Right to Adequate Iron Status
 
 Iron is the oldest recognised nutritional deficiency in Western medicine. The pallor and lassitude of young women whose menstrual losses exceeded what their diet returned was named, from the sixteenth century, **chlorosis** (the "green sickness"), and treated, from the seventeenth century onward, with iron filings dissolved in wine. In **1832**, the French physician Pierre Blaud formulated **Blaud's pill**, a compressed dose of ferrous sulphate and potassium carbonate that reliably restored colour and vigour to young women who had, until then, been dismissed as constitutionally weak. The therapeutic effect of iron on anaemia was thus one of the earliest reproducible interventions in the history of medicine.
 
-In **1937**, the Czech biochemist Vilém Laufberger isolated **ferritin** from horse spleen, giving science its first molecular grip on iron storage. In the **1970s**, **James D. Cook** and colleagues at the University of Kansas established serum ferritin as a clinical marker of body iron stores: a landmark that made non-invasive assessment of iron status possible for the first time.{% include cite.html id="cook-1974" %} From **2001**, **Tomas Ganz** and **Elizabeta Nemeth**, at UCLA, established **hepcidin** as the master regulatory hormone of systemic iron homeostasis,{% include cite.html id="ganz-nemeth-2012" ex="abstract" %} closing the loop between inflammation and iron availability that had puzzled clinicians for a century.
+In **1937**, the Czech biochemist Vilém Laufberger isolated **ferritin** from horse spleen, giving science its first molecular grip on iron storage. In **1972** and **1973**, **Allan Jacobs**, **Mark Worwood** and colleagues measured ferritin in human serum and showed that it tracks storage iron,{% include cite.html id="addison-1972" ex="abstract" %}{% include cite.html id="jacobs-1972" ex="abstract" %}{% include cite.html id="walters-1973" ex="abstract" %} and **James D. Cook** and colleagues at the University of Washington established it as a clinical marker of body iron stores: a landmark that made non-invasive assessment of iron status possible.{% include cite.html id="cook-1974" ex="title" %}{% include cite.html id="lipschitz-1974" ex="title" %}{% include cite.html id="fillet-cook-finch-1974" ex="affiliation" %} From **2001**, **Tomas Ganz** and **Elizabeta Nemeth**, at UCLA, established **hepcidin** as the master regulatory hormone of systemic iron homeostasis,{% include cite.html id="ganz-nemeth-2012" ex="abstract" %} closing the loop between inflammation and iron availability that had puzzled clinicians for a century.
 
 Each of these advances refined the *tool*. None of them corrected the *interpretation*. In **2016**, **Michael Auerbach**, whose clinical practice with intravenous iron spans four decades, and John Adamson reminded haematologists that in adults iron deficiency causes fatigue in the absence of anaemia, along with restless legs and pica;{% include cite.html id="auerbach-adamson-2016" ex="abstract" %} in practice those symptoms are routinely attributed to depression, anxiety, deconditioning, or the ordinary tiredness of being alive. In **2021**, **Sant-Rayn Pasricha** and colleagues published the *Lancet* seminar on iron deficiency, arguing for a diagnostic threshold of **30 µg/L** for serum ferritin: twice the value still printed on most laboratory reports.{% include cite.html id="pasricha-2021" ex="abstract" %} In **2026**, the **American Society of Hematology** made 30 its guideline for adults and menstruating individuals, and recommended against 15;{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} in the diagnostic-accuracy data its panel pooled, the old threshold had detected 41 % of the iron-deficient.{% include cite.html id="ash-2026-iron" ex="accuracy" %}
 
@@ -176,7 +176,7 @@ Mei and colleagues, using NHANES data, established that iron-dependent haematolo
 
 ### Clara Camaschella: Physiology and pathology of iron
 
-Camaschella, at San Raffaele in Milan, has written the modern reference reviews on iron disorders for *New England Journal of Medicine* and *Blood*. Her work is the standard clinical reference for iron-refractory iron deficiency anaemia (IRIDA) and for the hepcidin-driven anaemia of chronic disease.{% include cite.html id="camaschella-2015" %}{% include cite.html id="camaschella-2017" ex="abstract" %}
+Camaschella, at San Raffaele in Milan, has written the modern reference reviews on iron disorders for *New England Journal of Medicine* and *Blood*. Her work is the standard clinical reference for iron-refractory iron deficiency anaemia (IRIDA) and for the hepcidin-driven anaemia of chronic disease.{% include cite.html id="camaschella-2015" ex="title" %}{% include cite.html id="camaschella-2017" ex="abstract" %}
 
 ### Tomas Ganz and Elizabeta Nemeth: Hepcidin
 
@@ -184,7 +184,7 @@ The 2001 identification of hepcidin's role as the master regulator of systemic i
 
 ### James D. Cook: Ferritin as a clinical marker
 
-Cook's work at the University of Kansas in the 1970s established the correlation between serum ferritin and body iron stores that underpins all subsequent clinical use of the marker.{% include cite.html id="cook-1974" %}
+Cook's work at the University of Washington in the 1970s, following that of Jacobs and Worwood,{% include cite.html id="walters-1973" ex="abstract" %} established the correlation between serum ferritin and body iron stores that underpins all subsequent clinical use of the marker.{% include cite.html id="cook-1974" ex="title" %}{% include cite.html id="lipschitz-1974" ex="title" %}{% include cite.html id="fillet-cook-finch-1974" ex="affiliation" %}
 
 ### John L. Beard: Iron and the brain
 
@@ -202,7 +202,7 @@ An honest multi-marker panel, read against a threshold set at the bottom of a de
 | 17th c. | Iron filings in wine become standard treatment for chlorosis | The therapeutic response is established |
 | 1832 | Blaud formulates his pill | Reproducible oral iron therapy enters medicine |
 | 1937 | Laufberger isolates ferritin | The molecular basis of iron storage becomes accessible |
-| 1974 | Cook establishes serum ferritin as a clinical marker{% include cite.html id="cook-1974" %} | Non-invasive assessment becomes possible |
+| 1972–1974 | Jacobs and Worwood, then Cook, establish serum ferritin as a clinical marker{% include cite.html id="jacobs-1972" ex="abstract" %}{% include cite.html id="cook-1974" ex="title" %}{% include cite.html id="lipschitz-1974" ex="title" %} | Non-invasive assessment becomes possible |
 | 1990s | WHO fixes 15 µg/L as the deficiency threshold | The number is set at the bottom of the population's tail |
 | 2001 | Ganz and Nemeth's group characterises hepcidin{% include cite.html id="ganz-nemeth-2012" ex="abstract" %} | Systemic iron regulation is understood |
 | 2016 | Auerbach & Adamson: iron deficiency causes fatigue without anaemia{% include cite.html id="auerbach-adamson-2016" ex="abstract" %} | Clinical warning issued |

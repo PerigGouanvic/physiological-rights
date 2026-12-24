@@ -11,8 +11,15 @@ issue: "6"
 pages: "667-87"
 doi: "10.2337/diab.37.6.667"
 pmid: "3289989"
-access: "abstract (PubMed)"
-status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
-verified: "2026-12-02"
+note: "Title only: no abstract is indexed and the full text was not consulted."
+access: "bibliographic record (PubMed title); full text not consulted"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
 excerpts:
+  - key: "title"
+    where: "Title (PubMed record; full text not consulted)"
+    marks:
+      - "Lilly lecture 1987. The triumvirate: beta-cell, muscle, liver. A collusion responsible for NIDDM"
+    paras:
+      - "Lilly lecture 1987. The triumvirate: beta-cell, muscle, liver. A collusion responsible for NIDDM."
 ---

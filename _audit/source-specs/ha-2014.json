@@ -1,0 +1,39 @@
+{
+ "sid": "ha-2014",
+ "title": "Dietary salt intake and hypertension",
+ "authors": [
+  "Sung Kyu Ha"
+ ],
+ "container": "Electrolyte & blood pressure : E & BP",
+ "year": "2014",
+ "volume": "12",
+ "issue": "1",
+ "pages": "7-18",
+ "doi": "10.5049/ebp.2014.12.1.7",
+ "pmid": "25061468",
+ "pmcid": "PMC4105387",
+ "short": "Ha, 2014",
+ "license": "CC BY-NC 3.0",
+ "excerpts": [
+  {
+   "key": "ambard",
+   "where": "Introduction",
+   "anchor": "first suggested by Ambard and Beaujard",
+   "marks": [
+    "The association between salt intake in the diet and BP was first suggested by Ambard and Beaujard in 190416)."
+   ],
+   "from": "The association between salt intake",
+   "to": "They concluded that it was the salt that primarily affected BP."
+  },
+  {
+   "key": "kempner",
+   "where": "Salt and blood pressure",
+   "anchor": "In 1948, Kempner introduced rice diets",
+   "marks": [
+    "He showed that rice diets containing little salt improved BP, decreased heart size, reversed inverted T waves in the EKG, and ameliorated hypertensive retinopathy."
+   ],
+   "from": "In 1948, Kempner introduced",
+   "to": "ameliorated hypertensive retinopathy."
+  }
+ ]
+}

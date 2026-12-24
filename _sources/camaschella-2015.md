@@ -11,8 +11,15 @@ issue: "19"
 pages: "1832-43"
 doi: "10.1056/NEJMra1401038"
 pmid: "25946282"
-access: "abstract (PubMed)"
-status: "no retraction or correction found (Crossref, Europe PMC, 2026-11-19)"
-verified: "2026-11-19"
+note: "Title only: no abstract is indexed and the full text was not consulted."
+access: "bibliographic record (PubMed title); full text not consulted"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
 excerpts:
+  - key: "title"
+    where: "Title (PubMed record; full text not consulted)"
+    marks:
+      - "Iron-deficiency anemia."
+    paras:
+      - "Iron-deficiency anemia."
 ---

@@ -1,7 +1,47 @@
 {
  "sid": "evans-bishop-1922",
  "short": "Evans & Bishop, 1922",
+ "title": "ON THE EXISTENCE OF A HITHERTO UNRECOGNIZED DIETARY FACTOR ESSENTIAL FOR REPRODUCTION",
+ "authors": [
+  "Evans HM",
+  "Bishop KS"
+ ],
  "container": "Science",
- "note": "No abstract; the title states the finding. Full text not consulted.",
- "excerpts": []
+ "year": "1922",
+ "volume": "56",
+ "issue": "1458",
+ "pages": "650-1",
+ "doi": "10.1126/science.56.1458.650",
+ "pmid": "17838496",
+ "note": "The text comes from optical character recognition and has not been corrected.",
+ "access": "full text (scanned PDF, archive.org); excerpts are OCR",
+ "url": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1126%252Fscience.56.1439.111.zip/10.1126%252Fscience.56.1458.650.pdf",
+ "excerpts": [
+  {
+   "key": "sterility",
+   "where": "Page 650",
+   "anchor": "Such animals are sterile",
+   "marks": [
+    "Such animals are sterile. They are chiefly so in the first generation and wholly so in the next succeeding one."
+   ]
+  },
+  {
+   "key": "factor",
+   "where": "Page 650",
+   "anchor": "Natural foodstuffs contain a substance",
+   "marks": [
+    "Natural foodstuffs contain a substance, X,. which prevents such a sterility or which cures the disorder occasioned by the purified dietary regime."
+   ],
+   "to": "of fresh green leaves of lettuce."
+  },
+  {
+   "key": "wheat-germ",
+   "where": "Page 651",
+   "anchor": "results not from more B",
+   "marks": [
+    "Fertility, when wheat germ is used as a source for B, results not from more B but be- cause wheat germ is also rich in X."
+   ],
+   "from": "Fertility, when wheat germ"
+  }
+ ]
 }

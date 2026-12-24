@@ -1,0 +1,29 @@
+{
+ "sid": "yamadera-2007",
+ "short": "Yamadera et al., 2007",
+ "title": "Glycine ingestion improves subjective sleep quality in human volunteers, correlating with polysomnographic changes",
+ "authors": [
+  "Yamadera W",
+  "Inagawa K",
+  "Chiba S",
+  "Bannai M",
+  "Takahashi M",
+  "Nakayama K"
+ ],
+ "container": "Sleep and Biological Rhythms",
+ "year": "2007",
+ "doi": "10.1111/j.1479-8425.2007.00262.x",
+ "url": "https://link.springer.com/article/10.1111/j.1479-8425.2007.00262.x",
+ "access": "abstract (publisher page)",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "In human volunteers who have been continuously experiencing unsatisfactory sleep",
+   "from": "In human volunteers",
+   "marks": [
+    "shortened PSG latency both to sleep onset and to slow wave sleep without changes in the sleep architecture"
+   ]
+  }
+ ]
+}

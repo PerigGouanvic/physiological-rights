@@ -1,0 +1,35 @@
+{
+ "sid": "kivipelto-2020",
+ "short": "Kivipelto et al., 2020",
+ "excerpts": [
+  {
+   "key": "mindchina",
+   "where": "Section 2.2, MIND-CHINA",
+   "anchor": "The randomized controlled Multimodal INtervention to delay",
+   "to": "cognitive training, in addition to intensive management of major vascular risk factors.",
+   "marks": [
+    "multidomain intervention group"
+   ]
+  },
+  {
+   "key": "pointer",
+   "where": "Ongoing trials",
+   "anchor": "WW-FINGERS comprises studies at different stages",
+   "from": "For instance",
+   "to": "are harmonized with FINGER.",
+   "marks": [
+    "For instance, in the U.S. study to Protect Brain Health through a Lifestyle Intervention to Reduce Risk (U.S. POINTER), the interventions and outcomes are harmonized with FINGER."
+   ]
+  },
+  {
+   "key": "principles",
+   "where": "Harmonization",
+   "anchor": "Among the key points, the Protocol specifies",
+   "from": "Among the key points",
+   "to": "reducing salt intake, which is a key dietary challenge in China.",
+   "marks": [
+    "in all trials the main principles of the intervention are based on the experiences from the FINGER study"
+   ]
+  }
+ ]
+}

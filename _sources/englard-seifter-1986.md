@@ -11,8 +11,15 @@ volume: "6"
 pages: "365-406"
 doi: "10.1146/annurev.nu.06.070186.002053"
 pmid: "3015170"
-access: "abstract (PubMed)"
-status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
-verified: "2026-12-02"
+note: "Title only: no abstract is indexed and the full text was not consulted."
+access: "bibliographic record (PubMed title); full text not consulted"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
 excerpts:
+  - key: "title"
+    where: "Title (PubMed record; full text not consulted)"
+    marks:
+      - "The biochemical functions of ascorbic acid."
+    paras:
+      - "The biochemical functions of ascorbic acid."
 ---

@@ -1,0 +1,31 @@
+{
+ "sid": "alexander-2017",
+ "title": "A plant-based diet and hypertension",
+ "authors": [
+  "Sarah Alexander",
+  "Robert J Ostfeld",
+  "Kathleen Allen",
+  "Kim A Williams"
+ ],
+ "container": "Journal of geriatric cardiology : JGC",
+ "year": "2017",
+ "volume": "14",
+ "issue": "5",
+ "pages": "327-330",
+ "doi": "10.11909/j.issn.1671-5411.2017.05.014",
+ "pmid": "28630611",
+ "pmcid": "PMC5466938",
+ "short": "Alexander et al., 2017",
+ "license": "CC BY-NC-SA",
+ "excerpts": [
+  {
+   "key": "kempner",
+   "where": "Review text",
+   "anchor": "In the late 1930",
+   "marks": [
+    "decreased blood pressure, cholesterol levels, retinopathy, and cardiac silhouette size"
+   ],
+   "to": "retinopathy, and cardiac silhouette size."
+  }
+ ]
+}

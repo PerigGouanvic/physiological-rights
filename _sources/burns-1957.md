@@ -11,8 +11,15 @@ issue: "4585"
 pages: "553"
 doi: "10.1038/180553a0"
 pmid: "13477232"
-access: "abstract (PubMed)"
-status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
-verified: "2026-12-02"
+note: "Title only: no abstract is indexed and the full text was not consulted."
+access: "bibliographic record (PubMed title); full text not consulted"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
 excerpts:
+  - key: "title"
+    where: "Title (PubMed record; full text not consulted)"
+    marks:
+      - "Missing step in man, monkey and guinea pig required for the biosynthesis of L-ascorbic acid"
+    paras:
+      - "Missing step in man, monkey and guinea pig required for the biosynthesis of L-ascorbic acid."
 ---

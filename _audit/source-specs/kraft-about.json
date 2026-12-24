@@ -1,0 +1,29 @@
+{
+ "sid": "kraft-about",
+ "short": "About Joseph R. Kraft",
+ "title": "About the Author: Joseph R. Kraft, MD",
+ "authors": [
+  "Diabetes Epidemic & You"
+ ],
+ "container": "diabetesepidemicandyou.com",
+ "url": "https://www.diabetesepidemicandyou.com/about",
+ "excerpts": [
+  {
+   "key": "chair",
+   "where": "About the Author",
+   "anchor": "served as Chairman of the Department",
+   "marks": [
+    "Chairman of the Department of Clinical Pathology and Nuclear Medicine at St. Joseph Hospital in Chicago"
+   ]
+  },
+  {
+   "key": "count",
+   "where": "About the Author",
+   "anchor": "The 14,384 OGTT",
+   "from": "The 14,384",
+   "marks": [
+    "The 14,384 OGTT’s with insulin assays demonstrate the earliest diagnosis of Hyperinsulinemia, which crucially is the earliest diagnosis for Type 2 Diabetes."
+   ]
+  }
+ ]
+}

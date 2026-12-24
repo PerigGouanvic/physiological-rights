@@ -10,6 +10,7 @@ tags:
   - women
 date: 2026-09-08
 description: "The Annual Review of Nutrition wrote in 2023 that subclinical riboflavin deficiency may be much more widespread than reported, including in high-income countries, but typically goes undetected because riboflavin biomarkers are rarely measured. The MTHFR 677 polymorphism, present in 30-60% of the population depending on ethnicity, makes this deficiency clinically consequential."
+last_revised: December 2026
 ---
 
 # Did you know…
@@ -28,9 +29,9 @@ A study in Metro Vancouver has already shown what actual measurement produces: *
 
 ## The MTHFR interaction that changes the argument
 
-The MTHFR 677C>T polymorphism affects **30 to 60% of the population depending on ethnicity**, making it one of the most clinically relevant genetic interactions linked to B2. The reason it matters is simple: MTHFR is a riboflavin-dependent enzyme. In its low-activity variant, the enzyme requires more riboflavin than the average, and it does not function well when riboflavin is depleted:
+The MTHFR 677C>T polymorphism affects **30 to 60% of the population depending on ethnicity**, making it one of the most clinically relevant genetic interactions linked to B2. The reason it matters is simple: MTHFR is a riboflavin-dependent enzyme.{% include cite.html id="mcnulty-2002" ex="abstract" %} In its low-activity variant, the enzyme requires more riboflavin than the average, and it does not function well when riboflavin is depleted{% include cite.html id="mcnulty-2006" ex="abstract" %}:
 
-> *"MTHFR is therefore a riboflavin-dependent enzyme, and the less riboflavin available, the less functional it becomes. People with the MTHFR 677CT mutation had high homocysteine levels only if they had low riboflavin levels."*
+> *"MTHFR is therefore a riboflavin-dependent enzyme, and the less riboflavin available, the less functional it becomes. [...] People with the MTHFR 677CT mutation had high homocysteine levels only if they had low riboflavin levels."*{% include cite.html id="vitaverse-riboflavin" ex="quote,study" %}{% include cite.html id="garcia-minguillan-2014" ex="abstract" %}
 
 In practice, millions of people carrying the MTHFR polymorphism and taking methylated folate supplements are not getting the expected results, because the underlying B2 deficiency has not been identified and corrected.
 

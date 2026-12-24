@@ -13,8 +13,14 @@ pages: "713-725"
 doi: "10.1016/0002-9343(58)90009-3"
 pmid: "13582981"
 note: "No abstract is indexed for this paper; its title states the finding. Full text not consulted."
-access: "abstract (PubMed)"
-status: "no retraction or correction found (Crossref, Europe PMC, 2026-11-18)"
-verified: "2026-11-18"
+access: "bibliographic record (PubMed title); full text not consulted"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
 excerpts:
+  - key: "title"
+    where: "Title (PubMed record; full text not consulted)"
+    marks:
+      - "Experimental epidemiology of chronic sodium chloride toxicity and the protective effect of potassium chloride"
+    paras:
+      - "Experimental epidemiology of chronic sodium chloride toxicity and the protective effect of potassium chloride."
 ---

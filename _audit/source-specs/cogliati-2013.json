@@ -1,0 +1,15 @@
+{
+ "sid": "cogliati-2013",
+ "short": "Cogliati et al., 2013",
+ "excerpts": [
+  {
+   "key": "opa1",
+   "where": "Results",
+   "anchor": "To verify whether RCS disorganization",
+   "marks": [
+    "To verify whether RCS disorganization was a general consequence of altered cristae shape, we turned to cells lacking Opa1, a key regulator of cristae morphology (Frezza et al., 2006)."
+   ],
+   "to": "(Frezza et al., 2006)."
+  }
+ ]
+}

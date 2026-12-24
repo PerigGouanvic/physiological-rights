@@ -1,0 +1,34 @@
+{
+ "sid": "who-2007-protein",
+ "short": "WHO/FAO/UNU, 2007 (TRS 935)",
+ "title": "Protein and amino acid requirements in human nutrition: report of a joint WHO/FAO/UNU expert consultation",
+ "authors": [
+  "World Health Organization",
+  "Food and Agriculture Organization",
+  "United Nations University"
+ ],
+ "container": "WHO Technical Report Series 935",
+ "year": "2007",
+ "url": "https://iris.who.int/handle/10665/43411",
+ "excerpts": [
+  {
+   "key": "lysine",
+   "where": "Chapter 8, lysine",
+   "anchor": "derived from tracer studies using the 24-hour indicator amino acid method",
+   "from": "Studies with the indicator amino acid oxidation method",
+   "to": "expressed as 12 mg/kg per day",
+   "marks": [
+    "have generally indicated higher values (35–45 mg/kg per day)",
+    "The 1973/1985 FAO/WHO values for lysine derived from a value of 800 mg/day (3) expressed as 12 mg/kg per day"
+   ]
+  },
+  {
+   "key": "table23",
+   "where": "Table 23, summary of the adult indispensable amino acid requirements (columns: present estimates mg/kg, mg/g protein; 1985 mg/kg, mg/g protein)",
+   "anchor": "Lysine 30 45 12 18",
+   "marks": [
+    "Lysine 30 45 12 18"
+   ]
+  }
+ ]
+}

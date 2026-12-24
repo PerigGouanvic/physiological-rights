@@ -1,6 +1,27 @@
 {
  "sid": "camaschella-2015",
  "short": "Camaschella, 2015",
+ "title": "Iron-deficiency anemia",
+ "authors": [
+  "Camaschella C"
+ ],
  "container": "New England Journal of Medicine",
- "excerpts": []
+ "year": "2015",
+ "volume": "372",
+ "issue": "19",
+ "pages": "1832-43",
+ "doi": "10.1056/NEJMra1401038",
+ "pmid": "25946282",
+ "access": "bibliographic record (PubMed title); full text not consulted",
+ "note": "Title only: no abstract is indexed and the full text was not consulted.",
+ "excerpts": [
+  {
+   "key": "title",
+   "where": "Title (PubMed record; full text not consulted)",
+   "anchor": "Iron-deficiency anemia.",
+   "marks": [
+    "Iron-deficiency anemia."
+   ]
+  }
+ ]
 }

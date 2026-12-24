@@ -1,0 +1,35 @@
+---
+sid: "sanoff-2026"
+title: "Treating Malignant Hypertension With the Low-Sodium, Low-Protein, and Low-Fat Rice Diet"
+short: "Sanoff et al., 2026"
+authors:
+  - "Scott L Sanoff"
+  - "Philip J Klemmer"
+  - "Francis A Neelon"
+  - "Jong Ok La"
+  - "David Lopez"
+  - "Anastacia Bohannon"
+  - "William McDowell"
+  - "Friedrich C Luft"
+  - "Yi-Ju Li"
+  - "Pao-Hwa Lin"
+container: "Hypertension (Dallas, Tex. : 1979)"
+year: "2026"
+volume: "83"
+issue: "1"
+pages: "26-36"
+doi: "10.1161/hypertensionaha.125.25073"
+pmid: "41140152"
+pmcid: "PMC12711289"
+license: "CC BY-NC-ND 4.0"
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "conclusion"
+    where: "Abstract"
+    marks:
+      - "The low-sodium, low-fat, low-protein RD effectively lowered BP in malignant hypertension patients in 4 weeks, independent of antihypertensive medications."
+    paras:
+      - "The low-sodium, low-fat, low-protein RD effectively lowered BP in malignant hypertension patients in 4 weeks, independent of antihypertensive medications."
+---

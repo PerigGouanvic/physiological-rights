@@ -1,0 +1,38 @@
+---
+sid: "bytyci-2022"
+title: "Prevalence of statin intolerance: a meta-analysis"
+short: "Bytyci et al., 2022"
+authors:
+  - "Ibadete Bytyçi"
+  - "Peter E Penson"
+  - "Dimitri P Mikhailidis"
+  - "Nathan D Wong"
+  - "Adrian V Hernandez"
+  - "Amirhossein Sahebkar"
+  - "Paul D Thompson"
+  - "Mohsen Mazidi"
+  - "Jacek Rysz"
+  - "Daniel Pella"
+  - "Željko Reiner"
+  - "Peter P Toth"
+  - "Maciej Banach"
+container: "European heart journal"
+year: "2022"
+volume: "43"
+issue: "34"
+pages: "3213-3223"
+doi: "10.1093/eurheartj/ehac015"
+pmid: "35169843"
+pmcid: "PMC9757867"
+license: "cc by"
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "results"
+    where: "Abstract, results"
+    marks:
+      - "The prevalence of SI in RCTs was significantly lower compared with cohort studies [4.9%"
+    paras:
+      - "We searched several databases up to 31 May 2021, for studies that reported the prevalence of SI. The primary endpoint was overall prevalence and prevalence according to a range of diagnostic criteria [National Lipid Association (NLA), International Lipid Expert Panel (ILEP), and European Atherosclerosis Society (EAS)] and in different disease settings. The secondary endpoint was to identify possible risk factors for SI. A random-effects model was applied to estimate the overall pooled prevalence. A total of 176 studies [112 randomized controlled trials (RCTs); 64 cohort studies] with 4 143 517 patients were ultimately included in the analysis. The overall prevalence of SI was 9.1% (95% confidence interval 8.0–10%). The prevalence was similar when defined using NLA, ILEP, and EAS criteria [7.0% (6.0–8.0%), 6.7% (5.0–8.0%), 5.9% (4.0–7.0%), respectively]. The prevalence of SI in RCTs was significantly lower compared with cohort studies [4.9% (4.0–6.0%) vs. 17% (14–19%)]. The prevalence of SI in studies including both primary and secondary prevention patients was much higher than when primary or secondary prevention patients were analysed separately [18% (14–21%), 8.2% (6.0–10%), 9.1% (6.0–11%), respectively]. Statin lipid solubility did not affect the prevalence of SI [4.0% (2.0–5.0%) vs. 5.0% (4.0–6.0%)]. Age [odds ratio (OR) 1.33, P = 0.04], female gender (OR 1.47, P = 0.007), Asian and Black race (P < 0.05 for both), obesity (OR 1.30, P = 0.02), diabetes mellitus (OR 1.26, P = 0.02), hypothyroidism (OR 1.37, P = 0.01), chronic liver, and renal failure (P < 0.05 for both) were significantly associated with SI in the meta-regression model. Antiarrhythmic agents, calcium channel blockers, alcohol use, and increased statin dose were also associated with a higher risk of SI."
+---

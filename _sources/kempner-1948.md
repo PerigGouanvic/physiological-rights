@@ -11,9 +11,15 @@ issue: "4"
 pages: "545-577"
 doi: "10.1016/0002-9343(48)90441-0"
 pmid: "18909456"
-note: "No abstract is indexed for this paper; full text not consulted. Kempner's later conduct toward patients was the subject of a 1993 lawsuit, which does not bear on the clinical observations reported here."
-access: "abstract (PubMed)"
-status: "no retraction or correction found (Crossref, Europe PMC, 2026-11-18)"
-verified: "2026-11-18"
+note: "No abstract is indexed for this paper; full text not consulted, cited for its title. Kempner's later conduct toward patients was the subject of a 1993 lawsuit, which does not bear on the clinical observations reported here."
+access: "bibliographic record (PubMed title); full text not consulted"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
 excerpts:
+  - key: "title"
+    where: "Title (PubMed record; full text not consulted)"
+    marks:
+      - "Treatment of hypertensive vascular disease with rice diet."
+    paras:
+      - "Treatment of hypertensive vascular disease with rice diet."
 ---

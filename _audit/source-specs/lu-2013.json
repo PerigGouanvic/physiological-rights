@@ -1,0 +1,31 @@
+{
+ "sid": "lu-2013",
+ "short": "Lu, 2013",
+ "excerpts": [
+  {
+   "key": "synthesis",
+   "where": "Regulation of GSH synthesis",
+   "anchor": "Under physiological conditions GCL is regulated by",
+   "marks": [
+    "The intracellular glutamate concentration is 10-fold higher than the Km value but cysteine concentration approximates the apparent Km value"
+   ]
+  },
+  {
+   "key": "nrf2",
+   "where": "Abstract",
+   "anchor": "GCL subunits and GS are regulated at multiple levels",
+   "marks": [
+    "Key transcription factors that regulate the expression of these genes include NF-E2 related factor 2 (Nrf2)"
+   ],
+   "to": "nuclear factor kappa B (NFκB)."
+  },
+  {
+   "key": "glutathionylation",
+   "where": "Functions of GSH",
+   "anchor": "GSH can be reversibly bound to the",
+   "marks": [
+    "GSH can be reversibly bound to the –SH of protein cysteinyl residues (Prot-SH) by a process called glutathionylation, generating glutathionylated proteins (Prot-SSG), which can either activate or inactivate the protein [18]."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "sid": "cesari-2014",
+ "short": "Cesari et al., 2014",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4112807/",
+ "excerpts": [
+  {
+   "key": "rosenberg",
+   "where": "Introduction",
+   "anchor": "there is probably no decline in structure",
+   "from": "The term “sarcopenia”",
+   "to": "(Rosenberg, 1997).",
+   "marks": [
+    "there is probably no decline in structure and function more dramatic than the decline in lean body mass or muscle mass over the decades of life"
+   ]
+  }
+ ]
+}

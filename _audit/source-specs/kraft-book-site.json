@@ -1,0 +1,22 @@
+{
+ "sid": "kraft-book-site",
+ "short": "Diabetes Epidemic & You (book site)",
+ "title": "Diabetes Epidemic & You (official site of Joseph R. Kraft's book)",
+ "authors": [
+  "Joseph R. Kraft"
+ ],
+ "container": "diabetesepidemicandyou.com",
+ "url": "https://www.diabetesepidemicandyou.com/",
+ "note": "The book's own site quotes the sentence with an ellipsis. The book itself was not consulted.",
+ "excerpts": [
+  {
+   "key": "undiagnosed",
+   "where": "Home page",
+   "anchor": "not identified with diabetes",
+   "to": "are simply Undiagnosed.”",
+   "marks": [
+    "Those with cardiovascular disease not identified with diabetes… are simply Undiagnosed."
+   ]
+  }
+ ]
+}

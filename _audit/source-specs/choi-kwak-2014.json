@@ -1,0 +1,24 @@
+{
+ "sid": "choi-kwak-2014",
+ "short": "Choi et al., 2014",
+ "excerpts": [
+  {
+   "key": "sfn",
+   "where": "NRF2 activators",
+   "anchor": "Accordantly, there are a number of studies showing favorable effects",
+   "marks": [
+    "Sulforaphane (SFN) and phenethyl isothiocyanate, which are abundant constituents of cruciferous plants, are well characterized NRF2 activators"
+   ]
+  },
+  {
+   "key": "others",
+   "where": "NRF2 activators",
+   "anchor": "Similarly, curcumin and bardoxolone methyl",
+   "from": "Similarly, curcumin and bardoxolone methyl",
+   "to": "in this lupus mouse model [125,126].",
+   "marks": [
+    "Similarly, curcumin and bardoxolone methyl attenuated lupus nephritis in this lupus mouse model [125,126]."
+   ]
+  }
+ ]
+}

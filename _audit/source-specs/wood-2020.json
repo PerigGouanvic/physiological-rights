@@ -1,5 +1,41 @@
 {
  "sid": "wood-2020",
  "short": "Wood et al., 2020 (SAMSON)",
- "excerpts": []
+ "title": "N-of-1 Trial of a Statin, Placebo, or No Treatment to Assess Side Effects",
+ "authors": [
+  "Wood FA",
+  "Howard JP",
+  "Finegold JA",
+  "Nowbar AN",
+  "Thompson DM",
+  "Arnold AD",
+  "Rajkumar CA",
+  "Connolly S",
+  "Cegla J",
+  "Stride C",
+  "Sever P",
+  "Norton C",
+  "Thom SAM",
+  "Shun-Shin MJ",
+  "Francis DP"
+ ],
+ "container": "The New England journal of medicine",
+ "year": "2020",
+ "volume": "383",
+ "issue": "22",
+ "pages": "2182-2184",
+ "doi": "10.1056/NEJMc2031173",
+ "pmid": "33196154",
+ "access": "bibliographic record (PubMed title); full text not consulted",
+ "note": "Title only: no abstract is indexed and the full text was not consulted.",
+ "excerpts": [
+  {
+   "key": "title",
+   "where": "Title (PubMed record; full text not consulted)",
+   "anchor": "N-of-1 Trial of a Statin, Placebo, or No Treatment to Assess Side Effects.",
+   "marks": [
+    "N-of-1 Trial of a Statin, Placebo, or No Treatment to Assess Side Effects"
+   ]
+  }
+ ]
 }

@@ -4,7 +4,7 @@ description: Vitamin E is not a molecule but a family of eight compounds. For de
   official science, medicine, and industry have recognised only one member. This reductionism
   has produced inadequate recommendations, potentially harmful supplements, and a
   massive underestimate of actual deficiency.
-last_revised: November 2026
+last_revised: December 2026
 layout: default
 name: Vitamin E (complete family)
 related:
@@ -63,7 +63,7 @@ Here is the tragedy: medicine and industry decided that only the eldest mattered
 
 ### 1922: The Discovery
 
-In December 1922, **Herbert M. Evans** and **Katharine Scott Bishop** at the University of California, Berkeley, published in *Science* their report "On the existence of a hitherto unrecognized dietary factor essential for reproduction." Rats fed an apparently complete diet grew normally but could not reproduce. Only adding wheat germ or lettuce allowed pregnancies to proceed.{% include cite.html id="evans-bishop-1922" %}
+In December 1922, **Herbert M. Evans** and **Katharine Scott Bishop** at the University of California, Berkeley, published in *Science* their report "On the existence of a hitherto unrecognized dietary factor essential for reproduction." Rats fed an apparently complete diet grew normally but could not reproduce. Adding wheat germ or fresh lettuce allowed pregnancies to proceed.{% include cite.html id="evans-bishop-1922" ex="sterility,factor,wheat-germ" %}
 
 ### 1936: Isolation and Naming
 

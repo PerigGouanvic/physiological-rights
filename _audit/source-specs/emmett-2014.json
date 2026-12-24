@@ -1,0 +1,24 @@
+{
+ "sid": "emmett-2014",
+ "short": "Emmett, 2014",
+ "excerpts": [
+  {
+   "key": "cysteine",
+   "where": "The missing step",
+   "anchor": "if cysteine is deficient, then",
+   "marks": [
+    "if cysteine is deficient, then γ-glutamyl cysteine cannot be formed and instead the γ-glutamyl phosphate will autocyclize to become 5-oxoproline"
+   ]
+  },
+  {
+   "key": "glycine",
+   "where": "The γ-glutamyl cycle",
+   "anchor": "a state of glycine deficiency could slow glutathione synthesis",
+   "marks": [
+    "5-oxoprolinruia has been used as a nutritional index of glycine sufficiency"
+   ],
+   "from": "Conceivably, a state",
+   "to": "in these populations (52,53)."
+  }
+ ]
+}

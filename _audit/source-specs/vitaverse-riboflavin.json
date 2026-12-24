@@ -1,0 +1,31 @@
+{
+ "sid": "vitaverse-riboflavin",
+ "short": "Vitaverse",
+ "title": "Riboflavin (Vitamin B2) as the Key to MTHFR Mutations",
+ "authors": [
+  "Vitaverse"
+ ],
+ "container": "vitaverse.co.uk",
+ "url": "https://vitaverse.co.uk/news-notes/267/riboflavin-vitamin-b2-as-the-key-to-mthfr-mutations",
+ "note": "A news note on a supplement retailer's site. Its study summary refers to García-Minguillán et al., 2014, whose abstract restricts the finding to people in the middle and low thirds of plasma folate.",
+ "excerpts": [
+  {
+   "key": "quote",
+   "where": "News note",
+   "anchor": "MTHFR is therefore a riboflavin-dependent enzyme",
+   "from": "MTHFR is therefore",
+   "marks": [
+    "MTHFR is therefore a riboflavin-dependent enzyme, and the less riboflavin available, the less functional it becomes."
+   ]
+  },
+  {
+   "key": "study",
+   "where": "News note",
+   "anchor": "A 2014 study summarises",
+   "until": "These data showed that people with",
+   "marks": [
+    "people with the MTHFR 677CT mutation had high homocysteine levels only if they had low riboflavin levels"
+   ]
+  }
+ ]
+}

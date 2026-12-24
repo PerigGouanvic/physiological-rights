@@ -3,7 +3,7 @@ category: macronutrient
 description: 'The right to an adequate omega-3 status: access to testing (Omega-3 Index)
   and supplementation to correct the chronic omega-6/omega-3 imbalance that characterises
   modern Western diets.'
-last_revised: November 2026
+last_revised: December 2026
 layout: default
 name: Omega-3 (EPA/DHA)
 related:
@@ -99,12 +99,12 @@ Marine microalgae (notably *Schizochytrium*, *Nannochloropsis*, *Isochrysis*, an
 
 **Documented advantages:**
 - **No marine food chain**, hence none of its mercury, PCBs or dioxins; in aquaculture trials, replacing fish oil with algal oil lowers these contaminants in the farmed fish{% include cite.html id="santigosa-2021" ex="contaminants" %}
-- Production of DHA and, depending on the strain, EPA{% include cite.html id="algamega" %}
+- Production of DHA and, depending on the strain, EPA{% include cite.html id="algamega" ex="dha-epa" %}
 - Lower carbon footprint than traditional fish oil, according to the manufacturers' own life-cycle assessments{% include cite.html id="corbion-algaprime" ex="lca" %}
 - Independent of the state of fish stocks
 - Bioavailability of algae DHA **equivalent** to that of fish DHA in a direct comparison with cooked salmon{% include cite.html id="arterburn-2008" ex="abstract" %}
 
-Companies such as **Corbion** (AlgaPrime™ DHA), **DSM-Firmenich**, and **Algamega** already have products on the market, primarily in aquaculture animal feed but increasingly in direct human nutrition.{% include cite.html id="algamega" %}
+Companies such as **Corbion** (AlgaPrime™ DHA), **DSM-Firmenich**, and **Algamega** already have products on the market, primarily in aquaculture animal feed but increasingly in direct human nutrition.{% include cite.html id="algamega" ex="product,softgel" %}
 
 > *"Marine microalgae are the original source of marine long-chain Omega-3s DHA and EPA. By growing marine microalgae via fermentation, we produce AlgaPrime™ DHA, an efficient, clean, and sustainable source of long-chain Omega-3s."* — Corbion{% include cite.html id="corbion-algaprime" ex="claim" %}
 

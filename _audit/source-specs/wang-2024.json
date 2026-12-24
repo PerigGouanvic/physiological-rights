@@ -1,0 +1,31 @@
+{
+ "sid": "wang-2024",
+ "title": "Understanding coenzyme Q",
+ "authors": [
+  "Ying Wang",
+  "Noah Lilienfeldt",
+  "Siegfried Hekimi"
+ ],
+ "container": "Physiological reviews",
+ "year": "2024",
+ "volume": "104",
+ "issue": "4",
+ "pages": "1533-1610",
+ "doi": "10.1152/physrev.00040.2023",
+ "pmid": "38722242",
+ "pmcid": "PMC11495197",
+ "short": "Wang, Lilienfeldt & Hekimi, 2024",
+ "license": "CC BY 4.0",
+ "excerpts": [
+  {
+   "key": "discovery",
+   "where": "Introduction",
+   "anchor": "first isolated it in 1957",
+   "marks": [
+    "Frederick Crane and colleagues (1) at the Enzyme Institute of the University of Wisconsin in Madison first isolated it in 1957 from beef heart mitochondria as a yellow-orange lipophilic substance with redox properties, and it was proposed to function as a coenzyme for mitochondrial electron transfer."
+   ],
+   "from": "Frederick Crane and colleagues",
+   "to": "given the name coenzyme Q."
+  }
+ ]
+}

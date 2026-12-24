@@ -12,8 +12,14 @@ pages: "49-50"
 doi: "10.1111/j.1524-6175.2002.00746.x"
 pmid: "11821639"
 note: "A two-page report in the Journal of Clinical Hypertension; no abstract is indexed and the text was not consulted. Cited for its title only."
-access: "abstract (PubMed)"
-status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-08)"
-verified: "2026-12-08"
+access: "bibliographic record (PubMed title); full text not consulted"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
 excerpts:
+  - key: "title"
+    where: "Title (PubMed record; full text not consulted)"
+    marks:
+      - "ACE inhibitor-associated cough lessened with iron supplementation"
+    paras:
+      - "ACE inhibitor-associated cough lessened with iron supplementation."
 ---

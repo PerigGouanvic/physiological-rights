@@ -1,5 +1,27 @@
 {
  "sid": "rhee-2006",
  "short": "Rhee, 2006",
- "excerpts": []
+ "title": "Cell signaling. H2O2, a necessary evil for cell signaling",
+ "authors": [
+  "Rhee SG"
+ ],
+ "container": "Science (New York, N.Y.)",
+ "year": "2006",
+ "volume": "312",
+ "issue": "5782",
+ "pages": "1882-3",
+ "doi": "10.1126/science.1130481",
+ "pmid": "16809515",
+ "access": "bibliographic record (PubMed title); full text not consulted",
+ "note": "Title only: no abstract is indexed and the full text was not consulted.",
+ "excerpts": [
+  {
+   "key": "title",
+   "where": "Title (PubMed record; full text not consulted)",
+   "anchor": "Cell signaling. H2O2, a necessary evil for cell signaling.",
+   "marks": [
+    "Cell signaling. H2O2, a necessary evil for cell signaling."
+   ]
+  }
+ ]
 }

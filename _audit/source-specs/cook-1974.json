@@ -1,7 +1,30 @@
 {
  "sid": "cook-1974",
  "short": "Cook et al., 1974",
+ "title": "Serum ferritin as a measure of iron stores in normal subjects",
+ "authors": [
+  "Cook JD",
+  "Lipschitz DA",
+  "Miles LE",
+  "Finch CA"
+ ],
  "container": "American Journal of Clinical Nutrition",
- "note": "No abstract indexed; full text not consulted.",
- "excerpts": []
+ "year": "1974",
+ "volume": "27",
+ "issue": "7",
+ "pages": "681-7",
+ "doi": "10.1093/ajcn/27.7.681",
+ "pmid": "4472911",
+ "note": "Title only: no abstract is indexed and the full text was not consulted.",
+ "access": "bibliographic record (PubMed title); full text not consulted",
+ "excerpts": [
+  {
+   "key": "title",
+   "where": "Title (PubMed record; full text not consulted)",
+   "anchor": "Serum ferritin as a measure of iron stores in normal subjects.",
+   "marks": [
+    "Serum ferritin as a measure of iron stores in normal subjects"
+   ]
+  }
+ ]
 }

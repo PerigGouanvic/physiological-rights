@@ -1,0 +1,37 @@
+---
+sid: "st-pierre-2006"
+title: "Suppression of reactive oxygen species and neurodegeneration by the PGC-1 transcriptional coactivators"
+short: "St-Pierre et al., 2006"
+authors:
+  - "Julie St-Pierre"
+  - "Stavit Drori"
+  - "Marc Uldry"
+  - "Jessica M Silvaggi"
+  - "James Rhee"
+  - "Sibylle Jäger"
+  - "Christoph Handschin"
+  - "Kangni Zheng"
+  - "Jiandie Lin"
+  - "Wenli Yang"
+  - "David K Simon"
+  - "Robert Bachoo"
+  - "Bruce M Spiegelman"
+container: "Cell"
+year: "2006"
+volume: "127"
+issue: "2"
+pages: "397-408"
+doi: "10.1016/j.cell.2006.09.024"
+pmid: "17055439"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "PPARgamma coactivator 1alpha (PGC-1alpha) is a potent stimulator of mitochondrial biogenesis and respiration."
+      - "PGC-1alpha is required for the induction of many ROS-detoxifying enzymes, including GPx1 and SOD2"
+    paras:
+      - "PPARgamma coactivator 1alpha (PGC-1alpha) is a potent stimulator of mitochondrial biogenesis and respiration. Since the mitochondrial electron transport chain is the main producer of reactive oxygen species (ROS) in most cells, we examined the effect of PGC-1alpha on the metabolism of ROS. PGC-1alpha is coinduced with several key ROS-detoxifying enzymes upon treatment of cells with an oxidative stressor; studies with RNAi or null cells indicate that PGC-1alpha is required for the induction of many ROS-detoxifying enzymes, including GPx1 and SOD2. PGC-1alpha null mice are much more sensitive to the neurodegenerative effects of MPTP and kainic acid, oxidative stressors affecting the substantia nigra and hippocampus, respectively. Increasing PGC-1alpha levels dramatically protects neural cells in culture from oxidative-stressor-mediated death. These studies reveal that PGC-1alpha is a broad and powerful regulator of ROS metabolism, providing a potential target for the therapeutic manipulation of these important endogenous toxins."
+---

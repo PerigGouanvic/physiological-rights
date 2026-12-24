@@ -10,6 +10,7 @@ tags:
   - doubly-labelled-water
 date: 2026-09-09
 description: "Validation studies of dietary self-report against doubly labelled water show that participants under-report energy intake, by 15% with a single 24-hour recall and 28% with a food-frequency questionnaire in a pooled analysis. Freedman and colleagues at the National Cancer Institute have documented that no known self-report dietary instrument is unbiased. NHANES uses the very method whose bias is best documented, and nutrient adequacy of populations is estimated on it."
+last_revised: December 2026
 ---
 
 # Did you know…
@@ -20,9 +21,9 @@ description: "Validation studies of dietary self-report against doubly labelled 
 
 Freedman and colleagues at the National Cancer Institute have anchored the field of dietary measurement-error research across multiple publications from 2011 onward. Their conclusion is direct:
 
-> *"Evidence has accumulated that neither 24-hour recalls nor multiple-day food records are unbiased instruments, and no known self-report instrument is truly unbiased."*
+> *"Evidence has accumulated that neither 24-hour recalls nor multiple-day food records are unbiased instruments [...] However, no known self-report instrument is truly unbiased."*{% include cite.html id="nci-measurement-error-primer" ex="bias" %}
 >
-> — Freedman et al., National Cancer Institute methodological reviews (2011-2015)
+> — National Cancer Institute, primer on measurement error, citing Kipnis, Prentice, Freedman and colleagues
 
 In a validation of an online recall in ninety-eight UK adults against doubly labelled water:
 

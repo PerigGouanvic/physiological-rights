@@ -1,5 +1,44 @@
 {
  "sid": "prado-2024",
  "short": "Prado et al., 2024",
- "excerpts": []
+ "title": "Muscle matters: the effects of medically induced weight loss on skeletal muscle",
+ "authors": [
+  "Prado CM",
+  "Phillips SM",
+  "Gonzalez MC",
+  "Heymsfield SB"
+ ],
+ "container": "The lancet. Diabetes & endocrinology",
+ "year": "2024",
+ "volume": "12",
+ "issue": "11",
+ "pages": "785-787",
+ "doi": "10.1016/S2213-8587(24)00272-9",
+ "pmid": "39265590",
+ "access": "full text (accepted manuscript, University of Alberta repository)",
+ "url": "https://doi.org/10.7939/r3-8yct-pk81",
+ "license": "CC BY-NC-ND 4.0",
+ "note": "Commentary. Excerpts are from the authors' accepted manuscript.",
+ "excerpts": [
+  {
+   "key": "strategies",
+   "where": "Accepted manuscript",
+   "anchor": "Drug-induced weight loss without",
+   "marks": [
+    "Drug-induced weight loss without concurrent strategies to prevent substantial muscle loss can lead to, or exacerbate, sarcopenic obesity across the ages."
+   ],
+   "from": "Drug-induced weight loss without",
+   "to": "obesity across the ages."
+  },
+  {
+   "key": "summary",
+   "where": "Accepted manuscript, summary",
+   "anchor": "These highly effective medications should be used",
+   "marks": [
+    "This can be accomplished with concurrent nutrition and exercise interventions."
+   ],
+   "from": "These highly effective medications",
+   "to": "concurrent nutrition and exercise interventions."
+  }
+ ]
 }

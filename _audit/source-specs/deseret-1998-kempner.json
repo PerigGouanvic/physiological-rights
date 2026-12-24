@@ -1,0 +1,31 @@
+{
+ "sid": "deseret-1998-kempner",
+ "short": "Deseret News, 1998",
+ "title": "Settlement reached in suit involving rice diet dietitian",
+ "authors": [
+  "Deseret News"
+ ],
+ "container": "Deseret News",
+ "year": "1998",
+ "note": "News report of the settlement. It reports allegations made in a civil suit.",
+ "excerpts": [
+  {
+   "key": "lawsuit",
+   "where": "News report, 6 March 1998",
+   "anchor": "Lawyers say they have reached a settlement",
+   "from": "Lawyers say",
+   "marks": [
+    "a lawsuit that accused the late founder of the acclaimed rice diet"
+   ]
+  },
+  {
+   "key": "filed",
+   "where": "News report, 6 March 1998",
+   "anchor": "when the lawsuit was filed in 1993",
+   "from": "Ryan alleged",
+   "marks": [
+    "Ryan alleged she spent nearly half her life under the complete domination of Kempner, a Duke physician and internationally known nutritionist who was 90 when the lawsuit was filed in 1993."
+   ]
+  }
+ ]
+}

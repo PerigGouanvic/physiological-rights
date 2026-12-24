@@ -1,5 +1,29 @@
 {
  "sid": "yalow-1960",
  "short": "Yalow & Berson, 1960",
- "excerpts": []
+ "title": "Immunoassay of endogenous plasma insulin in man",
+ "authors": [
+  "YALOW RS",
+  "BERSON SA"
+ ],
+ "container": "The Journal of clinical investigation",
+ "year": "1960",
+ "volume": "39",
+ "issue": "7",
+ "pages": "1157-75",
+ "doi": "10.1172/JCI104130",
+ "pmid": "13846364",
+ "access": "full text (scanned PDF, JCI); excerpts are OCR",
+ "url": "https://www.jci.org/articles/view/104130",
+ "excerpts": [
+  {
+   "key": "summary",
+   "where": "Summary and conclusion, item 1",
+   "anchor": "An immunoassay for plasma insulin in man",
+   "marks": [
+    "An immunoassay for plasma insulin in man is presented, based on the reaction of human insulin, competing with beef insulin-I'31, with insulin-binding antibodies in the sera of guinea pigs immunized with beef insulin."
+   ],
+   "to": "plasma."
+  }
+ ]
 }

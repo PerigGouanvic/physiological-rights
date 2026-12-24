@@ -14,8 +14,15 @@ issue: "1"
 pages: "220-1"
 doi: "10.1016/0006-3002(57)90457-2"
 pmid: "13445756"
-access: "abstract (PubMed)"
-status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
-verified: "2026-12-02"
+note: "Title only: no abstract is indexed and the full text was not consulted."
+access: "bibliographic record (PubMed title); full text not consulted"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
 excerpts:
+  - key: "title"
+    where: "Title (PubMed record; full text not consulted)"
+    marks:
+      - "Isolation of a quinone from beef heart mitochondria."
+    paras:
+      - "Isolation of a quinone from beef heart mitochondria."
 ---

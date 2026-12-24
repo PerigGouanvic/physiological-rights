@@ -1,0 +1,36 @@
+---
+sid: "medow-2019"
+title: "The Benefits of Oral Rehydration on Orthostatic Intolerance in Children with Postural Tachycardia Syndrome"
+short: "Medow et al., 2019"
+authors:
+  - "Marvin S Medow"
+  - "Kenneth Guber"
+  - "Shilpan Chokshi"
+  - "Courtney Terilli"
+  - "Paul Visintainer"
+  - "Julian M Stewart"
+container: "The Journal of pediatrics"
+year: "2019"
+volume: "214"
+pages: "96-102"
+doi: "10.1016/j.jpeds.2019.07.041"
+pmid: "31405524"
+pmcid: "PMC6815702"
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "subjects with POTS experienced a significant improvement in orthostatic tolerance following both saline"
+    paras:
+      - "Objective:"
+      - "To evaluate whether equal volumes of oral rehydration solution (ORS) or intravenous saline provide similar improvements in cardiovascular status during controlled orthostatic challenge when administered to patients with postural tachycardia syndrome (POTS) with orthostatic intolerance."
+      - "Study design:"
+      - "We studied the neurovascular response to fluid loading during orthostatic stress using lower body negative pressure (LBNP) in 10 subjects with POTS with OI and 15 controls, and on subsequent days before, and 1 hour after intravenous saline or ingestion of ORS."
+      - "Results:"
+      - "Subjects with POTS exhibited reduced tolerance (P < .0001) to LBNP compared with controls (Orthostatic Index of 35,715±3,469 vs. 93,980±7,977, respectively). In POTS, following ORS but not saline, cerebral blood flow velocity (CBFv) was significantly higher than no treatment (p<0.0005) at −45 mmHg. Although fluid loading did not confer any advantage in controls, subjects with POTS experienced a significant improvement in orthostatic tolerance following both saline (100±9.7 vs. 134.5±17.4, p<0.05) and OR S (100±9.7 vs. 155.6±15.7, p<0.001) when evaluated by normalized orthostatic index (p<0.001, compared with untreated baseline)."
+      - "Conclusion:"
+      - "Maintenance of CBFv may have resulted in improved short-term orthostatic tolerance exhibited by POTS subjects following ORS administration. ORS is a convenient, safe and effective therapy for short-term relief of OI."
+---

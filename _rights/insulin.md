@@ -34,7 +34,7 @@ Insulin is the master anabolic hormone of the human body. It gates the entry of 
 
 For a hormone with this reach, medical routine measures insulin astonishingly little. A person can accumulate a full complement of insulin-resistance markers over twenty years, be treated in parallel for hypertension, high triglycerides, and abdominal weight, and never have their insulin measured once. The variable at the centre of the pathology is, in the ordinary clinical encounter, invisible.
 
-This is not a knowledge gap in the research literature. Kraft published in **1975**. Reaven named the syndrome in **1988**{% include cite.html id="reaven-1988" ex="abstract" %}. DeFronzo formalised the clamp technique in **1979**{% include cite.html id="defronzo-1979" ex="abstract" %} and gave the ADA's Lilly Lecture on the pathogenesis of type 2 diabetes in **1987**{% include cite.html id="defronzo-1988" %}. The mechanistic work of Shulman and Petersen at Yale on intramyocellular lipid and mitochondrial dysfunction dates from the late 1990s. The pathophysiology has been mapped in detail for four decades. What has not caught up is the clinic.
+This is not a knowledge gap in the research literature. Kraft published in **1975**. Reaven named the syndrome in **1988**{% include cite.html id="reaven-1988" ex="abstract" %}. DeFronzo formalised the clamp technique in **1979**{% include cite.html id="defronzo-1979" ex="abstract" %} and gave the ADA's Lilly Lecture on the pathogenesis of type 2 diabetes in **1987**{% include cite.html id="defronzo-1988" ex="title" %}. The mechanistic work of Shulman and Petersen at Yale on intramyocellular lipid and mitochondrial dysfunction dates from the late 1990s. The pathophysiology has been mapped in detail for four decades. What has not caught up is the clinic.
 
 ---
 
@@ -46,7 +46,7 @@ The finding is blunt: in a re-analysis of his data of which Kraft is a co-author
 
 **Gerald M. Reaven** (1928–2018), of Stanford, delivered the **Banting Lecture** in **1988** and introduced the concept of **Syndrome X**: the clustering of insulin resistance, compensatory hyperinsulinemia, glucose intolerance, elevated VLDL triglycerides, reduced HDL cholesterol, and hypertension{% include cite.html id="reaven-1988" ex="abstract" %}. He argued, correctly and decades ahead of guidelines, that these were not five diseases but one, and that insulin resistance was the shared upstream driver.
 
-**Ralph A. DeFronzo**, of the University of Texas Health Science Center at San Antonio, developed the **hyperinsulinemic-euglycemic clamp** in **1979**{% include cite.html id="defronzo-1979" ex="abstract" %}, still the gold standard for quantifying insulin sensitivity in research. His Lilly Lecture, published in 1988 as *"Lilly Lecture 1987: The Triumvirate: β-Cell, Muscle, Liver. A Collusion Responsible for NIDDM"*, laid out the three-organ pathophysiology that remains foundational{% include cite.html id="defronzo-1988" %} ; his Banting Lecture, twenty years later, extended it to eight{% include cite.html id="defronzo-2009" %}.
+**Ralph A. DeFronzo**, of the University of Texas Health Science Center at San Antonio, developed the **hyperinsulinemic-euglycemic clamp** in **1979**{% include cite.html id="defronzo-1979" ex="abstract" %}, still the gold standard for quantifying insulin sensitivity in research. His Lilly Lecture, published in 1988 as *"Lilly Lecture 1987: The Triumvirate: β-Cell, Muscle, Liver. A Collusion Responsible for NIDDM"*, laid out the three-organ pathophysiology that remains foundational{% include cite.html id="defronzo-1988" ex="title" %}{% include cite.html id="defronzo-2009" ex="triumvirate" %} ; his Banting Lecture, twenty years later, extended it to eight{% include cite.html id="defronzo-2009" ex="octet" %}.
 
 **Gerald I. Shulman** and **Kitt F. Petersen**, at Yale, produced from the late 1990s onward the mechanistic account of muscle insulin resistance in terms of intramyocellular lipid accumulation and mitochondrial dysfunction, using magnetic resonance spectroscopy to see inside human muscle in vivo. In the elderly, insulin resistance went with more fat in muscle and liver and about 40 % less mitochondrial activity{% include cite.html id="petersen-2003" ex="abstract" %} ; in lean insulin-resistant offspring of diabetic patients, with about 80 % more intramyocellular lipid and 30 % less mitochondrial phosphorylation{% include cite.html id="petersen-2004" ex="abstract" %}. Their authors presented both as support for the hypothesis of a mitochondrial contribution.
 
@@ -136,7 +136,7 @@ This is a critical parallel of *[Behind Every Test, an Industry](/critique/behin
 
 ## The measurement exists, and the obstacle is not technical
 
-Insulin is measured by enzyme-linked immunosorbent assay (ELISA), a mature laboratory technique available in essentially every clinical biochemistry laboratory in the world. The first immunoassay of insulin in man, a radioimmunoassay, dates from 1960{% include cite.html id="yalow-1960" %}. What is missing is harmonisation: an American Diabetes Association workgroup found that commercial methods still disagree with one another, by a median of 24 %, and that a common reference preparation did not correct it{% include cite.html id="marcovina-2007" ex="abstract" %}.
+Insulin is measured by enzyme-linked immunosorbent assay (ELISA), a mature laboratory technique available in essentially every clinical biochemistry laboratory in the world. The first immunoassay of insulin in man, a radioimmunoassay, dates from 1960{% include cite.html id="yalow-1960" ex="summary" %}. What is missing is harmonisation: an American Diabetes Association workgroup found that commercial methods still disagree with one another, by a median of 24 %, and that a common reference preparation did not correct it{% include cite.html id="marcovina-2007" ex="abstract" %}.
 
 **Dried blood spot (DBS)** collection, in use since the 1960s for newborn screening (the Guthrie test for phenylketonuria, congenital hypothyroidism, and other conditions), has been validated for insulin: in a study that went on to test some 13 000 children, agreement between paired blood spots and serum was 0.90, and the insulin in the spots was stable for a week at 30 °C{% include cite.html id="martin-2012" ex="abstract" %}. **Capillary micro-sampling devices** (Tasso, Mitra, and their generation) are already in use in telemedicine for a range of analytes and could be adapted to insulin with no fundamental technical innovation required.
 
@@ -195,10 +195,10 @@ Naming a pathology whose central variable is not measured is possible in medicin
 ## Timeline
 
 - **1922** — Banting, Best, Macleod, Collip: isolation of insulin, University of Toronto.
-- **1960** — Rosalyn Yalow and Solomon Berson: radioimmunoassay for insulin in man{% include cite.html id="yalow-1960" %} (Nobel Prize to Yalow, 1977).
+- **1960** — Rosalyn Yalow and Solomon Berson: radioimmunoassay for insulin in man{% include cite.html id="yalow-1960" ex="summary" %} (Nobel Prize to Yalow, 1977).
 - **1975** — Joseph R. Kraft: first publications on the five-pattern OGTT with insulin.
 - **1979** — Ralph DeFronzo: hyperinsulinemic-euglycemic clamp technique{% include cite.html id="defronzo-1979" ex="abstract" %}.
-- **1987**: Ralph DeFronzo, Lilly Lecture, "The Triumvirate"{% include cite.html id="defronzo-1988" %}.
+- **1987**: Ralph DeFronzo, Lilly Lecture, "The Triumvirate"{% include cite.html id="defronzo-1988" ex="title" %}.
 - **1988** — Gerald Reaven: Banting Lecture, introduction of Syndrome X{% include cite.html id="reaven-1988" ex="abstract" %}.
 - **Late 1990s** — Shulman and Petersen at Yale: MR spectroscopy work on intramyocellular lipid and mitochondrial dysfunction.
 - **2000** — CESCR General Comment 14 on the right to health.

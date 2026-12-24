@@ -1,5 +1,40 @@
 {
  "sid": "defronzo-2009",
  "short": "DeFronzo, 2009 (Banting Lecture)",
- "excerpts": []
+ "title": "Banting Lecture. From the triumvirate to the ominous octet: a new paradigm for the treatment of type 2 diabetes mellitus",
+ "authors": [
+  "Defronzo RA"
+ ],
+ "container": "Diabetes",
+ "year": "2009",
+ "volume": "58",
+ "issue": "4",
+ "pages": "773-95",
+ "doi": "10.2337/db09-9028",
+ "pmid": "19336687",
+ "access": "full text (PMC open access dataset)",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2661582/",
+ "pmcid": "PMC2661582",
+ "excerpts": [
+  {
+   "key": "octet",
+   "where": "Abstract",
+   "anchor": "core pathophysiologic defects in type 2 diabetes",
+   "marks": [
+    "Collectively, these eight players comprise the ominous octet"
+   ],
+   "to": "all play important roles in the development of glucose intolerance in type 2 diabetic individuals. Collectively, these eight players comprise the ominous octet",
+   "from": "Insulin resistance in muscle and liver"
+  },
+  {
+   "key": "triumvirate",
+   "where": "Natural history of type 2 diabetes",
+   "anchor": "Collectively, the insulin resistance in muscle and liver",
+   "marks": [
+    "Collectively, the insulin resistance in muscle and liver and β-cell failure have been referred to as the triumvirate (1) (Fig. 1)."
+   ],
+   "from": "Collectively, the insulin resistance in muscle and liver",
+   "to": "(Fig. 1)."
+  }
+ ]
 }

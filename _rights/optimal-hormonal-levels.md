@@ -152,7 +152,7 @@ The test that is offered, when a test is offered at all, is a single morning cor
 
 Chronic prescription of exogenous corticosteroids (inhaled for asthma, topical for skin conditions, oral for autoimmune conditions) suppresses the HPA axis to a degree that is systematically under-monitored: a meta-analysis of 74 studies found no form, dose or duration for which adrenal insufficiency can be excluded with certainty{% include cite.html id="broersen-2015" ex="abstract" %}. The tapering protocols are known ; the monitoring during and after chronic use is patchy.
 
-Hans Selye at McGill University, in the 1936 *Nature* paper that introduced the concept of the general adaptation syndrome{% include cite.html id="selye-1936" %} and in the subsequent monograph *The Stress of Life* (1956), placed the HPA response at the centre of physiological adaptation to chronic environmental demand. His framework anticipated the very middle band that current endocrinology has no diagnostic category for. Nine decades later, the biochemical infrastructure to characterise the middle band exists and is not deployed.
+Hans Selye at McGill University, in the 1936 *Nature* paper that introduced the concept of the general adaptation syndrome{% include cite.html id="selye-1936" ex="title" %}{% include cite.html id="elsenbruch-2017" ex="nature" %} and in the subsequent monograph *The Stress of Life* (1956), placed the HPA response at the centre of physiological adaptation to chronic environmental demand. His framework anticipated the very middle band that current endocrinology has no diagnostic category for. Nine decades later, the biochemical infrastructure to characterise the middle band exists and is not deployed.
 
 ### What medicine does not do at all
 

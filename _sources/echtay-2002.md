@@ -1,0 +1,36 @@
+---
+sid: "echtay-2002"
+title: "Superoxide activates mitochondrial uncoupling proteins"
+short: "Echtay et al., 2002"
+authors:
+  - "Karim S Echtay"
+  - "Damien Roussel"
+  - "Julie St-Pierre"
+  - "Mika B Jekabsons"
+  - "Susana Cadenas"
+  - "Jeff A Stuart"
+  - "James A Harper"
+  - "Stephen J Roebuck"
+  - "Alastair Morrison"
+  - "Susan Pickering"
+  - "John C Clapham"
+  - "Martin D Brand"
+container: "Nature"
+year: "2002"
+volume: "415"
+issue: "6867"
+pages: "96-99"
+doi: "10.1038/415096a"
+pmid: "11780125"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "superoxide increases mitochondrial proton conductance through effects on UCP1, UCP2 and UCP3"
+      - "Mild uncoupling would, however, decrease the mitochondrial production of reactive oxygen species"
+    paras:
+      - "Uncoupling protein 1 (UCP1) diverts energy from ATP synthesis to thermogenesis in the mitochondria of brown adipose tissue by catalysing a regulated leak of protons across the inner membrane. The functions of its homologues, UCP2 and UCP3, in other tissues are debated. UCP2 and UCP3 are present at much lower abundance than UCP1, and the uncoupling with which they are associated is not significantly thermogenic. Mild uncoupling would, however, decrease the mitochondrial production of reactive oxygen species, which are important mediators of oxidative damage. Here we show that superoxide increases mitochondrial proton conductance through effects on UCP1, UCP2 and UCP3. Superoxide-induced uncoupling requires fatty acids and is inhibited by purine nucleotides. It correlates with the tissue expression of UCPs, appears in mitochondria from yeast expressing UCP1, and is absent in skeletal muscle mitochondria from UCP3 knockout mice. Our findings indicate that the interaction of superoxide with UCPs may be a mechanism for decreasing the concentrations of reactive oxygen species inside mitochondria."
+---

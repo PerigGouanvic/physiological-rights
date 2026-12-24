@@ -14,8 +14,23 @@ issue: "11"
 pages: "785-787"
 doi: "10.1016/S2213-8587(24)00272-9"
 pmid: "39265590"
-access: "abstract (PubMed)"
-status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
-verified: "2026-12-02"
+url: "https://doi.org/10.7939/r3-8yct-pk81"
+license: "CC BY-NC-ND 4.0"
+note: "Commentary. Excerpts are from the authors' accepted manuscript."
+access: "full text (accepted manuscript, University of Alberta repository)"
+status: "web source; no retraction registry applies"
+verified: "2026-12-23"
 excerpts:
+  - key: "strategies"
+    where: "Accepted manuscript"
+    marks:
+      - "Drug-induced weight loss without concurrent strategies to prevent substantial muscle loss can lead to, or exacerbate, sarcopenic obesity across the ages."
+    paras:
+      - "Drug-induced weight loss without concurrent strategies to prevent substantial muscle loss can lead to, or exacerbate, sarcopenic obesity across the ages."
+  - key: "summary"
+    where: "Accepted manuscript, summary"
+    marks:
+      - "This can be accomplished with concurrent nutrition and exercise interventions."
+    paras:
+      - "These highly effective medications should be used strategically, in a multimodal approach to improve the quality of weight loss by optimizing body composition. This can be accomplished with concurrent nutrition and exercise interventions."
 ---

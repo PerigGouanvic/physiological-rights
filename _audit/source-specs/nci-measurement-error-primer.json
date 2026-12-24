@@ -1,0 +1,23 @@
+{
+ "sid": "nci-measurement-error-primer",
+ "short": "NCI primer on measurement error",
+ "title": "Measurement Error: Impact on Nutrition Research and Adjustment for its Effects",
+ "authors": [
+  "National Cancer Institute, Division of Cancer Prevention"
+ ],
+ "container": "prevention.cancer.gov",
+ "url": "https://prevention.cancer.gov/tools-resources/measurement-error-impact-nutrition-research-and-adjustment-its-effects",
+ "excerpts": [
+  {
+   "key": "bias",
+   "where": "Measurement error in self-report instruments",
+   "anchor": "Evidence has accumulated that neither",
+   "from": "Evidence has accumulated",
+   "to": "no known self-report instrument is truly unbiased.",
+   "marks": [
+    "Evidence has accumulated that neither 24-hour recalls nor multiple-day food records are unbiased instruments",
+    "However, no known self-report instrument is truly unbiased."
+   ]
+  }
+ ]
+}

@@ -1,5 +1,27 @@
 {
  "sid": "englard-seifter-1986",
  "short": "Englard & Seifter, 1986",
- "excerpts": []
+ "title": "The biochemical functions of ascorbic acid",
+ "authors": [
+  "Englard S",
+  "Seifter S"
+ ],
+ "container": "Annual review of nutrition",
+ "year": "1986",
+ "volume": "6",
+ "pages": "365-406",
+ "doi": "10.1146/annurev.nu.06.070186.002053",
+ "pmid": "3015170",
+ "access": "bibliographic record (PubMed title); full text not consulted",
+ "note": "Title only: no abstract is indexed and the full text was not consulted.",
+ "excerpts": [
+  {
+   "key": "title",
+   "where": "Title (PubMed record; full text not consulted)",
+   "anchor": "The biochemical functions of ascorbic acid.",
+   "marks": [
+    "The biochemical functions of ascorbic acid."
+   ]
+  }
+ ]
 }

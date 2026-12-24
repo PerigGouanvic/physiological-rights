@@ -1,0 +1,16 @@
+{
+ "sid": "coskun-2026",
+ "short": "Coskun et al., 2026",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12990796/",
+ "excerpts": [
+  {
+   "key": "results",
+   "where": "Abstract",
+   "anchor": "The most frequent deficiencies were severe vitamin D deficiency",
+   "to": "selenium deficiency (34.1%).",
+   "marks": [
+    "severe vitamin D deficiency (25[OH]D <10 ng/mL; 42.4%) and selenium deficiency (34.1%)"
+   ]
+  }
+ ]
+}

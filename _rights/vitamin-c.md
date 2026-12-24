@@ -43,7 +43,7 @@ A consequence that recurs across tissues: a person can carry a "normal" serum as
 
 ## The biochemical catalogue
 
-The following inventory lists the enzymes and processes in which vitamin C participates as cofactor, cosubstrate, or regenerator. The cofactor roles are established biochemistry{% include cite.html id="englard-seifter-1986" %}; how far a given deficit slows a given enzyme in the body is less so, and is noted where it was measured. What is unusual is to see them all in one place, because the picture they draw of what a vitamin-C-sufficient body can do is unfamiliar even to those who prescribe its deficit.
+The following inventory lists the enzymes and processes in which vitamin C participates as cofactor, cosubstrate, or regenerator. The cofactor roles are established biochemistry{% include cite.html id="englard-seifter-1986" ex="title" %}{% include cite.html id="carr-maggini-2017" ex="abstract" %}; how far a given deficit slows a given enzyme in the body is less so, and is noted where it was measured. What is unusual is to see them all in one place, because the picture they draw of what a vitamin-C-sufficient body can do is unfamiliar even to those who prescribe its deficit.
 
 ### Family 1. Iron(II) / 2-oxoglutarate-dependent dioxygenases
 
