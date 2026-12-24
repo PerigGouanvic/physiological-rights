@@ -4,7 +4,7 @@ title: FAQ
 description: "An index of the questions readers arrive with, each answered briefly in the resource's own voice and then handed off to the pages that develop the point in depth."
 permalink: /faq/
 status: published
-last_revised: "July 2026"
+last_revised: December 2026
 ---
 
 # Frequently Asked Questions
@@ -134,11 +134,11 @@ The argument this resource makes is that it can, and that the failure to prosecu
 
 This resource speaks for the people who come back from the doctor with "Your results are normal", "Everything came back fine" or "Your levels are within range", and who know that something is still wrong. Gathered together, they could have written it themselves. They are not gathered, and someone had to begin. AI made it possible for one person to do what would otherwise have taken a team several months: Perig Gouanvic sets the ideas, the arguments and the editorial positions, and Claude, Anthropic's model, does much of the drafting under those constraints. Contributions are welcome. The hope is that as readers and collaborators arrive, the text will take a more human form.
 
-Trust does not rest on that account. It rests on sources that anyone can check. Each cited work has a source record that opens from the page: it states what was actually read (the full text, or only the abstract), quotes the passage the page relies on, highlights its key sentence, and adds a note of context where one is needed. For published studies, it also states whether the work has been retracted or corrected, as checked against Crossref and Europe PMC. On 18 December 2026 the site held 713 source records, 893 verbatim excerpts and about 1,700 citation calls; 155 sources had been read in full text and 560 at the abstract only.
+Trust does not rest on that account. It rests on sources that anyone can check. Each cited work has a source record that opens from the page: it states what was actually read (the full text, or only the abstract), quotes the passage the page relies on, highlights its key sentence, and adds a note of context where one is needed. For published studies, it also states whether the work has been retracted or corrected, as checked against Crossref and Europe PMC. On 23 December 2026 the site held about 1,220 source records, 1,650 verbatim excerpts and 2,570 citation calls; 480 records quote the full text and about 720 the abstract only.
 
 The audit found real errors and corrected them. On the iron page, 10 of 15 PubMed links pointed to the wrong article.
 
-The audit is not finished. The Rights pages and the "Did you know" entries open their sources. Eleven editorials, eight definitions and eight critique pages do not yet: their figures and legal quotations have been checked, some only by spot reading, but a reader cannot yet verify them from the page.
+The audit is not finished. Every Rights page, critique, editorial and definition, and every "Did you know" entry, now opens sources, but not every sentence has one yet, and a list of passages that their source supports only in part is still being worked through.
 
 - [About this project](/about/)
 - [The GitHub repository](https://github.com/PerigGouanvic/physiological-rights)

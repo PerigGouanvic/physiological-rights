@@ -5,7 +5,7 @@ Trois chantiers tournent en parallèle. Ils se sont entremêlés, d'où l'impres
 | Chantier | Quoi | Où sont les questions | État |
 |---|---|---|---|
 | **1. Révision du site** | Architecture des pages, fusions, déclarations, style | `notes/revision/QUESTIONNAIRE.md` | Blocs A, B, C tranchés et presque tous appliqués. Blocs D à I à ouvrir. |
-| **2. Vérification des sources** | Chaque affirmation ouvre sa source ; erreurs corrigées | `_audit/verification/` (un dossier par page) | Passe de Claude terminée le 2 décembre. **82 décisions t'attendent, aucune tranchée.** 27 pages sans sources. |
+| **2. Vérification des sources** | Chaque affirmation ouvre sa source ; erreurs corrigées | `_audit/verification/` (un dossier par page) | Toutes les pages ont leurs sources depuis le 23 décembre. **22 décisions t'attendent, plus une liste de documents : `_audit/verification/DECISIONS-2026-12-23.md`.** |
 | **3. Chantiers annexes** | Glossaire des concentrations, KB, dossiers juridiques | divers, voir plus bas | En attente, pas urgents. |
 
 ---
@@ -49,11 +49,14 @@ Trois chantiers tournent en parallèle. Ils se sont entremêlés, d'où l'impres
 ## Chantier 2. Vérification des sources
 
 ### Ce qui est fait (19 novembre au 2 décembre, par Claude)
-- Toutes les fiches Rights, les 25 *Did you know*, les recopies et les pages de critique ont leurs sources en pop-up : 713 fiches de sources, 893 extraits, 1 727 appels de citation.
+- Toutes les fiches Rights, les 25 *Did you know*, les recopies et les pages de critique ont leurs sources en pop-up : 713 fiches de sources, 893 extraits, 1 727 appels de citation. Le 23 décembre au soir : 1 223 fiches, 1 647 extraits, environ 2 570 appels, et plus aucune page de fond sans source.
 - Erreurs corrigées directement dans chaque page, listées dans la section « Corrigé directement » de chaque dossier. **Elles sont en ligne mais tu ne les as pas validées.**
 - Contrôle de tous les liens PubMed du site (fer : 10 sur 15 faux, corrigés).
 
-### Ce qui t'attend : 82 décisions, aucune tranchée
+### Ce qui t'attend
+La liste à jour est `_audit/verification/DECISIONS-2026-12-23.md`. Le tableau ci-dessous est l'ancien ordre des 82 décisions, gardé pour retrouver les dossiers.
+
+### Ancien ordre : 82 décisions
 Ordre proposé par le brief du 10 décembre (`_audit/verification/BRIEF-VALIDATION.md`), un dossier par séance :
 
 | Ordre | Dossier | Page | Décisions |

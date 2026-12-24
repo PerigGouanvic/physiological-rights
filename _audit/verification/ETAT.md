@@ -1,6 +1,6 @@
 # État du chantier de vérification (mis à jour 2026-11-19, 7h45)
 
-**Bilan le plus récent (fiches, pages, décisions) : `BILAN-2026-12-23.md`.**
+**À lire en premier : `DECISIONS-2026-12-23.md` (ce qui attend Perig), puis `BILAN-2026-12-23.md` (section 8, état du soir). Rapports détaillés : `rapports-2026-12-23/`.**
 
 ## Fait (sources en pop-up, corrections appliquées et poussées)
 - `_did-you-know/magnesium-serum-test-misses-99-percent.md` (pilote)
