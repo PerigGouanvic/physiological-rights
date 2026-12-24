@@ -1,0 +1,16 @@
+{%- comment -%}
+Scale of a reference table (glossary entries whose groups/rows give values).
+Reads page.scale: max, step, unit, and optionally unit2 with per (how many
+units in one unit2) and dec2 (decimals shown for unit2); dec for the ticks.
+{%- endcomment -%}
+{%- assign _s = page.scale -%}
+{%- assign _max = _s.max | times: 1.0 -%}
+{%- assign _n = _s.max | times: 1.0 | divided_by: _s.step | round -%}
+{%- assign _last = _n | minus: 1 -%}
+<div class="ls-axis"><div class="ls-unit"><span>{{ _s.unit }}</span>{% if _s.unit2 %}<span>{{ _s.unit2 }}</span>{% endif %}</div><div class="ls-track">{% for t in (0.._n) %}{% assign n = t | times: _s.step | round: _s.dec %}<span class="ls-tick" style="left: {{ n | times: 100.0 | divided_by: _max }}%"><b>{{ n }}</b>{% if _s.unit2 %}{{ n | times: 1.0 | divided_by: _s.per | round: _s.dec2 }}{% endif %}</span>{% endfor %}</div></div>
+{%- for g in page.groups %}
+<p class="ls-group">{{ g.name }}</p>
+{%- for r in g.rows %}
+<div class="ls-row"><div class="ls-label">{{ r.label }}{% include cite.html id=r.sid ex=r.ex %}<small>{{ r.detail }}</small></div><div class="ls-track" title="{{ r.label | escape }}: {{ r.detail | escape }}">{% for t in (1.._last) %}<span class="ls-ref" style="left: {{ t | times: _s.step | times: 100.0 | divided_by: _max }}%"></span>{% endfor %}{% if r.lo %}<span class="ls-range" style="left: {{ r.lo | times: 100.0 | divided_by: _max }}%; width: {{ r.hi | minus: r.lo | times: 100.0 | divided_by: _max }}%"></span>{% endif %}{% if r.v2 %}<span class="ls-range" style="left: {{ r.v | times: 100.0 | divided_by: _max }}%; width: {{ r.v2 | minus: r.v | times: 100.0 | divided_by: _max }}%"></span><span class="ls-dot ls-open" style="left: {{ r.v2 | times: 100.0 | divided_by: _max }}%"></span>{% endif %}{% if r.v %}<span class="ls-dot" style="left: {{ r.v | times: 100.0 | divided_by: _max }}%"></span>{% endif %}</div></div>
+{%- endfor %}
+{%- endfor %}

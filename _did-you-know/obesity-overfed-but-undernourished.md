@@ -40,4 +40,4 @@ The only population routinely screened for these deficiencies is the pre-bariatr
 
 ---
 
-*This entry is a companion to arguments on [the workup they do not order](/critique/the-workup-they-do-not-order/) and to [the ledger as the wrong instrument](/critique/the-body-is-not-a-ledger/).*
+*This entry is a companion to [the workup they do not order](/critique/the-workup-they-do-not-order/).*

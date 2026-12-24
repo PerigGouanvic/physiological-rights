@@ -21,7 +21,7 @@
   --col-width:  680px;
 }
 
-html { font-size: 18px; scroll-behavior: smooth; overflow-x: hidden; }
+html { font-size: 18px; scroll-behavior: smooth; scroll-padding-top: 74px; overflow-x: hidden; }
 
 body {
   background: var(--bg);
@@ -29,7 +29,8 @@ body {
   font-family: var(--body);
   line-height: 1.75;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  /* clip, not hidden: hidden makes the body a scroll container and the header stops sticking */
+  overflow-x: clip;
 }
 
 /* ── DRAFT BANNER ── */
@@ -291,6 +292,8 @@ header {
   position: sticky;
   top: 80px;
   height: fit-content;
+  max-height: calc(100vh - 80px);
+  overflow-y: auto;
   align-self: start;
 }
 

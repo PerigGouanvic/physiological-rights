@@ -3,6 +3,8 @@ title: "Vitamin D blood levels, from the Maasai to the clinic"
 kicker: "Reference table"
 units: ["nmol/L", "ng/mL", "nmol/liter", "microg/L", "nmol"]
 short: "The blood test for vitamin D measures 25-hydroxyvitamin D. Results come in two units: nanomoles per litre (nmol/L) and nanograms per millilitre (ng/mL). To convert, multiply ng/mL by 2.5. This entry puts the levels measured in the studies cited on this resource on one scale, then lists what each threshold stands for."
+names: ["25-hydroxyvitamin D", "25(OH)D", "25-OH-D", "25-OH-vitamin D", "vitamin D"]
+scale: {max: 200, step: 50, dec: 0, unit: "nmol/L", unit2: "ng/mL", per: 2.5, dec2: 0}
 groups:
   - name: "Outdoor life near the equator"
     rows:
@@ -187,14 +189,7 @@ groups:
         ex: abstract
 ---
 <figure class="tc-fig level-scale" aria-describedby="ls-note">
-{%- assign scale = 200.0 %}
-<div class="ls-axis"><div class="ls-unit"><span>nmol/L</span><span>ng/mL</span></div><div class="ls-track">{% for t in (0..4) %}{% assign n = t | times: 50 %}<span class="ls-tick" style="left: {{ n | times: 100.0 | divided_by: scale }}%"><b>{{ n }}</b>{{ n | divided_by: 2.5 | round }}</span>{% endfor %}</div></div>
-{%- for g in page.groups %}
-<p class="ls-group">{{ g.name }}</p>
-{%- for r in g.rows %}
-<div class="ls-row"><div class="ls-label">{{ r.label }}{% include cite.html id=r.sid ex=r.ex %}<small>{{ r.detail }}</small></div><div class="ls-track" title="{{ r.label | escape }}: {{ r.detail | escape }}">{% for t in (1..3) %}<span class="ls-ref" style="left: {{ t | times: 50 | times: 100.0 | divided_by: scale }}%"></span>{% endfor %}{% if r.lo %}<span class="ls-range" style="left: {{ r.lo | times: 100.0 | divided_by: scale }}%; width: {{ r.hi | minus: r.lo | times: 100.0 | divided_by: scale }}%"></span>{% endif %}{% if r.v2 %}<span class="ls-range" style="left: {{ r.v | times: 100.0 | divided_by: scale }}%; width: {{ r.v2 | minus: r.v | times: 100.0 | divided_by: scale }}%"></span><span class="ls-dot ls-open" style="left: {{ r.v2 | times: 100.0 | divided_by: scale }}%"></span>{% endif %}{% if r.v %}<span class="ls-dot" style="left: {{ r.v | times: 100.0 | divided_by: scale }}%"></span>{% endif %}</div></div>
-{%- endfor %}
-{%- endfor %}
+{% include level-scale.html %}
 <figcaption id="ls-note">Dots are group averages (medians for the women at high risk of fracture and the Omaha workers). Where a row has two dots, the hollow one is summer and the filled one winter; a line shows the spread between individuals, or between laboratories. Each comes from a different study, population, season and assay, so the dots are not strictly comparable with one another. Vertical lines mark 50, 100 and 150 nmol/L.</figcaption>
 </figure>
 

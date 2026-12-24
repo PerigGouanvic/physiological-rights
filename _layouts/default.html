@@ -150,7 +150,7 @@
                         {% when 'repliques' %}{% assign section_title = 'Répliques' %}
                         {% else %}{% assign section_title = part | replace: '-', ' ' | capitalize %}
                     {% endcase %}
-                    <li><a href="{{ breadcrumb_path | relative_url }}">{{ section_title }}</a></li>
+                    <li>{% if part == 'legal' %}{{ section_title }}{% else %}<a href="{{ breadcrumb_path | relative_url }}">{{ section_title }}</a>{% endif %}</li>
                 {% endif %}
             {% endfor %}
         </ol>
@@ -652,10 +652,10 @@ if (mobCloseBtn) mobCloseBtn.addEventListener('click', closeMobSidebar);
 })();
 </script>
 {%- if page.levels -%}
-{%- assign _lv = site.glossary | where: "slug", page.levels | first -%}
-{%- if _lv and _lv.units %}
-<script type="application/json" id="levels-data">{"id": {{ page.levels | jsonify }}, "url": {{ _lv.url | relative_url | jsonify }}, "units": {{ _lv.units | jsonify }}, "title": {{ _lv.title | jsonify }}}</script>
-{%- endif -%}
+{%- comment -%} levels: <id> links every value in that entry's units; levels: [<id>, <id>] links each value to the marker named nearest to it. {%- endcomment -%}
+{%- assign _ids = page.levels | join: "," | split: "," -%}
+{%- assign _sep = "" %}
+<script type="application/json" id="levels-data">{"mixed": {% if page.levels == _ids %}true{% else %}false{% endif %}, "entries": [{% for _id in _ids %}{% assign _lv = site.glossary | where: "slug", _id | first %}{% if _lv and _lv.units %}{{ _sep }}{"id": {{ _id | jsonify }}, "url": {{ _lv.url | relative_url | jsonify }}, "units": {{ _lv.units | jsonify }}, "names": {{ _lv.names | jsonify }}, "title": {{ _lv.title | jsonify }}}{% assign _sep = "," %}{% endif %}{% endfor %}]}</script>
 {%- endif %}
 <script src="{{ '/assets/js/cite.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 <script src="{{ '/assets/js/sheet.js' | relative_url }}?v={{ site.time | date: '%s' }}" data-glossary="{{ '/assets/glossary.json' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

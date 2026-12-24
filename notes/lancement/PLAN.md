@@ -57,7 +57,7 @@ C'est le seul vrai blocage du lancement.
 - 4b4. **Page fondatrice sur la médecine fondée sur les droits** (questionnaire, A4). Pas commencée. Ébauche possible : `notes/exploration/video-style/script-rbm.md`.
 - 4b5. **Hébergement des vidéos.** Le brouillon suppose YouTube, chargé seulement quand on appuie sur lecture. **À confirmer par Perig.** Si oui, ajouter une phrase à la section « Personal data » de `_legal/legal-notice.md`.
 - 4b6. **Menu du site trop large.** **Corrigé le 23 décembre 2026.** Il débordait sur tous les écrans d'ordinateur, jusqu'à 1920 pixels. Il est maintenant sur deux lignes à partir de 961 pixels, et derrière les trois barres en dessous. Vérifié à douze largeurs, avec les polices du site.
-- 4b7. **En-tête non collant.** Il est prévu pour rester en haut au défilement, mais ne le fait pas (déjà le cas avant 4b6). Sans gravité, à décider par Perig.
+- 4b7. **En-tête collant.** Réparé le 24 décembre 2026 : il reste en haut au défilement, sur téléphone et sur ordinateur.
 
 ### 4c. Prendre de l'avance
 
