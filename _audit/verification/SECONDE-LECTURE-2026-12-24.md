@@ -77,7 +77,7 @@ Méthode : premier tri par six agents, un script vérifie que leurs citations ex
 
 ### À confirmer par Perig : corrigé, mais le ton ou la portée change
 
-**H1. *The Fall of Hygiene*, l'étymologie.** La page disait que *Hygeia* veut dire « well-alive ». La source citée donne deux lectures, dont une que des spécialistes préfèrent : « long life ». La page dit maintenant : « goes back to a root that means living, joined to another read either as *long* or as *well* », et « the state of being fully alive ».
+**H1. *The Fall of Hygiene*, l'étymologie.** La page disait que *Hygeia* veut dire « well-alive ». La source citée donne deux lectures, dont une que des spécialistes préfèrent : « long life ». La page dit maintenant : « goes back to a root that means living, joined to another read either as *long* or as *well* », et « the state of being fully alive ». Même changement dans *All Medicine Is Preventive*.
 
 **H2. *Diuretics*, la dose de thiazide.** « The dose that empties potassium fastest is the dose that kills most » devient « The higher dose carried the higher risk ». L'étude (Siscovick 1994) porte sur l'arrêt cardiaque, et c'est une association.
 
