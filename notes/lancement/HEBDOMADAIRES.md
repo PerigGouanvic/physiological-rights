@@ -213,7 +213,7 @@ Attention : modèle expérimental sur peu de volontaires (deux dans l'article de
 
 ## H10. Look at Her Tongue (environ 60 s) · V13
 
-État : à faire. La plus utile aux proches et aux soignants.
+État : en cours, agent B. La plus utile aux proches et aux soignants.
 Page : `_rights/water.md`, l. 76, 86 à 104. Sources : `_sources/hooper-2015.md`, `_sources/el-sharkawy-2015.md`, `_sources/bunn-2019.md`.
 
 1. (7) “Is she drinking enough? Someone looks at her tongue. Someone pinches her skin.”
