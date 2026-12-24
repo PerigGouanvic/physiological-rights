@@ -1,7 +1,7 @@
 ---
 category: conditionally essential nutrient / mitochondrial cofactor
 description: 'The right to adequate coenzyme Q10: a lipophilic quinone the body synthesizes
-  on the same branched pathway as cholesterol, so a drug taken by forty million people
+  on the same branched pathway as cholesterol, so a drug taken by tens of millions of people
   to lower cholesterol depletes it by construction. Recognized as a target for co-supplementation
   in the 1989 Merck patents that were never developed, still not standard of care,
   still called a supplement of unproven benefit.'
@@ -95,7 +95,7 @@ This is not a claim that every reported statin symptom is a true Q10-related def
 
 ## The absurdity at the core
 
-The mainstream cardiological position on coenzyme Q10 co-supplementation with statins is, in essence: we do not have sufficient randomized controlled trial evidence to recommend it. Meta-analyses reach opposite conclusions depending on the trials included: no significant benefit on muscle pain in five trials{% include cite.html id="banach-2015b" ex="abstract" %}, improvement of pain, weakness, cramps, and tiredness in twelve{% include cite.html id="qu-2018" ex="abstract" %}. Guidelines do not recommend routine co-supplementation. Therefore, forty million people take a drug that depletes a nutrient, and neither the depletion nor the substrate is on their prescription.
+The mainstream cardiological position on coenzyme Q10 co-supplementation with statins is, in essence: we do not have sufficient randomized controlled trial evidence to recommend it. Meta-analyses reach opposite conclusions depending on the trials included: no significant benefit on muscle pain in five trials{% include cite.html id="banach-2015b" ex="abstract" %}, improvement of pain, weakness, cramps, and tiredness in twelve{% include cite.html id="qu-2018" ex="abstract" %}. Guidelines do not recommend routine co-supplementation. Therefore, some 39 million American adults, by the 2012–2013 count, take a drug that depletes a nutrient{% include cite.html id="salami-2017" ex="abstract" %}, and neither the depletion nor the substrate is on their prescription.
 
 For the mainstream to change its position would require a large, multi-year, adequately powered RCT of coenzyme Q10 versus placebo in statin-treated patients, with clinically meaningful endpoints, funded by an entity that would benefit from its outcome. No such entity exists. The statin manufacturers have no interest in the trial: the drugs are off-patent, the profits are captured, and the trial could only complicate the label. The CoQ10 supplement industry has no capacity for a phase-III cardiology trial. Public funders do not prioritize nutrient trials in the shadow of an established pharmacological class. The absent trial is the predictable outcome of the funding architecture described in [Behind Every Test, an Industry](/critique/behind-every-test-an-industry/).
 
@@ -129,7 +129,7 @@ Coenzyme Q10 is a mitochondrial cofactor whose adequacy conditions the function 
 
 Coenzyme Q10 exists in two interconvertible forms: **ubiquinone** (the oxidized, quinone form) and **ubiquinol** (the reduced, quinol form). The two convert within the electron transport chain and within extra-mitochondrial redox systems. Nutritionally they are distinct in one respect only: ubiquinol appears to be better absorbed in older adults, as in a trial of ten older men{% include cite.html id="zhang-2018" ex="abstract" %}. In younger adults the two best-absorbed formulations of seven compared were one of each form{% include cite.html id="lopez-lluch-2019" ex="abstract" %}.
 
-Absorption is lipophilic and improves substantially when Q10 is taken with a meal containing fat{% include cite.html id="coq10-formulations-2020" ex="fat" %}. Solubilized, emulsified, and lipid-carrier formulations show meaningfully higher bioavailability than crystalline powders{% include cite.html id="lopez-lluch-2019" ex="abstract" %}. Dosing in the clinical literature ranges from 100 mg/day (general adequacy) to 300 mg/day (Q-SYMBIO heart failure protocol) to 1200 mg/day (Parkinson's trials). The observed safety level is 1200 mg/day{% include cite.html id="hidaka-2008" ex="abstract" %}, and 2400 mg/day was well tolerated for sixteen months in the QE3 trial{% include cite.html id="qe3-2014" ex="abstract" %}.
+Absorption is lipophilic and improves substantially when Q10 is taken with a meal containing fat{% include cite.html id="coq10-formulations-2020" ex="fat" %}. Solubilized, emulsified, and lipid-carrier formulations show meaningfully higher bioavailability than crystalline or dry-powder ones{% include cite.html id="judy-2022" ex="abstract" %}{% include cite.html id="lopez-lluch-2019" ex="abstract" %}. Dosing in the clinical literature ranges from 100 mg/day (statin muscle pain{% include cite.html id="caso-2007" ex="abstract" %}) to 300 mg/day (Q-SYMBIO heart failure protocol) to 1200 mg/day (Parkinson's trials). The observed safety level is 1200 mg/day{% include cite.html id="hidaka-2008" ex="abstract" %}, and 2400 mg/day was well tolerated for sixteen months in the QE3 trial{% include cite.html id="qe3-2014" ex="abstract" %}.
 
 Dietary sources are modest. Organ meats (heart, liver), fatty fish (sardines, mackerel), and beef contain measurable amounts; most plant foods are lower, nuts and some oils excepted{% include cite.html id="pravst-2010" ex="abstract" %}. The endogenous biosynthesis, when unimpaired, contributes more than the diet in most people{% include cite.html id="bentinger-2010" ex="abstract" %}. Under a statin, the diet contribution matters more, because the endogenous synthesis is what the drug is blocking.
 
@@ -173,7 +173,7 @@ The right to adequate coenzyme Q10 is not the right to a supplement. It is the r
 **In population practice:**
 - Recognition, in the same language as [The Life We Call Normal](/editorials/the-life-we-call-normal/) and [The Tragedy of Diagnosis](/editorials/the-tragedy-of-diagnosis/), that the buffered deficit is the accumulation of harm at an interest rate the current instruments do not read.
 
-The right is the [right](/definitions/physiological-rights/) to have the mechanism of one's medication matched by the substrate that the mechanism removes. It is a right the pharmaceutical architecture has known since 1990 and has chosen, at every step of its distribution to forty million people, to leave unmet.
+The right is the [right](/definitions/physiological-rights/) to have the mechanism of one's medication matched by the substrate that the mechanism removes. It is a right the pharmaceutical architecture has known since 1990 and has chosen, at every step of its distribution to tens of millions of people, to leave unmet.
 
 ---
 

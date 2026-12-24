@@ -15,7 +15,7 @@ last_revised: December 2026
 
 # Did you know…
 
-**Taurine, an amino acid the body synthesizes but not in adequate amounts under all conditions, extended median lifespan by 10 to 12% in mice and improved multiple healthspan markers in monkeys, in a study published in *Science* in 2023.** For the mice, that meant three to four extra months, equivalent to about seven or eight human years. The intervention was oral supplementation of an amino acid that costs pennies per day.
+**Taurine, an amino acid the body synthesizes but not in adequate amounts under all conditions, extended median lifespan by 10 to 12% in mice and improved multiple healthspan markers in monkeys, in a study published in *Science* in 2023.** For the mice, that meant about three extra months. The intervention was oral supplementation of an amino acid that costs pennies per day.
 
 ## The claim, in the reference of interventional geroscience
 

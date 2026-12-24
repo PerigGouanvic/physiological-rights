@@ -24,7 +24,7 @@ The final step of endogenous creatine synthesis is catalyzed by GAMT (guanidinoa
 
 ## What this means downstream
 
-Every methyl group used has to be regenerated. Homocysteine, the product of every methyl-transfer reaction, is remethylated back to methionine by one of two pathways: MTR (methionine synthase, folate- and B12-dependent) or BHMT (betaine-homocysteine methyltransferase, betaine-dependent). Supplementing creatine turns down the body's own synthesis, which cuts demand on **both** pathways at the source; plasma homocysteine fell in creatine-fed rats, but in a trial in Bangladeshi adults 3 g/d of creatine for 12 weeks did not lower it on average.{% include cite.html id="stead-2001" ex="abstract" %}{% include cite.html id="peters-2015" ex="abstract" %} The methionine you save comes with a matching reduction in downstream betaine and folate/B12 turnover.
+Every methyl group used has to be regenerated. Homocysteine, the product of every methyl-transfer reaction, is remethylated back to methionine by one of two pathways: MTR (methionine synthase, folate- and B12-dependent) or BHMT (betaine-homocysteine methyltransferase, betaine-dependent). Supplementing creatine turns down the body's own synthesis, which cuts demand on **both** pathways at the source; plasma homocysteine fell in creatine-fed rats, but in a trial in Bangladeshi adults 3 g/d of creatine for 12 weeks did not lower it on average.{% include cite.html id="stead-2001" ex="abstract" %}{% include cite.html id="peters-2015" ex="abstract" %} In principle, each homocysteine molecule that is not produced is one that the betaine and folate/B12 pathways do not have to remethylate.
 
 ## The condition
 

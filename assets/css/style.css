@@ -33,6 +33,9 @@ body {
   overflow-x: clip;
 }
 
+/* the header takes two lines on wide screens */
+@media (min-width: 961px) { html { scroll-padding-top: 112px; } }
+
 /* ── DRAFT BANNER ── */
 .draft-banner {
   background: var(--bg-warm);

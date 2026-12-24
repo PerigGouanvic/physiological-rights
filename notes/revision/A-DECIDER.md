@@ -2,9 +2,9 @@
 
 24 décembre 2026. Un seul endroit pour tout ce qui reste en attente après la relecture du site. Rien ici n'est appliqué. Les textes complets, avec leurs appels de source, sont dans `a-decider.json`.
 
-**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 102.
+**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 103.
 
-- **71 à 102 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
+- **71 à 103 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
 - **1 à 70 : des évidences** que Claude hésitait à retirer. Rien ne presse.
 
 # Ce qui touche au sens
@@ -354,6 +354,16 @@ Titre, chapeau et description. Aucune source ne le dit, et la force prédit mieu
 > **Avant :** The single strongest predictor of impaired mobility, altered energy balance, and loss of vitality with age is the loss of muscle mass.
 >
 > **Après :** Irwin Rosenberg, who named sarcopenia, wrote that there is probably no decline with age more dramatic than the loss of muscle mass.
+
+## 103. Statines : l'essai de sélénium qui « n'a jamais eu lieu »
+
+`_drugs/statins.md`
+
+Deux petits essais de 2013 ont donné du sélénium avec de la coenzyme Q10 dans la myopathie sous statine, sans bénéfice du sélénium (résumés lus). Ils n'affaiblissent pas forcément l'hypothèse de la page, mais « it has not had one » ne tient plus.
+
+> **Avant :** The evidence is cell culture and a hypothesis that has not been tested in patients. It deserves a trial, and more than twenty years after its publication in one of the most read journals in medicine it has not had one.
+>
+> **Après :** The evidence for the mechanism is cell culture. Two small randomised trials have given selenium together with coenzyme Q10 to patients with statin myopathy: one, in 41 patients, found no effect, and the other, in 60, found no added benefit from the selenium and was too small to conclude. That fits a defect that sits in the tRNA rather than in the selenium supply, but neither trial tested the mechanism.
 
 # Évidences : retirer ou garder ?
 

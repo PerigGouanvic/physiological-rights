@@ -1,0 +1,36 @@
+---
+sid: "farrell-2026"
+title: "The Role of Micronutrient Deficiencies in Nutritional Anemia Beyond Iron: An Expert Perspective on the Scope and Strength of the Current Evidence"
+short: "Farrell et al., 2026"
+authors:
+  - "Farrell CC"
+  - "Burkhead JL"
+  - "Collins JF"
+  - "Gernand AD"
+  - "Green TJ"
+  - "Hoey L"
+  - "Kissell MC"
+  - "McNulty H"
+  - "Perez AF"
+  - "Ruz M"
+  - "Traber MG"
+  - "Karakochuk CD"
+container: "Advances in nutrition (Bethesda, Md.)"
+year: "2026"
+volume: "17"
+issue: "9"
+pages: "100697"
+doi: "10.1016/j.advnut.2026.100697"
+pmid: "42398768"
+pmcid: "PMC13486352"
+access: "full text (PMC)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "riboflavin"
+    where: "Text"
+    marks:
+      - "An RCT in Indonesian pregnant females found that the greatest improvements in hemoglobin concentrations were observed among those supplemented with riboflavin (5 mg/d) in combination with iron, compared with those supplemented with iron alone"
+    paras:
+      - "Evidence from RCTs, typically conducted in LMICs where clinical riboflavin deficiency is endemic, shows improved hematologic status in response to intervention with riboflavin, administered alone or in combination with other micronutrients. An RCT in Indonesian pregnant females found that the greatest improvements in hemoglobin concentrations were observed among those supplemented with riboflavin (5 mg/d) in combination with iron, compared with those supplemented with iron alone, IFA, or iron and vitamin A [81]. Similarly, additional improvements in hemoglobin and reduced prevalence of anemia were reported in pregnant females in rural China when riboflavin (1 mg/d) and vitamin A were administered in addition to IFA supplementation, compared with IFA only [82]. In contrast, in a large trial in >800 Cambodian females, the addition of multiple micronutrient supplementation (MMS) containing riboflavin (1.4 mg/d) did not confer significant additional benefit compared with iron-only supplementation for 12 wk, which resulted in increased hemoglobin concentrations [83]."
+---

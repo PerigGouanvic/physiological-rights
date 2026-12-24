@@ -32,9 +32,9 @@ Imagine a cellular assembly line where workers must constantly deposit and colle
 
 ## A century of ignored warnings
 
-Riboflavin was isolated in 1926–1933 (independently by Warburg, Kuhn, and several teams), and *ariboflavinosis* (the clinical form of deficiency) was already well described in the 1940s.{% include cite.html id="mcnulty-2023" ex="abstract" %}
+Riboflavin was characterized in the early 1930s, and its essential role in the human diet was shown in 1939.{% include cite.html id="northrop-clewes-2012" ex="abstract" %} Severe deficiency, *ariboflavinosis*, shows itself in the lips, the tongue, the skin and the blood.{% include cite.html id="mcnulty-2023" ex="abstract" %}
 
-After flour fortification in the 1950s–60s, Western health authorities classified the problem as "solved." Yet surveys in the following decades continued to document a persistent prevalence of biochemical deficiency in affluent countries: data largely ignored.{% include cite.html id="powers-2011" ex="abstract" %}
+Riboflavin has been added to food in North America for more than half a century{% include cite.html id="mcnulty-2006" ex="abstract" %}, and the NIH now describes deficiency as extremely rare in the United States.{% include cite.html id="ods-riboflavin-hp" ex="rare" %} Yet moderate deficiency remains prevalent in certain groups in affluent countries,{% include cite.html id="powers-2011" ex="abstract" %} and in a study published in 2026 about half of the Irish and British women aged 18 to 45 who took no supplement were deficient by the functional test.{% include cite.html id="mcanena-2026" ex="abstract" %}
 
 In **2020**, a major review in the *International Journal of Molecular Sciences* concluded:
 
@@ -96,12 +96,12 @@ The MTHFR enzyme (methylenetetrahydrofolate reductase) is **riboflavin-dependent
 
 The consequences:
 
-- Accumulation of **homocysteine** (cardiovascular, thrombotic, and neurotoxic risk factor){% include cite.html id="mcnulty-2006" ex="abstract" %}
+- Accumulation of **homocysteine**,{% include cite.html id="mcnulty-2006" ex="abstract" %} modestly associated with venous thrombosis{% include cite.html id="den-heijer-2005" ex="abstract" %} and able to damage neurons in cell cultures and animal models{% include cite.html id="hcy-review-2015" ex="cns" %}
 - Methylation defect (insufficient production of 5-methyltetrahydrofolate → neurotransmitters, DNA repair, detoxification)
 - Riboflavin supplementation (1.6 mg/day for 12 weeks) lowered homocysteine by **22%** in TT carriers overall and by **40%** in those with lower riboflavin status; it did nothing in the other genotypes{% include cite.html id="mcnulty-2006" ex="abstract" %}
 - In these individuals, **folate supplementation does not replace the missing cofactor**, which only adequate B2 supplies
 
-In patients with cardiovascular disease who have the TT genotype, riboflavin at 1.6 mg a day lowered blood pressure, an effect confirmed four years later in a follow-up trial.{% include cite.html id="wilson-2012" ex="abstract" %}
+In patients with cardiovascular disease who have the TT genotype, riboflavin at 1.6 mg a day lowered blood pressure, an effect the same team found again four years later when the treatment groups were reversed.{% include cite.html id="wilson-2012" ex="abstract" %} A Cochrane review of 2025 pooled four small trials and judged the evidence on riboflavin and blood pressure very uncertain; in the TT genotype the pooled systolic difference was 4.8 mmHg in favour of riboflavin, from trials at high risk of bias.{% include cite.html id="bradbury-2025" ex="abstract,tt" %}
 
 In practice, a person with the TT genotype can take folate supplements for years without anyone checking the B2 status on which the enzyme depends.
 
@@ -111,9 +111,9 @@ In practice, a person with the TT genotype can take folate supplements for years
 
 **Migraine**: a deficit of mitochondrial energy metabolism may play a role in its pathogenesis. B2 is a cofactor of complexes I and II of the mitochondrial respiratory chain. In a randomised trial, **400 mg/day of riboflavin** for three months at least halved headache days in 59% of patients, against 15% on placebo.{% include cite.html id="schoenen-1998" ex="abstract" %}
 
-**"Unexplained" anaemia**: B2 is necessary for iron mobilisation and red cell formation; deficiency can cause a normocytic or microcytic anaemia that **does not respond to iron**, mimicking refractory iron-deficiency anaemia; correcting riboflavin deficiency raised haemoglobin in a UK trial.{% include cite.html id="powers-2011" ex="abstract" %}
+**"Unexplained" anaemia**: B2 plays a role in the absorption and use of iron,{% include cite.html id="powers-2011" ex="abstract" %} and deficiency can cause a normocytic anaemia.{% include cite.html id="efsa-riboflavin-2017" ex="anaemia" %} In a trial in pregnant Indonesian women, iron with riboflavin raised haemoglobin **more than iron alone**;{% include cite.html id="farrell-2026" ex="riboflavin" %} in a UK trial, the women with the lowest riboflavin status gained the most haemoglobin from the supplement.{% include cite.html id="powers-2011" ex="abstract" %}
 
-**Cardiovascular disease and hypertension**: in people with the MTHFR 677TT genotype, homocysteine and blood pressure, two cardiovascular risk markers, respond to riboflavin.{% include cite.html id="mcnulty-2023" ex="abstract" %}{% include cite.html id="mcnulty-2006" ex="abstract" %}{% include cite.html id="wilson-2012" ex="abstract" %}
+**Cardiovascular disease and hypertension**: in people with the MTHFR 677TT genotype, homocysteine, and in small trials blood pressure, two cardiovascular risk markers, respond to riboflavin.{% include cite.html id="mcnulty-2023" ex="abstract" %}{% include cite.html id="mcnulty-2006" ex="abstract" %}{% include cite.html id="wilson-2012" ex="abstract" %}
 
 **Other frequent confusions**: cataracts and glaucoma, peripheral neuropathies (often attributed to diabetes or B12 without measuring B2), chronic fatigue, and depression.
 
@@ -123,7 +123,7 @@ In practice, a person with the TT genotype can take folate supplements for years
 
 ### Plasma riboflavin: reliable only in the short term
 
-Standard laboratory measurement reflects **intakes from the preceding 48–72 hours**, not tissue stores. A meal rich in dairy products before the blood draw can artificially normalize results.{% include cite.html id="kcl-riboflavin-biomarkers" ex="egrac" %}
+Plasma riboflavin reflects **recent intakes**, and no normal range or cut-off for deficiency has been proposed for it.{% include cite.html id="efsa-riboflavin-2017" ex="plasma" %} A meal rich in dairy products before the blood draw can therefore raise the result.
 
 ### EGRAC: the reference functional test
 
@@ -166,7 +166,7 @@ Riboflavin combines three rare properties: high safety (even at elevated doses),
 
 For carriers of the MTHFR 677 TT polymorphism, correcting low B2 status can:
 - Lower homocysteine, by 22% overall and by 40% in those with lower riboflavin status in the trial cited above{% include cite.html id="mcnulty-2006" ex="abstract" %}
-- Lower blood pressure{% include cite.html id="wilson-2012" ex="abstract" %}
+- Lower blood pressure, on the evidence of small trials{% include cite.html id="wilson-2012" ex="abstract" %}{% include cite.html id="bradbury-2025" ex="tt" %}
 
 In a three-month trial in 55 people with migraine, **400 mg/day of riboflavin** was superior to placebo, with no serious side effects; it had not been compared with an established prophylactic drug.{% include cite.html id="schoenen-1998" ex="abstract" %}
 

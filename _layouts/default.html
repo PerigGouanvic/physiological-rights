@@ -150,7 +150,7 @@
                         {% when 'repliques' %}{% assign section_title = 'Répliques' %}
                         {% else %}{% assign section_title = part | replace: '-', ' ' | capitalize %}
                     {% endcase %}
-                    <li>{% if part == 'legal' %}{{ section_title }}{% else %}<a href="{{ breadcrumb_path | relative_url }}">{{ section_title }}</a>{% endif %}</li>
+                    <li>{% if part == 'legal' or part == 'sources' %}{{ section_title }}{% else %}<a href="{{ breadcrumb_path | relative_url }}">{{ section_title }}</a>{% endif %}</li>
                 {% endif %}
             {% endfor %}
         </ol>

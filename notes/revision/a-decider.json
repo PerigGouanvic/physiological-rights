@@ -238,5 +238,11 @@
   "avant": "The single strongest predictor of impaired mobility, altered energy balance, and loss of vitality with age is the loss of muscle mass.",
   "apres": "Irwin Rosenberg, who named sarcopenia, wrote that there is probably no decline with age more dramatic than the loss of muscle mass.",
   "raison": "sans source ; chapeau, corps et description"
+ },
+ {
+  "page": "_drugs/statins.md",
+  "avant": "The evidence is cell culture and a hypothesis that has not been tested in patients. It deserves a trial, and more than twenty years after its publication in one of the most read journals in medicine it has not had one.",
+  "apres": "The evidence for the mechanism is cell culture. Two small randomised trials have given selenium together with coenzyme Q10 to patients with statin myopathy: one, in 41 patients, found no effect,{% include cite.html id=\"bogsrud-2013\" ex=\"abstract\" %} and the other, in 60, found no added benefit from the selenium and was too small to conclude.{% include cite.html id=\"fedacko-2013\" ex=\"abstract\" %} That fits a defect that sits in the tRNA rather than in the selenium supply, but neither trial tested the mechanism.",
+  "raison": "deux essais de 2013"
  }
 ]

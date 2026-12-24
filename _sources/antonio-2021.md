@@ -1,0 +1,35 @@
+---
+sid: "antonio-2021"
+title: "Common questions and misconceptions about creatine supplementation: what does the scientific evidence really show?"
+short: "Antonio et al., 2021"
+authors:
+  - "Antonio J"
+  - "Candow DG"
+  - "Forbes SC"
+  - "Gualano B"
+  - "Jagim AR"
+  - "Kreider RB"
+  - "Rawson ES"
+  - "Smith-Ryan AE"
+  - "VanDusseldorp TA"
+  - "Willoughby DS"
+  - "Ziegenfuss TN"
+container: "Journal of the International Society of Sports Nutrition"
+year: "2021"
+volume: "18"
+issue: "1"
+pages: "13"
+doi: "10.1186/s12970-021-00412-w"
+pmid: "33557850"
+pmcid: "PMC7871530"
+access: "full text (PMC)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "dose"
+    where: "Text"
+    marks:
+      - "it is currently recommended that individuals consume ~3-5 g/day of creatine for a minimum of 4 weeks"
+    paras:
+      - "Creatine ‘loading’ is defined as supplementing with oral creatine for 5–7 days with a dosage of 20–25 g/day, often divided into smaller doses throughout the day (e.g., four to five, 5 g servings/day). Creatine ‘loading’ may also be prescribed relative to body mass, for example, 0.3 g/kg/d for 5-7 days (i.e., 21 g/day for a 70 kg individual). The ‘loading’ phase of creatine supplementation is followed by a daily ‘maintenance’ phase often ranging from daily 3–5 g servings/day (Figure 1, side A). In addition to the seminal work of Harris et al. [60], several other investigations have demonstrated increased intramuscular creatine stores in humans from the creatine ‘loading’ phase [35, 103, 104]. A common misconception regarding creatine supplementation is that individuals must ‘load’ with creatine to increase intramuscular creatine stores and subsequently experience the purported ergogenic benefits of creatine supplementation. However, lower daily creatine supplementation dosing strategies (i.e., 3-5 g/day) are well established throughout the scientific literature for increasing intramuscular creatine stores leading to greater improvements in muscle mass, performance and recovery compared to placebo [2]. While effective, these non-loading creatine supplementation dosing strategies (Figure 1, side B) delay maximum intramuscular creatine storage. For example, in the classic ‘loading’ vs. daily ‘maintenance’ dose comparison study by Hultman et al. [35], creatine accumulation in muscle was similar (~ 20% increase) after participants consumed 3 g/day for 28 days or 20 g/day for 6 days [35]. Thus, it is currently recommended that individuals consume ~3-5 g/day of creatine for a minimum of 4 weeks in order to experience similar skeletal muscle saturation levels. Determination of which creatine supplementation strategy is preferred may depend on the goal of the individual. For instance, if an athlete is hoping to maximize the ergogenic potential of creatine supplementation in a very short period of time (< 30 days), adopting the creatine ‘loading’ strategy may be advised. However, if an athlete or exercising individual is planning to ingest creatine over an extended period of time (> 30 days), or if avoiding potential weight gain which can sometimes occur during creatine ‘loading’, the creatine ‘maintenance’ strategy would be a viable option. Athletes who are carrying out a creatine loading phase (i.e., 20 g/day) should emphasize the smaller dosing strategies (e.g. less than or equal to 10 gram servings) throughout the day, as dosages of greater than 10 grams may potentially lead to gastrointestinal distress (i.e., diarrhea) [105]. Fig. 1Creatine supplementation strategies."
+---

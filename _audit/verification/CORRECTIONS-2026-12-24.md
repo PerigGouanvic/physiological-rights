@@ -2119,3 +2119,170 @@ Pour revenir sur une correction, donner la page et le numéro.
 1. Texte intégral lu (PMC4874104, PMID 27194321) : registres nationaux, mais population limitée à la région du Jutland du Nord (« The North Denmark Region », environ 10 % des Danois). Les deux mentions du 31 % visent donc la même population, et concordent une fois la région nommée ici.
    - Avant : In a Danish register of 638,352 people, citalopram
    - Après : In a register study of 638,352 people in the North Denmark Region, citalopram
+
+# Suite : sources manquantes, premier lot
+
+## `_rights/choline.md`
+
+- Wallace 2018 (texte intégral) dit que les signes disparaissent quand la choline est redonnée, en citant l'étude de 1991. Le critère de l'IOM n'était pas la réversibilité, mais l'ALT sérique : Shim 2022 (texte intégral).
+   - Avant : reversible on repletion.[zeisel-1991] The reversibility was the criterion.
+   - Après : reversible on repletion.[zeisel-1991][wallace-2018] The Adequate Intake was then set at the amount that prevented liver damage, judged by serum alanine aminotransferase.[shim-2022]
+- Trois sources ajoutées : Dekker 2000 (résumé), Maheshwari 2016 (texte intégral, analyse sans maladie coronarienne ni insuffisance cardiaque), Jarczok 2022 (résumé). « Dozens of subsequent cohorts » devient la méta-analyse de 32 études.
+   - Avant : [tsuji-1996] the ARIC study, and dozens of subsequent cohorts have confirmed that low HRV predicts sudden cardiac death, cardiovascular events, and all-cause mortality in populations without prior cardiac disease.
+   - Après : [tsuji-1996] and the ARIC study found that low HRV predicts new cardiac events, sudden cardiac death and death from several causes in people without prior cardiac disease,[dekker-2000][maheshwari-2016] and a 2022 meta-analysis of 32 studies, in healthy and patient populations, found the same for all-cause and cardiac mortality.[jarczok-2022]
+- Shim et Park 2022, texte intégral : 550, 425 et 450 mg par jour pour l'IOM.
+   - Avant : and raised it to 450 mg during pregnancy.
+   - Après : and raised it to 450 mg during pregnancy.[shim-2022]
+- Même revue, texte intégral : 400 et 480 mg par jour pour l'EFSA.
+   - Avant : with an Adequate Intake of 400 mg per day for adults and 480 mg during pregnancy.
+   - Après : with an Adequate Intake of 400 mg per day for adults and 480 mg during pregnancy.[shim-2022]
+- Shao 2022, texte intégral : « approximately 40-50% of total phospholipids » dans les membranes des mammifères. « In most tissues » n'y est pas et tombe.
+   - Avant : representing between forty and fifty per cent of total membrane phospholipid in most tissues.
+   - Après : representing between forty and fifty per cent of total phospholipid.[shao-2022-pc]
+- Zhao 2026, texte intégral : environ 80 % de fibres afférentes. D'autres revues disent 70 à 80 %, et 90 % au niveau abdominal.
+   - Avant : about four in five, are afferent, carrying the viscera's reports to the brainstem.
+   - Après : about four in five, are afferent, carrying the viscera's reports to the brainstem.[zhao-2026-vagus]
+
+## `_rights/coenzyme-q10.md`
+
+- Judy 2022, résumé complet : formules sans cristaux supérieures aux formules cristallines et aux poudres sèches (neuf produits). López-Lluch reste pour l'effet de la matrice.
+   - Avant : show meaningfully higher bioavailability than crystalline powders[lopez-lluch-2019].
+   - Après : show meaningfully higher bioavailability than crystalline or dry-powder ones[judy-2022][lopez-lluch-2019].
+- Alignement sur la ligne 34, déjà corrigée avec Salami 2017 (39,2 millions d'adultes de 40 ans et plus en 2012-2013).
+   - Avant : Therefore, forty million people take a drug that depletes a nutrient, and neither the depletion nor the substrate is on their prescription.
+   - Après : Therefore, some 39 million American adults, by the 2012–2013 count, take a drug that depletes a nutrient[salami-2017], and neither the depletion nor the substrate is on their prescription.
+- Même chiffre, repris en conclusion ; arrondi sans prétendre à un compte exact.
+   - Avant : at every step of its distribution to forty million people, to leave unmet.
+   - Après : at every step of its distribution to tens of millions of people, to leave unmet.
+- Même chiffre, dans l'en-tête de la page (sans appel de source).
+   - Avant : so a drug taken by forty million people
+   - Après : so a drug taken by tens of millions of people
+- Aucune source ne présente 100 mg par jour comme une dose d'adéquation générale. C'est la dose de l'essai de Caso 2007 (résumé) sur la douleur musculaire sous statine.
+   - Avant : ranges from 100 mg/day (general adequacy) to 300 mg/day
+   - Après : ranges from 100 mg/day (statin muscle pain[caso-2007]) to 300 mg/day
+
+## `_rights/folate.md`
+
+- Nieraad 2021 (texte intégral) donne la liste des molécules méthylées par la SAM ; Kennedy 2016 (texte intégral) dit la myéline et les phospholipides, au conditionnel. Reynolds reste pour la méthylation génomique.
+   - Avant : SAM is indispensable for DNA and histone methylation in neurons, for the synthesis of myelin phospholipids (phosphatidylcholine), and for the methylation of monoamine neurotransmitters[reynolds-2006].
+   - Après : SAM supplies the methyl groups for DNA, histones, phospholipids and neurotransmitters[nieraad-2021]. When folate is lacking, reduced methylation in brain tissue could promote demyelination and compromise the integrity of membrane phospholipids[kennedy-2016][reynolds-2006].
+- Ravaglia 2005 (résumé) pour la maladie d'Alzheimer ; Durga 2007, essai FACIT (résumé), pour la vitesse de traitement et la mémoire. « Working memory » n'est pas montré et devient « memory ».
+   - Avant : Cognitive decline, dementia, Alzheimer's disease, slowed processing speed, reduced working memory, **including in the non-demented normal population**[jang-2019][kado-2005]
+   - Après : Cognitive decline and dementia, Alzheimer's disease[jang-2019][ravaglia-2005], and, **in people without dementia**, faster cognitive decline[kado-2005] and slower processing speed and poorer memory, both improved by three years of folic acid in adults aged 50 to 70 with raised homocysteine[durga-2007]
+- Blake 2021 (texte intégral accessible) : transmission chez la souris porteuse d'une mutation du métabolisme du folate, pas chez l'humain. Bozack 2025 (résumé, NHANES) : association transversale avec GrimAge2. « Chromatin dysregulation » retiré, sans source.
+   - Avant : Transmissible DNA methylation alterations, chromatin dysregulation, accelerated epigenetic ageing[crider-2012]
+   - Après : Altered DNA methylation[crider-2012], epigenetic effects passed on over several generations in mice with defective folate metabolism[blake-2021], older epigenetic age at lower serum folate in US adults aged 50 and over[bozack-2025]
+- Duthie 1999 (résumé) dit l'activation des proto-oncogènes ; Najar 2018 (résumé) montre les deux effets, dans le foie d'animaux carencés.
+   - Avant : Folate is indispensable to DNA methylation via SAM. Without sufficient methyl flux, normally silenced genes (proto-oncogenes) can activate through local hypomethylation, while tumour suppressor genes deactivate[crider-2012].
+   - Après : Folate is indispensable to DNA methylation via SAM[crider-2012]. Without sufficient methyl flux, proto-oncogenes can be activated inappropriately[duthie-1999]; in the liver of animals fed a folate-deficient diet, proto-oncogenes were turned up through hypomethylation of their promoters while tumour suppressor genes were turned down[najar-2018].
+- La fiche citée porte ce libellé dans son titre ; « several human cancers » n'est dans aucun extrait. La page de News-Medical n'a pas pu être ouverte (hôte refusé), et aucun article évalué par les pairs n'est indexé.
+   - Avant : reported that folate deficiency can trigger **genetic changes found in several human cancers, including lung tumours**, and that mice
+   - Après : reported that folate deficiency can drive **genetic changes linked to lung cancer**, and that mice
+- Rubini 2021 (texte intégral) : le folate s'accumule pendant l'érythropoïèse et ne varie plus pendant la vie du globule, environ 120 jours. « 2–3 months » n'a pas été trouvé.
+   - Avant : reflects average status over the preceding 2–3 months, analogous to HbA1c for glucose; it is a far more stable marker
+   - Après : reflects status over the lifespan of the red cell, about 120 days[rubini-2021], analogous to HbA1c for glucose; it is a far more stable marker
+
+## `_rights/riboflavin-b2.md`
+
+- Northrop-Clewes 2012 (résumé) donne le début des années 1930 et 1939. Les noms de Warburg et Kuhn, 1926 et les années 1940 n'ont pas de source lisible ; les signes viennent du résumé de McNulty 2023.
+   - Avant : Riboflavin was isolated in 1926–1933 (independently by Warburg, Kuhn, and several teams), and *ariboflavinosis* (the clinical form of deficiency) was already well described in the 1940s.[mcnulty-2023]
+   - Après : Riboflavin was characterized in the early 1930s, and its essential role in the human diet was shown in 1939.[northrop-clewes-2012] Severe deficiency, *ariboflavinosis*, shows itself in the lips, the tongue, the skin and the blood.[mcnulty-2023]
+- Le résumé de McNulty 2006 dit « >50 years » en 2006, donc avant les années 1950-60. « Classé résolu » n'a pas de source ; la fiche du NIH, déjà sur le site, dit « extremely rare ».
+   - Avant : After flour fortification in the 1950s–60s, Western health authorities classified the problem as "solved."
+   - Après : Riboflavin has been added to food in North America for more than half a century[mcnulty-2006], and the NIH now describes deficiency as extremely rare in the United States.[ods-riboflavin-hp]
+- Powers 2011 (résumé) pour la prévalence ; McAnena 2026 (résumé) : 48 % et 50 %. « Largely ignored » n'est montré par aucune source ; la page cite plus bas McNulty 2023, qui dit que le statut est rarement mesuré. Un erratum existe pour McAnena (PMID 41887611), sans texte lisible.
+   - Avant : Yet surveys in the following decades continued to document a persistent prevalence of biochemical deficiency in affluent countries: data largely ignored.[powers-2011]
+   - Après : Yet moderate deficiency remains prevalent in certain groups in affluent countries,[powers-2011] and in a study published in 2026 about half of the Irish and British women aged 18 to 45 who took no supplement were deficient by the functional test.[mcanena-2026]
+- Deux fiches déjà sur le site : Den Heijer 2005 (association modeste) et la revue de 2015 (cultures et animaux). Le lien cardiovasculaire est dans le résumé de McNulty 2006.
+   - Avant : Accumulation of **homocysteine** (cardiovascular, thrombotic, and neurotoxic risk factor)[mcnulty-2006]
+   - Après : Accumulation of **homocysteine**,[mcnulty-2006] modestly associated with venous thrombosis[den-heijer-2005] and able to damage neurons in cell cultures and animal models[hcy-review-2015]
+- EFSA 2017 (texte intégral) : anémie normochrome normocytaire. Farrell 2026 (texte intégral) : fer et riboflavine mieux que fer seul. Microcytaire, « ne répond pas au fer » et « réfractaire » n'ont pas été trouvés. L'érythropoïétine n'est plus sur la page.
+   - Avant : B2 is necessary for iron mobilisation and red cell formation; deficiency can cause a normocytic or microcytic anaemia that **does not respond to iron**, mimicking refractory iron-deficiency anaemia; correcting riboflavin deficiency raised haemoglobin in a UK trial.[powers-2011]
+   - Après : B2 plays a role in the absorption and use of iron,[powers-2011] and deficiency can cause a normocytic anaemia.[efsa-riboflavin-2017] In a trial in pregnant Indonesian women, iron with riboflavin raised haemoglobin **more than iron alone**;[farrell-2026] in a UK trial, the women with the lowest riboflavin status gained the most haemoglobin from the supplement.[powers-2011]
+- EFSA 2017, texte intégral. « 48–72 hours » n'a pas été trouvé, et l'extrait du King's College cité ne parle que de l'EGRAC.
+   - Avant : Standard laboratory measurement reflects **intakes from the preceding 48–72 hours**, not tissue stores. A meal rich in dairy products before the blood draw can artificially normalize results.[kcl-riboflavin-biomarkers]
+   - Après : Plasma riboflavin reflects **recent intakes**, and no normal range or cut-off for deficiency has been proposed for it.[efsa-riboflavin-2017] A meal rich in dairy products before the blood draw can therefore raise the result.
+- Revue Cochrane lue en texte intégral : 4 essais, 374 participants, preuves de très faible certitude ; sous-groupe TT −4,76 mmHg (−9,43 à −0,09), différence entre génotypes P = 0,07.
+   - Avant : an effect confirmed four years later in a follow-up trial.[wilson-2012]
+   - Après : an effect the same team found again four years later when the treatment groups were reversed.[wilson-2012] A Cochrane review of 2025 pooled four small trials and judged the evidence on riboflavin and blood pressure very uncertain; in the TT genotype the pooled systolic difference was 4.8 mmHg in favour of riboflavin, from trials at high risk of bias.[bradbury-2025]
+- Mise en accord avec la revue Cochrane de 2025, citée plus haut dans la page.
+   - Avant : homocysteine and blood pressure, two cardiovascular risk markers, respond to riboflavin.
+   - Après : homocysteine, and in small trials blood pressure, two cardiovascular risk markers, respond to riboflavin.
+- Même mise en accord, dans la liste de fin de page.
+   - Avant : - Lower blood pressure[wilson-2012]
+   - Après : - Lower blood pressure, on the evidence of small trials[wilson-2012][bradbury-2025]
+
+## `_rights/iron.md`
+
+- Le résumé de Pasricha 2021 ne donne aucun seuil et le texte intégral n'est pas accessible. Le seuil est dans le résumé d'Auerbach 2025, déjà sur le site.
+   - Avant : published the *Lancet* seminar on iron deficiency, arguing for a diagnostic threshold of **30 µg/L** for serum ferritin: twice the World Health Organization's cutoff.[pasricha-2021]
+   - Après : published the *Lancet* seminar on iron deficiency, which states that impairments can occur without anaemia.[pasricha-2021] In **2025**, Auerbach's review in *JAMA* gave, for people without inflammation, a diagnostic threshold of **30 µg/L** for serum ferritin: twice the World Health Organization's cutoff.[auerbach-2025]
+- Même raison : seuil lu dans le résumé d'Auerbach 2025.
+   - Avant : Pasricha and coauthors argue for **30 µg/L**.[pasricha-2021]
+   - Après : A 2025 review in *JAMA* gives **30 µg/L** as the usual diagnostic threshold in people without inflammation.[auerbach-2025]
+- La phrase dit maintenant ce que montre le résumé. À rétablir si le texte intégral est lu.
+   - Avant : Pasricha led the *Lancet* 2021 seminar on iron deficiency, which places the diagnostic threshold at a ferritin of 30 µg/L in the absence of inflammation.[pasricha-2021][auerbach-2025]
+   - Après : Pasricha led the *Lancet* 2021 seminar on iron deficiency, which states that clinical and functional impairments can occur in the absence of anaemia.[pasricha-2021]
+- Même raison. La deuxième colonne parlait du seuil et suit la première ; le seuil de 30 est repris dans la ligne de 2026.
+   - Avant : | 2021 | Pasricha *Lancet* seminar: 30 µg/L[pasricha-2021] | Adopted by specialty guidelines; not by primary care |
+   - Après : | 2021 | Pasricha *Lancet* seminar: impairments can occur without anaemia[pasricha-2021] | The deficiency is recognised before the anaemia |
+- Murray-Kolb et Beard 2007 (résumé) pour l'adulte, Bruner 1996 (résumé) pour l'adolescente ; ce dernier essai n'est pas de l'équipe de Beard, d'où une phrase à part. « Across two decades » n'a pas d'extrait.
+   - Avant : documented, across two decades of work, the cognitive and behavioural consequences of iron deficiency in infants, adolescents, and adults: effects that persist even after ferritin is restored, if the deficit occurred during a developmental window.[beard-connor-2003][beard-2008]
+   - Après : documented the cognitive and behavioural consequences of iron deficiency in infants, where the effects can persist after iron status is corrected,[beard-connor-2003][beard-2008] and in young women, where treatment improved cognitive performance.[murray-kolb-2007] In adolescent girls who were iron deficient without anaemia, iron improved verbal learning and memory in a randomised trial.[bruner-1996]
+- La corrélation est montrée par Walters, Miller et Worwood 1973 (résumé). Pour Cook, seuls les titres sont lisibles : la phrase s'y tient.
+   - Avant : Cook's work at the University of Washington in the 1970s, following that of Jacobs and Worwood,[walters-1973] established the correlation between serum ferritin and body iron stores that underpins all subsequent clinical use of the marker.[cook-1974][lipschitz-1974][fillet-cook-finch-1974]
+   - Après : In 1973, Worwood and colleagues showed a high correlation between serum ferritin and storage iron measured by phlebotomy.[walters-1973] Cook's work at the University of Washington,[fillet-cook-finch-1974] published the following year, evaluated serum ferritin as a measure of iron stores in normal subjects and in the clinic.[cook-1974][lipschitz-1974]
+- Martens et DeLoughery 2023 (résumé) disent la même chose sans chiffre. Aucune source trouvée pour 10 et 12 µg/L comme limites imprimées.
+   - Avant : Many clinical laboratories print reference ranges that start below this: 10, 12 µg/L, depending on the platform and the population whose distribution generated the interval.
+   - Après : Many clinical laboratories use reference ranges drawn from a population in which iron deficiency is common, and these ranges lead to underdiagnosis in women.[martens-2023]
+- Brownlie 2002 (résumé), essai en double aveugle : placé là où la page parle de l'énergie avant l'anémie. Le bénéfice venait des femmes au récepteur soluble élevé.
+   - Avant : cellular energy production falls with it, before the red cell count ever registers a change.
+   - Après : cellular energy production falls with it, before the red cell count ever registers a change. In 41 untrained, iron-depleted women without anaemia, six weeks of iron gave greater gains in maximal oxygen uptake with training than placebo did, and haemoglobin did not change.[brownlie-2002]
+
+## `_rights/muscle-mass.md`
+
+- L'argument pour une catégorie à part est de 1997 (résumé de Rosenberg 1997), et la page le dit déjà plus bas. L'affiliation au centre de Tufts est dans la notice PubMed de l'article de 1997.
+   - Avant : then at the USDA Human Nutrition Research Center on Aging at Tufts, coined the term *sarcopenia* (from Greek *sarx*, flesh, and *penia*, loss) and argued that the age-related loss of muscle mass deserved its own diagnostic category[sarcopenia-scwd-2019].
+   - Après : of the USDA Human Nutrition Research Center on Aging at Tufts, coined the term *sarcopenia* (from Greek *sarx*, flesh, and *penia*, loss) for the muscle wasting of older people[sarcopenia-scwd-2019].
+- Le lieu et l'année sont dans la fiche SCWD 2019, déjà sur le site. Titre, revue et date de 1989 vérifiés chez Crossref ; « Health and Aging » n'a pas été retrouvé.
+   - Avant : nine years earlier at a conference on Health and Aging, and had allowed it to be published in the *American Journal of Clinical Nutrition* proceedings in 1989.
+   - Après : nine years earlier, at a meeting in Albuquerque[sarcopenia-scwd-2019], and his summary comments appeared in the *American Journal of Clinical Nutrition* in 1989.
+- Borba 2025 (texte intégral) : terme introduit par Heber en 1996, soit 26 ans avant 2022. Le « particularly poor prognosis » n'est pas daté de 1996 dans cette source.
+   - Avant : a full quarter-century after the co-occurrence of low muscle mass and excess adiposity had been described as a phenotype at particularly poor prognosis.
+   - Après : a full quarter-century after the term *sarcopenic obesity* had been introduced, in 1996[borba-2025].
+- Antonio 2021, texte intégral : 3 à 5 g par jour recommandés, sans dose de charge.
+   - Avant : The usual dose is 3 to 5 g per day, in the ordinary generic monohydrate form.
+   - Après : The usual dose is 3 to 5 g per day[antonio-2021], in the ordinary generic monohydrate form.
+
+## `_drugs/statins.md`
+
+- Notices PubMed vérifiées : Mainz (Moosmann), Kobe Pharmaceutical University (Nakagawa), Nagoya City University (Okuyama), Cleveland Clinic (Puri, Nissen) sont exacts. Les cinq autres auteurs sont comptés, leur nationalité n'est pas dans la notice.
+   - Avant : with Peter Langsjoen and five Japanese co-authors, built
+   - Après : with Peter Langsjoen and five other co-authors, built
+- Laakso 2017 (texte intégral accessible) : « 10,197 Finnish men ».
+   - Avant : The Finnish METSIM cohort, 8,749 men
+   - Après : The Finnish METSIM cohort,[laakso-2017] 8,749 men
+- Fiche déjà sur le site : dépôt le 2 février 1989, publication le 29 mai 1990.
+   - Avant : the buffered deficit and the Merck co-supplementation patents of 1989–1990.
+   - Après : the buffered deficit and the Merck co-supplementation patents of 1989–1990.[us-4929437-dates]
+- 2004 à 2026 : vingt-deux ans. Mais voir « Sens » : deux essais de sélénium avec la CoQ10 existent.
+   - Avant : and twenty years after its publication in one of the most read journals in medicine it has not had one.
+   - Après : and more than twenty years after its publication in one of the most read journals in medicine it has not had one.
+
+## `_did-you-know/choline-required-nutrient-most-below-adequate.md`
+
+- Wallace 2018 (texte intégral) : cette étude « significantly informed » l'apport adéquat de 1998, et sa référence 7 est bien Zeisel 1991. Zeisel et da Costa 2009 (fiche du site) pour la reconnaissance de 1998.
+   - Avant : did the laboratory work that led the Institute of Medicine to classify choline as an essential nutrient in 1998.
+   - Après : led the depletion study in healthy men that weighed heavily when the Institute of Medicine recognized choline as an essential nutrient in 1998.[wallace-2018][zeisel-dacosta-2009]
+
+## `_did-you-know/creatine-methylation-budget.md`
+
+- Aucune mesure trouvée : c'est une déduction de la voie métabolique, dite maintenant comme telle.
+   - Avant : The methionine you save comes with a matching reduction in downstream betaine and folate/B12 turnover.
+   - Après : In principle, each homocysteine molecule that is not produced is one that the betaine and folate/B12 pathways do not have to remethylate.
+
+## `_did-you-know/taurine-yadav-science-2023.md`
+
+- Médianes des témoins dans l'extrait déjà cité (785 à 885 jours) : 10 à 12 % font 79 à 106 jours, soit environ trois mois. Les « seven or eight human years » viennent du communiqué de Columbia, vu en résultat de recherche mais impossible à ouvrir.
+   - Avant : For the mice, that meant three to four extra months, equivalent to about seven or eight human years.
+   - Après : For the mice, that meant about three extra months.

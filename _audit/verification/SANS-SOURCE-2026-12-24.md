@@ -1,5 +1,7 @@
 # Ce qui reste sans source sur le site
 
+**Premier lot traité le 24 décembre** : choline, coenzyme Q10, folates, riboflavine, fer, masse musculaire, statines, et les capsules choline, créatine, fer sans anémie, taurine. Les points de ces pages sont réglés (voir la fin de `CORRECTIONS-2026-12-24.md`).
+
 24 décembre 2026, après la relecture de tous les appels de source. Rien ici n'est jugé faux : la source citée ne le montre pas, ou il n'y en a pas. Les numéros de ligne sont ceux de la relecture ; chercher les mots cités.
 
 ## Affirmations que la source citée ne couvre pas

@@ -18,7 +18,7 @@ description: "Steven Zeisel, whose laboratory work established choline as an ess
 
 ## The claim, in the words of the researcher who established essentiality
 
-Steven Zeisel of the University of North Carolina at Chapel Hill did the laboratory work that led the Institute of Medicine to classify choline as an essential nutrient in 1998. In the *Annual Review of Nutrition* in 2006, he wrote:
+Steven Zeisel of the University of North Carolina at Chapel Hill led the depletion study in healthy men that weighed heavily when the Institute of Medicine recognized choline as an essential nutrient in 1998.{% include cite.html id="wallace-2018" ex="informed" %}{% include cite.html id="zeisel-dacosta-2009" ex="abstract" %} In the *Annual Review of Nutrition* in 2006, he wrote:
 
 > *"Choline is an essential nutrient needed for the structural integrity and signaling functions of cell membranes [...]. When deprived of dietary choline, most men and postmenopausal women developed signs of organ dysfunction (fatty liver or muscle damage), while less than half of premenopausal women developed such signs."*
 >
