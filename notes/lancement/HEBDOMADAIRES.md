@@ -236,7 +236,7 @@ Attention : la citation complète est « Individual tests should not be used in 
 
 ## H11. The Quiet Number (environ 50 s) · V61
 
-État : à faire.
+État : en cours, agent B.
 Page : `_rights/insulin.md`, l. 40 à 73. Source : `_sources/crofts-2016.md`, résumé.
 
 1. (6) “Blood sugar, normal. Year after year.”
@@ -257,7 +257,7 @@ Attention : 2 079 sur 4 185, soit 49,7 %, que l'article appelle « just over hal
 
 ## H12. Eight Glasses (environ 50 s) · V59
 
-État : en cours, agent B.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h12-eight-glasses/`.
 Page : `_rights/water.md`, l. 60, 112 et 151 à 153. Sources : `_sources/valtin-2002.md`, `_sources/almond-2005.md`, `_sources/phillips-1984.md`, résumés.
 
 1. (5) “Drink eight glasses of water a day.”

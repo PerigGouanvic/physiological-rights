@@ -1,0 +1,8 @@
+const { seg, eo, eio, lerp } = kit;
+kit.scene('shelves', {
+  init(kit) { const R = kit.rng(9), Y = [880, 1110, 1340]; let s = '<path d="M120 680H920V1370H120Z" stroke-width="5" stroke-linejoin="round" style="fill:var(--card);stroke:var(--main)"/>', h = ''; for (let k = -700; k < 800; k += 15) h += W.stroke(W.wob(R, 120 + k, 680, 820 + k, 1380, 1), 1.4);
+    s += '<clipPath id="shv-k"><rect x="146" y="706" width="748" height="640"/></clipPath><g clip-path="url(#shv-k)" opacity=".3">' + h + '</g><rect x="146" y="706" width="748" height="640" fill="none" stroke-width="4" style="stroke:var(--main)"/>' + Y.map(y => '<rect x="146" y="' + y + '" width="748" height="26" stroke-width="4" style="fill:var(--card);stroke:var(--main)"/>').join('') + '<path d="M150 1370V1404M890 1370V1404" stroke-width="14" style="stroke:var(--main)"/>';
+    this.D = W.draw(kit, 'shelves', '', W.floor(kit, 1408) + s + '<g class="shv-l">' + W.lens('shv-g') + '</g>'); this.l = this.D.q('shv-l')[0]; W.src(kit, 'Valtin, 2002', 1480); this.n = W.html(kit, '<div class="tag" style="left:400px;top:1470px;width:540px;font-size:42px;line-height:1.1;white-space:normal">for healthy, sedentary adults in a temperate climate</div>');
+    this.s = W.say(kit, [['In 2002, a physiologist looked for the evidence.', .1, 4], ['“No scientific studies were found.”', 4.2]]); },
+  render(t) { this.s(t); const P = [[300, 800], [740, 800], [740, 1030], [300, 1030], [300, 1260], [700, 1250]], u = 5 * Math.min(1, seg(t, .5, 6.6)), i = Math.min(4, Math.floor(u)), f = eio(u - i); W.at(this.l, lerp(P[i][0], P[i + 1][0], f), lerp(P[i][1], P[i + 1][1], f), 0, .95); this.l.style.opacity = eo(seg(t, .3, .8)); W.show(this.n, eo(seg(t, 5.2, 5.7)), 0); }
+});
