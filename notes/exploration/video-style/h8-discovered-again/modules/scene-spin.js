@@ -1,0 +1,1 @@
+kit.scene('spin', { init(kit) { this.N = W.news(kit, 'sp', 'spin'); W.fake(kit); }, render(t) { this.N.set(W.stops(t, [[.5, 1.5], [3, 4], [5.5, 6.5]], 4), W.stops(t, [[.7, 1.9], [3.2, 4.4], [5.7, 6.9]], 4)); } });

@@ -1,0 +1,6 @@
+const { seg, eo, eio, lerp } = kit;
+kit.scene('inside', {
+  init(kit) { const b = this.b = W.beast(kit, 'ins', 'person', -60, 660, 800, 5); this.D = W.draw(kit, 'inside', '', W.floor(kit, 1441) + b.svg + '<g transform="translate(790 1215) scale(2.5)">' + W.drop('in-d') + '</g><g class="in-z">' + W.lens('in-l') + '</g>', '<div class="tag in-a" style="left:240px;top:960px;width:200px;text-align:center;font-size:104px;font-style:normal;font-weight:600"><span style="background:var(--ground);padding:0 14px 12px">98%</span></div><div class="tag in-b" style="left:690px;top:1010px;width:200px;text-align:center;font-size:84px;font-style:normal;font-weight:600">2%</div>'); b.bind(this.D.root); this.a = this.D.q('in-a')[0]; this.c = this.D.q('in-b')[0]; this.d = this.D.q('in-d')[0]; this.z = this.D.q('in-z')[0]; W.src(kit, 'Gumz, Rabinowitz and Wingo, 2015', 1480);
+    this.s = W.say(kit, [['98 percent of your potassium is inside your cells.', .1, 4.2], ['The test reads the other 2.', 4.4]]); },
+  render(t, kit) { this.s(t); this.b.set(.04 + .92 * eio(seg(t, .3, 2)), kit.start + t); W.show(this.a, eo(seg(t, 1.6, 2.1)), 0); this.d.style.opacity = eo(seg(t, 3.9, 4.4)); W.show(this.c, eo(seg(t, 5.4, 5.9)), 0); const p = eio(seg(t, 4.5, 5.6)); W.at(this.z, lerp(1180, 790, p), lerp(1420, 1212, p), 0, .92); this.z.style.opacity = seg(t, 4.5, 4.7); }
+});

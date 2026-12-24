@@ -1,0 +1,2 @@
+const { seg } = kit;
+kit.scene('fin', { init(kit) { const X = [220, 510, 800]; this.K = W.fin(kit, 'Twelve Weeks', X.map((x, i) => '<g transform="translate(' + x + ' 860)">' + W.lamp(kit, 'fn' + i, 1.75) + '</g>').join('')); this.g = X.map((_, i) => [this.K.q('fn' + i + '-gl')[0], this.K.q('fn' + i + '-fl')[0]]); }, render(t, kit) { this.K.fin(t); this.g.forEach((g, i) => W.lit(...g, .14 + .86 * seg(t, .5 + i * .5, 1.3 + i * .5), kit.start + t, i)); } });

@@ -1,0 +1,6 @@
+const { seg, eo, ei } = kit, L = ['dry mouth', 'feeling thirsty', 'urine colour', 'urine volume', 'heart rate', 'fluid intake', 'and dozens more'];
+const P = i => i < 6 ? [290 + (i % 2) * 440, 790 + Math.floor(i / 2) * 170] : [510, 1300];
+kit.scene('tests', {
+  init(kit) { this.D = W.draw(kit, 'tests', '', '', L.map(w => '<div class="ts-c" style="position:absolute;left:-200px;top:-64px;width:400px;height:128px;background:var(--card);border:4px solid var(--main);box-shadow:7px 9px 0 rgba(28,26,22,.16);text-align:center;font-size:56px;font-weight:600;line-height:108px;white-space:nowrap">' + w + '</div>').join('')); this.c = this.D.q('ts-c'); W.src(kit, 'Hooper and others, Cochrane, 2015', 1480); this.s = W.say(kit, [['Researchers examined 67 such tests in older people.', .1, 4], ['“Individual tests should not be used” to find dehydration.', 4.2]]); },
+  render(t) { this.s(t); this.c.forEach((e, i) => { const [x, y] = P(i), a = .5 + i * .35, f = 5 + i * .42, p = eo(seg(t, a, a + .4)), q = seg(t, f, f + .8); e.style.transform = 'translate(' + x + 'px,' + (y + 30 * (1 - p) + 1150 * q * q).toFixed(1) + 'px) rotate(' + ((i % 2 ? 1 : -1) * (1 + 24 * q * q)).toFixed(2) + 'deg)'; e.style.opacity = p * (1 - seg(q, .45, .72)); }); }
+});

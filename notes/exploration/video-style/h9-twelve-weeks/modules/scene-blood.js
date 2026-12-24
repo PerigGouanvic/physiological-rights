@@ -1,0 +1,2 @@
+const { seg, eo } = kit;
+kit.scene('blood', { init(kit) { const K = this.K = W.weeks(kit, 'blk'); this.D = W.draw(kit, 'blood', '', K.svg, W.slip('bls', 80, 760, 840, 'Blood test, week 12', [['Zinc', 'no change']], 170, 84) + K.html); K.bind(this.D); this.r = this.D.q('bls-r')[0]; W.src(kit, 'Prasad, 2020', 1480); this.s = W.say(kit, [['The blood test has not moved.', .1]]); }, render(t) { this.s(t); this.K.set(12); this.r.style.opacity = eo(seg(t, .7, 1.2)); } });

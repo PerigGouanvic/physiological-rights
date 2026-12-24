@@ -1,0 +1,3 @@
+const { seg, eo, eio } = kit;
+kit.scene('slow', { init(kit) { this.C = W.chart(kit, 'sl', 'slow', { html: W.lab(630, 1356, 300, 'year 0', 60, 'text-align:right;font-style:normal;font-weight:600').replace('class="tag"', 'class="tag sl-y"') }); this.y = this.C.D.q('sl-y')[0]; this.s = W.say(kit, [['Another stays just above it,', .1, 4.6], ['for twenty years.', 4.8]]); },
+  render(t, kit) { this.s(t); const p = seg(t, .8, 10.8); this.C.a.set(1); this.C.D.q('sla')[0].style.opacity = 1 - .8 * seg(t, 0, .8); this.C.ring(kit.start + t, .55 * (1 - seg(t, 0, .7))); this.C.b.set(p); this.y.textContent = 'year ' + Math.floor(20 * p + 1e-6); } });

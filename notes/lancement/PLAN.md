@@ -59,6 +59,7 @@ C'est le seul vrai blocage du lancement.
 ### 4c. Prendre de l'avance
 
 - 4c1. **File de production prête le 23 décembre 2026** : `notes/lancement/HEBDOMADAIRES.md`, quatorze vidéos courtes avec scripts, sources et précautions. Une autre session les fabrique. L'état de chacune se lit dans la file.
+- 4c1a. **Les quatorze sont fabriquées et montrées à Perig, muettes, le 24 décembre 2026.** Restent ses réactions, la musique et la validation.
 - 4c2. Perig n'a encore vu ni les scripts ni l'ordre : il tranche en regardant les vidéos. Les quatre courtes proposées plus tôt sont dans la file (H1, H3, H6, H7), ainsi que le rat de Burns (H2).
 - 4c3. La vidéo « La carence, fonction par fonction » (V17) porte tout le site. Ne pas la proposer avant que Perig se dise prêt.
 

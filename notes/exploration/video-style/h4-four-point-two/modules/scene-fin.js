@@ -1,0 +1,2 @@
+const { seg, eo } = kit;
+kit.scene('fin', { init(kit) { this.D = W.fin(kit, 'Four Point Two', '', W.slip('fnk', 80, 620, 860, 'Blood test', [['Potassium', '4.2', 'mmol/L']], 128, 68) + W.warn('fn-w', 980, 'Too much potassium in the blood is dangerous. Ask before you supplement, above all with kidney disease or heart medication.', 56)); this.w = this.D.q('fn-w')[0]; }, render(t) { this.D.fin(t); W.show(this.w, eo(seg(t, .5, .9)), 0); } });

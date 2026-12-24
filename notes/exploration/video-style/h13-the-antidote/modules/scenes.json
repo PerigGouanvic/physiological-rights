@@ -1,0 +1,85 @@
+{
+ "v": 1,
+ "stage": "final",
+ "prompt": "2",
+ "lang": "en",
+ "look": "Ink engraving on cream paper, one green, gold for light only",
+ "palettes": [
+  [
+   "#F5F2EC",
+   "#1C1A16",
+   "#40916C",
+   "#2D6A4F",
+   "#C9922E"
+  ]
+ ],
+ "theirs": 1,
+ "brand": "given",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "background": "#F5F2EC",
+ "fonts": {
+  "serif": {
+   "family": "Cormorant Garamond",
+   "files": [
+    {
+     "file": "cormorant-500.woff2",
+     "weight": 500
+    },
+    {
+     "file": "cormorant-600.woff2",
+     "weight": 600
+    },
+    {
+     "file": "cormorant-500i.woff2",
+     "weight": 500,
+     "style": "italic"
+    },
+    {
+     "file": "cormorant-600i.woff2",
+     "weight": 600,
+     "style": "italic"
+    }
+   ],
+   "or": "fraunces"
+  }
+ },
+ "scenes": [
+  {
+   "id": "overdose",
+   "name": "overdose",
+   "dur": 6
+  },
+  {
+   "id": "shield",
+   "name": "shield",
+   "dur": 9,
+   "enter": "fade"
+  },
+  {
+   "id": "antidote",
+   "name": "antidote",
+   "dur": 9,
+   "enter": "fade"
+  },
+  {
+   "id": "eight",
+   "name": "eight",
+   "dur": 12,
+   "enter": "fade"
+  },
+  {
+   "id": "own",
+   "name": "own",
+   "dur": 7,
+   "enter": "fade"
+  },
+  {
+   "id": "fin",
+   "name": "fin",
+   "dur": 7,
+   "enter": "fade"
+  }
+ ]
+}

@@ -10,7 +10,11 @@
 
 ## B. Règles de la file
 
-1. **Fabriquer dans l'ordre**, une vidéo à la fois, l'envoyer à Perig, passer à la suivante sans attendre sa réponse. S'il répond, corriger d'abord.
+1. **Deux agents travaillent en même temps (Perig, 24 décembre 2026).** L'agent A continue dans l'ordre, à partir de H5. L'agent B part de la fin, H14, puis H13, H12, etc. Une vidéo à la fois, l'envoyer à Perig, passer à la suivante sans attendre sa réponse. S'il répond, corriger d'abord.
+   - 1a. **Réserver avant de commencer.** `git pull`, relire la ligne « État » de la vidéo. Si elle dit « à faire », écrire « en cours, agent A » (ou B), pousser tout de suite, puis fabriquer. Si elle est réservée ou montrée, ne pas y toucher.
+   - 1b. **Si le push de la réservation est refusé**, faire `git pull --no-rebase`, relire l'état, et céder la vidéo si l'autre l'a prise entre-temps.
+   - 1c. **S'arrêter quand les deux se rejoignent**, c'est-à-dire quand plus aucune vidéo n'est « à faire ». Ne pas entamer la réserve (partie C) sans l'accord de Perig.
+   - 1d. **Fichiers communs.** Chacun travaille dans le dossier de son film. Un dessin nouveau reste dans ce dossier. Ne modifier ni `modele/` ni `outils/` pendant que l'autre travaille, sauf pour réparer une panne, et le pousser aussitôt.
 2. Les scripts sont de Claude, à partir du site. Perig ne les a pas encore vus et n'a pas choisi l'ordre : il tranche sur pièces.
 3. Sans musique fournie dans la session, livrer muet (README, partie 7).
 4. Les sources citées ici ont été relues dans `_sources/` le 23 décembre 2026, au résumé sauf mention contraire. Ne pas ajouter un chiffre sans le relire à la source.
@@ -91,7 +95,7 @@ Attention : c'est un calcul, l'article dit « may fall significantly short » : 
 
 ## H4. Four Point Two (environ 55 s) · V3
 
-État : à faire.
+État : montrée, muette, le 23 décembre 2026. Film : `video-style/h4-four-point-two/`.
 Pages : `_rights/potassium.md`, l. 68 à 94 ; `_drugs/diuretics.md`, l. 45. Sources : `_sources/gumz-2015.md`, `_sources/dorup-1988.md` (résumé).
 
 1. (5) “Potassium, 4.2. The report says normal.”
@@ -114,7 +118,7 @@ Attention : la mention de la scène 8 est obligatoire, et doit rester lisible (a
 
 ## H5. The Slow Line (environ 25 s) · V23
 
-État : à faire.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h5-the-slow-line/`.
 Page : `_editorials/the-invisible-medical-emergency.md`, l. 20 à 29. Aucune donnée.
 
 1. (6) “One line crosses the threshold. The alarm rings.”
@@ -129,7 +133,7 @@ Attention : une seule idée, pas de chiffre. L'essentiel est l'attente de la sc�
 
 ## H6. The Perfect Calcium (environ 35 s) · V4
 
-État : à faire.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h6-perfect-calcium/`.
 Page : `_critique/behind-every-test-an-industry.md`, l. 105. Source : `_sources/calcium-status-2022.md`, passages lus (accès libre).
 
 1. (5) “Calcium, 2.35. Perfect.”
@@ -148,7 +152,7 @@ Attention : la citation exacte est « cannot be interpreted as a marker of calci
 
 ## H7. Soap (environ 35 s) · V25
 
-État : à faire.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h7-soap/`.
 Page : `_critique/the-fall-of-hygiene.md`. Aucune donnée.
 
 1. (5) “Hygiene once named a whole art of living.”
@@ -167,7 +171,7 @@ Attention : la page rend hommage à cette victoire. Pas d'ironie sur les microbe
 
 ## H8. Researchers Have Discovered, Again (environ 45 s) · V89
 
-État : à faire. La plus drôle.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h8-discovered-again/`. La plus drôle.
 Page : `_critique/researchers-have-discovered-again.md`, l. 28 à 43. Le texte entre guillemets est le modèle fictif de la page.
 
 1. (7) “New Study Finds [MAGNESIUM] May Lower Your Risk of [HEART FAILURE].”
@@ -188,7 +192,7 @@ Attention : aucun vrai journal, aucun vrai nom. Le rythme fait l'humour : c'est 
 
 ## H9. Twelve Weeks (environ 45 s) · V8
 
-État : à faire.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h9-twelve-weeks/`.
 Page : `_critique/ai-mirror-medical-information-zinc.md`, l. 73. Source : `_sources/prasad-2020.md`, résumé (accès libre).
 
 1. (6) “Volunteers agree to eat very little zinc.”
@@ -209,7 +213,7 @@ Attention : modèle expérimental sur peu de volontaires (deux dans l'article de
 
 ## H10. Look at Her Tongue (environ 60 s) · V13
 
-État : à faire. La plus utile aux proches et aux soignants.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h10-look-at-her-tongue/`. La plus utile aux proches et aux soignants.
 Page : `_rights/water.md`, l. 76, 86 à 104. Sources : `_sources/hooper-2015.md`, `_sources/el-sharkawy-2015.md`, `_sources/bunn-2019.md`.
 
 1. (7) “Is she drinking enough? Someone looks at her tongue. Someone pinches her skin.”
@@ -232,7 +236,7 @@ Attention : la citation complète est « Individual tests should not be used in 
 
 ## H11. The Quiet Number (environ 50 s) · V61
 
-État : à faire.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h11-the-quiet-number/`.
 Page : `_rights/insulin.md`, l. 40 à 73. Source : `_sources/crofts-2016.md`, résumé.
 
 1. (6) “Blood sugar, normal. Year after year.”
@@ -253,7 +257,7 @@ Attention : 2 079 sur 4 185, soit 49,7 %, que l'article appelle « just over hal
 
 ## H12. Eight Glasses (environ 50 s) · V59
 
-État : à faire.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h12-eight-glasses/`.
 Page : `_rights/water.md`, l. 60, 112 et 151 à 153. Sources : `_sources/valtin-2002.md`, `_sources/almond-2005.md`, `_sources/phillips-1984.md`, résumés.
 
 1. (5) “Drink eight glasses of water a day.”
@@ -272,7 +276,7 @@ Attention : « Many had drunk too much » résume une association avec la prise 
 
 ## H13. The Antidote (environ 45 s) · V47
 
-État : à faire.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h13-the-antidote/`.
 Page : `_rights/glutathione.md`, l. 87. Source : `_sources/prescott-1979.md`, résumé.
 
 1. (6) “An overdose of acetaminophen can destroy a liver.”
@@ -291,7 +295,7 @@ Attention : la mention finale est obligatoire. Quarante patients traités dans l
 
 ## H14. Vitamin D Winter (environ 45 s) · V51
 
-État : à faire. De saison en janvier et février : peut passer en tête de file.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h14-vitamin-d-winter/`. De saison en janvier et février : peut passer en tête de file.
 Page : `_rights/vitamin-d.md`, l. 67. Sources : `_sources/webb-1988.md`, `_sources/barger-lux-2002.md`, résumés.
 
 1. (6) “Boston, a cloudless day in January.”

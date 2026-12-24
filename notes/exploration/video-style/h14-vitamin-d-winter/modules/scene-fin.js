@@ -1,0 +1,1 @@
+kit.scene('fin', { init(kit) { this.K = W.fin(kit, 'Vitamin D Winter', '<g class="fn-s">' + W.sun(kit, 'fns') + '</g>' + W.floor(kit, 1300)); this.r = this.K.q('fns-r'); this.g = this.K.q('fn-s')[0]; }, render(t, kit) { this.K.fin(t); W.at(this.g, 510, 1100); W.shine(this.r, 1, kit.start + t); } });

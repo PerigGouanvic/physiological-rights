@@ -1,0 +1,9 @@
+const { seg, eo, eio } = kit, X = [250, 730], Y0 = 1400 - 498 / 512 * 480, lev = v => 1400 - v * 455 - 0;
+kit.scene('split', {
+  init(kit) { this.b = X.map((x, i) => W.beast(kit, 'sp' + i, 'person', x - 240, 926, 480, 3 + i)); this.g = X.flatMap((x, j) => Array.from({ length: 8 }, (_, i) => W.glass(kit, 'sg' + j + i, .42)));
+    const m = [.38, .92]; this.D = W.draw(kit, 'split', '', W.floor(kit, 1400) + this.b.map(b => b.svg).join('') + this.g.map(g => g.svg).join('') + X.map((x, i) => '<path class="sp-m" pathLength="1" d="M' + (x - 128) + ' ' + lev(m[i]) + 'H' + (x + 128) + '" stroke-width="7" stroke-linecap="round" style="stroke:var(--main)"/>').join(''), X.map((x, i) => '<div class="tag sp-l" style="left:' + (x + 146) + 'px;top:' + (lev(m[i]) - 34) + 'px;font-size:46px;line-height:.95"><span>needs<br>this</span></div>').join('') + ['too much', 'too little'].map((w, i) => W.lab(X[i] - 160, 1420, 320, w, 58, 'font-weight:600;background:var(--ground)').replace('class="tag"', 'class="tag sp-w"')).join(''));
+    this.b.forEach(b => b.bind(this.D.root)); this.g.forEach(g => g.bind(this.D.root)); this.m = this.D.q('sp-m'); this.l = this.D.q('sp-l'); this.w = this.D.q('sp-w'); W.src(kit, 'A diagram, not data', 1500);
+    this.s = W.say(kit, [['One body needs less, another needs more.', .1, 4], ['A single number will be wrong for someone.', 4.2]]); },
+  render(t, kit) { this.s(t); const T = kit.start + t; this.m.forEach((e, i) => { W.ink(e, eio(seg(t, .8 + i * 1.2, 1.4 + i * 1.2))); W.show(this.l[i], eo(seg(t, 1.2 + i * 1.2, 1.6 + i * 1.2)), 0); W.show(this.w[i], eo(seg(t, 7.4 + i * .6, 7.8 + i * .6)), 0); this.b[i].set(.66 * eio(seg(t, 4.4, 7.2)), T); });
+    this.g.forEach((g, k) => { const j = k >> 3, i = k % 8, a = 4.3 + i * .3; g.set(X[j] - 96 + (i % 4) * 64, 660 + (i >> 2) * 104, 0, .92 * (1 - eio(seg(t, a, a + .6)))); g.g.style.opacity = eo(seg(t, 3.4 + i * .05, 3.8 + i * .05)); }); }
+});

@@ -1,0 +1,1 @@
+kit.scene('fin', { init(kit) { this.K = W.fin(kit, 'The Slow Line', '<g transform="translate(510 900) scale(1.7)">' + W.bell('fn-l') + '</g>'); W.ring(this.K, 'fn-l', 0, 0); W.src(kit, 'A diagram, not data', 1480); }, render(t) { this.K.fin(t); } });

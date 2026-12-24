@@ -1,0 +1,85 @@
+{
+ "v": 1,
+ "stage": "final",
+ "prompt": "2",
+ "lang": "en",
+ "look": "Ink engraving on cream paper, one green, gold for light only",
+ "palettes": [
+  [
+   "#F5F2EC",
+   "#1C1A16",
+   "#40916C",
+   "#2D6A4F",
+   "#C9922E"
+  ]
+ ],
+ "theirs": 1,
+ "brand": "given",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "background": "#F5F2EC",
+ "fonts": {
+  "serif": {
+   "family": "Cormorant Garamond",
+   "files": [
+    {
+     "file": "cormorant-500.woff2",
+     "weight": 500
+    },
+    {
+     "file": "cormorant-600.woff2",
+     "weight": 600
+    },
+    {
+     "file": "cormorant-500i.woff2",
+     "weight": 500,
+     "style": "italic"
+    },
+    {
+     "file": "cormorant-600i.woff2",
+     "weight": 600,
+     "style": "italic"
+    }
+   ],
+   "or": "fraunces"
+  }
+ },
+ "scenes": [
+  {
+   "id": "eight",
+   "name": "eight",
+   "dur": 5
+  },
+  {
+   "id": "shelves",
+   "name": "shelves",
+   "dur": 9,
+   "enter": "fade"
+  },
+  {
+   "id": "marathon",
+   "name": "marathon",
+   "dur": 13,
+   "enter": "fade"
+  },
+  {
+   "id": "thirst",
+   "name": "thirst",
+   "dur": 10,
+   "enter": "fade"
+  },
+  {
+   "id": "split",
+   "name": "split",
+   "dur": 10,
+   "enter": "fade"
+  },
+  {
+   "id": "fin",
+   "name": "fin",
+   "dur": 3.5,
+   "enter": "fade"
+  }
+ ]
+}

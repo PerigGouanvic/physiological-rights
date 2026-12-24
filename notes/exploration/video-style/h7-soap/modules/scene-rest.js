@@ -1,0 +1,3 @@
+const { seg, eo, eio, lerp } = kit;
+kit.scene('rest', { init(kit) { this.H = W.hyg(kit, 're', 'rest', Array.from({ length: 5 }, () => '<path class="re-u" pathLength="1" d="M-70 0H70" stroke-width="5" stroke-linecap="round" style="stroke:var(--main)"/>').join('')); this.u = this.H.D.q('re-u'); this.s = W.say(kit, [['What do we call the rest?', .1]]); },
+  render(t, kit) { this.s(t); const T = kit.start + t, R = 326; this.H.set(T, { r: 150, soap: 1, spread: R, drift: seg(t, 0, 2), items: i => .14 + .86 * eio(seg(t, .5 + i * .3, 1.5 + i * .3)) }); this.u.forEach((e, i) => { const a = (-90 + i * 72) * Math.PI / 180; W.at(e, 510 + R * Math.cos(a) * 1.02, 1050 + R * Math.sin(a) + 128); W.ink(e, eio(seg(t, 2.6 + i * .3, 3.3 + i * .3))); }); } });

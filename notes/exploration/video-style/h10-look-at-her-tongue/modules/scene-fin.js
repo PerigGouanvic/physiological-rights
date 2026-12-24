@@ -1,0 +1,1 @@
+kit.scene('fin', { init(kit) { this.g = W.glass(kit, 'fng', 2.2); this.K = W.fin(kit, 'Look at Her Tongue', this.g.svg + W.floor(kit, 1303)); this.g.bind(this.K.root); }, render(t) { this.K.fin(t); this.g.set(510, 1100, 0, .85); } });
