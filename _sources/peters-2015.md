@@ -1,0 +1,35 @@
+---
+sid: "peters-2015"
+title: "Low-Dose Creatine Supplementation Lowers Plasma Guanidinoacetate, but Not Plasma Homocysteine, in a Double-Blind, Randomized, Placebo-Controlled Trial"
+short: "Peters et al., 2015"
+authors:
+  - "Brandilyn A Peters"
+  - "Megan N Hall"
+  - "Xinhua Liu"
+  - "Faruque Parvez"
+  - "Abu B Siddique"
+  - "Hasan Shahriar"
+  - "Mohammad Nasir Uddin"
+  - "Tariqul Islam"
+  - "Vesna Ilievski"
+  - "Joseph H Graziano"
+  - "Mary V Gamble"
+container: "The Journal of nutrition"
+year: "2015"
+volume: "145"
+issue: "10"
+pages: "2245-2252"
+doi: "10.3945/jn.115.216739"
+pmid: "26311810"
+pmcid: "PMC4580963"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "creatine supplementation downregulates endogenous creatine synthesis"
+    paras:
+      - "BACKGROUND: Creatine synthesis from guanidinoacetate consumes ~50% of s-adenosylmethionine (SAM)-derived methyl groups, accounting for an equivalent proportion of s-adenosylhomocysteine (SAH) and total homocysteine (tHcys) synthesis. Dietary creatine inhibits the synthesis of guanidinoacetate, thereby lowering plasma tHcys in rats. OBJECTIVE: We tested the hypotheses that creatine supplementation lowers plasma guanidinoacetate, increases blood SAM, lowers blood SAH, and lowers plasma tHcys. METHODS: Bangladeshi adults were randomly assigned to receive 1 of 4 treatments for 12 wk: placebo (n = 101), 3 g/d creatine (Cr; n = 101), 400 μg/d folic acid (FA; n = 153), or 3 g/d creatine plus 400 μg/d folic acid (Cr+FA; n = 103). The outcomes of plasma guanidinoacetate and tHcys, as well as whole blood SAM and SAH, were analyzed at baseline and week 12 by HPLC. Treatment effects of creatine supplementation were examined with the use of the group comparisons of Cr vs. placebo and Cr+FA vs. FA. RESULTS: Plasma guanidinoacetate declined by 10.6% (95% CI: 4.9, 15.9) in the Cr group while increasing nonsignificantly in the placebo group (3.7%; 95% CI: -0.8, 8.5) (Pgroup difference = 0.0002). Similarly, plasma guanidinoacetate declined by 9.0% (95% CI: 3.4, 14.2) in the Cr+FA group while increasing in the FA group (7.0%; 95% CI: 2.0, 12.2) (Pgroup difference < 0.0001). Plasma tHcys declined by 23.4% (95% CI: 19.5, 27.1) and 21.0% (95% CI: 16.4, 25.2) in the FA and Cr+FA groups, respectively (Pgroup difference = 0.41), with no significant changes in the placebo or Cr groups (Pgroup difference = 0.35). A decrease in guanidinoacetate over time was associated with a decrease in tHcys over time in the Cr+FA group (β = 0.30; 95% CI: 0.17, 0.43; P < 0.0001). CONCLUSIONS: Our findings indicate that whereas creatine supplementation downregulates endogenous creatine synthesis, this may not on average lower plasma tHcys in humans. However, tHcys did decrease in those participants who experienced a decline in plasma guanidinoacetate while receiving creatine plus folic acid supplementation. This trial was registered at clinicaltrials.gov as NCT01050556."
+---

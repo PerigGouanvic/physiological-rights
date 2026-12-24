@@ -1,0 +1,22 @@
+{
+ "sid": "traverso-2013",
+ "short": "Traverso et al., 2013",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "While GSH deficiency, or a decrease in the GSH/glutathione disulphide (GSSG) ratio, leads to an increased susceptibility to oxidative stress"
+   ]
+  },
+  {
+   "key": "cisplatin",
+   "where": "Cisplatin resistance",
+   "anchor": "Three mechanisms have been proposed for the role of GSH",
+   "marks": [
+    "GSH may serve as a cofactor in facilitating MRP2-mediated CDDP efflux in mammalian cells"
+   ]
+  }
+ ]
+}

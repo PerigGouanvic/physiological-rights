@@ -1,0 +1,23 @@
+{
+ "sid": "dean-2019",
+ "short": "Dean et al., 2019",
+ "excerpts": [
+  {
+   "key": "expression",
+   "where": "Results",
+   "anchor": "in situ hybridization for INMT mRNA",
+   "marks": [
+    "INMT mRNA, stained red/pink for the single staining in situ experiments, was consistently detected in rat visual cortex (panel A), human medial frontal cortex (panel B), rat (panel C) and human (panel D) pineal gland, and rat (panel E) and human (panel F) choroid plexus."
+   ],
+   "from": "To investigate the cortical"
+  },
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Whether DMT is biosynthesized in the mammalian brain is unknown."
+   ]
+  }
+ ]
+}

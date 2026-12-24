@@ -68,7 +68,7 @@ Here the article quietly decides what kind of problem this is: a shopping proble
 
 Two moves in one paragraph. First, a dietitian not involved in the study reassures you that food is enough, which contradicts the premise of the story you have just read (if food were enough, who are the people in the lowest quintile?). Then you are sent to your doctor.
 
-Follow the instruction. The doctor will order a serum level if anything at all, and for magnesium, potassium or zinc that number is held steady by the body at the expense of the tissues, so it reads normal until the deficit is deep. A normal result, and the advice to eat a balanced diet. You are back at slot ④. The article has sent you around a loop and called it caution.
+Follow the instruction. The doctor will order a serum level if anything at all, and for magnesium, potassium or zinc that number is held steady by the body at the expense of the tissues, so it reads normal until the deficit is deep{% include cite.html id="ismail-2010" ex="abstract" %}{% include cite.html id="dorup-1988" ex="abstract" %}{% include cite.html id="king-2015" ex="abstract" %}. A normal result, and the advice to eat a balanced diet. You are back at slot ④. The article has sent you around a loop and called it caution.
 
 ### ⑥ The deferral clause
 

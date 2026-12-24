@@ -11,6 +11,7 @@ tags:
   - amino-acids
 date: 2026-08-14
 description: "Endogenous creatine synthesis (via GAMT) is one of the largest consumers of methyl groups in the human body, alongside hepatic phosphatidylcholine synthesis via PEMT. Supplementing creatine spares methionine, indirectly spares betaine and choline, and reduces the load on the folate/B12 remethylation cycle."
+last_revised: December 2026
 ---
 
 # Did you know…
@@ -23,7 +24,7 @@ The final step of endogenous creatine synthesis is catalyzed by GAMT (guanidinoa
 
 ## What this means downstream
 
-Every methyl group used has to be regenerated. Homocysteine, the product of every methyl-transfer reaction, is remethylated back to methionine by one of two pathways: MTR (methionine synthase, folate- and B12-dependent) or BHMT (betaine-homocysteine methyltransferase, betaine-dependent). Supplementing creatine cuts demand on **both** pathways at the source. The methionine you save comes with a matching reduction in downstream betaine and folate/B12 turnover.
+Every methyl group used has to be regenerated. Homocysteine, the product of every methyl-transfer reaction, is remethylated back to methionine by one of two pathways: MTR (methionine synthase, folate- and B12-dependent) or BHMT (betaine-homocysteine methyltransferase, betaine-dependent). Supplementing creatine cuts demand on **both** pathways at the source.{% include cite.html id="stead-2001" ex="abstract" %}{% include cite.html id="peters-2015" ex="abstract" %} The methionine you save comes with a matching reduction in downstream betaine and folate/B12 turnover.
 
 ## The condition
 

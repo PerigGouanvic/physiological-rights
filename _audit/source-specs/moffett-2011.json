@@ -1,0 +1,34 @@
+{
+ "sid": "moffett-2011",
+ "short": "Moffett and Moore, 2011",
+ "excerpts": [
+  {
+   "key": "elements",
+   "where": "Negligence and the standard of care",
+   "anchor": "Negligence, in general, is legally defined as",
+   "marks": [
+    "It requires four conditions (elements) be met for the plaintiff to recover damages."
+   ],
+   "from": "In law, medical malpractice",
+   "to": "synonymous with the “standard of care.”"
+  },
+  {
+   "key": "states",
+   "where": "State statutes",
+   "anchor": "prompted state legislatures to pass statutes",
+   "marks": [
+    "The ruling in Helling v Carey prompted state legislatures to pass statutes that defined the standard of care in their jurisdiction."
+   ],
+   "to": "in their jurisdiction."
+  },
+  {
+   "key": "modern",
+   "where": "Conclusion",
+   "anchor": "In conclusion, the concept of the standard of care has evolved",
+   "marks": [
+    "what a minimally competent physician in the same field would do in the same situation"
+   ],
+   "to": "with the same resources."
+  }
+ ]
+}

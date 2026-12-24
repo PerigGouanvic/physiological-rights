@@ -1,0 +1,16 @@
+{
+ "sid": "cui-2011-bats",
+ "short": "Cui et al., 2011",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3206078/",
+ "excerpts": [
+  {
+   "key": "lineages",
+   "where": "Introduction",
+   "anchor": "The ability to synthesize Vc has been lost independently",
+   "to": "to catalyze the last step of the Vc synthesis pathway",
+   "marks": [
+    "in some bats [8], in guinea pigs [10] and in primates of the suborder Haplorrhini"
+   ]
+  }
+ ]
+}

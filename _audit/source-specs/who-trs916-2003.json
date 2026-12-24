@@ -1,0 +1,35 @@
+{
+ "sid": "who-trs916-2003",
+ "short": "WHO/FAO, 2003",
+ "title": "Diet, nutrition and the prevention of chronic diseases: report of a joint WHO/FAO expert consultation",
+ "authors": [
+  "World Health Organization",
+  "Food and Agriculture Organization"
+ ],
+ "container": "WHO Technical Report Series 916",
+ "year": "2003",
+ "url": "https://iris.who.int/handle/10665/42665",
+ "excerpts": [
+  {
+   "key": "minimum",
+   "where": "Osteoporosis, disease-specific recommendations",
+   "anchor": "In countries with a high fracture incidence, a minimum of",
+   "marks": [
+    "a minimum of 400--500 mg of calcium intake is required to prevent osteoporosis"
+   ],
+   "from": "In countries with",
+   "to": "to prevent osteoporosis."
+  },
+  {
+   "key": "paradox",
+   "where": "Osteoporosis, disease-specific recommendations",
+   "anchor": "which highlighted the calcium paradox",
+   "marks": [
+    "hip fracture rates are higher in developed countries where calcium intake is higher than in developing countries where calcium intake is lower"
+   ],
+   "from": "With regard to calcium intakes",
+   "to": "to all countries worldwide.",
+   "until": "not necessarily applicable to all countries"
+  }
+ ]
+}

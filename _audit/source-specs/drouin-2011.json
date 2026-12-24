@@ -1,0 +1,17 @@
+{
+ "sid": "drouin-2011",
+ "short": "Drouin, Godin & Pagé, 2011",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3145266/",
+ "excerpts": [
+  {
+   "key": "mammals",
+   "where": "Mammals",
+   "anchor": "this trait has been lost in three mammalian lineages",
+   "from": "Fig. (3) shows",
+   "to": "anthropoid primates (Supplemental Table 2).",
+   "marks": [
+    "this trait has been lost in three mammalian lineages: bats, guinea pigs and anthropoid primates"
+   ]
+  }
+ ]
+}

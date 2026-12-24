@@ -1,0 +1,36 @@
+{
+ "sid": "ods-vitamin-c",
+ "short": "NIH ODS, Vitamin C",
+ "title": "Vitamin C: Fact Sheet for Health Professionals",
+ "authors": [
+  "NIH Office of Dietary Supplements"
+ ],
+ "container": "ods.od.nih.gov",
+ "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/",
+ "excerpts": [
+  {
+   "key": "rda",
+   "where": "Recommended Intakes, Table 1 (male, female, pregnancy, lactation)",
+   "anchor": "19+ years",
+   "marks": [
+    "19+ years 90 mg 75 mg 85 mg 120 mg"
+   ]
+  },
+  {
+   "key": "basis",
+   "where": "Recommended Intakes",
+   "anchor": "Table 1 lists the current RDAs for vitamin C",
+   "marks": [
+    "The RDAs for vitamin C are based on its known physiological and antioxidant functions in white blood cells and are much higher than the amount required for protection from deficiency"
+   ]
+  },
+  {
+   "key": "risks",
+   "where": "Health Risks from Excessive Vitamin C",
+   "anchor": "In general, vitamin C has low toxicity",
+   "marks": [
+    "these are not generally considered a risk in healthy individuals"
+   ]
+  }
+ ]
+}

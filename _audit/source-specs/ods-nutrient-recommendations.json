@@ -1,0 +1,28 @@
+{
+ "sid": "ods-nutrient-recommendations",
+ "short": "NIH ODS, nutrient recommendations",
+ "title": "Nutrient Recommendations and Databases",
+ "authors": [
+  "National Institutes of Health, Office of Dietary Supplements"
+ ],
+ "container": "Office of Dietary Supplements",
+ "year": "2026",
+ "excerpts": [
+  {
+   "key": "dri",
+   "where": "Dietary Reference Intakes",
+   "anchor": "DRI is the general term for a set of reference values",
+   "marks": [
+    "DRI is the general term for a set of reference values used to plan and assess nutrient intakes of healthy people."
+   ]
+  },
+  {
+   "key": "rda",
+   "where": "Dietary Reference Intakes",
+   "anchor": "Recommended Dietary Allowance (RDA): Average daily level",
+   "marks": [
+    "Recommended Dietary Allowance (RDA): Average daily level of intake sufficient to meet the nutrient requirements of nearly all (97–98%) healthy individuals; often used to plan nutritionally adequate diets for individuals."
+   ]
+  }
+ ]
+}

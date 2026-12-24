@@ -1,0 +1,24 @@
+{
+ "sid": "vandegrift-2017",
+ "short": "Vandegrift et al., 2017",
+ "excerpts": [
+  {
+   "key": "germ",
+   "where": "Abstract",
+   "anchor": "The concept of hygiene is rooted",
+   "marks": [
+    "hygiene has become increasingly conflated with sterilization"
+   ],
+   "to": "conflated with sterilization."
+  },
+  {
+   "key": "usage",
+   "where": "Introduction",
+   "anchor": "The word hygiene originates with Hygieia",
+   "marks": [
+    "more modern usage tends to refer specifically to the practice of cleanliness"
+   ],
+   "to": "any action of hand cleansing” [2]."
+  }
+ ]
+}

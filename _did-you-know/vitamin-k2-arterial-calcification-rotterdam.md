@@ -10,6 +10,7 @@ tags:
   - rotterdam-study
 date: 2026-09-09
 description: "The Rotterdam Study (2004) of 4,807 subjects with no history of myocardial infarction at baseline found that higher dietary vitamin K2 intake was linked to 52% lower odds of severe aortic calcification and a 57% lower coronary mortality over seven to ten years. Vitamin K1 showed no such association. K2 activates Matrix Gla Protein, the endogenous inhibitor of vascular calcification."
+last_revised: December 2026
 ---
 
 # Did you know…
@@ -28,11 +29,11 @@ The specific magnitudes: **odds ratio 0.48 for severe aortic calcification, rela
 
 ## The mechanism, in one sentence
 
-Matrix Gla Protein (MGP) is a small vitamin-K-dependent protein secreted by vascular smooth muscle cells that, when carboxylated by vitamin K, binds calcium and redirects it away from arterial walls. Uncarboxylated MGP, which is what circulates in vitamin K2 deficiency, cannot bind calcium. The calcium then deposits where it should not.
+Matrix Gla Protein (MGP) is a small vitamin-K-dependent protein secreted by vascular smooth muscle cells that, when carboxylated by vitamin K, binds calcium and redirects it away from arterial walls.{% include cite.html id="theuwissen-2012" ex="abstract" %} Uncarboxylated MGP, which is what circulates in vitamin K2 deficiency, cannot bind calcium. The calcium then deposits where it should not.
 
 ## What the standard fortification does
 
-Vitamin K fortification, where it exists, addresses K1. Warfarin, the anticoagulant that has anchored the vitamin K conversation in cardiology for sixty years, works by blocking the recycling of vitamin K for coagulation and, incidentally, blocks it for MGP activation. Neither the fortification programs, nor the standard supplement, nor the anticoagulation infrastructure, treat K2 as a separate physiological parameter deserving of measurement. It is not measured in any ordinary panel.
+Vitamin K fortification, where it exists, addresses K1. Warfarin, the anticoagulant that has anchored the vitamin K conversation in cardiology for sixty years, works by blocking the recycling of vitamin K for coagulation and, incidentally, blocks it for MGP activation.{% include cite.html id="danziger-2008" ex="abstract" %} Neither the fortification programs, nor the standard supplement, nor the anticoagulation infrastructure, treat K2 as a separate physiological parameter deserving of measurement. It is not measured in any ordinary panel.
 
 ---
 

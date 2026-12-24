@@ -1,0 +1,24 @@
+{
+ "sid": "forman-2009",
+ "short": "Forman et al., 2009",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "the most abundant low molecular weight thiol compound synthesized in cells",
+    "GSH plays critical roles in protecting cells from oxidative damage and the toxicity of xenobiotic electrophiles"
+   ]
+  },
+  {
+   "key": "compartments",
+   "where": "Glutathione in and outside cells",
+   "anchor": "GSH is found in the cytosol of cells where it is in the range",
+   "marks": [
+    "In plasma GSH is in the micromolar range"
+   ],
+   "to": "In plasma GSH is in the micromolar range"
+  }
+ ]
+}

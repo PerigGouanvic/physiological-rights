@@ -1,0 +1,30 @@
+{
+ "sid": "wikipedia-hygieia",
+ "short": "Wikipedia, Hygieia",
+ "title": "Hygieia",
+ "authors": [
+  "Wikipedia contributors"
+ ],
+ "container": "Wikipedia",
+ "year": "2026",
+ "excerpts": [
+  {
+   "key": "daughter",
+   "where": "Introduction",
+   "anchor": "is a goddess of health",
+   "marks": [
+    "She is often referred to as a daughter of Asclepius[4] and his wife Epione, but replaces Epione as an iconographical consort."
+   ],
+   "to": "iconographical consort."
+  },
+  {
+   "key": "sisters",
+   "where": "Introduction",
+   "anchor": "Hygieia and her four sisters each performed",
+   "marks": [
+    "Hygieia and her four sisters each performed a facet of Apollo's art: Hygieia, health, cleanliness, and sanitation); Panacea, universal remedy; Iaso, recuperation from illness; Aceso, the healing process; and Aegle, radiant good health."
+   ],
+   "to": "radiant good health."
+  }
+ ]
+}

@@ -5,7 +5,7 @@ description: The word hygiene once named the daily specification of what a body 
   reduction is measurable in ordinary language today, and it is one of the cleanest
   examples of how a paradigm shift in medicine narrows what its inheritors can even
   think.
-last_revised: July 2026
+last_revised: December 2026
 layout: default
 related:
 - title: All Medicine Is Preventive
@@ -24,11 +24,11 @@ title: The Fall of Hygiene
 
 ## What the word once carried
 
-The Greek noun Ὑγίεια, Hygeia, decomposes into *eu-*, well, and *gwiyēs*, living. It named the state of being well-alive, in the fullness of what living is. The goddess so named was the daughter of Asklepios, and she personified the active maintenance of health by way of life, distinct from the correction of disease by remedy, which was her sister Panacea's domain. The word hygiene, when it entered the modern European languages in the eighteenth century, still carried this ampler meaning. It designated the art of living so as to remain whole. It covered air, food and drink, movement and rest, sleep and waking, evacuations and retentions, the passions of the soul. It was, until well into the nineteenth century, a substantial chapter of any respectable medical textbook. This resource has already told the longer story of that ampler meaning and of the doctrinal armature it rested on (see [*All Medicine Is Preventive*](/definitions/all-medicine-is-preventive/), § III). What follows is a smaller and more focused observation, at the level of the word itself.
+The Greek noun Ὑγίεια, Hygeia, decomposes into *eu-*, well, and *gwiyēs*, living{% include cite.html id="wiktionary-hygies" ex="etymology" %}. It named the state of being well-alive, in the fullness of what living is. The goddess so named was the daughter of Asklepios, and she personified the active maintenance of health by way of life, distinct from the correction of disease by remedy, which was her sister Panacea's domain{% include cite.html id="wikipedia-hygieia" ex="daughter,sisters" %}. The word hygiene, when it entered the modern European languages in the sixteenth century, still carried this ampler meaning{% include cite.html id="cnrtl-hygiene" ex="first" %}. It designated the art of living so as to remain whole. It covered air, food and drink, movement and rest, sleep and waking, evacuations and retentions, the passions of the soul{% include cite.html id="huff-1895" ex="art" %}. It was, until well into the nineteenth century, a substantial chapter of any respectable medical textbook. This resource has already told the longer story of that ampler meaning and of the doctrinal armature it rested on (see [*All Medicine Is Preventive*](/definitions/all-medicine-is-preventive/), § III). What follows is a smaller and more focused observation, at the level of the word itself.
 
 ## The turn
 
-In the second half of the nineteenth century, the word narrowed. The narrowing coincided with the germ theory and its extraordinary public health victories. Pasteur, Koch, John Snow, Edwin Chadwick, Max von Pettenkofer, Rudolf Virchow won a war against contagion whose importance no honest reader disputes. They did so, however, in a vocabulary that centred on removal, interruption, and defence. What they had to combat was the pathogen. What they had to protect was the space in which the healthy body might not be reached by that pathogen. Their achievements in sanitation, water supply, wound care, and puerperal fever gave the word hygiene a new and narrower centre of gravity. Hygiene became the discipline of keeping the invader out.
+In the second half of the nineteenth century, the word narrowed. The narrowing coincided with the germ theory and its extraordinary public health victories{% include cite.html id="vandegrift-2017" ex="germ" %}. Pasteur, Koch, John Snow, Edwin Chadwick, Max von Pettenkofer, Rudolf Virchow won a war against contagion whose importance no honest reader disputes. They did so, however, in a vocabulary that centred on removal, interruption, and defence. What they had to combat was the pathogen. What they had to protect was the space in which the healthy body might not be reached by that pathogen. Their achievements in sanitation, water supply, wound care, and puerperal fever gave the word hygiene a new and narrower centre of gravity. Hygiene became the discipline of keeping the invader out.
 
 The older half of the word did not die at once. It survived in phrases such as *hygiene of life* and *hygienic regimen* well into the twentieth century. But it was steadily displaced. By mid-twentieth century, the noun hygiene, standing alone, no longer evoked a way of eating or a way of living. It evoked cleanliness.
 
@@ -36,9 +36,9 @@ The older half of the word did not die at once. It survived in phrases such as *
 
 The observation can be made in any ordinary sentence a contemporary speaker might produce.
 
-*Hand hygiene* means handwashing. *Oral hygiene* means brushing and flossing. *Hospital hygiene* means the protocols by which a hospital tries not to infect its patients. *Hygiene products* means soap, shampoo, tampons, deodorant, the shelf at the pharmacy. *Personal hygiene* means being clean. *Sleep hygiene*, which sounds like an exception, is in fact the exception that confirms the rule, because it needs the qualifier *sleep* to signal that something other than cleanliness is meant. Without a qualifier, hygiene means keeping something out.
+*Hand hygiene* means handwashing{% include cite.html id="vandegrift-2017" ex="usage" %}. *Oral hygiene* means brushing and flossing. *Hospital hygiene* means the protocols by which a hospital tries not to infect its patients. *Hygiene products* means soap, shampoo, tampons, deodorant, the shelf at the pharmacy. *Personal hygiene* means being clean. *Sleep hygiene*, which sounds like an exception, is in fact the exception that confirms the rule, because it needs the qualifier *sleep* to signal that something other than cleanliness is meant. Without a qualifier, hygiene means keeping something out.
 
-None of these current usages concerns what one eats, what one lacks, what one requires, what one is made of. The regime that Galen called *sex res non naturales* has, in the everyday sense of the word, ceased to be what hygiene names.
+None of these current usages concerns what one eats, what one lacks, what one requires, what one is made of. The regime that the Galenic tradition called *sex res non naturales* has, in the everyday sense of the word, ceased to be what hygiene names.
 
 ## What the reduction costs
 
