@@ -1,0 +1,20 @@
+{
+ "sid": "malhotra-wikipedia",
+ "short": "Wikipedia",
+ "title": "Aseem Malhotra",
+ "authors": [
+  "Wikipedia contributors"
+ ],
+ "container": "en.wikipedia.org",
+ "url": "https://en.wikipedia.org/wiki/Aseem_Malhotra",
+ "excerpts": [
+  {
+   "key": "statins",
+   "where": "Saturated fat, cholesterol and statins",
+   "anchor": "Malhotra denounces what he calls",
+   "marks": [
+    "led to the overmedication of millions of people with statins"
+   ]
+  }
+ ]
+}

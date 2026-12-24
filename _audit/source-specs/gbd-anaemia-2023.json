@@ -1,0 +1,23 @@
+{
+ "sid": "gbd-anaemia-2023",
+ "short": "GBD 2021 Anaemia Collaborators, 2023",
+ "excerpts": [
+  {
+   "key": "prevalence",
+   "where": "Summary, findings",
+   "anchor": "In 2021, the global prevalence of anaemia across all ages was 24·3% (95% uncertainty",
+   "marks": [
+    "In 2021, the global prevalence of anaemia across all ages was 24·3% (95% uncertainty interval [UI] 23·9–24·7), corresponding to 1·92 billion (1·89–1·95) prevalent cases, compared with a prevalence of 28·2% (27·8–28·5) and 1·50 billion (1·48–1·52) prevalent cases in 1990."
+   ],
+   "to": "in 1990."
+  },
+  {
+   "key": "causes",
+   "where": "Results",
+   "anchor": "Across all ages and male and female sexes, the leading causes",
+   "marks": [
+    "the leading causes of anaemia YLDs globally in 2021 were dietary iron deficiency"
+   ]
+  }
+ ]
+}

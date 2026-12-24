@@ -1,0 +1,21 @@
+{
+ "sid": "hadot-iep",
+ "short": "IEP, Pierre Hadot",
+ "title": "Pierre Hadot",
+ "authors": [
+  "Matthew Sharpe"
+ ],
+ "container": "Internet Encyclopedia of Philosophy",
+ "url": "https://iep.utm.edu/hadot/",
+ "excerpts": [
+  {
+   "key": "exercises",
+   "where": "Spiritual exercises",
+   "anchor": "were a series of spiritual exercises",
+   "marks": [
+    "practices of attention (prosoche), meditations (meletai)"
+   ],
+   "to": "(PWL 84)."
+  }
+ ]
+}

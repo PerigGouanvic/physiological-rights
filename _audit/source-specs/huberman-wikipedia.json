@@ -1,0 +1,20 @@
+{
+ "sid": "huberman-wikipedia",
+ "short": "Wikipedia",
+ "title": "Andrew Huberman",
+ "authors": [
+  "Wikipedia contributors"
+ ],
+ "container": "en.wikipedia.org",
+ "url": "https://en.wikipedia.org/wiki/Andrew_Huberman",
+ "excerpts": [
+  {
+   "key": "lead",
+   "where": "Lead",
+   "anchor": "Andrew David Huberman (born",
+   "marks": [
+    "He is an associate professor of neurobiology and ophthalmology at the Stanford University School of Medicine."
+   ]
+  }
+ ]
+}

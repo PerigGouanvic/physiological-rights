@@ -1,0 +1,29 @@
+{
+ "sid": "ames-wikipedia",
+ "short": "Wikipedia",
+ "title": "Bruce Ames",
+ "authors": [
+  "Wikipedia contributors"
+ ],
+ "container": "en.wikipedia.org",
+ "url": "https://en.wikipedia.org/wiki/Bruce_Ames",
+ "excerpts": [
+  {
+   "key": "lead",
+   "where": "Lead",
+   "anchor": "Bruce Nathan Ames (December 16, 1928",
+   "marks": [
+    "He invented the Ames test, a widely used assay for easily and cheaply evaluating the mutagenicity of compounds.[3] The test revolutionized the field of toxicology and has played a crucial role in identifying numerous environmental and industrial carcinogens."
+   ]
+  },
+  {
+   "key": "nas",
+   "where": "Honors",
+   "anchor": "Elected to National Academy of Sciences 1972",
+   "marks": [
+    "Awards and honors[edit] Eli Lilly Award of the American Chemical Society 1964 Elected to American Academy of Arts and Sciences 1970 Elected to National Academy of Sciences 1972"
+   ],
+   "to": "1972"
+  }
+ ]
+}

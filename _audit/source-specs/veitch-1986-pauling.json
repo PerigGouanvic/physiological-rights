@@ -1,0 +1,26 @@
+{
+ "sid": "veitch-1986-pauling",
+ "short": "Veitch, 1986",
+ "title": "How To Get Everything You Need For 41 Cents A Day",
+ "authors": [
+  "Jock Veitch"
+ ],
+ "container": "Press article, Linus Pauling Papers, U.S. National Library of Medicine",
+ "year": "1986",
+ "url": "http://resource.nlm.nih.gov/101584639X272",
+ "note": "A journalist's account of Pauling's advice on publication of How to Live Longer and Feel Better; the wording is the journalist's. Scanned text; line-break hyphens are kept. The newspaper is not named in the library record.",
+ "access": "full text (scan, U.S. National Library of Medicine)",
+ "excerpts": [
+  {
+   "key": "cheapest",
+   "where": "Newspaper article reporting Pauling's advice",
+   "anchor": "The so-called natural vitamins",
+   "marks": [
+    "The so-called natural vitamins are no better than less expensive supplements, he says.",
+    "Just learn to read labels, shop around and get the cheapest you can find, he advises."
+   ],
+   "from": "Although Dr. Pauling takes large doses",
+   "to": "can find, he advises."
+  }
+ ]
+}

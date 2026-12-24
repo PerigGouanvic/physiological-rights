@@ -1,0 +1,21 @@
+{
+ "sid": "orthomolecular-wikipedia",
+ "short": "Wikipedia",
+ "title": "Orthomolecular medicine",
+ "authors": [
+  "Wikipedia contributors"
+ ],
+ "container": "en.wikipedia.org",
+ "url": "https://en.wikipedia.org/wiki/Orthomolecular_medicine",
+ "excerpts": [
+  {
+   "key": "apa1973",
+   "where": "APA task force, 1973",
+   "anchor": "A 1973 task force of the American Psychiatric Association",
+   "marks": [
+    "It concludes in this regard that the credibility of the megavitamin proponents is low."
+   ],
+   "until": "This review and critique has carefully examined"
+  }
+ ]
+}

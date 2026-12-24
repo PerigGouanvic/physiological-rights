@@ -1,0 +1,24 @@
+{
+ "sid": "plato-apology-jowett",
+ "short": "Plato, Apology (Jowett)",
+ "title": "Apology",
+ "authors": [
+  "Plato",
+  "Benjamin Jowett (translator)"
+ ],
+ "container": "Project Gutenberg",
+ "year": "",
+ "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+ "license": "Public domain translation.",
+ "excerpts": [
+  {
+   "key": "care",
+   "where": "29d-30b",
+   "anchor": "greatest improvement of the soul, which you never regard",
+   "marks": [
+    "not to take thought for your persons or your properties, but first and chiefly to care about the greatest improvement of the soul"
+   ],
+   "until": "corrupts the youth, I am a mischievous person"
+  }
+ ]
+}

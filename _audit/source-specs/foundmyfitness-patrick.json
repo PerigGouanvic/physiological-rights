@@ -1,0 +1,21 @@
+{
+ "sid": "foundmyfitness-patrick",
+ "short": "FoundMyFitness",
+ "title": "About Dr. Rhonda Patrick",
+ "authors": [
+  "FoundMyFitness"
+ ],
+ "container": "foundmyfitness.com",
+ "url": "https://www.foundmyfitness.com/about-dr-rhonda-patrick",
+ "excerpts": [
+  {
+   "key": "postdoc",
+   "where": "About Dr. Rhonda Patrick",
+   "anchor": "She completed her postdoctoral fellowship",
+   "marks": [
+    "She completed her postdoctoral fellowship at Children’s Hospital Oakland Research Institute with Dr. Bruce Ames"
+   ],
+   "to": "whether supplementation can reverse the damage."
+  }
+ ]
+}

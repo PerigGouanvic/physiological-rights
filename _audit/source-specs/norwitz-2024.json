@@ -1,0 +1,22 @@
+{
+ "sid": "norwitz-2024",
+ "short": "Norwitz & Cromwell, 2024",
+ "excerpts": [
+  {
+   "key": "irb",
+   "where": "Institutional Review Board Statement",
+   "anchor": "On 31 July 2023, Harvard Medical School",
+   "marks": [
+    "n = 1 researcher self-experimentation"
+   ]
+  },
+  {
+   "key": "subject",
+   "where": "Materials and methods",
+   "anchor": "The subject is also a medical student",
+   "marks": [
+    "The subject is also a medical student, PhD researcher, and the primary author of this manuscript."
+   ]
+  }
+ ]
+}

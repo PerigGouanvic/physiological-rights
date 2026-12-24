@@ -1,0 +1,20 @@
+{
+ "sid": "attia-wikipedia",
+ "short": "Wikipedia",
+ "title": "Peter Attia",
+ "authors": [
+  "Wikipedia contributors"
+ ],
+ "container": "en.wikipedia.org",
+ "url": "https://en.wikipedia.org/wiki/Peter_Attia",
+ "excerpts": [
+  {
+   "key": "lead",
+   "where": "Lead",
+   "anchor": "Peter Attia (born March 19, 1973)",
+   "marks": [
+    "He is the author of Outlive: The Science and Art of Longevity."
+   ]
+  }
+ ]
+}

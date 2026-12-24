@@ -1,0 +1,20 @@
+{
+ "sid": "foucault-hermeneutics-wikipedia",
+ "short": "Wikipedia",
+ "title": "The Hermeneutics of the Subject",
+ "authors": [
+  "Wikipedia contributors"
+ ],
+ "container": "en.wikipedia.org",
+ "url": "https://en.wikipedia.org/wiki/The_Hermeneutics_of_the_Subject",
+ "excerpts": [
+  {
+   "key": "course",
+   "where": "Overview",
+   "anchor": "is a lecture course originally given by the French philosopher",
+   "marks": [
+    "put much more emphasis on taking care of oneself (prendre soin de soi-même) than knowing oneself"
+   ]
+  }
+ ]
+}

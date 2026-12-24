@@ -1,0 +1,24 @@
+{
+ "sid": "kant-groundwork-abbott",
+ "short": "Kant, Groundwork (Abbott)",
+ "title": "Fundamental Principles of the Metaphysic of Morals",
+ "authors": [
+  "Immanuel Kant",
+  "Thomas Kingsmill Abbott (translator)"
+ ],
+ "container": "Project Gutenberg",
+ "url": "https://www.gutenberg.org/files/5682/5682-h/5682-h.htm",
+ "license": "Public domain translation.",
+ "excerpts": [
+  {
+   "key": "humanity",
+   "where": "Second section",
+   "anchor": "Accordingly the practical imperative will be as follows",
+   "marks": [
+    "as to treat humanity, whether in thine own person or in that of any other, in every case as an end withal, never as means only"
+   ],
+   "from": "Accordingly the practical imperative",
+   "to": "never as means only."
+  }
+ ]
+}

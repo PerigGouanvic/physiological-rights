@@ -1,0 +1,33 @@
+{
+ "sid": "spinoza-ethics-elwes",
+ "short": "Spinoza, Ethics III (Elwes)",
+ "title": "Ethics",
+ "authors": [
+  "Benedict de Spinoza",
+  "R. H. M. Elwes (translator)"
+ ],
+ "container": "Project Gutenberg",
+ "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm",
+ "note": "Elwes renders Spinoza's laetitia as pleasure.",
+ "license": "Public domain translation.",
+ "excerpts": [
+  {
+   "key": "conatus",
+   "where": "Part III, Proposition 6",
+   "anchor": "endeavours to persist in its own being.",
+   "marks": [
+    "PROP. VI. Everything, in so far as it is in itself, endeavours to persist in its own being."
+   ],
+   "from": "PROP. VI."
+  },
+  {
+   "key": "joy",
+   "where": "Part III, Proposition 11, note",
+   "anchor": "Note.—Thus we see, that the mind can undergo many changes",
+   "marks": [
+    "By pleasure therefore in the following propositions I shall signify a passive state wherein the mind passes to a greater perfection."
+   ],
+   "to": "passes to a lesser perfection."
+  }
+ ]
+}

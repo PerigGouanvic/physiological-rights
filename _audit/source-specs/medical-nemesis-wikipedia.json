@@ -1,0 +1,20 @@
+{
+ "sid": "medical-nemesis-wikipedia",
+ "short": "Wikipedia",
+ "title": "Limits to Medicine (Medical Nemesis)",
+ "authors": [
+  "Wikipedia contributors"
+ ],
+ "container": "en.wikipedia.org",
+ "url": "https://en.wikipedia.org/wiki/Limits_to_Medicine",
+ "excerpts": [
+  {
+   "key": "published",
+   "where": "Lead",
+   "anchor": "also known as Medical Nemesis, is a book by Ivan Illich",
+   "marks": [
+    "first published in 1975"
+   ]
+  }
+ ]
+}
