@@ -1,6 +1,6 @@
 # Évidences à retirer : lot2
 
-Proposé par Claude le 24 décembre 2026. **Rien n'est en ligne** avant l'accord de Perig. « ° » marque un appel de source, conservé.
+Proposé par Claude le 24 décembre 2026. ✅ **En ligne depuis le 24 décembre 2026.** Les cas douteux peuvent être rétablis un à un si Perig le souhaite. « ° » marque un appel de source, conservé.
 
 ## The Fall of Hygiene (`_critique/the-fall-of-hygiene.md`)
 

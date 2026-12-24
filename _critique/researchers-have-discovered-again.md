@@ -40,7 +40,7 @@ title: Researchers Have Discovered, Again
 >
 > The researchers stress that the study shows an association, not causation, and that more research is needed to confirm the findings. **⑥**
 
-Swap magnesium for omega-3, choline for vitamin D, dementia for heart failure. The article survives every substitution. That is the first thing to notice: a text that works for any nutrient and any disease is not reporting on either.
+Swap magnesium for omega-3, choline for vitamin D, dementia for heart failure. The article survives every substitution. A text that works for any nutrient and any disease is not reporting on either.
 
 ---
 
@@ -50,7 +50,7 @@ Swap magnesium for omega-3, choline for vitamin D, dementia for heart failure. T
 
 Every brick is presented as the foundation. The fortieth cohort linking low magnesium to cardiac arrhythmia is announced with the same surprise as the first, because the genre has no memory. It cannot have one. A memory would show the reader a building, and a building raises an awkward question: if the walls have been going up for sixty years, why are we still told to wait for the roof?
 
-Amnesia here is structural. Each article resets the count to zero, and a count that always starts at zero can never reach a conclusion.
+Each article resets the count to zero, and a count that always starts at zero can never reach a conclusion.
 
 ### ② The press office byline
 
@@ -62,17 +62,17 @@ Highest intake versus lowest intake, a relative risk, a percentage. The number i
 
 ### ④ The grocery list
 
-Here the article quietly decides what kind of problem this is: a shopping problem. If you lack the nutrient, you ate badly; buy almonds. Losses, malabsorption, cofactors, increased demand in disease, medications that drain the very thing the article is praising, all of it falls outside the frame. The list is the genre's theory of physiology, and that theory is a menu.
+Here the article decides that this is a shopping problem. If you lack the nutrient, you ate badly; buy almonds. Losses, malabsorption, cofactors, increased demand in disease, medications that drain the very thing the article is praising, all of it falls outside the frame. The list is the genre's theory of physiology, and that theory is a menu.
 
 ### ⑤ The closed door
 
 Two moves in one paragraph. First, a dietitian not involved in the study reassures you that food is enough, which contradicts the premise of the story you have just read (if food were enough, who are the people in the lowest quintile?). Then you are sent to your doctor.
 
-Follow the instruction. The doctor will order a serum level if anything at all, and for magnesium or potassium that number can read normal while the tissues run short, and for zinc it is a limited gauge{% include cite.html id="ismail-2010" ex="abstract" %}{% include cite.html id="dorup-1988" ex="abstract" %}{% include cite.html id="king-2015" ex="abstract" %}. A normal result, and the advice to eat a balanced diet. You are back at slot ④. The article has sent you around a loop and called it caution.
+Follow the instruction. The doctor will order a serum level if anything at all, and for magnesium or potassium that number can read normal while the tissues run short, and for zinc it is a limited gauge{% include cite.html id="ismail-2010" ex="abstract" %}{% include cite.html id="dorup-1988" ex="abstract" %}{% include cite.html id="king-2015" ex="abstract" %}. A normal result, and the advice to eat a balanced diet. You are back at slot ④.
 
 ### ⑥ The deferral clause
 
-"More research is needed." Always true, therefore empty. Who will do it? Nutrient research has no patent behind it and no sponsor to pay for the trials the clause demands. The sentence presents an absence of funding as scientific modesty, and it guarantees that the next article, written in five years from the next study, will end the same way. The clause closes the story while keeping the case open indefinitely.
+"More research is needed." Always true, therefore empty. Who will do it? Nutrient research has no patent behind it and no sponsor to pay for the trials the clause demands. The sentence presents an absence of funding as scientific modesty, and it guarantees that the next article, written in five years from the next study, will end the same way.
 
 ---
 
@@ -82,14 +82,14 @@ One paragraph never appears in the template, in any of its thousands of instance
 
 > *Here is how to find out whether you are among the people who lack it, and here is what to do if you are.*
 
-That is the only paragraph a reader could act on, and the genre cannot print it. A real answer would require a test that measures tissue status rather than serum, a dose range that reflects therapeutic use rather than the dietary floor, and permission to say that some people need more than food will give them. Each of those breaks a rule above. So the article supplies everything except the two things you came for: whether you are deficient, and whether this molecule, at what dose, will do for you what the study suggests.
+That is the only paragraph a reader could act on, and the genre cannot print it. A real answer would require a test that measures tissue status rather than serum, a dose range that reflects therapeutic use rather than the dietary floor, and permission to say that some people need more than food will give them. Each of those breaks a rule above.
 
 ---
 
 ## The graduation that never comes
 
-A body of evidence is supposed to mature. At some point the accumulated cohorts, mechanisms and trials should earn a change of verdict: from *eat well* to *check, and correct*. The template has no mechanism for that passage. It can absorb any quantity of findings and still produce the same last line, because its last line was never a conclusion drawn from the evidence. It was a fixed part of the format.
+A body of evidence is supposed to mature. At some point the accumulated cohorts, mechanisms and trials should earn a change of verdict: from *eat well* to *check, and correct*. The template has no mechanism for that passage. It can absorb any quantity of findings and still produce the same last line, because its last line was never drawn from the evidence.
 
-This is what makes the genre so exhausting to read over the years. It does not lie. Each article is broadly accurate about its study. The cumulative effect is a public that has been told about magnesium, vitamin D, omega-3 and choline hundreds of times, knows the food lists by heart, and still cannot learn whether its own body is short of any of them. Information without knowledge, reassurance without recourse.
+This is what makes the genre so exhausting to read over the years. It does not lie. Each article is broadly accurate about its study. The cumulative effect is a public that has been told about magnesium, vitamin D, omega-3 and choline hundreds of times, knows the food lists by heart, and still cannot learn whether its own body is short of any of them.
 
 The reader is addressed as a consumer of good news about vegetables. This resource addresses the same reader as the holder of a claim: to know what the body lacks, and to receive it. The template has no slot for that person.
