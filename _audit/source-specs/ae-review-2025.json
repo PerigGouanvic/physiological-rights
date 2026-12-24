@@ -1,0 +1,16 @@
+{
+ "sid": "ae-review-2025",
+ "short": "Cui et al., 2025",
+ "excerpts": [
+  {
+   "key": "zinc",
+   "where": "Conclusion",
+   "anchor": "It responds well to zinc supplementation",
+   "marks": [
+    "It responds well to zinc supplementation, which usually requires lifelong treatment."
+   ],
+   "from": "Hereditary AE results",
+   "to": "which usually requires lifelong treatment."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "sid": "wiktionary-holy",
+ "short": "Wiktionary, holy",
+ "excerpts": [
+  {
+   "key": "etym",
+   "where": "Etymology",
+   "anchor": "from Old English hāleġ, hāliġ",
+   "marks": [
+    "from Proto-Germanic *hailaz",
+    "Cognate with Scots halie, haly (“holy”), Yola holly, holy (“holy”), Saterland Frisian helig (“holy”), Alemannic German, Dutch, and German heilig (“holy, sacred”)"
+   ],
+   "until": "Cognate with Scots halie",
+   "from": "From Middle English ali",
+   "to": "German heilig (“holy, sacred”)"
+  }
+ ],
+ "title": "holy",
+ "authors": [
+  "Wiktionary contributors"
+ ],
+ "container": "Wiktionary",
+ "license": "CC BY-SA 4.0"
+}

@@ -43,7 +43,7 @@ They do not live in that book. Nobody does.
 
 ## The body in the first chapter is a hypothesis
 
-Look at what the textbook body requires to work as drawn. The Krebs cycle needs iron-sulfur clusters, thiamine, riboflavin, niacin, pantothenic acid, lipoic acid, magnesium. The membrane that holds a neuron's charge needs choline for its phospholipids and omega-3 fatty acids for its fluidity. The pump that keeps potassium inside the cell and sodium outside it, and that consumes a quarter of your resting energy doing so, needs magnesium to run and potassium to move. Every arrow on every diagram is a cofactor somebody had to eat.
+Look at what the textbook body requires to work as drawn. The Krebs cycle needs iron-sulfur clusters, thiamine, riboflavin, niacin, pantothenic acid, lipoic acid, magnesium. The membrane that holds a neuron's charge needs choline for its phospholipids and omega-3 fatty acids for its fluidity. The pump that keeps potassium inside the cell and sodium outside it, and that consumes roughly a fifth to a quarter of the ATP you make at rest doing so{% include cite.html id="rolfe-brown-1997" ex="abstract" %}, needs magnesium to run and potassium to move. Every arrow on every diagram is a cofactor somebody had to eat.
 
 The diagram does not say so. It shows the arrow, and the arrow is always drawn as if it were paid for. That is the first chapter's quiet assumption, and it is the assumption the reader carries out of the classroom, into the clinic, into the conversation about how they are doing: that the machinery is stocked by default, and that whatever goes wrong goes wrong *on top of* a complete body.
 
@@ -82,7 +82,7 @@ Now ask what fraction of adults is short on none of them, on exactly one, on two
 
 The textbook body, the person adequate on all seven, is about one adult in several hundred thousand. The person with exactly one shortfall is about one in five thousand. The middle of the distribution, the ordinary adult, the person who tells you they are fine, carries **five**.
 
-Add iron for a menstruating woman (ferritin under 30 μg/L in about a third of them) and the peak moves further right: one woman in ten is short on seven or eight of the eight. Add zinc, iodine, selenium, vitamin K2, taurine, glycine, and the curve keeps walking right. It never walks back.
+Add iron for a menstruating woman (ferritin under 30 μg/L in about a third of them{% include cite.html id="auerbach-2025" ex="abstract" %}) and the peak moves further right: one woman in ten is short on seven or eight of the eight. Add zinc, iodine, selenium, vitamin K2, taurine, glycine, and the curve keeps walking right. It never walks back.
 
 ---
 
@@ -104,7 +104,7 @@ A science organised around a patient who does not exist will, with great rigour 
 
 The calculation above assumed independence. Reality is worse, and in an instructive direction.
 
-Shortfalls are not dealt at random. The same refined grain strips magnesium, B vitamins and vitamin E at once. The same absence of fish removes omega-3 and selenium and iodine. The same proton-pump inhibitor lowers B12, magnesium, iron and zinc together. The same obesity sequesters vitamin D and comes with documented shortfalls in thiamine, folate, B12, iron and magnesium, before any surgery. The same poverty, the same institution, the same night shift, the same diuretic.
+Shortfalls are not dealt at random. The same refined grain strips magnesium, B vitamins and vitamin E at once. The same absence of fish removes omega-3 and selenium and iodine. The same proton-pump inhibitor lowers B12, magnesium, iron and zinc together{% include cite.html id="heidelbaugh-2013" ex="abstract" %}{% include cite.html id="ozutemiz-2002" ex="abstract" %}. The same obesity sequesters vitamin D and comes with documented shortfalls in thiamine, folate, B12, iron and magnesium, before any surgery{% include cite.html id="wortsman-2000" ex="abstract" %}{% include cite.html id="astrup-bugel-2019" ex="abstract" %}{% include cite.html id="kerns-2015" ex="abstract" %}. The same poverty, the same institution, the same night shift, the same diuretic.
 
 So the deficiencies concentrate. A small minority (well fed, sunlit, unmedicated, attentive, often supplemented) is adequate on more fronts than the independent model predicts. Everyone else carries more than it predicts, piled onto the same bodies. If you belong to that minority, you probably know it, because it is rarely reached by accident. The ordinary adult carries five. The adult your health system worries about least, because they have no diagnosis yet, may well carry eight. (The full portrait of the composite is in [The Life We Call Normal](/editorials/the-life-we-call-normal/).)
 
@@ -114,7 +114,7 @@ So the deficiencies concentrate. A small minority (well fed, sunlit, unmedicated
 
 Here is the part the textbook never tells you, and it is the most remarkable thing about you.
 
-The body short on five things does not stop. It triages. When magnesium runs low, it is pulled out of bone to keep the heart rhythm and the nerve membrane going, and the bone pays later. When cysteine is scarce, it is sent to glutathione for today's defence at the cost of tomorrow's protein. When vitamin K is short, the clotting factors are served first and the proteins that keep calcium out of the arteries and in the bone are left unactivated. The late Bruce Ames called this triage: short-term survival purchased with long-term repair, an exchange the organism makes silently, every day, for decades.
+The body short on five things does not stop. It triages. When magnesium runs low, it is pulled out of bone to keep the heart rhythm and the nerve membrane going, and the bone pays later{% include cite.html id="jahnen-dechent-2012" ex="distribution" %}. When cysteine is scarce, it is sent to glutathione for today's defence at the cost of tomorrow's protein. When vitamin K is short, the clotting factors are served first and the proteins that keep calcium out of the arteries and in the bone are left unactivated{% include cite.html id="mccann-ames-2009" ex="abstract" %}. The late Bruce Ames called this triage: short-term survival purchased with long-term repair, an exchange the organism makes silently, every day, for decades{% include cite.html id="ames-2006" ex="abstract" %}.
 
 That is why the person carrying five shortfalls feels *fine*. The body is a genius at hiding the bill. It keeps every number on the routine panel in range by spending reserves that no routine panel measures. What you call your health is, quite often, the body's competence at concealing its debts.
 

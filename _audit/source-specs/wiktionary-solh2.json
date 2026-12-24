@@ -1,0 +1,23 @@
+{
+ "sid": "wiktionary-solh2",
+ "short": "Wiktionary, *solh₂-",
+ "excerpts": [
+  {
+   "key": "derived",
+   "where": "Derived terms",
+   "anchor": "Ancient Greek: ὅλος",
+   "marks": [
+    "Ancient Greek: ὅλος (hólos)",
+    "Proto-Indo-Iranian: *sárwas"
+   ],
+   "from": "whole Alternative",
+   "to": "Proto-Indo-Iranian: *sárwas (see there for further descendants)"
+  }
+ ],
+ "title": "Reconstruction: Proto-Indo-European *solh₂-",
+ "authors": [
+  "Wiktionary contributors"
+ ],
+ "container": "Wiktionary",
+ "license": "CC BY-SA 4.0"
+}

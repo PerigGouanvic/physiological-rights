@@ -1,0 +1,26 @@
+{
+ "sid": "orthomolecular-wikipedia-term",
+ "short": "Wikipedia",
+ "excerpts": [
+  {
+   "key": "term",
+   "where": "Lead",
+   "anchor": "the right molecules in the right amounts",
+   "marks": [
+    "American chemist Linus Pauling coined the term \"orthomolecular\" in the 1960s to mean \"the right molecules in the right amounts\" (ortho- in Greek implies \"correct\")."
+   ],
+   "to": "(ortho- in Greek implies \"correct\").",
+   "from": "American chemist Linus Pauling coined"
+  },
+  {
+   "key": "niacin",
+   "where": "Orthomolecular psychiatry, history",
+   "anchor": "Osmond and Abram Hoffer gave people",
+   "marks": [
+    "Psychiatrists Humphry Osmond and Abram Hoffer gave people having acute schizophrenic episodes high doses of niacin"
+   ],
+   "from": "In the 1950s",
+   "to": "while William Kaufman used niacinamide."
+  }
+ ]
+}

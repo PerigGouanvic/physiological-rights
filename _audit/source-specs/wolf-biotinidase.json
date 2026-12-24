@@ -1,0 +1,16 @@
+{
+ "sid": "wolf-biotinidase",
+ "short": "Wolf, GeneReviews",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Treatment of manifestations: All individuals with profound biotinidase deficiency (<10% mean normal serum enzyme activity) and those with partial biotinidase deficiency (10%-30% of mean normal serum enzyme activity) should be treated with oral biotin in the free form as opposed to the protein-bound form; biotin therapy is lifelong."
+   ]
+  }
+ ],
+ "container": "GeneReviews",
+ "year": "1993 (updated)"
+}

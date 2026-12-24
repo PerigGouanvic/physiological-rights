@@ -1,0 +1,25 @@
+{
+ "sid": "thomas-2003",
+ "short": "Thomas, 2003",
+ "container": "Nutrition and Health",
+ "year": "2003",
+ "volume": "17",
+ "issue": "2",
+ "pages": "85-115",
+ "doi": "10.1177/026010600301700201",
+ "pmid": "14653505",
+ "authors": [
+  "David Thomas"
+ ],
+ "note": "The abstract gives no percentages; the 1940 to 1991 comparison covers 27 vegetables, 17 fruits, 10 cuts of meat and some milk and cheese products.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "it was possible to compare and contrast the mineral content of 27 varieties of vegetable, 17 varieties of fruit, 10 cuts of meat and some milk and cheese products"
+   ]
+  }
+ ]
+}

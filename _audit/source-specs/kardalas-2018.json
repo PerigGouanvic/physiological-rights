@@ -1,0 +1,24 @@
+{
+ "sid": "kardalas-2018",
+ "short": "Kardalas et al., 2018",
+ "excerpts": [
+  {
+   "key": "iv",
+   "where": "Treatment",
+   "anchor": "Whether oral or intravenous potassium will be administered",
+   "marks": [
+    "If potassium levels are less than 2.5 mEq/L, intravenous (i.v.) potassium should be given"
+   ],
+   "to": "serial potassium levels measurements."
+  },
+  {
+   "key": "mg",
+   "where": "Aetiology",
+   "anchor": "Finally, hypomagnesemia is very important",
+   "marks": [
+    "Concomitant magnesium deficiency has long been appreciated to aggravate hypokalemia"
+   ],
+   "from": "Finally, hypomagnesemia is very important"
+  }
+ ]
+}

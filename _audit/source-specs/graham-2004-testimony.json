@@ -1,0 +1,23 @@
+{
+ "sid": "graham-2004-testimony",
+ "short": "Graham, 2004 (Senate testimony)",
+ "title": "Testimony of David J. Graham, MD, MPH, before the United States Senate Committee on Finance",
+ "authors": [
+  "David J. Graham"
+ ],
+ "container": "U.S. Senate Committee on Finance",
+ "year": "2004",
+ "url": "https://www.finance.senate.gov/imo/media/doc/111804dgtest.pdf",
+ "excerpts": [
+  {
+   "key": "estimate",
+   "where": "Testimony, 18 November 2004",
+   "anchor": "This estimate ranges from 88,000 to 139,000 Americans",
+   "from": "In March of 2004",
+   "to": "probably died.",
+   "marks": [
+    "This estimate ranges from 88,000 to 139,000 Americans. Of these, 30-40% probably died."
+   ]
+  }
+ ]
+}

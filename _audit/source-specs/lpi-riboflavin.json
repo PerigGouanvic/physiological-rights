@@ -1,0 +1,30 @@
+{
+ "sid": "lpi-riboflavin",
+ "short": "Linus Pauling Institute, riboflavin",
+ "title": "Riboflavin",
+ "authors": [
+  "Linus Pauling Institute Micronutrient Information Center"
+ ],
+ "container": "lpi.oregonstate.edu",
+ "url": "https://lpi.oregonstate.edu/mic/vitamins/riboflavin",
+ "excerpts": [
+  {
+   "key": "alcohol",
+   "where": "Deficiency",
+   "anchor": "Alcoholics are at an increased risk of riboflavin deficiency",
+   "to": "impaired utilization of riboflavin.",
+   "marks": [
+    "Alcoholics are at an increased risk of riboflavin deficiency, likely due to decreased dietary intake, decreased absorption, and/or impaired utilization of riboflavin."
+   ]
+  },
+  {
+   "key": "drugs",
+   "where": "Drug interactions",
+   "anchor": "Several early reports indicated that women taking high-dose oral contraceptives",
+   "marks": [
+    "Phenothiazine derivatives like the anti-psychotic medication, chlorpromazine (Thorazine), and tricyclic antidepressants inhibit the conversion of riboflavin to FAD and FMN",
+    "chronic alcohol consumption has been associated with riboflavin deficiency"
+   ]
+  }
+ ]
+}

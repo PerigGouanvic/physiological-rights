@@ -1,0 +1,20 @@
+{
+ "sid": "who-cvd",
+ "short": "World Health Organization (CVD)",
+ "excerpts": [
+  {
+   "key": "leading",
+   "where": "Key facts",
+   "anchor": "are the leading cause of death globally",
+   "marks": [
+    "Cardiovascular diseases (CVDs) are the leading cause of death globally."
+   ],
+   "from": "Cardiovascular diseases (CVDs) are the leading",
+   "to": "32% of all global deaths."
+  }
+ ],
+ "title": "Cardiovascular diseases (CVDs): fact sheet",
+ "authors": [
+  "World Health Organization"
+ ]
+}

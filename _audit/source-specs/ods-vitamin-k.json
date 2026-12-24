@@ -1,0 +1,19 @@
+{
+ "sid": "ods-vitamin-k",
+ "short": "NIH Office of Dietary Supplements",
+ "excerpts": [
+  {
+   "key": "newborn",
+   "where": "Vitamin K deficiency bleeding",
+   "anchor": "Vitamin K transport across the placenta is poor",
+   "marks": [
+    "Vitamin K transport across the placenta is poor, increasing the risk of vitamin K deficiency in newborn babies"
+   ],
+   "to": "at birth [24]."
+  }
+ ],
+ "title": "Vitamin K: fact sheet for health professionals",
+ "authors": [
+  "NIH Office of Dietary Supplements"
+ ]
+}

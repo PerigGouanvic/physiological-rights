@@ -3,7 +3,7 @@ category: vitamin
 description: 'The right to an adequate riboflavin status: recognition of widespread
   riboflavin deficiency, rarely measured, and of its role in mitochondrial function,
   FAD/FMN cofactor production, and MTHFR enzyme activity.'
-last_revised: November 2026
+last_revised: December 2026
 layout: default
 name: Vitamin B2 (riboflavin)
 related:
@@ -56,8 +56,8 @@ The standard discourse is that B2 is abundantly found in dairy products, meat, e
 - **Prolonged cooking**: degrades riboflavin, particularly in boiled vegetables
 - **Declining consumption of dairy products and offal** (organs extremely rich in B2) in modern habits, particularly among adolescent girls
 - **Vegan diets** without specific attention to B2: structurally poor
-- **Alcohol**: reduces intestinal absorption
-- **Oral contraceptives and certain antidepressants** (tricyclics, phenothiazines): alter riboflavin metabolism
+- **Alcohol**: reduces intestinal absorption{% include cite.html id="lpi-riboflavin" ex="alcohol" %}
+- **Oral contraceptives and certain antidepressants** (tricyclics, phenothiazines): alter riboflavin metabolism{% include cite.html id="lpi-riboflavin" ex="drugs" %}
 - **Intense physical exercise**: stresses the metabolic pathways that use riboflavin{% include cite.html id="ods-riboflavin" ex="athletes" %}
 
 ---
@@ -81,7 +81,7 @@ That last figure is particularly revealing: it shows the gap between measured di
 
 ### The transporters (SLC52A1, SLC52A2, SLC52A3)
 
-Three genes encode riboflavin transporters (RFVT1, RFVT2, RFVT3):{% include cite.html id="ocallaghan-2019" ex="abstract" %}
+Three genes encode riboflavin transporters (RFVT1, RFVT2, RFVT3):{% include cite.html id="ocallaghan-2019" ex="abstract" %}{% include cite.html id="nord-rtd-genes" ex="genes" %}
 
 - **SLC52A3** (RFVT3): expressed on the intestinal surface, responsible for dietary B2 absorption
 - **SLC52A2** (RFVT2): expressed in the brain and nervous system, responsible for intracerebral transport
@@ -117,7 +117,7 @@ In practice, millions of people carrying the MTHFR polymorphism and taking methy
 
 **"Unexplained" anaemia**: B2 is necessary for iron mobilisation and erythropoietin production; deficiency can cause a normocytic or microcytic anaemia that **does not respond to iron**, mimicking refractory iron-deficiency anaemia; correcting riboflavin deficiency raised haemoglobin in a UK trial.{% include cite.html id="powers-2011" ex="abstract" %}
 
-**Cardiovascular disease and hypertension**: via homocysteine accumulation in MTHFR carriers, riboflavin deficiency directly increases cardiovascular risk, a documented mechanism rarely mentioned in clinical consultations.{% include cite.html id="mcnulty-2023" ex="abstract" %}{% include cite.html id="wilson-2012" ex="abstract" %}
+**Cardiovascular disease and hypertension**: via homocysteine accumulation in MTHFR carriers, riboflavin deficiency directly increases cardiovascular risk, a documented mechanism rarely mentioned in clinical consultations.{% include cite.html id="mcnulty-2023" ex="abstract" %}{% include cite.html id="mcnulty-2006" ex="abstract" %}{% include cite.html id="wilson-2012" ex="abstract" %}
 
 **Other frequent confusions**: cataracts and glaucoma, peripheral neuropathies (often attributed to diabetes or B12 without measuring B2), chronic fatigue, and depression.
 
@@ -141,7 +141,7 @@ EGRAC (erythrocyte glutathione reductase activation coefficient) is the function
 
 ## Health authorities vs scientific reality
 
-The NIH fact sheet considers frank deficiency rare in developed countries and recommends 1.1–1.3 mg/day for adults.{% include cite.html id="ods-riboflavin" ex="light" %}
+The NIH fact sheet considers frank deficiency extremely rare in the United States{% include cite.html id="ods-riboflavin-hp" ex="rare" %} and gives recommended intakes of 1.1–1.3 mg/day for adults.{% include cite.html id="ods-riboflavin-hp" ex="rda" %}
 
 Yet:
 

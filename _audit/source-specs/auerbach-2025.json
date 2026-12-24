@@ -1,0 +1,16 @@
+{
+ "sid": "auerbach-2025",
+ "short": "Auerbach et al., 2025",
+ "note": "1 ng/mL = 1 µg/L.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "Iron deficiency is diagnosed by low serum ferritin (typically <30 ng/mL) in individuals without inflammatory conditions",
+    "approximately 38% of nonpregnant, reproductive-age women have iron deficiency without anemia"
+   ]
+  }
+ ]
+}

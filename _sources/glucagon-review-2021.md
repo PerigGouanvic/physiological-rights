@@ -1,0 +1,35 @@
+---
+sid: "glucagon-review-2021"
+title: "Glucagon as a Therapeutic Approach to Severe Hypoglycemia: After 100 Years, Is It Still the Antidote of Insulin?"
+short: "Porcellati et al., 2021"
+authors:
+  - "Francesca Porcellati"
+  - "Stefania Di Mauro"
+  - "Alessio Mazzieri"
+  - "Alessandra Scamporrino"
+  - "Agnese Filippello"
+  - "Michelantonio De Fano"
+  - "Carmine Giuseppe Fanelli"
+  - "Francesco Purrello"
+  - "Roberta Malaguarnera"
+  - "Salvatore Piro"
+container: "Biomolecules"
+year: "2021"
+volume: "11"
+issue: "9"
+pages: "1281"
+doi: "10.3390/biom11091281"
+pmid: "34572493"
+pmcid: "PMC8464883"
+license: "cc by"
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "dextrose"
+    where: "Severe hypoglycaemia"
+    marks:
+      - "To date, the available strategies for SH, especially in subjects unable to introduce carbohydrates orally, consist of intravenous dextrose and/or injectable glucagon administration."
+    paras:
+      - "To date, the available strategies for SH, especially in subjects unable to introduce carbohydrates orally, consist of intravenous dextrose and/or injectable glucagon administration. According to the guidelines of the international scientific societies, glucagon should be prescribed for all subjects at increased risk of developing SH and administered to subjects at risk of Level 2 Hypoglycemia (blood glucose less than 54 mg/dL or 3.0 mmol/L). Moreover, glucagon should be available in all emergencies [96]. For this purpose, ADA and ISPAD recommendations suggest that family members, caregivers, school personnel, personal trainers, and other persons that look after or interact with these diabetic subjects should be informed about where glucagon is stored, when, and how to administer it [96,98,99,100]. The above guidelines highlight that instructions concerning how glucagon should be administered are essentials for patients and caregivers. However, the guidelines recognize that the available formulation of injectable glucagon could represent an obstacle to correctly treat patients with SH or in a coma. For these reasons, every patient and family member should receive the correct information on these aspects. Diabetologists should periodically discuss this with patients and should ensure the correct delivery of information to patients and caregivers."
+---

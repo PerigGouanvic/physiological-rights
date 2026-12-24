@@ -1,0 +1,15 @@
+{
+ "sid": "dineen-2019",
+ "short": "Dineen et al., 2019",
+ "excerpts": [
+  {
+   "key": "crisis",
+   "where": "Emergency treatment",
+   "anchor": "Emergency treatment includes immediate administration",
+   "marks": [
+    "Emergency treatment includes immediate administration of parenteral hydrocortisone via a bolus injection of intravenous (IV) hydrocortisone 100 mg, or intramuscular (IM) hydrocortisone, pending IV access."
+   ],
+   "to": "either via continuous IV infusion or alternatively in doses of 50 mg of hydrocortisone per IV/IM injection every 6 h."
+  }
+ ]
+}

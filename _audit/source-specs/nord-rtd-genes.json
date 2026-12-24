@@ -1,0 +1,22 @@
+{
+ "sid": "nord-rtd-genes",
+ "short": "NORD (transporter genes)",
+ "title": "Riboflavin Transporter Deficiency",
+ "authors": [
+  "National Organization for Rare Disorders"
+ ],
+ "container": "rarediseases.org",
+ "url": "https://rarediseases.org/rare-diseases/riboflavin-transporter-deficiency/",
+ "excerpts": [
+  {
+   "key": "genes",
+   "where": "Causes",
+   "anchor": "RFVT-1 is encoded by the SLC52A1 gene",
+   "until": "RFVT-3, encoded by the SLC52A3 gene",
+   "marks": [
+    "RFVT-1 is encoded by the SLC52A1 gene and is most active in the placenta",
+    "RFVT-3, encoded by the SLC52A3 gene, sits on the surface of the gut lining where it pulls riboflavin directly from our diet"
+   ]
+  }
+ ]
+}

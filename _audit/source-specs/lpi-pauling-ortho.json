@@ -1,0 +1,27 @@
+{
+ "sid": "lpi-pauling-ortho",
+ "short": "Linus Pauling Institute",
+ "excerpts": [
+  {
+   "key": "nobel",
+   "where": "Biography",
+   "anchor": "In 1954 Linus Pauling was awarded the Nobel Prize in Chemistry",
+   "marks": [
+    "In 1954 Linus Pauling was awarded the Nobel Prize in Chemistry."
+   ]
+  },
+  {
+   "key": "broadened",
+   "where": "Orthomolecular medicine",
+   "anchor": "Pauling later broadened this concept into orthomolecular medicine",
+   "marks": [
+    "The concept and term (meaning \"right molecules in the right concentration\") characterized an approach to the prevention and treatment of disease and attainment of optimum health that was based on the physiological and enzymatic actions of specific nutrients, such as vitamins, minerals, and amino acids present in the body."
+   ]
+  }
+ ],
+ "title": "Linus Pauling biography",
+ "authors": [
+  "Linus Pauling Institute"
+ ],
+ "container": "Oregon State University"
+}

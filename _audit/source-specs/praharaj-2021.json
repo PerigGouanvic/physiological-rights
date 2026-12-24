@@ -1,0 +1,16 @@
+{
+ "sid": "praharaj-2021",
+ "short": "Praharaj et al., 2021",
+ "excerpts": [
+  {
+   "key": "rcp",
+   "where": "Treatment, high-dose parenteral thiamine",
+   "anchor": "The Royal College of Physicians guideline recommends",
+   "marks": [
+    "patients with suspected Wernicke encephalopathy should receive 500 mg thiamine"
+   ],
+   "from": "High-dose parenteral thiamine",
+   "to": "sometimes for longer periods."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sid": "ods-b12",
+ "short": "NIH Office of Dietary Supplements",
+ "excerpts": [
+  {
+   "key": "injection",
+   "where": "Parenteral administration",
+   "anchor": "can be administered parenterally as a prescription medication",
+   "marks": [
+    "Vitamin B12, in the forms of cyanocobalamin and hydroxycobalamin, can be administered parenterally as a prescription medication, usually by intramuscular injection [2]."
+   ],
+   "to": "severe vitamin B12 deficiency [5]."
+  },
+  {
+   "key": "risk",
+   "where": "Groups at risk",
+   "anchor": "Certain groups of people are more likely than others to be vitamin B12 deficient",
+   "marks": [
+    "older adults, people with pernicious anemia or gastrointestinal disorders"
+   ]
+  }
+ ],
+ "title": "Vitamin B12: fact sheet for health professionals",
+ "authors": [
+  "NIH Office of Dietary Supplements"
+ ]
+}

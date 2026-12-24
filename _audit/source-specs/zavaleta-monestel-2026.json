@@ -1,0 +1,23 @@
+{
+ "sid": "zavaleta-monestel-2026",
+ "short": "Zavaleta-Monestel et al., 2026",
+ "excerpts": [
+  {
+   "key": "eclampsia",
+   "where": "Eclampsia, dosing",
+   "anchor": "describes an IV regimen of a 4-6 g loading dose",
+   "marks": [
+    "a 4-6 g loading dose of magnesium sulfate followed by 1-2 g/hour"
+   ],
+   "to": "continued for 24 hours after delivery [17]."
+  },
+  {
+   "key": "mi",
+   "where": "Acute myocardial infarction",
+   "anchor": "Two very large randomized trials found no mortality benefit",
+   "marks": [
+    "no mortality benefit from routine IV magnesium in acute myocardial infarction"
+   ]
+  }
+ ]
+}

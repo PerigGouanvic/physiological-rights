@@ -1,0 +1,22 @@
+{
+ "sid": "wiktionary-health",
+ "short": "Wiktionary, health",
+ "excerpts": [
+  {
+   "key": "etym",
+   "where": "Etymology",
+   "anchor": "Inherited from Middle English helthe",
+   "marks": [
+    "Inherited from Middle English helthe, from Old English hǣlþ, from Proto-West Germanic *hailiþu, from Proto-Germanic *hailiþō, from *hailaz + *-iþō. Cognate with Old High German heilida."
+   ],
+   "from": "Inherited from Middle English helthe",
+   "to": "More at heal."
+  }
+ ],
+ "title": "health",
+ "authors": [
+  "Wiktionary contributors"
+ ],
+ "container": "Wiktionary",
+ "license": "CC BY-SA 4.0"
+}

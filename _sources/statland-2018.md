@@ -1,0 +1,37 @@
+---
+sid: "statland-2018"
+title: "Review of the Diagnosis and Treatment of Periodic Paralysis"
+short: "Statland et al., 2018"
+authors:
+  - "Jeffrey M Statland"
+  - "Bertrand Fontaine"
+  - "Michael G Hanna"
+  - "Nicholas E Johnson"
+  - "John T Kissel"
+  - "Valeria A Sansone"
+  - "Perry B Shieh"
+  - "Rabi N Tawil"
+  - "Jaya Trivedi"
+  - "Stephen C Cannon"
+  - "Robert C Griggs"
+container: "Muscle & nerve"
+year: "2018"
+volume: "57"
+issue: "4"
+pages: "522-530"
+doi: "10.1002/mus.26009"
+pmid: "29125635"
+pmcid: "PMC5867231"
+license: "cc by-nc-nd"
+access: "full text (PMC)"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
+excerpts:
+  - key: "acute"
+    where: "Hypokalemic periodic paralysis, acute attacks"
+    marks:
+      - "Treatment options include oral or intravenous (IV) potassium administration."
+      - "Low serum potassium is not due to low total body potassium but rather shifts of potassium from the blood compartment into the intracellular muscle compartment."
+    paras:
+      - "Mild exercise (e.g., nonresistance activities such as walking around a room or shaking the arms) at the onset of the attack may be of benefit. Low serum potassium is not due to low total body potassium but rather shifts of potassium from the blood compartment into the intracellular muscle compartment. Therefore, correction of serum potassium should not be undertaken with the goal of correcting low total body potassium. Treatment options include oral or intravenous (IV) potassium administration.18, 19 Oral potassium is recommended for outpatient treatment. Slow‐release formulations usually should be avoided for acute management. The dose of oral potassium is 0.2–0.4 mEq/kg every 30 min not to exceed 200–250 mEq/day. Administering potassium by IV infusion usually requires hospitalization for ECG monitoring but is only necessary if the patient cannot take oral potassium. The dose of IV potassium is 40 mEq/L in 5% mannitol solution infused at a maximum of 20 mEq/h, not to exceed 200 mEq/day. A potassium chloride IV bolus of 5 mEq can be used as an alternative. Use of glucose‐ and saline‐containing IV solutions for administering potassium should be avoided, as this may worsen muscle weakness.55"
+---

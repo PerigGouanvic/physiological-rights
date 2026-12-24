@@ -1,0 +1,36 @@
+{
+ "sid": "who-diabetes",
+ "short": "World Health Organization (diabetes)",
+ "excerpts": [
+  {
+   "key": "t1",
+   "where": "Type 1 diabetes",
+   "anchor": "requires daily administration of insulin",
+   "marks": [
+    "Type 1 diabetesType 1 diabetes (previously known as insulin-dependent, juvenile or childhood-onset) is characterized by deficient insulin production and requires daily administration of insulin."
+   ]
+  },
+  {
+   "key": "survival",
+   "where": "Diagnosis and treatment",
+   "anchor": "People with type 1 diabetes need insulin injections for survival",
+   "marks": [
+    "People with type 1 diabetes need insulin injections for survival."
+   ],
+   "from": "Early diagnosis"
+  },
+  {
+   "key": "rise",
+   "where": "Key facts",
+   "anchor": "rose from 200 million in 1990",
+   "marks": [
+    "Key factsThe number of people living with diabetes rose from 200 million in 1990 to 830 million in 2022."
+   ],
+   "to": "than in high-income countries."
+  }
+ ],
+ "title": "Diabetes: fact sheet",
+ "authors": [
+  "World Health Organization"
+ ]
+}

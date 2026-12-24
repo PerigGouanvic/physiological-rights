@@ -1,0 +1,24 @@
+{
+ "sid": "tanemura-2019",
+ "short": "Tanemura et al., 2019",
+ "excerpts": [
+  {
+   "key": "ffc",
+   "where": "Introduction",
+   "anchor": "In addition to these categories, a new type of foods",
+   "marks": [
+    "In addition to these categories, a new type of foods with health claims, called Foods with Function Claims (FFC), was introduced in April 2015 (Figure 1)."
+   ],
+   "from": "In addition to these categories",
+   "to": "risk of diseases."
+  },
+  {
+   "key": "notification",
+   "where": "Introduction",
+   "anchor": "FFC is only a notification system",
+   "marks": [
+    "Unlike the strict evaluation criteria applied through the FOSHU and FNFC processes, the FFC is only a notification system in which food manufacturers must meet five unique and specific criteria (Table 1)."
+   ]
+  }
+ ]
+}

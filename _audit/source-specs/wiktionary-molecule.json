@@ -1,0 +1,22 @@
+{
+ "sid": "wiktionary-molecule",
+ "short": "Wiktionary, molecule",
+ "excerpts": [
+  {
+   "key": "etym",
+   "where": "Etymology",
+   "anchor": "diminutive of Latin",
+   "marks": [
+    "Borrowed from French molécule,[1] from New Latin molecula (“a molecule”),[2] diminutive of Latin moles (“a mass”)."
+   ],
+   "from": "Borrowed from French",
+   "to": "(“a mass”)."
+  }
+ ],
+ "title": "molecule",
+ "authors": [
+  "Wiktionary contributors"
+ ],
+ "container": "Wiktionary",
+ "license": "CC BY-SA 4.0"
+}

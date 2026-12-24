@@ -1,0 +1,22 @@
+{
+ "sid": "codex-cxg-1",
+ "short": "Codex CXG 1-1979",
+ "title": "General Guidelines on Claims (CXG 1-1979)",
+ "authors": [
+  "Codex Alimentarius Commission"
+ ],
+ "container": "FAO/WHO",
+ "year": "1979",
+ "url": "https://www.fao.org/input/download/standards/33/CXG_001e.pdf",
+ "excerpts": [
+  {
+   "key": "disease",
+   "where": "Section 3.4, Prohibited claims",
+   "anchor": "3.4 Claims as to the suitability of a food",
+   "marks": [
+    "prevention, alleviation, treatment or cure of a disease"
+   ],
+   "until": "which the food is distributed"
+  }
+ ]
+}

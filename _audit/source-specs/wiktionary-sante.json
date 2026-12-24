@@ -1,0 +1,22 @@
+{
+ "sid": "wiktionary-sante",
+ "short": "Wiktionary, santé",
+ "excerpts": [
+  {
+   "key": "etym",
+   "where": "Etymology",
+   "anchor": "Inherited from Old French santé, from Latin sānitātem",
+   "marks": [
+    "Inherited from Old French santé, from Latin sānitātem."
+   ],
+   "from": "Inherited from Old French santé",
+   "to": "from Latin sānitātem."
+  }
+ ],
+ "title": "santé",
+ "authors": [
+  "Wiktionary contributors"
+ ],
+ "container": "Wiktionary",
+ "license": "CC BY-SA 4.0"
+}

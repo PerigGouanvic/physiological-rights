@@ -1,0 +1,22 @@
+{
+ "sid": "wiktionary-droit",
+ "short": "Wiktionary, droit",
+ "excerpts": [
+  {
+   "key": "etym",
+   "where": "Etymology",
+   "anchor": "syncopated form of Latin dīrēctus. Doublet of direct.",
+   "marks": [
+    "Inherited from Old French droit (spelled dreit in Early Old French, such as the Oaths of Strasbourg), inherited from Late Latin drictus, syncopated form of Latin dīrēctus."
+   ],
+   "from": "Inherited from Old French droit",
+   "to": "Doublet of direct."
+  }
+ ],
+ "title": "droit",
+ "authors": [
+  "Wiktionary contributors"
+ ],
+ "container": "Wiktionary",
+ "license": "CC BY-SA 4.0"
+}

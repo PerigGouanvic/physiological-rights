@@ -3,7 +3,7 @@ category: mineral
 description: 'The right to adequate magnesium levels: access to testing and supplementation
   to prevent and correct one of the most widespread and systematically underdiagnosed
   nutritional deficiencies in the Western world.'
-last_revised: November 2026
+last_revised: December 2026
 layout: default
 name: Magnesium
 related:
@@ -125,7 +125,7 @@ Magnesium is necessary for the conversion of tryptophan to serotonin (the "feel-
 
 ### "Eat a balanced diet": advice that has become hollow
 
-Since 1940, the magnesium content of foods has dropped dramatically. Comparing successive editions of McCance and Widdowson's British food composition tables (1940–2002), David Thomas found that vegetables have lost **24% of their magnesium**, whole milk 21%, cheddar cheese 38%, parmesan 70%.{% include cite.html id="thomas-2007" ex="abstract" %} Refining compounds the loss: white flour retains about a fifth of the wheat's magnesium (**82%** lost), polished rice loses 83%, white sugar 99% (figures compiled by Marier, 1986).{% include cite.html id="marier-1986" ex="abstract" %}{% include cite.html id="workinger-2018" ex="processing" %} Intensive agriculture compounds it again: high-yield harvests export magnesium from the soil, while the standard fertilizers supply nitrogen, phosphorus and potassium, not magnesium.{% include cite.html id="cazzola-2020" ex="fertilizers" %}
+Since 1940, the magnesium content of foods has dropped dramatically. Comparing successive editions of McCance and Widdowson's British food composition tables, David Thomas found that vegetables lost **24% of their magnesium** between 1940 and 1991,{% include cite.html id="thomas-2003" ex="abstract" %}{% include cite.html id="thomas-chiro" ex="veg" %} and that between 1940 and 2002 whole milk lost 21%,{% include cite.html id="thomas-guardian-2006" ex="milk" %} cheddar cheese 38% and parmesan 70%.{% include cite.html id="thomas-guardian-2006" ex="dairy" %}{% include cite.html id="thomas-2007" ex="abstract" %} Refining compounds the loss: white flour retains about a fifth of the wheat's magnesium (**82%** lost), polished rice loses 83%, white sugar 99% (figures compiled by Marier, 1986).{% include cite.html id="marier-1986" ex="abstract" %}{% include cite.html id="workinger-2018" ex="processing" %} Intensive agriculture compounds it again: high-yield harvests export magnesium from the soil, while the standard fertilizers supply nitrogen, phosphorus and potassium, not magnesium.{% include cite.html id="cazzola-2020" ex="fertilizers" %}
 
 To say today "eat a balanced diet" for magnesium is to tell someone to fill a bucket with a tap whose flow has been halved. Even a diet rich in fruits, vegetables, and whole grains **no longer necessarily provides the same magnesium intake as it did 70 years ago**.
 

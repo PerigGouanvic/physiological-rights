@@ -1,0 +1,23 @@
+{
+ "sid": "zablotsky-2019",
+ "short": "Zablotsky et al., 2019",
+ "excerpts": [
+  {
+   "key": "trend",
+   "where": "Results",
+   "anchor": "there were overall significant increases in the prevalence of any developmental disability",
+   "marks": [
+    "From 2009–2011 to 2015–2017, there were overall significant increases in the prevalence of any developmental disability (16.2% to 17.8%, p<.001), ADHD (8.5% to 9.5%, p<.01), ASD (1.1% to 2.5%, p<.001), and ID (0.9% to 1.2%, p<.05), but a significant decrease for any other developmental delay (4.7% to 4.1%, p<.05)."
+   ],
+   "to": "(4.7% to 4.1%, p<.05)."
+  },
+  {
+   "key": "awareness",
+   "where": "Conclusions",
+   "anchor": "Changes by demographic and socioeconomic subgroups may be related to improvements in awareness",
+   "marks": [
+    "may be related to improvements in awareness and access to health care"
+   ]
+  }
+ ]
+}

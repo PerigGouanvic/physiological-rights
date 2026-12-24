@@ -1,0 +1,23 @@
+{
+ "sid": "ffi-2026-progress",
+ "short": "Food Fortification Initiative, 2026",
+ "title": "Global Progress: legislation to mandate fortification of industrially milled cereal grain",
+ "authors": [
+  "Food Fortification Initiative"
+ ],
+ "container": "ffinetwork.org",
+ "year": "2026",
+ "url": "https://www.ffinetwork.org/global-progress",
+ "excerpts": [
+  {
+   "key": "progress",
+   "where": "Global Progress",
+   "anchor": "85 countries mandate fortification of wheat flour",
+   "from": "Of these, 85",
+   "to": "in combination with other grains.",
+   "marks": [
+    "Of these, 85 countries mandate fortification of wheat flour alone or in combination with other grains."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "sid": "eu-432-2012",
+ "short": "Regulation (EU) No 432/2012",
+ "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+ "authors": [
+  "European Commission"
+ ],
+ "container": "EUR-Lex",
+ "year": "2012",
+ "excerpts": [
+  {
+   "key": "claims",
+   "where": "Recital 2",
+   "anchor": "On 31 January 2008 the Commission received lists",
+   "marks": [
+    "On 31 January 2008 the Commission received lists with more than 44 000 health claims from the Member States."
+   ]
+  },
+  {
+   "key": "botanicals",
+   "where": "Recitals",
+   "anchor": "The Commission has identified a number of claims submitted",
+   "marks": [
+    "‘botanical’ substances, for which the Authority has yet to complete a scientific evaluation"
+   ]
+  }
+ ]
+}

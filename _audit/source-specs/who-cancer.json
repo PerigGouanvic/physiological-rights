@@ -1,0 +1,19 @@
+{
+ "sid": "who-cancer",
+ "short": "World Health Organization (cancer)",
+ "excerpts": [
+  {
+   "key": "leading",
+   "where": "Key facts",
+   "anchor": "Cancer is a leading cause of death worldwide",
+   "marks": [
+    "Cancer is a leading cause of death worldwide, accounting for nearly 10 million deaths in 2024, or nearly one in six deaths."
+   ],
+   "to": "one in six deaths."
+  }
+ ],
+ "title": "Cancer: fact sheet",
+ "authors": [
+  "World Health Organization"
+ ]
+}

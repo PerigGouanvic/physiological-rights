@@ -13,7 +13,8 @@
    "where": "EGRAC",
    "anchor": "The IOM suggest the following interpretation of EGRAC",
    "marks": [
-    "This assay cannot be used for individuals with glucose 6-phosphate dehydrogenase"
+    "This assay cannot be used for individuals with glucose 6-phosphate dehydrogenase",
+    "The IOM suggest the following interpretation of EGRAC: <1.2 is acceptable, 1.2-1.4 is low, >1.4 is deficient."
    ]
   }
  ]

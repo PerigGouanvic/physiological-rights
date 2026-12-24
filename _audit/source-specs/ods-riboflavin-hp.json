@@ -1,0 +1,32 @@
+{
+ "sid": "ods-riboflavin-hp",
+ "short": "NIH Office of Dietary Supplements (current page)",
+ "title": "Riboflavin: Fact Sheet for Health Professionals",
+ "authors": [
+  "NIH Office of Dietary Supplements"
+ ],
+ "container": "ods.od.nih.gov",
+ "url": "https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/",
+ "license": "US government publication, public domain.",
+ "excerpts": [
+  {
+   "key": "rare",
+   "where": "Riboflavin deficiency",
+   "anchor": "Riboflavin deficiency is extremely rare in the United States",
+   "until": "Riboflavin deficiency is extremely rare in the United States",
+   "to": "and some diseases [1].",
+   "marks": [
+    "Riboflavin deficiency is extremely rare in the United States"
+   ]
+  },
+  {
+   "key": "rda",
+   "where": "Recommended intakes (Table 1)",
+   "anchor": "Table 1 lists the current RDAs for riboflavin",
+   "until": "51+ years",
+   "marks": [
+    "Table 1 lists the current RDAs for riboflavin [3]."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "sid": "volvert-2008",
+ "short": "Volvert et al., 2008",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2435522/",
+ "license": "Open access.",
+ "note": "Mouse and cell-culture study; the brain findings concern oral benfotiamine in mice.",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Though thiamine levels rapidly increased in blood and liver to reach a maximum after one or two hours, no significant increase was observed in the brain."
+   ]
+  },
+  {
+   "key": "conclusion",
+   "where": "Conclusions",
+   "anchor": "Our results show that, though benfotiamine strongly increases",
+   "marks": [
+    "Our results show that, though benfotiamine strongly increases thiamine levels in blood and liver, it has no significant effect in the brain."
+   ]
+  },
+  {
+   "key": "fursultiamine",
+   "where": "Introduction",
+   "anchor": "Concerning fursultiamine",
+   "marks": [
+    "it is not clear whether it has specific effects on brain function"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "sid": "gbd-2022-dementia",
+ "short": "GBD 2019 Dementia Forecasting Collaborators, 2022",
+ "excerpts": [
+  {
+   "key": "forecast",
+   "where": "Summary, findings",
+   "anchor": "the number of people with dementia would increase from",
+   "marks": [
+    "We estimated that the number of people with dementia would increase from 57·4 (95% uncertainty interval 50·4–65·1) million cases globally in 2019 to 152·8 (130·8–175·9) million cases in 2050.",
+    "Despite large increases in the projected number of people living with dementia, age-standardised both-sex prevalence remained stable between 2019 and 2050 (global percentage change of 0·1% [–7·5 to 10·8])."
+   ],
+   "to": "between 2019 and 2050 (global percentage change of 0·1% [–7·5 to 10·8])."
+  }
+ ]
+}

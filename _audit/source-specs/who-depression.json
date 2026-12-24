@@ -1,0 +1,20 @@
+{
+ "sid": "who-depression",
+ "short": "World Health Organization (depression)",
+ "excerpts": [
+  {
+   "key": "prevalence",
+   "where": "Overview",
+   "anchor": "Approximately 322 million people",
+   "marks": [
+    "In 2023, an estimated 4% of the population experienced depression, including 5.2% of adults (4.1% among men and 6.2% among women), and 5.4% of adults aged 70 years and older."
+   ],
+   "from": "In 2023, an estimated",
+   "to": "322 million people in the world have depression (1)."
+  }
+ ],
+ "title": "Depressive disorder (depression): fact sheet",
+ "authors": [
+  "World Health Organization"
+ ]
+}

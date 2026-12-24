@@ -1,0 +1,23 @@
+{
+ "sid": "pert-cf-2022",
+ "short": "Freswick et al., 2022",
+ "excerpts": [
+  {
+   "key": "porcine",
+   "where": "Formulations",
+   "anchor": "derived from porcine origin",
+   "marks": [
+    "All the current FDA-approved products are derived from porcine origin."
+   ]
+  },
+  {
+   "key": "dose",
+   "where": "Dosing",
+   "anchor": "PERT dose can be determined by patient weight or by the fat content of the meal",
+   "marks": [
+    "PERT dosing should be individualized (see Table 2); PI CF patients should be started on the lowest effective dose and then have the dose titrated based on weight gain and gastrointestinal symptoms to the lowest effective dose, not to exceed 2500 lipase units/kg/meal and a total of 10,000 lipase units/kg/day."
+   ],
+   "to": "10,000 lipase units/kg/day."
+  }
+ ]
+}

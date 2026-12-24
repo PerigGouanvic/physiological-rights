@@ -1,0 +1,43 @@
+{
+ "sid": "ahd-indo-european-roots",
+ "short": "American Heritage Indo-European Roots",
+ "excerpts": [
+  {
+   "key": "kailo",
+   "where": "Root kailo-",
+   "anchor": "Whole, uninjured, of good omen",
+   "marks": [
+    "Whole, uninjured, of good omen.",
+    "health, from Old English hǣlth, health, from Germanic *hailithō."
+   ],
+   "from": "kailo- Whole, uninjured",
+   "to": "[Pokorny kai-lo‑ 520.]"
+  },
+  {
+   "key": "sol",
+   "where": "Root sol-",
+   "anchor": "sol- Also solə-. Whole.",
+   "marks": [
+    "holo-; catholic, from Greek holos, whole.",
+    "from Latin salvus, whole, safe, healthy, uninjured"
+   ],
+   "from": "sol- Also solə-. Whole.",
+   "to": "[Pokorny solo‑ 979.]"
+  },
+  {
+   "key": "reg",
+   "where": "Root reg- (to move in a straight line)",
+   "anchor": "reg- To move in a straight line",
+   "marks": [
+    "right, from Old English riht, right, just, correct, straight"
+   ],
+   "from": "reg- To move in a straight line",
+   "to": "hence adjective rēctus, right, straight)."
+  }
+ ],
+ "title": "Appendix I: Indo-European Roots",
+ "authors": [
+  "Calvert Watkins"
+ ],
+ "container": "The American Heritage Dictionary of the English Language"
+}

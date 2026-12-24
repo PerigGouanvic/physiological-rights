@@ -3,7 +3,7 @@ category: vitamin
 description: 'The right to an adequate thiamine status: recognition of functional deficiency
   beyond frank beriberi, including high-dose thiamine therapy for conditions such
   as dysautonomia and Parkinson''s disease.'
-last_revised: November 2026
+last_revised: December 2026
 layout: default
 name: Vitamin B1 (thiamine)
 related:
@@ -85,7 +85,7 @@ Contrary to the myth that confines B1 to alcoholics and low-income countries, me
 
 ## Genetics: when B1 meets its transporters
 
-Polymorphisms in the SLC19A2 and SLC19A3 genes (THTR1 and THTR2 transporters) can reduce absorption or utilization of thiamine and predispose to early-onset diabetes or neurological disorders.{% include cite.html id="jungtrakoon-2019" ex="abstract" %}{% include cite.html id="szabo-2025" %}
+Rare loss-of-function mutations in the SLC19A2 and SLC19A3 genes (THTR1 and THTR2 transporters) can reduce absorption or utilization of thiamine and cause early-onset diabetes (SLC19A2){% include cite.html id="jungtrakoon-2019" ex="abstract" %} or neurological disorders (SLC19A3).{% include cite.html id="szabo-2025" ex="mutations" %} Common SLC19A3 variants are not more frequent in patients with type 2 diabetes, but one of them goes with higher insulin resistance and HbA1c in those who carry it.{% include cite.html id="szabo-2025" ex="glucose" %}
 
 In these individuals, a "normal" intake may be insufficient, lowering the clinical deficiency threshold and modifying the response to supplementation.
 
@@ -103,9 +103,9 @@ At the digestive level, B1 is necessary for acetylcholine synthesis for the vagu
 
 ## The testing problem: a false sense of security
 
-Serum thiamine poorly reflects tissue stores and can remain "normal" despite functional deficiency.{% include cite.html id="jones-2021-etkac" %}
+Serum thiamine poorly reflects tissue stores{% include cite.html id="jones-2021-etkac" ex="plasma" %} and can remain "normal" despite functional deficiency, as in a case of Wernicke encephalopathy with a normal serum thiamine level.{% include cite.html id="ono-2023" ex="abstract" %}
 
-Measurement of TDP (thiamine diphosphate) in whole blood is more relevant but remains limited by the absence of standardised thresholds and inter-laboratory variations; some data also suggest increased vulnerability of certain populations (e.g. Black subjects) at lower concentrations.{% include cite.html id="jones-2021-etkac" %}
+Measurement of TDP (thiamine diphosphate) in whole blood is more relevant but remains limited by the absence of standardised thresholds and inter-laboratory variations;{% include cite.html id="jones-2021-etkac" ex="whole-blood" %} some data also suggest increased vulnerability of certain populations (e.g. Black subjects) at lower concentrations.{% include cite.html id="zahr-2024" ex="abstract" %}
 
 Functional tests such as ETKAC also have important technical limitations; a study in thiamine-responsive children showed that no biomarker could reliably identify them individually.{% include cite.html id="hess-2024" ex="conclusion" %}
 
@@ -135,7 +135,7 @@ Thiamine hydrochloride, the standard supplement form, is water-soluble. It is ab
 
 ### Benfotiamine: chemistry and mechanism
 
-Benfotiamine (S-benzoylthiamine O-monophosphate) is a synthetic S-acyl derivative of thiamine, developed in Japan in the 1950s. Unlike thiamine hydrochloride, it crosses the intestinal wall by facilitated diffusion, is dephosphorylated at the brush border, and enters the circulation as S-benzoylthiamine. Once in the bloodstream it is hydrolysed to free thiamine, which is then taken up into tissues and phosphorylated to thiamine diphosphate, the active cofactor. The route delivers substantially higher intracellular thiamine concentrations in muscle, nerve, kidney, and retina than equimolar oral thiamine HCl. Its penetration of the central nervous system, however, is limited.{% include cite.html id="balakumar-2010" ex="abstract" %}
+Benfotiamine (S-benzoylthiamine O-monophosphate) is a synthetic S-acyl derivative of thiamine, developed in Japan in the 1950s. Unlike thiamine hydrochloride, it crosses the intestinal wall by facilitated diffusion, is dephosphorylated at the brush border, and enters the circulation as S-benzoylthiamine. Once in the bloodstream it is hydrolysed to free thiamine, which is then taken up into tissues and phosphorylated to thiamine diphosphate, the active cofactor. The route delivers substantially higher intracellular thiamine concentrations in muscle, nerve, kidney, and retina than equimolar oral thiamine HCl. Its penetration of the central nervous system, however, is limited.{% include cite.html id="volvert-2008" ex="conclusion" %}{% include cite.html id="balakumar-2010" ex="abstract" %}
 
 The mechanistic case for benfotiamine in metabolic disease was made in 2003 by Hans-Peter Hammes and colleagues in *Nature Medicine*.{% include cite.html id="hammes-2003" ex="abstract" %} Chronic hyperglycemia was known to drive four biochemical pathways of tissue damage: the polyol pathway, the hexosamine pathway, protein kinase C activation, and the formation of advanced glycation end products (AGEs). Hammes showed that benfotiamine, by activating the thiamine-dependent enzyme transketolase, shunts excess glycolytic intermediates into the pentose phosphate pathway and thereby blocks three of the four pathways at once. The finding gave a single molecule plausibly capable of preventing the microvascular complications of diabetes, at a cost of pennies per day. It also opened a broader hypothesis relevant to the [right to measure insulin](/rights/insulin/): any state of chronic hyperinsulinemia and hyperglycemia, well before frank diabetes, engages the same damage pathways, and the same transketolase intervention may partially interrupt them.
 

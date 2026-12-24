@@ -1,0 +1,24 @@
+{
+ "sid": "weiler-2023",
+ "short": "Weiler et al., 2023",
+ "excerpts": [
+  {
+   "key": "history",
+   "where": "Protein recommendations",
+   "anchor": "since the RDA concept was first developed in 1941",
+   "to": "hovering around 1.0 g/kg body weight/d at that point",
+   "marks": [
+    "since the RDA concept was first developed in 1941, hovering around 1.0 g/kg body weight/d at that point"
+   ]
+  },
+  {
+   "key": "constant",
+   "where": "Introduction",
+   "anchor": "have remained constant for over 40 years",
+   "to": "Nitrogen balance determinations comprise much of the scientific evidence for establishing protein requirements.",
+   "marks": [
+    "Recommended total dietary protein intakes for adults have remained constant for over 40 years and individual amino acid intake recommendations have not been updated since reports published in the 2005–2007 timeframe [1,2,3,4]."
+   ]
+  }
+ ]
+}

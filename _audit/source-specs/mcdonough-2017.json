@@ -1,0 +1,32 @@
+{
+ "sid": "mcdonough-2017",
+ "short": "McDonough & Youn, 2017",
+ "title": "Potassium Homeostasis: The Knowns, the Unknowns, and the Health Benefits",
+ "authors": [
+  "Alicia A McDonough",
+  "Jang H Youn"
+ ],
+ "container": "Physiology (Bethesda)",
+ "year": "2017",
+ "volume": "32",
+ "issue": "2",
+ "pages": "100-111",
+ "doi": "10.1152/physiol.00022.2016",
+ "pmid": "28202621",
+ "pmcid": "PMC5337831",
+ "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337831/",
+ "access": "full text (PMC web page)",
+ "excerpts": [
+  {
+   "key": "muscle",
+   "where": "Chronic K+ adaptation independent of plasma [K+]",
+   "anchor": "Is there cross talk between muscle and kidney",
+   "from": "In the postabsorptive state",
+   "to": "to buffer the fall in ECF [K+]",
+   "marks": [
+    "K+ donated by ICF stores, mainly muscles, to maintain constant plasma [K+]",
+    "favoring redistribution of K+ from ICF to ECF to buffer the fall in ECF [K+]"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "sid": "sun-2019-infertility",
+ "short": "Sun et al., 2019",
+ "excerpts": [
+  {
+   "key": "trend",
+   "where": "Abstract",
+   "anchor": "the age-standardized prevalence rate of infertility increased by",
+   "marks": [
+    "the age-standardized prevalence rate of infertility increased by 0.370% per year for females"
+   ],
+   "from": "Globally, the age-standardized",
+   "to": "from 1990 to 2017."
+  }
+ ]
+}

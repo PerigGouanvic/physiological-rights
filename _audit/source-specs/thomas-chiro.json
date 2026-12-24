@@ -1,0 +1,22 @@
+{
+ "sid": "thomas-chiro",
+ "short": "chiro.org summary of Thomas's report",
+ "title": "New UK Study Shows Decline in Fruit and Vegetable Mineral Content",
+ "authors": [
+  "Frank M. Painter (compiler)"
+ ],
+ "container": "chiro.org",
+ "url": "https://chiro.org/Graphics_Box_NUTRITION/ABSTRACTS/New_UK_Study.shtml",
+ "note": "Undated press summary of the 1940 to 1991 comparison later published as Thomas (2003).",
+ "access": "full text (web page)",
+ "excerpts": [
+  {
+   "key": "veg",
+   "where": "Page",
+   "anchor": "In the vegetables the level of magnesium",
+   "marks": [
+    "In the vegetables the level of magnesium had dropped by nearly 25 per cent"
+   ]
+  }
+ ]
+}
