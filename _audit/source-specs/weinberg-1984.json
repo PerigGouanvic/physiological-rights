@@ -2,11 +2,16 @@
  "sid": "weinberg-1984",
  "short": "Weinberg, 1984",
  "container": "Physiological Reviews",
+ "note": "Title only: no abstract is indexed and the full text was not consulted.",
+ "access": "bibliographic record (PubMed title); full text not consulted",
  "excerpts": [
   {
-   "key": "abstract",
-   "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "key": "title",
+   "where": "Title (PubMed record; full text not consulted)",
+   "anchor": "Iron withholding: a defense against infection and neoplasia.",
+   "marks": [
+    "Iron withholding: a defense against infection and neoplasia."
+   ]
   }
  ]
 }

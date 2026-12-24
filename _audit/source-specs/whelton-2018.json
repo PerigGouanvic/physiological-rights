@@ -18,7 +18,10 @@
   {
    "key": "ratio",
    "where": "Editorial",
-   "anchor": "Previous cross-sectional and longitudinal studies have also identified"
+   "anchor": "Previous cross-sectional and longitudinal studies have also identified",
+   "marks": [
+    "sodium-to-potassium ratio was more strongly related to CVD than either sodium or potassium alone12"
+   ]
   }
  ]
 }

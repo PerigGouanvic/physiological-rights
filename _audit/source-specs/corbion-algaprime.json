@@ -12,7 +12,10 @@
   {
    "key": "fermentation",
    "where": "Web page",
-   "anchor": "microalgae are grown in closed fermentation tanks"
+   "anchor": "microalgae are grown in closed fermentation tanks",
+   "marks": [
+    "To make AlgaPrime™ DHA, microalgae are grown in closed fermentation tanks where they transform renewable, sustainable, plant-based sugars into algae containing omega-3-rich oil in a matter of days."
+   ]
   },
   {
    "key": "claim",
@@ -25,7 +28,10 @@
   {
    "key": "lca",
    "where": "Web page",
-   "anchor": "We have completed a full Life Cycle Assessment"
+   "anchor": "We have completed a full Life Cycle Assessment",
+   "marks": [
+    "Omega-3s from AlgaPrime™ DHA have lower carbon footprint compared to traditional Omega-3s sources of fish oil"
+   ]
   }
  ]
 }

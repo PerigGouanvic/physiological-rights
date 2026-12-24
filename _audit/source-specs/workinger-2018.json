@@ -8,7 +8,10 @@
   {
    "key": "rbc",
    "where": "Red blood cell magnesium",
-   "anchor": "Red blood cells’ (RBC; erythrocyte and monocyte) magnesium levels are often cited"
+   "anchor": "Red blood cells’ (RBC; erythrocyte and monocyte) magnesium levels are often cited",
+   "marks": [
+    "most studies using RBC magnesium endpoints do not satisfy this long-term design and have not been performed in nearly enough randomized clinical studies to be considered sufficiently robust or reliable"
+   ]
   },
   {
    "key": "processing",

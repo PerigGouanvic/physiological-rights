@@ -1,11 +1,14 @@
 {
- "sid": "chouinard-1990",
- "short": "Chouinard et al., 1990",
- "excerpts": [
-  {
-   "key": "abstract",
-   "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
-  }
- ]
+  "sid": "chouinard-1990",
+  "short": "Chouinard et al., 1990",
+  "excerpts": [
+    {
+      "key": "abstract",
+      "where": "Abstract (full text not consulted)",
+      "anchor": "1. Nine severe rapid cycling",
+      "marks": [
+        "Magnesiocard was found to have clinical results at least equivalent to those of lithium in about 50% of these patients."
+      ]
+    }
+  ]
 }

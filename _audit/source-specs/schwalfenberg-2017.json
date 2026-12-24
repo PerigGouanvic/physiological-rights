@@ -44,7 +44,10 @@
   {
    "key": "bone",
    "where": "Bone density and fractures",
-   "anchor": "Higher Mg intake has been associated with higher BMD"
+   "anchor": "Higher Mg intake has been associated with higher BMD",
+   "marks": [
+    "A two-year study of individuals supplemented with Mg hydroxide resulted in less fractures and a significant increase in bone density [44]."
+   ]
   },
   {
    "key": "depression",
@@ -59,7 +62,7 @@
    "where": "NMDA and ketamine",
    "anchor": "Another intriguing mechanism that relates to Mg and mental health",
    "marks": [
-    "Magnesium is a natural NMDA receptor antagonist"
+    "Magnesium is a natural NMDA receptor antagonist [76] and may serve as a natural antidepressant."
    ]
   },
   {
@@ -73,17 +76,26 @@
   {
    "key": "pregnancy",
    "where": "Pregnancy",
-   "anchor": "As Mg deficiency is a common event in pregnancy"
+   "anchor": "As Mg deficiency is a common event in pregnancy",
+   "marks": [
+    "was associated with a lower frequency of preterm births, low birth weight infants, and fewer small for gestational age newborns"
+   ]
   },
   {
    "key": "cancer",
    "where": "Cancer",
-   "anchor": "A decrease in Mg intake reduces intracellular Mg"
+   "anchor": "A decrease in Mg intake reduces intracellular Mg",
+   "marks": [
+    "Dietary Mg intake appears to be inversely related to a lower risk of developing colorectal adenomas and colorectal cancer [84]."
+   ]
   },
   {
    "key": "stones",
    "where": "Kidney stones",
-   "anchor": "Mg intake with meals is well recognized to bind consumed oxalates"
+   "anchor": "Mg intake with meals is well recognized to bind consumed oxalates",
+   "marks": [
+    "reduced the number of calcium oxalate stones in 64 patients compared to placebo by an impressive 85% over a 3-year period [86]"
+   ]
   },
   {
    "key": "hmg",
@@ -96,17 +108,26 @@
   {
    "key": "eyes",
    "where": "Cataract and glaucoma",
-   "anchor": "Senile cataract is the most common cause of bilateral blindness"
+   "anchor": "Senile cataract is the most common cause of bilateral blindness",
+   "marks": [
+    "Mg supplementation may be of therapeutic value in preventing the onset and progression of cataracts in conditions associated with Mg deficiency [108]."
+   ]
   },
   {
    "key": "neuro",
    "where": "ADHD, dementia, Parkinson's disease",
-   "anchor": "Mg deficiency is common in children with attention deficit hyperactivity disorder"
+   "anchor": "Mg deficiency is common in children with attention deficit hyperactivity disorder",
+   "marks": [
+    "Mg deficiency is common in children with attention deficit hyperactivity disorder [115] and supplementation has shown significant improvement in indices of attention and hyperactivity [116, 117]."
+   ]
   },
   {
    "key": "skin",
    "where": "Atopic dermatitis",
-   "anchor": "Serum Mg and erythrocyte zinc levels have been shown to be lower in children with atopic dermatitis"
+   "anchor": "Serum Mg and erythrocyte zinc levels have been shown to be lower in children with atopic dermatitis",
+   "marks": [
+    "Serum Mg and erythrocyte zinc levels have been shown to be lower in children with atopic dermatitis than in controls [122]."
+   ]
   },
   {
    "key": "drugs",
@@ -119,7 +140,10 @@
   {
    "key": "asthma",
    "where": "Asthma",
-   "anchor": "Although mechanisms are not completely understood at this time, it appears that Mg insufficiency may be related to severe bronchospasm"
+   "anchor": "Although mechanisms are not completely understood at this time, it appears that Mg insufficiency may be related to severe bronchospasm",
+   "marks": [
+    "Mg insufficiency may be related to severe bronchospasm in some vulnerable individuals"
+   ]
   }
  ],
  "note": "A wide-ranging clinical review that grades each indication by level of evidence. One slip worth knowing: it reports the 77% lower risk of sudden cardiac death as an effect of intake, whereas the primary study (Chiuve et al., 2011) found it for plasma magnesium."

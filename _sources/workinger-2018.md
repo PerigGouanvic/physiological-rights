@@ -22,6 +22,8 @@ verified: "2026-11-18"
 excerpts:
   - key: "rbc"
     where: "Red blood cell magnesium"
+    marks:
+      - "most studies using RBC magnesium endpoints do not satisfy this long-term design and have not been performed in nearly enough randomized clinical studies to be considered sufficiently robust or reliable"
     paras:
       - "Red blood cells’ (RBC; erythrocyte and monocyte) magnesium levels are often cited as preferable to serum or plasma levels due to their higher magnesium content (0.5% vs. 0.3%, respectively). Some RBC studies report correlation to magnesium status particularly when subjects are placed on long-term (~3 months) magnesium replete or deplete diets. However, most studies using RBC magnesium endpoints do not satisfy this long-term design and have not been performed in nearly enough randomized clinical studies to be considered sufficiently robust or reliable (Table 1) [127,128,129]. In addition, the majority of RBC studies do not validate the method through inter-compartmental sampling (e.g., urine and muscle), challenging the claim that this test is a reliable representation of the large magnesium pool."
   - key: "processing"

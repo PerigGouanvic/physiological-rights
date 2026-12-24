@@ -1,11 +1,15 @@
 {
- "sid": "sechi-1996",
- "short": "Sechi et al., 1996",
- "excerpts": [
-  {
-   "key": "abstract",
-   "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
-  }
- ]
+  "sid": "sechi-1996",
+  "short": "Sechi et al., 1996",
+  "excerpts": [
+    {
+      "key": "abstract",
+      "where": "Abstract (full text not consulted)",
+      "anchor": "1. Several studies have demonstrated",
+      "until": "1. Several studies have demonstrated",
+      "marks": [
+        "All patients improved significantly after GSH therapy, with a 42% decline in disability."
+      ]
+    }
+  ]
 }

@@ -5,7 +5,10 @@
   {
    "key": "abstract",
    "where": "Abstract (full text not consulted)",
-   "anchor": "abstract"
+   "anchor": "abstract",
+   "marks": [
+    "Bowel tolerance doses of ascorbic acid ameliorate the acute symptoms of many diseases."
+   ]
   }
  ]
 }

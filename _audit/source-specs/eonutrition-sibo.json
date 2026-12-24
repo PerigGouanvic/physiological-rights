@@ -20,7 +20,10 @@
   {
    "key": "ach",
    "where": "Blog post",
-   "anchor": "The primary neurotransmitter utilized by the vagus nerve is acetylcholine"
+   "anchor": "The primary neurotransmitter utilized by the vagus nerve is acetylcholine",
+   "marks": [
+    "Thiamine is necessary for the synthesis of acetylcholine and low levels produce an acetylcholine deficit [2], which leads to reduced vagal tone and impaired motility in the stomach and small intestine."
+   ]
   }
  ]
 }

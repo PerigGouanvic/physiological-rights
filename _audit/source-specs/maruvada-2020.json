@@ -5,7 +5,10 @@
   {
    "key": "intro",
    "where": "Introduction",
-   "anchor": "Folate, an essential nutrient integral to the function"
+   "anchor": "Folate, an essential nutrient integral to the function",
+   "marks": [
+    "functions as a family of metabolic cofactors that participate in 1-carbon transfer reactions, cellular methylation reactions, amino acid metabolism, and nucleotide biosynthesis"
+   ]
   },
   {
    "key": "abstract",
@@ -26,7 +29,10 @@
   {
    "key": "folr",
    "where": "Full text",
-   "anchor": "Members of the FOLR family exhibit high binding affinities"
+   "anchor": "Members of the FOLR family exhibit high binding affinities",
+   "marks": [
+    "Members of the FOLR family exhibit high binding affinities for folic acid (KD = 10−10 to 10−11 M) that are 6- to 10-fold higher than for 5-methyltetrahydrofolate (5-MTHF)"
+   ]
   },
   {
    "key": "ireland",

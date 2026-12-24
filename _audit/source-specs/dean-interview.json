@@ -15,7 +15,11 @@
    "key": "scenario",
    "where": "Interview",
    "anchor": "Many drugs used for magnesium deficiency symptoms cause more magnesium deficiency",
-   "until": "Another three months and your libido is nonexistent"
+   "until": "Another three months and your libido is nonexistent",
+   "marks": [
+    "You are prescribed a diuretic, which drains more magnesium from your body.",
+    "Suddenly you are  on two more medications—a  statin drug for cholesterol and a  drug for diabetes, both of which  deplete magnesium!"
+   ]
   }
  ]
 }

@@ -96,7 +96,7 @@ Iron is a structural component of the **cytochromes** of the mitochondrial elect
 
 ### Immune function
 
-The relationship between iron and infection is not linear. **Eugene Weinberg**, of Indiana University, spent his career documenting the concept of **nutritional immunity**: the withholding of iron from pathogens by the host as a defence mechanism, orchestrated in modern understanding by hepcidin.{% include cite.html id="weinberg-1984" ex="abstract" %}{% include cite.html id="ganz-nemeth-2012" ex="abstract" %} This complexity is real, and it is the reason iron repletion in the setting of active infection requires clinical judgment. It is not, however, a reason to withhold iron from the non-infected symptomatic patient at ferritin 8.
+The relationship between iron and infection is not linear. **Eugene Weinberg**, of Indiana University, spent his career documenting the concept of **nutritional immunity**: the withholding of iron from pathogens by the host as a defence mechanism, orchestrated in modern understanding by hepcidin.{% include cite.html id="weinberg-1984" ex="title" %}{% include cite.html id="ganz-nemeth-2012" ex="abstract" %} This complexity is real, and it is the reason iron repletion in the setting of active infection requires clinical judgment. It is not, however, a reason to withhold iron from the non-infected symptomatic patient at ferritin 8.
 
 ---
 

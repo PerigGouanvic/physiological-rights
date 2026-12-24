@@ -16,7 +16,10 @@
    "key": "soils",
    "where": "Opening",
    "anchor": "Do you know that most of us today are suffering from certain dangerous diet deficiencies",
-   "from": "Do you know"
+   "from": "Do you know",
+   "marks": [
+    "foods—fruits and vegetables and grains— now being raised on millions of acres of land that no longer contains enough of certain needed minerals, are starving us—no matter how much of them we eat!"
+   ]
   },
   {
    "key": "magnesia",

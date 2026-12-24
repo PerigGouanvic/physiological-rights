@@ -27,11 +27,13 @@ excerpts:
   - key: "findings"
     where: "Results"
     marks:
-      - "magnesium (2·4 billion people; 31% of the population"
+      - "Niacin had the lowest estimate of inadequate intake (1·7 billion people; 22% of the population), followed by thiamin (2·2 billion people; 30% of the population) and magnesium (2·4 billion people; 31% of the population; figure 2)."
     paras:
       - "Estimates of inadequate intake were generally high (figure 2) and were especially common for iodine (5·1 billion people; 68% of the population), vitamin E (5·0 billion people; 67% of the population), calcium (5·0 billion people; 66% of the population), and iron (4·9 billion people; 65% of the population). Niacin had the lowest estimate of inadequate intake (1·7 billion people; 22% of the population), followed by thiamin (2·2 billion people; 30% of the population) and magnesium (2·4 billion people; 31% of the population; figure 2). A few countries had estimated intake inadequacies that diverged from the general patterns. For example, in India, estimated inadequate intakes of riboflavin, folate, vitamin B6, and vitamin B12 were especially high; Madagascar and the Democratic Republic of the Congo had high inadequate niacin intakes; and Russia, Mongolia, and Kazakhstan had high inadequate selenium intakes (figure 2)."
   - key: "methods"
     where: "Abstract, Methods"
+    marks:
+      - "to estimate the prevalence of inadequate nutrient intakes for 99·3% of the global population"
     paras:
       - "In this modelling analysis, we adopted a novel approach to estimating micronutrient intake, which accounts for the shape of a population’s nutrient intake distribution and is based on dietary intake data from 31 countries. Using a globally harmonised set of age-specific and sex-specific nutrient requirements, we then applied these distributions to publicly available data from the Global Dietary Database on modelled median intakes of 15 micronutrients for 34 age–sex groups from 185 countries, to estimate the prevalence of inadequate nutrient intakes for 99·3% of the global population."
   - key: "abstract-findings"

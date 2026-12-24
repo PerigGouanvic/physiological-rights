@@ -35,6 +35,8 @@ excerpts:
       - "Its lack in present-day anthropoids suggests that the common ancestor of all anthropoids could not synthesize vitamin C and, therefore, that the diet of this ancestor was rich in vitamin C."
   - key: "table-5"
     where: "Table V, p. 493, estimated daily ascorbic acid intake"
+    marks:
+      - "Wild mountain gorilla: 20–30 mg/kg, or 2–4 g (or more) per day for a 100–160 kg gorilla."
     paras:
       - "Wild howler monkey: 88 mg/kg, or about 600 mg per day for a 7-kg monkey. Wild spider monkey: 106 mg/kg, or about 744 mg per day for an 8-kg monkey. Wild mountain gorilla: 20–30 mg/kg, or 2–4 g (or more) per day for a 100–160 kg gorilla."
 ---

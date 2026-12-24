@@ -11,13 +11,16 @@
    "where": "Results",
    "anchor": "magnesium (2·4 billion people; 31% of the population",
    "marks": [
-    "magnesium (2·4 billion people; 31% of the population"
+    "Niacin had the lowest estimate of inadequate intake (1·7 billion people; 22% of the population), followed by thiamin (2·2 billion people; 30% of the population) and magnesium (2·4 billion people; 31% of the population; figure 2)."
    ]
   },
   {
    "key": "methods",
    "where": "Abstract, Methods",
-   "anchor": "In this modelling analysis, we adopted a novel approach"
+   "anchor": "In this modelling analysis, we adopted a novel approach",
+   "marks": [
+    "to estimate the prevalence of inadequate nutrient intakes for 99·3% of the global population"
+   ]
   },
   {
    "key": "abstract-findings",
