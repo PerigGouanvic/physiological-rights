@@ -40,7 +40,7 @@ Rickets appeared in Northern Europe with the industrial revolution, in children 
 
 By the turn of the twentieth century, **"upwards of 80–90% of children living in Northern Europe and in Northeastern United States had evidence of rickets"**. Steenbock and Black then showed that ultraviolet irradiation gave foods antirachitic activity in rodents. By the early 1930s essentially all milk in the United States, and in most industrialised countries, Britain included, was fortified, and a US government agency founded in 1931 promoted sensible sun exposure for young children. **"Within a few years these interventions essentially eradicated rickets."**{% include cite.html id="wacker-holick-2013" ex="history" %}
 
-The enthusiasm went far. In the 1930s and 1940s vitamin D was added to **"soda pop, beer, hot dogs, custard and even soap and shaving cream"**.{% include cite.html id="wacker-holick-2013" ex="fortified" %}
+In the 1930s and 1940s vitamin D was added to **"soda pop, beer, hot dogs, custard and even soap and shaving cream"**.{% include cite.html id="wacker-holick-2013" ex="fortified" %}
 
 ### The 1950s ban, and what it was based on
 
@@ -52,7 +52,7 @@ In 2011, Schlingmann and colleagues, starting from **"the increased incidence of
 
 ### The pandemic that followed
 
-Wacker and Holick's review ends where the history leads: **"The lack of appreciation of the importance of sensible sun exposure for providing children and adults with their vitamin D requirement has led to a worldwide vitamin D deficiency pandemic."** In the United States, the CDC reported that **"32% of children and adults have a circulating concentration of 25(OH)D < 20 ng/mL"** (50 nmol/L).{% include cite.html id="wacker-holick-2013" ex="pandemic" %} In France, the national nutrition survey ENNS (2006–2007) found **80.1%** of adults not taking vitamin D medication below 30 ng/mL (75 nmol/L), **42.5%** below 20 ng/mL and **4.8%** below 10 ng/mL; for that severe deficiency, being born outside Europe multiplied the odds more than tenfold (adjusted odds ratio **10.7**).{% include cite.html id="vernay-2012" ex="abstract,resume" %}
+Wacker and Holick's review concludes: **"The lack of appreciation of the importance of sensible sun exposure for providing children and adults with their vitamin D requirement has led to a worldwide vitamin D deficiency pandemic."** In the United States, the CDC reported that **"32% of children and adults have a circulating concentration of 25(OH)D < 20 ng/mL"** (50 nmol/L).{% include cite.html id="wacker-holick-2013" ex="pandemic" %} In France, the national nutrition survey ENNS (2006–2007) found **80.1%** of adults not taking vitamin D medication below 30 ng/mL (75 nmol/L), **42.5%** below 20 ng/mL and **4.8%** below 10 ng/mL; for that severe deficiency, being born outside Europe multiplied the odds more than tenfold (adjusted odds ratio **10.7**).{% include cite.html id="vernay-2012" ex="abstract,resume" %}
 
 ---
 
@@ -64,7 +64,7 @@ Solar radiation between **290 and 315 nm** reaches the living cells of the epide
 
 The supply is large when it runs. Hollis: **"a 10-15 min whole-body exposure to peak summer sun will generate and release up to 20,000 IU vitamin D-3 into the circulation."**{% include cite.html id="hollis-2005" ex="abstract" %} Vieth placed the physiological ceiling of sun exposure at about **10,000 IU a day**.{% include cite.html id="vieth-1999" ex="abstract" %}
 
-It also stops. On cloudless days in Boston (42.2°N), skin exposed from November through February **"produced no previtamin D3"**; in Edmonton (52°N) the ineffective period ran from October through March.{% include cite.html id="webb-1988" ex="abstract" %} Webb, Kline and Holick describe a **"vitamin D winter"** that lengthens with latitude. At these latitudes and above, for several months a year, sunlight on the skin produces none.
+It also stops. On cloudless days in Boston (42.2°N), skin exposed from November through February **"produced no previtamin D3"**; in Edmonton (52°N) the ineffective period ran from October through March.{% include cite.html id="webb-1988" ex="abstract" %} Webb, Kline and Holick describe a **"vitamin D winter"** that lengthens with latitude.
 
 ### Who makes less
 
@@ -78,7 +78,7 @@ How much the body uses when the skin is silent can be estimated from controlled 
 
 ### A reference point outside the clinic
 
-Luxwolda and colleagues measured, by liquid chromatography and mass spectrometry, the 25(OH)D of Maasai pastoralists and Hadzabe hunter-gatherers in Tanzania: people with skin type VI who spend most of the day outdoors and avoid direct sun when they can. Mean values were **119 and 109 nmol/L**, and **"People with traditional lifestyles, living in the cradle of mankind, have a mean circulating 25(OH)D concentration of 115 nmol/l"** (46 ng/mL). The authors add that whether this is optimal under Western conditions **"is uncertain"**.{% include cite.html id="luxwolda-2012" ex="abstract" %} It is a reference point, not a prescription; it is also more than double the 50 nmol/L on which North American recommendations are built.
+Luxwolda and colleagues measured, by liquid chromatography and mass spectrometry, the 25(OH)D of Maasai pastoralists and Hadzabe hunter-gatherers in Tanzania: people with skin type VI who spend most of the day outdoors and avoid direct sun when they can. Mean values were **119 and 109 nmol/L**, and **"People with traditional lifestyles, living in the cradle of mankind, have a mean circulating 25(OH)D concentration of 115 nmol/l"** (46 ng/mL). The authors add that whether this is optimal under Western conditions **"is uncertain"**.{% include cite.html id="luxwolda-2012" ex="abstract" %} It is more than double the 50 nmol/L on which North American recommendations are built.
 
 ---
 
@@ -104,7 +104,7 @@ The same year, Cannell and colleagues proposed that vitamin D might be the **"se
 
 ## A usable marker, disputed thresholds, restricted access
 
-Serum 25(OH)D reflects stores far better than serum magnesium reflects the body's magnesium. The problems lie elsewhere: in where the line is drawn, in which laboratory draws it, and in whether the test is offered at all. (The critique [Behind Every Test, an Industry](/critique/behind-every-test-an-industry/) discusses what the standard immunoassay leaves out.)
+Serum 25(OH)D reflects stores far better than serum magnesium reflects the body's magnesium. (The critique [Behind Every Test, an Industry](/critique/behind-every-test-an-industry/) discusses what the standard immunoassay leaves out.)
 
 ### Where the line was drawn
 
@@ -112,7 +112,7 @@ The first "normal" ranges were set by sampling apparently healthy people and tak
 
 Heaney placed the whole physiological range of vitamin D, expressed as serum 25(OH)D, **"from about 25 to 225 nmol/L (10 to 90 ng/mL)"**.{% include cite.html id="heaney-2014" ex="range" %} One of his examples of a functional threshold: in a large cohort with a broad range of status, the transition from higher to lower insulin resistance **"was found to occur in the 25(OH)D range between 40 and 90 nmol/L (16 and 36 ng/mL)"**.{% include cite.html id="heaney-2014" ex="threshold" %}
 
-Three thresholds have been proposed: 50 nmol/L (20 ng/mL) for the Institute of Medicine, 75 nmol/L (30 ng/mL) for the Endocrine Society's 2011 guideline, 100 nmol/L (40 ng/mL) for the GrassrootsHealth group.{% include cite.html id="heaney-2015" ex="letter" %} The French health authority's working group held in 2013 that a minimum of **60 nmol/L** must be reached in people treated for fracture risk, while the report notes that this value, observed in people over 65, **"est issue d’une seule étude observationnelle"** (comes from a single observational study).{% include cite.html id="has-2013" ex="fracture,results" %} The same result reads "normal" under one threshold and "deficient" under the next. The {% include term.html id="vitamin-d-blood-levels" text="reference table of blood levels" %} puts these thresholds and the levels measured in the studies on one scale.
+Three thresholds have been proposed: 50 nmol/L (20 ng/mL) for the Institute of Medicine, 75 nmol/L (30 ng/mL) for the Endocrine Society's 2011 guideline, 100 nmol/L (40 ng/mL) for the GrassrootsHealth group.{% include cite.html id="heaney-2015" ex="letter" %} The French health authority's working group held in 2013 that a minimum of **60 nmol/L** must be reached in people treated for fracture risk, while the report notes that this value, observed in people over 65, **"est issue d’une seule étude observationnelle"** (comes from a single observational study).{% include cite.html id="has-2013" ex="fracture,results" %} The {% include term.html id="vitamin-d-blood-levels" text="reference table of blood levels" %} puts these thresholds and the levels measured in the studies on one scale.
 
 ### Which laboratory draws it
 
@@ -124,9 +124,9 @@ In 2011 the Endocrine Society, considering that **"vitamin D deficiency is very 
 
 In France, the restriction came a decade earlier. The number of tests had risen **"de 250 %"** between 2007 and 2009 and tenfold since 2005; in 2012 it reached **8.1 million** tests, for **€144 million** reimbursable.{% include cite.html id="has-2013" ex="volume" %} The HAS concluded that the data **"ne permettent pas de démontrer l’utilité clinique du dosage de vitamine D"** (do not demonstrate the clinical utility of the test), and that neither the literature nor its working group allowed a therapeutic target to be defined for a list of conditions that includes autoimmune and infectious diseases.{% include cite.html id="has-2013" ex="conclusion,results" %} The reimbursement framework that followed, reviewed by the HAS in 2014, states that outside six listed clinical situations (suspected rickets or osteomalacia, repeated falls in older people, bariatric surgery and others) **"il n’y a pas d’utilité prouvée à doser la vitamine D"** (there is no proven usefulness in measuring vitamin D), and the HAS inserted a sentence of its own: **"Une supplémentation en vitamine D peut ainsi être instaurée et suivie sans dosage de la vitamine D"** (supplementation can be started and monitored without testing).{% include cite.html id="has-2014-referentiel" ex="annex" %}
 
-The French position is more coherent than a summary suggests. It does not say vitamin D is useless. It says that no data compare supplementation with and without a prior test, because the meta-analyses that showed the efficacy of vitamin D with calcium **"reposent sur des études où cette supplémentation a été réalisée sans dosage préalable"** (rest on studies where supplementation was given without prior testing).{% include cite.html id="has-2013" ex="nodata" %} For falls in people over sixty, the HAS found that supplementation, with or without calcium, **"réduit significativement le risque de chute […] indépendamment de la concentration initiale"**, and in institutions it should be given **"de manière pragmatique, sans dosage préalable"**.{% include cite.html id="has-2013" ex="falls" %} "Without testing" is not "without medical advice", and the HAS does not say otherwise.
+The HAS does not say vitamin D is useless. It says that no data compare supplementation with and without a prior test, because the meta-analyses that showed the efficacy of vitamin D with calcium **"reposent sur des études où cette supplémentation a été réalisée sans dosage préalable"** (rest on studies where supplementation was given without prior testing).{% include cite.html id="has-2013" ex="nodata" %} For falls in people over sixty, the HAS found that supplementation, with or without calcium, **"réduit significativement le risque de chute […] indépendamment de la concentration initiale"**, and in institutions it should be given **"de manière pragmatique, sans dosage préalable"**.{% include cite.html id="has-2013" ex="falls" %} "Without testing" is not "without medical advice", and the HAS does not say otherwise.
 
-The tension remains. A public authority that restricts reimbursement of the test while endorsing supplementation without it takes from most people the routine means of knowing their own status, and hands the decision to whoever prescribes, or does not prescribe, the supplement. Restricting the measurement removes the observation; the physiology it observed is still there. The 80.1% figure from ENNS was obtained with the test whose reimbursement is now restricted.
+A public authority that restricts reimbursement of the test while endorsing supplementation without it takes from most people the routine means of knowing their own status, and hands the decision to whoever prescribes, or does not prescribe, the supplement. The 80.1% figure from ENNS was obtained with the test whose reimbursement is now restricted.
 
 ---
 
@@ -160,17 +160,17 @@ Within those limits, VITAL's secondary results are not empty. Cancer deaths: {% 
 
 ### D-Health (2022): monthly bolus, replete placebo group
 
-D-Health gave **60,000 IU once a month**, a {% include term.html id="bolus-dose" text="bolus" %}, or placebo for five years to **21,315** unscreened Australians aged 60 and over. In sampled participants, mean 25(OH)D was **77 nmol/L in the placebo group** and 115 nmol/L in the vitamin D group. All-cause mortality: **HR 1.04**. The authors themselves write that the regimen **"might not be appropriate in people who are vitamin D-replete"**, and report that point estimates and exploratory analyses excluding the early follow-up were **"consistent with an increased risk of death from cancer"**.{% include cite.html id="neale-2022" ex="abstract" %} This deserves to be stated plainly: a monthly bolus in replete older people did not help, and may not be neutral.
+D-Health gave **60,000 IU once a month**, a {% include term.html id="bolus-dose" text="bolus" %}, or placebo for five years to **21,315** unscreened Australians aged 60 and over. In sampled participants, mean 25(OH)D was **77 nmol/L in the placebo group** and 115 nmol/L in the vitamin D group. All-cause mortality: **HR 1.04**. The authors themselves write that the regimen **"might not be appropriate in people who are vitamin D-replete"**, and report that point estimates and exploratory analyses excluding the early follow-up were **"consistent with an increased risk of death from cancer"**.{% include cite.html id="neale-2022" ex="abstract" %} A monthly bolus in replete older people did not help, and may not be neutral.
 
 ### ViDA (2017) and the annual bolus (2010)
 
 ViDA gave **200,000 IU** then **100,000 IU a month** to adults aged 50 to 84 in Auckland, New Zealand, with a mean baseline of **26.5 ng/mL**; cardiovascular disease: **HR 1.02**. The authors themselves wrote: **"The effects of daily or weekly dosing require further study."**{% include cite.html id="scragg-2017" ex="abstract" %}
 
-Sanders and colleagues gave **2,256** community-dwelling women aged 70 or over, at high risk of fracture, **"a single annual dose of 500,000 IU of cholecalciferol"**. Women in the vitamin D group had **171 fractures against 135** on placebo (rate ratio **1.26**) and fell more often (rate ratio **1.15**); in a post hoc analysis, the excess of falls was highest in the first three months after each dose (**1.31**).{% include cite.html id="sanders-2010" ex="abstract" %} This is a harm signal, and it belongs on any page that defends adequate status: an annual megadose produced the opposite of what was sought. Together with the *CYP24A1* infants above, it shows that **how** vitamin D is given matters, as well as how much.
+Sanders and colleagues gave **2,256** community-dwelling women aged 70 or over, at high risk of fracture, **"a single annual dose of 500,000 IU of cholecalciferol"**. Women in the vitamin D group had **171 fractures against 135** on placebo (rate ratio **1.26**) and fell more often (rate ratio **1.15**); in a post hoc analysis, the excess of falls was highest in the first three months after each dose (**1.31**).{% include cite.html id="sanders-2010" ex="abstract" %} An annual megadose produced the opposite of what was sought. Together with the *CYP24A1* infants above, it shows that **how** vitamin D is given matters, as well as how much.
 
 ### Daily dosing, deficient participants: where effects appear
 
-When trials are pooled by dosing pattern and baseline status, the picture changes.
+These results come from trials pooled by dosing pattern and baseline status.
 
 - **Acute respiratory infection.** Martineau and colleagues' individual-participant meta-analysis found an overall **adjusted odds ratio of 0.88 (0.81 to 0.96)**. With daily or weekly dosing without bolus: **0.81 (0.72 to 0.91)**. With one or more bolus doses: **0.97 (0.86 to 1.10)**. Among those on daily or weekly dosing who started below 25 nmol/L: **0.30 (0.17 to 0.53)**.{% include cite.html id="martineau-2017" ex="abstract" %} The 2021 update, with 37 studies, found an overall **0.92 (0.86 to 0.99)** and, for daily dosing, **0.78 (0.65 to 0.94)**; in this update, subgroups by baseline status showed no significant effect.{% include cite.html id="jolliffe-2021" ex="abstract" %} The baseline finding is therefore unstable across the two analyses; the dosing finding held.
 - **Cancer mortality.** Keum and colleagues: no effect on cancer incidence (**RR 0.98**), a reduction in cancer mortality (**RR 0.87, 0.79 to 0.96**), **"largely attributable to interventions with daily dosing (as opposed to infrequent bolus dosing)"**.{% include cite.html id="keum-2019" ex="abstract" %} The Cochrane review of Bjelakovic and colleagues, whose trials mostly included women over 70: vitamin D3 reduced cancer mortality (**RR 0.88**) and all-cause mortality (**RR 0.94**, about 150 people treated over five years to prevent one death); combined with calcium it increased kidney stones (**RR 1.17**).{% include cite.html id="bjelakovic-2014" ex="abstract" %}
@@ -221,7 +221,7 @@ In 2014, Veugelers and Ekwaru, of the University of Alberta, reanalysed the IOM'
 
 Heaney, Garland and colleagues checked the result on a different cohort of **3,657** people with intakes up to more than 10,000 IU a day. They found that about 3,875 IU of supplemental vitamin D was needed for 97.5% to reach 50 nmol/L, and, since this cohort already received more than 3,000 IU a day from food and sun, called for an RDA of **"approximately 7000 IU per day from all sources"**.{% include cite.html id="heaney-2015" ex="letter" %} To this resource's knowledge, the 2011 RDA has not been revised.
 
-The dispute is not settled in one direction. Rupprecht and colleagues, in a 2023 meta-analysis of **49 studies and 7,320 subjects**, estimated that **"appr. 25 μg of vitamin D (1000 IU) daily would raise serum 25(OH)D levels in 95% of the population to ≥50 nmol/L"** in healthy European adults, with the response **"decreasing with increasing vitamin D doses and with increasing baseline serum levels"**.{% include cite.html id="rupprecht-2023" ex="abstract" %} The targets differ (95% against 97.5%), as do the populations and methods. This page records the disagreement and does not resolve it. Even the lowest of these estimates is above the RDA of 600 IU.
+Rupprecht and colleagues, in a 2023 meta-analysis of **49 studies and 7,320 subjects**, estimated that **"appr. 25 μg of vitamin D (1000 IU) daily would raise serum 25(OH)D levels in 95% of the population to ≥50 nmol/L"** in healthy European adults, with the response **"decreasing with increasing vitamin D doses and with increasing baseline serum levels"**.{% include cite.html id="rupprecht-2023" ex="abstract" %} The targets differ (95% against 97.5%), as do the populations and methods. Even the lowest of these estimates is above the RDA of 600 IU.
 
 ### The safety ceiling
 
@@ -259,7 +259,7 @@ Vieth's 1999 review grounded the safety debate in published cases with known dos
 
 > *"Official public health pronouncements about sun exposure and vitamin D can be summarized as follows: First, there is no such thing as a safe tan. Therefore, avoid exposing the skin to sunshine. Second, in the absence of sunshine, a daily intake of 800 IU/day (20 mcg/d) vitamin D or less is sufficient for the health needs of almost all members of the population."*{% include cite.html id="vieth-2022" ex="abstract" %}
 
-His own reading: a threshold of **"at least 75 nmol/l (30 ng/ml)"**, which for all adults requires a total input **"of at least 4,000 IU/d (100 mcg/d)"**. That keeping to the threshold lowers mortality rests, he writes, on **"Strong, although not Level-1, evidence"**. The last phrase is his, and it is honest about the state of the evidence.{% include cite.html id="vieth-2022" ex="abstract" %}
+His own reading: a threshold of **"at least 75 nmol/l (30 ng/ml)"**, which for all adults requires a total input **"of at least 4,000 IU/d (100 mcg/d)"**. That keeping to the threshold lowers mortality rests, he writes, on **"Strong, although not Level-1, evidence"**.{% include cite.html id="vieth-2022" ex="abstract" %}
 
 ### Bruce W. Hollis and Carol L. Wagner (Medical University of South Carolina): Daily, stable, measured
 
@@ -281,7 +281,7 @@ In 1980 the Garland brothers studied the geographic distribution of colon cancer
 
 ---
 
-A cure for rickets found around 1920, a fortification ban built on a misreading in the 1950s, a winter in which the skin at high latitudes makes nothing, a normal range drawn from people short of sun, a recommended intake built on a statistical error, large trials run in largely replete people or with bolus schedules the pharmacology argued against, and a test whose access was then restricted: vitamin D is a right in the sense [this resource uses the word](/definitions/physiological-rights/).
+Vitamin D is a right in the sense [this resource uses the word](/definitions/physiological-rights/).
 
 ---
 

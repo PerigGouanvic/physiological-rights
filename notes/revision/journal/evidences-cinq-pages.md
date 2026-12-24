@@ -1,6 +1,6 @@
 # Évidences à retirer : cinq pages (24 décembre 2026)
 
-Proposé par Claude, avec l'accord de Perig sur la méthode. **Rien n'est en ligne** : il répond par numéro (« T3 garder »), puis on applique le reste. « ° » marque un appel de source, conservé. La phrase « Feeling fine […] It is evidence of adaptation. » de *The Textbook Body* reste : la vidéo l'affiche.
+Proposé par Claude, avec l'accord de Perig sur la méthode. ✅ **Tout accepté par Perig, cas douteux compris, et mis en ligne le 24 décembre 2026** (« J'ai trouvé ça extrêmement rafraîchissant »). « ° » marque un appel de source, conservé. La phrase « Feeling fine […] It is evidence of adaptation. » de *The Textbook Body* reste : la vidéo l'affiche.
 
 ## Rights-Based vs Evidence-Based (`_definitions/rights-based-vs-evidence-based.md`)
 

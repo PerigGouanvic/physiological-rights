@@ -46,7 +46,7 @@ Aucune citation inventée. Environ cinquante phrases corrigées. Les plus import
 **G5. *Magnesium*, « Level I evidence ».** Le résumé de Schwalfenberg et Genuis le dit pour huit maladies, mais le corps de l'article classe l'asthme, les lipides et le syndrome prémenstruel en B, et plusieurs autres en A et B. La page dit maintenant « concludes » au lieu de « demonstrates ».
 - Proposition : ajouter cette nuance en une phrase.
 
-**G6. *Magnesium*, « a tap whose flow has been halved ».** Les chiffres de la page donnent 24 % de perte dans les légumes. Proposition : « a tap whose flow keeps shrinking ».
+**G6. ✅ Appliquée le 24 décembre 2026, avec l'accord de Perig. *Magnesium*, « a tap whose flow has been halved ».** Les chiffres de la page donnent 24 % de perte dans les légumes. Proposition : « a tap whose flow keeps shrinking ».
 
 **G7. *Vitamin D*, « the dosing finding held ».** La mise à jour de 2021 garde l'effet avec la prise quotidienne, mais ne trouve pas d'interaction significative avec la fréquence des prises. Proposition : « daily dosing still showed protection, although the update found no significant interaction with dosing frequency ».
 

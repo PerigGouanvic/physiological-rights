@@ -37,7 +37,7 @@ That sentence has a shape, and the shape comes from a book. Every biology and ph
 
 People believe they live in the first part of the book. They grant themselves one or two chapters from the back, for realism.
 
-They do not live in that book. Nobody does.
+Nobody lives in that book.
 
 ---
 
@@ -45,9 +45,9 @@ They do not live in that book. Nobody does.
 
 Look at what the textbook body requires to work as drawn. The Krebs cycle needs iron-sulfur clusters, thiamine, riboflavin, niacin, pantothenic acid, lipoic acid, magnesium. The membrane that holds a neuron's charge needs choline for its phospholipids and omega-3 fatty acids for its fluidity. The pump that keeps potassium inside the cell and sodium outside it, and that consumes roughly a fifth to a quarter of the ATP you make at rest doing so{% include cite.html id="rolfe-brown-1997" ex="abstract" %}, needs magnesium to run and potassium to move. Every arrow on every diagram is a cofactor somebody had to eat.
 
-The diagram does not say so. It shows the arrow, and the arrow is always drawn as if it were paid for. That is the first chapter's quiet assumption, and it is the assumption the reader carries out of the classroom, into the clinic, into the conversation about how they are doing: that the machinery is stocked by default, and that whatever goes wrong goes wrong *on top of* a complete body.
+On the diagram, the arrow is always drawn as if it were paid for. The reader carries that assumption out of the classroom, into the clinic, into the conversation about how they are doing: whatever goes wrong goes wrong *on top of* a complete body.
 
-The body that the textbook describes is not a description. It is a hypothesis about a person who has been fed on every front at once. The interesting question, then, is how many such people exist.
+The textbook body is a hypothesis about a person who has been fed on every front at once. How many such people exist?
 
 ---
 
@@ -82,7 +82,7 @@ Now ask what fraction of adults is short on none of them, on exactly one, on two
 
 The textbook body, the person adequate on all seven, is about one adult in several hundred thousand. The person with exactly one shortfall is about one in five thousand. The middle of the distribution, the ordinary adult, the person who tells you they are fine, carries **five**.
 
-Add iron for a menstruating woman (nearly four in ten are iron-deficient, before counting those already anaemic{% include cite.html id="auerbach-2025" ex="abstract" %}) and the peak moves further right: about one woman in eight is short on seven or eight of the eight. Add zinc, iodine, selenium, vitamin K2, taurine, glycine, and the curve keeps walking right. It never walks back.
+Add iron for a menstruating woman (nearly four in ten are iron-deficient, before counting those already anaemic{% include cite.html id="auerbach-2025" ex="abstract" %}) and the peak moves further right: about one woman in eight is short on seven or eight of the eight. Add zinc, iodine, selenium, vitamin K2, taurine, glycine, and the curve keeps walking right.
 
 ---
 
@@ -102,9 +102,7 @@ A science organised around a patient who does not exist will, with great rigour 
 
 ## The shortfalls travel together
 
-The calculation above assumed independence. Reality is worse, and in an instructive direction.
-
-Shortfalls are not dealt at random. The same refined grain strips magnesium, B vitamins and vitamin E at once. The same absence of fish removes omega-3 and selenium and iodine. The same proton-pump inhibitor lowers B12, magnesium, iron and zinc together{% include cite.html id="heidelbaugh-2013" ex="abstract" %}{% include cite.html id="ozutemiz-2002" ex="abstract" %}. The same obesity sequesters vitamin D and comes with documented shortfalls in thiamine, folate, B12, iron and magnesium, before any surgery{% include cite.html id="wortsman-2000" ex="abstract" %}{% include cite.html id="astrup-bugel-2019" ex="abstract" %}{% include cite.html id="kerns-2015" ex="abstract" %}. The same poverty, the same institution, the same night shift, the same diuretic.
+The calculation above assumed independence, and shortfalls are not dealt at random. The same refined grain strips magnesium, B vitamins and vitamin E at once. The same absence of fish removes omega-3 and selenium and iodine. The same proton-pump inhibitor lowers B12, magnesium, iron and zinc together{% include cite.html id="heidelbaugh-2013" ex="abstract" %}{% include cite.html id="ozutemiz-2002" ex="abstract" %}. The same obesity sequesters vitamin D and comes with documented shortfalls in thiamine, folate, B12, iron and magnesium, before any surgery{% include cite.html id="wortsman-2000" ex="abstract" %}{% include cite.html id="astrup-bugel-2019" ex="abstract" %}{% include cite.html id="kerns-2015" ex="abstract" %}. The same poverty, the same institution, the same night shift, the same diuretic.
 
 So the deficiencies concentrate. A small minority (well fed, sunlit, unmedicated, attentive, often supplemented) is adequate on more fronts than the independent model predicts. Everyone else carries more than it predicts, piled onto the same bodies. If you belong to that minority, you probably know it, because it is rarely reached by accident. The ordinary adult carries five. The adult your health system worries about least, because they have no diagnosis yet, may well carry eight. (The full portrait of the composite is in [The Life We Call Normal](/editorials/the-life-we-call-normal/).)
 
@@ -112,13 +110,11 @@ So the deficiencies concentrate. A small minority (well fed, sunlit, unmedicated
 
 ## What the real body does instead
 
-Here is the part the textbook never tells you, and it is the most remarkable thing about you.
-
 The body short on five things does not stop. It triages. When magnesium runs low, it is pulled out of bone to keep the heart rhythm and the nerve membrane going, and the bone pays later{% include cite.html id="jahnen-dechent-2012" ex="distribution" %}. When cysteine is scarce, it is sent to glutathione for today's defence at the cost of tomorrow's protein. When vitamin K is short, the clotting factors are served first and the proteins that keep calcium out of the arteries and in the bone are left unactivated{% include cite.html id="mccann-ames-2009" ex="abstract" %}. The late Bruce Ames called this triage: short-term survival purchased with long-term repair, an exchange the organism makes silently, every day, for decades{% include cite.html id="ames-2006" ex="abstract" %}.
 
-That is why the person carrying five shortfalls feels *fine*. The body is a genius at hiding the bill. It keeps every number on the routine panel in range by spending reserves that no routine panel measures. What you call your health is, quite often, the body's competence at concealing its debts.
+That is why the person carrying five shortfalls feels *fine*. It keeps every number on the routine panel in range by spending reserves that no routine panel measures. What you call your health is, quite often, the body's competence at concealing its debts.
 
-And when the debts come due, they come due one at a time, each with a name from the back of the book. Hypertension. Insulin resistance. Osteoporosis. Depression. Atrial fibrillation. Early cognitive decline. Each chapter, in its turn, treated as a localised failure in an otherwise flawless machine.
+And when the debts come due, they come due one at a time, each with a name from the back of the book. Hypertension. Insulin resistance. Osteoporosis. Depression. Atrial fibrillation. Early cognitive decline.
 
 ---
 
@@ -136,11 +132,11 @@ Feeling fine, in an industrialised population, is not evidence of adequacy. It i
 
 ## Why nobody told you
 
-Because nobody looked, and because the instruments for looking were set not to see.
+Because nobody looked.
 
 The tests that would show the composite are rarely ordered: not red-cell magnesium, not the Omega-3 Index, not choline, not tissue potassium, not methylmalonic acid ([The Workup They Do Not Order](/critique/the-workup-they-do-not-order/)). The ones that are ordered are read against reference ranges drawn from the very population that carries the shortfalls, so the shortfall becomes the norm by construction ([Ferritin 24](/critique/ferritin-24-a-model-case/), [The False Negative of Serum Potassium](/rights/potassium/#a-false-negative-by-construction)). And each specialty owns one chapter at the back of the book. The cardiologist reads the potassium; nobody reads the person.
 
-The result is a population that has been told, accurately by the standards applied, that it is fine. The standards are the textbook body. The population is the histogram.
+The result is a population that has been told, accurately by the standards applied, that it is fine.
 
 ---
 
@@ -148,11 +144,9 @@ The result is a population that has been told, accurately by the standards appli
 
 *You can't diagnose people online.* That is true, and it is not what this page does.
 
-The rule that forbids diagnosis at a distance concerns the individual, named patient about whom the clinician has insufficient information. It is a rule against reckless certainty about a specific person. It is not, and has never been, a rule against publishing the population-level probability that applies to any reader who belongs to that population. A public-health bulletin that reports the share of adults short of vitamin D diagnoses no one. It publishes the prior against which any individual assessment must then be read.
+The rule that forbids diagnosis at a distance concerns the individual, named patient about whom the clinician has insufficient information. A public-health bulletin that reports the share of adults short of vitamin D diagnoses no one. It publishes the prior against which any individual assessment must then be read.
 
 This page publishes the priors. Applying them to yourself is the arithmetic a competent clinician would do if you walked into their consulting room, before ordering the tests, read at the right thresholds, that would confirm or refute it. That your own clinician will most likely not order those tests, or will read them at the wrong number, is the failure described above. (In the sense this resource gives the word, to diagnose a deficiency is to make it legible; the reading of your own case remains yours. See [This Resource IS Indeed Intended to Diagnose](/editorials/this-resource-is-indeed-intended/).)
-
-The false position is not to publish the priors. It is to withhold them: to let the reader imagine being the exception, and to defer to a testing regime that has already declined to look.
 
 ---
 
@@ -160,13 +154,11 @@ The false position is not to publish the priors. It is to withhold them: to let 
 
 This resource argues that the right to food, already written into international law, has a clinical content that has never been specified: the physiological parameters a body actually needs, the tests that would detect their absence, and thresholds set to detect it rather than to hide it. That specification is what we call [physiological rights](/definitions/physiological-rights/).
 
-Seen from the histogram, the right is not exotic. It is the demand to be measured as the body you are, not as the body in the first chapter. It is the demand that the composite be assessed as a composite, and corrected as one. And it is the refusal of a science that keeps testing one letter at a time on people missing five, then publishing the silence as a finding.
+Seen from the histogram, it is the right to be measured as the body you are, and the refusal of a science that keeps testing one letter at a time on people missing five, then publishing the silence as a finding.
 
 That you are very likely depleted, in a combination of your own, is enough to give you rights before any test confirms it: the right to know it, the right to be tested against thresholds that reflect tissue function rather than the bottom of your local population's distribution, and the right no longer to be treated as the exception who escaped the numbers.
 
 The individual rights are set out one by one in [Rights](/rights/): [magnesium](/rights/magnesium/), [potassium](/rights/potassium/), [omega-3](/rights/omega-3/), [choline](/rights/choline/), [vitamin E](/rights/vitamin-e/), [iron](/rights/iron/), and more. If you want to know where to go next, whether you come as a jurist, a clinician or someone looking after yourself, start [here](/where-to-start/).
-
-The pieces on this resource were written about you.
 
 ---
 

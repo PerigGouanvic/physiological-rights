@@ -21,7 +21,7 @@ last_revised: December 2026
 
 The enzyme that makes vitamin C from glucose in the liver of most mammals is L-gulonolactone oxidase (GLO). In humans and other anthropoid primates, guinea pigs, and many bats, the enzyme is missing.{% include cite.html id="drouin-2011" ex="mammals" %}{% include cite.html id="cui-2011-bats" ex="lineages" %} J. J. Burns identified the missing step in *Nature* in 1957,{% include cite.html id="burns-1957" ex="title" %} and Nishikimi and colleagues later described the human gene, so altered that it can no longer code for an enzyme.{% include cite.html id="nishikimi-1994" ex="abstract" %}
 
-The reference for what a mammalian liver produces when GLO is intact is not obscure. In 1954 Burns and colleagues followed radioactive ascorbic acid through four normal rats and found that they made 26 mg per kg of body weight per day.{% include cite.html id="burns-1954" ex="rate" %} Scaled to a 70 kg human, that gives about 1.8 grams per day. In 1961 Salomon and Stubbs, with the same kind of tracer, found 0.24 mg per hour per 100 g of body weight,{% include cite.html id="salomon-1961" ex="rate" %} or 58 mg per kg per day. Scaled the same way, that gives 4 grams.
+In 1954 Burns and colleagues followed radioactive ascorbic acid through four normal rats and found that they made 26 mg per kg of body weight per day.{% include cite.html id="burns-1954" ex="rate" %} Scaled to a 70 kg human, that gives about 1.8 grams per day. In 1961 Salomon and Stubbs, with the same kind of tracer, found 0.24 mg per hour per 100 g of body weight,{% include cite.html id="salomon-1961" ex="rate" %} or 58 mg per kg per day. Scaled the same way, that gives 4 grams.
 
 ## The kidney-stones argument, reversed by comparative physiology
 
@@ -29,7 +29,7 @@ The clinical folk-wisdom that high-dose vitamin C causes kidney stones by produc
 
 ## What the RDA is calibrated for
 
-The RDA is based on what vitamin C does in white blood cells, and it is much higher than the amount that protects from deficiency disease.{% include cite.html id="ods-vitamin-c" ex="rda" %} It was not set on the demands of connective tissue, or on what a mammalian liver makes. Whether the difference matters clinically is a question the field has not resolved, but the framing that treats 90 mg as the physiological target is a framing that ignores what the mammalian liver would say if it could speak.
+The RDA is based on what vitamin C does in white blood cells, and it is much higher than the amount that protects from deficiency disease.{% include cite.html id="ods-vitamin-c" ex="rda" %} It was not set on the demands of connective tissue, or on what a mammalian liver makes. Whether the difference matters clinically is a question the field has not resolved.
 
 ---
 
