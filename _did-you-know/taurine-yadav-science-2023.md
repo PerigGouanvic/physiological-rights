@@ -10,6 +10,7 @@ tags:
   - yadav-2023
 date: 2026-09-09
 description: "Singh et al. (Science, 2023; senior author Vijay Yadav): taurine supplementation extended median lifespan by 10 to 12% in mice, and improved healthspan in monkeys. Taurine acted on cellular senescence, telomerase deficiency, mitochondrial dysfunction, DNA damage, and inflammaging. A 2025 NIA analysis has challenged taurine's role as a human aging biomarker; the intervention data in animals remain."
+last_revised: December 2026
 ---
 
 # Did you know…
@@ -22,13 +23,13 @@ Vijay Yadav at Columbia University led an international team whose 2023 paper in
 
 > *"A reversal of this decline through taurine supplementation increased the health span (the period of healthy living) and life span in mice and health span in monkeys. Mechanistically, taurine reduced cellular senescence, protected against telomerase deficiency, suppressed mitochondrial dysfunction, decreased DNA damage, and attenuated inflammaging."*
 >
-> — Singh et al. (senior author Vijay Yadav), *Science*, 2023{% include cite.html id="singh-2023" ex="lifespan" %}
+> — Singh et al. (senior author Vijay Yadav), *Science*, 2023{% include cite.html id="singh-2023" ex="abstract" %}
 
-The specific numbers: **a median lifespan 10 to 12% longer**, in both sexes, starting supplementation at 14 months of age. The mechanistic list (senescence, telomeres, mitochondria, DNA damage, inflammaging) covers most of the recognized hallmarks of aging.
+The specific numbers: **a median lifespan 10 to 12% longer**, in both sexes, starting supplementation at 14 months of age.{% include cite.html id="singh-2023" ex="lifespan" %} The mechanistic list (senescence, telomeres, mitochondria, DNA damage, inflammaging) covers most of the recognized hallmarks of aging.
 
 ## The honest caveat
 
-In 2025, a National Institute on Aging analysis challenged the human biomarker claim: in the NIA cohort, blood taurine did not consistently fall with age (it rose or stayed flat),{% include cite.html id="fernandez-2025" ex="abstract" %} which weakens the argument that low taurine is a marker of the aging state in humans. The animal intervention data are not affected by this. That taurine supplementation improves survival and healthspan in mice and healthspan in monkeys stands. Whether declining taurine is a driver of human aging, or whether taurine supplementation extends human lifespan, are separate questions the field has not resolved.
+In 2025, a National Institute on Aging analysis challenged the human biomarker claim: in the NIA cohort, blood taurine did not consistently fall with age (it rose or stayed flat),{% include cite.html id="fernandez-2025" ex="abstract" %}{% include cite.html id="eurekalert-taurine-2025" ex="blsa" %}{% include cite.html id="eurekalert-taurine-2025" ex="funding" %} which weakens the argument that low taurine is a marker of the aging state in humans. The animal intervention data are not affected by this. That taurine supplementation improves survival and healthspan in mice and healthspan in monkeys stands. Whether declining taurine is a driver of human aging, or whether taurine supplementation extends human lifespan, are separate questions the field has not resolved.
 
 ## What is not measured, and what is not asked
 

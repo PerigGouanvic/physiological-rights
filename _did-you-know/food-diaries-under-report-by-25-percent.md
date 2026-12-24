@@ -15,7 +15,7 @@ last_revised: December 2026
 
 # Did you know…
 
-**The dietary assessment methods that nutritionists and clinicians rely on to estimate a patient's nutrient intake under-report actual intake by roughly one quarter.** Self-reported energy intake, validated against doubly labelled water, the biological gold standard, falls short by 15% with a single 24-hour recall and 28% with a food-frequency questionnaire in a pooled analysis of five studies.{% include cite.html id="freedman-2014" ex="abstract" %} Food diaries are similarly biased. No known self-report instrument is unbiased. Yet these instruments guide dietary policy, population surveillance, and individual clinical assessment.
+**The dietary assessment methods that nutritionists and clinicians rely on to estimate a patient's nutrient intake under-report actual intake by roughly one quarter.** Self-reported energy intake, validated against doubly labelled water, the biological gold standard,{% include cite.html id="nci-recovery-biomarkers" ex="recovery" %} falls short by 15% with a single 24-hour recall and 28% with a food-frequency questionnaire in a pooled analysis of five studies.{% include cite.html id="freedman-2014" ex="abstract" %} Food diaries are similarly biased. No known self-report instrument is unbiased. Yet these instruments guide dietary policy, population surveillance, and individual clinical assessment.
 
 ## The claim, in the reference of measurement-error research
 

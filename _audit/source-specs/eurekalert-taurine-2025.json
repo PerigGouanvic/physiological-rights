@@ -1,0 +1,30 @@
+{
+ "sid": "eurekalert-taurine-2025",
+ "short": "NIH news release, 2025",
+ "title": "NIH researchers conclude that taurine is unlikely to be a good aging biomarker",
+ "authors": [
+  "National Institutes of Health"
+ ],
+ "container": "EurekAlert! (NIH news release)",
+ "year": "2025",
+ "url": "https://www.eurekalert.org/news-releases/1085832",
+ "excerpts": [
+  {
+   "key": "blsa",
+   "where": "News release",
+   "anchor": "Researchers measured taurine concentration in longitudinally collected blood",
+   "marks": [
+    "participants in the Baltimore Longitudinal Study of Aging (aged 26-100)",
+    "Taurine concentrations increased with age in all groups, except in male mice in which taurine remained unchanged."
+   ]
+  },
+  {
+   "key": "funding",
+   "where": "News release, last line",
+   "anchor": "This study was funded by the in-house research program",
+   "marks": [
+    "This study was funded by the in-house research program at NIH’s National Institute on Aging."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "sid": "nci-recovery-biomarkers",
+ "short": "National Cancer Institute, Dietary Assessment Primer",
+ "title": "Dietary Assessment Primer: Biomarkers",
+ "authors": [
+  "National Cancer Institute"
+ ],
+ "container": "National Cancer Institute",
+ "url": "https://epi.grants.cancer.gov/dietary-assessment-primer/learn/biomarkers.html",
+ "excerpts": [
+  {
+   "key": "recovery",
+   "where": "Recovery biomarkers",
+   "anchor": "doubly labeled water (DLW), a biomarker that measures",
+   "marks": [
+    "doubly labeled water (DLW), a biomarker that measures average energy expenditure over a two-week period and is used as a marker of energy intake for weight stable individuals"
+   ]
+  }
+ ]
+}

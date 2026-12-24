@@ -1,0 +1,24 @@
+{
+ "sid": "vienna-declaration-2022",
+ "short": "Vienna Declaration, 2022",
+ "title": "The International Declaration on the Human Right to Nutritional Care (Vienna Declaration)",
+ "authors": [
+  "Signatory societies (adopted by their governing bodies)"
+ ],
+ "container": "ESPEN",
+ "year": "2022",
+ "url": "https://espen.org/files/Vienna-Declaration-2022.pdf",
+ "excerpts": [
+  {
+   "key": "scope",
+   "where": "Article 1. Scope",
+   "anchor": "intrinsically linked to the right to food",
+   "from": "Article 1. Scope",
+   "to": "all settings and conditions.",
+   "marks": [
+    "access to nutritional care is a human right intrinsically linked to the right to food and the right to health",
+    "in all patients with disease-related malnutrition, in all settings and conditions"
+   ]
+  }
+ ]
+}

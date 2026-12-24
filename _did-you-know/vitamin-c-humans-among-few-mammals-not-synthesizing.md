@@ -25,7 +25,7 @@ The reference for what a mammalian liver produces when GLO is intact is not obsc
 
 ## The kidney-stones argument, reversed by comparative physiology
 
-The clinical folk-wisdom that high-dose vitamin C causes kidney stones by producing oxalate rests on the biochemistry that ascorbic acid is a precursor to oxalate in the human body. Left aside is that goats, cats, dogs, rats, and every other GLO-intact mammal produces internally, every day, the equivalent of what a human on 10 to 100 g/day supplementation would ingest. If that dose reliably produced kidney stones, no mammal would survive its own liver.
+The clinical folk-wisdom that high-dose vitamin C causes kidney stones by producing oxalate rests on the biochemistry that ascorbic acid is a precursor to oxalate in the human body. Left aside is that goats, cats, dogs, rats, and every other GLO-intact mammal produces internally, every day, the equivalent of several grams a day in a human. If that dose reliably produced kidney stones, no mammal would survive its own liver.
 
 ## What the RDA is calibrated for
 

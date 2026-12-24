@@ -11,6 +11,7 @@ tags:
   - ohgami
 date: 2026-09-09
 description: "Schrauzer and Shrestha (1990) showed in 27 Texas counties that incidence rates of suicide, homicide, and rape were significantly higher in counties whose drinking water contained little or no lithium versus counties with 70-170 μg/L. Ohgami et al. (British Journal of Psychiatry, 2009) confirmed the finding in 18 Japanese municipalities. Meta-analyses have since supported the inverse association."
+last_revised: December 2026
 ---
 
 # Did you know…
@@ -31,7 +32,7 @@ description: "Schrauzer and Shrestha (1990) showed in 27 Texas counties that inc
 >
 > — Ohgami et al., *British Journal of Psychiatry*, 2009{% include cite.html id="ohgami-2009" ex="abstract" %}
 
-Two 2020 systematic reviews with meta-analysis supported the pooled inverse association across multiple population studies.{% include cite.html id="barjasteh-askari-2020" ex="abstract" %}{% include cite.html id="memon-2020" ex="abstract" %} All are ecological studies, subject to the ecological fallacy, as the authors of the second write; they call for randomised community trials.
+Two 2020 systematic reviews with meta-analysis supported the pooled inverse association across multiple population studies.{% include cite.html id="barjasteh-askari-2020" ex="abstract" %}{% include cite.html id="memon-2020" ex="abstract" %} Nearly all the pooled studies are ecological, subject to the ecological fallacy, as the authors of the second write; they call for randomised community trials.
 
 ## The two doses are not the same drug
 

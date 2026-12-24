@@ -11,6 +11,47 @@
     "The lowest quartile group of serum folate (≥1.5, ≤5.9 ng/mL) showed a higher risk of cognitive disorders than did the highest quartile group at baseline evaluation (odds ratio 1.314, p=0.012).",
     "Over the 4 years of follow-up, the risk of incident dementia was 2.364 times higher among subjects whose serum folate levels declined"
    ]
+  },
+  {
+   "key": "range",
+   "where": "Introduction or Methods",
+   "anchor": "whose serum folate levels were within the normal reference range",
+   "marks": [
+    "3,910 participants whose serum folate levels were within the normal reference range (1.5–16.9 ng/mL) at baseline evaluation"
+   ]
   }
+ ],
+ "authors": [
+  "Jang S",
+  "Han JW",
+  "Shin J",
+  "Kim TH",
+  "Kwak KP",
+  "Kim K",
+  "Kim BJ",
+  "Kim SG",
+  "Kim JL",
+  "Kim TH",
+  "Moon SW",
+  "Park JY",
+  "Park JH",
+  "Byun S",
+  "Suh SW",
+  "Seo J",
+  "So Y",
+  "Ryu SH",
+  "Youn JC",
+  "Lee KH",
+  "Lee DY",
+  "Lee DW",
+  "Lee SB",
+  "Lee JJ",
+  "Lee JR",
+  "Jeong H",
+  "Jeong HG",
+  "Jhoo JH",
+  "Han K",
+  "Hong JW",
+  "Kim KW"
  ]
 }

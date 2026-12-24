@@ -66,10 +66,18 @@ issue: "6649"
 pages: "eabn9257"
 doi: "10.1126/science.abn9257"
 pmid: "37289866"
+pmcid: "PMC10630957"
 access: "full text (PMC)"
-status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-02)"
-verified: "2026-12-02"
+status: "no retraction or correction found (Crossref, Europe PMC, 2026-12-23)"
+verified: "2026-12-23"
 excerpts:
+  - key: "abstract"
+    where: "Abstract (PubMed)"
+    marks:
+      - "increased the health span (the period of healthy living) and life span in mice and health span in monkeys"
+      - "Mechanistically, taurine reduced cellular senescence, protected against telomerase deficiency, suppressed mitochondrial dysfunction, decreased DNA damage, and attenuated inflammaging."
+    paras:
+      - "Aging is associated with changes in circulating levels of various molecules, some of which remain undefined. We find that concentrations of circulating taurine decline with aging in mice, monkeys, and humans. A reversal of this decline through taurine supplementation increased the health span (the period of healthy living) and life span in mice and health span in monkeys. Mechanistically, taurine reduced cellular senescence, protected against telomerase deficiency, suppressed mitochondrial dysfunction, decreased DNA damage, and attenuated inflammaging. In humans, lower taurine concentrations correlated with several age-related diseases and taurine concentrations increased after acute endurance exercise. Thus, taurine deficiency may be a driver of aging because its reversal increases health span in worms, rodents, and primates and life span in worms and rodents. Clinical trials in humans seem warranted to test whether taurine deficiency might drive aging in humans."
   - key: "lifespan"
     where: "Results"
     marks:

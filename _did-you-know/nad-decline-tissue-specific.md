@@ -10,11 +10,12 @@ tags:
   - tissue-specific
 date: 2026-09-09
 description: "NAD+ decline with age is tissue-specific rather than uniform. Human skin appears to lose at least 50% of its NAD+ across adult life. Brain NAD+ shows only 10-25% decline, with some recent measurements finding no significant difference between young and old subjects. The dramatic 'plummet to half' figure applies to skin, not to every tissue."
+last_revised: December 2026
 ---
 
 # Did you know…
 
-**Human skin appears to lose at least 50% of its NAD+ across adult life.**{% include cite.html id="mcreynolds-2020" ex="human" %}{% include cite.html id="massudi-2012" ex="abstract" %} But NAD+ decline is not uniform across tissues. Brain NAD+ shows a more modest 10 to 25% decline from young adulthood to old age, with some recent measurements finding no statistically significant difference between young and older subjects. The dramatic "our NAD+ plummets to half by middle age" figure applies to skin, not to every tissue of the body.
+**Human skin appears to lose at least 50% of its NAD+ across adult life.**{% include cite.html id="mcreynolds-2020" ex="human" %}{% include cite.html id="massudi-2012" ex="abstract" %} But NAD+ decline is not uniform across tissues. Brain NAD+ shows a more modest 10 to 25% decline from young adulthood to old age,{% include cite.html id="mcreynolds-2020" ex="human" %} with some recent measurements finding no statistically significant difference between young and older subjects. The dramatic "our NAD+ plummets to half by middle age" figure applies to skin, not to every tissue of the body.
 
 ## The claim, in the reference of NAD+ biology
 

@@ -10,6 +10,18 @@
     "Several studies demonstrated that homocysteine is capable of triggering neuronal damage via oxidative stress, DNA damage and activation of pro-apoptotic factors in cell cultures or animal models",
     "The results suggest that prolonged exposure to mildly elevated homocysteine concentrations triggers oxidative and genotoxic stress in neuronal-like cells"
    ]
+  },
+  {
+   "key": "nmda",
+   "where": "Homocysteine and the nervous system",
+   "anchor": "may have a role as an excitatory agonist on the NMDA subtype",
+   "marks": [
+    "excitatory agonist on the NMDA subtype of glutamate receptors"
+   ]
   }
+ ],
+ "authors": [
+  "Ganguly P",
+  "Alam SF"
  ]
 }
