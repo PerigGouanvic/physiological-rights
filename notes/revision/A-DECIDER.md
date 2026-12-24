@@ -2,9 +2,9 @@
 
 24 décembre 2026. Un seul endroit pour tout ce qui reste en attente après la relecture du site. Rien ici n'est appliqué. Les textes complets, avec leurs appels de source, sont dans `a-decider.json`.
 
-**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 103.
+**Répondre par numéro** (« 72 oui, 73 non, 86 plutôt… »). « Oui à tout » applique tout, tel que proposé. Claude conseille oui pour chacune des décisions 71 à 104.
 
-- **71 à 103 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
+- **71 à 104 : ce qui touche au sens.** Une phrase dit plus que sa source, ou se retourne contre le texte.
 - **1 à 70 : des évidences** que Claude hésitait à retirer. Rien ne presse.
 
 # Ce qui touche au sens
@@ -364,6 +364,16 @@ Deux petits essais de 2013 ont donné du sélénium avec de la coenzyme Q10 dans
 > **Avant :** The evidence is cell culture and a hypothesis that has not been tested in patients. It deserves a trial, and more than twenty years after its publication in one of the most read journals in medicine it has not had one.
 >
 > **Après :** The evidence for the mechanism is cell culture. Two small randomised trials have given selenium together with coenzyme Q10 to patients with statin myopathy: one, in 41 patients, found no effect, and the other, in 60, found no added benefit from the selenium and was too small to conclude. That fits a defect that sits in the tRNA rather than in the selenium supply, but neither trial tested the mechanism.
+
+## 104. VITAL et les participants carencés
+
+`_rights/vitamin-d.md`
+
+La page reproche à VITAL d'avoir recruté des gens déjà pourvus, sans dire que l'effet n'était pas meilleur chez ceux qui l'étaient moins. Un lecteur hostile le dira. La phrase proposée le dit d'abord, et ajoute l'aveu des auteurs, qui sert l'argument du site.
+
+> **Avant :** A null primary result in a largely replete population is a statement about that change in status, in those people, on those endpoints.
+>
+> **Après :** Effects did not vary by baseline level either, though the authors add that a trial in people far below 20 ng/mL might show more, and that keeping participants deficient for five years "would be neither ethical nor feasible". A null primary result in a largely replete population is a statement about that change in status, in those people, on those endpoints.
 
 # Évidences : retirer ou garder ?
 

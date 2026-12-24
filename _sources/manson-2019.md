@@ -65,4 +65,16 @@ excerpts:
       - "In an analysis excluding 1 and 2 years of follow-up, and that was not specified in the protocol, cancer mortality was significantly reduced in both (HR=0.79 [0.63–0.99] and HR=0.75 [0.59–0.96], respectively)."
     paras:
       - "The cumulative incidence for total invasive cancer and cancer mortality did not differ significantly between groups (Fig. 2 and Table 2). This was also true in preplanned analyses of the primary outcomes excluding the first 1 and 2 years of follow-up. However, the test for proportionality over time was statistically significant for cancer mortality. In an analysis excluding 1 and 2 years of follow-up, and that was not specified in the protocol, cancer mortality was significantly reduced in both (HR=0.79 [0.63–0.99] and HR=0.75 [0.59–0.96], respectively). In analyses restricted to cancer deaths with medical records or other adjudication of cause of death beyond the NDI coding (n=153), the HRs were 0.72 (0.52–1.00) over total follow-up and 0.63 (0.43–0.92) after excluding the first 2 years. Preliminary analyses of cancer stage at diagnosis showed slightly fewer advanced and/or metastatic cancers among those assigned to vitamin D than to placebo, but differences were not statistically significant (data not shown)."
+  - key: "strata"
+    where: "Discussion"
+    marks:
+      - "Treatment effects did not vary by baseline serum 25(OH)D levels."
+    paras:
+      - "Treatment effects did not vary by baseline serum 25(OH)D levels. Vitamin D did not significantly reduce any secondary cardiovascular endpoints or all-cause mortality in the overall cohort or in subgroups."
+  - key: "ethics"
+    where: "Discussion"
+    marks:
+      - "maintaining participants in a vitamin D deficient state and circumventing real-world clinical care for 5 years would be neither ethical nor feasible."
+    paras:
+      - "In observational studies, the 25(OH)D levels associated with lowest risks tend to be above 30 ng/mL for cancer (at least colorectal cancer)25 but between 20–25 ng/mL for cardiovascular disease.6 Thus, vitamin D requirements for cardiovascular health may have already been met for most participants. Although neither our trial nor ViDA found significant cardiovascular benefit for vitamin D among participants with low 25(OH)D at baseline, it remains possible that a trial among persons with extremely low vitamin D (i.e., well below the 20 ng/mL level recommended for bone health1) would show stronger risk reductions. However, maintaining participants in a vitamin D deficient state and circumventing real-world clinical care for 5 years would be neither ethical nor feasible."
 ---

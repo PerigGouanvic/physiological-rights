@@ -244,5 +244,11 @@
   "avant": "The evidence is cell culture and a hypothesis that has not been tested in patients. It deserves a trial, and more than twenty years after its publication in one of the most read journals in medicine it has not had one.",
   "apres": "The evidence for the mechanism is cell culture. Two small randomised trials have given selenium together with coenzyme Q10 to patients with statin myopathy: one, in 41 patients, found no effect,{% include cite.html id=\"bogsrud-2013\" ex=\"abstract\" %} and the other, in 60, found no added benefit from the selenium and was too small to conclude.{% include cite.html id=\"fedacko-2013\" ex=\"abstract\" %} That fits a defect that sits in the tRNA rather than in the selenium supply, but neither trial tested the mechanism.",
   "raison": "deux essais de 2013"
+ },
+ {
+  "page": "_rights/vitamin-d.md",
+  "avant": "A null primary result in a largely replete population is a statement about that change in status, in those people, on those endpoints.",
+  "apres": "Effects did not vary by baseline level either{% include cite.html id=\"manson-2019\" ex=\"strata\" %}, though the authors add that a trial in people far below 20 ng/mL might show more, and that keeping participants deficient for five years \"would be neither ethical nor feasible\".{% include cite.html id=\"manson-2019\" ex=\"ethics\" %} A null primary result in a largely replete population is a statement about that change in status, in those people, on those endpoints.",
+  "raison": "VITAL : pas de variation selon le taux de départ"
  }
 ]
