@@ -1,0 +1,17 @@
+window.W ||= {};
+// a printed page under a moving camera, with a highlighter. cams: [[time, move, x, y, px per point]…]; marks: [[name, time]…]
+W.sheet = (kit, id, page, o) => {
+  const P = W.PAGES[page], R = kit.rng(o.seed || 5), U = 4, w = P.w * U, h = P.h * U, L = (a, b, c, d) => W.stroke(W.wob(R, a, b, c, d, 2.4), 5.5), marks = []; let m = '';
+  for (const [name, at, op = .33] of o.marks) { let t = at; for (const [x0, y0, x1, y1] of P.m[name]) { const long = (x1 - x0) * U, ht = (y1 - y0) * U, dur = Math.max(.14, long / 1500 * (o.pace || 1)); m += '<rect class="' + id + '-m" x="' + ((x0 - 1) * U + R() * 3).toFixed(1) + '" y="' + (y0 * U - ht * .1).toFixed(1) + '" height="' + (ht * 1.2).toFixed(1) + '" rx="3" width="0" transform="rotate(' + ((R() - .5) * .5).toFixed(2) + ' ' + x0 * U + ' ' + y0 * U + ')" opacity="' + op + '" style="fill:var(--second)"/>'; marks.push([t, dur, long + 2.4 * U]); t += dur + .05; } }
+  kit.stage.append(kit.h(W.paper(kit, id)));
+  const c = kit.h('<div class="art" style="width:' + w + 'px;height:' + h + 'px"><div style="position:absolute;left:0;top:0;width:' + w + 'px;height:' + h + 'px;background:#fff"></div><img src="' + kit.assets.url(page + '.jpg') + '" style="position:absolute;left:0;top:0;width:' + w + 'px;height:' + h + 'px"><div style="position:absolute;left:0;top:0;width:' + w + 'px;height:' + h + 'px;background:#E9DFC6;opacity:.2"></div>'
+    + '<svg style="width:' + w + 'px;height:' + h + 'px" viewBox="0 0 ' + w + ' ' + h + '">' + m + L(0, 0, w, 0) + L(w, 0, w, h) + L(w, h, 0, h) + L(0, h, 0, 0) + '</svg></div>');
+  const top = o.top || 640, veil = kit.h('<div style="position:absolute;left:0;top:0;width:1080px;height:' + (top + 60) + 'px;background:linear-gradient(var(--ground) ' + (100 * top / (top + 60)).toFixed(1) + '%, transparent)"></div>'), words = kit.h('<div class="words">' + o.words + '</div>');
+  kit.stage.append(c, veil, words); if (o.src) kit.stage.append(kit.h('<div class="tag chip" style="left:80px;top:1440px;font-size:46px;border:3px solid var(--main);padding:8px 26px 16px">' + o.src + '</div>'));
+  const E = [...c.querySelectorAll('.' + id + '-m')], lines = [...words.children], { seg, eio, lerp } = kit;
+  return { lines, render(t) {
+    let [, , x, y, z] = o.cams[0]; for (const [at, mv, a, b, s] of o.cams.slice(1)) { const p = eio(seg(t, at, at + mv)); x = lerp(x, a, p); y = lerp(y, b, p); z = lerp(z, s, p); }
+    z *= 1 + .004 * t; const s = z / U; c.style.transform = 'translate(' + (510 - x * z).toFixed(2) + 'px,' + ((o.mid || 1080) - y * z).toFixed(2) + 'px) scale(' + s.toFixed(5) + ')';
+    E.forEach((e, i) => e.setAttribute('width', (marks[i][2] * seg(t, marks[i][0], marks[i][0] + marks[i][1])).toFixed(1)));
+  } };
+};

@@ -133,7 +133,7 @@ Attention : une seule idée, pas de chiffre. L'essentiel est l'attente de la sc�
 
 ## H6. The Perfect Calcium (environ 35 s) · V4
 
-État : à faire.
+État : en cours, agent B.
 Page : `_critique/behind-every-test-an-industry.md`, l. 105. Source : `_sources/calcium-status-2022.md`, passages lus (accès libre).
 
 1. (5) “Calcium, 2.35. Perfect.”
@@ -171,7 +171,7 @@ Attention : la page rend hommage à cette victoire. Pas d'ironie sur les microbe
 
 ## H8. Researchers Have Discovered, Again (environ 45 s) · V89
 
-État : en cours, agent B. La plus drôle.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h8-discovered-again/`. La plus drôle.
 Page : `_critique/researchers-have-discovered-again.md`, l. 28 à 43. Le texte entre guillemets est le modèle fictif de la page.
 
 1. (7) “New Study Finds [MAGNESIUM] May Lower Your Risk of [HEART FAILURE].”
@@ -192,7 +192,7 @@ Attention : aucun vrai journal, aucun vrai nom. Le rythme fait l'humour : c'est 
 
 ## H9. Twelve Weeks (environ 45 s) · V8
 
-État : en cours, agent B.
+État : montrée, muette, le 24 décembre 2026. Film : `video-style/h9-twelve-weeks/`.
 Page : `_critique/ai-mirror-medical-information-zinc.md`, l. 73. Source : `_sources/prasad-2020.md`, résumé (accès libre).
 
 1. (6) “Volunteers agree to eat very little zinc.”
