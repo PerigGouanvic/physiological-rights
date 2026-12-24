@@ -23,6 +23,7 @@ related:
   url: /definitions/physiological-rights/
 status: published
 title: The Textbook Body
+levels: [vitamin-d-blood-levels, ferritin-blood-levels]
 ---
 
 # The Textbook Body

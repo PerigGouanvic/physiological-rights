@@ -10,6 +10,7 @@ tags:
   - primary-care
 date: 2026-09-08
 description: "Researchers of the international MaGNet network wrote in the European Journal of Nutrition in 2022 that widely varying serum magnesium reference ranges make the test imprecise, minimizing the impact of hypomagnesemia as a marker of disease risk. Less than 1% of body magnesium is in the blood. A person can be profoundly deficient with a normal serum result."
+levels: magnesium-blood-levels
 ---
 
 # Did you know…

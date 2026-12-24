@@ -1,0 +1,37 @@
+---
+sid: "kurstjens-2025"
+title: "Inconsistency in ferritin reference intervals across laboratories: a major concern for clinical decision making"
+short: "Kurstjens et al., 2025"
+authors:
+  - "Kurstjens S"
+  - "van Dam AD"
+  - "Oortwijn E"
+  - "den Elzen WPJ"
+  - "Candido F"
+  - "Kusters R"
+  - "Schipper A"
+  - "Kortmann YFC"
+  - "Herings RMC"
+  - "Kok M"
+  - "Krabbe J"
+  - "de Boer BA"
+  - "de Jong AM"
+  - "Frasa MAM"
+container: "Clinical chemistry and laboratory medicine"
+year: "2025"
+volume: "63"
+issue: "3"
+pages: "600-610"
+doi: "10.1515/cclm-2024-0826"
+pmid: "39392623"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "ferritin measurements below the reference limit in premenopausal women ranging from 11 to 53 %"
+    paras:
+      - "Median plasma ferritin concentrations were approximately four times higher in men and twice as high in postmenopausal women compared to premenopausal women. Moreover, there are substantial differences in the median plasma ferritin concentration between the four platforms. However, even among laboratories using the same platform, ferritin reference intervals differ widely. This leads to significant differences in the percentages of measurements classified as abnormal, with the percentage of ferritin measurements below the reference limit in premenopausal women ranging from 11 to 53 %, in postmenopausal women from 3 to 37 %, and in men from 2 to 19 %. The percentage of ferritin measurements above the reference limit in premenopausal women ranged from 0.2 to 11 %, in postmenopausal women from 3 to 36 % and in men from 7 to 32 %.Conclusions"
+---

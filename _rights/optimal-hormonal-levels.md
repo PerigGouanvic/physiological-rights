@@ -24,6 +24,7 @@ researchers: Broda O. Barnes · Antonio C. Bianco · JoAnn E. Manson · Jerilynn
   M. Reaven · Benjamin Bikman
 status: published
 title: Right to Adequate Hormonal Levels
+levels: [testosterone-blood-levels, ferritin-blood-levels]
 ---
 
 # Right to Adequate Hormonal Levels
@@ -120,7 +121,7 @@ Organic hypogonadism is recognised and treated. Klinefelter's syndrome, panhypop
 
 ### What medicine does badly
 
-The reference range for total testosterone in most jurisdictions is roughly 300 to 1000 ng/dL (or a metric equivalent), with wide variation: among 134 clinical laboratories in Mexico City, the lower limit ran from 84 to 470 ng/dL and the upper from 400 to 1,719.{% include cite.html id="gonzalez-carranza-2025" ex="range,high" %} It is drawn from cohorts of mixed ages that include men in their sixties and seventies whose testosterone has already declined substantially. The Baltimore Longitudinal Study of Aging, in a paper by Harman and colleagues (*Journal of Clinical Endocrinology and Metabolism*, 2001), documented a longitudinal decline of testosterone with age (0.124 nmol/L per year on average), with hypogonadal total testosterone in about 20 % of men over 60, 30 % over 70, and 50 % over 80{% include cite.html id="harman-2001" ex="abstract" %}. Total testosterone at the bottom of the reference band, in a symptomatic man in his fifties with fatigue, loss of morning erections, loss of muscle mass, and loss of drive, is read as normal.
+The reference range for total testosterone in most jurisdictions is roughly 300 to 1000 ng/dL (or a metric equivalent), with wide variation: among 134 clinical laboratories in Mexico City, the lower limit ran from 84 to 470 ng/dL and the upper from 400 to 1,719.{% include cite.html id="gonzalez-carranza-2025" ex="range,high" %} It is drawn from cohorts of mixed ages that include men in their sixties and seventies whose testosterone has already declined substantially. The Baltimore Longitudinal Study of Aging, in a paper by Harman and colleagues (*Journal of Clinical Endocrinology and Metabolism*, 2001), documented a longitudinal decline of testosterone with age (<span class="no-level">0.124 nmol/L</span> per year on average), with hypogonadal total testosterone in about 20 % of men over 60, 30 % over 70, and 50 % over 80{% include cite.html id="harman-2001" ex="abstract" %}. Total testosterone at the bottom of the reference band, in a symptomatic man in his fifties with fatigue, loss of morning erections, loss of muscle mass, and loss of drive, is read as normal.
 
 Total testosterone is also insufficient as a measurement. Most circulating testosterone is bound to sex hormone-binding globulin (SHBG) and is not bioavailable to tissue. SHBG rises with age. The bioavailable testosterone (free plus loosely-bound albumin fraction) can be substantially below the young-adult mean while the total remains within range. The calculated free or bioavailable testosterone requires the SHBG measurement, which is not routinely ordered.
 

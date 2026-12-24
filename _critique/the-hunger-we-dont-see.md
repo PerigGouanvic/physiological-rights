@@ -17,7 +17,7 @@ related:
   url: /critique/john-68-a-model-case/
 status: published
 title: The Hunger We Don't See
-levels: [vitamin-e-blood-levels]
+levels: [vitamin-e-blood-levels, magnesium-blood-levels, potassium-blood-levels]
 ---
 
 # The Hunger We Don't See
@@ -58,7 +58,7 @@ Each item on this list is a decision (usually inherited, rarely deliberate) not 
 
 For a small set of parameters, the body itself has installed the blindness. Serum concentrations of potassium, magnesium, calcium, and sodium are defended within narrow bands by endocrine and renal machinery. The body will draw on cellular and skeletal reserves for months or years to keep the serum value looking normal.
 
-Potassium is the paradigmatic case: 98% of the body's stock is intracellular{% include cite.html id="gumz-2015" ex="distribution" %} at ~140 mmol/L; the ~2% that circulates extracellularly is defended within 3.5–5.0 mmol/L{% include cite.html id="al-qusairi-2026" ex="gradient" %}, and it is that fraction alone that the routine test reports (see [Potassium](/rights/potassium/)).
+Potassium is the paradigmatic case: 98% of the body's stock is intracellular{% include cite.html id="gumz-2015" ex="distribution" %} at <span class="no-level">~140 mmol/L</span>; the ~2% that circulates extracellularly is defended within 3.5–5.0 mmol/L{% include cite.html id="al-qusairi-2026" ex="gradient" %}, and it is that fraction alone that the routine test reports (see [Potassium](/rights/potassium/)).
 
 For magnesium, in the words of a 2017 clinical review by Gerry Schwalfenberg and Stephen Genuis: an individual *may be profoundly deficient in total body or intracellular Mg required for various cellular biochemical processes yet have a [serum magnesium concentration] within normal range*{% include cite.html id="schwalfenberg-2017" ex="serum" %} (see [Magnesium](/rights/magnesium/)). In one series of treated hypertensive patients, 80% abnormally retained a magnesium load, a sign of depletion, despite normal serum values{% include cite.html id="seelig-cb-1990" ex="abstract" %}.
 

@@ -3192,3 +3192,5 @@ Pour revenir sur une correction, donner la page et le numéro.
 - `_rights/vitamin-e.md` : la page disait que le seuil de 12 µmol/L ne prend que la neuropathie et l'hémolyse déclarées ; Traber 2014 décrit infections, anémie, retards de croissance et mauvaises issues de grossesse.
    - Avant : captures only frank cases with manifest neuropathy and haemolysis.
    - Après : captures only the lowest values, at which more infection, anaemia, stunted growth and poor outcomes of pregnancy are already reported.[traber-2014]
+- `_critique/ferritin-24-a-model-case.md` : le seuil de 30 était prêté au séminaire du *Lancet* (2021), dont le résumé ne donne aucun seuil ; il vient de la revue du *JAMA* (2025). [auerbach-2025]
+- `_rights/potassium.md` : potassium dans la cellule, « near 150 mmol/L » sans appui, devenu 140 avec sa source. [al-qusairi-2026]

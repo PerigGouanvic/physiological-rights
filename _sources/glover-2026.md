@@ -1,0 +1,35 @@
+---
+sid: "glover-2026"
+title: "Trends in serum total testosterone among U.S. adult men: an analysis of NHANES 2011-2016 and 2021-2023"
+short: "Glover et al., 2026"
+authors:
+  - "Glover F"
+  - "Moss D"
+  - "Brannigan R"
+  - "Bennett N"
+  - "Kumaresan S"
+  - "Deebel N"
+  - "Panken E"
+  - "Zakrajsek J"
+  - "Aguiar J"
+  - "Eisenberg M"
+  - "Tsambarlis P"
+container: "Endocrine"
+year: "2026"
+volume: "91"
+issue: "1"
+pages: "406"
+doi: "10.1007/s12020-026-04873-4"
+pmid: "43097092"
+pmcid: "PMC13812156"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "Adjusted mean total testosterone was 451.9, 432.4, 449.5 and 477.6 ng/dL across the four cycles"
+    paras:
+      - "Adjusted mean total testosterone was 451.9, 432.4, 449.5 and 477.6 ng/dL across the four cycles (overall p = 0.002). Compared with pooled 2011-2016, mean total testosterone was 32.9 ng/dL higher in 2021-2023 (95% CI 12.5-53.3; p = 0.002). Compared with 2015-2016, the difference increase was 28.1 ng/dL (95% CI 3.1-53.1; Bonferroni p = 0.17). Adjusted prevalence of testosterone < 300 ng/dL ranged from 17.2% to 19.5% and did not differ across cycles (p = 0.90). Inverse probability weighting for missing covariates gave a similar estimate (32.9 ng/dL), while age-only adjustment gave 25.1 ng/dL (95% CI - 1.6 to 51.9).Conclusions"
+---

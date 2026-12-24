@@ -25,6 +25,7 @@ researchers: Michael Auerbach · Sant-Rayn Pasricha · Clara Camaschella · Toma
   · Elizabeta Nemeth · Zuguo Mei · James D. Cook · John L. Beard
 status: published
 title: Right to Adequate Iron Status
+levels: ferritin-blood-levels
 ---
 
 # Right to Adequate Iron Status

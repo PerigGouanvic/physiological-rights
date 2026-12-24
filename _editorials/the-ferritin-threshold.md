@@ -16,6 +16,7 @@ related:
   url: /critique/the-hunger-we-dont-see/
 status: published
 title: The Ferritin Threshold
+levels: ferritin-blood-levels
 ---
 
 # The Ferritin Threshold

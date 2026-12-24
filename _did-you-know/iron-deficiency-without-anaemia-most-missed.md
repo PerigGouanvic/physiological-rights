@@ -10,6 +10,7 @@ tags:
   - primary-care
 date: 2026-09-08
 description: "Michael Auerbach and John Adamson wrote in the American Journal of Hematology in 2016 that in adults iron deficiency is associated with fatigue in the absence of anaemia, restless legs syndrome and pica. Randomised trials confirm that iron reduces fatigue in non-anaemic women with low ferritin. Reference ranges on laboratory printouts still start at 10-15 μg/L."
+levels: ferritin-blood-levels
 ---
 
 # Did you know…

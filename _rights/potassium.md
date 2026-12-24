@@ -24,6 +24,7 @@ researchers: George Meneely · Walter Kempner · Lot Page · Graham MacGregor ·
   He · Paul Whelton · Horacio Adrogué · Tommaso Filippini
 status: published
 title: Right to Adequate Potassium Status
+levels: [potassium-blood-levels, magnesium-blood-levels]
 ---
 
 # Right to Adequate Potassium Status
@@ -65,7 +66,7 @@ Official advice to the population continues to be "eat a balanced diet."
 
 ### 98 % vs 2 %
 
-Roughly **98 % of total body potassium is intracellular**, locked inside muscle cells, red blood cells, neurons, and other tissues, at concentrations near **150 mmol/L**. The remaining ~2 % circulates in the extracellular fluid and plasma at **3.5–5.0 mmol/L**. That tiny extracellular fraction is the compartment measured by the standard serum potassium test.{% include cite.html id="gumz-2015" ex="distribution" %}
+Roughly **98 % of total body potassium is intracellular**, locked inside muscle cells, red blood cells, neurons, and other tissues, at concentrations near <span class="no-level">**140 mmol/L**</span>. The remaining ~2 % circulates in the extracellular fluid and plasma at **3.5–5.0 mmol/L**.{% include cite.html id="al-qusairi-2026" ex="gradient" %} That tiny extracellular fraction is the compartment measured by the standard serum potassium test.{% include cite.html id="gumz-2015" ex="distribution" %}
 
 This small compartment is also **homeostatically defended**. The kidney, the adrenal cortex, and the sodium-potassium pump on every cell membrane cooperate to keep serum K within a narrow band, because cardiac and skeletal excitability depend on it. When intake falls or losses rise, the cells, above all those of muscle, **release potassium** to buffer the fall in the serum value.{% include cite.html id="mcdonough-2017" ex="muscle" %} Frank hypokalemia (serum K below 3.5 mmol/L) appears only when this defence is overwhelmed.
 

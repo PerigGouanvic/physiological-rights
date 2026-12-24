@@ -106,14 +106,14 @@
     var esc = function (t) { return t.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&').replace(/[µμ]/g, '[µμ]'); };
     // French decimals (35,8 ng/mL) are matched too: a comma followed by one or
     // two digits is a decimal, by three digits a thousands separator.
-    var NUM = '\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+,\\d{1,2}(?!\\d)|\\d+(?:\\.\\d+)?';
+    var NUM = '\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+,\\d{1,2}(?!\\d)|\\d+(?:[.·]\\d+)?';
     var units = [];
     entries.forEach(function (e) {
       e.unitRe = new RegExp('(?:' + e.units.map(esc).join('|') + ')$', 'i');
       units = units.concat(e.units);
     });
     units.sort(function (a, b) { return b.length - a.length; });
-    var re = new RegExp('(^|[^\\w.,])((?:' + NUM + ')(?:\\s?(?:–|-|±|to|and|à|et)\\s?(?:' + NUM + '))?\\s?(?:' +
+    var re = new RegExp('(^|[^\\w.,·])((?:' + NUM + ')(?:\\s?(?:–|-|±|to|and|à|et)\\s?(?:' + NUM + '))?\\s?(?:' +
       units.map(esc).join('|') + '))(?![A-Za-z])', 'gi');
     // Markers measured in the same units that have no table of their own.
     var OTHER = ['methylmalonic acid', 'glucose', 'cholesterol', 'LDL', 'triglycerides', 'T3', 'T4', 'TSH', 'zinc', 'copper',

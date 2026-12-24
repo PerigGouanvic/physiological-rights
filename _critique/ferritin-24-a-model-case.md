@@ -16,6 +16,7 @@ related:
   url: /rights/iron/
 status: published
 title: 'Ferritin 24: A Model Case'
+levels: ferritin-blood-levels
 ---
 
 # Ferritin 24: A Model Case
@@ -104,7 +105,7 @@ The jurisdictional map is a map of the doctrinal preparedness of each system, no
 
 ## A threshold that has moved
 
-Ferritin is the one parameter on which the frame has already given way. In 2021, scientists at the US CDC, working from NHANES, placed the onset of iron-deficient erythropoiesis in non-pregnant women at a ferritin of about 25 μg/L, and recalled that the WHO threshold of 15 had been "developed on the basis of expert opinion".{% include cite.html id="mei-2021" ex="abstract" %} The same year, the *Lancet* seminar on iron deficiency argued for 30.{% include cite.html id="pasricha-2021" ex="abstract" %} In 2026 the American Society of Hematology made it a guideline: a ferritin of 30 μg/L or less for the diagnosis of iron deficiency in menstruating individuals and in adults generally, and a suggestion against the threshold of 15, both conditional and resting on low-certainty evidence.{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} In the diagnostic-accuracy data the panel pooled, the old threshold detected 41 % of iron-deficient adults.{% include cite.html id="ash-2026-iron" ex="accuracy" %} For decades, the number printed on the report missed most of the people it was meant to find.
+Ferritin is the one parameter on which the frame has already given way. In 2021, scientists at the US CDC, working from NHANES, placed the onset of iron-deficient erythropoiesis in non-pregnant women at a ferritin of about 25 μg/L, and recalled that the WHO threshold of 15 had been "developed on the basis of expert opinion".{% include cite.html id="mei-2021" ex="abstract" %} A 2025 review in *JAMA* gave 30 as the usual cut-off in people without inflammation.{% include cite.html id="auerbach-2025" ex="abstract" %} In 2026 the American Society of Hematology made it a guideline: a ferritin of 30 μg/L or less for the diagnosis of iron deficiency in menstruating individuals and in adults generally, and a suggestion against the threshold of 15, both conditional and resting on low-certainty evidence.{% include cite.html id="ash-2026-iron" ex="rec3,rec2" %} In the diagnostic-accuracy data the panel pooled, the old threshold detected 41 % of iron-deficient adults.{% include cite.html id="ash-2026-iron" ex="accuracy" %} For decades, the number printed on the report missed most of the people it was meant to find.
 
 The panel's own figures leave room above the new line. At 30, the pooled sensitivity was 0.67; at 50, it was 0.89. The panel chose 30 over 50 out of concern for false positives and for the thin data on clinical outcomes, not because 50 failed to detect deficiency.{% include cite.html id="ash-2026-iron" ex="accuracy,fifty" %} The argument of the [iron](/rights/iron/) fiche for functional targets above the diagnostic threshold stands where it stood.
 

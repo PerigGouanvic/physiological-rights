@@ -4,25 +4,13 @@ Noté le 2026-12-10. Décision de Perig : le mécanisme est d'abord éprouvé su
 
 ## 1. Tableaux de référence des concentrations, marqueur par marqueur
 
-Règle (voir CLAUDE.md) : chaque valeur de concentration ouvre le tableau de référence de son marqueur. Seule la vitamine D en a un (`_glossary/vitamin-d-blood-levels.md`). Pages qui citent des concentrations d'autres marqueurs, relevées par grep le 2026-12-10 :
+Règle (voir CLAUDE.md) : chaque valeur de concentration ouvre le tableau de référence de son marqueur.
 
-| Marqueur | Unités sur le site | Pages |
-|---|---|---|
-| Ferritine | µg/L, ng/mL | `_rights/iron.md`, `_editorials/the-ferritin-threshold.md`, `_did-you-know/iron-deficiency-without-anaemia-most-missed.md`, `_critique/ferritin-24-a-model-case.md`, `_critique/the-workup-they-do-not-order.md`, `_critique/behind-every-test-an-industry.md`, `_editorials/the-textbook-body.md`, `_editorials/the-life-we-call-normal.md`, `_rights/muscle-mass.md`, `_rights/optimal-hormonal-levels.md`, `_drugs/proton-pump-inhibitors.md`, `index.md` |
-| Magnésium | mmol/L | `_rights/magnesium.md`, `_did-you-know/magnesium-serum-test-misses-99-percent.md`, `_critique/the-hunger-we-dont-see.md`, `_drugs/proton-pump-inhibitors.md` |
-| Potassium | mmol/L | `_rights/potassium.md`, `_critique/the-hunger-we-dont-see.md` |
-| Folates (sérique, érythrocytaire) | nmol/L, ng/mL | `_rights/folate.md`, `_critique/john-68-a-model-case.md` |
-| B12, acide méthylmalonique | pmol/L, pg/mL, nmol/L | `_drugs/metformin.md`, `_critique/john-68-a-model-case.md`, `_rights/folate.md` |
-| Homocystéine | µmol/L | `_critique/john-68-a-model-case.md`, `_definitions/a-litigation-brief.md`, `_drugs/metformin.md` |
-| Testostérone | ng/dL, nmol/L | `_rights/optimal-hormonal-levels.md`, `_drugs/statins.md` |
-| Vitamine E | µmol/L, mcg/mL | `_rights/vitamin-e.md` |
-| Autres, une page chacun | | glutathion (`_rights/glutathione.md`), coenzyme Q10 (`_rights/coenzyme-q10.md`), sodium (`_rights/water.md`), glucose (`_rights/insulin.md`), calcium (`_critique/behind-every-test-an-industry.md`), LDL (`_drugs/statins.md`), CRP et fT3 (`_critique/the-workup-they-do-not-order.md`, `_critique/john-68-a-model-case.md`) |
+**Fait le 24 décembre 2026** : ferritine, magnésium, potassium, B12, folate sérique, folate érythrocytaire, homocystéine, testostérone et vitamine E s'ajoutent à la vitamine D. Le choix du marqueur sur les pages mixtes marche et a été vérifié valeur par valeur sur 26 pages.
 
-Valeurs de vitamine D hors de la fiche : `_editorials/the-life-we-call-normal.md`, `_editorials/the-textbook-body.md`, `_critique/calibrated-for-nothing.md`, `_critique/behind-every-test-an-industry.md`, `_definitions/a-litigation-brief.md`, `_reports/vitamin-d-deficiency.md`.
+**Sans tableau**, une page ou deux chacun : acide méthylmalonique (en partie dans le tableau B12), glutathion, coenzyme Q10, sodium, glucose, calcium, LDL, CRP, fT3.
 
-Le lithium de `_did-you-know/lithium-drinking-water-suicide-mortality.md` est une concentration dans l'eau, pas dans le sang : hors règle.
-
-**Point technique à régler avant l'extension.** Le mécanisme actuel relie toutes les valeurs d'une page à un seul tableau, d'après l'unité. Il suffit pour une fiche consacrée à un seul marqueur. Les pages mixtes en demandent plus : nmol/L sert à la vitamine D, aux folates, à la testostérone et à l'acide méthylmalonique ; ng/mL sert à la vitamine D, à la ferritine et aux folates. Piste : attribuer chaque valeur au dernier marqueur nommé avant elle dans le même paragraphe, avec un marqueur par défaut pour la page. Construire en même temps un script de contrôle qui liste les valeurs sans tableau.
+**À savoir** : presque toutes les études des tableaux sont lues au résumé seulement. Pas de comparaison entre laboratoires trouvée pour la vitamine E, ni de taux sanguins pour les Aché et les Tsimane (testostérone).
 
 ## 2. Termes difficiles
 
@@ -41,7 +29,7 @@ Le corpus n'a qu'une paire (Vieth 2001). Sources candidates, non lues, à cherch
 
 ## Points relevés par les rédacteurs du glossaire (2026-12-10)
 
-- **pasricha-2021** : `_rights/iron.md` et `_editorials/the-ferritin-threshold.md` lui attribuent le seuil de 30 µg/L « en l'absence d'inflammation », mais aucune marque de l'extrait ne le contient. À vérifier (ajouter la marque ou reformuler).
+- ✅ (corrigé le 24 décembre 2026) **pasricha-2021** : `_rights/iron.md` et `_editorials/the-ferritin-threshold.md` lui attribuent le seuil de 30 µg/L « en l'absence d'inflammation », mais aucune marque de l'extrait ne le contient. À vérifier (ajouter la marque ou reformuler).
 - **kcl-riboflavin-biomarkers** : `_rights/riboflavin-b2.md` cite l'extrait `egrac` pour les seuils de l'IOM (< 1,2 / 1,2 à 1,4 / > 1,4) ; la marque ne couvre que la G6PD. Même vérification.
 - **Tension, « masking »** : le paragraphe de wald-2018 dit que « masking is now a misleading term » pour l'acide folique et la B12 ; plusieurs pages emploient « masking ». À trancher par Perig.
 - **Tension, sarcopénie** : bhasin-2020 et le consensus de 2019 privilégient la force sur la masse maigre ; les pages muscle-mass et sarcopenic-obesity plaident pour la masse. L'entrée body-composition expose le désaccord sans trancher.

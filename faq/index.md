@@ -5,6 +5,7 @@ description: "An index of the questions readers arrive with, each answered brief
 permalink: /faq/
 status: published
 last_revised: December 2026
+levels: [ferritin-blood-levels]
 ---
 
 # Frequently Asked Questions
@@ -134,7 +135,7 @@ The argument this resource makes is that it can, and that the failure to prosecu
 
 This resource speaks for the people who come back from the doctor with "Your results are normal", "Everything came back fine" or "Your levels are within range", and who know that something is still wrong. Gathered together, they could have written it themselves. They are not gathered, and someone had to begin. AI made it possible for one person to do what would otherwise have taken a team several months: Perig Gouanvic sets the ideas, the arguments and the editorial positions, and Claude, Anthropic's model, does much of the drafting under those constraints. Contributions are welcome. The hope is that as readers and collaborators arrive, the text will take a more human form.
 
-Trust does not rest on that account. It rests on sources that anyone can check. Each cited work has a source record that opens from the page: it states what was actually read (the full text, or only the abstract), quotes the passage the page relies on, highlights its key sentence, and adds a note of context where one is needed. For published studies, it also states whether the work has been retracted or corrected, as checked against Crossref and Europe PMC. On 24 December 2026 the site held about 1,260 source records, 1,700 verbatim excerpts and 2,610 citation calls; about 500 records quote the full text, about 740 the abstract only, and some twenty the bibliographic record only.
+Trust does not rest on that account. It rests on sources that anyone can check. Each cited work has a source record that opens from the page: it states what was actually read (the full text, or only the abstract), quotes the passage the page relies on, highlights its key sentence, and adds a note of context where one is needed. For published studies, it also states whether the work has been retracted or corrected, as checked against Crossref and Europe PMC. On 24 December 2026 the site held about 1,500 source records, 1,980 verbatim excerpts and 2,900 citation calls; about 600 records quote the full text, about 870 the abstract only, and some twenty the bibliographic record only.
 
 The audit found real errors and corrected them. On the iron page, 10 of 15 PubMed links pointed to the wrong article. A second reading, which set each citation against its source, led to 538 corrections on about a hundred pages; in some sixty cases the page had said something other than its source.
 

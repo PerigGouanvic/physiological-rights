@@ -17,6 +17,7 @@ related:
   url: /critique/john-68-a-model-case/
 status: published
 title: The Life We Call Normal
+levels: [ferritin-blood-levels, vitamin-d-blood-levels]
 ---
 
 # The Life We Call Normal

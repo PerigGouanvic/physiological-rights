@@ -22,6 +22,7 @@ researchers: Irwin H. Rosenberg · Alfonso J. Cruz-Jentoft · Richard N. Baumgar
   · Robert R. Wolfe · William J. Evans · Roger A. Fielding · Anne B. Newman
 status: published
 title: Right to Adequate Muscle Mass
+levels: [ferritin-blood-levels]
 ---
 
 # Right to Adequate Muscle Mass

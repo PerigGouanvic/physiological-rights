@@ -13,6 +13,7 @@ related:
   url: /rights/vitamin-d/
 status: published
 title: Deficiency, Function by Function
+levels: [vitamin-d-blood-levels]
 ---
 
 # Deficiency, Function by Function

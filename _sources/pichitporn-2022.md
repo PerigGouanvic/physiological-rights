@@ -1,0 +1,38 @@
+---
+sid: "pichitporn-2022"
+title: "Efficacy of Potassium Supplementation in Hypokalemic Patients Receiving Peritoneal Dialysis: A Randomized Controlled Trial"
+short: "Pichitporn et al., 2022"
+authors:
+  - "Pichitporn W"
+  - "Kanjanabuch T"
+  - "Phannajit J"
+  - "Puapatanakul P"
+  - "Chuengsaman P"
+  - "Parapiboon W"
+  - "Treamtrakanpon W"
+  - "Boonyakrai C"
+  - "Matayart S"
+  - "Katavetin P"
+  - "Perl J"
+  - "Praditpornilpa K"
+  - "Eiam-Ong S"
+  - "Tungsanga K"
+  - "Johnson DW"
+container: "American journal of kidney diseases : the official journal of the National Kidney Foundation"
+year: "2022"
+volume: "80"
+issue: "5"
+pages: "580-588.e1"
+doi: "10.1053/j.ajkd.2022.03.013"
+pmid: "35597332"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "time-averaged serum potassium concentrations of 3.33 ± 0.28 mEq/L"
+    paras:
+      - "A total of 167 patients with time-averaged serum potassium concentrations of 3.33 ± 0.28 mEq/L were enrolled from 6 PD centers: 85 were assigned to receive protocol-based treatment, and 82 were assigned to conventional treatment. The median follow-up time was 401 (IQR, 315-417) days. During the study period, serum potassium levels in the protocol-based treatment group increased to 4.36 ± 0.70 mEq/L compared with 3.57 ± 0.65 mEq/L in the group treated conventionally (mean difference, 0.66 [95% CI, 0.53-0.79] mEq/L; P < 0.001). The median time to first peritonitis episode was significantly longer in the protocol-based group (223 [IQR, 147-247] vs 133 [IQR, 41-197] days, P = 0.03). Compared with conventional treatment, the protocol-based group had a significantly lower hazard of peritonitis (HR, 0.47 [95% CI, 0.24-0.93]) but did not differ significantly with respect to any of the secondary outcomes. Asymptomatic hyperkalemia (>6 mEq/L) without characteristic electrocardiographic changes occurred in 3 patients (4%) in the protocol-based treatment group.Limitations"
+---

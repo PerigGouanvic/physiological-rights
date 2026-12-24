@@ -23,6 +23,7 @@ researchers: Jean Durlach · Mildred Seelig · James J. DiNicolantonio · Caroly
   · Andrea Rosanoff
 status: published
 title: Right to Adequate Magnesium Levels
+levels: magnesium-blood-levels
 ---
 
 # Right to Adequate Magnesium Levels

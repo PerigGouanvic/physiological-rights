@@ -21,6 +21,7 @@ related:
   url: /editorials/the-life-we-call-normal/
 last_revised: December 2026
 status: published
+levels: [magnesium-blood-levels, ferritin-blood-levels]
 ---
 
 # Proton pump inhibitors: what they take, and what is owed

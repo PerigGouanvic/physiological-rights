@@ -11,6 +11,7 @@ tags:
 date: 2026-09-09
 description: "Obese patients are simultaneously overfed in calories and undernourished in essential micronutrients. In bariatric surgery candidates, vitamin D deficiency reaches 74.5% in one cohort and severe deficiency (below 10 ng/mL) 42% in another, selenium deficiency 34%, along with substantial deficits in folate (33%), iron (32%), and B12 (10%). The International Journal of Obesity review titled 'Overfed but undernourished' names the paradox directly."
 last_revised: December 2026
+levels: [vitamin-d-blood-levels]
 ---
 
 # Did you know…

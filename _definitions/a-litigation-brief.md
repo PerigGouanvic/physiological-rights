@@ -17,7 +17,7 @@ related:
   url: /critique/john-68-a-model-case/
 status: published
 title: A Litigation Brief for Physiological Rights
-levels: [homocysteine-blood-levels, vitamin-d-blood-levels, b12-blood-levels]
+levels: [homocysteine-blood-levels, vitamin-d-blood-levels, b12-blood-levels, ferritin-blood-levels]
 ---
 
 # A Litigation Brief for Physiological Rights
@@ -174,7 +174,7 @@ The reply is that judicial review is the reserve mechanism where the executive a
 
 **Class construction.** Individual claims are procedurally lighter and produce narrower jurisprudence. Class claims produce broader precedent but require more organisational infrastructure and evidentiary preparation. Public interest litigation combines the two in jurisdictions that permit it. A first-wave litigation strategy might file one individual case on John's shape (an uncontested anchor together with parameters never ordered) and one class or PIL case on the systematic failure to order ferritin in symptomatic menstruating women, a failure that does not depend on any threshold and on which the specialty literature has already supplied the scientific record.
 
-**Timing.** Litigate after regulatory failure, not before. Courts prefer to see administrative pathways exhausted. Litigate when the scientific consolidation is unambiguous in the frame of the claim (ferritin at or below 30, D below 20 ng/mL, etc.); the contested-threshold litigation follows. Coordinate with public communication strategy: a well-timed media presence around a filing multiplies its doctrinal impact.
+**Timing.** Litigate after regulatory failure, not before. Courts prefer to see administrative pathways exhausted. Litigate when the scientific consolidation is unambiguous in the frame of the claim (ferritin at or below 30, 25-OH-D below 20 ng/mL, etc.); the contested-threshold litigation follows. Coordinate with public communication strategy: a well-timed media presence around a filing multiplies its doctrinal impact.
 
 **Evidentiary preparation.** Expert affidavits from clinicians who understand the functional-threshold argument and can articulate it to a court unfamiliar with the physiology. Comparative documentation from jurisdictions where the correction is standard practice. Cost-benefit modelling in the form courts of the venue accept. Patient testimony calibrated to the doctrinal question (John's family's account, Jane's file). Documentation of the funding architecture argument, drawing on the RBM piece and its underlying sources.
 

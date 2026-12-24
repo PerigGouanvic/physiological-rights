@@ -1,0 +1,36 @@
+---
+sid: "kim-2021-seasonal"
+title: "Different Seasonal Variations of Potassium in Hemodialysis Patients with High Longitudinal Potassium Levels: A Multicenter Cohort Study Using DialysisNet"
+short: "Kim et al., 2021"
+authors:
+  - "Kim Y"
+  - "Yun SH"
+  - "Koo H"
+  - "Hwang S"
+  - "Kim HJ"
+  - "Lee S"
+  - "Baek H"
+  - "Kim HH"
+  - "Lee KH"
+  - "Kim JH"
+  - "Park JI"
+  - "Yoo KD"
+container: "Yonsei medical journal"
+year: "2021"
+volume: "62"
+issue: "4"
+pages: "315-324"
+doi: "10.3349/ymj.2021.62.4.315"
+pmid: "33779085"
+pmcid: "PMC8007431"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "with a mean potassium level of 5.08±0.58 mmol/L"
+    paras:
+      - "The analysis was performed on 279 patients with a mean potassium level of 5.08±0.58 mmol/L. After clustering, 52.3% (n=146) of patients were included in the moderate group (K+, 4.6±0.4 mmol/L) and 47.7% (n=133) in the high group (K+, 5.6±0.4 mmol/L). The mean potassium level peaked in January in the moderate group (4.83±0.74 mmol/L) and in August in the high group (5.51±0.70 mmol/L). In the high potassium group, potassium levels were significantly higher in summer than in autumn (p<0.001) and spring (p=0.007). Month-to-month potassium variability was greater in the high group than in the moderate group (0.59±0.19 mmol/L vs. 0.52±0.21 mmol/L, respectively, p=0.012). Compared to patients in the first quartile of potassium variability (≤0.395 mmol/L), those with higher variability (2nd-4th quartiles) were 2.8-4.2 fold more likely to be in the high potassium group.Conclusion"
+---

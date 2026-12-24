@@ -17,6 +17,7 @@ related:
   url: /critique/john-68-a-model-case/
 status: published
 title: Calibrated for Nothing
+levels: [vitamin-d-blood-levels]
 ---
 
 # Calibrated for Nothing

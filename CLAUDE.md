@@ -70,7 +70,7 @@ Le contexte clinique personnel de Perig n'est pas stocké dans le dépôt : il v
 
 Toute valeur de concentration sanguine citée sur le site doit ouvrir l'entrée de glossaire qui situe ce marqueur sur une échelle (populations, saisons, seuils, sources). Le lien ne se pose pas à la main : la page déclare `levels: <id de l'entrée>` dans son en-tête, l'entrée liste ses unités (`units:`), et `assets/js/sheet.js` relie chaque valeur. Une valeur à exclure se met dans `<span class="no-level">`.
 
-Appliqué pour l'instant à la seule fiche vitamine D (`levels: vitamin-d-blood-levels`). L'extension au reste du site (ferritine, magnésium, folates, B12, etc.) est notée dans `_audit/glossaire-a-faire.md`.
+Dix tableaux depuis le 24 décembre 2026 : vitamine D, ferritine, magnésium, potassium, B12, folate sérique, folate érythrocytaire, homocystéine, testostérone, vitamine E. Une page à un seul marqueur écrit `levels: <id>` (toutes ses valeurs sont reliées) ; une page mixte écrit une liste, `levels: [a, b]`, et chaque valeur va au marqueur nommé le plus proche (`names:` de l'entrée). Marqueurs encore sans tableau : `_audit/glossaire-a-faire.md`.
 
 ## Posture épistémique
 

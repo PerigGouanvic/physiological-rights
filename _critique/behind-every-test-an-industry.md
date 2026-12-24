@@ -18,6 +18,7 @@ related:
   url: /rights/iron/
 status: published
 title: Behind Every Test, an Industry
+levels: [ferritin-blood-levels]
 ---
 
 # Behind Every Test, an Industry

@@ -1,0 +1,38 @@
+---
+sid: "heald-2007"
+title: "Migration is associated with lower total, but not free testosterone levels in South Asian men"
+short: "Heald et al., 2007"
+authors:
+  - "Heald AH"
+  - "Patel J"
+  - "Anderson SG"
+  - "Vyas A"
+  - "Rudenski A"
+  - "Hughes E"
+  - "Panja NC"
+  - "Ullah A"
+  - "Prabhakaran D"
+  - "Reddy S"
+  - "Durrington P"
+  - "Gibson JM"
+  - "Laing I"
+  - "Bhatnagar D"
+  - "Cruickshank JK"
+container: "Clinical endocrinology"
+year: "2007"
+volume: "67"
+issue: "5"
+pages: "651-655"
+doi: "10.1111/j.1365-2265.2007.02856.x"
+pmid: "17900299"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Europe PMC, 2026-12-24)"
+verified: "2026-12-24"
+excerpts:
+  - key: "abstract"
+    where: "Abstract (full text not consulted)"
+    marks:
+      - "Circulating testosterone was significantly lower in UK Gujarati men (17.2 nmol/l [15.7-18.7]) vs. Indian Gujarati men (21.7 [20.0-23.5])"
+    paras:
+      - "Circulating testosterone was significantly lower in UK Gujarati men (17.2 nmol/l [15.7-18.7]) vs. Indian Gujarati men (21.7 [20.0-23.5]) (P = 0.0002) (age-adjusted median [95% CI]). There was no difference by migration status in circulating free testosterone. Sex hormone binding globulin (SHBG) levels were lower in UK migrants (16.8 nmol/l [15.5-18.1]) than in nonmigrants (21.9 nmol/l [20.5-23.3]) (P < 0.0001). Testosterone level correlated positively with insulin sensitivity (HOMA-S) (rho 0.16, P = 0.04). In multivariate analysis, total testosterone was independently and positively associated with logSHBG (normalized beta (beta) = 0.29, P = 0.002) and independently and negatively with waist circumference (beta = -0.19, P = 0.04), in a model also including height, age, migration status, leptin and fasting insulin.Conclusion"
+---
