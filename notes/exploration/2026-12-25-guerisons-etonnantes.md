@@ -2,7 +2,7 @@
 
 *Note de travail du 25 décembre 2026. Mode exploration : on cartographie avant d'écrire. Rien ici n'est encore une page du site. Les paragraphes sont numérotés pour que Perig puisse répondre par numéro.*
 
-**Suite (même jour)** : Perig a demandé un nouveau texte, un article fleuve, et non l'enrichissement d'une page (réponse à 12c). Brouillon en anglais : `_inbox/terra-incognita/terra-incognita.md`, avec la liste des compilations à la fin. Annexes : `2026-12-25-inventaire-des-cas.md` (les cas, un par ligne) et `2026-12-25-theses-oubliees.md` (les thèses).
+**Suite (même jour)** : Perig a demandé un nouveau texte, un article fleuve, et non l'enrichissement d'une page (réponse à 12c). Article en anglais, publié le jour même : `_editorials/terra-incognita.md`, avec la liste des compilations à la fin. Annexes : `2026-12-25-inventaire-des-cas.md` (les cas, un par ligne) et `2026-12-25-theses-oubliees.md` (les thèses).
 
 **La demande de Perig** : chercher les guérisons qui devraient étonner un discours pour lequel les vitamines et les minéraux « ne font pas grand-chose ». Les revues et l'EBM sont des sources parmi d'autres ; les cas et les séries de cas comptent ; il faut remonter dans l'histoire, faire ressortir ce qui est tenu à l'écart du discours scientifique, aller voir les revues absentes de PubMed et ceux qui n'arrivent pas à publier.
 

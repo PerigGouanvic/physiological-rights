@@ -1,0 +1,23 @@
+{
+ "sid": "marsac-1942",
+ "short": "Marsac, 1942",
+ "access": "passages read (Internet Archive scan); excerpts are OCR, with obvious misreadings corrected",
+ "excerpts": [
+  {
+   "key": "case",
+   "where": "Case report",
+   "anchor": "Un dernier examen ophtalmologique permet de dire « la vision de Mme S... s’est a",
+   "marks": [
+    "l’acuité visuelle est de 9/10 à droite et à gauche"
+   ]
+  },
+  {
+   "key": "agent",
+   "where": "Conclusions",
+   "anchor": "Il semble donc que la vitamine B1 ait pu agir, non pas en comblant un déficit vi",
+   "marks": [
+    "non pas en comblant un déficit vitaminique, mais comme agent thérapeutique"
+   ]
+  }
+ ]
+}

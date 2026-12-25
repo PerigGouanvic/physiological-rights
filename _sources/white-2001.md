@@ -1,0 +1,35 @@
+---
+sid: "white-2001"
+title: "Zinc-responsive dermatosis in dogs: 41 cases and literature review"
+short: "White et al., 2001"
+authors:
+  - "S D White"
+  - "P Bourdeau"
+  - "R A Rosychuk"
+  - "B Cohen"
+  - "T Bonenberger"
+  - "K V Fieseler"
+  - "P Ihrke"
+  - "P L Chapman"
+  - "P Schultheiss"
+  - "G Zur"
+  - "A Cannon"
+  - "C Outerbridge"
+container: "Veterinary dermatology"
+year: "2001"
+volume: "12"
+issue: "2"
+pages: "101-9"
+doi: "10.1046/j.1365-3164.2001.00233.x"
+pmid: "11360336"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, PubMed, 2026-12-25)"
+verified: "2026-12-25"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "Forty-one cases of zinc-responsive dermatosis in the dog are described."
+    paras:
+      - "Forty-one cases of zinc-responsive dermatosis in the dog are described. The Siberian husky was the predominant breed affected. Periocular crusts were the most common clinical sign and parakeratosis was noted in the skin biopsy specimens of all dogs. Treatment with oral zinc ameliorated the clinical signs in most dogs, but cases necessitating other treatments such as parenteral zinc or retinoids are reported. The authors recommend a starting dose of 2-3 mg kg-1 elemental zinc per day in the treatment of this disorder."
+---

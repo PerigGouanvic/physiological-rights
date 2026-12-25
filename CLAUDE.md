@@ -100,6 +100,8 @@ Toujours donner un numéro à chaque paragraphe et à chaque partie que Perig po
 
 ## Questions à Kagi et demandes de documents (consignes de Perig, 10 déc. 2026)
 
+**Plus de questions Kagi : tout se fait ici (Perig, 25 décembre 2026).** Cette règle remplace toutes les consignes ci-dessous qui demandent d'écrire une question Kagi ou de lui confier une recherche ; elles ne restent que pour mémoire. Claude cherche lui-même, et si une source lui est inaccessible, il le dit et demande à Perig le document ou l'accès. Restent en vigueur : le DOI pour chaque document demandé, les blocs de code pour ce qui se copie, pas de tableaux dans les réponses, et aucun chiffre venu de Kagi sans relecture à la source.
+
 - **Si la KB est indisponible (session cloud), ne pas tenter de l'interroger.** Pour la littérature scientifique, Claude cherche lui-même à la source (voir la sous-section suivante). Pour le reste (Reddit et autres forums, cliniciens hors revues, littérature orthomoléculaire hors PubMed), rédiger une recherche Kagi.
 - **Demander à Kagi sans retenue** des réponses documentées et sourcées : Perig les transmet.
 - **Les questions Kagi s'écrivent entièrement en anglais**, consignes comprises. Aucun mot de français.

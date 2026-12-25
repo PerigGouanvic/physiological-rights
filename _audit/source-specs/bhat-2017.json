@@ -1,0 +1,24 @@
+{
+ "sid": "bhat-2017",
+ "short": "Bhat et al., 2017",
+ "access": "abstract (PubMed) and passages of the full text (PMC)",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "There were four deaths in our series.",
+    "Repeat echocardiography showed complete resolution of pulmonary hypertension."
+   ]
+  },
+  {
+   "key": "fulltext",
+   "where": "Results",
+   "anchor": "Repeat echocardiography done after 4–6 weeks showed complete resolution of pulmo",
+   "marks": [
+    "complete resolution of pulmonary hypertension in 25 infants"
+   ]
+  }
+ ]
+}

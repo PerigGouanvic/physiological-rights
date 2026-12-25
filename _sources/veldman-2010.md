@@ -1,0 +1,35 @@
+---
+sid: "veldman-2010"
+title: "Successful treatment of molybdenum cofactor deficiency type A with cPMP"
+short: "Veldman et al., 2010"
+authors:
+  - "Alex Veldman"
+  - "José Angel Santamaria-Araujo"
+  - "Silvio Sollazzo"
+  - "James Pitt"
+  - "Robert Gianello"
+  - "Joy Yaplito-Lee"
+  - "Flora Wong"
+  - "Clive Andrew Ramsden"
+  - "Jochen Reiss"
+  - "Iain Cook"
+  - "Jon Fairweather"
+  - "Guenter Schwarz"
+container: "Pediatrics"
+year: "2010"
+volume: "125"
+issue: "5"
+pages: "e1249-54"
+doi: "10.1542/peds.2009-2192"
+pmid: "20385644"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, PubMed, 2026-12-25)"
+verified: "2026-12-25"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "Clinically, the infant became more alert, convulsions and twitching disappeared within the first 2 weeks, and an electroencephalogram showed the return of rhythmic elements and markedly reduced epileptiform discharges."
+    paras:
+      - "Molybdenum cofactor deficiency (MoCD) is a rare metabolic disorder characterized by severe and rapidly progressive neurologic damage caused by the functional loss of sulfite oxidase, 1 of 4 molybdenum-dependent enzymes. To date, no effective therapy is available for MoCD, and death in early infancy has been the usual outcome. We report here the case of a patient who was diagnosed with MoCD at the age of 6 days. Substitution therapy with purified cyclic pyranopterin monophosphate (cPMP) was started on day 36 by daily intravenous administration of 80 to 160 microg of cPMP/kg of body weight. Within 1 to 2 weeks, all urinary markers of sulfite oxidase (sulfite, S-sulfocysteine, thiosulfate) and xanthine oxidase deficiency (xanthine, uric acid) returned to almost normal readings and stayed constant (>450 days of treatment). Clinically, the infant became more alert, convulsions and twitching disappeared within the first 2 weeks, and an electroencephalogram showed the return of rhythmic elements and markedly reduced epileptiform discharges. Substitution of cPMP represents the first causative therapy available for patients with MoCD. We demonstrate efficient uptake of cPMP and restoration of molybdenum cofactor-dependent enzyme activities. Further neurodegeneration by toxic metabolites was stopped in the reported patient. We also demonstrated the feasibility to detect MoCD in newborn-screening cards to enable early diagnosis."
+---

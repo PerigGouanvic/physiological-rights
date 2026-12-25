@@ -1,0 +1,33 @@
+{
+ "sid": "bicknell-prescott-1946",
+ "short": "Bicknell & Prescott, 1946",
+ "access": "passages read (Internet Archive scan); excerpts are OCR, with obvious misreadings corrected",
+ "excerpts": [
+  {
+   "key": "stupor",
+   "where": "On nicotinic acid",
+   "anchor": "The cure was described as dramatic. Recovery occurred within a few days when the",
+   "marks": [
+    "The cure was described as dramatic.",
+    "A control group presenting stupor of demonstrable origin was employed by Sydenstricker; they did not respond."
+   ]
+  },
+  {
+   "key": "cornea",
+   "where": "On vitamin C and the cornea",
+   "anchor": "Doses of 500 mg. of vitamin C were given once a day intravenously, as well as or",
+   "marks": [
+    "improvement in most cases is almost dramatic",
+    "In most cases there was no reason to believe that a vitamin C deficiency existed"
+   ]
+  },
+  {
+   "key": "tabes",
+   "where": "On vitamin B1 and tabes",
+   "anchor": "Aring and Spies administered 100 mg. vitamin B1 intravenously during tabetic cri",
+   "marks": [
+    "physiological saline alone was injected, and the results were just as good as with vitamin B1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "sid": "nievas-offidani-2024",
+ "short": "Nievas Offidani & Delrieux, 2024",
+ "access": "abstract (PubMed)",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "The dataset includes 96,428 clinical cases, 135,596 images, and their corresponding labels and captions."
+   ]
+  }
+ ]
+}

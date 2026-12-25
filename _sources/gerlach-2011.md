@@ -1,0 +1,35 @@
+---
+sid: "gerlach-2011"
+title: "Vitamin B6 deficiency: a potential cause of refractory seizures in adults"
+short: "Gerlach et al., 2011"
+authors:
+  - "Anthony T Gerlach"
+  - "Sheela Thomas"
+  - "Stanislaw P Stawicki"
+  - "Melissa L Whitmill"
+  - "Steven M Steinberg"
+  - "Charles H Cook"
+container: "JPEN. Journal of parenteral and enteral nutrition"
+year: "2011"
+volume: "35"
+issue: "2"
+pages: "272-5"
+doi: "10.1177/0148607110384118"
+pmid: "21378258"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, PubMed, 2026-12-25)"
+verified: "2026-12-25"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "MEASUREMENT AND MAIN RESULTS: In all 3 cases, seizures persisted despite escalation of conventional antiepileptic medications but resolved within 2 days of pyridoxine supplementation."
+    paras:
+      - "OBJECTIVE: In children, vitamin B(6) (pyridoxine) deficiency has been described as a cause of seizures that are refractory to conventional antiepileptic medications. We describe the clinical presentation of 3 adults with refractory seizures (later diagnosed with vitamin B(6) deficiency) that resolved after pyridoxine treatment."
+      - "DESIGN: Case series."
+      - "SETTING: Tertiary care surgical intensive care unit."
+      - "PATIENTS: In the first case, a 54-year-old male with history of alcoholic cirrhosis developed new-onset seizures refractory to phenytoin and levetiracetam 8 days after liver transplantation. In the second case, a 59-year-old male with hepatitis C infection developed intracranial hemorrhage and new-onset seizures refractory to phenytoin, levetiracetam, and pentobarbital. The third patient is a 78-year-old male with a history of alcohol dependence who was admitted for an intraventricular bleed and developed new onset of refractory seizures."
+      - "INTERVENTIONS: Intravenous pyridoxine followed by oral pyridoxine."
+      - "MEASUREMENT AND MAIN RESULTS: In all 3 cases, seizures persisted despite escalation of conventional antiepileptic medications but resolved within 2 days of pyridoxine supplementation. In each case, low serum pyridoxal 5'-phosphate concentrations normalized with pyroxidine administration."
+      - "CONCLUSIONS: Although refractory seizures caused by vitamin B(6) deficiency are rare in adults, it should be considered in critically ill adult patients with refractory seizures."
+---

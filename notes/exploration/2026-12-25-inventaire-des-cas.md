@@ -1,6 +1,6 @@
 # Annexe : inventaire des rapports de cas
 
-*Annexe de l'article `_inbox/terra-incognita/terra-incognita.md`. Relevé PubMed du 25 décembre 2026, trié par script. Une ligne par article, pour qu'on puisse y revenir.*
+*Annexe de l'article `_editorials/terra-incognita.md`. Relevé PubMed du 25 décembre 2026, trié par script. Une ligne par article, pour qu'on puisse y revenir.*
 
 **1.** Point de départ : 9 534 rapports de cas (`case reports[pt]`) dont une vitamine, un minéral ou une molécule apparentée porte la vedette-matière « therapeutic use », plus ceux classés sous le traitement d'une maladie de carence. Ce nombre comprend des échecs, des toxicités et des traitements d'appoint : ce n'est pas un nombre de guérisons.
 

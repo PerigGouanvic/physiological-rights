@@ -1,0 +1,25 @@
+{
+ "sid": "grunert-2020",
+ "short": "Grünert et al., 2020",
+ "access": "abstract (PubMed) and passages of the full text (PMC)",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "CONCLUSION: As L-carnitine supplementation can prevent and mostly reverse clinical symptoms of primary carnitine deficiency, all patients with cardiomyopathy should be investigated for primary carnitine deficiency even if newborn screening results were unremarkable."
+   ]
+  },
+  {
+   "key": "fulltext",
+   "where": "Case report and discussion",
+   "anchor": "Following patient 2’s diagnosis, the whole family was screened. While the two ol",
+   "marks": [
+    "His free carnitine in serum was within the lower limit of the reference range.",
+    "After one month of carnitine treatment, left ventricular systolic function normalised in all six patients",
+    "just 5 days after re-initiating carnitine supplementation"
+   ]
+  }
+ ]
+}

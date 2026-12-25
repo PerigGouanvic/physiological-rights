@@ -1,0 +1,35 @@
+---
+sid: "riviere-2026"
+title: "Scurvy, an enduring mimicker and diagnostic dilemma in adults: A review of the 280 relevant published cases in the twenty-first century"
+short: "Rivière et al., 2026"
+authors:
+  - "Etienne Rivière"
+  - "Amandine Mathé"
+  - "Félix Blaison"
+  - "Claire Tinevez"
+  - "Fabrice Camou"
+  - "Carine Greib"
+  - "Camille Prot-Leurent"
+  - "Jean-François Viallard"
+  - "Estibaliz Lazaro"
+  - "Noémie Gensous"
+container: "Clinical nutrition (Edinburgh, Scotland)"
+year: "2026"
+volume: "59"
+pages: "106601"
+doi: "10.1016/j.clnu.2026.106601"
+pmid: "41759242"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, PubMed, 2026-12-25)"
+verified: "2026-12-25"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "RESULTS: We identified 280 cases of adult scurvy reported from 2000 to 2025."
+    paras:
+      - "BACKGROUND: Scurvy persists as a significant adult medical condition, frequently overlooked due to its mimicry of more common diseases. This review aims to analyse reported adult cases from the twenty-first century to characterize its current epidemiology, clinical presentation, and diagnostic challenges."
+      - "METHODS: A systematic literature review was conducted across PubMed and MEDLINE for the period 2000-2025, including case reports, case series, and observational studies on adult scurvy. Non-informative texts and paediatric cases were excluded. Artificial intelligence (AI) tools were utilized to assist in translating non-English articles and to extract preliminary data from plain text. To ensure data integrity, all AI-generated variables were rigorously manually verified against the original full-text articles to correct any potential errors or hallucinations."
+      - "RESULTS: We identified 280 cases of adult scurvy reported from 2000 to 2025. Predominant clinical features included skin lesions, specifically purpura and corkscrew hairs, alongside anaemia and haemorrhage. Social determinants of health played a critical role; many patients presented with restrictive diets, homelessness, or social isolation-risk factors often overlooked at initial presentation. The clinical picture was frequently obscured by nonspecific symptoms, such as general physical deterioration, rheumatological symptoms or oral manifestations leading to diagnostic delays and extensive, unnecessary investigations for autoimmune or haemostatic disorders."
+      - "CONCLUSION: Despite the varied presentations, early recognition remains crucial for effective management of this misdiagnosed condition mimicking more frequent diseases like autoimmune or haemostatic disorders to prompt rapid and efficacious vitamin C supplementation. Addressing social determinants of health, including poverty, social isolation, and limited access to nutritious food, is essential for preventing and managing scurvy within vulnerable populations."
+---

@@ -1,0 +1,23 @@
+{
+ "sid": "nissen-2012",
+ "short": "Nissen & Wynn, 2012",
+ "access": "abstract (PubMed) and passages of the full text (PMC)",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "From the late 1970s the genre appeared to fall from grace and was marginalized in many medical journals."
+   ]
+  },
+  {
+   "key": "fulltext",
+   "where": "The decline of the case report",
+   "anchor": "In a study of research designs in clinical literature from general medical journ",
+   "marks": [
+    "from 17.4% to 2.4%"
+   ]
+  }
+ ]
+}

@@ -1,8 +1,8 @@
 # Annexe : les thèses oubliées
 
-*Annexe de l'article `_inbox/terra-incognita/terra-incognita.md`. Relevé du 25 décembre 2026 sur archive.org.*
+*Annexe de l'article `_editorials/terra-incognita.md`. Relevé du 25 décembre 2026 sur archive.org.*
 
-**1.** Ce sont 1179 thèses, surtout de médecine et de médecine vétérinaire, sur les vitamines, les carences et les minéraux, numérisées et mises en ligne sur archive.org (identifiants commençant par IA40 ou IA41). Elles sont surtout françaises et allemandes, datées de 1872 à 1989. PubMed n'indexe pas les thèses.
+**1.** Ce sont 1179 thèses, surtout de médecine et de médecine vétérinaire, sur les vitamines, les carences et les minéraux, numérisées et mises en ligne sur archive.org (identifiants commençant par IA40 ou IA41). Elles sont surtout françaises et allemandes, datées de 1872 à 1989. PubMed n'indexe pas les thèses. La version publiée (`resources/terra-incognita/theses.md`, 1077 thèses) écarte 102 titres de physique, de métallurgie et de chimie que ce relevé contient encore.
 
 **2.** Le relevé vient d'une recherche par mots du titre : 1423 résultats, dont 244 écartés par script (doublons, métallurgie, physique). Beaucoup de celles qui restent portent sur la chimie, le dosage ou l'animal. 217 ont dans leur titre un mot de traitement (« thérapeutique », « traitement », « Behandlung », « action de »…). Le classement ci-dessous est fait par script d'après le titre et comporte des erreurs.
 

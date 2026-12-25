@@ -1,0 +1,24 @@
+{
+ "sid": "fatima-2026",
+ "short": "Fatima et al., 2026",
+ "access": "abstract (PubMed) and passages of the full text (PMC)",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Cross-database comparison demonstrated limited concordance, with only 36 genes associated with targeted therapy shared across Metabolic Treatabolome, Treatable ID, and DDIEM, reflecting heterogeneous representation of treatable IEMs across databases."
+   ]
+  },
+  {
+   "key": "fulltext",
+   "where": "Introduction and results",
+   "anchor": "Despite the clinical importance of this distinction, treatment-related informati",
+   "marks": [
+    "may depend on the database consulted",
+    "134 genes in Treatable ID and 266 in Metabolic Treatabolome to 287 in DDIEM"
+   ]
+  }
+ ]
+}

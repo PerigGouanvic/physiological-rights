@@ -1,0 +1,23 @@
+{
+ "sid": "prasad-2013",
+ "short": "Prasad, 2013",
+ "access": "abstract (PubMed) and passages of the full text (PMC)",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Major clinical problems resulting from zinc deficiency in humans include growth retardation; cell-mediated immune dysfunction, and cognitive impairment."
+   ]
+  },
+  {
+   "key": "fulltext",
+   "where": "Acrodermatitis enteropathica",
+   "anchor": "In 1973, Barnes and Moynahan reported a 2-y-old girl with severe acrodermatitis ",
+   "marks": [
+    "When zinc was inadvertently omitted from the child’s regimen, the child suffered a relapse; however, she again completely responded to oral zinc therapy."
+   ]
+  }
+ ]
+}
