@@ -1,0 +1,32 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_definitions/beyond-right-to-food.md",
+  "blob": "e7c61027550d7e98c27626bf797d05c708255fa9",
+  "blocs": [
+   "5838e75a6b30",
+   "3da73cdef69e",
+   "2567909d48ec",
+   "fcb59f60ba2a",
+   "3f7220be46ad",
+   "542ad2586827",
+   "86ef286577e8",
+   "201ec5838623"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/definitions/beyond-right-to-food.md",
+  "blob": "ab734f00e8b1d806de87798e77a606b5dd215604",
+  "blocs": [
+   "632407ed0009",
+   "e277116288ae",
+   "2736a635e19a",
+   "d8bf2b8aa532",
+   "6ed8905aa339",
+   "54e23a050bd8",
+   "f631be8cdfc6",
+   "c00a4fc25422"
+  ]
+ },
+ "motifs": []
+}
