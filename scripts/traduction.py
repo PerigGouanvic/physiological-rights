@@ -218,7 +218,7 @@ def dif(a, b):
     return " ; ".join(s)
 
 
-def comparer(en, fr):
+def comparer(en, fr, original=False):
     """{numéro de bloc: [désaccords]}, et un désaccord de structure s'il y en a un."""
     if len(en) != len(fr) or any(nature(a) != nature(b) for a, b in zip(en[1:], fr[1:])):
         for i, (a, b) in enumerate(zip(en, fr)):
@@ -229,7 +229,7 @@ def comparer(en, fr):
     pb = {}
     for i, (a, b) in enumerate(zip(en, fr)):
         p = []
-        for nom, x, y in (("chiffres", nombres(a, "en"), nombres(b, "fr")),
+        for nom, x, y in (("chiffres", nombres(a, "fr" if original else "en"), nombres(b, "fr")),
                           ("sources", appels(a, "cite"), appels(b, "cite")),
                           ("glossaire", appels(a, "term"), appels(b, "term")),
                           ("liens", liens(a), liens(b))):
@@ -243,7 +243,7 @@ def comparer(en, fr):
         # une référence de liste (auteur, titre, revue ou année) se garde telle quelle
         ref = re.match(r"- .*(\]\(https?://[^)]*\)\.( \*[^*]+\*)?|\*[^*]+\* \(\d{4}\))$", sans[0])
         if sans[0] == sans[1] and len(re.findall(r"[a-z]{2,}", a)) > 3 \
-                and nature(a) != "figure" and not ref:
+                and nature(a) != "figure" and not ref and not original:
             p.append("identique dans les deux langues, à traduire")
         if p:
             pb[i] = p
@@ -276,10 +276,14 @@ def charger(c):
     if not en.exists():
         return None
     ten = en.read_text(encoding="utf-8")
+    # texte né en français, imprimé dans la page anglaise à côté de sa traduction : on ne compare que l'original
+    original = re.search(r'(?s)<div class="lang-content[^>]*data-lang="fr"[^>]*>\n(.*?)\n</div>', ten)
+    if original:
+        ten = re.match(r"---\n.*?\n---\n", ten, re.S).group(0) + original.group(1) + "\n"
     tfr = fr.read_text(encoding="utf-8") if fr.exists() else None
     ben, bfr = blocs(ten), blocs(tfr) if tfr is not None else None
     e = lire_etat(c)
-    r = {"c": c, "en": en, "fr": fr, "ben": ben, "bfr": bfr, "etat": e}
+    r = {"c": c, "en": en, "fr": fr, "ben": ben, "bfr": bfr, "etat": e, "original": bool(original)}
     if e and bfr is not None:
         r["den"] = changes(e["en"]["blocs"], [empreinte(b) for b in ben])
         r["dfr"] = changes(e["fr"]["blocs"], [empreinte(b) for b in bfr])
@@ -406,7 +410,7 @@ def cmd_voir(c):
 
 
 def a_expliquer(r):
-    pb, structure = comparer(r["ben"], r["bfr"])
+    pb, structure = comparer(r["ben"], r["bfr"], r["original"])
     r["durables"] = set(pb)            # un écart de contenu se garde ; un simple décalage, non
     if structure:
         return pb, structure

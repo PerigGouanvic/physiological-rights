@@ -1,0 +1,32 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_resources/international-recommendations.md",
+  "blob": "1a6989857e0956c524a58c6b2501f50b77a97565",
+  "blocs": [
+   "458017df315c",
+   "6fd98e45b861",
+   "ab874d307421",
+   "d4d1032dd6e3",
+   "bfe81bd753fa",
+   "2c6d11572fd4",
+   "117cbafd4aeb",
+   "b7901621ff2f"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/resources/international-recommendations.md",
+  "blob": "b0f836e809fc37a77aeabfb7ce74884fdd8d5fd2",
+  "blocs": [
+   "7211ff445d4e",
+   "b8552ece2ba2",
+   "2c4b9d300eb8",
+   "4eb7e8224b01",
+   "f7f943091c7b",
+   "987c8cad939d",
+   "a82853c9ff8f",
+   "ef1c9a54c08f"
+  ]
+ },
+ "motifs": []
+}

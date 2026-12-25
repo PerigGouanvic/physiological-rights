@@ -1,0 +1,32 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_resources/legal-texts.md",
+  "blob": "17de6d6d3ca361595fc7331d0fa708a434655133",
+  "blocs": [
+   "2971eb82aa99",
+   "4b1cc81f1637",
+   "b314cdf5b510",
+   "023beff03287",
+   "12e70ed2a093",
+   "cbc56d1a95e9",
+   "f58495deaf00",
+   "bda4e45523d8"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/resources/legal-texts.md",
+  "blob": "6dd4a99fba442bd4f447aa1618d63923cbfa8d79",
+  "blocs": [
+   "b283af9c11dd",
+   "fa5521d19c97",
+   "7b842328362f",
+   "7732dfbd42a2",
+   "9bfad98ee815",
+   "835ee957d8df",
+   "b7c98c191a26",
+   "3740e3b6fade"
+  ]
+ },
+ "motifs": []
+}

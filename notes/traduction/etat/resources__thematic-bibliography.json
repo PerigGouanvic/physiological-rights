@@ -1,0 +1,36 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_resources/thematic-bibliography.md",
+  "blob": "5858f190246fa8d1cb50302b8af3da7b39a303ad",
+  "blocs": [
+   "1446e563a913",
+   "982ac1cd3087",
+   "8a54ee73acaa",
+   "2d9df52498c8",
+   "e12c5ef2ee1c",
+   "4103157e380f",
+   "55c6075e1fa9",
+   "0f5d486ac985",
+   "46a297b142e1",
+   "ddd042befdf1"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/resources/thematic-bibliography.md",
+  "blob": "367c2b9783a92fdd6d79953664aa81b4385d0394",
+  "blocs": [
+   "c093265156ec",
+   "7859c3725ff0",
+   "1517f64e5f45",
+   "5d8d711e9a45",
+   "d71beb995610",
+   "807377ffbafd",
+   "31ced4b1331a",
+   "4ca2cf1a3f1d",
+   "8acbb45707ef",
+   "c56ea5e32a5b"
+  ]
+ },
+ "motifs": []
+}

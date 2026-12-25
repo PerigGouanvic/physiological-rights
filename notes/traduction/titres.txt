@@ -175,3 +175,9 @@ glossary/red-cell-folate-levels | Taux de folate érythrocytaire, et le seuil du
 glossary/testosterone-blood-levels | Taux sanguins de testostérone chez l'homme et chez la femme
 glossary/vitamin-d-blood-levels | Les taux sanguins de vitamine D, des Massaï à la clinique
 glossary/vitamin-e-blood-levels | Taux sanguins de vitamine E, des Samburu aux gens qui prennent des suppléments
+currents/christiane-druml | Christiane Druml
+currents/council-of-europe-resap-2003-3 | Résolution ResAP(2003)3 du Conseil de l'Europe sur l'alimentation et les soins nutritionnels dans les hôpitaux
+currents/diana-cardenas | Diana Cárdenas
+currents/emily-ho | Emily Ho
+currents/tlaleng-mofokeng | Tlaleng Mofokeng
+currents/vienna-declaration-nutritional-care | Déclaration de Vienne sur le droit humain aux soins nutritionnels (2022)

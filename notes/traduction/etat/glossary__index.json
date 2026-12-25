@@ -1,0 +1,26 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "glossary/index.md",
+  "blob": "a16ff35f2d7dc96df0d94bb07d65148c02ed1b85",
+  "blocs": [
+   "b902df9c9555",
+   "d76a58bcd564",
+   "c6e0ee0f6a16",
+   "208f0a2038e3",
+   "af36ee252e1b"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/index.md",
+  "blob": "280510365aa730acb75b59a3d5ad1b51c0ff421e",
+  "blocs": [
+   "22a5e91c1802",
+   "c9ececbd750e",
+   "244c2c42e0dd",
+   "25e73ebd5718",
+   "9a37bc4f9858"
+  ]
+ },
+ "motifs": []
+}
