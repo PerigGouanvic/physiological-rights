@@ -3,7 +3,7 @@ title: "Vitamin D blood levels, from the Maasai to the clinic"
 kicker: "Reference table"
 units: ["nmol/L", "ng/mL", "nmol/liter", "microg/L", "nmol"]
 short: "The blood test for vitamin D measures 25-hydroxyvitamin D. Results come in two units: nanomoles per litre (nmol/L) and nanograms per millilitre (ng/mL). To convert, multiply ng/mL by 2.5. This entry puts the levels measured in the studies cited on this resource on one scale, then lists what each threshold stands for."
-names: ["25-hydroxyvitamin D", "25(OH)D", "25-OH-D", "25-OH-vitamin D", "vitamin D"]
+names: ["25-hydroxyvitamin D", "25(OH)D", "25-OH-D", "25-OH-vitamin D", "vitamin D", "25-hydroxyvitamine D", "25-OH-vitamine D", "vitamine D"]
 scale: {max: 200, step: 50, dec: 0, unit: "nmol/L", unit2: "ng/mL", per: 2.5, dec2: 0}
 groups:
   - name: "Outdoor life near the equator"

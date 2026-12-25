@@ -461,6 +461,16 @@ def cmd_valider(c, motifs):
     return 0
 
 
+def titres():
+    f = ETAT.parent / "titres.txt"
+    lignes = f.read_text(encoding="utf-8").split("\n") if f.exists() else []
+    return dict(tuple(x.strip() for x in l.split(" | ", 1)) for l in lignes if " | " in l and l[0] != "#")
+
+
+def guillemets(texte):
+    return '"' + texte.replace('"', '\\"') + '"'
+
+
 def nouveau_en_anglais(c, en, fr, url):
     """La page est née en français : préparer l'anglais, et le lien entre les deux."""
     texte = fr.read_text(encoding="utf-8")
@@ -497,7 +507,14 @@ def cmd_nouveau(c):
         return 0
     tete, corps = entete(en.read_text(encoding="utf-8"))
     lignes = ["---", "lang: fr", f"permalink: /fr{url}", f"en_url: {url}", "published: false"]
+    noms = titres()
     for k, v in tete.items():
+        if k == "title" and c in noms:
+            v = guillemets(noms[c])
+        if k == "related":
+            v = re.sub(r"(?m)^- title: .*\n(\s+url: /(\S+?)/)\s*$",
+                       lambda m: f"- title: {guillemets(noms[m.group(2)])}\n{m.group(1)}"
+                       if m.group(2) in noms else m.group(0), v)
         if k not in ("lang", "permalink", "en_url", "published"):
             lignes.append(f"{k}:" + (v if not v or v[0] == "\n" else " " + v))
     lignes.append("---")

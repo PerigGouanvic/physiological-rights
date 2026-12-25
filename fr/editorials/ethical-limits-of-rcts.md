@@ -2,7 +2,6 @@
 lang: fr
 permalink: /fr/editorials/ethical-limits-of-rcts/
 en_url: /editorials/ethical-limits-of-rcts/
-published: false
 description: Pourquoi le groupe placebo et l'attente d'essais concluants ne tiennent pas
   devant le Code de Nuremberg, le paragraphe 33 de la Déclaration d'Helsinki, les obligations
   fondamentales de l'Observation générale no 14 et le principe de précaution, quand le déficit
@@ -10,13 +9,13 @@ description: Pourquoi le groupe placebo et l'attente d'essais concluants ne tien
 last_revised: décembre 2026
 layout: default
 related:
-- title: Rights-Based Medicine vs Evidence-Based Medicine
+- title: "Médecine fondée sur les droits, médecine fondée sur les données probantes"
   url: /definitions/rights-based-vs-evidence-based/
-- title: Deficiency as a Rights Violation
+- title: "La carence, violation de droit"
   url: /editorials/deficiency-as-rights-violation/
-- title: A Litigation Brief for Physiological Rights
+- title: "Un mémoire pour plaider les droits physiologiques"
   url: /definitions/a-litigation-brief/
-- title: The Instruments Already Exist
+- title: "Les instruments existent déjà"
   url: /definitions/the-instruments-already-exist/
 status: published
 title: Les limites éthiques des essais contrôlés randomisés
@@ -42,4 +41,4 @@ Le droit à la santé, que le Pacte international relatif aux droits économique
 
 Hors de la médecine, des preuves incomplètes ne sont pas, en général, acceptées comme une raison pour que les pouvoirs publics ne fassent rien. Le droit international de l'environnement le dit au principe 15 de la Déclaration de Rio (1992), selon lequel, « en cas de risque de dommages graves ou irréversibles, l'absence de certitude scientifique absolue ne doit pas servir de prétexte pour remettre à plus tard l'adoption de mesures effectives »{% include cite.html id="rio-1992" ex="p15" %}. Le droit de l'Union européenne, par exemple, nomme le principe de précaution à l'article 191 du Traité sur le fonctionnement de l'Union européenne, qui en fait l'un des fondements de la politique de l'Union dans le domaine de l'environnement{% include cite.html id="tfeu-191" ex="p2" %}. La jurisprudence européenne l'a étendu à la santé publique, d'abord dans les arrêts de 1998 sur l'embargo frappant la viande bovine britannique pendant la crise de la vache folle, selon lesquels les institutions « peuvent prendre des mesures de protection sans avoir à attendre que la réalité et la gravité de ces risques soient pleinement démontrées »{% include cite.html id="ecj-c180-96" ex="p99" %}, puis à la sécurité des médicaments, dans l'arrêt Artegodan de 2002 sur les anorexigènes{% include cite.html id="artegodan-2002" ex="p183,p184" %}. Sa logique se transpose aux déficits physiologiques, puisque, lorsque le tort causé par l'inaction est documenté et que le substrat correcteur est sûr et disponible, la balance penche du côté de l'action plutôt que de l'attente. Un juriste objectera que ce principe a été conçu pour restreindre un produit à risque, et non pour obliger qui que ce soit à fournir un substrat, et l'objection est juste jusqu'à un certain point. Ce qui se transpose n'est pas le sens de la mesure, mais sa règle de preuve : dans les deux cas, l'absence de certitude complète n'est pas une raison de laisser en place un tort documenté.
 
-Lus ensemble, le Code de Nuremberg, le paragraphe 33 de la Déclaration d'Helsinki, les obligations fondamentales de l'Observation générale no 14 et le principe de précaution dessinent une architecture doctrinale dans laquelle priver quelqu'un d'un substrat correcteur dont l'efficacité est connue, que ce soit dans un essai ou dans la pratique courante, ne peut pas se justifier par l'attente de preuves supplémentaires. Ce que la médecine fondée sur les données probantes présente comme de la prudence scientifique se lit, depuis cette architecture, comme un manquement à agir en fonction de ce qu'on sait déjà. Voir [The Instruments Already Exist](/definitions/the-instruments-already-exist/) pour une lecture plus complète de l'Observation générale no 14 et des précédents d'opérationnalisation en droit international de la santé, et [A Litigation Brief](/definitions/a-litigation-brief/) pour le cadre d'analyse qu'un juriste utiliserait pour faire valoir ces instruments dans un cas précis.
+Lus ensemble, le Code de Nuremberg, le paragraphe 33 de la Déclaration d'Helsinki, les obligations fondamentales de l'Observation générale no 14 et le principe de précaution dessinent une architecture doctrinale dans laquelle priver quelqu'un d'un substrat correcteur dont l'efficacité est connue, que ce soit dans un essai ou dans la pratique courante, ne peut pas se justifier par l'attente de preuves supplémentaires. Ce que la médecine fondée sur les données probantes présente comme de la prudence scientifique se lit, depuis cette architecture, comme un manquement à agir en fonction de ce qu'on sait déjà. Voir [Les instruments existent déjà](/definitions/the-instruments-already-exist/) pour une lecture plus complète de l'Observation générale no 14 et des précédents d'opérationnalisation en droit international de la santé, et [Un mémoire pour plaider les droits physiologiques](/definitions/a-litigation-brief/) pour le cadre d'analyse qu'un juriste utiliserait pour faire valoir ces instruments dans un cas précis.

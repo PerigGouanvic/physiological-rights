@@ -3,7 +3,7 @@ title: "Homocysteine blood levels, by sex, diet and vitamin status"
 kicker: "Reference table"
 short: "The test measures total homocysteine in plasma or serum, an amino acid that accumulates when folate, vitamin B12, vitamin B6 or riboflavin falls short, among other causes. Results come in micromoles per litre (µmol/L). Here, unlike in most vitamin tables, a higher value is the one that raises questions. This entry places the levels measured in different groups on one scale and lists what each threshold stands for."
 units: ["µmol/L"]
-names: ["homocysteine", "tHcy", "Hcy", "hyperhomocysteinaemia", "hyperhomocysteinemia"]
+names: ["homocysteine", "tHcy", "Hcy", "hyperhomocysteinaemia", "hyperhomocysteinemia", "homocystéine", "hyperhomocystéinémie"]
 scale: {max: 40, step: 10, dec: 0, unit: "µmol/L"}
 groups:
   - name: "Age, sex and region"

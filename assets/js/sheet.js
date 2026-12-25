@@ -23,6 +23,15 @@
     return cache[url];
   }
 
+  var FR = document.documentElement.lang === 'fr';
+  var T = FR ? {
+    close: 'Fermer', glossary: 'Glossaire', loading: 'Chargement…',
+    failed: "Cette entrée n'a pas pu être chargée.", open: "L'ouvrir"
+  } : {
+    close: 'Close', glossary: 'Glossary', loading: 'Loading…',
+    failed: 'This entry could not be loaded.', open: 'Open it'
+  };
+
   var dlg = null, body = null, label = null, opener = null;
   function ensureDialog() {
     if (dlg) return;
@@ -31,7 +40,7 @@
     dlg.setAttribute('aria-labelledby', 'sheet-dialog-title');
     dlg.innerHTML =
       '<div class="cd-bar"><span class="cd-num" id="sheet-dialog-title"></span>' +
-      '<button type="button" class="cd-close" aria-label="Close">×</button></div>' +
+      '<button type="button" class="cd-close" aria-label="' + T.close + '">×</button></div>' +
       '<div class="cd-body"></div>';
     document.body.appendChild(dlg);
     body = dlg.querySelector('.cd-body');
@@ -54,8 +63,8 @@
   function openTerm(link) {
     opener = link;
     var url = link.href.split('#')[0];
-    show('Glossary');
-    body.innerHTML = '<p class="cd-loading">Loading…</p>';
+    show(T.glossary);
+    body.innerHTML = '<p class="cd-loading">' + T.loading + '</p>';
     load(url).then(function (card) {
       var c = card.cloneNode(true);
       var h = c.querySelector('h1');
@@ -66,7 +75,7 @@
       body.appendChild(c);
       body.scrollTop = 0;
     }, function () {
-      body.innerHTML = '<p class="cd-loading">This entry could not be loaded. <a href="' + url + '">Open it</a>.</p>';
+      body.innerHTML = '<p class="cd-loading">' + T.failed + ' <a href="' + url + '">' + T.open + '</a>.</p>';
     });
   }
 
@@ -118,7 +127,9 @@
     // Markers measured in the same units that have no table of their own.
     var OTHER = ['methylmalonic acid', 'glucose', 'cholesterol', 'LDL', 'triglycerides', 'T3', 'T4', 'TSH', 'zinc', 'copper',
       'sodium', 'calcium', 'lithium', 'glutathione', 'Q10', 'selenium', 'retinol', 'vitamin C', 'vitamin A', 'vitamin K', 'haemoglobin',
-      'hemoglobin', 'insulin', 'creatinine', 'oestradiol', 'estradiol', 'cortisol', 'DHEA', 'choline', 'PLP', 'thiamine'];
+      'hemoglobin', 'insulin', 'creatinine', 'oestradiol', 'estradiol', 'cortisol', 'DHEA', 'choline', 'PLP', 'thiamine',
+      'acide méthylmalonique', 'glycémie', 'cholestérol', 'triglycérides', 'cuivre', 'sélénium', 'rétinol', 'vitamine C', 'vitamine A',
+      'vitamine K', 'hémoglobine', 'insuline', 'créatinine', 'œstradiol'];
     var names = [];
     entries.forEach(function (e) { (e.names || []).forEach(function (n) { names.push([n, e]); }); });
     OTHER.forEach(function (n) {

@@ -3,7 +3,7 @@ title: "Potassium blood levels, at rest, in exercise and in the tube"
 kicker: "Reference table"
 units: ["mmol/L", "mEq/L", "mmol per litre", "mmol per liter"]
 short: "The usual blood test for potassium measures the potassium dissolved in serum or plasma, the liquid part of the blood. Results come in millimoles per litre (mmol/L) or milliequivalents per litre (mEq/L), which give the same number. About 98% of the body's potassium is inside cells and is not measured by this test."
-names: ["serum potassium", "plasma potassium", "serum K", "hypokalemia", "hypokalaemia", "hyperkalaemia", "hyperkalemia", "potassium"]
+names: ["serum potassium", "plasma potassium", "serum K", "hypokalemia", "hypokalaemia", "hyperkalaemia", "hyperkalemia", "potassium", "potassium sérique", "potassium plasmatique", "kaliémie", "hypokaliémie", "hyperkaliémie"]
 scale: {max: 6, step: 1, dec: 0, unit: "mmol/L"}
 groups:
   - name: "General populations"

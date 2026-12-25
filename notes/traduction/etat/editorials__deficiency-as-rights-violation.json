@@ -1,0 +1,59 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_editorials/deficiency-as-rights-violation.md",
+  "blob": "b33ae08dc600052cf30ad10a21be37d90cff58a6",
+  "blocs": [
+   "e91f31af6de7",
+   "d3b2bd935450",
+   "bbe5ac7fc121",
+   "9c57d5eb851f",
+   "fe9663a05abf",
+   "840d5c178777",
+   "a10458ea3120",
+   "ed74e99852ee",
+   "55551d3e8cd7",
+   "ae9a025a6bdd",
+   "a3b98579a436",
+   "7475b9611958",
+   "7093891882bd"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/editorials/deficiency-as-rights-violation.md",
+  "blob": "b51d5869f7796682d3a815237b15b1432c5f7ffe",
+  "blocs": [
+   "31b27e813eb5",
+   "7f8de8e91d1b",
+   "e463e21df9e3",
+   "e20c70cce645",
+   "e546c2745c48",
+   "9388bf5d7ce5",
+   "5ad75167e939",
+   "69822b587bef",
+   "a1f22e23e4e9",
+   "a401c4c6e65f",
+   "4bf2ae7ac1cb",
+   "db7f209a3efc",
+   "0e4166b6835b"
+  ]
+ },
+ "motifs": [
+  {
+   "bloc_en": "9c57d5eb851f",
+   "bloc_fr": "e20c70cce645",
+   "ecart": [
+    "chiffres, en français seulement : 20"
+   ],
+   "raison": "20 cases : chiffre de l'original français"
+  },
+  {
+   "bloc_en": "7093891882bd",
+   "bloc_fr": "0e4166b6835b",
+   "ecart": [
+    "chiffres, en anglais seulement : 20"
+   ],
+   "raison": "note propre à chaque langue"
+  }
+ ]
+}

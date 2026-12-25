@@ -3,7 +3,7 @@ title: "Red-cell folate levels, and the neural tube threshold"
 kicker: "Reference table"
 short: "Red-cell folate measures the folate held inside red blood cells. Results come in nanomoles per litre of red cells (nmol/L) or nanograms per millilitre (ng/mL); multiply ng/mL by 2.266 to get nmol/L. This entry places the levels measured in different groups on one scale and lists what each threshold stands for. Folate in serum is a different test, with much lower values and a table of its own."
 units: ["nmol/L", "ng/mL"]
-names: ["red-cell folate", "red cell folate", "red blood cell folate", "red-blood-cell folate", "RBC folate", "erythrocyte folate"]
+names: ["red-cell folate", "red cell folate", "red blood cell folate", "red-blood-cell folate", "RBC folate", "erythrocyte folate", "folate érythrocytaire", "folates érythrocytaires"]
 scale: {max: 2000, step: 500, dec: 0, unit: "nmol/L", unit2: "ng/mL", per: 2.266, dec2: 0}
 groups:
   - name: "Folic acid added to food"

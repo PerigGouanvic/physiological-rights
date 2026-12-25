@@ -14,7 +14,7 @@ Les décisions de révision du site passent par **`notes/revision/QUESTIONNAIRE.
 
 ## Traduction : les deux langues avancent ensemble
 
-Le site existe en anglais, et en français sous `fr/`. **Tout changement dans une page qui a sa version dans l'autre langue se porte dans l'autre au cours de la même séance et dans le même commit.** Avant de toucher aux pages du site, lancer `python3 scripts/traduction.py` : il liste les écarts, y compris ceux faits à la main sur GitHub. Après, `python3 scripts/traduction.py valider <page>`. Règles, lexique et suite : **`notes/traduction/PROTOCOLE.md`**. Une page pas encore traduite ne bloque rien. **Perig écrit et restructure ses arguments surtout en français** (25 décembre 2026) : une page peut naître en français, et l'anglais suit (parties 2 et 2 bis du protocole).
+Le site existe en anglais, et en français sous `fr/`. **Tout changement dans une page qui a sa version dans l'autre langue se porte dans l'autre au cours de la même séance et dans le même commit.** Avant de toucher aux pages du site, lancer `python3 scripts/traduction.py` : il liste les écarts, y compris ceux faits à la main sur GitHub. Après, `python3 scripts/traduction.py valider <page>`. Règles, lexique et suite : **`notes/traduction/PROTOCOLE.md`**. Une page pas encore traduite ne bloque rien. **Les deux langues sont deux points de départ valables** (Perig, 25 décembre 2026) : une page peut naître dans l'une ou l'autre, et l'autre suit. Claude publie les pages françaises sans attendre une relecture. But en cours : tout le site en français, dans l'ordre de lecture, pour que Perig puisse le relire en entier.
 
 ## Lancement des vidéos
 

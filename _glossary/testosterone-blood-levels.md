@@ -3,7 +3,7 @@ title: "Testosterone blood levels in men and women"
 kicker: "Reference table"
 units: ["nmol/L", "ng/dL", "nmol per liter", "nmol per litre", "ng per deciliter"]
 short: "The usual blood test for testosterone measures total testosterone: the part bound to proteins and the small free part together. Results come in nanomoles per litre (nmol/L) or nanograms per decilitre (ng/dL); 10 nmol/L is 288 ng/dL. This entry places total testosterone on one scale. It does not cover free testosterone, which has its own units."
-names: ["total testosterone", "serum testosterone", "testosterone"]
+names: ["total testosterone", "serum testosterone", "testosterone", "testostérone totale", "testostérone sérique", "testostérone"]
 scale: {max: 40, step: 10, dec: 0, unit: "nmol/L", unit2: "ng/dL", per: 0.0347, dec2: 0}
 groups:
   - name: "Men"

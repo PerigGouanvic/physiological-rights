@@ -4,7 +4,7 @@
 
 ## 1. Le principe
 
-1. **Aucune des deux langues n'est l'original.** Une correction peut naître en français ou en anglais. En pratique, elle naîtra surtout en français : le site a été écrit en anglais parce que ses lecteurs sont surtout anglophones, mais c'est en français que Perig écrit avec sa propre voix et corrige le plus facilement la structure de ses arguments (Perig, 25 décembre 2026).
+1. **Aucune des deux langues n'est l'original.** L'anglais et le français sont deux points de départ valables, pour une page comme pour une correction. Il n'y a pas de politique linguistique pour la création (Perig, 25 décembre 2026).
 2. **Une page traduite ne prend jamais de retard.** Un changement dans une langue se porte dans l'autre au cours de la même séance, et dans le même commit.
 3. **Une page pas encore traduite ne bloque rien.** On la traduit quand son tour vient, dans l'état où elle est.
 4. **Les deux pages se répondent bloc par bloc** : un paragraphe, un intertitre, une puce, une ligne de tableau ou une figure en face de l'autre. À l'intérieur d'un paragraphe, les phrases sont libres : on peut en fondre, en couper, en changer l'ordre.
@@ -27,12 +27,12 @@ L'outil est `scripts/traduction.py`. Il ne demande rien à installer. `<page>` s
    - 7b. La page existe en français : il prépare l'anglaise, non publiée.
    - 7c. Elle n'existe dans aucune langue : il ouvre une page française vide. L'adresse reste en anglais, elle est commune aux deux langues.
 
-## 2 bis. Quand Perig retravaille un argument en français
+## 2 bis. Quand une page est restructurée dans une langue
 
-1. **Le français bouge librement** : paragraphes déplacés, fondus, coupés, ajoutés. La correspondance bloc par bloc se rétablit après, pas pendant. Ne pas l'interrompre avec l'anglais.
-2. **Quand la structure tient**, refaire la même en anglais. `voir` dit quels blocs ont été déplacés : les déplacer aussi, sans les retraduire, pour garder l'anglais déjà revu.
-3. **Relire l'anglais en entier** après une restructuration, pas seulement les blocs touchés : les transitions (« this », « the same », « as above ») cassent quand l'ordre change.
-4. **L'anglais suit la pensée, pas la phrase.** Il doit se lire comme écrit en anglais (`notes/revision/guide-revision.md`).
+1. **La page bouge librement** : paragraphes déplacés, fondus, coupés, ajoutés. La correspondance bloc par bloc se rétablit après, pas pendant.
+2. **Quand la structure tient**, refaire la même dans l'autre langue. `voir` dit quels blocs ont été déplacés : les déplacer aussi, sans les retraduire, pour garder le texte déjà revu.
+3. **Relire l'autre page en entier** après une restructuration, pas seulement les blocs touchés : les transitions (« this », « as above », « de même », « ci-dessus ») cassent quand l'ordre change.
+4. **Chaque langue suit la pensée, pas la phrase de l'autre.** La page doit se lire comme écrite dans sa langue (`notes/revision/guide-revision.md`).
 
 Dans une correction en série sur tout le site, porter les blocs touchés des pages traduites avant de passer au lot suivant.
 
@@ -60,12 +60,17 @@ Dans une correction en série sur tout le site, porter les blocs touchés des pa
 
 ## 6. État et suite
 
-1. **Page d'essai** : *Les limites éthiques des essais contrôlés randomisés*, remise d'accord avec l'anglais du 25 décembre. Elle est dans `fr/editorials/`, avec `published: false`. Perig ne l'a pas relue.
-2. **Ordre des pages** : commencer par celles dont Perig veut retravailler l'argument, puisque le français sert à cela. À défaut, **premier lot proposé** : *Rights-Based Medicine*, *Deficiency, Function by Function*, *God Does Not Fund Research*, *The Tragedy of Diagnosis* (français du 27 novembre dans le journal, à remettre à jour), *The Textbook Body*. *Deficiency as a Rights Violation* suit, avec sa version de `_audit/archive/`.
-3. **Avant la première publication** : le cadre de la page en français (menu, « On this page », tiroirs de source et de glossaire), et une page d'accueil française.
-4. **Plus tard** : les entrées de glossaire en français, et les noms français des marqueurs dans les tableaux de concentration (`names:`), nécessaires aux pages qui en citent plusieurs.
+1. **But** : tout le site en français. Perig a constaté que ce qui bloquait la relecture intégrale de son site, c'était l'absence de traduction (25 décembre 2026).
+2. **Ordre** : celui de la lecture. L'accueil, *Par où commencer*, les pages de ses parcours, puis les fiches de droits, les critiques et les éditoriaux restants, les médicaments, *Le saviez-vous*, la FAQ, les pages de liste, le glossaire. On ne commence pas par les pages « à problème ».
+3. **Publication** : au fur et à mesure, sans relecture préalable et sans mention « pas encore relue » (tranché par Perig le 25 décembre 2026). Ce que Perig corrige ensuite se porte dans l'autre langue.
+4. **Le cadre** (menus, tiroirs, recherche) est en français depuis le 25 décembre : ses mots sont dans `_data/ui.yml`. Sur une page française, un lien vers une page pas encore traduite porte la marque « (en) », qui disparaît d'elle-même quand la page française est publiée.
+5. **Titres** : `notes/traduction/titres.txt` fixe le titre français de chaque page avant sa traduction, pour que les renvois ne changent pas.
+6. **Retenue** : *La carence, violation de droit* est traduite mais non publiée, en attendant la décision 116 de `notes/revision/A-DECIDER.md` (une phrase attribuée à une personne réelle, à vérifier).
+7. **Plus tard** : les entrées de glossaire en français.
+8. **Textes officiels français** : les Observations générales sont dans la bibliothèque numérique de l'ONU (no 12 : https://digitallibrary.un.org/record/1491194 ; no 14 : https://digitallibrary.un.org/record/425041, fichiers en -FR.pdf). Vérifier chaque citation mot pour mot, la mémoire se trompe.
+
+Pour savoir où on en est : `python3 scripts/traduction.py`.
 
 ## 7. À trancher par Perig
 
-1. Publier les pages françaises au fur et à mesure avec la mention « traduction pas encore relue », ou attendre sa lecture pour chacune ? Avis de Claude, changé le 25 décembre : attendre. Le français est la langue où la voix de Perig s'entend, une version qu'il n'a pas relue ne devrait pas y parler à sa place.
-2. Une tâche programmée qui lance l'outil chaque jour et porte les écarts, pour les changements faits à la main entre deux séances ?
+1. Une tâche programmée qui lance l'outil chaque jour et porte les écarts, pour les changements faits à la main entre deux séances ?

@@ -3,7 +3,7 @@ title: "Ferritin blood levels, from teenage girls to Inuit hunters"
 kicker: "Reference table"
 units: ["µg/L", "ng/mL", "ug/L", "mcg/L", "micrograms/l", "microg/l", "nanograms per milliliter"]
 short: "The blood test for ferritin measures the small amount of this iron-storing protein that circulates in the blood. Results come in micrograms per litre (µg/L) or nanograms per millilitre (ng/mL), which give the same number. This entry puts levels measured in different groups on one scale, then lists what each threshold stands for."
-names: ["serum ferritin", "ferritin"]
+names: ["serum ferritin", "ferritin", "ferritine sérique", "ferritine"]
 scale: {max: 250, step: 50, dec: 0, unit: "µg/L"}
 groups:
   - name: "Men and women in general populations"

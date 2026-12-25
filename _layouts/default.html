@@ -5,7 +5,93 @@ the links below switch to the French page as soon as one is published.
 {%- endcomment -%}
 {%- assign fr_pages = site.pages | where_exp: "p", "p.en_url" -%}
 {%- assign fr_page = fr_pages | where: "en_url", page.url | first -%}
+{%- assign t = site.data.ui[page.lang] | default: site.data.ui.en -%}
 {%- assign body = content -%}
+{%- capture frame_header -%}
+<header>
+    <div class="header-inner">
+        <a class="nav-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <nav class="main-navigation" id="main-navigation" aria-label="{{ t.main_nav }}">
+            <ul class="main-nav">
+                <li><a href="{{ '/' | relative_url }}">{{ t.home }}</a></li>
+                <li><a href="{{ '/where-to-start/' | relative_url }}">{{ t.start }}</a></li>
+                <li><a href="{{ '/rights/' | relative_url }}">{{ t.rights }}</a></li>
+                <li><a href="{{ '/drugs/' | relative_url }}">{{ t.drugs }}</a></li>
+                <li><a href="{{ '/editorials/' | relative_url }}">{{ t.editorials }}</a></li>
+                <li><a href="{{ '/currents/' | relative_url }}">{{ t.currents }}</a></li>
+                <li><a href="{{ '/neighbours/' | relative_url }}">{{ t.neighbours }}</a></li>
+                <li><a href="{{ '/did-you-know/' | relative_url }}">{{ t.did_you_know }}</a></li>
+                <li class="has-dropdown">
+                    <a href="#" class="dropdown-toggle" aria-haspopup="true">{{ t.framework }}</a>
+                    <ul class="dropdown">
+                        <li><a href="{{ '/definitions/' | relative_url }}">{{ t.definitions }}</a></li>
+                        <li><a href="{{ '/critique/' | relative_url }}">{{ t.critique }}</a></li>
+                        <li><a href="{{ '/fr/repliques/' | relative_url }}" lang="fr">{{ t.repliques }}</a></li>
+                        <li><a href="{{ '/reports/' | relative_url }}">{{ t.reports }}</a></li>
+                    </ul>
+                </li>
+                <li><a href="{{ '/resources/' | relative_url }}">{{ t.resources }}</a></li>
+                <li><a href="{{ '/faq/' | relative_url }}">{{ t.faq }}</a></li>
+                <li><a href="{{ '/about/' | relative_url }}">{{ t.about }}</a></li>
+            </ul>
+        </nav>
+        <div class="nav-search" role="search">
+            <button class="nav-search-toggle" id="nav-search-toggle" aria-label="{{ t.search }}" aria-expanded="false" aria-controls="nav-search-panel">
+                <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false">
+                    <circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                    <line x1="12.7" y1="12.7" x2="17" y2="17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+                <span class="nav-search-label">{{ t.search }}</span>
+            </button>
+            <div class="nav-search-panel" id="nav-search-panel" hidden>
+                <input type="search" class="nav-search-input" id="nav-search-input" placeholder="{{ t.search_resource }}…" autocomplete="off" aria-label="{{ t.search_resource }}">
+                <div class="nav-search-results" id="nav-search-results" role="listbox" aria-label="{{ t.search_results }}"></div>
+                <div class="nav-search-status" id="nav-search-status" aria-live="polite"></div>
+            </div>
+        </div>
+        {% comment %} Absolute address, so the switch to French pages above leaves it alone. {% endcomment %}
+        {% if fr_page %}<a class="nav-lang" href="{{ fr_page.url | absolute_url }}" hreflang="fr" lang="fr" aria-label="Lire cette page en français">FR</a>{% elsif page.en_url %}<a class="nav-lang" href="{{ page.en_url | absolute_url }}" hreflang="en" lang="en" aria-label="Read this page in English">EN</a>{% endif %}
+        <button class="mobile-menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="main-navigation">
+            <span></span><span></span><span></span>
+        </button>
+        <a class="nav-github" href="https://github.com/PerigGouanvic/physiological-rights" target="_blank" rel="noopener">✎ GitHub</a>
+    </div>
+</header>
+{%- endcapture -%}
+{%- capture frame_crumb -%}
+    <nav class="breadcrumb" aria-label="{{ t.breadcrumb }}">
+        <ol>
+            <li><a href="{{ '/' | relative_url }}">{{ t.home }}</a></li>
+            {% assign url_parts = page.url | split: '/' | where_exp: "item", "item != ''" %}
+            {% assign breadcrumb_path = "" %}
+            {% for part in url_parts %}
+                {% if part == 'fr' %}{% continue %}{% endif %}
+                {% if part == 'repliques' %}{% assign breadcrumb_path = '/fr' %}{% endif %}
+                {% assign breadcrumb_path = breadcrumb_path | append: '/' | append: part %}
+                {% if forloop.last and page.title %}
+                    <li aria-current="page">{{ page.title }}</li>
+                {% else %}
+                    {% case part %}
+                        {% when 'definitions' %}{% assign section_title = t.definitions %}
+                        {% when 'critique' %}{% assign section_title = t.critique %}
+                        {% when 'reports' %}{% assign section_title = t.reports %}
+                        {% when 'editorials' %}{% assign section_title = t.editorials %}
+                        {% when 'rights' %}{% assign section_title = t.rights %}
+                        {% when 'drugs' %}{% assign section_title = t.drugs %}
+                        {% when 'resources' %}{% assign section_title = t.resources %}
+                        {% when 'currents' %}{% assign section_title = t.currents %}
+                        {% when 'did-you-know' %}{% assign section_title = t.did_you_know %}
+                        {% when 'faq' %}{% assign section_title = t.faq %}
+                        {% when 'about' %}{% assign section_title = t.about %}
+                        {% when 'repliques' %}{% assign section_title = 'Répliques' %}
+                        {% else %}{% assign section_title = part | replace: '-', ' ' | capitalize %}
+                    {% endcase %}
+                    <li>{% if part == 'legal' or part == 'sources' %}{{ section_title }}{% else %}<a href="{{ breadcrumb_path | relative_url }}{% if page.lang == 'fr' %}/{% endif %}">{{ section_title }}</a>{% endif %}</li>
+                {% endif %}
+            {% endfor %}
+        </ol>
+    </nav>
+{%- endcapture -%}
 {%- if page.lang == 'fr' -%}
 {%- for p in fr_pages -%}
 {%- assign p_en = p.en_url | relative_url -%}
@@ -13,8 +99,13 @@ the links below switch to the French page as soon as one is published.
 {%- capture a1 -%}href="{{ p_en }}"{%- endcapture -%}{%- capture b1 -%}href="{{ p_fr }}"{%- endcapture -%}
 {%- capture a2 -%}href="{{ p_en }}#{%- endcapture -%}{%- capture b2 -%}href="{{ p_fr }}#{%- endcapture -%}
 {%- assign body = body | replace: a1, b1 | replace: a2, b2 -%}
+{%- assign frame_header = frame_header | replace: a1, b1 -%}
+{%- assign frame_crumb = frame_crumb | replace: a1, b1 -%}
+{%- if p.en_url == '/about/' %}{% assign about_url = p.url %}{% endif -%}
 {%- endfor -%}
 {%- endif -%}
+{%- assign about_url = about_url | default: '/about/' -%}
+{%- assign is_home = false -%}{%- if page.url == '/' or page.en_url == '/' -%}{%- assign is_home = true -%}{%- endif -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: site.lang }}">
 <head>
@@ -79,59 +170,13 @@ the links below switch to the French page as soon as one is published.
 
 <!-- DRAFT BANNER -->
 <div class="draft-banner">
-    ✏ Working draft — Work in progress — <a href="{{ '/about/' | relative_url }}">Learn more</a>
+    ✏ {{ t.draft }} <a href="{{ about_url | relative_url }}">{{ t.learn_more }}</a>
 </div>
 
 <!-- HEADER / NAV -->
-<header>
-    <div class="header-inner">
-        <a class="nav-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-        <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
-            <ul class="main-nav">
-                <li><a href="{{ '/' | relative_url }}">Home</a></li>
-                <li><a href="{{ '/where-to-start/' | relative_url }}">Start here</a></li>
-                <li><a href="{{ '/rights/' | relative_url }}">Rights</a></li>
-                <li><a href="{{ '/drugs/' | relative_url }}">Drugs</a></li>
-                <li><a href="{{ '/editorials/' | relative_url }}">Editorials</a></li>
-                <li><a href="{{ '/currents/' | relative_url }}">Currents</a></li>
-                <li><a href="{{ '/neighbours/' | relative_url }}">Neighbours</a></li>
-                <li><a href="{{ '/did-you-know/' | relative_url }}">Did you know…</a></li>
-                <li class="has-dropdown">
-                    <a href="#" class="dropdown-toggle" aria-haspopup="true">Framework</a>
-                    <ul class="dropdown">
-                        <li><a href="{{ '/definitions/' | relative_url }}">Definitions</a></li>
-                        <li><a href="{{ '/critique/' | relative_url }}">Critique</a></li>
-                        <li><a href="{{ '/fr/repliques/' | relative_url }}" lang="fr">Répliques (FR)</a></li>
-                        <li><a href="{{ '/reports/' | relative_url }}">Case reports</a></li>
-                    </ul>
-                </li>
-                <li><a href="{{ '/resources/' | relative_url }}">Resources</a></li>
-                <li><a href="{{ '/faq/' | relative_url }}">FAQ</a></li>
-                <li><a href="{{ '/about/' | relative_url }}">About</a></li>
-            </ul>
-        </nav>
-        <div class="nav-search" role="search">
-            <button class="nav-search-toggle" id="nav-search-toggle" aria-label="Search" aria-expanded="false" aria-controls="nav-search-panel">
-                <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false">
-                    <circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
-                    <line x1="12.7" y1="12.7" x2="17" y2="17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-                </svg>
-                <span class="nav-search-label">Search</span>
-            </button>
-            <div class="nav-search-panel" id="nav-search-panel" hidden>
-                <input type="search" class="nav-search-input" id="nav-search-input" placeholder="Search the resource…" autocomplete="off" aria-label="Search the resource">
-                <div class="nav-search-results" id="nav-search-results" role="listbox" aria-label="Search results"></div>
-                <div class="nav-search-status" id="nav-search-status" aria-live="polite"></div>
-            </div>
-        </div>
-        <button class="mobile-menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="main-navigation">
-            <span></span><span></span><span></span>
-        </button>
-        <a class="nav-github" href="https://github.com/PerigGouanvic/physiological-rights" target="_blank" rel="noopener">✎ GitHub</a>
-    </div>
-</header>
+{{ frame_header }}
 
-{% if page.url == '/' %}
+{% if is_home %}
 
 <!-- HOME PAGE: full-width -->
 <div class="page-wrap page-wrap--full">
@@ -146,37 +191,7 @@ the links below switch to the French page as soon as one is published.
 <div class="page-wrap">
 
     <!-- BREADCRUMB -->
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-        <ol>
-            <li><a href="{{ '/' | relative_url }}">Home</a></li>
-            {% assign url_parts = page.url | split: '/' | where_exp: "item", "item != ''" %}
-            {% assign breadcrumb_path = "" %}
-            {% for part in url_parts %}
-                {% assign breadcrumb_path = breadcrumb_path | append: '/' | append: part %}
-                {% if part == 'fr' %}{% continue %}{% endif %}
-                {% if forloop.last and page.title %}
-                    <li aria-current="page">{{ page.title }}</li>
-                {% else %}
-                    {% case part %}
-                        {% when 'definitions' %}{% assign section_title = 'Definitions' %}
-                        {% when 'critique' %}{% assign section_title = 'Critique' %}
-                        {% when 'reports' %}{% assign section_title = 'Case reports' %}
-                        {% when 'editorials' %}{% assign section_title = 'Editorials' %}
-                        {% when 'rights' %}{% assign section_title = 'Rights' %}
-                        {% when 'drugs' %}{% assign section_title = 'Drugs' %}
-                        {% when 'resources' %}{% assign section_title = 'Resources' %}
-                        {% when 'currents' %}{% assign section_title = 'Currents' %}
-                        {% when 'did-you-know' %}{% assign section_title = 'Did you know…' %}
-                        {% when 'faq' %}{% assign section_title = 'FAQ' %}
-                        {% when 'about' %}{% assign section_title = 'About' %}
-                        {% when 'repliques' %}{% assign section_title = 'Répliques' %}
-                        {% else %}{% assign section_title = part | replace: '-', ' ' | capitalize %}
-                    {% endcase %}
-                    <li>{% if part == 'legal' or part == 'sources' %}{{ section_title }}{% else %}<a href="{{ breadcrumb_path | relative_url }}">{{ section_title }}</a>{% endif %}</li>
-                {% endif %}
-            {% endfor %}
-        </ol>
-    </nav>
+{{ frame_crumb }}
 
     <!-- MAIN CONTENT -->
     <main class="content">
@@ -190,27 +205,27 @@ the links below switch to the French page as soon as one is published.
     <aside class="aside" id="page-aside">
 
         <div class="aside-section" id="toc-section" style="display:none">
-            <h3>On this page</h3>
+            <h3>{{ t.on_this_page }}</h3>
             <ul class="toc-list" id="toc"></ul>
         </div>
 
         {% if page.status %}
         <div class="aside-section">
-            <h3>Status</h3>
-            <p>{{ page.status | capitalize }}{% if page.last_revised %} · Last revised {{ page.last_revised }}{% endif %}</p>
+            <h3>{{ t.status }}</h3>
+            <p>{% if page.status == 'published' %}{{ t.published }}{% elsif page.status == 'draft' %}{{ t.draft_status }}{% else %}{{ page.status | capitalize }}{% endif %}{% if page.last_revised %} · {{ t.last_revised }}{% if page.lang == 'fr' %} :{% endif %} {{ page.last_revised }}{% endif %}</p>
         </div>
         {% endif %}
 
         {% if page.researchers %}
         <div class="aside-section">
-            <h3>Key figures</h3>
+            <h3>{{ t.key_figures }}</h3>
             <p>{{ page.researchers }}</p>
         </div>
         {% endif %}
 
         {% if page.related %}
         <div class="aside-section">
-            <h3>Related</h3>
+            <h3>{{ t.related }}</h3>
             <ul class="aside-related">
                 {% for item in page.related %}
                 {% assign item_fr = nil %}{% if page.lang == 'fr' %}{% assign item_fr = fr_pages | where: "en_url", item.url | first %}{% endif %}
@@ -237,12 +252,13 @@ the links below switch to the French page as soon as one is published.
         <div class="aside-section aside-translate">
             <h3>Lire en</h3>
             <p class="translate-langs"><a href="{{ page.en_url | relative_url }}" hreflang="en" lang="en">English</a></p>
+            <p class="translate-note">Les textes de droit sont cités dans leur version française officielle. Les autres citations sont traduites par nous ; l'original s'ouvre avec le numéro de la source.</p>
         </div>
         {% endif %}
 
         {% if page.path %}
         <div class="aside-section">
-            <a class="aside-edit" href="https://github.com/PerigGouanvic/physiological-rights/edit/main/{{ page.path }}" target="_blank" rel="noopener">✎ Edit on GitHub</a>
+            <a class="aside-edit" href="https://github.com/PerigGouanvic/physiological-rights/edit/main/{{ page.path }}" target="_blank" rel="noopener">✎ {{ t.edit }}</a>
         </div>
         {% endif %}
 
@@ -257,49 +273,49 @@ the links below switch to the French page as soon as one is published.
     <div class="footer-content">
         <p>&copy; 2026 Physiological Rights</p>
         <p class="footer-links">
-            <a href="https://github.com/PerigGouanvic/physiological-rights" target="_blank" rel="noopener">Source on GitHub</a>
+            <a href="https://github.com/PerigGouanvic/physiological-rights" target="_blank" rel="noopener">{{ t.source_github }}</a>
             |
-            <a href="{{ '/about/' | relative_url }}">About &amp; Contribute</a>
+            <a href="{{ about_url | relative_url }}">{{ t.about_contribute }}</a>
             |
             <a href="mailto:perig.gouanvic&#64;gmail.com">Contact</a>
         </p>
     </div>
 </footer>
 
-{% if page.url != '/' %}
+{% unless is_home %}
 <!-- MOBILE FAB + PANEL -->
-<button class="mob-fab" id="mob-fab" aria-label="Page information">§</button>
+<button class="mob-fab" id="mob-fab" aria-label="{{ t.page_info }}">§</button>
 
 <div class="mob-sidebar" id="mob-sidebar">
     <div class="mob-sidebar-overlay" id="mob-sidebar-overlay"></div>
     <div class="mob-sidebar-panel">
         <div class="mob-sidebar-header">
-            <span>This page</span>
-            <button class="mob-sidebar-close" id="mob-sidebar-close" aria-label="Close">✕</button>
+            <span>{{ t.this_page }}</span>
+            <button class="mob-sidebar-close" id="mob-sidebar-close" aria-label="{{ t.close }}">✕</button>
         </div>
 
         <div class="aside-section" id="mob-toc-section" style="display:none">
-            <h3>On this page</h3>
+            <h3>{{ t.on_this_page }}</h3>
             <ul class="toc-list" id="mob-toc"></ul>
         </div>
 
         {% if page.status %}
         <div class="aside-section">
-            <h3>Status</h3>
-            <p>{{ page.status | capitalize }}{% if page.last_revised %} · Last revised {{ page.last_revised }}{% endif %}</p>
+            <h3>{{ t.status }}</h3>
+            <p>{% if page.status == 'published' %}{{ t.published }}{% elsif page.status == 'draft' %}{{ t.draft_status }}{% else %}{{ page.status | capitalize }}{% endif %}{% if page.last_revised %} · {{ t.last_revised }}{% if page.lang == 'fr' %} :{% endif %} {{ page.last_revised }}{% endif %}</p>
         </div>
         {% endif %}
 
         {% if page.researchers %}
         <div class="aside-section">
-            <h3>Key figures</h3>
+            <h3>{{ t.key_figures }}</h3>
             <p>{{ page.researchers }}</p>
         </div>
         {% endif %}
 
         {% if page.related %}
         <div class="aside-section">
-            <h3>Related</h3>
+            <h3>{{ t.related }}</h3>
             <ul class="aside-related">
                 {% for item in page.related %}
                 {% assign item_fr = nil %}{% if page.lang == 'fr' %}{% assign item_fr = fr_pages | where: "en_url", item.url | first %}{% endif %}
@@ -326,17 +342,18 @@ the links below switch to the French page as soon as one is published.
         <div class="aside-section aside-translate">
             <h3>Lire en</h3>
             <p class="translate-langs"><a href="{{ page.en_url | relative_url }}" hreflang="en" lang="en">English</a></p>
+            <p class="translate-note">Les textes de droit sont cités dans leur version française officielle. Les autres citations sont traduites par nous ; l'original s'ouvre avec le numéro de la source.</p>
         </div>
         {% endif %}
 
         {% if page.path %}
         <div class="aside-section">
-            <a class="aside-edit" href="https://github.com/PerigGouanvic/physiological-rights/edit/main/{{ page.path }}" target="_blank" rel="noopener">✎ Edit on GitHub</a>
+            <a class="aside-edit" href="https://github.com/PerigGouanvic/physiological-rights/edit/main/{{ page.path }}" target="_blank" rel="noopener">✎ {{ t.edit }}</a>
         </div>
         {% endif %}
     </div>
 </div>
-{% endif %}
+{% endunless %}
 
 <script>
 // ── Mobile menu ──
@@ -385,10 +402,10 @@ function setFabMode(mode) {
     if (!mobFab) return;
     if (mode === 'top') {
         mobFab.textContent = '↑';
-        mobFab.setAttribute('aria-label', 'Back to top');
+        mobFab.setAttribute('aria-label', {{ t.back_to_top | jsonify }});
     } else {
         mobFab.textContent = '§';
-        mobFab.setAttribute('aria-label', 'Page information');
+        mobFab.setAttribute('aria-label', {{ t.page_info | jsonify }});
     }
 }
 
@@ -430,17 +447,17 @@ if (mobCloseBtn) mobCloseBtn.addEventListener('click', closeMobSidebar);
     var SITE_BASE = {{ site.baseurl | default: '' | jsonify }};
     var INDEX_URL = SITE_BASE + '/search.json';
     var COLLECTION_LABELS = {
-        rights: 'Rights',
-        definitions: 'Definitions',
-        critique: 'Critique',
-        reports: 'Case reports',
-        editorials: 'Editorials',
-        resources: 'Resources',
-        currents: 'Currents',
-        'did-you-know': 'Did you know…',
-        about: 'About',
-        legal: 'Legal',
-        page: 'Page'
+        rights: {{ t.rights | jsonify }},
+        definitions: {{ t.definitions | jsonify }},
+        critique: {{ t.critique | jsonify }},
+        reports: {{ t.reports | jsonify }},
+        editorials: {{ t.editorials | jsonify }},
+        resources: {{ t.resources | jsonify }},
+        currents: {{ t.currents | jsonify }},
+        'did-you-know': {{ t.did_you_know | jsonify }},
+        about: {{ t.about | jsonify }},
+        legal: {{ t.legal | jsonify }},
+        page: {{ t.page | jsonify }}
     };
 
     var index = null;
@@ -455,7 +472,7 @@ if (mobCloseBtn) mobCloseBtn.addEventListener('click', closeMobSidebar);
             .then(function(r) { return r.json(); })
             .then(function(data) { index = data; return index; })
             .catch(function(err) {
-                status.textContent = 'Search index unavailable.';
+                status.textContent = {{ t.search_unavailable | jsonify }};
                 console.error('Search index load failed:', err);
                 return [];
             });
@@ -559,7 +576,7 @@ if (mobCloseBtn) mobCloseBtn.addEventListener('click', closeMobSidebar);
         activeIdx = -1;
         currentResults = items;
         if (items.length === 0) {
-            status.textContent = tokens.length ? 'No results.' : '';
+            status.textContent = tokens.length ? {{ t.search_none | jsonify }} : '';
             return;
         }
         var frag = document.createDocumentFragment();
@@ -578,7 +595,7 @@ if (mobCloseBtn) mobCloseBtn.addEventListener('click', closeMobSidebar);
             frag.appendChild(a);
         });
         results.appendChild(frag);
-        status.textContent = items.length + ' result' + (items.length === 1 ? '' : 's');
+        status.textContent = items.length + ' ' + (items.length === 1 ? {{ t.search_one | jsonify }} : {{ t.search_many | jsonify }});
     }
 
     function search(q) {

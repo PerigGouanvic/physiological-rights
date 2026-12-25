@@ -1,0 +1,90 @@
+# Words of the page frame, in both languages. Used by _layouts/default.html;
+# the drawers have their own in assets/js/cite.js and assets/js/sheet.js.
+en:
+  draft: "Working draft — Work in progress —"
+  learn_more: Learn more
+  main_nav: Main navigation
+  home: Home
+  start: Start here
+  rights: Rights
+  drugs: Drugs
+  editorials: Editorials
+  currents: Currents
+  neighbours: Neighbours
+  did_you_know: Did you know…
+  framework: Framework
+  definitions: Definitions
+  critique: Critique
+  repliques: Répliques (FR)
+  reports: Case reports
+  resources: Resources
+  faq: FAQ
+  about: About
+  legal: Legal
+  page: Page
+  search: Search
+  search_resource: Search the resource
+  search_results: Search results
+  search_unavailable: Search index unavailable.
+  search_none: No results.
+  search_one: result
+  search_many: results
+  breadcrumb: Breadcrumb
+  on_this_page: On this page
+  this_page: This page
+  page_info: Page information
+  back_to_top: Back to top
+  close: Close
+  status: Status
+  published: Published
+  draft_status: Draft
+  last_revised: Last revised
+  key_figures: Key figures
+  related: Related
+  edit: Edit on GitHub
+  source_github: Source on GitHub
+  about_contribute: About &amp; Contribute
+fr:
+  draft: "Version de travail — En cours d'écriture —"
+  learn_more: En savoir plus
+  main_nav: Navigation principale
+  home: Accueil
+  start: Par où commencer
+  rights: Droits
+  drugs: Médicaments
+  editorials: Éditoriaux
+  currents: Courants
+  neighbours: Voisins
+  did_you_know: Le saviez-vous…
+  framework: Cadre
+  definitions: Définitions
+  critique: Critique
+  repliques: Répliques
+  reports: Cas modèles
+  resources: Ressources
+  faq: FAQ
+  about: À propos
+  legal: Mentions légales
+  page: Page
+  search: Chercher
+  search_resource: Chercher dans le site
+  search_results: Résultats de la recherche
+  search_unavailable: La recherche n'est pas disponible.
+  search_none: Aucun résultat.
+  search_one: résultat
+  search_many: résultats
+  breadcrumb: Fil d'Ariane
+  on_this_page: Sur cette page
+  this_page: Cette page
+  page_info: Informations sur la page
+  back_to_top: Haut de la page
+  close: Fermer
+  status: État
+  published: Publié
+  draft_status: Brouillon
+  last_revised: Dernière révision
+  key_figures: Figures clés
+  related: À lire aussi
+  edit: Modifier sur GitHub
+  source_github: Code source sur GitHub
+  about_contribute: À propos et contribuer

@@ -41,7 +41,7 @@ Les fiches Rights font 2 000 à 6 500 mots chacune. La version française double
 
 Réponse : 4. ✅ appliqué le 16 décembre (inscrit dans `decisions-style.md`, remplace la décision du 27 novembre sur les éditoriaux). Conséquences à trancher : la page française de Deficiency (D1) et les versions françaises déjà écrites dans les journaux du bloc E restent en réserve, non publiées ; C4 tombe probablement.
 
-**Remplacé le 25 décembre 2026** : le site sera toujours en évolution, retarder la traduction est une mauvaise idée. On traduit page par page, et un protocole porte chaque changement d'une langue dans l'autre : `notes/traduction/PROTOCOLE.md`. Reste à trancher : publier avant ou après la relecture de Perig (partie 7 du protocole).
+**Remplacé le 25 décembre 2026** : le site sera toujours en évolution, retarder la traduction est une mauvaise idée. On traduit page par page, et un protocole porte chaque changement d'une langue dans l'autre : `notes/traduction/PROTOCOLE.md`. Tranché le même jour : Claude publie le français sans attendre la relecture, et le but est tout le site.
 
 ### A3. Emplacement des pages françaises
 Proposé pour Deficiency (PR #12) : fichier `fr/<collection>/<slug>.md`, adresse `/fr/<collection>/<slug>/`, lien croisé entre les deux versions. Les traductions automatiques ES/PT/IT pointent alors vers la version française quand elle existe.

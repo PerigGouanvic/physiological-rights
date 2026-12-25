@@ -3,7 +3,7 @@ title: "Magnesium blood levels, and the limits laboratories set"
 kicker: "Reference table"
 units: ["mmol/L", "mg/dL", "mEq/L", "mmol per litre"]
 short: "The usual blood test for magnesium measures the total magnesium in serum, the liquid part of the blood. Results come in millimoles per litre (mmol/L), milligrams per decilitre (mg/dL) or milliequivalents per litre (mEq/L); 1 mmol/L is 2.43 mg/dL or 2 mEq/L. This entry places serum levels on one scale. It does not measure the magnesium held in bone and cells."
-names: ["serum magnesium", "plasma magnesium", "hypomagnesemia", "hypomagnesaemia", "magnesium"]
+names: ["serum magnesium", "plasma magnesium", "hypomagnesemia", "hypomagnesaemia", "magnesium", "magnésium sérique", "magnésium plasmatique", "hypomagnésémie", "magnésium"]
 scale: {max: 1.0, step: 0.2, dec: 1, unit: "mmol/L", unit2: "mg/dL", per: 0.4114, dec2: 1}
 groups:
   - name: "General populations"

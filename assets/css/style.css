@@ -219,6 +219,38 @@ header {
   text-decoration: none;
 }
 
+/* Other language, when the page exists in both */
+.nav-lang {
+  font-family: var(--ui);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  text-decoration: none;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  padding: 0.25rem 0.5rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 960px) { .nav-lang { margin-left: auto; } }
+@media (max-width: 480px) {
+  .header-inner { gap: 0.9rem; }
+  .nav-brand { padding-right: 1rem; }
+}
+@media (max-width: 350px) { header .header-inner { padding: 0 1rem; gap: 0.5rem; } }
+
+/* On a French page, a link that still leads to an English page says so.
+   The mark goes away by itself once the French page is published. */
+html[lang="fr"] .content a[href^="/"]:not([href^="/fr/"]):not([href^="/assets/"]):not(.cite):not(.term)::after,
+html[lang="fr"] .aside-related a[href^="/"]:not([href^="/fr/"])::after {
+  content: "\00a0(en)";
+  font-family: var(--ui);
+  font-size: 0.68em;
+  letter-spacing: 0;
+  opacity: 0.65;
+}
+
 /* ── PAGE WRAP GRID ── */
 .page-wrap {
   max-width: 1080px;

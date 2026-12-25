@@ -20,6 +20,15 @@
     return cache[url];
   }
 
+  var FR = document.documentElement.lang === 'fr';
+  var T = FR ? {
+    close: 'Fermer', more: 'Autres passages de cette source', loading: 'Chargement de la source…',
+    failed: "La source n'a pas pu être chargée.", record: 'Ouvrir sa fiche'
+  } : {
+    close: 'Close', more: 'Other passages from this source', loading: 'Loading the source…',
+    failed: 'The source could not be loaded.', record: 'Open its record'
+  };
+
   var dlg = null, body = null, num = null, opener = null;
   function ensureDialog() {
     if (dlg) return;
@@ -28,7 +37,7 @@
     dlg.setAttribute('aria-labelledby', 'cite-dialog-title');
     dlg.innerHTML =
       '<div class="cd-bar"><span class="cd-num" id="cite-dialog-title"></span>' +
-      '<button type="button" class="cd-close" aria-label="Close">×</button></div>' +
+      '<button type="button" class="cd-close" aria-label="' + T.close + '">×</button></div>' +
       '<div class="cd-body"></div>';
     document.body.appendChild(dlg);
     body = dlg.querySelector('.cd-body');
@@ -55,7 +64,7 @@
       if (rest.length) {
         var det = document.createElement('details');
         det.className = 'sc-more';
-        det.innerHTML = '<summary>Other passages from this source (' + rest.length + ')</summary>';
+        det.innerHTML = '<summary>' + T.more + ' (' + rest.length + ')</summary>';
         rest.forEach(function (ex) { det.appendChild(ex); });
         var anchor = c.querySelector('.sc-note') || c.querySelector('.sc-links');
         c.insertBefore(det, anchor);
@@ -74,12 +83,12 @@
     ensureDialog();
     opener = link;
     num.textContent = 'Source ' + link.textContent.trim();
-    body.innerHTML = '<p class="cd-loading">Loading the source…</p>';
+    body.innerHTML = '<p class="cd-loading">' + T.loading + '</p>';
     document.documentElement.classList.add('cite-open');
     if (!dlg.open) dlg.showModal();
     var url = link.href.split('#')[0];
     load(url).then(function (card) { render(card, link); }, function () {
-      body.innerHTML = '<p class="cd-loading">The source could not be loaded. <a href="' + url + '">Open its record</a>.</p>';
+      body.innerHTML = '<p class="cd-loading">' + T.failed + ' <a href="' + url + '">' + T.record + '</a>.</p>';
     });
   }
 

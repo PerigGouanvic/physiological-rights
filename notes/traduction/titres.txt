@@ -1,0 +1,66 @@
+# Titres français des pages, pour que les liens soient les mêmes partout.
+# page | titre. « nouveau » s'en sert pour le titre et les pages liées. Perig peut tout changer.
+definitions/a-litigation-brief | Un mémoire pour plaider les droits physiologiques
+definitions/all-medicine-is-preventive | Toute médecine est préventive
+definitions/beyond-right-to-food | Pourquoi les droits physiologiques vont plus loin que le droit à l'alimentation
+definitions/care-of-self-as-ground | Le souci de soi, fondement du droit physiologique
+definitions/deficiency-function-by-function | La carence, fonction par fonction
+definitions/inadequacy-of-right-to-health | L'insuffisance du droit à la santé
+definitions/physiological-rights | Les droits physiologiques
+definitions/rights-based-medicine | La médecine fondée sur les droits
+definitions/rights-based-vs-evidence-based | Médecine fondée sur les droits, médecine fondée sur les données probantes
+definitions/self-medication-as-a-codified-right | L'automédication, un droit codifié
+definitions/the-instruments-already-exist | Les instruments existent déjà
+critique/ai-mirror-medical-information-zinc | L'IA, miroir du triste état de l'information médicale : le cas du zinc
+critique/balanced-diet-ambiguities | Les ambiguïtés du « régime équilibré »
+critique/behind-every-test-an-industry | Derrière chaque test, une industrie
+critique/calibrated-for-nothing | Calibré pour rien
+critique/ferritin-24-a-model-case | Ferritine 24 : un cas modèle
+critique/if-you-trust-the-matrix-trust-all-of-it | Si vous faites confiance à la matrice, faites-lui confiance jusqu'au bout
+critique/john-68-a-model-case | John, 68 ans : un cas modèle
+critique/no-universal-good-food | Pourquoi aucun aliment n'est bon pour tout le monde
+critique/one-missing-letter | Une lettre manquante : le triage des acides aminés sous le chiffre des protéines
+critique/otherwise-healthy | Par ailleurs en bonne santé
+critique/recognised-when-it-hinders | Reconnu quand il gêne, accordé quand il sauve
+critique/researchers-have-discovered-again | Des chercheurs ont découvert, encore une fois
+critique/strength-they-measure-mass-they-miss | Obésité sarcopénique : la force qu'on mesure, la masse qu'on manque
+critique/the-blunder-they-called-a-refutation | La bévue qu'on a appelée réfutation
+critique/the-fall-of-hygiene | La chute de l'hygiène
+critique/the-hunger-we-dont-see | La faim qu'on ne voit pas
+critique/the-voluntary-famines-of-an-overweight-civilization | Les famines volontaires d'une civilisation en surpoids
+critique/the-workup-they-do-not-order | Le bilan qu'on ne demande pas
+critique/two-doses-one-molecule | Deux doses, une molécule
+critique/what-the-label-cannot-say | Ce que l'étiquette n'a pas le droit de dire
+editorials/a-second-medical-nemesis | Une seconde Némésis médicale
+editorials/deficiency-as-rights-violation | La carence, violation de droit
+editorials/ethical-limits-of-rcts | Les limites éthiques des essais contrôlés randomisés
+editorials/god-does-not-fund-research | Dieu ne finance pas la recherche
+editorials/interventions-that-show-themselves | Des interventions qui se voient
+editorials/no-one-is-coming | Personne ne viendra
+editorials/terra-incognita | Terra incognita
+editorials/the-ferritin-threshold | Le seuil de la ferritine
+editorials/the-invisible-medical-emergency | L'urgence médicale invisible
+editorials/the-life-we-call-normal | La vie qu'on dit normale
+editorials/the-physiological-rights-dispensary | Le dispensaire des droits physiologiques
+editorials/the-seventy-years-task-force | Le groupe de travail des soixante-dix ans
+editorials/the-store-that-sells-the-right | Le magasin qui vend le droit
+editorials/the-textbook-body | Le corps du manuel
+editorials/the-tragedy-of-diagnosis | La tragédie du diagnostic
+editorials/this-resource-is-indeed-intended | Ce site est bel et bien fait pour diagnostiquer, traiter, guérir et prévenir les carences
+rights/choline | Droit à un statut suffisant en choline
+rights/coenzyme-q10 | Droit à un statut suffisant en coenzyme Q10
+rights/folate | Droit à un statut suffisant en folate
+rights/glutathione | Droit à un statut suffisant en glutathion
+rights/insulin | Droit de faire mesurer son insuline
+rights/iron | Droit à un statut suffisant en fer
+rights/magnesium | Droit à un statut suffisant en magnésium
+rights/muscle-mass | Droit à une masse musculaire suffisante
+rights/omega-3 | Droit à un statut suffisant en oméga-3 (EPA et DHA)
+rights/optimal-hormonal-levels | Droit à des niveaux hormonaux suffisants
+rights/potassium | Droit à un statut suffisant en potassium
+rights/riboflavin-b2 | Droit à un statut suffisant en riboflavine (vitamine B2)
+rights/thiamine-b1 | Droit à un statut suffisant en thiamine (vitamine B1)
+rights/vitamin-c | Droit à un statut suffisant en vitamine C
+rights/vitamin-d | Droit à un statut suffisant en vitamine D
+rights/vitamin-e | Droit à un statut suffisant en vitamine E (toutes ses formes)
+rights/water | Droit à une hydratation suffisante

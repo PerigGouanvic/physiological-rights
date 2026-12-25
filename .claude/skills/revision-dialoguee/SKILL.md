@@ -45,7 +45,7 @@ Perig travaille sur téléphone, en dictée. Les fragments font environ un demi-
 
 - `notes/revision/journal/<page>.md` : pour chaque fragment, le texte d'origine, les propositions de Perig, la version retenue provisoirement, les points ouverts. Mettre à jour en fin de séance.
 - `notes/revision/decisions-style.md` : ajouter une décision seulement quand Perig la tranche pour l'ensemble des textes.
-- À la fin d'une page : produire la version anglaise finale et la version française, que Perig valide avant publication. Puis déclarer les deux d'accord avec `python3 scripts/traduction.py valider <page>` (`notes/traduction/PROTOCOLE.md`).
+- À la fin d'une page : produire la version anglaise finale et la version française. La publication du français n'attend pas de validation (Perig, 25 décembre 2026). Puis déclarer les deux d'accord avec `python3 scripts/traduction.py valider <page>` (`notes/traduction/PROTOCOLE.md`).
 
 ## Contexte et longueur
 

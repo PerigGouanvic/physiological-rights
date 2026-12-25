@@ -1,0 +1,42 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "about/index.md",
+  "blob": "26605307882e3952695191ad1f69683abbd5edaa",
+  "blocs": [
+   "3898f5a37da3",
+   "5dba5f633d32",
+   "e543915f522a",
+   "69a0ae37f1f6",
+   "e19b01e57ac4",
+   "4fe06e85c008",
+   "34e9d616bb52",
+   "d69f83a98b9e",
+   "93a4bc5aac78",
+   "da30ef400843",
+   "43cd9550ddc7",
+   "d403ceb8b76e",
+   "1b6635328468"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/about/index.md",
+  "blob": "605016e7a084f4c50945a4063adda89368cb46a9",
+  "blocs": [
+   "f52f16e694e8",
+   "778d8d8b06fc",
+   "913a1ee9cbaf",
+   "bd04303f8779",
+   "22c2c7607a95",
+   "07d5af1f1419",
+   "2808d71934f9",
+   "66f97f852139",
+   "127a719ba72d",
+   "4dae8a1bee66",
+   "666547df5dc8",
+   "75cf46eaf814",
+   "f0720a438def"
+  ]
+ },
+ "motifs": []
+}

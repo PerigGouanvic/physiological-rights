@@ -30,6 +30,22 @@ Relevés dans *La carence, violation de droit*, *La tragédie du diagnostic* et 
 9. workup : bilan
 10. to go uncorrected : rester sans correction
 
-## 3. Une piste
+## 3. Employés dans le premier lot (25 décembre 2026)
+
+1. le lecteur : « vous »
+2. this resource : ce site
+3. evidence-based : fondé sur les données probantes
+4. General Comment No. 12, No. 14 : Observation générale no 12, no 14
+5. International Covenant on Economic, Social and Cultural Rights : Pacte international relatif aux droits économiques, sociaux et culturels (PIDESC)
+6. standing : qualité pour agir ; remedies : recours ; litigation brief : mémoire
+7. case report (sur le site) : cas modèle
+8. care of self : souci de soi
+9. workup : bilan ; compliance : observance ; SSRI : ISRS
+10. reference intakes (DRI) : apports nutritionnels de référence ; RDA : apport recommandé ; AI : apport suffisant
+11. index disease (Heaney) : maladie indicatrice
+
+Titres des pages : `titres.txt`, dans ce dossier.
+
+## 4. Une piste
 
 En droit administratif français, « carence » désigne aussi l'inaction de l'autorité qui devait agir : on parle de la « carence fautive » de l'État. Le même mot nomme donc le manque dans le corps et la faute de celui qui ne l'a pas comblé. L'anglais n'a pas cette rencontre. Écrit de mémoire, à sourcer avant usage.

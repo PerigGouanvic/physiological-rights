@@ -3,7 +3,7 @@ title: "Vitamin E blood levels, from the Samburu to supplement users"
 kicker: "Reference table"
 short: "The blood test for vitamin E measures alpha-tocopherol, the form the liver keeps in circulation. Results come in micromoles per litre (µmol/L) or micrograms per millilitre (mcg/mL, the same as mg/L); multiply mcg/mL by 2.32 to get µmol/L. This entry places the levels measured in different groups on one scale and lists what each threshold stands for. Alpha-tocopherol travels with blood fats, so a value also depends on cholesterol."
 units: ["µmol/L", "mcg/mL", "µg/mL"]
-names: ["alpha-tocopherol", "α-tocopherol", "vitamin E", "tocopherol"]
+names: ["alpha-tocopherol", "α-tocopherol", "vitamin E", "tocopherol", "alpha-tocophérol", "α-tocophérol", "vitamine E", "tocophérol"]
 scale: {max: 40, step: 10, dec: 0, unit: "µmol/L", unit2: "mcg/mL", per: 2.322, dec2: 1}
 groups:
   - name: "Populations"

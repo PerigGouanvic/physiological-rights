@@ -1,0 +1,30 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "index.md",
+  "blob": "c5c3cc1869b5861965e18446ce772b8ae1caf724",
+  "blocs": [
+   "caac60a81278",
+   "203cf91e7208",
+   "344155fcd836",
+   "697c7b053df2",
+   "96307ccb5ffd",
+   "697c7b053df2",
+   "b76cac844578"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/index.md",
+  "blob": "9ef550319f1416ca7a66a695b48c98fc3fbe846c",
+  "blocs": [
+   "cf7a28523253",
+   "4997711566cd",
+   "1c087bdfba26",
+   "697c7b053df2",
+   "6079274a11d7",
+   "697c7b053df2",
+   "9a7317ed2f63"
+  ]
+ },
+ "motifs": []
+}

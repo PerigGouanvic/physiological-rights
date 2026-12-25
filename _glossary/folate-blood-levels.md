@@ -3,7 +3,7 @@ title: "Serum folate levels, before and after fortification"
 kicker: "Reference table"
 short: "Serum (or plasma) folate measures the folate circulating in the liquid part of the blood. Results come in nanomoles per litre (nmol/L) or nanograms per millilitre (ng/mL); multiply ng/mL by 2.266 to get nmol/L. This entry places the levels measured in different groups on one scale and lists what each threshold stands for. Folate inside red blood cells is a different test, with values many times higher and a table of its own."
 units: ["nmol/L", "ng/mL"]
-names: ["serum folate", "plasma folate", "serum total folate", "total serum folate", "high folate", "folate deficiency"]
+names: ["serum folate", "plasma folate", "serum total folate", "total serum folate", "high folate", "folate deficiency", "folate sérique", "folates sériques", "folate plasmatique", "carence en folate"]
 scale: {max: 60, step: 10, dec: 0, unit: "nmol/L", unit2: "ng/mL", per: 2.266, dec2: 0}
 groups:
   - name: "Folic acid added to food"

@@ -1,0 +1,62 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_definitions/deficiency-function-by-function.md",
+  "blob": "4dec98829bcdc2e3f5bfd33b1c8d005498d85862",
+  "blocs": [
+   "b85beb031bbc",
+   "7a829436b715",
+   "5edf71472950",
+   "270e6c4e7151",
+   "e4f373b6900a",
+   "61acff3ae17d",
+   "a440fefa2cdb",
+   "a0a683c71d79",
+   "18b56dcd2c7b",
+   "30fdc1ceac7d",
+   "ebda8c053a48",
+   "ee3f1551f264",
+   "32a62220f5f2",
+   "be6685913ac1",
+   "73971227600a",
+   "53563f398932",
+   "ce6fc07b5361",
+   "7a53687792a6",
+   "83c6951b7d7e",
+   "4a51af59d552",
+   "54f49e222519",
+   "68c8d3995fda",
+   "6ce6994a4447"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/definitions/deficiency-function-by-function.md",
+  "blob": "7d2f52cd9f560eed2f66fc4ee179a8f3a05d51fc",
+  "blocs": [
+   "963c1f907b15",
+   "166bc77a54d4",
+   "d3262f7b6a4d",
+   "2a165669fc69",
+   "36f62ae99d6e",
+   "bc0b2eb79426",
+   "216e25939263",
+   "ec4b810b12a1",
+   "33e8f3c84819",
+   "dc898523deb4",
+   "4076657c9d16",
+   "14b5e1dc0767",
+   "bddfb45137ac",
+   "f1b1893c6631",
+   "1facc0e487da",
+   "31ea9e61ada8",
+   "16dc68a4bef3",
+   "33392bd1f6a5",
+   "030530d8b632",
+   "e8d0ff199810",
+   "38a62c0f6fd5",
+   "88a5019a6f18",
+   "eeb49a4bbc9d"
+  ]
+ },
+ "motifs": []
+}

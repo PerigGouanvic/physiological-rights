@@ -3,7 +3,7 @@ title: "Vitamin B12 blood levels, and what a low value means"
 kicker: "Reference table"
 short: "The usual blood test measures total vitamin B12 (cobalamin) in serum or plasma. Results come in picomoles per litre (pmol/L) or picograms per millilitre (pg/mL); multiply pg/mL by 0.738 to get pmol/L. This entry places the levels measured in different groups on one scale and lists what each threshold stands for. The same value can be read differently once methylmalonic acid is measured, as a section below shows."
 units: ["pmol/L", "pg/mL"]
-names: ["vitamin B12", "vitamin B-12", "serum B12", "B12", "B-12", "cobalamin"]
+names: ["vitamin B12", "vitamin B-12", "serum B12", "B12", "B-12", "cobalamin", "vitamine B12", "B12 sérique", "cobalamine"]
 scale: {max: 800, step: 200, dec: 0, unit: "pmol/L", unit2: "pg/mL", per: 0.738, dec2: 0}
 groups:
   - name: "Diet"
