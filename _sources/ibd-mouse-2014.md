@@ -5,6 +5,7 @@ short: "Mouse gut-tissue study, 2014"
 authors:
 pmcid: "PMC4127132"
 note: "A mouse feeding study on how EPA and DHA incorporate into gastrointestinal tissues; it does not test resolvins or clinical benefit."
+note_fr: "Une étude d'alimentation chez la souris sur l'incorporation de l'EPA et du DHA dans les tissus digestifs ; elle ne teste ni les résolvines ni un bénéfice clinique."
 access: "full text (PMC)"
 status: "no retraction or correction found (Crossref, Europe PMC, 2026-11-19)"
 verified: "2026-11-19"

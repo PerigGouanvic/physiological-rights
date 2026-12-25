@@ -8,6 +8,7 @@ authors:
 container: "fda.gov"
 url: "https://www.fda.gov/food/consumers/advice-about-eating-fish"
 note: "The lists rank fish by mercury."
+note_fr: "Les listes classent les poissons selon le mercure."
 access: "full text (web page)"
 status: "web source; no retraction registry applies"
 verified: "2026-12-23"

@@ -19,6 +19,7 @@ license: "Open access, CC BY-NC."
 access: "full text (PMC)"
 status: "correction (10.1136/openhrt-2017-000668corr1)"
 note: "Correction read (doi:10.1136/openhrt-2017-000668corr1): one word of the abstract ('suboptimal' should be 'subclinical')."
+note_fr: "Correction lue (doi:10.1136/openhrt-2017-000668corr1) : un mot du résumé (« suboptimal » devrait être « subclinical »)."
 verified: "2026-12-24"
 excerpts:
   - key: "abstract"

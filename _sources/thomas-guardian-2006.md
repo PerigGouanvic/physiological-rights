@@ -8,6 +8,7 @@ container: "The Guardian, 2 February 2006 (reprinted by the Cornucopia Institute
 year: "2006"
 url: "https://www.cornucopia.org/?p=73"
 note: "Press report of David Thomas's analysis for Food magazine (Food Commission) of the 1940 and 2002 editions of McCance and Widdowson. The article says the research is contested by the food and farming industry."
+note_fr: "Article de presse sur l'analyse de David Thomas pour le magazine Food (Food Commission), à partir des éditions de 1940 et de 2002 de McCance et Widdowson. L'article dit que ces travaux sont contestés par l'industrie de l'alimentation et de l'agriculture."
 access: "full text (press reprint)"
 status: "web source; no retraction registry applies"
 verified: "2026-12-23"

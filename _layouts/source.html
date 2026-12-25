@@ -16,6 +16,9 @@ layout: default
   {%- endfor %}
   {%- if s.note %}
   <aside class="sc-note"><span class="sc-note-label">Commentary</span> {{ s.note | escape }}</aside>
+  {%- if s.note_fr %}
+  <template class="sc-note-fr">{{ s.note_fr | escape }}</template>
+  {%- endif %}
   {%- endif %}
   <p class="sc-links">
     {%- if s.url %}<a href="{{ s.url }}" rel="noopener">Read the source</a>{% endif -%}

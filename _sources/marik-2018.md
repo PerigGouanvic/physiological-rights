@@ -11,6 +11,7 @@ pages: "63-70"
 doi: "10.1016/j.pharmthera.2018.04.007"
 pmid: "29684467"
 note: "A review. The goat figure is cited from Chatterjee and colleagues, 1975 (Annals of the New York Academy of Sciences), which we have not read."
+note_fr: "Une revue. Le chiffre sur la chèvre y est cité d'après Chatterjee et ses collègues, 1975 (Annals of the New York Academy of Sciences), que nous n'avons pas lu."
 access: "sections 1 and 3 read in the accepted manuscript (PDF supplied by Perig 2026-12-23)"
 verified: "2026-12-23"
 excerpts:

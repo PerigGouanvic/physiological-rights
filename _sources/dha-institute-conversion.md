@@ -7,6 +7,7 @@ authors:
 container: "dhaomega3.org"
 url: "https://www.dhaomega3.org/overview/conversion-efficiency-of-ala-to-dha-in-humans"
 note: "A secondary summary of tracer studies; the primary studies it cites (Pawlosky 2001, Hussein 2005) were not consulted here."
+note_fr: "Un résumé secondaire d'études par traceurs ; les études primaires qu'il cite (Pawlosky 2001, Hussein 2005) n'ont pas été consultées ici."
 access: "full text (web page)"
 status: "web source; no retraction registry applies"
 verified: "2026-11-19"

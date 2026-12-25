@@ -56,6 +56,10 @@
     [/;(?= )/, ' ;']
   ];
   function franciser(c) {
+    var note = c.querySelector('.sc-note'), nfr = c.querySelector('template.sc-note-fr');
+    if (note && nfr) {
+      note.lastChild.textContent = ' ' + nfr.content.textContent.replace(/« /g, '«\u00a0').replace(/ (?=[»;:?!%])/g, '\u00a0');
+    }
     c.querySelectorAll('.sc-meta, figcaption, .sc-links a, .sc-note-label, .sc-authors summary').forEach(function (el) {
       var s = el.textContent;
       MOTS.forEach(function (m) { s = s.replace(new RegExp(m[0].source, m[0].flags + 'g'), m[1]); });

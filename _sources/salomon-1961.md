@@ -12,6 +12,7 @@ issue: "1"
 pages: "128-140"
 doi: "10.1111/j.1749-6632.1961.tb46112.x"
 note: "0.24 mg per hour per 100 g is 5.76 mg per 100 g per day, about 58 mg per kg per day."
+note_fr: "0,24 mg par heure par 100 g, c'est 5,76 mg par 100 g par jour, soit environ 58 mg par kg par jour."
 access: "PDF supplied by Perig 2026-12-23; summary and the passages on turnover read, not the whole paper"
 verified: "2026-12-23"
 excerpts:

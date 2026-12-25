@@ -7,6 +7,7 @@ authors:
 container: "dsm-firmenich.com"
 url: "https://www.dsm-firmenich.com/content/dam/dsm-firmenich/health-nutrition-care/human-nutrition/pdfs/HNC_lifesOMEGA_Brochure.pdf"
 note: "Manufacturer's marketing brochure for business customers."
+note_fr: "Brochure commerciale du fabricant, destinée aux entreprises clientes."
 access: "full text (PDF)"
 status: "web source; no retraction registry applies"
 verified: "2026-12-23"

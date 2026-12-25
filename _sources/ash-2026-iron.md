@@ -20,6 +20,7 @@ pages: "7353-7374"
 doi: "10.1182/bloodadvances.2025015950"
 pmid: "42747316"
 note: "GRADE-based guideline panel of the American Society of Hematology. Open access (CC BY-NC-ND 4.0). Recommendations are conditional, based on low certainty in the evidence about effects."
+note_fr: "Groupe d'experts de l'American Society of Hematology, selon la méthode GRADE. Accès libre (CC BY-NC-ND 4.0). Les recommandations sont conditionnelles, fondées sur une faible certitude quant aux effets."
 access: "full text (PMC13743953)"
 verified: "2026-12-15"
 excerpts:

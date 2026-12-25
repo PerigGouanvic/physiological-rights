@@ -7,6 +7,7 @@ authors:
 container: "elements.evonik.com"
 url: "https://elements.evonik.com/en/articles/OnlineOnly/veramaris.html"
 note: "Manufacturer's own publication."
+note_fr: "Publication du fabricant."
 access: "full text (web page)"
 status: "web source; no retraction registry applies"
 verified: "2026-12-23"

@@ -7,6 +7,7 @@ authors:
 container: "quadragroup.com (ingredient distributor)"
 url: "https://quadragroup.com/en-ca/insight-and-events/algae-oil-an-alternative-source-of-essential-omega-3-fatty-acids/"
 note: "Commercial source, kept for a textbook fact it states plainly."
+note_fr: "Source commerciale, gardée pour un fait de manuel qu'elle énonce clairement."
 access: "full text (web page)"
 status: "web source; no retraction registry applies"
 verified: "2026-11-19"

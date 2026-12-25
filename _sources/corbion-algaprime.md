@@ -7,6 +7,7 @@ authors:
 container: "corbion.com"
 url: "https://www.corbion.com/solutions/algae/an-alternative-to-fish-oil"
 note: "Manufacturer's own claims, including its life-cycle assessment, which was not independently checked here."
+note_fr: "Affirmations du fabricant, y compris son analyse du cycle de vie, qui n'a pas été vérifiée ici de façon indépendante."
 access: "full text (web page)"
 status: "web source; no retraction registry applies"
 verified: "2026-11-19"

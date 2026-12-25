@@ -7,6 +7,7 @@ authors:
 container: "en.wikipedia.org"
 url: "https://en.wikipedia.org/wiki/Derrick_Lonsdale"
 note: "Used only for biographical dates."
+note_fr: "Utilisé seulement pour des dates biographiques."
 access: "full text (web page)"
 status: "web source; no retraction registry applies"
 verified: "2026-11-19"

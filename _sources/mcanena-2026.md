@@ -42,6 +42,7 @@ access: "abstract (PubMed)"
 status: "CORRECTION, see notes"
 verified: "2026-12-24"
 note: "An erratum exists (PMID 41887611). Its text could not be read when this record was made, so what it corrects is not known here."
+note_fr: "Il existe un erratum (PMID 41887611). Son texte n'a pas pu être lu au moment de faire cette fiche ; on ne sait donc pas ici ce qu'il corrige."
 excerpts:
   - key: "abstract"
     where: "Abstract (full text not consulted)"

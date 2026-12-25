@@ -16,6 +16,7 @@ pages: "138"
 doi: "10.1007/s00394-026-03974-0"
 pmid: "42191861"
 note: "Cited as an example of a crop's own industry funding the trial. The authors state that the funder had no role in design, data collection or analysis."
+note_fr: "Cité comme exemple d'un essai financé par la filière même de la culture étudiée. Les auteurs déclarent que le bailleur de fonds n'a joué aucun rôle dans le plan, la collecte des données ou l'analyse."
 access: "title page and funding statement read in the open-access PDF (PMC, 2026-12-23)"
 verified: "2026-12-23"
 excerpts:

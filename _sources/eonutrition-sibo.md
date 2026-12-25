@@ -7,6 +7,7 @@ authors:
 container: "eonutrition.co.uk (practitioner blog)"
 url: "https://www.eonutrition.co.uk/post/when-sibo-ibs-constipation-are-just-unrecognized-thiamine-deficiency"
 note: "A practitioner's clinical observations, not a study."
+note_fr: "Observations cliniques d'une praticienne ou d'un praticien, non une étude."
 access: "full text (web page)"
 status: "web source; no retraction registry applies"
 verified: "2026-11-19"

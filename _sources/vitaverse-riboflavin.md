@@ -7,6 +7,7 @@ authors:
 container: "vitaverse.co.uk"
 url: "https://vitaverse.co.uk/news-notes/267/riboflavin-vitamin-b2-as-the-key-to-mthfr-mutations"
 note: "A news note on a supplement retailer's site. Its study summary refers to García-Minguillán et al., 2014, whose abstract restricts the finding to people in the middle and low thirds of plasma folate."
+note_fr: "Une nouvelle sur le site d'un détaillant de suppléments. L'étude qu'elle résume est celle de García-Minguillán et coll., 2014, dont le résumé limite le résultat aux personnes des tiers moyen et inférieur du folate plasmatique."
 access: "full text (web page)"
 status: "web source; no retraction registry applies"
 verified: "2026-12-23"

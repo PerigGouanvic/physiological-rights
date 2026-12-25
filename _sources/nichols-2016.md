@@ -15,6 +15,7 @@ pmcid: "PMC4813425"
 access: "abstract (PubMed)"
 status: "erratum (10.1124/pr.114.011478err)"
 note: "Correction read (doi:10.1124/pr.114.011478err): part of figure 4 had been omitted; the text is unchanged."
+note_fr: "Correction lue (doi:10.1124/pr.114.011478err) : une partie de la figure 4 avait été omise ; le texte est inchangé."
 verified: "2026-12-23"
 excerpts:
   - key: "abstract"

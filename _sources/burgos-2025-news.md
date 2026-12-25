@@ -6,6 +6,7 @@ authors:
 container: "News-Medical"
 url: "https://www.news-medical.net/news/20251218/Folate-deficiency-drives-genetic-changes-linked-to-lung-cancer.aspx"
 note: "Institutional news report of unpublished or early work; no peer-reviewed paper was located."
+note_fr: "Nouvelle d'une institution sur des travaux non publiés ou préliminaires ; aucun article évalué par les pairs n'a été trouvé."
 access: "full text (web page)"
 status: "web source; no retraction registry applies"
 verified: "2026-12-02"

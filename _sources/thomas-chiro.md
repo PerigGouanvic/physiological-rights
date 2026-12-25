@@ -7,6 +7,7 @@ authors:
 container: "chiro.org"
 url: "https://chiro.org/Graphics_Box_NUTRITION/ABSTRACTS/New_UK_Study.shtml"
 note: "Undated press summary of the 1940 to 1991 comparison later published as Thomas (2003)."
+note_fr: "Résumé de presse non daté de la comparaison de 1940 à 1991, publiée plus tard sous Thomas (2003)."
 access: "full text (web page)"
 status: "web source; no retraction registry applies"
 verified: "2026-12-23"

@@ -7,6 +7,7 @@ authors:
 container: "en.wikipedia.org"
 url: "https://en.wikipedia.org/wiki/James_Reston"
 note: "Reston's own column (New York Times, 26 July 1971) is behind a subscription and was not read."
+note_fr: "La chronique de Reston lui-même (New York Times, 26 juillet 1971) est réservée aux abonnés et n'a pas été lue."
 access: "full text (web page)"
 status: "web source; no retraction registry applies"
 verified: "2026-12-23"
