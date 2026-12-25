@@ -1,0 +1,36 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_definitions/inadequacy-of-right-to-health.md",
+  "blob": "2d7beea0aea92c7a8bd139521a43647a754d0a38",
+  "blocs": [
+   "9e57870eb46b",
+   "e7cae6fe38ae",
+   "c1a707649b8d",
+   "c5c22716085c",
+   "7bfe5160b9b5",
+   "41bc7b08b64c",
+   "a9545f5e17a8",
+   "688cd88c452f",
+   "ad9b922978a2",
+   "c87f6cae91c3"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/definitions/inadequacy-of-right-to-health.md",
+  "blob": "8c08b2280bbc088c516f639773b217ddd1c37960",
+  "blocs": [
+   "2399f479058c",
+   "30778e5a5d18",
+   "db259acb8c08",
+   "2f0921f264fe",
+   "7b4243471c52",
+   "49bc9d844c31",
+   "61a4cc45199c",
+   "e43c9d62c3c0",
+   "f9ea3a467d25",
+   "a8dae874c3e8"
+  ]
+ },
+ "motifs": []
+}

@@ -1,0 +1,56 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_definitions/rights-based-medicine.md",
+  "blob": "06d3a066d89687e98c5c977c3d9b4c4d324d09d7",
+  "blocs": [
+   "785a7cd952ff",
+   "6c63a79eb9f0",
+   "e22776ef1d7d",
+   "62ba7e2af68e",
+   "8506499410c6",
+   "4dc9a5a7efb8",
+   "b15a8a38920c",
+   "9a7bd02cac53",
+   "4ecf43da53bc",
+   "9e936edbb1da",
+   "5570ade1f978",
+   "9d31eb862b62",
+   "1d11d6a37075",
+   "2f08a9828eae",
+   "21aefc8f6107",
+   "29f911651428",
+   "e9d157ed822a",
+   "e9f235b3d825",
+   "cb3f91d54eee",
+   "b356434fb69f"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/definitions/rights-based-medicine.md",
+  "blob": "574f55606d6432cbe124c9820d4ee035ec7196fb",
+  "blocs": [
+   "335bde7dce3e",
+   "9278fe4f55e6",
+   "0d5976502092",
+   "0a833e07e809",
+   "6fa0ec30553b",
+   "0fe935b3e19a",
+   "9343ba5d9faa",
+   "2ff47bc4dbd2",
+   "98a9e3de2137",
+   "d665d2f7cc7d",
+   "a617890c0c43",
+   "60cb5a8a1514",
+   "c13db420c693",
+   "0e77af99194a",
+   "7ef5d0461193",
+   "0d0886ca8629",
+   "d3e038dabddf",
+   "c43cbecd9f62",
+   "cb3f91d54eee",
+   "a1d4002aeed0"
+  ]
+ },
+ "motifs": []
+}

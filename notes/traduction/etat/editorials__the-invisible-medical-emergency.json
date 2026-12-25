@@ -1,0 +1,30 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_editorials/the-invisible-medical-emergency.md",
+  "blob": "eba208a1158c81ded34bbf7d127a2e3a88e50593",
+  "blocs": [
+   "23f009d5b8dc",
+   "bb5bbec852b1",
+   "b64d472bbc39",
+   "a717f066fcfe",
+   "642b9a6d02a3",
+   "e11d15c7da7c",
+   "ab070ca188f4"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/editorials/the-invisible-medical-emergency.md",
+  "blob": "0adc4f65fa33ce66e67925c6893d6374f2a2379f",
+  "blocs": [
+   "370a2eb1f63c",
+   "b8ea1240db3e",
+   "0433299a5862",
+   "9f53651f7d5b",
+   "1c604e3f4fb2",
+   "3b5b1e920670",
+   "4a557cb0540c"
+  ]
+ },
+ "motifs": []
+}
