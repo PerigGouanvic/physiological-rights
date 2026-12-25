@@ -258,6 +258,8 @@ Restent au résumé seul : Viscovich 2004 et Møller 2004.
 
 ## 8. Lecture des deux textes intégraux (Ginter 1979, Hasselholt 2015)
 
+> **CADUC — 25 décembre 2026.** Ce qui suit range la surrénale et le cerveau parmi les organes « saturés tôt ». C'est faux pour les deux, et le § 6 ci-dessus (pas de convergence de Hill pour la surrénale) comme le § 9 ci-dessous (le cerveau par compartiment) le contredisaient déjà. Lire `04-par-organe.md` à la place. Conservé tel quel : il documente l'erreur et la façon dont elle s'est propagée jusqu'à `_audit/verification/vitamin-c.md`.
+
 Les deux PDF ont été fournis par Perig et lus en entier le 9 déc. Ils **resserrent** la
 conclusion dans les deux sens à la fois — c'est précisément ce qu'on attend d'une lecture qui
 n'est pas orientée.
