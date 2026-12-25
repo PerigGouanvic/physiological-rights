@@ -153,6 +153,8 @@ python3 kb/scripts/reddit_search.py "palpitat" --subs Magnesium,VitaminD --kinds
 
 **Laquelle choisir.** Commencer par le sens, avec plusieurs formulations dans la même commande : la recherche trouve aussi ceux qui disent la chose avec d'autres mots. Elle rend toujours quelque chose et peut se tromper de sens : lire les messages avant de les citer. Elle ne compte pas. Elle ignore les messages de moins de 100 caractères, que la recherche par les mots trouve. Options et fabrication de l'index : `README.md` du dépôt privé. Tout se calcule sur place, sans la KB, sans Voyage et sans frais.
 
+**Bien demander.** L'outil saisit le thème mieux que l'intrigue. Une question abstraite (« my doctor said my level was normal but supplementing fixed my symptoms ») ramène des messages qui ne racontent que la moitié de l'histoire. Des phrases concrètes, à la première personne, avec un nutriment, un chiffre et un symptôme, ramènent l'histoire entière (« my magnesium test was normal but the cramps and palpitations disappeared when I started taking it »). En mettre trois ou quatre dans la même commande, puis lire et trier. Élargir le nombre de candidats ne change rien : essayé le 25 décembre 2026.
+
 **Par les mots**, sans `--kinds`, l'outil ne cherche que dans les posts. Compter une quinzaine de secondes pour les commentaires de `Supplements` et `Nootropics` réunis. `reddit_search.py` lit le dépôt privé s'il est cloné à côté, ou à l'adresse donnée par `REDDIT_CORPUS` ; il lit aussi l'ancien `kb/reddit/` quand il existe.
 
 Les commentaires s'arrêtent au 31 décembre 2025, les posts à la fin de février 2026.
