@@ -339,9 +339,12 @@ def cmd_etat():
         sens = "les deux ont bougé : comparer" if (en or pen) and (fr or pfr) else \
             "à porter en français" if en or pen else "à porter en anglais"
         print(f"    → {sens} (python3 scripts/traduction.py voir {c})")
-    total = sum(len(list((RACINE / ("_" + d)).glob("*.md"))) for d in COLLECTIONS)
-    faites = sum(1 for c in pages if c.split("/")[0] in COLLECTIONS) - attente
-    print(f"\n{pluriel(faites, 'page')} dans les deux langues sur {total}, {ecarts} à remettre d'accord."
+    faites = len(pages) - attente
+    en = [p for d in COLLECTIONS + ["legal"] for p in (RACINE / ("_" + d)).glob("*.md")]
+    for c in sorted(set(cle(str(p.relative_to(RACINE))) for p in en) - set(pages)):
+        if not re.search(r"(?m)^(published: false|redirect_to:)", chemins(c)[0].read_text(encoding="utf-8")):
+            print(f"· {c} : écrite en anglais, pas encore en français")
+    print(f"\n{pluriel(faites, 'page')} dans les deux langues, {ecarts} à remettre d'accord."
           + (f" {attente} en français seulement." if attente else ""))
     return 1 if ecarts else 0
 

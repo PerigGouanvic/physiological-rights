@@ -56,7 +56,7 @@ Dans une correction en série sur tout le site, porter les blocs touchés des pa
 
 1. Un contresens, ou une nuance perdue, si les chiffres et les sources concordent.
 2. Un nombre écrit en lettres (« four in ten »).
-3. Un changement dans une fiche de source (`sources/`) ou dans les données `_data/` : ces fichiers ont leurs deux langues dans le même fichier, à tenir à la main.
+3. Un changement dans `_data/` (menus, veille) : ces fichiers portent les deux langues ensemble, à tenir à la main. Les fiches de source (`_sources/`), elles, restent dans la langue de l'article.
 4. Un schéma français dont le texte déborde de son cadre : le regarder à l'écran après l'avoir touché.
 
 ## 6. État et suite

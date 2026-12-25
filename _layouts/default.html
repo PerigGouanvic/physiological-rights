@@ -103,6 +103,15 @@ the links below switch to the French page as soon as one is published.
 {%- assign frame_crumb = frame_crumb | replace: a1, b1 -%}
 {%- if p.en_url == '/about/' %}{% assign about_url = p.url %}{% endif -%}
 {%- endfor -%}
+{%- comment -%} espaces insécables : aucun guillemet ni point-virgule seul en bout de ligne. On écrit le
+caractère, pas son entité : le corps contient aussi des scripts. {%- endcomment -%}
+{%- assign nb = "%C2%A0" | url_decode -%}
+{%- assign b1 = "«" | append: nb -%}{%- assign body = body | replace: "« ", b1 -%}
+{%- assign b1 = nb | append: ": " -%}{%- assign body = body | replace: " : ", b1 -%}
+{%- assign signes = "» ; ? ! %" | split: " " -%}
+{%- for s in signes -%}
+{%- assign a1 = " " | append: s -%}{%- assign b1 = nb | append: s -%}{%- assign body = body | replace: a1, b1 -%}
+{%- endfor -%}
 {%- endif -%}
 {%- assign about_url = about_url | default: '/about/' -%}
 {%- assign is_home = false -%}{%- if page.url == '/' or page.en_url == '/' -%}{%- assign is_home = true -%}{%- endif -%}

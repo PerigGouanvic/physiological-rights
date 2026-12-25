@@ -29,6 +29,41 @@
     failed: 'The source could not be loaded.', record: 'Open its record'
   };
 
+  // Source records keep the language of the article. On a French page, only the
+  // words around the excerpts are translated; anything unknown stays as it is.
+  var MOTS = [
+    [/Excerpts copied verbatim from: /, 'Extraits copiés mot pour mot. Lu : '],
+    [/No excerpt reproduced\./, 'Aucun extrait reproduit.'],
+    [/\bStatus: /, 'Statut : '], [/\bChecked (?=\d)/, 'Vérifié le '],
+    [/bibliographic record \(PubMed title\); full text not consulted/, 'notice bibliographique (titre dans PubMed) ; texte intégral non consulté'],
+    [/abstract \(PubMed\) and passages of the full text/, 'résumé (PubMed) et passages du texte intégral'],
+    [/passages read \(Internet Archive scan\); excerpts are OCR, with obvious misreadings corrected/, "passages lus (numérisation de l'Internet Archive) ; extraits tirés de la reconnaissance optique, erreurs évidentes corrigées"],
+    [/full text read/, 'texte intégral lu'], [/full text not consulted/i, 'texte intégral non consulté'],
+    [/full text/i, 'texte intégral'], [/no abstract/, 'sans résumé'], [/PubMed record/, 'notice PubMed'],
+    [/\babstract \(PubMed\)/, 'résumé (PubMed)'], [/web page/i, 'page web'], [/scanned PDF/, 'PDF numérisé'],
+    [/PDF supplied by Perig/, 'PDF fourni par Perig'], [/copy supplied by Perig/, 'copie fournie par Perig'],
+    [/excerpts are OCR/, 'extraits tirés de la reconnaissance optique'], [/targeted passages? read/, 'passages ciblés lus'],
+    [/consulted in part/, 'consulté en partie'], [/selected paragraphs deposited/, 'paragraphes choisis déposés'],
+    [/no retraction or correction found/, 'aucune rétractation ni correction trouvée'],
+    [/no retraction registry applies/, "aucun registre de rétractations ne s'applique"],
+    [/no retraction notice known/, 'aucun avis de rétractation connu'],
+    [/web source/, 'source web'], [/official text/, 'texte officiel'], [/historical paper/, 'article ancien'],
+    [/not indexed in/, 'non indexé dans'], [/indexed in/, 'indexé dans'], [/CORRECTION, see notes/, 'CORRECTION, voir le commentaire'],
+    [/^Commentary$/, 'Commentaire'], [/^Read the source$/, 'Lire la source'], [/^Source record$/, 'Fiche de la source'],
+    [/^ and (\d+) more$/, ' et $1 autres'],
+    [/^Abstract\b/, 'Résumé'], [/^Title\b/, 'Titre'], [/^Text$/, 'Texte'], [/\bResults\b/i, 'résultats'],
+    [/\bConclusions?\b/i, 'conclusion'], [/\bMethods\b/i, 'méthodes'], [/\bBackground\b/i, 'contexte'],
+    [/;(?= )/, ' ;']
+  ];
+  function franciser(c) {
+    c.querySelectorAll('.sc-meta, figcaption, .sc-links a, .sc-note-label, .sc-authors summary').forEach(function (el) {
+      var s = el.textContent;
+      MOTS.forEach(function (m) { s = s.replace(new RegExp(m[0].source, m[0].flags + 'g'), m[1]); });
+      s = s.replace(/ +;/g, '\u00a0;').replace(/ :/g, '\u00a0:');
+      el.textContent = el.localName === 'figcaption' ? s.charAt(0).toUpperCase() + s.slice(1) : s;
+    });
+  }
+
   var dlg = null, body = null, num = null, opener = null;
   function ensureDialog() {
     if (dlg) return;
@@ -54,6 +89,7 @@
     var c = card.cloneNode(true);
     var h = c.querySelector('h1');
     if (h) { var p = document.createElement('p'); p.className = h.className; p.innerHTML = h.innerHTML; h.replaceWith(p); }
+    if (FR) franciser(c);
     var kick = c.querySelector('.sc-kicker');
     if (kick) kick.remove();
     var keys = (link.getAttribute('data-ex') || '').split(',').map(function (k) { return k.trim(); }).filter(Boolean);
