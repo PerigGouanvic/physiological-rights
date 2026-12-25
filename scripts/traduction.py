@@ -5,7 +5,8 @@ Mode d'emploi et règles : notes/traduction/PROTOCOLE.md
 
   python3 scripts/traduction.py                      ce qui reste à porter, dans les deux sens
   python3 scripts/traduction.py voir <page>          avant / après, et le bloc en face
-  python3 scripts/traduction.py nouveau <page>       prépare la page française
+  python3 scripts/traduction.py nouveau <page>       prépare la page qui manque, dans une langue ou
+                                                     dans l'autre ; si aucune n'existe, la française
   python3 scripts/traduction.py verifier <page>      chiffres, sources, liens, structure
   python3 scripts/traduction.py valider <page> [--motif N "raison"]...
                                                      déclare les deux langues d'accord
@@ -230,10 +231,10 @@ def comparer(en, fr):
                 p.append(f"{nom}, {dif(x, y)}")
         if nature(a).startswith("intertitre") and nature(a) != "intertitre #" \
                 and identifiant(a) != identifiant(b):
-            p.append(f"ancre à écrire : {{#{identifiant(a)}}}")
+            p.append(f"ancre à écrire en français : {{#{identifiant(a)}}}")
         sans = [re.sub(r"\s*\{#[\w-]+\}\s*$", "", x).strip() for x in (a, b)]
         if sans[0] == sans[1] and len(re.findall(r"[a-z]{2,}", a)) > 3 and nature(a) != "figure":
-            p.append("encore en anglais")
+            p.append("identique dans les deux langues, à traduire")
         if p:
             pb[i] = p
     return pb, None
@@ -251,6 +252,15 @@ def changes(avant, maintenant):
     return neufs, partis
 
 
+def deplaces(e, d, ici):
+    """{numéro actuel: ancien numéro} des blocs changés de place sans être touchés."""
+    neufs, partis = d
+    anciens = {}
+    for a in [*partis, *(v for v in neufs.values() if v is not None)]:
+        anciens.setdefault(e[a], a)
+    return {k: anciens[empreinte(ici[k])] for k in neufs if empreinte(ici[k]) in anciens}
+
+
 def charger(c):
     en, fr = chemins(c)
     if not en.exists():
@@ -263,6 +273,8 @@ def charger(c):
     if e and bfr is not None:
         r["den"] = changes(e["en"]["blocs"], [empreinte(b) for b in ben])
         r["dfr"] = changes(e["fr"]["blocs"], [empreinte(b) for b in bfr])
+        r["mvt_en"] = deplaces(e["en"]["blocs"], r["den"], ben)
+        r["mvt_fr"] = deplaces(e["fr"]["blocs"], r["dfr"], bfr)
     return r
 
 
@@ -279,9 +291,13 @@ def liste(nums):
 def cmd_etat():
     pages = sorted(cle(str(p.relative_to(RACINE))) for p in (RACINE / "fr").rglob("*.md")) \
         if (RACINE / "fr").exists() else []
-    ecarts = 0
+    ecarts, attente = 0, 0
     for c in pages:
         r = charger(c)
+        if r is None and not lire_etat(c):
+            attente += 1
+            print(f"· {c} : écrite en français, pas encore en anglais")
+            continue
         if r is None:
             print(f"✗ {c} : la page anglaise n'existe plus (retirée, fondue ou renommée ?)")
             ecarts += 1
@@ -296,16 +312,21 @@ def cmd_etat():
             continue
         ecarts += 1
         print(f"✗ {c}, en accord le {r['etat']['valide']}, a changé depuis :")
-        if en or pen:
-            print(f"    anglais, blocs {liste(en) or '-'}" + (f" ; retirés : {liste(pen)}" if pen else ""))
-        if fr or pfr:
-            print(f"    français, blocs {liste(fr) or '-'}" + (f" ; retirés : {liste(pfr)}" if pfr else ""))
+        for nom, neufs, partis, mvt in (("anglais", en, pen, r["mvt_en"]), ("français", fr, pfr, r["mvt_fr"])):
+            if not neufs and not partis:
+                continue
+            dits = [f"{mot} : {liste(l)}" for mot, l in (
+                ("changés ou ajoutés", [k for k in neufs if k not in mvt]),
+                ("déplacés", mvt),
+                ("retirés (anciens numéros)", [a for a in partis if a not in mvt.values()])) if l]
+            print(f"    {nom}, blocs " + " ; ".join(dits))
         sens = "les deux ont bougé : comparer" if (en or pen) and (fr or pfr) else \
             "à porter en français" if en or pen else "à porter en anglais"
         print(f"    → {sens} (python3 scripts/traduction.py voir {c})")
     total = sum(len(list((RACINE / ("_" + d)).glob("*.md"))) for d in COLLECTIONS)
-    faites = sum(1 for c in pages if c.split("/")[0] in COLLECTIONS)
-    print(f"\n{pluriel(faites, 'page')} en français sur {total}, {ecarts} à remettre d'accord.")
+    faites = sum(1 for c in pages if c.split("/")[0] in COLLECTIONS) - attente
+    print(f"\n{pluriel(faites, 'page')} dans les deux langues sur {total}, {ecarts} à remettre d'accord."
+          + (f" {attente} en français seulement." if attente else ""))
     return 1 if ecarts else 0
 
 
@@ -341,6 +362,7 @@ def cmd_voir(c):
     for langue, d, ici, face, autre in (("en", "den", r["ben"], r["bfr"], "français"),
                                         ("fr", "dfr", r["bfr"], r["ben"], "anglais")):
         neufs, partis = r[d]
+        mvt = r["mvt_" + langue]
         if not neufs and not partis:
             continue
         rien = False
@@ -349,6 +371,11 @@ def cmd_voir(c):
         nom = {"en": "ANGLAIS", "fr": "FRANÇAIS"}[langue]
         for k in sorted(neufs):
             a = neufs[k]
+            if k in mvt:
+                print(f"\n── {nom}, bloc {k} ({nature(ici[k])}) : déplacé, c'était le {mvt[k]}. "
+                      f"Déplacer de même en {autre}, sans retraduire.")
+                print("    " + ici[k][:90].replace("\n", " ") + ("…" if len(ici[k]) > 90 else ""))
+                continue
             print(f"\n── {nom}, bloc {k} ({nature(ici[k]) if k else 'titre et description'})"
                   + (" : ajouté" if a is None else ""))
             if a is not None and vieux and a < len(vieux):
@@ -358,6 +385,8 @@ def cmd_voir(c):
             if j is not None and j < len(face):
                 montrer(f"en face, en {autre}", face[j])
         for a in partis:
+            if a in mvt.values():
+                continue
             print(f"\n── {nom}, ancien bloc {a} : retiré")
             if vieux and a < len(vieux):
                 montrer("avant", vieux[a])
@@ -432,15 +461,41 @@ def cmd_valider(c, motifs):
     return 0
 
 
+def nouveau_en_anglais(c, en, fr, url):
+    """La page est née en français : préparer l'anglais, et le lien entre les deux."""
+    texte = fr.read_text(encoding="utf-8")
+    tete, corps = entete(texte)
+    if "en_url" not in tete:
+        fr.write_text(texte.replace("---\n", f"---\nen_url: {url}\n", 1), encoding="utf-8")
+    lignes = ["---", "published: false"]
+    for k, v in tete.items():
+        if k not in ("lang", "permalink", "en_url", "published"):
+            lignes.append(f"{k}:" + (v if not v or v[0] == "\n" else " " + v))
+    corps = re.sub(r"(?m)^(#{1,6}\s.*?)\s*\{#[\w-]+\}\s*$", r"\1", corps)
+    en.write_text("\n".join([*lignes, "---"]) + "\n" + corps, encoding="utf-8")
+    print(f"{en.relative_to(RACINE)} : créée, non publiée, encore en français. Traduire sur place, puis "
+          "« verifier » donne les ancres à écrire dans la page française.")
+    return 0
+
+
 def cmd_nouveau(c):
     en, fr = chemins(c)
-    if not en.exists():
-        sys.exit(f"{c} : page anglaise introuvable.")
-    if fr.exists():
-        sys.exit(f"{fr.relative_to(RACINE)} existe déjà.")
-    tete, corps = entete(en.read_text(encoding="utf-8"))
     url = "/" + re.sub(r"(^|/)index$", r"\1", c).strip("/") + "/"
     url = "/" if url == "//" else url
+    if en.exists() and fr.exists():
+        sys.exit(f"{c} : existe déjà dans les deux langues.")
+    if fr.exists():
+        return nouveau_en_anglais(c, en, fr, url)
+    if not en.exists():
+        if c.split("/")[0] not in COLLECTIONS or c.count("/") != 1:
+            sys.exit(f"{c} : attendu <collection>/<adresse-en-anglais>, avec {', '.join(COLLECTIONS)}.")
+        fr.parent.mkdir(parents=True, exist_ok=True)
+        fr.write_text(f"---\nlang: fr\npermalink: /fr{url}\npublished: false\nlayout: default\n"
+                      "title: À écrire\ndescription: À écrire\n---\n\n# À écrire\n", encoding="utf-8")
+        print(f"{fr.relative_to(RACINE)} : page française vide, non publiée. "
+              f"Quand elle tient debout, relancer « nouveau {c} » pour l'anglais.")
+        return 0
+    tete, corps = entete(en.read_text(encoding="utf-8"))
     lignes = ["---", "lang: fr", f"permalink: /fr{url}", f"en_url: {url}", "published: false"]
     for k, v in tete.items():
         if k not in ("lang", "permalink", "en_url", "published"):
