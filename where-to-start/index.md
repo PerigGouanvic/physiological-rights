@@ -44,11 +44,12 @@ The doctrinal path. It starts at the term (what claim is actually being made), m
 
 For the physician, biologist, or health worker arriving with the standard evidence-based-medicine formation and encountering the fundamental disagreement this resource carries. The path names the epistemological divergence first, then follows its consequences down to the reference range and the individual substrate.
 
-1. [Rights-based vs Evidence-based Medicine](/definitions/rights-based-vs-evidence-based/). The ground of the disagreement, and why it is structural rather than adversarial.
-2. [Calibrated for Nothing](/critique/calibrated-for-nothing/). How reference ranges were constructed on a depleted population, such that "normal" describes depletion.
-3. [Magnesium](/rights/magnesium/). The archetypal `Rights` entry: history, named clinicians, thresholds critiqued, mechanism, associated conditions.
-4. [Two Doses, One Molecule](/critique/two-doses-one-molecule/). The pharmacological-versus-vitamin dose split, and what it actually tracks.
-5. [The Ferritin Threshold](/editorials/the-ferritin-threshold/). A concrete threshold set below the level of function, and what happens to the patient behind it.
+1. [Rights-Based Medicine](/definitions/rights-based-medicine/). What it is, where deficiency begins, and why it reasons from physiology.
+2. [Rights-based vs Evidence-based Medicine](/definitions/rights-based-vs-evidence-based/). The ground of the disagreement, and why it is structural rather than adversarial.
+3. [Calibrated for Nothing](/critique/calibrated-for-nothing/). How reference ranges were constructed on a depleted population, such that "normal" describes depletion.
+4. [Magnesium](/rights/magnesium/). The archetypal `Rights` entry: history, named clinicians, thresholds critiqued, mechanism, associated conditions.
+5. [Two Doses, One Molecule](/critique/two-doses-one-molecule/). The pharmacological-versus-vitamin dose split, and what it actually tracks.
+6. [The Ferritin Threshold](/editorials/the-ferritin-threshold/). A concrete threshold set below the level of function, and what happens to the patient behind it.
 
 ---
 

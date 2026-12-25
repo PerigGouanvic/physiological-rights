@@ -54,7 +54,7 @@ Le rapport du 24 novembre en fait la priorité n° 1 : une page fondatrice de la
 - [x] 2. Oui, mais après le lot 1 des éditoriaux.
 - [ ] 3. Non, pas maintenant.
 
-Réponse : 2. 🕓 décidé, à appliquer après le lot 1 (F3).
+Réponse : 2. ✅ page fondatrice publiée le 24 décembre 2026 (`_definitions/rights-based-medicine.md`), texte accepté par Perig. Reste la relecture du site à travers elle.
 
 ### A5. Sécurité
 Le rapport relève l'angle mort le plus coûteux : rien sur l'hyperkaliémie (potassium), rien sur la surcharge et l'hémochromatose (fer), des doses élevées sans garde-fou (thiamine, B12, hormones), rien sur l'arrêt des antidépresseurs ni sur les troubles alimentaires. Il propose d'intégrer la sécurité à l'argument (« un droit à la réplétion est un droit à une réplétion surveillée ») plutôt que d'ajouter des avertissements génériques.

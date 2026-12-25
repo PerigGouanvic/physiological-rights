@@ -1,0 +1,15 @@
+{
+ "sid": "uspstf-2021-vitd",
+ "short": "USPSTF, 2021",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract (full text not consulted)",
+   "anchor": "abstract",
+   "marks": [
+    "no one serum vitamin D level cutpoint defines deficiency, and no consensus exists regarding the precise serum levels of vitamin D that represent optimal health or sufficiency",
+    "the overall evidence on the benefits of screening for vitamin D deficiency is lacking"
+   ]
+  }
+ ]
+}

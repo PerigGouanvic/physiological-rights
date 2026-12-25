@@ -19,6 +19,7 @@ Heaney, writing on nutrient trials, observed that **"the EBM guidelines, develop
 "The evidence is weak" and "the intervention does not work" are two different statements. This resource keeps them apart.
 
 ### See also
+- [Rights-Based Medicine](/definitions/rights-based-medicine/)
 - [Rights-Based Medicine vs Evidence-Based Medicine](/definitions/rights-based-vs-evidence-based/)
 - [The Ethical Limits of Randomised Controlled Trials](/editorials/ethical-limits-of-rcts/)
 - [Calibrated for Nothing](/critique/calibrated-for-nothing/)
