@@ -1,0 +1,28 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "resources/terra-incognita/index.md",
+  "blob": "e398c1c9a56e5d72fa36b3a864dde57780e41863",
+  "blocs": [
+   "3cf4f634a92f",
+   "7a7c1333778f",
+   "0ca253ea4246",
+   "c8968197241a",
+   "4666aaf8a872",
+   "aaa10756144d"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/resources/terra-incognita/index.md",
+  "blob": "0d6272eea19ef83298766b133bb5917ade1599a6",
+  "blocs": [
+   "84fed56d958d",
+   "73f6097753d3",
+   "9de09d495a86",
+   "3f36b60c197c",
+   "ce7a3ebd0223",
+   "711ce1cce692"
+  ]
+ },
+ "motifs": []
+}

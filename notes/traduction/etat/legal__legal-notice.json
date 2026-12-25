@@ -1,0 +1,60 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_legal/legal-notice.md",
+  "blob": "332b839b068f4d54dcf791ef73d9c4b73f915f7e",
+  "blocs": [
+   "d55536fde4c6",
+   "5f8de7794f2f",
+   "fdb2988aa610",
+   "bed37a430c7b",
+   "d5df7bf60fb9",
+   "2952e417fd01",
+   "30063c23cb47",
+   "174a3f80156d",
+   "b875a9460805",
+   "583e79512164",
+   "aad6434920c7",
+   "90a33bc62ce9",
+   "c5bc1eea1d07",
+   "3010a3eeec8f",
+   "5fbdbecd9061",
+   "a31c89945b5f",
+   "8554bdada7c1",
+   "7300f323d376",
+   "6c9f03147c01",
+   "54b84a8e25f6",
+   "27725aff2bc9",
+   "c1c59949867a"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/legal/legal-notice.md",
+  "blob": "4c4de4291cb0c6892542c4742ae2dcb59cc074f0",
+  "blocs": [
+   "97c1260deff3",
+   "ee374e71722a",
+   "97466525427b",
+   "146987429a24",
+   "6843ab723817",
+   "6a81742624e0",
+   "6350bfe7de02",
+   "31c3a675dc35",
+   "59b397e7a6ac",
+   "f8fd46cfd701",
+   "cd3661a1e805",
+   "fafb5c1959a5",
+   "c015b4c9768e",
+   "dca2323d54c1",
+   "31ef47181f23",
+   "e4ff577cccb5",
+   "892bbfddc950",
+   "b2ce4101c849",
+   "22b7f81aa637",
+   "59f69785e083",
+   "e26672634f4f",
+   "63b6def0404b"
+  ]
+ },
+ "motifs": []
+}

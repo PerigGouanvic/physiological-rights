@@ -181,3 +181,9 @@ currents/diana-cardenas | Diana Cárdenas
 currents/emily-ho | Emily Ho
 currents/tlaleng-mofokeng | Tlaleng Mofokeng
 currents/vienna-declaration-nutritional-care | Déclaration de Vienne sur le droit humain aux soins nutritionnels (2022)
+legal/legal-notice | Mentions légales
+legal/accessibility | Accessibilité
+resources/terra-incognita/index | Terra incognita : les annexes
+resources/terra-incognita/theses | Terra incognita : les thèses oubliées
+resources/terra-incognita/case-reports | Terra incognita : les rapports de cas
+resources/terra-incognita/orthomolecular-titles | Terra incognita : les titres d'une revue non indexée

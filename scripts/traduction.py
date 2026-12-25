@@ -242,6 +242,8 @@ def comparer(en, fr, original=False):
         sans = [re.sub(r"\s*\{#[\w-]+\}\s*$", "", x).strip() for x in (a, b)]
         # une référence de liste (auteur, titre, revue ou année) se garde telle quelle
         ref = re.match(r"- .*(\]\(https?://[^)]*\)\.( \*[^*]+\*)?|\*[^*]+\* \(\d{4}\))$", sans[0])
+        # et une ligne des annexes de Terra incognita (scripts/annexes_fr.py) : année, auteur, titre, lien
+        ref = ref or re.match(r"(?:- (?:s\.d\.|n\.d\.|\d{4})|\d+\. \d{4}), .*https?://", sans[0])
         if sans[0] == sans[1] and len(re.findall(r"[a-z]{2,}", a)) > 3 \
                 and nature(a) != "figure" and not ref and not original:
             p.append("identique dans les deux langues, à traduire")

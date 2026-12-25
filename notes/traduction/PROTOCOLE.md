@@ -56,18 +56,22 @@ Dans une correction en série sur tout le site, porter les blocs touchés des pa
 
 1. Un contresens, ou une nuance perdue, si les chiffres et les sources concordent.
 2. Un nombre écrit en lettres (« four in ten »).
-3. Un changement dans le glossaire ou dans une fiche de source, tant que ces pages n'existent qu'en anglais.
+3. Un changement dans une fiche de source (`sources/`) ou dans les données `_data/` : ces fichiers ont leurs deux langues dans le même fichier, à tenir à la main.
+4. Un schéma français dont le texte déborde de son cadre : le regarder à l'écran après l'avoir touché.
 
 ## 6. État et suite
 
-1. **But** : tout le site en français. Perig a constaté que ce qui bloquait la relecture intégrale de son site, c'était l'absence de traduction (25 décembre 2026).
-2. **Ordre** : celui de la lecture. L'accueil, *Par où commencer*, les pages de ses parcours, puis les fiches de droits, les critiques et les éditoriaux restants, les médicaments, *Le saviez-vous*, la FAQ, les pages de liste, le glossaire. On ne commence pas par les pages « à problème ».
+1. **Fait le 25 décembre 2026** : tout le site est en français, glossaire, Courants, Ressources, annexes et mentions légales compris. Seule la page d'essai `ask/` n'a pas de version française. Perig avait constaté que ce qui bloquait la relecture intégrale de son site, c'était l'absence de traduction (25 décembre 2026).
+2. **La suite** : le site change tous les jours, donc une page neuve naît dans une langue et l'autre suit au cours de la même séance.
 3. **Publication** : au fur et à mesure, sans relecture préalable et sans mention « pas encore relue » (tranché par Perig le 25 décembre 2026). Ce que Perig corrige ensuite se porte dans l'autre langue.
 4. **Le cadre** (menus, tiroirs, recherche) est en français depuis le 25 décembre : ses mots sont dans `_data/ui.yml`. Sur une page française, un lien vers une page pas encore traduite porte la marque « (en) », qui disparaît d'elle-même quand la page française est publiée.
 5. **Titres** : `notes/traduction/titres.txt` fixe le titre français de chaque page avant sa traduction, pour que les renvois ne changent pas.
 6. **Retenue** : *La carence, violation de droit* est traduite mais non publiée, en attendant la décision 116 de `notes/revision/A-DECIDER.md` (une phrase attribuée à une personne réelle, à vérifier).
-7. **Plus tard** : les entrées de glossaire en français.
-8. **Textes officiels français** : les Observations générales sont dans la bibliothèque numérique de l'ONU (no 12 : https://digitallibrary.un.org/record/1491194 ; no 14 : https://digitallibrary.un.org/record/425041, fichiers en -FR.pdf). Vérifier chaque citation mot pour mot, la mémoire se trompe.
+7. **Cas particuliers** :
+   - 7a. *Glossaire* : `fr/glossary/<slug>.md`, gabarit `term` ; `kicker`, `short` et `groups` se traduisent dans l'en-tête, et l'outil les compare.
+   - 7b. *Allocution de Jean Mayer* (`resources/01f26f96`) : le texte est né en français et s'imprime dans la page anglaise à côté de sa traduction. L'outil compare la page française à cet original, pas à la traduction.
+   - 7c. *Annexes de Terra incognita* : les listes de titres ne se traduisent pas. Quand une liste anglaise change, lancer `python3 scripts/annexes_fr.py`, qui refait la française, puis valider.
+8. **Textes officiels français** : les Observations générales sont dans la bibliothèque numérique de l'ONU (no 12 : https://digitallibrary.un.org/record/1491194 ; no 14 : https://digitallibrary.un.org/record/425041, fichiers en -FR.pdf), comme le rapport A/78/185 sur l'alimentation et le droit à la santé (https://digitallibrary.un.org/record/4019492). Vérifier chaque citation mot pour mot, la mémoire se trompe.
 
 Pour savoir où on en est : `python3 scripts/traduction.py`.
 
