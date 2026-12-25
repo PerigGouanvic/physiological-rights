@@ -64,3 +64,8 @@ rights/vitamin-c | Droit à un statut suffisant en vitamine C
 rights/vitamin-d | Droit à un statut suffisant en vitamine D
 rights/vitamin-e | Droit à un statut suffisant en vitamine E (toutes ses formes)
 rights/water | Droit à une hydratation suffisante
+drugs/ace-inhibitors | Inhibiteurs de l'enzyme de conversion : ce qu'ils prennent, et ce qui est dû
+drugs/diuretics | Diurétiques : ce qu'ils prennent, et ce qui est dû
+drugs/metformin | Metformine : ce qu'elle prend, et ce qui est dû
+drugs/proton-pump-inhibitors | Inhibiteurs de la pompe à protons : ce qu'ils prennent, et ce qui est dû
+drugs/statins | Statines : ce qu'elles prennent, et ce qui est dû
