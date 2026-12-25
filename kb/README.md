@@ -138,17 +138,24 @@ Ce corpus n'est pas une preuve. C'est du **témoignage** et de la **piste**. Sa 
 Les posts et **tous les commentaires** des subs de la base (`kb/reddit-subs.txt`) sont dans le dépôt privé `physiological-rights-reddit`, allégés et découpés par sub et par année. Le compte par sub, les dates couvertes et les trous sont dans son `README.md` et son `INVENTAIRE.md`. Ni la KB ni l'ordinateur de Perig ne sont nécessaires.
 
 ```bash
-# Session cloud : rattacher le dépôt (add_repo, accès lecture), puis, à côté de celui-ci :
-# le dépôt entier pèse environ 2 Go ; ne prendre que les subs utiles (quelques secondes)
+# Session cloud : rattacher le dépôt (add_repo, accès lecture), puis, à côté de celui-ci,
+# ne prendre que les subs utiles (quelques secondes ; le dépôt entier pèse plusieurs Go)
 git clone --depth 1 --filter=blob:none --sparse https://github.com/PerigGouanvic/physiological-rights-reddit ../physiological-rights-reddit
-git -C ../physiological-rights-reddit sparse-checkout set {posts,comments}/{Magnesium,VitaminD}
-pip install zstandard python-dotenv
+git -C ../physiological-rights-reddit sparse-checkout set scripts modele {posts,comments,index/posts,index/comments}/{Magnesium,VitaminD}
+pip install openvino tokenizers zstandard numpy python-dotenv
+
+# Par le sens : décrire ce qu'on cherche, en anglais, comme l'écrirait la personne
+python3 ../physiological-rights-reddit/scripts/sens.py "my palpitations stopped once I took enough magnesium" --subs Magnesium,VitaminD
+
+# Par les mots : un terme précis, un dosage, un décompte
 python3 kb/scripts/reddit_search.py "palpitat" --subs Magnesium,VitaminD --kinds posts,comments --min-len 400 --sort-by score --limit 10
 ```
 
-Sans `--kinds`, l'outil ne cherche que dans les posts. Compter une quinzaine de secondes pour les commentaires de `Supplements` et `Nootropics` réunis. Les commentaires s'arrêtent au 31 décembre 2025, les posts à la fin de février 2026.
+**Laquelle choisir.** Commencer par le sens, avec plusieurs formulations dans la même commande : la recherche trouve aussi ceux qui disent la chose avec d'autres mots. Elle rend toujours quelque chose et peut se tromper de sens : lire les messages avant de les citer. Elle ne compte pas. Elle ignore les messages de moins de 100 caractères, que la recherche par les mots trouve. Options et fabrication de l'index : `README.md` du dépôt privé. Tout se calcule sur place, sans la KB, sans Voyage et sans frais.
 
-`reddit_search.py` lit ce dépôt s'il est cloné à côté, ou à l'adresse donnée par `REDDIT_CORPUS` ; il lit aussi l'ancien `kb/reddit/` quand il existe.
+**Par les mots**, sans `--kinds`, l'outil ne cherche que dans les posts. Compter une quinzaine de secondes pour les commentaires de `Supplements` et `Nootropics` réunis. `reddit_search.py` lit le dépôt privé s'il est cloné à côté, ou à l'adresse donnée par `REDDIT_CORPUS` ; il lit aussi l'ancien `kb/reddit/` quand il existe.
+
+Les commentaires s'arrêtent au 31 décembre 2025, les posts à la fin de février 2026.
 
 **D'où viennent les données.** L'API Arctic Shift est en panne depuis le 21 décembre 2026, sans date de retour. Les données viennent de trois copies publiques sur Hugging Face : `yikeee/reddit-subreddits25` (l'archive « top 40k » découpée par subreddit, la même que celle du torrent), `open-index/arctic` (tout Reddit en Parquet, pour les posts des petits subs) et `Binxk/pushshift-reddit` (les archives mensuelles de tout Reddit, filtrées mois par mois pour les commentaires). Cette voie marche depuis une session cloud ; le torrent ci-dessous reste utile sur l'ordinateur.
 
@@ -184,7 +191,7 @@ Il faut `aria2c` (`apt install aria2` ou `brew install aria2`). Les fichiers arr
 
 - 67 subreddits, ~3.3 GB compressés, téléchargés en juillet 2026 via l'API Arctic Shift.
 - Posts pour tous, **commentaires** pour 4 subs seulement (`B12_Deficiency`, `CFS`, `MTHFR`, plus un). Les threads complets ne sont donc pas là pour la majorité.
-- Le corpus n'est pas dans la KB vectorielle. Pas d'embeddings, pas de recherche sémantique. Uniquement du matching regex sur le texte brut.
+- Le corpus n'est pas dans la KB vectorielle. Pas d'embeddings, pas de recherche sémantique. Uniquement du matching regex sur le texte brut. (Vrai de ce corpus v1 ; le corpus allégé, plus haut, se cherche par le sens.)
 - Coût : **zéro**. Aucun appel API en interrogation.
 
 Pour l'inventaire à jour : demande à Claude « fais un `kb_reddit_sources` » ou lance `kb/.venv/bin/python kb/scripts/reddit_search.py --help`.
@@ -233,7 +240,7 @@ kb/.venv/bin/python kb/scripts/reddit_search.py "palpitat" --subs Magnesium,Supp
 
 ### Chantier dormant : ingestion vectorielle
 
-`kb/scripts/ingest_reddit.py` sait chunker + embedder les dumps Reddit vers la KB SQLite. Coût estimé : $1 (filtres stricts) à $30 (passe intégrale) en voyage-3. Reporté tant que le grep suffit.
+`kb/scripts/ingest_reddit.py` sait chunker + embedder les dumps Reddit vers la KB SQLite. Coût estimé : $1 (filtres stricts) à $30 (passe intégrale) en voyage-3. Sans objet depuis le 25 décembre 2026 : le corpus allégé a son propre index par le sens, calculé sur place (voir plus haut).
 
 ## État actuel
 

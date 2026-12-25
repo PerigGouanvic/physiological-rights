@@ -1,0 +1,148 @@
+---
+layout: default
+title: Ask the site
+description: "Ask a question in your own words and read the passages of this site that come closest to it."
+permalink: /ask/
+status: trial
+noindex: true
+sitemap: false
+search_exclude: true
+---
+<h1 id="ask-the-site">Ask the site</h1>
+
+<p>The site answers with its own passages, quoted word for word, each with a link to the place it comes from. No text is generated.</p>
+
+<form id="ask-form" class="ask-form" autocomplete="off">
+  <label for="ask-q">Your question, in your own words</label>
+  <textarea id="ask-q" rows="2" maxlength="400" required placeholder="My labs are normal but I am tired all the time"></textarea>
+  <button type="submit" id="ask-go">Ask</button>
+  <p class="ask-note">The first question downloads the search engine, about 23 MB. It then runs on your device: your question is not sent anywhere.</p>
+</form>
+
+<div id="ask-examples" class="ask-examples">
+  <button type="button">My blood magnesium is normal. Can I still be deficient?</button>
+  <button type="button">What does the right to food promise?</button>
+  <button type="button">My blood pressure medicine makes me cough</button>
+</div>
+
+<p id="ask-status" class="ask-status" role="status"></p>
+<div id="ask-results"></div>
+<div id="ask-copy" class="ask-copy" hidden>
+  <button type="button" id="ask-copy-go">Copy for your own AI</button>
+  <p class="ask-note">Copies your question and these passages, ready to paste into the assistant you use, with the instruction to answer from them alone.</p>
+</div>
+<noscript><p>This page needs JavaScript. The <a href="{{ '/faq/' | relative_url }}">FAQ</a> answers the most frequent questions.</p></noscript>
+
+<style>
+  .ask-form { margin: 1.5rem 0 1rem; }
+  .ask-form label { display: block; font-family: var(--ui); font-size: 0.8rem; font-weight: 500; color: var(--ink-mid); margin-bottom: 0.4rem; }
+  .ask-form textarea { width: 100%; font: inherit; color: var(--ink); background: #fff; border: 1px solid var(--rule); border-radius: 4px; padding: 0.6rem 0.75rem; line-height: 1.5; resize: vertical; }
+  .ask-form textarea:focus-visible, .content button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  #ask-go, #ask-copy-go { font-family: var(--ui); font-size: 0.85rem; font-weight: 500; color: #fff; background: var(--accent); border: 0; border-radius: 4px; padding: 0.65rem 1.4rem; margin-top: 0.6rem; min-height: 44px; cursor: pointer; }
+  #ask-go:disabled { opacity: 0.6; cursor: default; }
+  .content .ask-note { font-family: var(--ui); font-size: 0.75rem; line-height: 1.5; color: var(--ink-mid); margin: 0.6rem 0 0; }
+  .ask-examples { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+  .ask-examples[hidden] { display: none; }
+  .ask-examples button { font-family: var(--ui); font-size: 0.78rem; line-height: 1.4; text-align: left; color: var(--accent); background: none; border: 1px solid var(--rule); border-radius: 4px; padding: 0.55rem 0.8rem; min-height: 44px; cursor: pointer; }
+  .ask-examples button:hover { background: var(--bg-warm); }
+  .content .ask-status { font-family: var(--ui); font-size: 0.85rem; color: var(--ink-mid); min-height: 1.5em; margin: 0 0 0.5rem; }
+  .ask-hit { border-top: 1px solid var(--rule); padding: 1.2rem 0; }
+  .ask-hit h2 { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; line-height: 1.3; margin: 0; padding: 0; border: 0; }
+  .content .ask-section { font-family: var(--ui); font-size: 0.75rem; color: var(--ink-mid); margin: 0.15rem 0 0.6rem; }
+  .content .ask-hit blockquote { margin: 0; padding: 0 0 0 0.9rem; background: none; border-left: 2px solid var(--rule); }
+  .content .ask-hit blockquote p { margin: 0 0 0.5rem; font-family: var(--body); font-size: 1rem; font-style: normal; line-height: 1.6; letter-spacing: 0; color: var(--ink); }
+  .ask-copy { border-top: 1px solid var(--rule); padding: 0.6rem 0 1.5rem; }
+</style>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var form = $('ask-form'), input = $('ask-q'), go = $('ask-go'), status = $('ask-status'), results = $('ask-results'), copy = $('ask-copy');
+  var worker = null, turn = 0, asked = '', hits = [];
+
+  // Below this closeness, no passage is about the question (off-topic trials stay under 0.36).
+  var NEAR = 0.40;
+
+  function address(h) {
+    var f = h.f ? ':~:text=' + encodeURIComponent(h.f).replace(/-/g, '%2D') : '';
+    return h.u + (h.a || f ? '#' + h.a + f : '');
+  }
+
+  function show(h) {
+    var box = document.createElement('article'), title = document.createElement('h2'), link = document.createElement('a');
+    box.className = 'ask-hit';
+    link.href = {{ site.baseurl | default: '' | jsonify }} + address(h);
+    link.textContent = h.t;
+    title.appendChild(link);
+    box.appendChild(title);
+    var section = document.createElement('p');
+    section.className = 'ask-section';
+    section.textContent = h.s;
+    if (h.s) box.appendChild(section);
+    var quote = document.createElement('blockquote');
+    h.x.split('\n').forEach(function (line) {
+      var p = document.createElement('p');
+      p.textContent = line;
+      quote.appendChild(p);
+    });
+    box.appendChild(quote);
+    results.appendChild(box);
+  }
+
+  function answer(m) {
+    if (m.percent !== undefined) {
+      status.textContent = m.percent < 100 ? 'Downloading the search engine: ' + m.percent + '%' : 'Reading the site…';
+      return;
+    }
+    if (m.id !== turn) return;
+    go.disabled = false;
+    if (m.error) {
+      console.error(m.error);
+      status.textContent = 'The search engine could not start. Check your connection and ask again, or use the search box at the top of the page.';
+      return;
+    }
+    hits = m.closeness < NEAR ? [] : m.hits;
+    status.textContent = hits.length ? 'The passages closest to your question:' : 'Nothing on this site comes close to that question. Try other words, or a more specific one.';
+    hits.forEach(show);
+    copy.hidden = !hits.length;
+    if (hits.length) status.scrollIntoView({ block: 'start' });
+  }
+
+  function ask(question) {
+    asked = question.trim();
+    if (!asked) return;
+    results.textContent = '';
+    copy.hidden = true;
+    go.disabled = true;
+    status.textContent = 'Searching…';
+    $('ask-examples').hidden = true;
+    if (!worker) {
+      worker = new Worker({{ '/assets/ask/worker.js' | relative_url | jsonify }} + '?v={{ site.time | date: "%s" }}', { type: 'module' });
+      worker.onmessage = function (e) { answer(e.data); };
+      worker.onerror = function (e) { worker = null; answer({ id: turn, error: e.message || 'worker' }); };
+    }
+    worker.postMessage({ id: ++turn, question: asked });
+  }
+
+  form.addEventListener('submit', function (e) { e.preventDefault(); ask(input.value); });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!go.disabled) ask(input.value); }
+  });
+  $('ask-examples').addEventListener('click', function (e) {
+    if (e.target.tagName !== 'BUTTON' || go.disabled) return;
+    input.value = e.target.textContent;
+    ask(input.value);
+  });
+
+  $('ask-copy-go').addEventListener('click', function () {
+    var button = this, text = 'Answer my question from the passages below, quoted from ' + {{ site.url | jsonify }} + '. ' +
+      'Give the address of each passage you rely on, and keep the distinctions as the site words them. ' +
+      'If the passages do not answer the question, say so instead of filling the gap.\n\nQuestion: ' + asked + '\n\n' +
+      hits.map(function (h, i) {
+        return '[' + (i + 1) + '] ' + h.t + (h.s ? ', “' + h.s + '”' : '') + '\n' + {{ site.url | jsonify }} + h.u + (h.a ? '#' + h.a : '') + '\n' + h.x;
+      }).join('\n\n') + '\n';
+    navigator.clipboard.writeText(text).then(function () { button.textContent = 'Copied'; }, function () { button.textContent = 'Copying was refused by the browser'; })
+      .then(function () { setTimeout(function () { button.textContent = 'Copy for your own AI'; }, 2500); });
+  });
+})();
+</script>
