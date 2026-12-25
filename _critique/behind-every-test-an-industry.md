@@ -117,7 +117,7 @@ At the level of clinical downstream, a pharmaceutical cascade treats the diagnos
 
 The paradoxes that would falsify the calcium-fracture narrative have been documented for over a decade and produce essentially no institutional response:
 
-- Countries with the **highest** calcium intake (Scandinavia, white women in the United States) have among the **highest** hip fracture rates in the world{% include cite.html id="kanis-2012" ex="highest" %}{% include cite.html id="kanis-2012" ex="usa" %} ; within cohorts, more milk did not mean fewer hip fractures (Michaëlsson et al., *BMJ* 2014{% include cite.html id="michaelsson-2014" ex="abstract" %}; Feskanich, Nurses' Health Study{% include cite.html id="feskanich-1997" ex="abstract" %}).
+- Countries with the **highest** calcium intake (Scandinavia, white women in the United States) have among the **highest** hip fracture rates in the world{% include cite.html id="kanis-2012" ex="highest" %}{% include cite.html id="kanis-2012" ex="usa" %}; within cohorts, more milk did not mean fewer hip fractures (Michaëlsson et al., *BMJ* 2014{% include cite.html id="michaelsson-2014" ex="abstract" %}; Feskanich, Nurses' Health Study{% include cite.html id="feskanich-1997" ex="abstract" %}).
 - **The evidence that calcium supplements prevent fractures is weak and inconsistent** in adults over 50, by recent meta-analyses (Bolland et al., *BMJ* 2015{% include cite.html id="bolland-2015" ex="abstract" %}; Zhao et al., *JAMA* 2017{% include cite.html id="zhao-2017" ex="abstract" %}).
 - **Calcium supplementation isolated from vitamin D is associated with more heart attacks**, about 30% more in the pooled trials (Bolland et al., *BMJ* 2010{% include cite.html id="bolland-2010" ex="abstract" %}, 2011).
 

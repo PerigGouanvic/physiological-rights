@@ -66,7 +66,7 @@ The word *integrity*, in the sense of the intact and undivided condition of what
 
 ## IV. The care of self is not the care by self alone
 
-If the right rests on the care of the self, does it privatise the demand ? Does it reduce a collective obligation to an individual duty ?
+If the right rests on the care of the self, does it privatise the demand? Does it reduce a collective obligation to an individual duty?
 
 It does the opposite. The care of self, when it becomes a right, ceases to be a matter of individual discipline. It becomes something the person can demand the collective conditions for. The right to physiological integrity implies the right to know one's own tissue status, the right to obtain the substances one's tissues require, the right to a food system that does not silently deplete them, the right to a clinical encounter in which the questions of maintenance are legitimate. What antiquity placed on the shoulders of the philosophically minded few, the modern right places on the shoulders of the polity that owes each of its members the means of that care. The infrastructure of fortification, of screening, of nutritional education, of clinical assessment worthy of the name, is the collective face of what the individual practice cannot bear alone.
 
@@ -74,4 +74,4 @@ It does the opposite. The care of self, when it becomes a right, ceases to be a 
 
 The physiological right does not depend on the love a person happens to feel for their own life, on a faith they may not hold, on a devotion the age may not permit. It depends on a fact that antiquity named and that modernity has forgotten, that a person is a being whose perseverance in existence is theirs to attend to, and that the community they belong to is a community obliged to make that attention possible.
 
-To care for one's physiological integrity is the contemporary exercise of a care of self that preceded all medicine, and the application to oneself of the most elementary rule of modern right : never to treat oneself as a mere means.
+To care for one's physiological integrity is the contemporary exercise of a care of self that preceded all medicine, and the application to oneself of the most elementary rule of modern right: never to treat oneself as a mere means.

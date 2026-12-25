@@ -71,7 +71,7 @@ The first sentence caps the nutrient at an allowance calculated for people whose
 
 Set it beside warfarin: 120 case-report-grade interactions earn a list; a drug-class hypomagnesaemia confirmed by withdrawal and rechallenge earns advice not to screen. [Two Doses, One Molecule](/critique/two-doses-one-molecule/) describes what an RDA ceiling does to a body that has already lost.
 
-For ACE inhibitors, a systematic review in 2013 found eight eligible studies on zinc and antihypertensive drugs most of them small and not reporting dietary zinc intake.{% include cite.html id="braun-2013" ex="abstract" %} The same class has a potassium protocol at initiation because potassium can hurt the patient through the drug.{% include cite.html id="raebel-2012" ex="abstract" %} Zinc leaves quietly and threatens nothing the drug cares about.
+For ACE inhibitors, a systematic review in 2013 found eight eligible studies on zinc and antihypertensive drugs, most of them small and not reporting dietary zinc intake.{% include cite.html id="braun-2013" ex="abstract" %} The same class has a potassium protocol at initiation because potassium can hurt the patient through the drug.{% include cite.html id="raebel-2012" ex="abstract" %} Zinc leaves quietly and threatens nothing the drug cares about.
 
 ---
 

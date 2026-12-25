@@ -55,4 +55,4 @@ The Josephinum houses the Florentine anatomical wax collection commissioned by J
 
 **Third**, on the Vienna anchor. That the Vienna Declaration was signed in Vienna in September 2022 and that the ESPEN Practical Guideline on Ethical Aspects of Medical Nutrition Therapy has its anchoring author in Vienna is not a coincidence. It is the concentration, in one city and around one institution (the Josephinum and MedUni Wien) of the ethics apparatus that a rights-based reading of clinical nutrition needs. The physiological-rights argument developed here needs a European institutional home; the Josephinum is, in 2026, the closest thing to it.
 
-Contact: christiane.druml@meduniwien.ac.at ; Josephinum, Währinger Strasse 25, A-1090 Vienna.
+Contact: christiane.druml@meduniwien.ac.at; Josephinum, Währinger Strasse 25, A-1090 Vienna.

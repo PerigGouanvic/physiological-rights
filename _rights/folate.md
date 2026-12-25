@@ -192,7 +192,7 @@ But fortification also allowed institutions to declare that "the folate problem 
 
 - the distinction between **natural dietary folate** (reduced polyglutamates, directly bioactive) and **synthetic folic acid** (oxidised pro-vitamin, requiring activation)
 - the **functional status** of the methyl cycle (SAM/SAH ratio, homocysteine, cerebral 5-MTHF)
-- individual variability related to **MTHFR variants** (the TT genotype is estimated at more than 25% of Hispanics and 10 to 15% of North American Caucasians{% include cite.html id="medline-mthfr" ex="abstract" %}) who tend to have higher homocysteine and lower serum folate, although low-dose folic acid may reduce and often normalizes their homocysteine
+- individual variability related to **MTHFR variants** (the TT genotype is estimated at more than 25% of Hispanics and 10 to 15% of North American Caucasians{% include cite.html id="medline-mthfr" ex="abstract" %}), whose carriers tend to have higher homocysteine and lower serum folate, although low-dose folic acid may reduce and often normalize their homocysteine
 - **chronic saturation of DHFR** by fortification combined with supplementation, creating a near-universal UMFA regime
 
 UMFA also binds to **folate receptors (FOLR) with 6 to 10 times greater affinity than 5-MTHF**{% include cite.html id="maruvada-2020" ex="folr" %}. This suggests that synthetic folic acid could compete with the active form for access to the cerebral, placental, and renal transporter; how tissues other than the kidney then handle it is not known.

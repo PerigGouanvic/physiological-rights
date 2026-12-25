@@ -266,7 +266,7 @@ RDAs are expressed solely in mg of alpha-tocopherol. Tocotrienols, gamma- and de
 - Request a **lipid-corrected** serum measurement (α-T/cholesterol+triglycerides ratio) rather than the raw figure
 - Choose supplements containing a **full spectrum**: natural mixed tocopherols (d-alpha, gamma, delta) **and** tocotrienols
 - Avoid isolated synthetic alpha-tocopherol supplements (dl-alpha)
-- For specific neuroprotection: consider pure annatto tocotrienols (delta + gamma-T3, without alpha-tocopherol ; neuroprotection shown for delta-tocotrienol in a mouse model){% include cite.html id="hansen-2015" ex="abstract" %}{% include cite.html id="shen-2018-annatto" ex="deltagold" %}{% include cite.html id="nakaso-2016" ex="abstract" %}
+- For specific neuroprotection: consider pure annatto tocotrienols (delta + gamma-T3, without alpha-tocopherol; neuroprotection shown for delta-tocotrienol in a mouse model){% include cite.html id="hansen-2015" ex="abstract" %}{% include cite.html id="shen-2018-annatto" ex="deltagold" %}{% include cite.html id="nakaso-2016" ex="abstract" %}
 - Food sources rich in full spectrum: wheat germ (tocopherols), red palm oil (tocotrienols), rice bran (mixed), varied nuts and seeds
 
 **For medicine:**
