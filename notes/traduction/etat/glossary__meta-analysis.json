@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/meta-analysis.md",
+  "blob": "ad027eb6dedea338535d9970a1653bbdc3e75417",
+  "blocs": [
+   "b5902f650b45",
+   "36419e63b309",
+   "189d8eb2870f",
+   "11ca50fa159c",
+   "94cd0a93e005",
+   "86154125f485",
+   "538e3c552123",
+   "320f1049d38c",
+   "6b71b0df6fa6",
+   "9ef3e7a61e65",
+   "d370ebfb4942",
+   "219a750d3ebf"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/meta-analysis.md",
+  "blob": "2e467a5bdd1f671fd037404651856a45a26fbecb",
+  "blocs": [
+   "4e0b4e0a5d7c",
+   "b950d50f8359",
+   "cd85cbaddad9",
+   "66db86274ad5",
+   "a6a871bc1fd7",
+   "5a5b0218cd5d",
+   "c294dfeaa585",
+   "4de7143e7bc4",
+   "ae9d44091884",
+   "398fc1eeaf73",
+   "4aa35a7a34d4",
+   "be8ff13ab1d6"
+  ]
+ },
+ "motifs": []
+}

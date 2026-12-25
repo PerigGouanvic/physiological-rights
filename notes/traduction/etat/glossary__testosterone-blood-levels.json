@@ -1,0 +1,65 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/testosterone-blood-levels.md",
+  "blob": "564ad7690e5afabfe4fae4846f3f9d08016ca7fe",
+  "blocs": [
+   "663a1ef367a0",
+   "f8d9a34595be",
+   "a14a36b3a898",
+   "6ae60362acf4",
+   "23cca02b74f3",
+   "29eace361931",
+   "f3cd477342e5",
+   "28e7ebf422e9",
+   "e5e515429cfc",
+   "d3664e11e625",
+   "8a61d7375d59",
+   "026fbd030171",
+   "34e66b2de5dc",
+   "b665b7bdf96b",
+   "498ee44afe87",
+   "124d62ccaa9f",
+   "a76f4712ff39",
+   "7f14a81171e1",
+   "a4c03e24ec9c",
+   "fc9d8f00cf53"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/testosterone-blood-levels.md",
+  "blob": "89737be377df786e43bbc9960ac53d6ee4fc3dca",
+  "blocs": [
+   "4dad9ccb13ca",
+   "7ce2245dad66",
+   "1ea36ebdaa0c",
+   "2863e459ac3b",
+   "23cca02b74f3",
+   "73645072e620",
+   "9cbf154d553d",
+   "1e81386cd945",
+   "694793828f49",
+   "601b6c30ac82",
+   "d74d07006c32",
+   "e118b404f0b5",
+   "592b5ae923bb",
+   "6c021e29bc72",
+   "9607346fa728",
+   "8a8f6f46942b",
+   "0a84a4b71002",
+   "cb3d0aeede53",
+   "ece1e9a42ca7",
+   "1e0979d2ead0"
+  ]
+ },
+ "motifs": [
+  {
+   "bloc_en": "663a1ef367a0",
+   "bloc_fr": "4dad9ccb13ca",
+   "ecart": [
+    "chiffres, en anglais seulement : 2 ; en français seulement : 14"
+   ],
+   "raison": "2 pm écrit 14 h"
+  }
+ ]
+}

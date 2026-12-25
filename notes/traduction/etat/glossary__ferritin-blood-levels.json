@@ -1,0 +1,56 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/ferritin-blood-levels.md",
+  "blob": "762781a783e69aede2ce0098b37d1399c8a3be8d",
+  "blocs": [
+   "cd398a968197",
+   "c91640c104a0",
+   "a14a36b3a898",
+   "23b016103599",
+   "4199ba454d6d",
+   "64d1157c00f9",
+   "b490cc8eb5a2",
+   "2a204022a491",
+   "0e368326dd89",
+   "0ea6b785aac9",
+   "270f39353a96",
+   "d477c07a3aff",
+   "a24f92abf314",
+   "57d4a07e7c62",
+   "202681154112",
+   "15ef1232d6f5",
+   "bbce295db8ba",
+   "124d62ccaa9f",
+   "9109c98bba7c",
+   "fc9d8f00cf53"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/ferritin-blood-levels.md",
+  "blob": "7d198a77b878b0b83c1e8b487761b575c2d0dfa5",
+  "blocs": [
+   "3ced274280b3",
+   "799007a4353a",
+   "1ea36ebdaa0c",
+   "5a3bc7f69ad2",
+   "4199ba454d6d",
+   "d0095eb21b0c",
+   "c18e3a22060c",
+   "8be17f73beb0",
+   "fd20d4625079",
+   "175007eb13bc",
+   "7efda0dca24d",
+   "648bfd8f3bd4",
+   "316f752600fb",
+   "a47cc63102ae",
+   "d7e68d40c18c",
+   "308f3cf0c945",
+   "b79c7d9ba17d",
+   "8a8f6f46942b",
+   "178a8882ee59",
+   "1e0979d2ead0"
+  ]
+ },
+ "motifs": []
+}

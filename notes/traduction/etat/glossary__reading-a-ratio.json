@@ -1,0 +1,28 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/reading-a-ratio.md",
+  "blob": "385186a26d380be579a15f3712af7580b9345f7a",
+  "blocs": [
+   "70839e1c5510",
+   "08abc07b7499",
+   "079e2ba491cd",
+   "c7708d9f2006",
+   "0bd1fdce78df",
+   "1dbc5d87bf20"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/reading-a-ratio.md",
+  "blob": "0d8c25027f5d086dc2bebdf296ddb16085d7a486",
+  "blocs": [
+   "957930480c35",
+   "83ad75686356",
+   "065aa467762c",
+   "82c4ce0bccd2",
+   "59e3e23920ce",
+   "828e6e1e5ac7"
+  ]
+ },
+ "motifs": []
+}

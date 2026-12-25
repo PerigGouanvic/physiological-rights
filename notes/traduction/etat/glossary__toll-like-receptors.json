@@ -1,0 +1,30 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/toll-like-receptors.md",
+  "blob": "d2bae7e9005bd8493ab2844e6dfc19d79b67b2dc",
+  "blocs": [
+   "b69af9d076c6",
+   "26715e07be22",
+   "7a028004cfe9",
+   "e0fa5aa9a0da",
+   "b1b79c513527",
+   "e311be69d5a4",
+   "19f100a014ae"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/toll-like-receptors.md",
+  "blob": "82de265049bf303aa7b91c635482b76a3aba4ca0",
+  "blocs": [
+   "81aada62ee8f",
+   "ab85e7aa0ae4",
+   "f0f02ab64104",
+   "9514285c9e01",
+   "2356923e0920",
+   "57c1278da238",
+   "556c05ec0dc4"
+  ]
+ },
+ "motifs": []
+}

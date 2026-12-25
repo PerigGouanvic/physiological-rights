@@ -1,0 +1,38 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/vitamin-k-carboxylation.md",
+  "blob": "0b6a418ac618e319d807a64529726fa61a4cc730",
+  "blocs": [
+   "6fd559e56caf",
+   "9a34778284e3",
+   "d3c1ba7a8f04",
+   "1cef300032f3",
+   "b0d9a5525025",
+   "aa4871dbec06",
+   "65ce64ed4dd9",
+   "320f1049d38c",
+   "f62c14ca061a",
+   "722e11660479",
+   "5352d361f205"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/vitamin-k-carboxylation.md",
+  "blob": "39ef3c2938df1984381d84b88690f7a3941b9cb9",
+  "blocs": [
+   "009902f9bc4f",
+   "93af909c8363",
+   "0abf22b1c199",
+   "2aab2f68858c",
+   "feb6d590350e",
+   "88629cc3de85",
+   "cc72ce8ca434",
+   "4de7143e7bc4",
+   "3957dcfe88a7",
+   "59e801516d3f",
+   "13e028037280"
+  ]
+ },
+ "motifs": []
+}

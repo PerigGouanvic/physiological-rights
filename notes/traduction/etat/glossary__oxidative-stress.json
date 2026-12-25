@@ -1,0 +1,38 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/oxidative-stress.md",
+  "blob": "a08425507a784ce88388a5ab3f2fa3bbe36ec975",
+  "blocs": [
+   "f59cbf48ad59",
+   "ed9b7d8b5c33",
+   "e6c0720bc006",
+   "655e611311bc",
+   "8593ed321dc1",
+   "320f1049d38c",
+   "c0fb615dacfa",
+   "e1ecd82dc988",
+   "eb29f1e9fbd0",
+   "de9b2c73234d",
+   "6c73dca0f7aa"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/oxidative-stress.md",
+  "blob": "0bc6631543b7855554f39ebac2909f495f045d21",
+  "blocs": [
+   "a0d5c98ab05a",
+   "966685536b7b",
+   "99b347551348",
+   "9209a0cc0bfc",
+   "d902b415a715",
+   "4de7143e7bc4",
+   "334d271f8530",
+   "2844088554ac",
+   "d9f59ec35656",
+   "e96e5875b39e",
+   "3e0c9ccf2ecd"
+  ]
+ },
+ "motifs": []
+}

@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/functional-tests.md",
+  "blob": "e587b3e3d4bc900e0e4e9c130109a3c40a32281b",
+  "blocs": [
+   "dec069505d61",
+   "10b376c7e8e0",
+   "b85c4911b15f",
+   "01645c982111",
+   "f1e00dbf2b24",
+   "54377dee7277",
+   "320f1049d38c",
+   "0bfb0f101a44",
+   "11fc2b7a4d04",
+   "f41c020840fe",
+   "f97bc1afe8b5",
+   "88b02b90a7d2"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/functional-tests.md",
+  "blob": "33d9a30f0cdfaf8756c86f40a1f3e88eba96790d",
+  "blocs": [
+   "ab7304046974",
+   "147e5f8f8480",
+   "6639b90fb441",
+   "3cb7038ff76e",
+   "c21f4f25cbd5",
+   "07ebc98a4325",
+   "4de7143e7bc4",
+   "cf3a84fd17d8",
+   "36da2456b7d9",
+   "322b512e86ed",
+   "1cbd7f2e5569",
+   "2cf4baf02863"
+  ]
+ },
+ "motifs": []
+}

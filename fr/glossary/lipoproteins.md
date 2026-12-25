@@ -1,0 +1,30 @@
+---
+lang: fr
+permalink: /fr/glossary/lipoproteins/
+en_url: /glossary/lipoproteins/
+layout: term
+slug: lipoproteins
+title: "Lipoprotéines : VLDL, LDL, HDL"
+short: "Les particules qui transportent les graisses, le cholestérol et les vitamines liposolubles dans le sang, qui est fait d'eau. Le foie envoie la graisse dans les VLDL ; les LDL sont ce qui reste quand les VLDL ont déchargé une bonne part de leur graisse ; les HDL ramènent le cholestérol."
+match: ['lipoprotéines?', 'VLDL', 'LDL', 'HDL']
+---
+<figure class="tc-fig">
+<svg class="dg" viewBox="0 0 340 274" role="img" aria-labelledby="dg-lipoproteins-t"><title id="dg-lipoproteins-t">Une particule de lipoprotéine, et la graisse qui quitte le foie en VLDL et devient LDL</title><defs><marker id="ah-lipoproteins" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="dg-head"/></marker></defs><text x="10" y="18" class="dg-strong">Une particule de lipoprotéine</text><circle cx="80" cy="92" r="40" class="dg-box dg-accent"/><circle cx="128.0" cy="92.0" r="3.5" class="dg-dot"/><circle cx="125.1" cy="108.4" r="3.5" class="dg-dot"/><circle cx="116.8" cy="122.9" r="3.5" class="dg-dot"/><circle cx="104.0" cy="133.6" r="3.5" class="dg-dot"/><circle cx="88.3" cy="139.3" r="3.5" class="dg-dot"/><circle cx="71.7" cy="139.3" r="3.5" class="dg-dot"/><circle cx="56.0" cy="133.6" r="3.5" class="dg-dot"/><circle cx="43.2" cy="122.9" r="3.5" class="dg-dot"/><circle cx="34.9" cy="108.4" r="3.5" class="dg-dot"/><circle cx="32.0" cy="92.0" r="3.5" class="dg-dot"/><circle cx="34.9" cy="75.6" r="3.5" class="dg-dot"/><circle cx="43.2" cy="61.1" r="3.5" class="dg-dot"/><circle cx="56.0" cy="50.4" r="3.5" class="dg-dot"/><circle cx="71.7" cy="44.7" r="3.5" class="dg-dot"/><circle cx="88.3" cy="44.7" r="3.5" class="dg-dot"/><circle cx="104.0" cy="50.4" r="3.5" class="dg-dot"/><circle cx="116.8" cy="61.1" r="3.5" class="dg-dot"/><circle cx="125.1" cy="75.6" r="3.5" class="dg-dot"/><text x="80" y="88" text-anchor="middle" class="dg-small">cœur : graisses,</text><text x="80" y="103" text-anchor="middle" class="dg-small">cholestérol</text><text x="148" y="58" class="dg-muted">surface : une couche de</text><text x="148" y="73" class="dg-muted">phospholipides, surtout la</text><text x="148" y="88" class="dg-muted">phosphatidylcholine, et des</text><text x="148" y="103" class="dg-muted">protéines qui l'étiquettent</text><text x="148" y="126" class="dg-muted">aussi : vitamine E,</text><text x="148" y="141" class="dg-muted">CoQ10, caroténoïdes</text><line x1="10" y1="160" x2="330" y2="160" class="dg-grid"/><rect x="10" y="182" width="90" height="40" rx="7" class="dg-box"/><text x="55" y="207" text-anchor="middle" class="dg-strong">Foie</text><line x1="100" y1="202" x2="123" y2="202" class="dg-arrow" marker-end="url(#ah-lipoproteins)"/><rect x="125" y="182" width="90" height="40" rx="7" class="dg-box dg-accent"/><text x="170" y="207" text-anchor="middle" class="dg-strong">VLDL</text><line x1="215" y1="202" x2="238" y2="202" class="dg-arrow" marker-end="url(#ah-lipoproteins)"/><rect x="240" y="182" width="90" height="40" rx="7" class="dg-box"/><text x="285" y="207" text-anchor="middle" class="dg-strong">LDL</text><text x="170" y="176" text-anchor="middle" class="dg-muted">il faut de la choline</text><text x="285" y="240" text-anchor="middle" class="dg-muted">une fois la graisse</text><text x="285" y="254" text-anchor="middle" class="dg-muted">livrée aux tissus</text><text x="55" y="240" text-anchor="middle" class="dg-muted">sinon, la graisse</text><text x="55" y="254" text-anchor="middle" class="dg-muted">reste ici</text></svg>
+<figcaption>Schéma, non à l'échelle. Les HDL, qui ramènent le cholestérol des tissus, ne figurent pas dans le cadre du bas.</figcaption>
+</figure>
+
+Les graisses et le cholestérol ne se dissolvent pas dans le sang. Ils voyagent emballés dans des **lipoprotéines** : des particules au cœur de graisses (triglycérides) et de cholestérol, enveloppées d'une seule couche de phospholipides et de protéines qui permet à la particule de rester en suspension et dit aux cellules ce qu'elle est. Des nutriments liposolubles comme la vitamine E et le coenzyme Q10 voyagent avec elles.
+
+On nomme les lipoprotéines d'après leur densité. Le foie emballe la graisse qu'il envoie dans des **VLDL** (lipoprotéines de très basse densité). En route, les VLDL déchargent leur graisse dans le muscle et le tissu adipeux, rétrécissent, et ce qui reste, ce sont les **LDL** (lipoprotéines de basse densité), riches en cholestérol, qu'elles livrent aux cellules. Les **HDL** (lipoprotéines de haute densité) ramènent le cholestérol vers le foie. Le « cholestérol LDL » d'un compte rendu de laboratoire est le cholestérol transporté dans les particules LDL, non une autre sorte de cholestérol.
+
+### La choline et le foie gras {#choline-and-the-fatty-liver}
+
+Pour bâtir des VLDL, il faut au foie de la **phosphatidylcholine** pour la surface de la particule, et donc de la choline. La [page sur la choline](/rights/choline/) explique que, lorsque la choline manque, l'exportation des VLDL échoue et la graisse s'accumule dans les cellules du foie. Une revue de 2006 rapporte que, **« privés de choline alimentaire, la plupart des hommes et des femmes ménopausées ont présenté des signes d'atteinte d'organe (foie gras ou lésions musculaires) »**.{% include cite.html id="zeisel-2006" ex="abstract" %}
+
+Le même transport peut échouer pour une vitamine. La [page sur la vitamine E](/rights/vitamin-e/) décrit une maladie héréditaire, l'AVED, où le foie ne peut pas charger la vitamine E dans les VLDL, si bien que les taux sanguins restent très bas malgré un apport normal.
+
+### Voir aussi {#see-also}
+- [Droit à un statut suffisant en choline](/rights/choline/)
+- [Droit à un statut suffisant en vitamine E (toutes ses formes)](/rights/vitamin-e/)
+- [Statines : ce qu'elles prennent, et ce qui est dû](/drugs/statins/)
+- [Membranes cellulaires](/glossary/cell-membranes/), [Voie du mévalonate](/glossary/mevalonate-pathway/), [Méthylation](/glossary/methylation/)

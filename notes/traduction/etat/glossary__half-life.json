@@ -1,0 +1,44 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/half-life.md",
+  "blob": "b2686c05597091319b8a33283cc4b9e1963b6f79",
+  "blocs": [
+   "6c82e98afc0f",
+   "0a2fda3ef893",
+   "8beeced71ec6",
+   "3d433d1124c9",
+   "ef46394ad574",
+   "c5e627d87f33",
+   "d8230121f0c5",
+   "55da6b07b495",
+   "eb1f8e55f5d4",
+   "320f1049d38c",
+   "d650ad433752",
+   "6b71b0df6fa6",
+   "640e92bc2484",
+   "2049c7bec418"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/half-life.md",
+  "blob": "e420745f235ecaf72abe2052914bfe92c3ae27e4",
+  "blocs": [
+   "3a6a752491bc",
+   "c9c3e7207666",
+   "5559293d0901",
+   "ad833ed1859e",
+   "d08b7812623d",
+   "b1806294d84e",
+   "13bd27e0b68c",
+   "90f7e4854989",
+   "d0b9781683b3",
+   "4de7143e7bc4",
+   "d650ad433752",
+   "ae9d44091884",
+   "150761880abd",
+   "1bfeb7039a2f"
+  ]
+ },
+ "motifs": []
+}

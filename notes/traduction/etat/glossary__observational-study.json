@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/observational-study.md",
+  "blob": "5eb80c5414c90f23e5bb659068f755cd3c6e022e",
+  "blocs": [
+   "30bcb464ea94",
+   "2a739bc7d0c8",
+   "f75805032ec0",
+   "cd5305beee2d",
+   "b0a12f9b26c0",
+   "9cddc2c3419a",
+   "a210c9009a27",
+   "320f1049d38c",
+   "a631d1c056a2",
+   "5aa7ca024899",
+   "7e592d789f39",
+   "a306299b4684"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/observational-study.md",
+  "blob": "33a1f106292b89c0ea422671a1b7c0154d22f3bc",
+  "blocs": [
+   "c915ee28fe17",
+   "6e9bedc528bc",
+   "23bd4818f7ab",
+   "b41924175c15",
+   "01089c6b42c0",
+   "a578b67e46d8",
+   "c3ac8c2f41c7",
+   "4de7143e7bc4",
+   "9a3e5946273e",
+   "d45ae9ed5384",
+   "4c811273e1c8",
+   "2e537993bebc"
+  ]
+ },
+ "motifs": []
+}

@@ -1,0 +1,36 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/mevalonate-pathway.md",
+  "blob": "1f7fafbea8c5d54c0b0208703813baad4351fb88",
+  "blocs": [
+   "2a442212bb72",
+   "7b41f0e95a49",
+   "8910ca03b372",
+   "298fd21e9a15",
+   "a49db1e12aa5",
+   "320f1049d38c",
+   "722e11660479",
+   "7a82d85c7870",
+   "2ef53b06011c",
+   "edbd10e746f0"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/mevalonate-pathway.md",
+  "blob": "d20165fe4874afbd90c88491372b36ec8bb65fd4",
+  "blocs": [
+   "2cd7362edbad",
+   "15b86877a147",
+   "329421ec6204",
+   "505c3c1ff155",
+   "2064de795115",
+   "4de7143e7bc4",
+   "59e801516d3f",
+   "f7458f92bafc",
+   "94d76af3f338",
+   "43223f0dbb1b"
+  ]
+ },
+ "motifs": []
+}

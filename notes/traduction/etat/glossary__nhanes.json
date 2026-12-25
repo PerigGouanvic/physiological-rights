@@ -1,0 +1,46 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/nhanes.md",
+  "blob": "5b13745048e01e52b31abbaff26e5d4e4196baa2",
+  "blocs": [
+   "b68820c0e29c",
+   "66e2bc1ddcef",
+   "47ca04c74ebc",
+   "1889f03338b7",
+   "bbb423b4f155",
+   "66a89bed559b",
+   "451b135ddc3b",
+   "278294aa9669",
+   "73af141440bf",
+   "320f1049d38c",
+   "640e92bc2484",
+   "5ffa21b68ba1",
+   "f7df41045f18",
+   "5aa7ca024899",
+   "6eb5b1033078"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/nhanes.md",
+  "blob": "b033ffe10c343bd2dba7d49537d1ae5d7eae45aa",
+  "blocs": [
+   "cf89e8ea94be",
+   "c528d83a1cf3",
+   "f230579b0d26",
+   "798e5d90fd18",
+   "faaa7bc8e04a",
+   "728d7566295b",
+   "638039fb49dc",
+   "672016e661b9",
+   "d9b01c6cd9a9",
+   "4de7143e7bc4",
+   "150761880abd",
+   "5ffa21b68ba1",
+   "f7df41045f18",
+   "d45ae9ed5384",
+   "db07f83754c9"
+  ]
+ },
+ "motifs": []
+}

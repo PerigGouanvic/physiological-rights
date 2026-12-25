@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/randomised-controlled-trial.md",
+  "blob": "babbbb5f30ed24c1904b5a24aa5c8ae92a545855",
+  "blocs": [
+   "ab772787bdd2",
+   "a3f47d900bc9",
+   "51dfdc220e81",
+   "003b1238c8f6",
+   "4acb0d0dcc63",
+   "b0fbd38c8ce7",
+   "fe3c536ebfab",
+   "320f1049d38c",
+   "f9b7da6a796d",
+   "37bcaa2f6aff",
+   "6b71b0df6fa6",
+   "78e092c7d550"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/randomised-controlled-trial.md",
+  "blob": "20fc78d9a0668cc96b1968365c7d505858a74e99",
+  "blocs": [
+   "fa88aee941da",
+   "fefcf60037d2",
+   "c13b48aca506",
+   "e8cf24fad035",
+   "d7cbe8f1f727",
+   "1e27c74359c8",
+   "8f18cd85d201",
+   "4de7143e7bc4",
+   "21408273d7a5",
+   "9f963b74085c",
+   "ae9d44091884",
+   "deec5cd9a79c"
+  ]
+ },
+ "motifs": []
+}

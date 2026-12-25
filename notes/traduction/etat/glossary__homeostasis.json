@@ -1,0 +1,42 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/homeostasis.md",
+  "blob": "d63d3f1f0e94895a392aaee78e551dc301e3757f",
+  "blocs": [
+   "09caa3917612",
+   "00a75b27cdf8",
+   "4cecb1ad5337",
+   "35d2c039e04f",
+   "3c902fead578",
+   "9ba84b2bf0d5",
+   "2571ba1c1fe3",
+   "320f1049d38c",
+   "f7df41045f18",
+   "2e948f34b052",
+   "d5029258db4a",
+   "c7f35612ad4c",
+   "b1aa459a8c80"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/homeostasis.md",
+  "blob": "f47cb5aa5f009b9de60f6e98eee87b9444a34303",
+  "blocs": [
+   "508b3e152240",
+   "4dc775123fc1",
+   "039b6cd7bb6b",
+   "9010dbabfe26",
+   "0708a3f77400",
+   "2bf42a90e3d6",
+   "6ee4f4623140",
+   "4de7143e7bc4",
+   "f7df41045f18",
+   "72bc757184c2",
+   "a7f60dc05c09",
+   "20e646d9900e",
+   "5d87197f6604"
+  ]
+ },
+ "motifs": []
+}

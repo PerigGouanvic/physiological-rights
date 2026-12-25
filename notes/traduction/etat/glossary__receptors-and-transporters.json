@@ -1,0 +1,36 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/receptors-and-transporters.md",
+  "blob": "db43d4f16542f900a4fac07873600f6aa6def521",
+  "blocs": [
+   "ec6ec2ea27ec",
+   "8a727af47943",
+   "c101f7fd2380",
+   "be2b24f3f31e",
+   "1fbeba3f64dd",
+   "320f1049d38c",
+   "11fc2b7a4d04",
+   "cab819970f8f",
+   "71b5d6e2185c",
+   "d21ce559b9de"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/receptors-and-transporters.md",
+  "blob": "d309bba6f06a7c9e9261d0c9a859a48e39bda53d",
+  "blocs": [
+   "99619b35870e",
+   "8cacb5d096e8",
+   "b7b8f4c308ba",
+   "b195dcb32e45",
+   "c88b129c0b19",
+   "4de7143e7bc4",
+   "36da2456b7d9",
+   "70c60bc2bdfd",
+   "c835eb6e447c",
+   "9f0362ac5752"
+  ]
+ },
+ "motifs": []
+}

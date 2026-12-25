@@ -1,0 +1,36 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/folic-acid-and-folate.md",
+  "blob": "f00abec04e1c31b07f510baaf180b115ad8e5270",
+  "blocs": [
+   "46157cd3f9e9",
+   "799f46e2be7f",
+   "bbec688d196a",
+   "01c9d4b9be1c",
+   "94d0fa464916",
+   "f9de8c2e2b63",
+   "320f1049d38c",
+   "71b5d6e2185c",
+   "0bfb0f101a44",
+   "23b682067fc2"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/folic-acid-and-folate.md",
+  "blob": "112f12d9e55962b4904a1def7810b99325300711",
+  "blocs": [
+   "e01b4da2c764",
+   "fe62819fd081",
+   "2394afd0a862",
+   "b7d294ffe3dd",
+   "ef56bc38db63",
+   "73915066bf63",
+   "4de7143e7bc4",
+   "c835eb6e447c",
+   "cf3a84fd17d8",
+   "e6e577703bc9"
+  ]
+ },
+ "motifs": []
+}

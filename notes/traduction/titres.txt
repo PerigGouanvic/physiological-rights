@@ -130,3 +130,48 @@ glossary/energy-metabolism | Métabolisme énergétique : mitochondries et ATP
 glossary/epigenetics | Épigénétique et méthylation de l'ADN
 glossary/evidence-based-medicine | Médecine fondée sur les données probantes, hiérarchie des preuves
 glossary/ferritin | Ferritine et saturation de la transferrine
+glossary/folic-acid-and-folate | Acide folique et folate
+glossary/fortification | Enrichissement
+glossary/functional-tests | Tests fonctionnels : ETKAC, EGRAC, MMA, holotranscobalamine, homocystéine
+glossary/genetic-polymorphism | Polymorphisme génétique, hétérozygote, homozygote
+glossary/half-life | Demi-vie
+glossary/homeostasis | Homéostasie
+glossary/human-rights-instruments | Le PIDESC, le Comité de l'ONU et ses Observations générales
+glossary/iatrogenic | Iatrogène
+glossary/inflammation-markers | Marqueurs d'inflammation : CRP, cytokines, réponse de phase aiguë
+glossary/insulin-resistance | Insulinorésistance et hyperinsulinémie
+glossary/lipoproteins | Lipoprotéines : VLDL, LDL, HDL
+glossary/meta-analysis | Méta-analyse, revue systématique
+glossary/methylation | Méthylation et cycle de la méthionine
+glossary/mevalonate-pathway | Voie du mévalonate et HMG-CoA réductase
+glossary/nhanes | NHANES
+glossary/observational-study | Étude observationnelle : cohorte, étude transversale, confusion
+glossary/omega-3-index | Indice oméga-3
+glossary/orthomolecular | Orthomoléculaire
+glossary/oxidative-stress | Stress oxydatif, antioxydants, redox
+glossary/prevalence-and-incidence | Prévalence et incidence
+glossary/randomised-controlled-trial | Essai contrôlé randomisé (ECR)
+glossary/reading-a-ratio | Rapport de risques instantanés, rapport de cotes, risque relatif : lire 0,78
+glossary/receptors-and-transporters | Récepteurs et transporteurs
+glossary/red-cell-indices | Indices des globules rouges : VGM, macrocytose, anémie mégaloblastique
+glossary/reference-range | Intervalle de référence
+glossary/routes-of-administration | Voies d'administration : orale, intramusculaire, intraveineuse
+glossary/standard-of-care | Norme de soins
+glossary/statistical-significance | Signification statistique, valeur p, résultat nul
+glossary/subclinical-deficiency | Carence infraclinique (et pourquoi ce site évite le terme)
+glossary/subgroup-analysis | Analyse de sous-groupes, analyse a posteriori
+glossary/test-accuracy | Sensibilité, spécificité, faux négatifs
+glossary/thyroid-axis | Axe thyroïdien : TSH, T4, T3
+glossary/toll-like-receptors | Récepteurs de type Toll
+glossary/units-of-measurement | Unités : nmol/L, ng/mL, µg, mg, UI
+glossary/vitamin-k-carboxylation | Vitamine K et carboxylation
+glossary/b12-blood-levels | Taux sanguins de vitamine B12, et ce que veut dire une valeur basse
+glossary/ferritin-blood-levels | Taux sanguins de ferritine, des adolescentes aux chasseurs inuits
+glossary/folate-blood-levels | Taux de folate sérique, avant et après l'enrichissement
+glossary/homocysteine-blood-levels | Taux sanguins d'homocystéine, selon le sexe, l'alimentation et le statut vitaminique
+glossary/magnesium-blood-levels | Taux sanguins de magnésium, et les limites que fixent les laboratoires
+glossary/potassium-blood-levels | Taux sanguins de potassium, au repos, à l'effort et dans le tube
+glossary/red-cell-folate-levels | Taux de folate érythrocytaire, et le seuil du tube neural
+glossary/testosterone-blood-levels | Taux sanguins de testostérone chez l'homme et chez la femme
+glossary/vitamin-d-blood-levels | Les taux sanguins de vitamine D, des Massaï à la clinique
+glossary/vitamin-e-blood-levels | Taux sanguins de vitamine E, des Samburu aux gens qui prennent des suppléments

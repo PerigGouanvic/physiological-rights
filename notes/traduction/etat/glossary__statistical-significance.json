@@ -1,0 +1,42 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/statistical-significance.md",
+  "blob": "f631d78ce0224b1359899a439ff4770edda0cef9",
+  "blocs": [
+   "d4cbe361c558",
+   "1c7ef762519a",
+   "3e98f9bcb0f4",
+   "f056f207834a",
+   "a17c6b3e7787",
+   "960ddaa163df",
+   "d05dea3ba56f",
+   "677938dee038",
+   "320f1049d38c",
+   "9ef3e7a61e65",
+   "6b71b0df6fa6",
+   "d650ad433752",
+   "ffb2a49c4945"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/statistical-significance.md",
+  "blob": "d8607540037d97b645ba377e64bbd8831ddcefa5",
+  "blocs": [
+   "a24c8faa5711",
+   "a6dfebff40f2",
+   "07c0dfd419c7",
+   "55faeb681336",
+   "30623aa089a1",
+   "c0b87c0852e6",
+   "5c30da3c924c",
+   "5ba8a7d5483b",
+   "4de7143e7bc4",
+   "398fc1eeaf73",
+   "ae9d44091884",
+   "d650ad433752",
+   "8c4c6ae21ab0"
+  ]
+ },
+ "motifs": []
+}

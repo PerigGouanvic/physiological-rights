@@ -1,0 +1,42 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/iatrogenic.md",
+  "blob": "2286cf53515c3908412e92ff70969bfc8bd5aa03",
+  "blocs": [
+   "50efb0704b3a",
+   "3b922c5a49da",
+   "5777bdf54d66",
+   "b366d29d1ac8",
+   "67ad0989c709",
+   "0e6ab1d8be44",
+   "c3be30c4268a",
+   "253be8be686e",
+   "320f1049d38c",
+   "3c4daa502d54",
+   "83bf50a50fac",
+   "cab819970f8f",
+   "9837237e36f9"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/iatrogenic.md",
+  "blob": "ccb6c432c49ba933605ac3f8b93f181e8411defa",
+  "blocs": [
+   "435f7dbd6be9",
+   "1b84eea05684",
+   "af33429caa2f",
+   "1eb9be7c3bdf",
+   "c37a0d4536fb",
+   "2f787f3b615a",
+   "bfe51151c865",
+   "458ecab9252e",
+   "4de7143e7bc4",
+   "c6539eb27ec1",
+   "187a6e51e7aa",
+   "70c60bc2bdfd",
+   "e9484f0773f9"
+  ]
+ },
+ "motifs": []
+}

@@ -1,0 +1,38 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/methylation.md",
+  "blob": "c6d12020e1b3fac2470460043e23c118e2581441",
+  "blocs": [
+   "824a6a591713",
+   "555c420f226d",
+   "0ff1c05ae478",
+   "2b924a67a66c",
+   "e8d02d161dd8",
+   "92cf8480b7bf",
+   "320f1049d38c",
+   "71b5d6e2185c",
+   "f7a17bc58cd2",
+   "31135dd259c3",
+   "a8509359822c"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/methylation.md",
+  "blob": "65131c086e1d3b331d5039e2ab9c1c0899d40d98",
+  "blocs": [
+   "26692857e78a",
+   "a947a8e3aea4",
+   "0ed0e6cae25a",
+   "b6a98f17b652",
+   "7197b7cb5fab",
+   "d0e6c9f10255",
+   "4de7143e7bc4",
+   "c835eb6e447c",
+   "0453fcba81d8",
+   "f86cf858e366",
+   "c1e95d3906f6"
+  ]
+ },
+ "motifs": []
+}

@@ -1,0 +1,27 @@
+---
+lang: fr
+permalink: /fr/glossary/oxidative-stress/
+en_url: /glossary/oxidative-stress/
+layout: term
+slug: oxidative-stress
+title: "Stress oxydatif, antioxydants, redox"
+short: "Le stress oxydatif est un excès de molécules réactives, comme les radicaux libres, par rapport à la capacité du corps de les neutraliser. Les antioxydants les neutralisent, et la plupart doivent ensuite être rétablis par d'autres nutriments, à la chaîne."
+match: ['stress oxydatif', 'dommages? oxydatifs?', 'antioxydants?', 'radica(l|ux) libres?', 'redox', 'oxydoréduction', 'espèces réactives de l''oxygène', 'peroxydation( des lipides| lipidique)?']
+---
+<figure class="tc-fig">
+<svg class="dg" viewBox="0 0 340 284" role="img" aria-labelledby="dg-oxidative-stress-t"><title id="dg-oxidative-stress-t">La chaîne antioxydante : vitamine E, vitamine C, glutathion et glutathion réductase</title><defs><marker id="ah-oxidative-stress" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="dg-head"/></marker></defs><rect x="10" y="10" width="200" height="32" rx="7" class="dg-box"/><text x="110" y="31" text-anchor="middle" class="dg-strong">Radical libre</text><text x="222" y="31" class="dg-muted">dans les graisses</text><line x1="110" y1="42" x2="110" y2="66" class="dg-arrow" marker-end="url(#ah-oxidative-stress)"/><text x="120" y="58" class="dg-muted">neutralisé par</text><rect x="10" y="68" width="200" height="32" rx="7" class="dg-box dg-accent"/><text x="110" y="89" text-anchor="middle" class="dg-strong">Vitamine E</text><text x="222" y="89" class="dg-muted">dans la membrane</text><line x1="110" y1="100" x2="110" y2="124" class="dg-arrow" marker-end="url(#ah-oxidative-stress)"/><text x="120" y="116" class="dg-muted">rétablie par</text><rect x="10" y="126" width="200" height="32" rx="7" class="dg-box"/><text x="110" y="147" text-anchor="middle" class="dg-strong">Vitamine C</text><text x="222" y="147" class="dg-muted">dans l'eau</text><line x1="110" y1="158" x2="110" y2="182" class="dg-arrow" marker-end="url(#ah-oxidative-stress)"/><text x="120" y="174" class="dg-muted">rétablie par</text><rect x="10" y="184" width="200" height="32" rx="7" class="dg-box"/><text x="110" y="205" text-anchor="middle" class="dg-strong">Glutathion (GSH)</text><text x="222" y="205" class="dg-muted">dans les cellules</text><line x1="110" y1="216" x2="110" y2="240" class="dg-arrow" marker-end="url(#ah-oxidative-stress)"/><text x="120" y="232" class="dg-muted">rétabli par</text><rect x="10" y="242" width="200" height="34" rx="7" class="dg-box"/><text x="110" y="264" text-anchor="middle" class="dg-strong">Glutathion réductase</text><text x="222" y="257" class="dg-muted">avec B2 (FAD)</text><text x="222" y="271" class="dg-muted">et de NADPH</text></svg>
+<figcaption>Schéma. Chaque antioxydant, après avoir neutralisé un radical, est lui-même oxydé et doit être rétabli par le suivant. Simplifié : d'autres enzymes et nutriments, comme le sélénium, y prennent part.</figcaption>
+</figure>
+
+Un **radical libre** est une molécule à électron non apparié, ce qui la rend réactive : elle tend à prendre un électron à ce qui se trouve à côté, un lipide de membrane, une protéine ou l'ADN, et peut déclencher une chaîne de dégâts. Le corps produit sans cesse de telles molécules, dans les mitochondries comme sous-produit du {% include term.html id="energy-metabolism" text="métabolisme énergétique" %} et dans les cellules immunitaires comme arme. Certaines, dont le peroxyde d'hydrogène, servent aussi de signaux. Le **stress oxydatif** est l'état où leur production dépasse la capacité de les neutraliser. **Redox** (réduction et oxydation) est le nom général de ces échanges d'électrons.
+
+Un **antioxydant** neutralise un radical en lui donnant un électron, et s'oxyde lui-même ce faisant. Pour travailler de nouveau, il doit être rétabli. C'est pourquoi les antioxydants agissent à la chaîne plutôt qu'un par un. La vitamine E, logée dans les membranes, arrête la réaction en chaîne dans les graisses de la membrane ; Buettner note que **« la vitamine C est capable de recycler la vitamine E »**.{% include cite.html id="buettner-1993" ex="abstract" %} La vitamine C est à son tour rétablie avec l'aide du glutathion, et le glutathion oxydé l'est par la glutathion réductase, une enzyme qui a besoin de riboflavine.
+
+La [page sur le glutathion](/rights/glutathione/) en conclut qu'un glutathion suffisant dépend de ses matériaux et de ses cofacteurs (cystéine, glycine, sélénium, riboflavine), et que le manque d'un seul peut affaiblir tout le cycle. Le glutathion lui-même, pris par la bouche, atteint mal le sang : une étude de 1992, à dose unique chez sept volontaires en bonne santé, laissait penser que **« la disponibilité systémique du glutathion est négligeable chez l'homme »**.{% include cite.html id="witschi-1992" ex="abstract" %}
+
+### Voir aussi {#see-also}
+- [Droit à un statut suffisant en glutathion](/rights/glutathione/)
+- [Droit à un statut suffisant en vitamine E (toutes ses formes)](/rights/vitamin-e/)
+- [Droit à un statut suffisant en vitamine C](/rights/vitamin-c/)
+- [Des biomarqueurs validés du stress oxydatif existent. Aucun ne figure dans votre bilan sanguin courant.](/did-you-know/oxidative-stress-biomarkers-exist-but-absent-from-care/)
+- [Métabolisme énergétique](/glossary/energy-metabolism/), [Cofacteur](/glossary/cofactor/), [Membranes cellulaires](/glossary/cell-membranes/)

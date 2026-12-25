@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/reference-range.md",
+  "blob": "a3ebcd882f1a6b49c0f81d0f0f14ad7ff9029038",
+  "blocs": [
+   "b162b611d969",
+   "78ca12b0353a",
+   "1be6d5d1c32e",
+   "ca452f79e81e",
+   "1158a7cd00e7",
+   "d078f2392fac",
+   "320f1049d38c",
+   "e102a99ce545",
+   "1935bd915bff",
+   "b79152ed9eb6",
+   "88b02b90a7d2",
+   "15f2da4a7897"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/reference-range.md",
+  "blob": "094ae1b7f092de7081ecd458a4294baa6218718c",
+  "blocs": [
+   "e38bdb9954b4",
+   "b5e4bbef9f12",
+   "18e30fa3949f",
+   "a3adb74758f6",
+   "2b4c3b5a4513",
+   "8388a0f68b1e",
+   "4de7143e7bc4",
+   "35763c112ee0",
+   "bb2f91ec55b5",
+   "cb83ffe64392",
+   "2cf4baf02863",
+   "197775e4c537"
+  ]
+ },
+ "motifs": []
+}

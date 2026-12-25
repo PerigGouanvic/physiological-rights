@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/thyroid-axis.md",
+  "blob": "cb93077b715544c369d518ca88287cf421a2a8f6",
+  "blocs": [
+   "4f6779460166",
+   "5479e3045db3",
+   "ce70852ae415",
+   "efdab55941a7",
+   "1490cb07d071",
+   "7cfddca22049",
+   "efccfe9bfa8b",
+   "320f1049d38c",
+   "921fc176227f",
+   "3c4ada5a9c07",
+   "8a5475e94dbf",
+   "b644fe6e404a"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/thyroid-axis.md",
+  "blob": "66617a18da74b04dfe3f88b527de190b6c521456",
+  "blocs": [
+   "f8c8adc9e123",
+   "7c9518481c9c",
+   "05b03641fed6",
+   "cb0cf74ed4bc",
+   "dc0c2d54b91f",
+   "cd53d9e14fad",
+   "09c41aaaf6cf",
+   "4de7143e7bc4",
+   "a8298b6c05d3",
+   "fea4c2e3867f",
+   "375d83dea5fc",
+   "6ebe22033095"
+  ]
+ },
+ "motifs": []
+}

@@ -1,0 +1,48 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/insulin-resistance.md",
+  "blob": "58d5cd15ef25c0bd0e60306dc02eb99ee162e738",
+  "blocs": [
+   "41b0bd629895",
+   "76bc1227d897",
+   "d8a439d033ea",
+   "c7b9e7da7a24",
+   "27768a291af4",
+   "e12780c9e6b8",
+   "85ae56f0fd14",
+   "fcea3f36cd23",
+   "8b98c8a41032",
+   "bcd13237692a",
+   "320f1049d38c",
+   "e32b7c283cd0",
+   "d8e397212826",
+   "bb7c77acfc9c",
+   "8a5475e94dbf",
+   "bd942b6a1f92"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/insulin-resistance.md",
+  "blob": "b3fb4df364561ddbcc7f09a65b6a653b40309689",
+  "blocs": [
+   "935fb912dfec",
+   "2f3b0dbe997b",
+   "f4e59685ef5c",
+   "7fc946d8b81d",
+   "b0795d0e4837",
+   "5d677f087fdb",
+   "2f50daebc1ef",
+   "08212fbde57f",
+   "a5e4b728af58",
+   "05574313c8bf",
+   "4de7143e7bc4",
+   "64bb3f25d76e",
+   "8d04a11e58db",
+   "68098c7136c7",
+   "375d83dea5fc",
+   "14700a663998"
+  ]
+ },
+ "motifs": []
+}

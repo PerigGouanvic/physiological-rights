@@ -1,0 +1,42 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/omega-3-index.md",
+  "blob": "7381a25a2f956b25f7c66bf17ef4cc58a616626d",
+  "blocs": [
+   "a9efea127a9c",
+   "ad5cdf7a0bb5",
+   "20a419827ddd",
+   "ecf53ab6860d",
+   "0d28bb91c5fb",
+   "b5f025c34402",
+   "035bd6301f13",
+   "320f1049d38c",
+   "de968eb08fe1",
+   "2ec6a0c4d304",
+   "edec21d64785",
+   "4453b213db6a",
+   "90fa5f84f35d"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/omega-3-index.md",
+  "blob": "f1d994a87dc276b6fa7b68039f69726049dd7eab",
+  "blocs": [
+   "4d3891fdc164",
+   "46b17fe824bb",
+   "77008e249ef3",
+   "4df44bef4ebd",
+   "3d212c47ae11",
+   "bd9875f4dce4",
+   "3e6290ee8c42",
+   "4de7143e7bc4",
+   "d8efde54368d",
+   "424d3cd49f8d",
+   "253c30dda030",
+   "7c2f732612a3",
+   "8bca680190de"
+  ]
+ },
+ "motifs": []
+}

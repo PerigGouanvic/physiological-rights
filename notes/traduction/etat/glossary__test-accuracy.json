@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/test-accuracy.md",
+  "blob": "b54d13afda0995c2de370575e41f689319b19491",
+  "blocs": [
+   "494a0cc7f641",
+   "1e28643eb7dc",
+   "9cc11f7a8186",
+   "5569dff592cd",
+   "1ee0e1e11734",
+   "ee22df986c6a",
+   "320f1049d38c",
+   "fb0dd8646bba",
+   "f41c020840fe",
+   "edec21d64785",
+   "7e8a6529a887",
+   "8a5475e94dbf"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/test-accuracy.md",
+  "blob": "96e487c97dfca9812af91be4cf96a9bd9db6ba45",
+  "blocs": [
+   "3d3fb04a2156",
+   "3fa7eeba1a1c",
+   "d98bd7e685b4",
+   "0a6d8f35db81",
+   "a3d9af37efd7",
+   "24fed5bfa105",
+   "4de7143e7bc4",
+   "68098c7136c7",
+   "322b512e86ed",
+   "253c30dda030",
+   "301db57545c5",
+   "375d83dea5fc"
+  ]
+ },
+ "motifs": []
+}

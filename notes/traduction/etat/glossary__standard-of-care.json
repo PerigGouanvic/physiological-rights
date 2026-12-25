@@ -1,0 +1,42 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/standard-of-care.md",
+  "blob": "bdc492b578281f0cbd81004783911cf5562056c0",
+  "blocs": [
+   "376397997b13",
+   "281e301945c4",
+   "12be5b615571",
+   "b8ff804e5bcc",
+   "b16a29e9247c",
+   "3efd4c547d55",
+   "134461edc0f8",
+   "320f1049d38c",
+   "1e219f3d9299",
+   "a9bc2cb2b08e",
+   "720e569ea7ae",
+   "3dc3fe15194e",
+   "f313026d18af"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/standard-of-care.md",
+  "blob": "c1d6cdddb0d248111a024c0c83f8fb9ad140203b",
+  "blocs": [
+   "2886856aa080",
+   "acd043e971eb",
+   "b30d8e729b5b",
+   "5252e6cc907c",
+   "c8c2afb319d3",
+   "d7143ebd33dd",
+   "044cfb9d13d7",
+   "4de7143e7bc4",
+   "4bed9bc0bd83",
+   "b1eb7ad047a2",
+   "8ae42d4214ca",
+   "88eba82eec94",
+   "11d7d953d8db"
+  ]
+ },
+ "motifs": []
+}

@@ -1,0 +1,30 @@
+---
+lang: fr
+permalink: /fr/glossary/randomised-controlled-trial/
+en_url: /glossary/randomised-controlled-trial/
+layout: term
+slug: randomised-controlled-trial
+title: "Essai contrôlé randomisé (ECR)"
+short: "Une étude où le hasard décide qui reçoit l'intervention et qui reçoit une comparaison, souvent un placebo, si bien qu'on peut attribuer à l'intervention toute différence à la fin."
+match: ['essais? (contrôlés? randomisés?|randomisés? contrôlés?|cliniques? randomisés?|randomisés?)', 'ECR', 'contrôlée?s? (contre|par) placebo', 'double insu', 'double aveugle', 'intention de traiter']
+---
+<figure class="tc-fig">
+<svg class="dg" viewBox="0 0 340 294" role="img" aria-labelledby="dg-randomised-controlled-trial-t"><title id="dg-randomised-controlled-trial-t">Comment est bâti un essai randomisé, en double insu, contre placebo</title><defs><marker id="ah-randomised-controlled-trial" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="dg-head"/></marker></defs><rect x="70" y="8" width="200" height="44" rx="7" class="dg-box"/><text x="170" y="26" text-anchor="middle" class="dg-strong">Participants</text><text x="170" y="42" text-anchor="middle" class="dg-muted">répartis au hasard (randomisés)</text><line x1="130" y1="52" x2="88" y2="94" class="dg-arrow" marker-end="url(#ah-randomised-controlled-trial)"/><line x1="210" y1="52" x2="252" y2="94" class="dg-arrow" marker-end="url(#ah-randomised-controlled-trial)"/><rect x="10" y="96" width="152" height="62" rx="7" class="dg-box dg-accent"/><text x="86" y="118" text-anchor="middle" class="dg-strong">Nutriment</text><text x="86" y="134" text-anchor="middle" class="dg-muted">capsule d'aspect</text><text x="86" y="149" text-anchor="middle" class="dg-muted">identique, codée</text><rect x="178" y="96" width="152" height="62" rx="7" class="dg-box"/><text x="254" y="118" text-anchor="middle" class="dg-strong">Placebo</text><text x="254" y="134" text-anchor="middle" class="dg-muted">capsule d'aspect</text><text x="254" y="149" text-anchor="middle" class="dg-muted">identique, codée</text><line x1="86" y1="158" x2="128" y2="198" class="dg-arrow" marker-end="url(#ah-randomised-controlled-trial)"/><line x1="254" y1="158" x2="212" y2="198" class="dg-arrow" marker-end="url(#ah-randomised-controlled-trial)"/><rect x="40" y="200" width="260" height="62" rx="7" class="dg-box"/><text x="170" y="222" text-anchor="middle">Résultats comparés, chacun</text><text x="170" y="238" text-anchor="middle">dans le groupe que lui a donné</text><text x="170" y="253" text-anchor="middle" class="dg-muted">le sort (intention de traiter)</text><text x="170" y="284" text-anchor="middle" class="dg-muted">le code n'est rompu qu'à la fin : double insu</text></svg>
+<figcaption>Le plan habituel : une répartition au hasard, un placebo de même aspect, et ni les participants ni le personnel qui sachent avant la fin qui a reçu quoi. Simplifié.</figcaption>
+</figure>
+
+Un essai contrôlé randomisé (ECR) compare des gens qui reçoivent une intervention à des gens qui ne la reçoivent pas, et laisse le hasard décider qui va où. Comme les groupes sont tirés au sort, les facteurs qui pourraient fausser le résultat (l'âge, l'alimentation, la maladie, les habitudes, ce que personne n'a pensé à mesurer) tendent à se répartir également entre eux. Une différence qui apparaît à la fin peut alors s'attribuer à l'intervention, et non à la façon dont on a formé les groupes. Une [étude observationnelle](/glossary/observational-study/) ne peut pas offrir cela à elle seule.
+
+**Placebo et insu.** Le groupe de comparaison reçoit souvent un leurre qui a l'air du vrai. *Double insu* veut dire que ni les participants ni le personnel qui les évalue ne savent qui a reçu quoi jusqu'à ce qu'on rompe le code. Par exemple, dans un essai sur l'insuffisance cardiaque, **« trente patients ont été répartis au hasard pour recevoir à l'hôpital, en double insu et pendant 1 semaine, de la thiamine i.v. à 200 mg/j ou un placebo (n = 15 chacun) »**.{% include cite.html id="shimon-1995" ex="abstract" %}
+
+**Intention de traiter.** Chaque participant est analysé dans le groupe où le sort l'a mis, qu'il ait pris ou non ce qu'on lui donnait. Cela garde la comparaison que le hasard a créée, mais mesure l'effet d'*offrir* l'intervention. Dans CORONAVIT, un essai qui offrait un test et un traitement de vitamine D, **49,9 %** des participants à qui le sort n'attribuait aucune offre ont dit avoir pris un supplément de vitamine D pendant le suivi. Les auteurs précisent que l'essai mettait à l'épreuve **« une approche pragmatique, tester puis traiter, pour relever le statut en vitamine D de la population, plutôt que l'efficacité biologique de la vitamine D »**.{% include cite.html id="jolliffe-2022" ex="limits" %}
+
+### Ce qu'un essai peut trancher {#what-a-trial-can-settle}
+
+Un essai répond à une question : chez ces gens, à cette dose, pendant cette durée, selon ce [critère de jugement](/glossary/endpoint/), les groupes ont-ils différé ? La [page sur la vitamine D](/rights/vitamin-d/) et [Calibré pour rien](/critique/calibrated-for-nothing/) soutiennent que bien des essais de nutriments sont en défaut sur ces points : statut de départ non mesuré, doses trop petites pour le changer, critères qui ne correspondent pas au mécanisme. [Les limites éthiques des essais contrôlés randomisés](/editorials/ethical-limits-of-rcts/) soutient qu'un bras placebo est difficile à défendre quand les participants portent un déficit documenté et qu'on connaît le substrat qui le corrige.
+
+### Voir aussi {#see-also}
+- [Les limites éthiques des essais contrôlés randomisés](/editorials/ethical-limits-of-rcts/)
+- [Médecine fondée sur les droits, médecine fondée sur les données probantes](/definitions/rights-based-vs-evidence-based/)
+- [Vitamine D](/rights/vitamin-d/)
+- [Signification statistique](/glossary/statistical-significance/), [Statut de départ](/glossary/baseline-status/), [Analyse de sous-groupes](/glossary/subgroup-analysis/)

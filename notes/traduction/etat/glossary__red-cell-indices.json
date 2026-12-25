@@ -1,0 +1,38 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/red-cell-indices.md",
+  "blob": "e39a5c6687b2b4d29536b86d38f67c12546615b3",
+  "blocs": [
+   "7ce915d7e26a",
+   "b3ea9296b478",
+   "d27eab48ae07",
+   "7121adb6fdf0",
+   "f4faaca7d81a",
+   "320f1049d38c",
+   "cab819970f8f",
+   "f41c020840fe",
+   "22d3a2b77103",
+   "7e8a6529a887",
+   "b79152ed9eb6"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/red-cell-indices.md",
+  "blob": "4cb65f545c0cc5dfa7d0fe6bd06b18a4fa9d56a8",
+  "blocs": [
+   "2d2fa470db68",
+   "4530dadf1c2c",
+   "ada0eaa69f5e",
+   "651e60898415",
+   "f32f46216936",
+   "4de7143e7bc4",
+   "70c60bc2bdfd",
+   "322b512e86ed",
+   "5648b66e3482",
+   "301db57545c5",
+   "cb83ffe64392"
+  ]
+ },
+ "motifs": []
+}

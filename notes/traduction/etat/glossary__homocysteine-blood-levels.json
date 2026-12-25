@@ -1,0 +1,63 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/homocysteine-blood-levels.md",
+  "blob": "c75b9356711b71916eab1233ff32f5d66f41dc46",
+  "blocs": [
+   "5bfe0600b38d",
+   "7b5e8802f74b",
+   "a14a36b3a898",
+   "ae13de52c5e4",
+   "4199ba454d6d",
+   "4bc89bda7a44",
+   "389354cbd30c",
+   "0e5165de8f44",
+   "80be28eec34f",
+   "e697575420d9",
+   "891de9ac91d5",
+   "b06da8c3dfa1",
+   "d07cd4501bed",
+   "71383333a8f0",
+   "8f8d7aeed258",
+   "124d62ccaa9f",
+   "28818b4e655e",
+   "6e1c4ed41abb",
+   "fc9d8f00cf53"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/homocysteine-blood-levels.md",
+  "blob": "05b81f6b20cefaf2159d3dbb51259d025e3ac8a9",
+  "blocs": [
+   "fd3cc31c1541",
+   "3b775563e20b",
+   "1ea36ebdaa0c",
+   "c6ced172f9b5",
+   "4199ba454d6d",
+   "2395bfedff68",
+   "a25be36f2176",
+   "4cee3bb2ecb0",
+   "0baa29a20662",
+   "809a3b392c46",
+   "dc9599956cf2",
+   "862e0bde4caa",
+   "337aea22b93b",
+   "ccb9a5aa9750",
+   "a9e1b21736a7",
+   "8a8f6f46942b",
+   "1e3d894f50b1",
+   "4e80978a4a27",
+   "1e0979d2ead0"
+  ]
+ },
+ "motifs": [
+  {
+   "bloc_en": "0e5165de8f44",
+   "bloc_fr": "4cee3bb2ecb0",
+   "ecart": [
+    "chiffres, en français seulement : 95"
+   ],
+   "raison": "« 95th » écrit « 95e »"
+  }
+ ]
+}
