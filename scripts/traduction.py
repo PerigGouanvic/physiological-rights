@@ -230,7 +230,8 @@ def comparer(en, fr):
             if x != y:
                 p.append(f"{nom}, {dif(x, y)}")
         if nature(a).startswith("intertitre") and nature(a) != "intertitre #" \
-                and identifiant(a) != identifiant(b):
+                and identifiant(a) != re.sub(r"-\d+$", "", identifiant(b)) \
+                and identifiant(a) != identifiant(b):  # -1, -2 : kramdown, titres répétés
             p.append(f"ancre à écrire en français : {{#{identifiant(a)}}}")
         sans = [re.sub(r"\s*\{#[\w-]+\}\s*$", "", x).strip() for x in (a, b)]
         if sans[0] == sans[1] and len(re.findall(r"[a-z]{2,}", a)) > 3 and nature(a) != "figure":

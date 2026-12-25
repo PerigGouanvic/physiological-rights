@@ -1,0 +1,52 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_critique/the-fall-of-hygiene.md",
+  "blob": "8f355be0262ff39fe513c0ecdb5e19fa0d7dd48b",
+  "blocs": [
+   "0c1686dbc373",
+   "b68f3890ce02",
+   "07ebcb3d8658",
+   "45ba82968663",
+   "9ee5bd9329c5",
+   "3bb5f4615c62",
+   "71465157141e",
+   "50d69714b1f8",
+   "74f7320d2b19",
+   "eeb8c6446860",
+   "b46f7f734423",
+   "078829d2642a",
+   "4f26294e0622",
+   "7b79c0690a38",
+   "cbbeee238d0e",
+   "9c2014c7d442",
+   "437c16a2a264",
+   "008d8b60869c"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/critique/the-fall-of-hygiene.md",
+  "blob": "e9b33e7f2e8e47899a5dfbb867bcd6eabba8cd64",
+  "blocs": [
+   "9bd0ee57f34f",
+   "30077cb55c55",
+   "5c39afdc6d77",
+   "818ac5659d0e",
+   "4cf9ea816a5f",
+   "e9b8efb5b0e3",
+   "a92b0824d0a8",
+   "4304bb39dbf0",
+   "80858ec705bb",
+   "90d6cc0d82e8",
+   "36fe290533e2",
+   "e9da03cb0e2a",
+   "aaa1b3385cca",
+   "9fdf318e3251",
+   "08a3e2a59563",
+   "5855235dfd66",
+   "23edab78d60e",
+   "62897122e075"
+  ]
+ },
+ "motifs": []
+}
