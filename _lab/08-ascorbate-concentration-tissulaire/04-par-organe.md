@@ -34,13 +34,13 @@ Six emplacements, sans index entre eux : `_lab/08-…/`, `_lab/03-vitamine-c-tol
 
 C'est le tableau d'ensemble qui manquait. Classement par ce qu'on sait, pas par organe.
 
-**3a. Mesuré chez l'humain, apparié au plasma — six compartiments, dont cinq sont du sang.** Monocytes, lymphocytes, neutrophiles, cellules mononucléées mixtes, globules rouges, et **muscle squelettique**. C'est la liste complète que donne Padayatty & Levine 2016. **Un seul tissu solide.**
+**3a. Mesuré chez l'humain, apparié au plasma — six compartiments, dont cinq sont du sang.** Monocytes, lymphocytes, neutrophiles, cellules mononucléées mixtes, globules rouges, et **muscle squelettique**. C'est la liste complète que donne Padayatty & Levine 2016. **Un seul tissu solide.** À quoi il faut ajouter, depuis 2014 et hors de leur revue, l'humeur aqueuse et le noyau du cristallin, mesurés chez la même personne que son plasma (§ 11).
 
-**3b. Mesuré chez l'humain, non apparié ou contesté.** Muqueuse digestive et suc gastrique (§ 6) ; liquide de revêtement respiratoire, avec un désaccord d'un facteur cent (§ 7) ; veine surrénale sous ACTH (§ 9) ; LCR en pathologie ; humeur aqueuse, cristallin, cornée ; liquide séminal ; salive (plus basse que le plasma, médiane 0,6 µM contre 53 µM) ; hypophyse, cortex cérébral, cœur et muscle d'autopsie (Schaus 1957, non lu).
+**3b. Mesuré chez l'humain, non apparié ou contesté.** Muqueuse digestive et suc gastrique (§ 6) ; liquide de revêtement respiratoire, avec un désaccord d'un facteur cent (§ 7) ; veine surrénale sous ACTH (§ 9) ; **épiderme et derme, et kératinocytes sous supplémentation** (§ 8f) ; LCR en pathologie ; cornée ; liquide séminal ; salive, dont tous les antioxydants sont sous les valeurs plasmatiques (Moore 1994) ; hypophyse, cortex cérébral, cœur et muscle d'autopsie (Schaus 1957, non lu).
 
 **3c. Mesuré seulement chez l'animal.** Foie, rein, rate, cœur, poumon (tissu), pancréas, testicule, ganglion lymphatique, intestin, estomac, surrénale, les régions cérébrales, le LCR, le placenta.
 
-**3d. Non mesuré du tout, ou sans donnée utilisable.** Os, cartilage, gencive et parodonte, peau, thyroïde, ovaire, moelle osseuse, paroi vasculaire — c'est-à-dire **une bonne part des tissus où le scorbut classique se manifeste**. Padayatty & Levine le disent dans la légende de leur propre figure : les organes laissés en blanc sont ceux pour lesquels les données n'existent pas.
+**3d. Non mesuré du tout, ou sans donnée utilisable.** Os, cartilage, gencive et parodonte, thyroïde, ovaire, moelle osseuse, paroi vasculaire — c'est-à-dire **une bonne part des tissus où le scorbut classique se manifeste**. Recherches faites le 25 décembre sur l'os et la paroi artérielle : rien d'exploitable chez l'humain. L'absence est ici le résultat, pas un défaut de recherche. Padayatty & Levine le disent dans la légende de leur propre figure : les organes laissés en blanc sont ceux pour lesquels les données n'existent pas.
 
 **3e. La conséquence.** Le discours qui oppose « inutile d'en donner plus, les tissus sont saturés » s'appuie sur une carte dont l'essentiel est blanc, et dont les parties colorées viennent, de l'aveu des auteurs, de prélèvements post mortem, de dosages hétérogènes, et de sujets dont on ignorait l'apport et la concentration plasmatique.
 
@@ -62,7 +62,7 @@ Et dans le corps du texte :
 
 ## 5. Les lectures ajoutées le 25 décembre
 
-Quatorze textes, dont aucun n'était cité dans le labo 08. Lus en entier : Harrison 2010, Kim 2012, Padayatty & Levine 2016 (passages ciblés). Lus au résumé : Vissers 2011, Padayatty 2007, Bornstein 2003, Carr 2013, Degkwitz 1989, Waring 1996, Sobala 1993, Sobala 1991, van der Vliet 1999, Mudway 1999, Rose 1991, Norkus 1979. Fiches dans `_sources/`.
+Vingt et un textes, dont aucun n'était cité dans le labo 08. Lus en entier : Harrison 2010, Kim 2012, Padayatty & Levine 2016 (passages ciblés). Lus au résumé : Vissers 2011, Padayatty 2007, Bornstein 2003, Carr 2013, Degkwitz 1989, Waring 1996, Sobala 1993, Sobala 1991, van der Vliet 1999, Mudway 1999, Rose 1991, Norkus 1979, Shindo 1994, Fuchs 1998, Byerley 1985, Sneed 1981, Senthilkumari 2014, Ebenuwa 2023, Moore 1994. Fiches dans `_sources/`.
 
 ---
 
@@ -96,13 +96,19 @@ Quatorze textes, dont aucun n'était cité dans le labo 08. Lus en entier : Harr
 
 **8a.** **Œil** (Rose 1991) : forte concentration dans l'humeur aqueuse, le cristallin et la cornée des animaux diurnes, **que l'animal sache fabriquer la vitamine C ou non**. Chez ceux qui ne la fabriquent pas, l'homme compris, tout cela doit venir de l'alimentation, par transport actif. Le besoin de l'organe ne change pas selon la façon dont il est approvisionné.
 
-**8b.** **Placenta** (Norkus 1979, cobaye) — à verser **contre** nous, et c'est pour cela qu'il a sa place. Le fœtus est normalement plus riche que la mère ; dès qu'on perfuse la mère, le gradient s'inverse et le transfert plafonne, avec une cinétique saturable. Un barrage réel, mesuré, situé. Il faut le dire : pour certains compartiments, le robinet se ferme. Réserve : c'est la saturation du transport placentaire, pas celle des tissus fœtaux, et c'est le cobaye.
+**8b.** **Placenta** (Norkus 1979, cobaye) — à verser **contre** nous, et c'est pour cela qu'il a sa place. Le fœtus est normalement plus riche que la mère ; dès qu'on perfuse la mère, le gradient s'inverse et le transfert plafonne, avec une cinétique saturable. Un barrage réel, mesuré, situé. Réserve : c'est la saturation du transport placentaire, pas celle des tissus fœtaux, et c'est le cobaye.
 
-**8c.** **Liquide séminal** : mesuré chez l'humain (Menditto 1997, doi:10.1093/humrep/12.8.1699), non examiné ici.
+**8c.** **Lait maternel — le deuxième barrage, et celui-là est humain.** Byerley 1985 : vingt-cinq femmes allaitantes, apports portés à 250, 500 puis plus de 1 000 mg par jour, soit dix fois l'ANR de lactation. **Aucun effet** sur la vitamine C du lait ni sur l'apport du nourrisson, alors que l'excrétion urinaire de la mère, elle, suit (r = 0,7). Ce qu'elle prend en plus part dans ses urines, pas dans son lait.
 
-**8d.** **Salive** : médiane 0,6 µM pour un plasma médian de 53 µM (Schock 2004, via Padayatty & Levine). Avec les globules rouges, c'est l'un des deux seuls compartiments plus pauvres que le plasma.
+**8d.** *Et ce n'est pas un artefact de méthode.* Sneed 1981, double aveugle, quarante-cinq jours : dans le lait des **mêmes femmes, aux mêmes jours, avec le même supplément**, B6, B12 et folate montent significativement, et l'ascorbate ne bouge ni dans le lait ni dans le plasma. Le contrôle interne est propre. Le lait régule spécifiquement l'ascorbate.
 
-**8e.** **Lait maternel** : non examiné. À faire — c'est le cas où la question « combien en reçoit l'organe » a un destinataire qui ne choisit pas son apport.
+**8e.** *Ce que les deux ont en commun.* Placenta et lait sont des compartiments de **transfert vers un tiers**. Ce sont les seuls, dans tout ce dossier, où une supplémentation franche ne fait rien monter — alors que la muqueuse digestive, les kératinocytes et le muscle, qui appartiennent à la personne elle-même, montent avec l'apport. La ligne de partage n'est pas « tissu saturable contre tissu insaturable » : elle sépare ce que le corps garde de ce qu'il transmet.
+
+**8f.** **Peau** (Shindo 1994) : six volontaires, épiderme séparé du derme à la curette, HPLC. **L'ascorbate est 425 % plus élevé dans l'épiderme que dans le derme.** Encore un organe qui est au moins deux compartiments, ici dans un rapport de cinq. Et **Fuchs 1998**, essai randomisé contre placebo sur cinquante jours : 3 g par jour **élèvent l'ascorbate des kératinocytes** — deuxième démonstration humaine, après Waring, qu'un apport bien au-dessus de l'ordinaire monte encore un tissu. Mais l'effet fonctionnel (dose érythémateuse minimale de 103 à 183 mJ/cm²) n'apparaît que dans le bras **combiné** tocophérol + ascorbate : ni l'un ni l'autre seul ne fait rien. Un tissu peut se remplir sans que la fonction suive, quand le cofacteur manque.
+
+**8g.** **Liquide séminal** : mesuré chez l'humain (Menditto 1997, doi:10.1093/humrep/12.8.1699), non examiné ici.
+
+**8h.** **Salive** : tous ses antioxydants sont à des concentrations inférieures à celles de l'eau plasmatique (Moore 1994) ; médiane de 0,6 µM pour un plasma médian de 53 µM (Schock 2004, via Padayatty & Levine). Avec les globules rouges et le liquide pulmonaire, c'est l'un des rares compartiments plus pauvres que le plasma.
 
 ---
 
@@ -152,6 +158,20 @@ Quatorze textes, dont aucun n'était cité dans le labo 08. Lus en entier : Harr
 
 ---
 
+## 11bis. L'œil, et la variation d'une personne à l'autre
+
+C'est l'axe que le dossier n'avait pas du tout, et il touche au cœur de la thèse du projet.
+
+**11bis-a.** **Senthilkumari 2014** : soixante opérés de la cataracte dans le sud de l'Inde, HPLC sur **trois compartiments appariés chez la même personne** — plasma, humeur aqueuse, noyau du cristallin. Plasma médian 15,2 µmol/L, humeur aqueuse 1 074 µmol/L en moyenne : **soixante-dix fois le plasma**, chez des gens dont le sang est très bas. L'œil tient sa concentration quand le plasma est effondré.
+
+**11bis-b.** *Et surtout :* des polymorphismes de SLC23A1 et SLC23A2 **modifient la concentration oculaire** — 217 µmol/L d'humeur aqueuse en moins par allèle pour rs6596473, 0,085 µmol/g de cristallin en moins pour rs12479919. La pente qui relie le plasma à l'humeur aqueuse diffère elle aussi selon le génotype (β = 1 460 contre 1 059 et 1 132). **À plasma égal, deux personnes n'ont pas le même œil.**
+
+**11bis-c.** **Ebenuwa 2023**, du groupe de Levine — celui qui a fixé les apports de référence américains — décrit une **fuite rénale** : la personne perd de l'ascorbate dans ses urines alors que son plasma est déjà sous 38 µM, là où un rein normal retient tout. Cinquante-deux pour cent des patients atteints de maladie de Fabry contre 6 % des témoins. Et le point décisif : **la fuite, mais pas la concentration plasmatique, est associée à un polymorphisme non synonyme de SLC23A1** (OR 15).
+
+**11bis-d.** *Ce que ces deux textes établissent ensemble.* Le besoin varie d'une personne à l'autre ; le mécanisme est identifié et nommé ; et **le dosage plasmatique ne le voit pas**. Ce n'est plus seulement « le sang ne dit pas ce qu'il y a dans l'organe » (§ 6, § 7, § 9) : c'est « le sang ne dit pas non plus de quelle personne il s'agit ». Écrit par les auteurs des apports de référence eux-mêmes. À verser à la critique des tests et à l'argument sur l'effectivité du droit — le texte promet les nutriments dont *la personne* a besoin, et voici la démonstration que personne ne mesure ce besoin-là.
+
+---
+
 ## 12. Ce qui ressort une fois tous les tissus mis côte à côte
 
 **12a.** Il n'existe pas un comportement tissulaire, mais au moins quatre, et ils ne se déduisent pas les uns des autres : des tissus qui suivent le plasma (foie, rein, muscle) ; des compartiments **sécrétés** sous commande, où l'organe fait circuler sa vitamine C sans que le sang bouge (suc gastrique, veine surrénale, humeur aqueuse, probablement les gonades) ; des compartiments **plus pauvres** que le plasma (globules rouges, salive, liquide pulmonaire) ; et des tissus à **plancher** contre des tissus **sans plancher** (foie contre cerveau).
@@ -160,7 +180,11 @@ Quatorze textes, dont aucun n'était cité dans le labo 08. Lus en entier : Harr
 
 **12c.** Dans le seul essai de supplémentation à l'appui (Waring 1996), un gramme par jour **monte** les concentrations sur cinq sites de biopsie **et ne suffit pourtant pas** à ramener un compartiment malade au niveau d'un sujet normal non supplémenté. Les deux moitiés de cette phrase comptent autant l'une que l'autre.
 
-**12d.** Il existe au moins un barrage réel et mesuré (le placenta, Norkus 1979). Ne pas l'escamoter.
+**12d.** Il existe deux barrages réels et mesurés, et ils ont quelque chose en commun : le placenta (Norkus 1979) et le lait maternel (Byerley 1985, Sneed 1981). Ce sont les deux compartiments de **transfert vers un tiers**. Partout ailleurs où une supplémentation franche a été mesurée dans un tissu humain — muqueuse digestive, kératinocytes, muscle —, le tissu monte. Ne pas escamoter les barrages, mais ne pas les généraliser non plus.
+
+**12e.** Trois organes se sont révélés être plusieurs compartiments une fois qu'on a regardé : le cerveau (rapport de 1 à 2,4 entre moelle et hippocampe), l'estomac (muqueuse contre suc gastrique, qui se dissocient en pathologie), la peau (épiderme à cinq fois le derme). Chaque fois, le chiffre publié pour « l'organe » dépend du morceau prélevé. Il faut supposer qu'il en va de même des organes qu'on n'a pas encore découpés.
+
+**12f.** Dans le seul essai où un tissu monte sans que la fonction suive (Fuchs 1998, peau), c'est le cofacteur qui manquait, pas la dose : ni 3 g d'ascorbate ni 2 g de tocophérol seuls ne changent la dose érythémateuse minimale, leur combinaison si. Un essai négatif sur un nutriment isolé ne dit donc rien du besoin.
 
 ---
 
@@ -213,6 +237,21 @@ Schaus 1957 — hypophyse, cortex cérébral, cœur et muscle humains selon l'â
 ```
 Hornig 1975 — le tableau humain contre rat qui fonde la pyramide. Sans résumé. À ne pas confondre avec Hornig 1980, déjà déclaré introuvable par Perig.
 
+```
+10.1016/j.tjnut.2022.12.009
+```
+Ebenuwa 2023 — la fuite rénale et son polymorphisme. Texte intégral ouvert (PMC10375496) mais non lu ; à lire sur place plutôt qu'à demander.
+
+```
+10.1016/j.exer.2014.04.022
+```
+Senthilkumari 2014 — les trois compartiments appariés et les effets par génotype.
+
+```
+10.1093/ajcn/41.4.665
+```
+Byerley 1985 — les valeurs du lait aux différents apports, pour juger le plafond sur autre chose qu'une phrase de résumé.
+
 Rappel : Baker 1969, Baker 1971, Hodges 1971 et Tveden-Nyborg 2009 restent demandés et non fournis. Le seuil des 20 % proposé le 10 décembre repose sur Baker, jamais lu.
 
 ---
@@ -223,4 +262,6 @@ Rappel : Baker 1969, Baker 1971, Hodges 1971 et Tveden-Nyborg 2009 restent deman
 **15b.** `_audit/verification/vitamin-c.md` point 1 et `BRIEF-VALIDATION.md` — décision du 9 décembre annulée. À reprendre après arbitrage du § 10g.
 **15c.** `_rights/vitamin-c.md` lignes 31-40 et 87 — « scurvy of the elbow, knee, brain, liver, kidney ». La liste est à refaire : l'estomac, le poumon et la surrénale y ont davantage leur place que le genou, sur la foi de mesures humaines.
 **15d.** Les questions A et B de `03-questions-kagi.md` sont partiellement répondues : A par Harrison 2010 et Kim 2012, B par Harrison 2010. Le seuil de pool corporel reste ouvert.
-**15e.** À ouvrir : le lait maternel (§ 8e), le liquide séminal (§ 8c), et les tissus du § 3d — os, gencive, peau, paroi vasculaire —, c'est-à-dire là où le scorbut classique se voit et où personne ne mesure.
+**15e.** Reste à ouvrir : le liquide séminal (§ 8g), et les tissus du § 3d — os, gencive, paroi vasculaire, thyroïde, ovaire, moelle. Les recherches du 25 décembre sur l'os et l'artère n'ont rien donné d'exploitable chez l'humain : là où le scorbut classique se voit, personne ne mesure.
+
+**15f.** À verser ailleurs qu'au labo 08 : la variation individuelle du transport (§ 11bis) relève aussi de `_definitions/` et de la critique des tests. C'est la pièce la plus directement utile à la thèse d'ensemble, et elle a été trouvée en cherchant des organes.
