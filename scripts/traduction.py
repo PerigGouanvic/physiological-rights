@@ -234,7 +234,10 @@ def comparer(en, fr):
                 and identifiant(a) != identifiant(b):  # -1, -2 : kramdown, titres répétés
             p.append(f"ancre à écrire en français : {{#{identifiant(a)}}}")
         sans = [re.sub(r"\s*\{#[\w-]+\}\s*$", "", x).strip() for x in (a, b)]
-        if sans[0] == sans[1] and len(re.findall(r"[a-z]{2,}", a)) > 3 and nature(a) != "figure":
+        # une référence de liste (auteur, titre, revue ou année) se garde telle quelle
+        ref = re.match(r"- .*(\]\(https?://[^)]*\)\.( \*[^*]+\*)?|\*[^*]+\* \(\d{4}\))$", sans[0])
+        if sans[0] == sans[1] and len(re.findall(r"[a-z]{2,}", a)) > 3 \
+                and nature(a) != "figure" and not ref:
             p.append("identique dans les deux langues, à traduire")
         if p:
             pb[i] = p
