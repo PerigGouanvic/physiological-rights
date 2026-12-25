@@ -2,6 +2,8 @@
 
 *Note de travail du 25 décembre 2026. Mode exploration : on cartographie avant d'écrire. Rien ici n'est encore une page du site. Les paragraphes sont numérotés pour que Perig puisse répondre par numéro.*
 
+**Suite (même jour)** : Perig a demandé un nouveau texte, un article fleuve, et non l'enrichissement d'une page (réponse à 12c). Brouillon en anglais : `_inbox/terra-incognita/terra-incognita.md`, avec la liste des compilations à la fin. Annexes : `2026-12-25-inventaire-des-cas.md` (les cas, un par ligne) et `2026-12-25-theses-oubliees.md` (les thèses).
+
 **La demande de Perig** : chercher les guérisons qui devraient étonner un discours pour lequel les vitamines et les minéraux « ne font pas grand-chose ». Les revues et l'EBM sont des sources parmi d'autres ; les cas et les séries de cas comptent ; il faut remonter dans l'histoire, faire ressortir ce qui est tenu à l'écart du discours scientifique, aller voir les revues absentes de PubMed et ceux qui n'arrivent pas à publier.
 
 ---
@@ -235,35 +237,10 @@ Tous ne sont lus qu'au titre ou au résumé, ou sont des images scannées.
 
 ---
 
-## 12. Question pour Kagi
+## 12. Questions pour Perig
 
-À transmettre seulement si Perig veut ouvrir ce volet : témoignages et cliniciens qui n'ont pas publié.
+**12a.** Les cinq critères de 1a conviennent-ils, ou « étonnant » veut-il dire autre chose pour toi ?
 
-```
-I am looking for first-hand accounts of unexpected recoveries after taking a vitamin, a mineral or a related nutrient (for example vitamin B12, thiamine, riboflavin, niacin, folinic acid, vitamin C, vitamin D, magnesium, zinc, copper, iron, iodine, coenzyme Q10, carnitine).
+**12b.** Par où continuer : le dosage normal (chapitre 2), Charpy et la tuberculose de la peau (4b), les 107 cas de la revue non indexée (6a), ou les sept portes (chapitre 8) ?
 
-Please find two kinds of sources.
-
-1. Posts written by the person concerned, or by a parent or spouse, on Reddit, patient forums, blogs, Substack or X, where the person had been ill for a long time or had been told that nothing more could be done, and where a blood test for the nutrient had been reported as normal before they tried it.
-
-2. Clinicians who say publicly that they tried to publish such a case or case series and were refused, or that they decided not to submit it. Letters, interviews, talks, blog posts and conference abstracts all count.
-
-For each item give, one field per line:
-- Link
-- Date
-- Author name or username
-- The complete text of the post or passage, quoted word for word, not shortened
-- Any later post by the same person on the same subject, also quoted word for word, including posts written months or years later
-
-Do not summarise. Do not label or classify the accounts, and do not count them by outcome. If you cannot open a source again to check the exact words, say so and do not quote it. Do not give any number that is not in the quoted text. Do not use tables.
-```
-
----
-
-## 13. Questions pour Perig
-
-**13a.** Les cinq critères de 1a conviennent-ils, ou « étonnant » veut-il dire autre chose pour toi ?
-
-**13b.** Par où continuer : le dosage normal (chapitre 2), Charpy et la tuberculose de la peau (4b), les 107 cas de la revue non indexée (6a), ou les sept portes (chapitre 8) ?
-
-**13c.** Destination : enrichir l'éditorial existant (10a), ou un nouveau texte sur la façon dont un cas sort du discours (10b) ?
+**12c.** Destination : enrichir l'éditorial existant (10a), ou un nouveau texte sur la façon dont un cas sort du discours (10b) ?
