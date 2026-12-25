@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 12:31 UTC",
+ "updated": "2026-12-25 12:16 UTC",
  "feeds": [
   {
    "who": "Nick Norwitz",
@@ -118,7 +118,7 @@
    "kind": "news",
    "source": "Google News: \"Jerold Mande\"",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": ""
   },
   {
@@ -142,7 +142,7 @@
    "kind": "news",
    "source": "Google News: \"Patient-Led Research Collaborative\"",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": ""
   },
   {
@@ -166,7 +166,7 @@
    "kind": "news",
    "source": "Google News: \"Olivier De Schutter\"",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
@@ -174,7 +174,7 @@
    "kind": "news",
    "source": "Google News: \"Guillaume Fond\"",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": ""
   },
   {
@@ -230,7 +230,7 @@
    "kind": "news",
    "source": "Google News: \"droit à l'alimentation\" rapporteur",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": ""
   },
   {
@@ -238,7 +238,7 @@
    "kind": "news",
    "source": "Google News: \"nutritional psychiatry\" OR \"metabolic psychiatry\"",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": ""
   },
   {
@@ -246,7 +246,7 @@
    "kind": "news",
    "source": "Google News: \"patient-led research\"",
    "ok": true,
-   "count": 5,
+   "count": 7,
    "error": ""
   }
  ]
