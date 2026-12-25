@@ -55,6 +55,7 @@ Contenu publié (versionné) :
 - `_inbox/` — brouillons en cours de maturation
 - `_legal/` — mentions légales
 - `_glossary/` `glossary/` — glossaire : entrées courtes sur les termes difficiles, avec schémas SVG. Elles s'ouvrent dans un tiroir qui glisse du bas, comme les sources : `{% include term.html id="..." %}` dans le texte. Une note propre à une page se met dans une `<section class="page-sheet">`, ouverte par `{% include sheet-link.html %}`.
+- `ask/` — **page d'essai** (25 décembre 2026), publiée mais sans lien, hors plan du site et hors moteurs : `/ask/`, recherche par le sens dans les passages du site, calculée dans le navigateur du lecteur. Elle cite, elle ne rédige rien. Moteur et index dans `assets/ask/` ; l'index est une photo du site, à refaire par `scripts/ask_index.py` (marche à suivre en tête du fichier).
 
 Toutes les collections sont déclarées dans `_config.yml` — s'y référer comme source d'autorité, la présente liste peut prendre du retard.
 
