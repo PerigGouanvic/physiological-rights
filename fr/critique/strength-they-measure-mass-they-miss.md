@@ -1,0 +1,71 @@
+---
+lang: fr
+permalink: /fr/critique/strength-they-measure-mass-they-miss/
+en_url: /critique/strength-they-measure-mass-they-miss/
+description: "Avec l'âge, la plupart des corps perdent du muscle squelettique et déposent du tissu adipeux à sa place. Quand les deux processus franchissent ensemble leurs seuils, l'état porte le nom d'obésité sarcopénique. La littérature sur la musculation mesure des gains de force et les appelle l'effet. Elle ne demande presque jamais si la masse musculaire est revenue à la normale. Quand un essai récent l'a demandé, plus du tiers des participantes ont quitté la catégorie diagnostique."
+last_revised: décembre 2026
+layout: default
+related:
+- title: "Droit à une masse musculaire suffisante"
+  url: /rights/muscle-mass/
+- title: "Des interventions qui se voient"
+  url: /editorials/interventions-that-show-themselves/
+- title: "Droit à des niveaux hormonaux suffisants"
+  url: /rights/optimal-hormonal-levels/
+- title: "Calibré pour rien"
+  url: /critique/calibrated-for-nothing/
+status: published
+title: "Obésité sarcopénique : la force qu'on mesure, la masse qu'on manque"
+---
+
+# Obésité sarcopénique : la force qu'on mesure, la masse qu'on manque
+
+*L'âge use le muscle et dépose de la graisse à sa place. Les essais mesurent des gains de force et les appellent l'effet, presque sans jamais demander si le tissu lui-même est revenu.*
+
+---
+
+## Une injonction sociale sans données à sa mesure {#a-social-injunction-with-no-matching-evidence-base}
+
+Avec l'âge, la plupart des corps perdent du muscle squelettique et déposent du tissu adipeux à sa place. Quand les deux processus franchissent leurs seuils respectifs chez la même personne, l'état porte le nom d'obésité sarcopénique. La musculation est la réponse presque universelle que donnent les politiques de santé, la médecine préventive et les recommandations institutionnelles, et l'on répète, avec raison, que cet entraînement prévient la sarcopénie, protège les articulations et améliore la qualité de vie. Ce qui frôle l'absurde, c'est que cette omniprésence dans le discours coexiste avec une rareté de travaux scientifiques qui aient jamais demandé si une personne obèse dont le muscle est déficitaire peut réellement retrouver une masse musculaire normale pour son âge et son sexe, plutôt que de simplement progresser un peu au-dessus de son propre point de départ.
+
+## Ce que la littérature mesure, et ce qu'elle renonce à mesurer {#what-the-literature-measures-and-what-it-declines-to-measure}
+
+Les essais qui peuplent cette littérature recrutent des gens qui vivent déjà la double dérive, une masse musculaire sous le seuil normatif de leur âge et de leur sexe et une masse grasse au-dessus du sien, et demandent si la musculation, seule ou avec une restriction calorique, les en fait sortir. L'écrasante majorité des essais randomisés et des méta-analyses sur la musculation dans les populations en surpoids ou obèses rapportent des variables continues, des moyennes de groupe et des tailles d'effet exprimées en kilogrammes ou en pourcentages du point de départ. Une grande méta-analyse sur la question couvre 116 articles décrivant 114 essais, avec 4 184 participants en surpoids ou obèses, et rapporte un gain de masse maigre de 0,8 kg pour la musculation seule, la modalité la plus efficace{% include cite.html id="lopez-2022" ex="abstract" %}. Mesuré à un déficit clinique, ce chiffre est petit.
+
+Plus subtile est la lecture qu'il faut donner de la musculation associée à une restriction calorique, le protocole le plus souvent recommandé aux personnes obèses. Là, la même méta-analyse rapporte non un gain, mais une préservation de la masse maigre (taille d'effet ≈ −0,3 kg, p = 0,550 à 0,727){% include cite.html id="lopez-2022" ex="abstract" %}. Les auteurs présentent le résultat comme un effet protecteur : avec l'entraînement, le muscle se maintient{% include cite.html id="lopez-2022" ex="abstract" %}. Dans une méta-analyse de 2026 chez des adultes d'âge moyen et avancé, la restriction avec exercice a épargné environ 0,7 kg de masse maigre de plus que la restriction seule{% include cite.html id="guo-2026-exercise" ex="lean" %}. Pour qui est déjà en déficit et cherche à normaliser sa masse musculaire, ce résultat est une réponse correcte à une question qui n'est pas la sienne.
+
+Cette architecture méthodologique, centrée sur le changement moyen plutôt que sur le franchissement d'un seuil clinique, rend invisible la question que ce texte veut nommer : combien des personnes qui suivent un programme de musculation dans un contexte d'obésité atteignent réellement une masse musculaire normative pour leur âge et leur sexe, et combien restent, malgré tout leur effort documenté, sous le seuil de la santé. Une étude peut rapporter un résultat statistiquement significatif qui est cliniquement insignifiant pour une personne donnée, et nul ne demandera ce qu'il en est de la normalisation réelle. L'omission traverse presque tout le corpus scientifique consulté sur le sujet.
+
+## Une exception, et une seconde toute proche, dans un champ de centaines {#one-exception-and-a-second-nearby-in-a-field-of-hundreds}
+
+Parmi les essais randomisés et les méta-analyses recensés sur l'obésité sarcopénique et sur le déficit musculaire dans le surpoids et l'obésité, un essai publié récemment a posé expressément la question sous l'angle d'un seuil diagnostique binaire, c'est-à-dire a demandé si les participantes avaient réellement quitté la catégorie pathologique plutôt que de s'en approcher. L'essai de Polo-Ferrero et de ses collègues, publié dans *Nutrients* en 2025, est un essai clinique randomisé de 32 semaines chez 40 femmes âgées vivant à domicile qui répondaient aux critères EWGSOP2 et ESPEN de l'obésité sarcopénique. Il rapporte que 35,7 % du groupe d'entraînement en puissance ne répondait plus à ces critères diagnostiques à la fin de l'intervention{% include cite.html id="polo-ferrero-2025" ex="abstract" %}. L'échantillon est modeste, la durée est inférieure à un an, et le critère de jugement est exactement celui qui compte.
+
+Dans le champ voisin de la sarcopénie elle-même, un seul autre essai a posé la question binaire. Flor-Rufino et ses collègues, dans *Maturitas* en 2023, ont suivi pendant six mois 38 femmes âgées sarcopéniques (20 dans le bras de musculation à haute intensité) et combiné l'IRM de la cuisse et l'impédance bioélectrique pour mesurer le changement. Ils rapportent une rémission de la sarcopénie chez 50 % du groupe entraîné{% include cite.html id="flor-rufino-2023" ex="abstract" %}. L'omission paraît donc un trait commun à toute la littérature sur la masse musculaire.
+
+Ces deux essais montrent qu'il est tout à fait possible de concevoir une étude qui pose la question de la normalisation complète, et que, quand on la pose, elle donne des résultats substantiels et cliniquement parlants. Leur extrême rareté tient au choix collectif d'une communauté de recherche de ne pas poser la question, ou de ne la poser que très récemment, et seulement en marge.
+
+## L'omission comme aberration institutionnelle {#the-omission-as-a-form-of-institutional-aberration}
+
+C'est un échec systémique de la recherche à répondre à la question qui compte le plus pour la personne qui vit avec un déficit musculaire mesurable et qui suit un programme d'exercice dans l'espoir légitime de le corriger entièrement. Le discours public, médical et médiatique sur l'exercice s'exprime pendant ce temps en termes presque catégoriques, comme si le résultat attendu était déjà acquis. Une méta-analyse de 2025 chez des femmes âgées atteintes d'obésité sarcopénique rapporte des gains significatifs de fonction physique, mais aucun changement significatif de la masse musculaire squelettique totale (différence moyenne pondérée −0,62, IC à 95 % −2,38 à 1,15, p = 0,49){% include cite.html id="guo-2025" ex="abstract" %}. Une autre méta-analyse de 2025, portant sur 518 femmes âgées sarcopéniques dans douze essais contrôlés, arrive à la même conclusion structurelle : amélioration de la force de préhension et de la vitesse de marche, absence d'effet significatif sur la masse musculaire elle-même{% include cite.html id="zhou-2026" ex="abstract" %}. La revue parapluie de 2023, qui fait la synthèse des méta-analyses d'essais randomisés alors disponibles sur l'obésité sarcopénique, conclut expressément que le petit nombre d'études primaires laisse une certitude modérée à très faible{% include cite.html id="reiter-2023" ex="abstract" %}.
+
+La revue parapluie publiée dans *Frontiers in Nutrition* en 2026 par Ma et ses collègues fait la synthèse de huit revues systématiques couvrant 33 essais primaires distincts sur les interventions par l'exercice dans l'obésité sarcopénique{% include cite.html id="ma-2026" ex="abstract" %}. Elle rapporte une réponse modeste et inégale de la masse musculaire (favorable dans certaines revues, sans amélioration nette dans d'autres), une réduction du pourcentage de graisse corporelle de l'ordre de 0,85 à 2,96 points, une amélioration de la force de préhension entre +1,30 et +3,85 kg, et une amélioration de la vitesse de marche entre +0,05 et +0,20 m/s. La confiance selon AMSTAR-2 était faible dans sept des huit revues incluses et extrêmement faible dans la huitième. La certitude à l'échelle de la revue parapluie a été jugée faible ou très faible pour toutes les issues. Les auteurs observent eux-mêmes, sans y voir une omission, que « la force et la mobilité se sont améliorées de façon plus constante que les indices de masse musculaire ». Parmi les 33 essais primaires ainsi couverts, aucun n'est cité comme ayant mesuré le critère binaire de rémission, et la revue parapluie n'extrait donc ni ne synthétise de proportions de rémission. L'angle mort est stabilisé à l'échelle des synthèses elles-mêmes.
+
+## La force, cible de substitution {#strength-as-a-substitute-target}
+
+Dans le contexte métabolique de l'obésité, l'amélioration de la force que rapportent tous ces essais traduit des adaptations réelles, nerveuses et de coordination, et elle protège des chutes les personnes âgées. Mais c'est le mauvais critère pour la question que pose la personne obèse. Ce qui distingue un phénotype à risque métabolique d'un phénotype protégé, c'est la masse musculaire, et non la force que le muscle peut produire dans un test. La dépense d'énergie au repos dépend du volume de tissu disponible. La captation du glucose sous l'effet de l'insuline dépend du volume de tissu qui peut stocker le glucose. La défense à long terme contre la reprise de poids, après une phase de restriction calorique, dépend du plancher métabolique que fournit la masse musculaire. Dans ce contexte, l'amélioration de la force joue le rôle d'une cible de substitution. Elle donne une apparence de succès à un protocole qui n'a pas atteint la cible qui compte.
+
+Un protocole produit une amélioration statistiquement significative de la force de préhension et une amélioration statistiquement significative de la vitesse de marche. Son auteur rapporte le résultat et conclut que la musculation améliore l'état de la personne atteinte d'obésité sarcopénique. Le lecteur qui parcourt le résumé comprendra que l'intervention a marché. À la lectrice qui vit avec le déficit et lit le même résumé, on a dit, dans la langue de la réussite scientifique, qu'un protocole avait produit un résultat qui laisse intact son risque métabolique. Il n'y a là aucune falsification au sens technique, seulement un décalage systématique entre le critère que la discipline rapporte et celui que la personne reconnaîtrait comme une réponse.
+
+## Le poids de la variabilité individuelle, absent de tous les protocoles {#the-weight-of-individual-variability-not-integrated-into-any-design}
+
+À cette lacune s'ajoute un second phénomène, largement documenté dans la littérature générale sur l'hypertrophie, mais presque jamais croisé avec la question de l'obésité sarcopénique : la réponse à la musculation varie d'une personne à l'autre. Chez 585 adultes soumis aux mêmes douze semaines d'entraînement, le changement de la surface de section du biceps allait de −2 % à +59 %{% include cite.html id="hubal-2005" ex="abstract" %}. Une conférence internationale consacrée à cette question s'est tenue à l'université de Jyväskylä en novembre 2025, et ses travaux ont été résumés dans le *Journal of Applied Physiology* en 2026{% include cite.html id="roberts-2026" ex="abstract" %}. Cette réflexion sur la variabilité individuelle reste pourtant presque absente des essais propres à l'obésité sarcopénique, où les moyennes de groupe continuent de masquer la diversité des trajectoires. Deux personnes obèses qui suivent exactement le même protocole peuvent aboutir à des résultats radicalement différents, l'une arrivant à la normalisation complète et l'autre plafonnant indéfiniment sous le seuil de la santé, et aucune étude actuelle ne permet de prédire d'avance qui appartiendra à quel groupe, ni pourquoi.
+
+## Une omission qui n'est pas neutre {#an-omission-that-is-not-neutral}
+
+Il en résulte qu'une personne obèse au muscle déficitaire, qui suit à la lettre les recommandations d'exercice les plus répandues, avance dans une sorte d'obscurité scientifique quant à la probabilité réelle d'atteindre la normalisation complète de sa masse musculaire. Les rares transformations spectaculaires visibles en public, qu'elles soient partagées sur les réseaux sociaux ou observées dans l'entourage, ne sont sans doute que la marge supérieure d'une distribution de réponses dont l'étendue et les déterminants restent, à ce jour, largement non caractérisés par la recherche institutionnelle.
+
+Le droit physiologique en jeu, le droit de la personne concernée à voir sa masse musculaire mesurée, nommée et, en cas de déficit, réellement ramenée dans un intervalle normatif, est la revendication que le critère rapporté par l'essai et celui que reconnaît la personne se rejoignent. Tant que ce n'est pas le cas, la recommandation porte l'assurance d'une injonction médicale sans rien de la vérification épistémique qu'une injonction médicale est normalement censée exiger.
+
+---
+
+*Chaque numéro de cette page ouvre sa source : la référence complète, des passages dans les mots mêmes des auteurs, et une note qui dit quelle part du texte a été lue.*
