@@ -1,0 +1,44 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/thiamine-deficiency-hiding-in-plain-sight.md",
+  "blob": "aadb23f76fca677ec5d5908154298186620640d0",
+  "blocs": [
+   "86b105061115",
+   "03aedcaa9d5b",
+   "bda01d3d3cd6",
+   "86964995b300",
+   "49f108655808",
+   "b42d7634dd44",
+   "884e42cf6de6",
+   "23d79bfd5690",
+   "746a6f394b80",
+   "cee51af6c9a9",
+   "7e5dd8e049d7",
+   "6cf303b17c83",
+   "cb3f91d54eee",
+   "731f7898b49c"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/thiamine-deficiency-hiding-in-plain-sight.md",
+  "blob": "03c1df87bba6e02e8b74138f27ab56151a0d065c",
+  "blocs": [
+   "232f07605e5a",
+   "2d0d7a0150c9",
+   "93d301e5678b",
+   "e3f6016ed198",
+   "4ee75bd3c870",
+   "76fb623aa0df",
+   "8b7b5dbe33fc",
+   "ec0140362927",
+   "f9d93515831c",
+   "1df3a6dc6e80",
+   "f22ee846c496",
+   "3ebbd6aa728b",
+   "cb3f91d54eee",
+   "04eaa1f912eb"
+  ]
+ },
+ "motifs": []
+}

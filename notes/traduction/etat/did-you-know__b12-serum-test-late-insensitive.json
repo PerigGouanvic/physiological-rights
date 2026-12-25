@@ -1,0 +1,52 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/b12-serum-test-late-insensitive.md",
+  "blob": "cc5acc191e6af5ac6350437c52a5e7b19e9b2ee9",
+  "blocs": [
+   "34cff461bc2e",
+   "03aedcaa9d5b",
+   "9f2f0a756c24",
+   "d3591fe40317",
+   "3f216b13d5e1",
+   "4d38b9d83ac7",
+   "3f21e419220e",
+   "aedec69e1fc6",
+   "ddc6b652ce61",
+   "46a686a123c5",
+   "01c691f33373",
+   "dcc7ef636480",
+   "37843d450e32",
+   "9bccf3c5f275",
+   "4c0737e883f7",
+   "708f9907702b",
+   "cb3f91d54eee",
+   "bfa4581f45d9"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/b12-serum-test-late-insensitive.md",
+  "blob": "3cab81cdbb5aea0d6cf32a946cddf35abc159050",
+  "blocs": [
+   "1b6f6bf01a3e",
+   "2d0d7a0150c9",
+   "51abc675dd36",
+   "e934e716d190",
+   "d1290010cbc0",
+   "db2ae0c73217",
+   "75f310bd19ba",
+   "4e9ba5e32d7c",
+   "a3e1d126b770",
+   "a843a2da307a",
+   "4d2e8b04a98c",
+   "6a30a8480ed9",
+   "e0274476b1e2",
+   "c1a00cddd5e1",
+   "6ca58502b52b",
+   "4859517eeba6",
+   "cb3f91d54eee",
+   "bd1d238fa448"
+  ]
+ },
+ "motifs": []
+}

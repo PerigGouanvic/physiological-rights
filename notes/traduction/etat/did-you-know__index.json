@@ -1,0 +1,28 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "did-you-know/index.md",
+  "blob": "47be415812561900c5c0289fa7baab7710db56be",
+  "blocs": [
+   "63a64bbd937b",
+   "03aedcaa9d5b",
+   "23dcc7b35924",
+   "408e17c56bcd",
+   "cb3f91d54eee",
+   "e04718e8490a"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/index.md",
+  "blob": "df342d21bb3cd2fc6c52802d9f13812d39004bc6",
+  "blocs": [
+   "cf52227f4bda",
+   "2d0d7a0150c9",
+   "f19c6392ffe0",
+   "c952e445efa4",
+   "cb3f91d54eee",
+   "491a695d6b13"
+  ]
+ },
+ "motifs": []
+}

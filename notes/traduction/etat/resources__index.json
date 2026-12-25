@@ -1,0 +1,22 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "resources/index.md",
+  "blob": "69c51cdd83a8aac35f9a4da99ea0354a94a87c59",
+  "blocs": [
+   "ce9a6e76da2e",
+   "1f23830afc94",
+   "50f6efbeea46"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/resources/index.md",
+  "blob": "d5cff98e9674d440029dfbb649ec80b615ec76fe",
+  "blocs": [
+   "6830a3a6030d",
+   "a072a77529b9",
+   "50f6efbeea46"
+  ]
+ },
+ "motifs": []
+}

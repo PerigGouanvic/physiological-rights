@@ -1,0 +1,24 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "rights/index.md",
+  "blob": "78242dc53e934002aaa32cf87755131d6337a215",
+  "blocs": [
+   "06e81957b231",
+   "bf807bab66fc",
+   "eadcf48de5b4",
+   "6347c2de9b08"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/rights/index.md",
+  "blob": "81d261c16046363ea5636de19ddf08ee80a99603",
+  "blocs": [
+   "dc6c8160403f",
+   "c31f867b3f58",
+   "256fe2dbe475",
+   "6347c2de9b08"
+  ]
+ },
+ "motifs": []
+}

@@ -1,0 +1,42 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/creatine-methylation-budget.md",
+  "blob": "62993d71f56f1b2424a33b497b92567c33c49ee9",
+  "blocs": [
+   "eafdb2bdbd2a",
+   "03aedcaa9d5b",
+   "a170fb654a6a",
+   "2afb9b406526",
+   "919e29aa6e35",
+   "fdc48799a684",
+   "04ee2457c907",
+   "c7ad9a845910",
+   "b4553a4e2720",
+   "b6f5be83e29b",
+   "4498050a9772",
+   "cb3f91d54eee",
+   "e31c558dc8a0"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/creatine-methylation-budget.md",
+  "blob": "eeeb65e5bd48080d3f5280c69d19c309fa629b21",
+  "blocs": [
+   "960e863993e0",
+   "2d0d7a0150c9",
+   "576d5a314bbb",
+   "bc2680f87a6f",
+   "974a8fd9c124",
+   "f64db02d212f",
+   "1b10ca9d59c9",
+   "6bf6e4be4dfe",
+   "8d55ff8f5398",
+   "c74c6f7357b2",
+   "0f83c827b950",
+   "cb3f91d54eee",
+   "f7ed5bdea272"
+  ]
+ },
+ "motifs": []
+}

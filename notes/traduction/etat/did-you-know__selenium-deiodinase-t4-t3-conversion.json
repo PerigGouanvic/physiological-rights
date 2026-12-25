@@ -1,0 +1,42 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/selenium-deiodinase-t4-t3-conversion.md",
+  "blob": "d2b7e573fbda40c81745721d8db2471430f83b2b",
+  "blocs": [
+   "4f7a7dc98ab5",
+   "03aedcaa9d5b",
+   "2e4d9262d236",
+   "2f96cd3eec57",
+   "7983e14dd235",
+   "091d4cec4e5a",
+   "eab0696c8d09",
+   "1f9a700c2c1a",
+   "808fd4f6c792",
+   "ea86267679c0",
+   "c5f3a6246b07",
+   "cb3f91d54eee",
+   "1bf17d339cd0"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/selenium-deiodinase-t4-t3-conversion.md",
+  "blob": "4283769d499b23d7709a0b0349f998274be6efe2",
+  "blocs": [
+   "f96ce1b212ac",
+   "2d0d7a0150c9",
+   "222256e40691",
+   "f0e42b3e504e",
+   "a2d18acf1da7",
+   "ee17dce66a88",
+   "026f0eaed1fe",
+   "d24b6c9e83a4",
+   "5194e84b9d66",
+   "f7e92e9156b0",
+   "58dc1aca421b",
+   "cb3f91d54eee",
+   "5e59fd8d8682"
+  ]
+ },
+ "motifs": []
+}

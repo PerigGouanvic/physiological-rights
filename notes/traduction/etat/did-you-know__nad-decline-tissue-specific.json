@@ -1,0 +1,48 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/nad-decline-tissue-specific.md",
+  "blob": "a6be07b155ac1972db1f55948399e13bc0d830ec",
+  "blocs": [
+   "da034f77a522",
+   "03aedcaa9d5b",
+   "91d4aeca911d",
+   "d0b80fe045c3",
+   "1bcddaf0106b",
+   "e6f71a61c348",
+   "e25f46c3b0e4",
+   "efcadd45c958",
+   "1ad846b1127a",
+   "38275f1fe3e8",
+   "ef00fe1b9beb",
+   "288da56a5c33",
+   "092a478496d4",
+   "51d465a7b786",
+   "cb3f91d54eee",
+   "524d0c0f0402"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/nad-decline-tissue-specific.md",
+  "blob": "424cdee78697c85a4aaed01f56a6eea52ff3521c",
+  "blocs": [
+   "0ca6708afedd",
+   "2d0d7a0150c9",
+   "14b493a53b45",
+   "673d0bb0dcd5",
+   "8a09670e25d7",
+   "1dbe4bfdf702",
+   "491110dd2642",
+   "8aac7ce19074",
+   "66db1db176c7",
+   "7a056b7b995d",
+   "e8e15aa6cda2",
+   "9cba525e0f27",
+   "6d5757c26f90",
+   "d77bb498730a",
+   "cb3f91d54eee",
+   "166b8d48d396"
+  ]
+ },
+ "motifs": []
+}

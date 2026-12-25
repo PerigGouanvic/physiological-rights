@@ -103,6 +103,9 @@ def blocs(texte):
     """Bloc 0 : titre et description. Puis un bloc par paragraphe, intertitre,
     puce, ligne de tableau, figure."""
     tete, corps = entete(texte)
+    # une page de liste : la boucle anglaise et l'inclusion française sont la même liste
+    corps = re.sub(r"(?ms)^\{% for \w+ in (?:site\.[\w-]+|cases|dyk) %\}\n.*?^\{% endfor %\}$"
+                   r"|^\{% include liste-fr\.html [^%]*%\}$", "(liste)", corps)
     out = [valeur(tete.get("title")) + "\n" + valeur(tete.get("description"))]
     courant, html = [], None
 

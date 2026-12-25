@@ -1,0 +1,15 @@
+{%- comment -%}
+Liste d'une collection dans une page française : le titre, le résumé et l'adresse de la page
+française quand elle existe, sinon la page anglaise, signalée. Emploi : {% raw %}{% include liste-fr.html items=site.rights %}{% endraw %}
+{%- endcomment -%}
+{%- assign fr_toutes = site.pages | where_exp: "p", "p.en_url" -%}
+{%- for item in include.items -%}
+{%- unless item.hidden -%}
+{%- assign f = fr_toutes | where: "en_url", item.url | first -%}
+{%- assign c = f | default: item -%}
+<div class="card"{% unless f %} lang="en"{% endunless %}>
+  <h3><a href="{{ c.url | relative_url }}"{% unless f %} hreflang="en"{% endunless %}>{{ c.title }}</a>{% unless f %} <small lang="fr">(en anglais)</small>{% endunless %}</h3>
+  {% if c.description or c.short %}<p>{{ c.description | default: c.short }}</p>{% endif %}
+</div>
+{%- endunless -%}
+{%- endfor -%}

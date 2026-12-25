@@ -1,0 +1,22 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "definitions/index.md",
+  "blob": "bce268abdc894f89c91dbba88bdedc7775e9dfbc",
+  "blocs": [
+   "f372bd8ae6f3",
+   "7ab48334f5a3",
+   "50f6efbeea46"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/definitions/index.md",
+  "blob": "d4552302017a53f60fe55d50b893314141730683",
+  "blocs": [
+   "15931acca322",
+   "1dcea191e55f",
+   "50f6efbeea46"
+  ]
+ },
+ "motifs": []
+}

@@ -1,0 +1,50 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/testosterone-does-not-restore-muscle-without-zinc.md",
+  "blob": "ea841bf83153d6db35df88a1adf5735db43c5b10",
+  "blocs": [
+   "8eae15da5421",
+   "03aedcaa9d5b",
+   "85e0d9d35959",
+   "d0b6fbbc478a",
+   "5ac5d5e070c7",
+   "ecdb3dc46fc2",
+   "5a5dd2f1ad7c",
+   "d0ffb0290653",
+   "d5220d8742e7",
+   "8d799c718cd4",
+   "60423cfa6545",
+   "7d51d80fd19a",
+   "c63424de0817",
+   "e8686de85a87",
+   "7107938e8e76",
+   "cb3f91d54eee",
+   "1c71a3f49cc2"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/testosterone-does-not-restore-muscle-without-zinc.md",
+  "blob": "29d87464eef487deeb16b0a1e2be4d633cb4083f",
+  "blocs": [
+   "4aea7cc3ac28",
+   "2d0d7a0150c9",
+   "f48e12aed26c",
+   "15e59828cdb7",
+   "d74b24ebc96d",
+   "73445578d623",
+   "eed5e8079522",
+   "f8fd9f30a6b8",
+   "7d8b10e3289c",
+   "27dfc7bae0a1",
+   "02bf2f436d46",
+   "bd8a430b8ad4",
+   "9baa3b703652",
+   "80345dc6c18a",
+   "4588cbca2fdc",
+   "cb3f91d54eee",
+   "2a2aa3209ad4"
+  ]
+ },
+ "motifs": []
+}

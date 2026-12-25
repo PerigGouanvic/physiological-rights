@@ -1,0 +1,22 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "critique/index.md",
+  "blob": "0c62d2b65258deaae8da65c829ba56beea452856",
+  "blocs": [
+   "761bb30798fc",
+   "a910831894a0",
+   "50f6efbeea46"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/critique/index.md",
+  "blob": "4a1ec6f07e1303dd772404ec5c1a38585f0bd349",
+  "blocs": [
+   "7ba295006736",
+   "3782530014af",
+   "50f6efbeea46"
+  ]
+ },
+ "motifs": []
+}

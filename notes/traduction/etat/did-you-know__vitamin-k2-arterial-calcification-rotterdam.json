@@ -1,0 +1,42 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/vitamin-k2-arterial-calcification-rotterdam.md",
+  "blob": "94c74b872419b610f8765c920d36373e968b1f03",
+  "blocs": [
+   "414bdcc035e3",
+   "03aedcaa9d5b",
+   "5d318c1a9d73",
+   "0fadf884a7cc",
+   "eec32ca074e6",
+   "2e32776a2a42",
+   "17cc456c63f8",
+   "ef0eb91eb37c",
+   "6695f6e8e8e4",
+   "88b0732f2b1e",
+   "5541d3b1432e",
+   "cb3f91d54eee",
+   "cc687e05f951"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/vitamin-k2-arterial-calcification-rotterdam.md",
+  "blob": "8754cf8c24e9b32a7fbc69c57c811b307d761078",
+  "blocs": [
+   "34fa6722c393",
+   "2d0d7a0150c9",
+   "ea27ae54798e",
+   "7a747c8c2d65",
+   "b8166994cf7b",
+   "ce2a8fab4194",
+   "653e065e879f",
+   "0463c86eb25e",
+   "4830861cad6d",
+   "1d4292dd9375",
+   "78bd879c335e",
+   "cb3f91d54eee",
+   "5e5dec83e9e1"
+  ]
+ },
+ "motifs": []
+}

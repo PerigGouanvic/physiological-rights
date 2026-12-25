@@ -1,0 +1,38 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/statins-deplete-coenzyme-q10.md",
+  "blob": "4d2c8ae98743ee3ff0a93c1b63239bc88f254df8",
+  "blocs": [
+   "bdf14b8f6434",
+   "03aedcaa9d5b",
+   "b95f9e423e22",
+   "a2daaa1bf00a",
+   "a287cc3aa468",
+   "af49c7b71b8d",
+   "5bbf5f1597bc",
+   "91343e6a6b93",
+   "73917ddc1f7d",
+   "cb3f91d54eee",
+   "417eb2e57528"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/statins-deplete-coenzyme-q10.md",
+  "blob": "82b6a7482922e7696f7edb4c8f5bba02752620f9",
+  "blocs": [
+   "b166cd07df61",
+   "2d0d7a0150c9",
+   "badd792881a9",
+   "c4c46813b012",
+   "de634295bcb3",
+   "3c3eb1fca2e6",
+   "8d193d21e884",
+   "fa373a6eaea1",
+   "5ede116ad574",
+   "cb3f91d54eee",
+   "9bf15f4b389d"
+  ]
+ },
+ "motifs": []
+}

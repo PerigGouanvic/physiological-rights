@@ -1,0 +1,48 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/riboflavin-subclinical-deficiency-not-measured.md",
+  "blob": "9d5afb2785ddc917553fb12861afd70cf8c033e5",
+  "blocs": [
+   "d23b6cff9878",
+   "03aedcaa9d5b",
+   "e1c55d2e67d5",
+   "d3b673368f6d",
+   "565c7b6809f7",
+   "23d66922aa43",
+   "4d01af577160",
+   "9c263a2d730a",
+   "0d9ff8a97b63",
+   "cbc2b99055db",
+   "b214b4d71296",
+   "1ab3065c8654",
+   "f126480c250c",
+   "6960e5c84c7f",
+   "cb3f91d54eee",
+   "7fee20308b58"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/riboflavin-subclinical-deficiency-not-measured.md",
+  "blob": "a33cc6aec82bb2707a2f4e3988e2fced18e0f8a1",
+  "blocs": [
+   "d0e9581acfcf",
+   "2d0d7a0150c9",
+   "504671da2557",
+   "cefceebc931b",
+   "e77c18493565",
+   "dae15ab59fc8",
+   "824650ee84e7",
+   "d461842414dc",
+   "2596a1a601bc",
+   "2ae7ee6f4180",
+   "0f487173ffb3",
+   "c3c084c46ecd",
+   "9bae4c549e15",
+   "4e08e24ef8f3",
+   "cb3f91d54eee",
+   "518ea16b935f"
+  ]
+ },
+ "motifs": []
+}

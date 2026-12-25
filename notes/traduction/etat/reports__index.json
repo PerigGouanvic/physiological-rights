@@ -1,0 +1,33 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "reports/index.md",
+  "blob": "2f7e142290ae9727d70f829b36cac3f721f73acd",
+  "blocs": [
+   "00072c9f7254",
+   "99f6335e8445",
+   "a1f0adadd4dc",
+   "9b30fcd7b80c"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/reports/index.md",
+  "blob": "78a411cf25d7c441f2c568ebea38ffbab2230652",
+  "blocs": [
+   "6b59ce63924b",
+   "b32b39c23406",
+   "b5fece8e90f9",
+   "9b30fcd7b80c"
+  ]
+ },
+ "motifs": [
+  {
+   "bloc_en": "9b30fcd7b80c",
+   "bloc_fr": "9b30fcd7b80c",
+   "ecart": [
+    "identique dans les deux langues, à traduire"
+   ],
+   "raison": "code du gabarit, sans texte"
+  }
+ ]
+}

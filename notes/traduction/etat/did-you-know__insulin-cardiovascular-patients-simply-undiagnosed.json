@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/insulin-cardiovascular-patients-simply-undiagnosed.md",
+  "blob": "0786304145b0e59dca012529ba77e7c7e6326b62",
+  "blocs": [
+   "1c6318fee3f3",
+   "03aedcaa9d5b",
+   "c7846b06aea6",
+   "ad25b0132451",
+   "b3023b989210",
+   "dcbe5b195d96",
+   "fd8ea9b5f171",
+   "fc2d09f486c0",
+   "6b7474fefcff",
+   "2aafdf41fdef",
+   "cb3f91d54eee",
+   "4690fccb5c6d"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/insulin-cardiovascular-patients-simply-undiagnosed.md",
+  "blob": "b8094325f5f710a880988e65be3e93ebf7ccd5aa",
+  "blocs": [
+   "b30810b86b1d",
+   "2d0d7a0150c9",
+   "68bd95752720",
+   "63f34d05a4d1",
+   "c7658702981e",
+   "ea91b417be5c",
+   "9f3fa6a1e7f9",
+   "3e2047132ddd",
+   "4ad9ec8ea0ad",
+   "f1c4634289e5",
+   "cb3f91d54eee",
+   "0ed5397ab33c"
+  ]
+ },
+ "motifs": []
+}

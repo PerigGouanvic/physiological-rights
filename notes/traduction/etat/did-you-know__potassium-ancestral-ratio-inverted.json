@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/potassium-ancestral-ratio-inverted.md",
+  "blob": "5a45a3fb4e86903e39517f57a17fc7cab08a8709",
+  "blocs": [
+   "fa49fae1f3ea",
+   "03aedcaa9d5b",
+   "6a85522b2fe6",
+   "1d8e6deae37e",
+   "61ff6fc33d34",
+   "0b19967ac7f7",
+   "1ee654d9aefb",
+   "3abb0c211d4c",
+   "4d00243906b3",
+   "dc4b1f83831a",
+   "cb3f91d54eee",
+   "20a20d100da8"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/potassium-ancestral-ratio-inverted.md",
+  "blob": "191b1007cff0699a7905612e335edffe6733f73b",
+  "blocs": [
+   "5dc71c1ca6be",
+   "2d0d7a0150c9",
+   "fbb021e55d19",
+   "1794bee3bbbb",
+   "f7fb5d37ec24",
+   "6f107c11ca23",
+   "0833b370f6f5",
+   "1a47d0179c87",
+   "9379fa2059b2",
+   "557b59b2999d",
+   "cb3f91d54eee",
+   "32981324d650"
+  ]
+ },
+ "motifs": []
+}

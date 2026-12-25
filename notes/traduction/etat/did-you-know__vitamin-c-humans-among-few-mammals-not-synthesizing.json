@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/vitamin-c-humans-among-few-mammals-not-synthesizing.md",
+  "blob": "65f126af5e0f2289cff522e97ebf1afc47dd37ba",
+  "blocs": [
+   "f225b6005136",
+   "03aedcaa9d5b",
+   "8f7df19641ee",
+   "d66c6c99ba32",
+   "2b168f957745",
+   "cb11b33383ca",
+   "6a094fe1014e",
+   "c079daacc168",
+   "5370e71d9489",
+   "d51f9d6bd72e",
+   "cb3f91d54eee",
+   "123ce48eaf4e"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/vitamin-c-humans-among-few-mammals-not-synthesizing.md",
+  "blob": "347d6cf81b9abc86c35319e368206b117f98e222",
+  "blocs": [
+   "635e7709b538",
+   "2d0d7a0150c9",
+   "d6f159401b5a",
+   "c92f026c4ed0",
+   "059b899d2294",
+   "e3552cbf34f6",
+   "05f1af772d11",
+   "d3388dc36291",
+   "9017fa6f661e",
+   "d9729ed6aa9a",
+   "cb3f91d54eee",
+   "f00abf5105af"
+  ]
+ },
+ "motifs": []
+}

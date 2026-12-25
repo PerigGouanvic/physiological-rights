@@ -1,0 +1,44 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/oxidative-stress-biomarkers-exist-but-absent-from-care.md",
+  "blob": "303a2b0039d3fe574fd01e4dac04545e76047733",
+  "blocs": [
+   "45cc3343d28d",
+   "03aedcaa9d5b",
+   "4bf26401f5fd",
+   "13d0852daf95",
+   "819851c97d44",
+   "eaa02586c7f7",
+   "235c4c61a51f",
+   "e55ca090fc8d",
+   "3811657f4064",
+   "2e0595ca5d03",
+   "e500706bc43e",
+   "71ccc941917a",
+   "cb3f91d54eee",
+   "2fdf20c6b001"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/oxidative-stress-biomarkers-exist-but-absent-from-care.md",
+  "blob": "c9a7f298217ce69375a6aaa2c156ce283e8c295c",
+  "blocs": [
+   "cf2accc1f818",
+   "2d0d7a0150c9",
+   "8fb09fba95c0",
+   "3822dc24525e",
+   "8e850bfdd898",
+   "6fbdac8c227e",
+   "f512096735ad",
+   "df7bcaf1e962",
+   "8d2cb6cbbce8",
+   "f364f2552513",
+   "b1be1e0e9396",
+   "871febbfa628",
+   "cb3f91d54eee",
+   "ac95b7fa6593"
+  ]
+ },
+ "motifs": []
+}

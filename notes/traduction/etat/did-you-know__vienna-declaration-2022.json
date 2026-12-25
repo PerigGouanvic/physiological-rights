@@ -1,0 +1,34 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_did-you-know/vienna-declaration-2022.md",
+  "blob": "3ef07ee5a25782af65aa3639cd27682a2920c54b",
+  "blocs": [
+   "e198f40a14d2",
+   "03aedcaa9d5b",
+   "957a12dbe20d",
+   "76c9a86e310d",
+   "1a0007e10e44",
+   "23a5fca438b4",
+   "c97f038569d0",
+   "cb3f91d54eee",
+   "2911608d1ff1"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/did-you-know/vienna-declaration-2022.md",
+  "blob": "be2e6999cb3e56b4ed94cff5819c6422f5385d8e",
+  "blocs": [
+   "25c5383a5c44",
+   "2d0d7a0150c9",
+   "d370446d1ebb",
+   "705f2891ee35",
+   "002e89e94006",
+   "05f62ef076cc",
+   "649941f9b2e6",
+   "cb3f91d54eee",
+   "d42968357dd3"
+  ]
+ },
+ "motifs": []
+}

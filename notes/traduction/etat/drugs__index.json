@@ -1,0 +1,28 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "drugs/index.md",
+  "blob": "d6307fa454adcf48310505d9a6cab9ffb1acdfcf",
+  "blocs": [
+   "e37eb56bfbe6",
+   "9508964f81f2",
+   "169b1821a46c",
+   "2bed19bd3c16",
+   "ba249b5a90e0",
+   "6347c2de9b08"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/drugs/index.md",
+  "blob": "b208705ac0a5dec8c357936da9562d75e1ea897e",
+  "blocs": [
+   "2b4773738cce",
+   "57f1efdb6489",
+   "1beafd9115af",
+   "4cda89186be5",
+   "9e51216aa7b5",
+   "6347c2de9b08"
+  ]
+ },
+ "motifs": []
+}
