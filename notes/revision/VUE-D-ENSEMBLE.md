@@ -13,7 +13,7 @@ Trois chantiers tournent en parallèle. Ils se sont entremêlés, d'où l'impres
 ## Chantier 1. Révision du site (le questionnaire)
 
 ### Fait (16 au 18 décembre)
-- **Cadre (A)** : mode chaîne avec trois points au plus par page ; pas de version française pour l'instant ; structure `/fr/` réservée pour plus tard ; page RBM après le lot 1 ; une page transversale sur la sécurité ; pas de règle générale sur la prudence des sources ; ta présentation dans À propos (troisième personne).
+- **Cadre (A)** : mode chaîne avec trois points au plus par page ; version française page par page depuis le 25 décembre (`notes/traduction/PROTOCOLE.md`) ; page RBM après le lot 1 ; une page transversale sur la sécurité ; pas de règle générale sur la prudence des sources ; ta présentation dans À propos (troisième personne).
 - **Architecture (B)** :
   - *Limits of Healthy Eating* fondue dans *No Universal Good Food* ; *Practical Illustrations* retirée.
   - *The False Negative of Serum Potassium* fondue dans la fiche Potassium (session fille).
