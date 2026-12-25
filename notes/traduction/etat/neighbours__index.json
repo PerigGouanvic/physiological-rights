@@ -1,0 +1,83 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "neighbours/index.md",
+  "blob": "717dda38de6ac8b3fef4e554f8818009289def9b",
+  "blocs": [
+   "1fe499ed1abc",
+   "3fd51bfdf8c3",
+   "8a95cd23a9ca",
+   "5063e7c830bd",
+   "bb2b197ac747",
+   "06ccd7f4b516",
+   "cb436be33e16",
+   "bacbd85f928a",
+   "cb3f91d54eee",
+   "f38b2f4c34f2",
+   "d490716e734a",
+   "666ad445202d",
+   "d7b9e32748c3",
+   "c828f00cd184",
+   "174183411ca5",
+   "edd70d0f8fff",
+   "d7de409a1bef",
+   "98c2e28ec806",
+   "96ab81c65dd3",
+   "3911e559d471",
+   "f1a6e27bf67a"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/neighbours/index.md",
+  "blob": "ed258662d71dbdf06d7d81d044a8b22913aa0920",
+  "blocs": [
+   "5d7b2453d414",
+   "04af3d068357",
+   "57c9cbfef968",
+   "271e31b00aaf",
+   "bb10f2a74f57",
+   "06ccd7f4b516",
+   "1dfb53907333",
+   "fe459cb85471",
+   "cb3f91d54eee",
+   "34f6573d1acd",
+   "040d7eff2713",
+   "666ad445202d",
+   "8bb90485d1c3",
+   "bc95d282cb30",
+   "174183411ca5",
+   "a0df108c97a1",
+   "e88583d3f0d8",
+   "98c2e28ec806",
+   "598814e50da0",
+   "3911e559d471",
+   "f1a6e27bf67a"
+  ]
+ },
+ "motifs": [
+  {
+   "bloc_en": "06ccd7f4b516",
+   "bloc_fr": "06ccd7f4b516",
+   "ecart": [
+    "identique dans les deux langues, à traduire"
+   ],
+   "raison": "code du gabarit"
+  },
+  {
+   "bloc_en": "666ad445202d",
+   "bloc_fr": "666ad445202d",
+   "ecart": [
+    "identique dans les deux langues, à traduire"
+   ],
+   "raison": "code du gabarit"
+  },
+  {
+   "bloc_en": "174183411ca5",
+   "bloc_fr": "174183411ca5",
+   "ecart": [
+    "identique dans les deux langues, à traduire"
+   ],
+   "raison": "code du gabarit"
+  }
+ ]
+}

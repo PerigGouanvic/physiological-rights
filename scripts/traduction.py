@@ -29,7 +29,7 @@ import unicodedata
 
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 ETAT = RACINE / "notes" / "traduction" / "etat"
-COLLECTIONS = ["rights", "definitions", "critique", "editorials", "did-you-know", "drugs"]
+COLLECTIONS = ["rights", "definitions", "critique", "editorials", "did-you-know", "drugs", "glossary", "resources", "currents"]
 ESP = " \u00a0\u202f\u2009"
 
 
@@ -100,13 +100,16 @@ def valeur(brut):
 
 
 def blocs(texte):
-    """Bloc 0 : titre et description. Puis un bloc par paragraphe, intertitre,
+    """Bloc 0 : titre et description (et, au glossaire, le résumé et le tableau). Puis un bloc par paragraphe, intertitre,
     puce, ligne de tableau, figure."""
     tete, corps = entete(texte)
     # une page de liste : la boucle anglaise et l'inclusion française sont la même liste
     corps = re.sub(r"(?ms)^\{% for \w+ in (?:site\.[\w-]+|cases|dyk) %\}\n.*?^\{% endfor %\}$"
                    r"|^\{% include liste-fr\.html [^%]*%\}$", "(liste)", corps)
     out = [valeur(tete.get("title")) + "\n" + valeur(tete.get("description"))]
+    for k in ("kicker", "short", "groups"):                  # glossaire : ce qui s'affiche depuis l'en-tête
+        if k in tete:
+            out[0] += "\n" + valeur(tete[k])
     courant, html = [], None
 
     def clore():
@@ -514,6 +517,8 @@ def cmd_nouveau(c):
         return 0
     tete, corps = entete(en.read_text(encoding="utf-8"))
     lignes = ["---", "lang: fr", f"permalink: /fr{url}", f"en_url: {url}", "published: false"]
+    if c.startswith("glossary/") and not c.endswith("/index"):
+        lignes += ["layout: term", "slug: " + c.split("/")[1]]   # hors collection, Jekyll ne les devine pas
     noms = titres()
     for k, v in tete.items():
         if k == "title" and c in noms:

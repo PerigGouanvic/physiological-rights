@@ -199,7 +199,8 @@
   // Glossary terms. Every entry lists in its front matter how the term is
   // written (match:). The first occurrence of each term on a page opens the
   // entry; a term already linked by hand is skipped, and so is the page's own
-  // entry. Headings, links, code, diagrams and .no-term are left alone.
+  // entry. Headings, links, code, diagrams and .no-term are left alone. Accented
+  // letters count as letters (absorption is not found inside réabsorption).
   (function linkTerms() {
     var root = document.querySelector('main.content');
     if (!root || !window.fetch) return;
@@ -216,7 +217,7 @@
       list.forEach(function (g) {
         if (skipIds[g.id] || !g.match || !g.match.length) return;
         try {
-          terms.push({ g: g, re: new RegExp('(^|[^\\w-])(' + g.match.join('|') + ')(?![\\w-])', 'i') });
+          terms.push({ g: g, re: new RegExp('(^|[^\\p{L}\\p{N}_-])(' + g.match.join('|') + ')(?![\\p{L}\\p{N}_-])', 'iu') });
         } catch (e) { /* bad pattern: skip this entry */ }
       });
       if (!terms.length) return;

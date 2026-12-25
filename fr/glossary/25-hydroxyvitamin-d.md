@@ -1,0 +1,24 @@
+---
+lang: fr
+permalink: /fr/glossary/25-hydroxyvitamin-d/
+en_url: /glossary/25-hydroxyvitamin-d/
+layout: term
+slug: 25-hydroxyvitamin-d
+title: "25-hydroxyvitamine D, 25(OH)D"
+short: "La forme de la vitamine D qui circule dans le sang comme réserve, et celle que mesure le test sanguin de la vitamine D. L'hormone active est fabriquée à partir d'elle."
+---
+<figure class="tc-fig">
+<svg class="dg" viewBox="0 0 340 352" role="img" aria-labelledby="dg1t"><title id="dg1t">La vitamine D, du soleil et des aliments jusqu'à l'hormone</title><defs><marker id="ah1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="dg-head"/></marker></defs><rect x="10" y="8" width="152" height="48" rx="7" class="dg-box"/><text x="86.0" y="28.5" text-anchor="middle" class="dg-strong">Soleil sur la peau</text><text x="86.0" y="43.5" text-anchor="middle" class="dg-muted">rayons UVB</text><rect x="178" y="8" width="152" height="48" rx="7" class="dg-box"/><text x="254.0" y="28.5" text-anchor="middle" class="dg-strong">Aliments et</text><text x="254.0" y="43.5" text-anchor="middle" class="dg-strong">suppléments</text><line x1="86" y1="56" x2="150" y2="90" class="dg-arrow" marker-end="url(#ah1)"/><line x1="254" y1="56" x2="190" y2="90" class="dg-arrow" marker-end="url(#ah1)"/><rect x="10" y="92" width="320" height="46" rx="7" class="dg-box"/><text x="170.0" y="111.5" text-anchor="middle" class="dg-strong">Vitamine D (D3 ou D2)</text><text x="170.0" y="126.5" text-anchor="middle" class="dg-muted">le composé d'origine ; demi-vie courte</text><line x1="170" y1="138" x2="170" y2="170" class="dg-arrow" marker-end="url(#ah1)"/><text x="180" y="159" class="dg-muted">foie</text><rect x="10" y="172" width="320" height="52" rx="7" class="dg-box dg-accent"/><text x="170.0" y="194.5" text-anchor="middle" class="dg-strong">25-hydroxyvitamine D, 25(OH)D</text><text x="170.0" y="209.5" text-anchor="middle" class="dg-muted">forme de réserve : ce que mesure le test</text><line x1="110" y1="224" x2="86" y2="258" class="dg-arrow" marker-end="url(#ah1)"/><line x1="230" y1="224" x2="254" y2="258" class="dg-arrow" marker-end="url(#ah1)"/><text x="60" y="246" class="dg-muted" text-anchor="end">rein</text><text x="262" y="246" class="dg-muted">tissus</text><rect x="10" y="260" width="152" height="84" rx="7" class="dg-box"/><text x="86.0" y="291.0" text-anchor="middle" class="dg-strong">1,25(OH)₂D</text><text x="86.0" y="306.0" text-anchor="middle" class="dg-muted">l'hormone du sang :</text><text x="86.0" y="321.0" text-anchor="middle" class="dg-muted">calcium, os</text><rect x="178" y="260" width="152" height="84" rx="7" class="dg-box"/><text x="254.0" y="283.5" text-anchor="middle" class="dg-strong">1,25(OH)₂D</text><text x="254.0" y="298.5" text-anchor="middle" class="dg-muted">faite dans la cellule</text><text x="254.0" y="313.5" text-anchor="middle" class="dg-muted">et employée sur place,</text><text x="254.0" y="328.5" text-anchor="middle" class="dg-muted">p. ex. cellules immunes</text></svg>
+<figcaption>Du soleil et des aliments jusqu'à l'hormone. Simplifié : on a laissé de côté la protéine de liaison de la vitamine D, les enzymes qui la dégradent et la régulation par l'hormone parathyroïdienne.</figcaption>
+</figure>
+
+La vitamine D fabriquée dans la peau, ou avalée avec un aliment ou un supplément (le « composé d'origine »), ne reste pas longtemps dans le sang. Le foie la convertit en **25-hydroxyvitamine D**, aussi appelée calcidiol et notée **25(OH)D**. C'est la forme de réserve, et son taux sanguin reflète ce que la peau, les aliments et les suppléments ont fourni au cours des semaines précédentes. C'est pourquoi le test de la vitamine D la mesure.
+
+À partir de la 25(OH)D, le corps fabrique l'hormone **1,25-dihydroxyvitamine D**, aussi appelée calcitriol et notée **1,25(OH)₂D**. Le rein fabrique l'hormone qui circule dans le sang et qui gouverne le calcium. Bien d'autres tissus, dont les cellules immunitaires{% include cite.html id="liu-2006" ex="abstract" %}, fabriquent la leur pour un usage local : Hollis et Wagner soulignent que **« bien des tissus participent à ce processus d'activation, qu'il soit endocrine ou autocrine »**, et que le composé d'origine leur sert probablement de substrat.{% include cite.html id="hollis-wagner-2013" ex="abstract" %}
+
+Le corps tient le taux sanguin de l'hormone dans une bande étroite, et ce taux dit peu de chose de l'approvisionnement : on ne s'en sert donc pas pour juger du statut en vitamine D.
+
+### Voir aussi {#see-also}
+
+- {% include term.html id="vitamin-d-blood-levels" text="Les taux sanguins de vitamine D, des Massaï à la clinique" %}
+- {% include term.html id="toll-like-receptors" text="Récepteurs de type Toll" %}, pour un usage local de l'hormone dans les cellules immunitaires

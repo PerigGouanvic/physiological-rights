@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/body-composition.md",
+  "blob": "fd13ba9efe70d5eb648bd85bd5893f4ad763274e",
+  "blocs": [
+   "15975d329c47",
+   "f56034605eb3",
+   "526487232dc2",
+   "d761f9eb151b",
+   "36656bfa6f28",
+   "44ae4c818ffb",
+   "8b3d34c0f3eb",
+   "320f1049d38c",
+   "ce91d5ac8807",
+   "45502a236ae4",
+   "8a5475e94dbf",
+   "d84a6ed9de16"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/body-composition.md",
+  "blob": "0d1aac75c1b05de1dd3b4b4493169ba4e92551c7",
+  "blocs": [
+   "222155a91ae3",
+   "6418acb5a221",
+   "76d5420a87e4",
+   "0c1fb8d44cb2",
+   "fd0d02d6dc46",
+   "c3a6ec635b19",
+   "d89ea6df120f",
+   "4de7143e7bc4",
+   "013147850665",
+   "22912469234f",
+   "375d83dea5fc",
+   "15d563614740"
+  ]
+ },
+ "motifs": []
+}

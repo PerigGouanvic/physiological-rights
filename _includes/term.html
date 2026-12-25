@@ -1,3 +1,4 @@
 {%- assign _t = site.glossary | where: "slug", include.id | first -%}
+{%- if page.lang == "fr" -%}{%- assign _u = "/glossary/" | append: include.id | append: "/" -%}{%- assign _f = site.pages | where: "en_url", _u | first -%}{%- if _f -%}{%- assign _t = _f -%}{%- endif -%}{%- endif -%}
 <a class="term{% if include.class %} {{ include.class }}{% endif %}" href="{{ '/glossary/' | append: include.id | append: '/' | relative_url }}" data-term="{{ include.id }}" aria-haspopup="dialog" title="{{ _t.short | default: _t.title | escape }}">{{ include.text | default: _t.title }}</a>
 {%- comment -%}{% include term.html id="toll-like-receptors" text="Toll-like receptors" %}{%- endcomment -%}

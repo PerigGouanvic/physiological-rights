@@ -1,5 +1,5 @@
 # Sources of the "Neighbours" news feed (/neighbours/), read daily by scripts/veille.py.
-# Each person: name, lang, note (one line shown on the page), and any of:
+# Each person: name, lang, note (one line shown on the page; note_fr for the French page), and any of:
 #   feeds:    RSS or Atom URLs
 #   youtube:  channel handle (without @); the script resolves it to the channel feed
 #   news:     search on Google News (exact name, plus optional extra words)
@@ -16,6 +16,7 @@ people:
   - name: Nick Norwitz
     lang: en
     note: Physician-scientist; n-of-1 metabolic experiments, LDL, ketogenic diets.
+    note_fr: Médecin et chercheur ; expériences métaboliques sur lui-même, LDL, régimes cétogènes.
     youtube: nicknorwitzmdphd
     substack: https://staycuriousmetabolism.com  # unverified address
     news: '"Nick Norwitz"'
@@ -23,72 +24,89 @@ people:
   - name: Metabolic Mind
     lang: en
     note: Nonprofit on metabolic psychiatry (Baszucki Group); interviews Norwitz, Palmer, Ede, Campbell.
+    note_fr: Organisme sans but lucratif sur la psychiatrie métabolique (Baszucki Group) ; entretiens avec Norwitz, Palmer, Ede, Campbell.
     youtube: metabolicmind
   - name: Christopher Palmer
     lang: en
     note: Psychiatrist (Harvard, McLean); metabolic psychiatry, Brain Energy.
+    note_fr: Psychiatre (Harvard, McLean) ; psychiatrie métabolique, Brain Energy.
     youtube: chrispalmermd
     news: '"Christopher Palmer" psychiatrist'
   - name: Georgia Ede
     lang: en
     note: Psychiatrist; nutritional and metabolic psychiatry.
+    note_fr: Psychiatre ; psychiatrie nutritionnelle et métabolique.
     news: '"Georgia Ede"'
   - name: Iain Campbell
     lang: en
     note: Researcher (Edinburgh); ketogenic diet in bipolar disorder, with lived experience.
+    note_fr: Chercheur (Édimbourg) ; régime cétogène dans le trouble bipolaire, qu'il connaît d'expérience.
     news: '"Iain Campbell" bipolar'
   - name: Julia Rucklidge
     lang: en
     note: Psychologist (Canterbury, NZ); broad-spectrum micronutrients in mental health, access to nutrients.
+    note_fr: Psychologue (Canterbury, Nouvelle-Zélande) ; micronutriments à large spectre en santé mentale, accès aux nutriments.
     news: '"Julia Rucklidge"'
     pubmed: "Rucklidge JJ[au]"
   - name: Bonnie Kaplan
     lang: en
     note: Researcher (Calgary); micronutrients and mental health.
+    note_fr: Recherche (Calgary) ; micronutriments et santé mentale.
     pubmed: "Kaplan BJ[au] AND (micronutrient* OR nutrient*)"
   - name: David Ludwig
     lang: en
     note: Endocrinologist (Harvard); nutrition science methods and funding.
+    note_fr: Endocrinologue (Harvard) ; méthodes et financement de la science de la nutrition.
     news: '"David Ludwig" nutrition'
   - name: Nina Teicholz
     lang: en
     note: Journalist; dietary guidelines and industry influence (Unsettled Science).
+    note_fr: Journaliste ; recommandations alimentaires et influence de l'industrie (Unsettled Science).
     substack: https://unsettledscience.substack.com
   - name: Gary Taubes
     lang: en
     note: Investigative journalist; quality of nutrition epidemiology (Uncertainty Principles).
+    note_fr: Journaliste d'enquête ; qualité de l'épidémiologie nutritionnelle (Uncertainty Principles).
     substack: https://garytaubes.substack.com
   - name: Marty Kendall
     lang: en
     note: Engineer; data-driven nutrient targets above reference intakes (Optimising Nutrition).
+    note_fr: Ingénieur ; cibles de nutriments tirées des données, au-dessus des apports de référence (Optimising Nutrition).
     feeds: ["https://optimisingnutrition.com/feed/"]  # unverified
   - name: Marion Nestle
     lang: en
     note: Nutrition professor emerita; food politics and industry funding of research.
+    note_fr: Professeure émérite de nutrition ; politique de l'alimentation et financement de la recherche par l'industrie.
     feeds: ["https://www.foodpolitics.com/feed/"]  # unverified
   - name: Jerold Mande
     lang: en
     note: Former USDA and FDA official; nutrition research funding (Nourish Science).
+    note_fr: Ancien responsable de l'USDA et de la FDA ; financement de la recherche en nutrition (Nourish Science).
     news: '"Jerold Mande"'
   - name: Lily Nichols
     lang: en
     note: Dietitian; prenatal nutrition beyond conventional guidelines.
+    note_fr: Diététiste ; nutrition prénatale au-delà des recommandations habituelles.
     feeds: ["https://lilynicholsrdn.com/feed/"]  # unverified
   - name: David Tuller
     lang: en
     note: Public health journalist; ME/CFS research critique (Trial By Error, Virology Blog).
+    note_fr: Journaliste en santé publique ; critique de la recherche sur l'EM/SFC (Trial By Error, Virology Blog).
     feeds: ["https://virology.ws/feed/"]  # unverified; the blog also carries other authors
   - name: Lisa McCorkell and Hannah Davis
     lang: en
     note: Patient-Led Research Collaborative; long COVID, patient knowledge, health as a right.
+    note_fr: Patient-Led Research Collaborative ; COVID longue, savoir des patients, la santé comme droit.
     news: '"Patient-Led Research Collaborative"'
   - name: Ed Yong
     lang: en
     note: Science journalist; ME/CFS, long COVID, patient testimony.
+    note_fr: Journaliste scientifique ; EM/SFC, COVID longue, témoignages de patients.
     news: '"Ed Yong"'
   - name: Cort Johnson
     lang: en
     note: Health Rising; ME/CFS and fibromyalgia, supplements and case series.
+    note_fr: Health Rising ; EM/SFC et fibromyalgie, suppléments et séries de cas.
     feeds: ["https://www.healthrising.org/feed/"]  # unverified
   - name: Olivier De Schutter
     lang: fr
@@ -118,14 +136,17 @@ people:
 
 topics:
   - name: UN Special Rapporteur on the right to food
+    name_fr: Rapporteur spécial de l'ONU sur le droit à l'alimentation (presse anglophone)
     lang: en
     news: '"Special Rapporteur on the right to food"'
   - name: Rapporteur de l'ONU sur le droit à l'alimentation
     lang: fr
     news: '"droit à l''alimentation" rapporteur'
   - name: Nutritional psychiatry
+    name_fr: Psychiatrie nutritionnelle
     lang: en
     news: '"nutritional psychiatry" OR "metabolic psychiatry"'
   - name: Patient-led research
+    name_fr: Recherche menée par les patients
     lang: en
     news: '"patient-led research"'

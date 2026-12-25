@@ -1,0 +1,38 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/energy-metabolism.md",
+  "blob": "065d415807db43b6a7179b0fc386b6cfbd715758",
+  "blocs": [
+   "68ae277a52ca",
+   "718ff0b12566",
+   "e49c9f635e44",
+   "d3d2933d2f96",
+   "7e1e0384a254",
+   "320f1049d38c",
+   "7a82d85c7870",
+   "e102a99ce545",
+   "11fc2b7a4d04",
+   "2c11f148a58f",
+   "00fdd68c788f"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/energy-metabolism.md",
+  "blob": "e9b1f9d8b0db1e2a97394034633d4704dc8c6d55",
+  "blocs": [
+   "d141a64f5c24",
+   "9ab11e7dbe53",
+   "dd675ade3784",
+   "8407e77fe00b",
+   "f1feefb94778",
+   "4de7143e7bc4",
+   "f7458f92bafc",
+   "35763c112ee0",
+   "36da2456b7d9",
+   "e6e7c7c66971",
+   "33dc372403e0"
+  ]
+ },
+ "motifs": []
+}

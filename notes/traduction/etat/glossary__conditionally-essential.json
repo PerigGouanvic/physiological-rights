@@ -1,0 +1,46 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/conditionally-essential.md",
+  "blob": "8789aea76b0b90a84fca403c33b1243d2a24ce26",
+  "blocs": [
+   "1c769f775db5",
+   "7670b1a40349",
+   "a6fa66819b29",
+   "ff03b1695515",
+   "abd658cd86c1",
+   "987864ac77ba",
+   "b4a28b50db68",
+   "1fc4592986bc",
+   "320f1049d38c",
+   "898e350bc75b",
+   "4315ff14b61b",
+   "0149862fbd39",
+   "54f26175d911",
+   "d6145c7b1120",
+   "3f7afa3edae1"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/conditionally-essential.md",
+  "blob": "de69dba1cf41de0b2825ac39a1e6487c8f951cff",
+  "blocs": [
+   "ae0753673bf7",
+   "c492c317912d",
+   "566d08b032f1",
+   "109880320868",
+   "eaa2b40e7c54",
+   "3a7a4fa3be9f",
+   "225b31f5743d",
+   "6b8ede376437",
+   "4de7143e7bc4",
+   "33094920e845",
+   "b2e7294fbe63",
+   "0149862fbd39",
+   "54f26175d911",
+   "e5f8d18c64df",
+   "f8c370a706ab"
+  ]
+ },
+ "motifs": []
+}

@@ -1,0 +1,6 @@
+---
+layout: null
+permalink: /assets/glossary-fr.json
+---
+{%- assign _fr = site.pages | where: "layout", "term" | where: "lang", "fr" -%}
+[{% assign _first = true %}{% for g in _fr %}{% if g.match %}{% unless _first %},{% endunless %}{% assign _first = false %}{"id": {{ g.slug | jsonify }}, "url": {{ g.url | relative_url | jsonify }}, "title": {{ g.short | default: g.title | jsonify }}, "match": {{ g.match | jsonify }}}{% endif %}{% endfor %}]

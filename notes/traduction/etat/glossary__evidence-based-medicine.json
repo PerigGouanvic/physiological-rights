@@ -1,0 +1,44 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/evidence-based-medicine.md",
+  "blob": "7abed66df83a7e3ff3978dde5f7608bd1164d468",
+  "blocs": [
+   "288e58ab0646",
+   "ac165ab3d810",
+   "3f7922e31c1d",
+   "e2ee2ac631ee",
+   "99302f20c334",
+   "f37de93312a4",
+   "d1db874ce790",
+   "320f1049d38c",
+   "e205bdbe981c",
+   "37bcaa2f6aff",
+   "f9b7da6a796d",
+   "9ef3e7a61e65",
+   "924a687f628c",
+   "9a9720d4bfbb"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/evidence-based-medicine.md",
+  "blob": "25f524fce06f11d31a333ffba219945fc608fe33",
+  "blocs": [
+   "1c02d463b988",
+   "35c5157304a2",
+   "c67e7c77b6a4",
+   "7f43a2316377",
+   "63df5b0eb653",
+   "478422362f3e",
+   "e3248a3791e7",
+   "4de7143e7bc4",
+   "703aa15785f8",
+   "9f963b74085c",
+   "21408273d7a5",
+   "398fc1eeaf73",
+   "f2b8aaded50f",
+   "e93b291619af"
+  ]
+ },
+ "motifs": []
+}

@@ -1,0 +1,50 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/dietary-reference-values.md",
+  "blob": "e3b064276306ebb8c8d892cce52b9b82dd9ce09b",
+  "blocs": [
+   "ca7c2cf76a02",
+   "6ae8ec880995",
+   "cf23171ee574",
+   "3d801c47e718",
+   "94ecfe8e6796",
+   "6019cda8ff35",
+   "292fcfd801dc",
+   "dbb3591d144b",
+   "3c8ea3568a1e",
+   "f131be3b92b1",
+   "5f14305be1d4",
+   "320f1049d38c",
+   "6b71b0df6fa6",
+   "0149862fbd39",
+   "50c238ea34a9",
+   "72cac5960857",
+   "b7e8f3a7188a"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/dietary-reference-values.md",
+  "blob": "72f0f6ab92ac4f13c2740dea59ab64c5d18763e4",
+  "blocs": [
+   "12282104362e",
+   "72f6b91517c6",
+   "6e367286d999",
+   "a24ca5c9e089",
+   "c96ad7932d00",
+   "37b7dd269a8c",
+   "cc9332004b92",
+   "8771b04c9086",
+   "3e69b4457975",
+   "3052f97f8872",
+   "c0e2df8c3f1e",
+   "4de7143e7bc4",
+   "ae9d44091884",
+   "0149862fbd39",
+   "344eafc5cac4",
+   "8f38f73b2c05",
+   "25c3330333fa"
+  ]
+ },
+ "motifs": []
+}

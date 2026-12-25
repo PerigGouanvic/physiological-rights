@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/endpoint.md",
+  "blob": "a03e225fc6e7353e99d1af4e0b9bb94a9724645a",
+  "blocs": [
+   "c11743e94f2e",
+   "02533c714455",
+   "228c1836b785",
+   "c33e0eb96238",
+   "74a54ea26d27",
+   "b6c2a70784a2",
+   "104e67765c5b",
+   "320f1049d38c",
+   "9ef3e7a61e65",
+   "6b71b0df6fa6",
+   "6fa381a071bd",
+   "794f220ce6a4"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/endpoint.md",
+  "blob": "5b2a84204351b67acdea8bb3259283853c3dbd07",
+  "blocs": [
+   "fa5e495d175d",
+   "4f524cb99b3d",
+   "a57eb0011c59",
+   "f243763e5caa",
+   "bd33b251ec77",
+   "55fe66b78ee7",
+   "a87f80042b39",
+   "4de7143e7bc4",
+   "398fc1eeaf73",
+   "ae9d44091884",
+   "a0b82b9767a6",
+   "7af37de1dbb2"
+  ]
+ },
+ "motifs": []
+}

@@ -1,0 +1,50 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/dose-ranges.md",
+  "blob": "3191c97ac1690f33e7812f7b001f7028023e5aeb",
+  "blocs": [
+   "9d934cae484f",
+   "132bb494829b",
+   "2c127ca66973",
+   "46ca9e307551",
+   "d7b5e9b181ff",
+   "e6526833700e",
+   "acb74dd89d79",
+   "2bcfa7cf5e80",
+   "1be89b396058",
+   "6283c5d641b3",
+   "2ae34ad58894",
+   "21c5ded7e1d8",
+   "320f1049d38c",
+   "50c238ea34a9",
+   "f79d9c42987c",
+   "898e350bc75b",
+   "de687ccc4b60"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/dose-ranges.md",
+  "blob": "913ad900476c24c5b5cc5a1d751139026379afa6",
+  "blocs": [
+   "771ae75949c1",
+   "ce880eee8fba",
+   "51330a843657",
+   "59dffea88da2",
+   "478914d5509a",
+   "983e89205f05",
+   "722bd0f4b3c1",
+   "a595b41e761b",
+   "49cafed47c6c",
+   "407f82f10fe4",
+   "effa69b51e68",
+   "23b5f5f2893c",
+   "4de7143e7bc4",
+   "344eafc5cac4",
+   "f68004c2f9c1",
+   "33094920e845",
+   "4bbca460e5b2"
+  ]
+ },
+ "motifs": []
+}

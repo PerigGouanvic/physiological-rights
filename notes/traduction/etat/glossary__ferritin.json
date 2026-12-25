@@ -1,0 +1,44 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/ferritin.md",
+  "blob": "36cbd7e0cf63feee9ccfd9c3db22f9ec2d18280b",
+  "blocs": [
+   "391b35ec7614",
+   "0679ca0c1935",
+   "431e95a8885f",
+   "9f695e0acb70",
+   "54eb1797eafd",
+   "185d7924be9e",
+   "55d46485d602",
+   "1992db9d9bcb",
+   "320f1049d38c",
+   "b96c4079bae0",
+   "ff263ef1ceff",
+   "dc1b8aecd22c",
+   "90fa5f84f35d",
+   "8a5475e94dbf"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/ferritin.md",
+  "blob": "d3316d49b3ac8c1713bd2e8b0b460ba64a064719",
+  "blocs": [
+   "276b09f6b361",
+   "f1383653d4d8",
+   "a0fc78cc03b1",
+   "db7bf9840f85",
+   "ea6255552768",
+   "87882139410f",
+   "51b0830fdded",
+   "cdd6d874801b",
+   "4de7143e7bc4",
+   "68bbe55d6290",
+   "72a47a10971c",
+   "6fdc31ae4676",
+   "8bca680190de",
+   "375d83dea5fc"
+  ]
+ },
+ "motifs": []
+}

@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/blood-compartments.md",
+  "blob": "0f82339e2adbdf67f5d77efbb32333f7362f8fab",
+  "blocs": [
+   "f59eb8c25f16",
+   "140f1dd0bdff",
+   "edfe5fd4a005",
+   "bd79bff8bbf2",
+   "dff7873f5fcc",
+   "2f314349210c",
+   "320f1049d38c",
+   "3eb0829325e7",
+   "e102a99ce545",
+   "88b02b90a7d2",
+   "7e8a6529a887",
+   "8a5475e94dbf"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/blood-compartments.md",
+  "blob": "99a2c56e9c9a6e1c97fa30465abb94176fe229f3",
+  "blocs": [
+   "c810f43df1c3",
+   "97d29e3b3133",
+   "17a696a7ecac",
+   "b37a4217eb34",
+   "534931b11c22",
+   "86305bbd4d2b",
+   "4de7143e7bc4",
+   "73ae7f46886e",
+   "35763c112ee0",
+   "2cf4baf02863",
+   "301db57545c5",
+   "375d83dea5fc"
+  ]
+ },
+ "motifs": []
+}

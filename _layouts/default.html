@@ -706,10 +706,10 @@ if (mobCloseBtn) mobCloseBtn.addEventListener('click', closeMobSidebar);
 {%- comment -%} levels: <id> links every value in that entry's units; levels: [<id>, <id>] links each value to the marker named nearest to it. {%- endcomment -%}
 {%- assign _ids = page.levels | join: "," | split: "," -%}
 {%- assign _sep = "" %}
-<script type="application/json" id="levels-data">{"mixed": {% if page.levels == _ids %}true{% else %}false{% endif %}, "entries": [{% for _id in _ids %}{% assign _lv = site.glossary | where: "slug", _id | first %}{% if _lv and _lv.units %}{{ _sep }}{"id": {{ _id | jsonify }}, "url": {{ _lv.url | relative_url | jsonify }}, "units": {{ _lv.units | jsonify }}, "names": {{ _lv.names | jsonify }}, "title": {{ _lv.title | jsonify }}}{% assign _sep = "," %}{% endif %}{% endfor %}]}</script>
+<script type="application/json" id="levels-data">{"mixed": {% if page.levels == _ids %}true{% else %}false{% endif %}, "entries": [{% for _id in _ids %}{% assign _lv = site.glossary | where: "slug", _id | first %}{% if _lv and _lv.units %}{% if page.lang == "fr" %}{% assign _lf = site.pages | where: "en_url", _lv.url | first %}{% if _lf %}{% assign _lv = _lf %}{% endif %}{% endif %}{{ _sep }}{"id": {{ _id | jsonify }}, "url": {{ _lv.url | relative_url | jsonify }}, "units": {{ _lv.units | jsonify }}, "names": {{ _lv.names | jsonify }}, "title": {{ _lv.title | jsonify }}}{% assign _sep = "," %}{% endif %}{% endfor %}]}</script>
 {%- endif %}
 <script src="{{ '/assets/js/cite.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
-<script src="{{ '/assets/js/sheet.js' | relative_url }}?v={{ site.time | date: '%s' }}" data-glossary="{{ '/assets/glossary.json' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+<script src="{{ '/assets/js/sheet.js' | relative_url }}?v={{ site.time | date: '%s' }}" data-glossary="{% if page.lang == "fr" %}{{ '/assets/glossary-fr.json' | relative_url }}{% else %}{{ '/assets/glossary.json' | relative_url }}{% endif %}?v={{ site.time | date: '%s' }}" defer></script>
 
 </body>
 </html>

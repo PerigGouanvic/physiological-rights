@@ -1,0 +1,47 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/epigenetics.md",
+  "blob": "c328895defea35c4389a2f0fa97005309b74199d",
+  "blocs": [
+   "dd6cbed3210c",
+   "d938feedbdfd",
+   "c0bf21f9d43f",
+   "e6426bb97524",
+   "910d5d82858c",
+   "be7981d4b72e",
+   "320f1049d38c",
+   "71b5d6e2185c",
+   "f7a17bc58cd2",
+   "a2ded7a0d25f",
+   "c2b9960c2e98"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/epigenetics.md",
+  "blob": "db6b39899b9975b304f93a43bc7956a768d19b13",
+  "blocs": [
+   "a6a932dac4bd",
+   "920c687117f0",
+   "37c0a08f080c",
+   "a114a99d527b",
+   "5952429d2e4c",
+   "c6ce6f04242f",
+   "4de7143e7bc4",
+   "c835eb6e447c",
+   "0453fcba81d8",
+   "a2ded7a0d25f",
+   "95b6379691a3"
+  ]
+ },
+ "motifs": [
+  {
+   "bloc_en": "a2ded7a0d25f",
+   "bloc_fr": "a2ded7a0d25f",
+   "ecart": [
+    "identique dans les deux langues, à traduire"
+   ],
+   "raison": "un nom propre"
+  }
+ ]
+}

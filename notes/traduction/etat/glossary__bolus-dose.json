@@ -1,0 +1,34 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/bolus-dose.md",
+  "blob": "ce0331954f05b17e9ef84ff5f3c4c47cd5e69208",
+  "blocs": [
+   "6621f90b5090",
+   "4cb95e04385b",
+   "fca955138d2d",
+   "c83e6a859e60",
+   "0af069b57f0b",
+   "ea2452fcb656",
+   "4d1a2fd703db",
+   "e3d4d83beecb",
+   "b2b83ce7734e"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/bolus-dose.md",
+  "blob": "8bfeda21b28f7abe770f196210d5982c8a27a8d2",
+  "blocs": [
+   "c7cb1868d830",
+   "68f2249213d6",
+   "c7dedf0d94b6",
+   "7cfe05e1dfbc",
+   "d707ec010234",
+   "221cb29f18ed",
+   "3faac42556c5",
+   "870d8f5f24ed",
+   "22e68c363625"
+  ]
+ },
+ "motifs": []
+}

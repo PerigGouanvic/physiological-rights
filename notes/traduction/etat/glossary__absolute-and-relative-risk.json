@@ -1,0 +1,44 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/absolute-and-relative-risk.md",
+  "blob": "2d01e52a6f24e12c9ad18ee7de56724bd650c46a",
+  "blocs": [
+   "1b0401a6659c",
+   "3264bcae23fc",
+   "164603079489",
+   "3ce0e554de50",
+   "d294927e0384",
+   "359a733c5e1f",
+   "d69e0d7faa75",
+   "d5b5b0df011e",
+   "d8520ba05ac5",
+   "320f1049d38c",
+   "fe282c975c49",
+   "5aa7ca024899",
+   "4cfbd53390e1",
+   "d55a60ede6a7"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/absolute-and-relative-risk.md",
+  "blob": "a27fdfac15534197cd7fd2cb6142e81ec00a2f3e",
+  "blocs": [
+   "d37510e6737f",
+   "625aa1a00960",
+   "af8d8811bc0b",
+   "4e55275166a1",
+   "6282064c18ca",
+   "f838756f03b5",
+   "ce85586ee041",
+   "46c40adb8449",
+   "c8fe3d1f2e4d",
+   "4de7143e7bc4",
+   "a16922b0846d",
+   "d45ae9ed5384",
+   "e9484f0773f9",
+   "6251d051dcd3"
+  ]
+ },
+ "motifs": []
+}

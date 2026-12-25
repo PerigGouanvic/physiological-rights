@@ -1,0 +1,34 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/cell-membranes.md",
+  "blob": "2fdc96a4f343f14a34bb20e5c3d090c9406b785f",
+  "blocs": [
+   "f0c7fbd75b15",
+   "47244780e6c7",
+   "19b2de43cca6",
+   "4afbbbef2a46",
+   "84f0a1f703c8",
+   "320f1049d38c",
+   "f7a17bc58cd2",
+   "de968eb08fe1",
+   "64b0d3d2944b"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/cell-membranes.md",
+  "blob": "899b2a151e95d46abf44149ae3e117287eaee330",
+  "blocs": [
+   "cfa17fe58b09",
+   "ee34c4330663",
+   "e0191fd1881c",
+   "28534dfaad1f",
+   "39b061f9816a",
+   "4de7143e7bc4",
+   "0453fcba81d8",
+   "d8efde54368d",
+   "e63f4db6a6be"
+  ]
+ },
+ "motifs": []
+}

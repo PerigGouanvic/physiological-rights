@@ -1,0 +1,32 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/25-hydroxyvitamin-d.md",
+  "blob": "0c466f642c2a69a4e6f8064d895769f5d00fd0a0",
+  "blocs": [
+   "1952f2ed4379",
+   "88088b8737c7",
+   "1824b3beafbe",
+   "164638b3ee67",
+   "50d5e9e13041",
+   "320f1049d38c",
+   "962e76f117cc",
+   "b9b66c59664b"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/25-hydroxyvitamin-d.md",
+  "blob": "157b9610515d0554a4778c727a9f0701654405fe",
+  "blocs": [
+   "bff00587ebb4",
+   "10e2f4940b67",
+   "564cce1c7556",
+   "ba5803255871",
+   "8db83e904884",
+   "4de7143e7bc4",
+   "f3ac9833b08e",
+   "bf98729384ca"
+  ]
+ },
+ "motifs": []
+}

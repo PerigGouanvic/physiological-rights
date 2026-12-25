@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/baseline-status.md",
+  "blob": "30852905b44b30e713e4ff73e8659d6c8f2e7792",
+  "blocs": [
+   "6f089f7bd5c9",
+   "07519d8cbb29",
+   "3cbd4cdd30b5",
+   "8a8784461104",
+   "310a60bf3164",
+   "7fb8da1dd7da",
+   "df96f3015ab6",
+   "320f1049d38c",
+   "6b71b0df6fa6",
+   "640e92bc2484",
+   "9ef3e7a61e65",
+   "cbf500495a20"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/baseline-status.md",
+  "blob": "8ad851163bf270af19f7ed2f08d44ead5d824c57",
+  "blocs": [
+   "dca1a832d3d6",
+   "886b6f1aff50",
+   "9a96c1b41af9",
+   "6c75ccf9bec5",
+   "f60ba8fa3c0f",
+   "888c59490c4d",
+   "fcc477a7f70b",
+   "4de7143e7bc4",
+   "ae9d44091884",
+   "150761880abd",
+   "398fc1eeaf73",
+   "384299bb84e9"
+  ]
+ },
+ "motifs": []
+}

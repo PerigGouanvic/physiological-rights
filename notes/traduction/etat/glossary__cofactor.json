@@ -1,0 +1,38 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/cofactor.md",
+  "blob": "5a49d9ac995bc842ec1b36a211e0e8dd5de13764",
+  "blocs": [
+   "5422c2db24a8",
+   "189fd53f4695",
+   "e17a7e4e2b49",
+   "3951de6ffed7",
+   "3ed19353cb84",
+   "889cb15e2c97",
+   "320f1049d38c",
+   "0bfb0f101a44",
+   "11fc2b7a4d04",
+   "e102a99ce545",
+   "797d3f57ba32"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/cofactor.md",
+  "blob": "ff7207a338c44b02ee03fa34d19d7eb98be1c40c",
+  "blocs": [
+   "abc9e9f0f2bd",
+   "10862c80a69f",
+   "ea415b8779e2",
+   "795b4b0b8571",
+   "d6b84401382c",
+   "1d68b7372812",
+   "4de7143e7bc4",
+   "cf3a84fd17d8",
+   "36da2456b7d9",
+   "35763c112ee0",
+   "363a4434d1b5"
+  ]
+ },
+ "motifs": []
+}

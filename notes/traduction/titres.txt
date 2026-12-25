@@ -104,3 +104,29 @@ resources/index | Ressources
 reports/index | Cas modèles
 did-you-know/index | Le saviez-vous…
 faq/index | Questions fréquentes
+currents/index | Courants
+journal-of-ascorbate-research/index | Le Journal of Ascorbate Research
+neighbours/index | Voisins
+glossary/index | Glossaire
+glossary/25-hydroxyvitamin-d | 25-hydroxyvitamine D, 25(OH)D
+glossary/aaaq-and-core-obligations | AAAQ, obligations fondamentales, réalisation progressive, justiciabilité
+glossary/absolute-and-relative-risk | Risque absolu, risque relatif, nombre de sujets à traiter
+glossary/absorption-and-bioavailability | Absorption et biodisponibilité
+glossary/baseline-status | Statut de départ
+glossary/blood-compartments | Les compartiments du sang : sérum, plasma, globules rouges, réserves des tissus
+glossary/body-composition | Composition corporelle : DEXA, BIA, masse maigre, sarcopénie
+glossary/bolus-dose | Dose bolus
+glossary/cell-membranes | Membranes cellulaires et phospholipides
+glossary/cofactor | Cofacteur, coenzyme, forme active
+glossary/conditionally-essential | Conditionnellement essentiel
+glossary/deficiency-diseases | Maladies de carence : scorbut, béribéri, Wernicke, pellagre, rachitisme
+glossary/dietary-reference-values | Valeurs nutritionnelles de référence : apport recommandé, besoin moyen, apport suffisant, limite supérieure
+glossary/dose-ranges | Gammes de doses : nutritionnelle, pharmacologique, de charge, de restauration
+glossary/dose-response | Relation dose-réponse
+glossary/drug-nutrient-depletion | Déplétion des nutriments par les médicaments
+glossary/electrolytes | Électrolytes : sodium, potassium, magnésium, calcium
+glossary/endpoint | Critère de jugement, critère principal, mortalité toutes causes
+glossary/energy-metabolism | Métabolisme énergétique : mitochondries et ATP
+glossary/epigenetics | Épigénétique et méthylation de l'ADN
+glossary/evidence-based-medicine | Médecine fondée sur les données probantes, hiérarchie des preuves
+glossary/ferritin | Ferritine et saturation de la transferrine

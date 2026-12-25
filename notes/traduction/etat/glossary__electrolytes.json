@@ -1,0 +1,54 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/electrolytes.md",
+  "blob": "31b1f61540babcb5015d8534ddb5e16556aa646f",
+  "blocs": [
+   "457b3446ae9f",
+   "fef4475df0f8",
+   "9579db514573",
+   "99ede6970498",
+   "36f3dc5c2305",
+   "2cbe9a13469d",
+   "17832aff2f67",
+   "7793856c0692",
+   "b842b5202088",
+   "e06ac381b97c",
+   "b9cd5a62ef01",
+   "5cead1b1571f",
+   "a9f5b4533ace",
+   "320f1049d38c",
+   "f7df41045f18",
+   "c7f35612ad4c",
+   "a631d1c056a2",
+   "a9bc2cb2b08e",
+   "ef924d63d0fc"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/electrolytes.md",
+  "blob": "6a5759d5d376c82cc3cac16fd7b92b1cf390eace",
+  "blocs": [
+   "42e547109ab3",
+   "7fd65b38db43",
+   "4aea45368a84",
+   "63cc4fd558d9",
+   "3a31fa8bd36b",
+   "6ec310d59f4d",
+   "a4d2b1c2f706",
+   "8bb32137247e",
+   "86065e70c292",
+   "daf1e5e7c521",
+   "b5f6d5523333",
+   "2b328838629b",
+   "c6c93a0cf88e",
+   "4de7143e7bc4",
+   "f7df41045f18",
+   "20e646d9900e",
+   "9a3e5946273e",
+   "b1eb7ad047a2",
+   "2dd894c23e7a"
+  ]
+ },
+ "motifs": []
+}

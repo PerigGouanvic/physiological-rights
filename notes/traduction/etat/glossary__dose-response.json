@@ -1,0 +1,44 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_glossary/dose-response.md",
+  "blob": "d650f0c614c31d6de2e05f95defe71c101b627de",
+  "blocs": [
+   "95d6ed8800c3",
+   "819d0a9bc8bf",
+   "e8b0fd3c5c8c",
+   "3405b2482dc9",
+   "7d2f8f39b935",
+   "3ddbc25c32bc",
+   "9fba98c95951",
+   "7d0e30b55109",
+   "8d102f292c53",
+   "320f1049d38c",
+   "f79d9c42987c",
+   "6b71b0df6fa6",
+   "f7df41045f18",
+   "3a92ac726bd2"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/dose-response.md",
+  "blob": "714f6f2441dc1c230b42722b29365a772421e038",
+  "blocs": [
+   "98389774fa16",
+   "aa9cec8fe2bf",
+   "5ba3b4abc369",
+   "485a253e2eb0",
+   "ef36fde9522f",
+   "0f1d55a548f4",
+   "c0ec50346552",
+   "efb9d5bf56ed",
+   "d5f26b54035f",
+   "4de7143e7bc4",
+   "f68004c2f9c1",
+   "ae9d44091884",
+   "f7df41045f18",
+   "b62d490c55ad"
+  ]
+ },
+ "motifs": []
+}
