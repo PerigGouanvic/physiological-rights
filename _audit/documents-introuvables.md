@@ -59,3 +59,14 @@ Aucun n'est urgent. Chacun permettrait de citer le texte au lieu d'un résumé o
 - Règlement américain sur le lait pour nourrissons : https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-107/subpart-D/section-107.100
 - Règlement (UE) 2017/1798, annexe I
 - Observations générales 4, 12, 14 et 15 du Comité de l'ONU, textes officiels
+
+## Ajoutés le 25 décembre 2026 (vitamine C par organe, labo 08)
+
+Demandés à Perig. Aucun n'est accessible depuis une session cloud : AJCN et Cambridge ne sont pas dans la liste des hôtes autorisés, et les trois derniers n'ont même pas de résumé sur PubMed. Chacun trancherait une question ouverte de `_lab/08-ascorbate-concentration-tissulaire/04-par-organe.md`.
+
+- **Vissers MC, Bozonet SM, Pearson JF, Braithwaite LJ**, *AJCN* 2011;93(2):292-301 : doi:10.3945/ajcn.110.004853, PMID 21123463. Trancherait la contradiction avec Harrison 2010 sur la rétention cérébrale chez la souris Gulo-/-. Fiche `_sources/vissers-2011.md` (résumé seul).
+- **Padayatty SJ et al.**, *AJCN* 2007;86(1):145-9 : doi:10.1093/ajcn/86.1.145, PMID 17616774. Le cathétérisme de la veine surrénale sous ACTH ; pièce centrale du dossier surrénales, lue au résumé seul. Fiche `_sources/padayatty-2007.md`.
+- **Keith MO, Pelletier O**, *AJCN* 1974;27(4):368-72 : doi:10.1093/ajcn/27.4.368, PMID 4817636. Leucocytes **et** organes du cobaye à apports croissants : la seule étude trouvée qui mesure les deux ensemble, donc la réponse directe à la question A du labo 08. Sans résumé.
+- **Hughes RE, Hurley RJ, Jones PR**, *Br J Nutr* 1971;26(3):433-8 : doi:10.1079/bjn19710048, PMID 5157948. Source primaire des « 18 à 25 % » de rétention cérébrale chez le cobaye, chiffre repris partout, jamais lu ici. PDF annoncé libre chez Cambridge (hôte refusé par le proxy). Sans résumé.
+- **Schaus R**, *AJCN* 1957;5(1):39-41 : doi:10.1093/ajcn/5.1.39. Hypophyse, cortex cérébral, cœur et muscle humains selon l'âge. Une des rares séries humaines par organe. Sans résumé.
+- **Hornig D**, *Ann N Y Acad Sci* 1975;258:103-18 : doi:10.1111/j.1749-6632.1975.tb29271.x. Le tableau humain contre rat qui fonde la pyramide des concentrations tissulaires. Sans résumé. **À ne pas confondre avec Hornig 1980**, déjà déclaré introuvable par Perig (section 1).

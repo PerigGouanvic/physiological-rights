@@ -38,3 +38,7 @@ marge de livraison et la voie du DHA comptent davantage.
 - Questions Kagi A, B et C, et documents demandés avec leur DOI : `03-questions-kagi.md`.
 - Liens : `_inbox/hickey-dynamic-flow/` (concentrations orales atteignables),
   `_lab/03-vitamine-c-tolerance-intestinale/`, `_inbox/hickey-dynamic-flow/notes-raisonnement-2026-12.md` (§2, §4, §5).
+
+---
+
+**Ajout du 25 décembre 2026.** `04-par-organe.md` reprend le dossier organe par organe après lecture de six textes qui n'y figuraient pas (Harrison 2010 et Kim 2012 en entier). Il annule le § 8 de `01-verification.md` et la décision du 9 décembre dans `_audit/verification/vitamin-c.md`. À lire avant toute reprise de la fiche `_rights/vitamin-c.md`.
