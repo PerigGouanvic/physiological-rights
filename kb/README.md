@@ -135,18 +135,22 @@ Ce corpus n'est pas une preuve. C'est du **témoignage** et de la **piste**. Sa 
 
 ### En service : le corpus allégé, dans son dépôt privé (25 décembre 2026)
 
-Les posts des subs de la base (`kb/reddit-subs.txt`) sont dans le dépôt privé `physiological-rights-reddit`, allégés et découpés par sub et par année. Le compte par sub, les dates couvertes et les trous sont dans son `README.md` et son `INVENTAIRE.md`. Ni la KB ni l'ordinateur de Perig ne sont nécessaires.
+Les posts et **tous les commentaires** des subs de la base (`kb/reddit-subs.txt`) sont dans le dépôt privé `physiological-rights-reddit`, allégés et découpés par sub et par année. Le compte par sub, les dates couvertes et les trous sont dans son `README.md` et son `INVENTAIRE.md`. Ni la KB ni l'ordinateur de Perig ne sont nécessaires.
 
 ```bash
 # Session cloud : rattacher le dépôt (add_repo, accès lecture), puis, à côté de celui-ci :
-git clone --depth 1 https://github.com/PerigGouanvic/physiological-rights-reddit ../physiological-rights-reddit
+# le dépôt entier pèse environ 2 Go ; ne prendre que les subs utiles (quelques secondes)
+git clone --depth 1 --filter=blob:none --sparse https://github.com/PerigGouanvic/physiological-rights-reddit ../physiological-rights-reddit
+git -C ../physiological-rights-reddit sparse-checkout set {posts,comments}/{Magnesium,VitaminD}
 pip install zstandard python-dotenv
-python3 kb/scripts/reddit_search.py "palpitat" --subs Magnesium,VitaminD --min-len 400 --sort-by score --limit 10
+python3 kb/scripts/reddit_search.py "palpitat" --subs Magnesium,VitaminD --kinds posts,comments --min-len 400 --sort-by score --limit 10
 ```
+
+Sans `--kinds`, l'outil ne cherche que dans les posts. Compter une quinzaine de secondes pour les commentaires de `Supplements` et `Nootropics` réunis. Les commentaires s'arrêtent au 31 décembre 2025, les posts à la fin de février 2026.
 
 `reddit_search.py` lit ce dépôt s'il est cloné à côté, ou à l'adresse donnée par `REDDIT_CORPUS` ; il lit aussi l'ancien `kb/reddit/` quand il existe.
 
-**D'où viennent les données.** L'API Arctic Shift est en panne depuis le 21 décembre 2026, sans date de retour. Les posts viennent de deux copies publiques sur Hugging Face : `yikeee/reddit-subreddits25` (l'archive « top 40k » découpée par subreddit, la même que celle du torrent) et, pour les petits subs qu'elle n'a pas, `open-index/arctic` (tout Reddit en Parquet). Cette voie marche depuis une session cloud ; le torrent ci-dessous reste utile sur l'ordinateur.
+**D'où viennent les données.** L'API Arctic Shift est en panne depuis le 21 décembre 2026, sans date de retour. Les données viennent de trois copies publiques sur Hugging Face : `yikeee/reddit-subreddits25` (l'archive « top 40k » découpée par subreddit, la même que celle du torrent), `open-index/arctic` (tout Reddit en Parquet, pour les posts des petits subs) et `Binxk/pushshift-reddit` (les archives mensuelles de tout Reddit, filtrées mois par mois pour les commentaires). Cette voie marche depuis une session cloud ; le torrent ci-dessous reste utile sur l'ordinateur.
 
 ### Protocole v2 (décembre 2026) : archives torrent, base suppléments, pathologies à la demande
 
