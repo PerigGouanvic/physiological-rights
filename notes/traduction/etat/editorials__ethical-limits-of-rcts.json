@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-25",
+ "en": {
+  "fichier": "_editorials/ethical-limits-of-rcts.md",
+  "blob": "86584c3f8fdb00b0c6d5343ffcd40066a13802c5",
+  "blocs": [
+   "bb153a138cd1",
+   "c30a47d969d4",
+   "acff3ecd4b0c",
+   "1a4a75c55830",
+   "b971479f0297",
+   "d271ebe7afa5",
+   "78013eb4df5e",
+   "0457e6ac59b3",
+   "96273a1bf0ab",
+   "347f01dc1f14",
+   "4e6011b41f76",
+   "cb67fde30afa"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/editorials/ethical-limits-of-rcts.md",
+  "blob": "44193cb693c3ed2b6c4c7da99cde586558832a17",
+  "blocs": [
+   "19dbbd068635",
+   "209d220f034b",
+   "592ff4f93524",
+   "3172131a42d6",
+   "702397137ff6",
+   "e3c33d8ce9d4",
+   "df324d75cba3",
+   "f3dd9d223862",
+   "26b4366d4491",
+   "2ccec40efec0",
+   "12aa451009d7",
+   "592e6698ec0d"
+  ]
+ },
+ "motifs": []
+}

@@ -8,6 +8,7 @@ Ce fichier note ce que Perig a tranché une fois pour toutes. Une décision n'y 
 - Longueur des phrases : règle 10 du guide (phrase longue construite vers la droite, phrase courte réservée au contraste, pas de comma splice) (27 novembre 2026).
 - Le fond est hors périmètre de cette révision, une autre révision est en cours (27 novembre 2026).
 - ~~La version française des éditoriaux doit être publiée (27 novembre 2026).~~ Remplacée le 16 décembre 2026 : pas de version française publiée pour l'instant (questionnaire A2). Les traductions déjà faites restent dans les journaux.
+- Traduction (25 décembre 2026) : on n'attend plus que le site soit stable, il ne le sera jamais. Les pages se traduisent une à une, et tout changement dans une langue se porte dans l'autre dans la même séance (`notes/traduction/PROTOCOLE.md`). Remplace la décision du 16 décembre (questionnaire A2).
 - Mode chaîne (27 novembre 2026), confirmé le 16 décembre 2026 avec trois points au plus remontés par page (questionnaire A1). La passe se fait en anglais seulement tant que A2 tient.
 - Pages françaises, le jour où il y en aura : fichier `fr/<collection>/<slug>.md`, adresse `/fr/<collection>/<slug>/`, lien croisé entre les deux versions ; le lien FR du sélecteur de langue pointe vers elles quand elles existent (16 décembre 2026, questionnaire A3).
 - Sécurité : une page transversale sur la réplétion sûre, pas d'encadré standard sur chaque fiche Rights (16 décembre 2026, questionnaire A5).
@@ -27,4 +28,4 @@ Ce fichier note ce que Perig a tranché une fois pour toutes. Une décision n'y 
 
 ## Chantier technique lié
 
-- Le sélecteur de langue de `_layouts/default.html` (lignes ~193 et ~274) envoie vers Google Traduction pour FR, ES, PT, DE, IT. Quand une version française révisée existe, le lien FR doit pointer vers elle et non vers la traduction automatique. À faire par l'agent du dépôt, une fois la structure des pages françaises décidée.
+- ✅ Fait le 25 décembre 2026. Le sélecteur de langue de `_layouts/default.html` (lignes ~193 et ~274) envoie vers Google Traduction pour FR, ES, PT, DE, IT. Quand une version française révisée existe, le lien FR doit pointer vers elle et non vers la traduction automatique. À faire par l'agent du dépôt, une fois la structure des pages françaises décidée.

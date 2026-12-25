@@ -12,6 +12,10 @@
 
 Les décisions de révision du site passent par **`notes/revision/QUESTIONNAIRE.md`**, document évolutif que Perig remplit par petits bouts. En début de session de révision, lire ce seul fichier (son mode d'emploi dit quoi faire de chaque réponse), pas les journaux en entier.
 
+## Traduction : les deux langues avancent ensemble
+
+Le site existe en anglais, et en français sous `fr/`. **Tout changement dans une page qui a sa version dans l'autre langue se porte dans l'autre au cours de la même séance et dans le même commit.** Avant de toucher aux pages du site, lancer `python3 scripts/traduction.py` : il liste les écarts, y compris ceux faits à la main sur GitHub. Après, `python3 scripts/traduction.py valider <page>`. Règles, lexique et suite : **`notes/traduction/PROTOCOLE.md`**. Une page pas encore traduite ne bloque rien. **Perig écrit et restructure ses arguments surtout en français** (25 décembre 2026) : une page peut naître en français, et l'anglais suit (parties 2 et 2 bis du protocole).
+
 ## Lancement des vidéos
 
 L'ordre des vidéos, les questions au public test, les étapes et leur état d'avancement sont dans **`notes/lancement/PLAN.md`**. Le lire avant tout travail sur les vidéos ou leur publication, et le mettre à jour à chaque étape franchie. Rien n'est publié avant le lancement.
@@ -54,6 +58,7 @@ Contenu publié (versionné) :
 - `_resources/` `resources/` — ressources (bibliographie thématique, textes légaux, recommandations internationales)
 - `_inbox/` — brouillons en cours de maturation
 - `_legal/` — mentions légales
+- `fr/` — pages françaises, `fr/<collection>/<slug>.md` en face de `_<collection>/<slug>.md`, tenues d'accord par `scripts/traduction.py`
 - `_glossary/` `glossary/` — glossaire : entrées courtes sur les termes difficiles, avec schémas SVG. Elles s'ouvrent dans un tiroir qui glisse du bas, comme les sources : `{% include term.html id="..." %}` dans le texte. Une note propre à une page se met dans une `<section class="page-sheet">`, ouverte par `{% include sheet-link.html %}`.
 - `ask/` — **page d'essai** (25 décembre 2026), publiée mais sans lien, hors plan du site et hors moteurs : `/ask/`, recherche par le sens dans les passages du site, calculée dans le navigateur du lecteur. Elle cite, elle ne rédige rien. Moteur et index dans `assets/ask/` ; l'index est une photo du site, à refaire par `scripts/ask_index.py` (marche à suivre en tête du fichier).
 
