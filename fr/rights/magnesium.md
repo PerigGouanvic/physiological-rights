@@ -6,7 +6,7 @@ category: mineral
 description: "Le droit à un statut suffisant en magnésium : l'accès aux tests et à la supplémentation pour prévenir et corriger l'une des carences nutritionnelles les plus répandues et les plus systématiquement sous-diagnostiquées du monde occidental."
 last_revised: décembre 2026
 layout: default
-name: Magnesium
+name: Magnésium
 related:
 - title: 'Drugs: Proton pump inhibitors'
   url: /drugs/proton-pump-inhibitors/
