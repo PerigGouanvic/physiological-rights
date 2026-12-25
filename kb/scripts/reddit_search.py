@@ -1,4 +1,9 @@
-"""Grep-like search across the Reddit dumps in kb/reddit/.
+"""Grep-like search across the Reddit dumps.
+
+Two places are read: kb/reddit/ (whole dumps, one file per sub and kind) and
+the private corpus repo physiological-rights-reddit (slimmed, one file per sub
+and year: posts/<Sub>/<year>.jsonl.zst), cloned next to this repo or named by
+the REDDIT_CORPUS environment variable. When both hold a sub, the corpus repo wins.
 
 Streams each .zst frame-by-frame — no full decompression, no in-memory load.
 Matches a regex against title + selftext, returns structured results.
@@ -17,15 +22,19 @@ import argparse
 import datetime as dt
 import io
 import json
+import os
 import re
 import sys
 from pathlib import Path
 
 import zstandard as zstd
 
-from config import KB_ROOT
+from config import KB_ROOT, REPO_ROOT
 
 REDDIT_DIR = KB_ROOT / "reddit"
+CORPUS_DIR = Path(
+    os.environ.get("REDDIT_CORPUS") or REPO_ROOT.parent / "physiological-rights-reddit"
+)
 
 
 def iter_items(path: Path):
@@ -52,21 +61,36 @@ def make_snippet(text: str, m: re.Match, ctx: int) -> str:
     return prefix + text[start:end].replace("\n", " ") + suffix
 
 
-def find_paths(subs: set[str] | None, kinds: tuple[str, ...]) -> list[Path]:
-    all_paths = sorted(REDDIT_DIR.glob("*.jsonl.zst"))
-    out: list[Path] = []
-    for p in all_paths:
-        stem = p.name[: -len(".jsonl.zst")]
-        parts = stem.rsplit("_", 1)
-        if len(parts) != 2:
-            continue
-        sub, kind = parts
-        if kind not in kinds:
-            continue
-        if subs and sub not in subs:
-            continue
-        out.append(p)
+def all_dumps() -> list[tuple[str, str, Path]]:
+    """Every available dump file as (sub, kind, path)."""
+    out: list[tuple[str, str, Path]] = []
+    for kind in ("posts", "comments"):
+        for p in sorted((CORPUS_DIR / kind).glob("*/*.jsonl.zst")):
+            out.append((p.parent.name, kind, p))
+    seen = {(sub.lower(), kind) for sub, kind, _ in out}
+    for p in sorted(REDDIT_DIR.glob("*.jsonl.zst")):
+        sub, _, kind = p.name[: -len(".jsonl.zst")].rpartition("_")
+        if sub and (sub.lower(), kind) not in seen:
+            out.append((sub, kind, p))
     return out
+
+
+def find_paths(subs: set[str] | None, kinds: tuple[str, ...]) -> list[tuple[str, str, Path]]:
+    wanted = {s.lower() for s in subs} if subs else None
+    return [
+        (sub, kind, p) for sub, kind, p in all_dumps()
+        if kind in kinds and (wanted is None or sub.lower() in wanted)
+    ]
+
+
+def permalink_of(item: dict, sub: str, kind: str) -> str:
+    """Reddit path of an item; the slimmed corpus keeps ids only."""
+    if item.get("permalink"):
+        return item["permalink"]
+    if kind == "posts":
+        return f"/r/{sub}/comments/{item['id']}/" if item.get("id") else ""
+    post = (item.get("link_id") or "").removeprefix("t3_")
+    return f"/r/{sub}/comments/{post}/_/{item['id']}/" if post and item.get("id") else ""
 
 
 def search_reddit(
@@ -85,7 +109,8 @@ def search_reddit(
 
     Returns:
         List of dicts with keys: sub, kind, created_utc, date, score,
-        num_comments, title, body_len, snippet, permalink.
+        num_comments, title, body_len, snippet, permalink, who (slimmed corpus
+        only: same code = same account).
     """
     flags = 0 if case_sensitive else re.IGNORECASE
     rx = re.compile(pattern, flags)
@@ -95,9 +120,7 @@ def search_reddit(
         return []
 
     results: list[dict] = []
-    for path in paths:
-        stem = path.name[: -len(".jsonl.zst")]
-        sub, kind = stem.rsplit("_", 1)
+    for sub, kind, path in paths:
         for item in iter_items(path):
             title = item.get("title") or ""
             body = item.get("selftext") if kind == "posts" else item.get("body")
@@ -114,7 +137,7 @@ def search_reddit(
             m = rx.search(text)
             if not m:
                 continue
-            permalink = item.get("permalink") or ""
+            permalink = permalink_of(item, sub, kind)
             created = int(item.get("created_utc") or 0)
             results.append({
                 "sub": sub,
@@ -127,6 +150,7 @@ def search_reddit(
                 "body_len": len(body),
                 "snippet": make_snippet(text, m, context),
                 "permalink": f"https://reddit.com{permalink}" if permalink else "",
+                "who": item.get("who") or "",
             })
 
     if sort_by == "date":
@@ -139,21 +163,15 @@ def search_reddit(
 
 def list_reddit_sources() -> list[dict]:
     """Inventory of Reddit dumps: sub, kind, file size, last-modified date."""
-    out: list[dict] = []
-    for p in sorted(REDDIT_DIR.glob("*.jsonl.zst")):
-        stem = p.name[: -len(".jsonl.zst")]
-        parts = stem.rsplit("_", 1)
-        if len(parts) != 2:
-            continue
-        sub, kind = parts
+    out: dict[tuple[str, str], dict] = {}
+    for sub, kind, p in all_dumps():
         st = p.stat()
-        out.append({
-            "sub": sub,
-            "kind": kind,
-            "size_mb": round(st.st_size / 1_000_000, 2),
-            "modified": dt.datetime.fromtimestamp(st.st_mtime, dt.UTC).date().isoformat(),
-        })
-    return out
+        e = out.setdefault((sub, kind), {"sub": sub, "kind": kind, "size_mb": 0.0, "modified": ""})
+        e["size_mb"] = round(e["size_mb"] + st.st_size / 1_000_000, 2)
+        e["modified"] = max(
+            e["modified"], dt.datetime.fromtimestamp(st.st_mtime, dt.UTC).date().isoformat()
+        )
+    return list(out.values())
 
 
 def main() -> None:

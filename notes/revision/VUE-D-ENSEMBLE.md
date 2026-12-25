@@ -101,7 +101,7 @@ Plusieurs sont déjà dans la liste « décidé, pas encore fait » du chantier 
 
 ## Chantier 3. Chantiers annexes (pas urgents)
 - **Glossaire des concentrations** (`_audit/glossaire-a-faire.md`) : seule la vitamine D a son tableau de référence ; ferritine, magnésium, potassium, folates, B12, homocystéine, testostérone, etc. restent à faire.
-- **KB** : hors ligne ; protocole Reddit v2 proposé (`kb/README.md`).
+- **KB** : hors ligne. Le corpus Reddit, lui, est de nouveau consultable (posts seulement), dans le dépôt privé `physiological-rights-reddit` (`kb/README.md`).
 - **Dossiers juridiques** : brief Jane/John, documents prêts à l'emploi pour juristes (bloc H).
 - **Lab** (`_lab/`) : articles en préparation, hors révision.
 

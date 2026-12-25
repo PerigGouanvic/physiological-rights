@@ -25,12 +25,9 @@ Peptides
 # Nutriments
 VitaminD
 Magnesium
-Iron
 Zinc
-Selenium
 Iodine
 Choline
-Copper
 Boron
 omega3
 methylation
@@ -47,3 +44,7 @@ keto
 
 # Hormones (niveaux optimaux, non une pathologie)
 Testosterone
+
+# Retirés le 25 décembre 2026, vérification faite sur leurs posts : le nom
+# trompe, ces subs ne parlent pas du nutriment.
+#   Iron (haltérophilie), Selenium (logiciel de test web), Copper (le métal)

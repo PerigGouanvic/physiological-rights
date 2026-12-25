@@ -133,6 +133,21 @@ Ce corpus n'est pas une preuve. C'est du **témoignage** et de la **piste**. Sa 
 
 À manier avec la posture épistémique du dépôt (voir `CLAUDE.md`) : le témoignage anecdotique n'est pas subordonné à la revue par les pairs, il l'informe. Il n'est pas non plus une conclusion en soi.
 
+### En service : le corpus allégé, dans son dépôt privé (25 décembre 2026)
+
+Les posts des subs de la base (`kb/reddit-subs.txt`) sont dans le dépôt privé `physiological-rights-reddit`, allégés et découpés par sub et par année. Le compte par sub, les dates couvertes et les trous sont dans son `README.md` et son `INVENTAIRE.md`. Ni la KB ni l'ordinateur de Perig ne sont nécessaires.
+
+```bash
+# Session cloud : rattacher le dépôt (add_repo, accès lecture), puis, à côté de celui-ci :
+git clone --depth 1 https://github.com/PerigGouanvic/physiological-rights-reddit ../physiological-rights-reddit
+pip install zstandard python-dotenv
+python3 kb/scripts/reddit_search.py "palpitat" --subs Magnesium,VitaminD --min-len 400 --sort-by score --limit 10
+```
+
+`reddit_search.py` lit ce dépôt s'il est cloné à côté, ou à l'adresse donnée par `REDDIT_CORPUS` ; il lit aussi l'ancien `kb/reddit/` quand il existe.
+
+**D'où viennent les données.** L'API Arctic Shift est en panne depuis le 21 décembre 2026, sans date de retour. Les posts viennent de deux copies publiques sur Hugging Face : `yikeee/reddit-subreddits25` (l'archive « top 40k » découpée par subreddit, la même que celle du torrent) et, pour les petits subs qu'elle n'a pas, `open-index/arctic` (tout Reddit en Parquet). Cette voie marche depuis une session cloud ; le torrent ci-dessous reste utile sur l'ordinateur.
+
 ### Protocole v2 (décembre 2026) : archives torrent, base suppléments, pathologies à la demande
 
 Proposé pendant la mise hors ligne de la KB, pour reconstruire le corpus. Il remplace le téléchargement page à page par l'API Arctic Shift.
