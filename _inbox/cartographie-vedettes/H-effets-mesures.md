@@ -188,6 +188,8 @@ Recherche du 26 décembre 2026 : Europe PMC, PubMed, PMC, OpenAlex, quelques pag
 
 **6a. L'essai décisif.** MacFarlane 2021, doi:10.1080/08870446.2020.1774056 [résumé lu ; texte refusé]. Multivitamines, prix consenti, 260 personnes en ligne et 207 aux enchères réelles. Absence de bénéfice expliquée : **−22 %**. Peur : **−32 %**. Les deux : **−50 %**.
 
+**6a bis. Mise à jour, 26 décembre 2026 : lu en entier.** Le message de peur montré aux participants attribuait à « 79 clinical trials » contre placebo un risque qui, pour les multivitamines, ne vient que d'une étude d'observation. Voir 4b de la note de synthèse.
+
 **6b.** MacFarlane 2018, doi:10.1080/08870446.2018.1508685 [résumé lu]. 245 personnes : une réfutation chiffrée et expliquée réduit le prix consenti de 23 % par rapport à une réfutation simple. Expliquer compte.
 
 **6c. La formule prudente suffit parfois.** MacFarlane 2021, doi:10.1016/j.jarmac.2020.12.005 [texte intégral lu en partie]. 678 personnes, vitamine E et COVID-19. « There is no conclusive evidence that vitamin [E] supplements can delay the onset of an infection… » : demande −18 %, contre −25 % pour la réfutation renforcée, toujours par rapport au groupe exposé au faux message. Sans différence significative avec le groupe témoin : la réfutation efface surtout l'enthousiasme ajouté.
@@ -234,6 +236,6 @@ Recherche du 26 décembre 2026 : Europe PMC, PubMed, PMC, OpenAlex, quelques pag
 
 **10b. Sel et vitamine D :** aucune étude d'effet après une couverture négative trouvée. L'usage de la vitamine D montait encore en 2018 (Cowan).
 
-**10c. Documents non ouverts, à demander à Perig si le sujet avance :** Barton 1995 (10.1136/bmj.310.6980.632), Tripp 1998 (10.1136/adc.79.4.295), MacFarlane 2021 (10.1080/08870446.2020.1774056), Bezin 2017 (10.1016/j.acvd.2016.05.002), Golding 1992 (10.1136/bmj.305.6849.341).
+**10c. Documents non ouverts, à demander à Perig si le sujet avance :** Barton 1995 (10.1136/bmj.310.6980.632), Tripp 1998 (10.1136/adc.79.4.295), Golding 1992 (10.1136/bmj.305.6849.341).
 
 **10d.** Ad Age et New Hope ont refusé l'accès (403) ; les chiffres de 1.5a viennent d'un extrait.

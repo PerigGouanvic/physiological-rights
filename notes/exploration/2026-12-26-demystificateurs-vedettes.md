@@ -129,6 +129,14 @@ https://skepticalinquirer.org/newsletter/to-be-more-skeptical-about-anti-vaccina
 
 **3.10f. Où ils ont raison.** Le bêta-carotène chez les fumeurs et la vitamine E à forte dose. Et ils laissent la vitamine D ouverte, « particularly in deficient persons » : ne pas leur opposer les essais sur la vitamine D.
 
+**3.10g. La réponse des auteurs, juin 2014** (doi:10.7326/L14-5011-6) [lue en entier, avec les cinq lettres, document fourni par Perig]. Frei, Ames, Blumberg et Willett avaient chiffré les apports trop bas. La réponse à ce point tient en deux mots, « We disagree », puis passe aux essais. Elle ne dit rien des pourcentages, ni de la façon de savoir si l'on est « well-nourished ».
+
+**3.10h. Le résultat manquant est reconnu, puis réduit.** Les auteurs citent cette fois le résultat sur le cancer (0,92, de 0,86 à 0,99) : « only weak signals compatible with small or no benefit ». Ils écartent aussi l'essai français SU.VI.MAX, où les hommes ont eu moins de cancers et pas les femmes. Son résumé propose une explication que la réponse omet : les hommes avaient au départ « lower baseline status of certain antioxidants » (doi:10.1001/archinte.164.21.2335) [résumé relu]. C'est notre thèse : le supplément a peut-être servi à ceux qui manquaient.
+
+**3.10i. Un message sans destinataire, reconnu.** Une infirmière, Deborah Stepp, rappelle que l'éditorial ne dit rien des femmes enceintes ou qui pourraient l'être. Réponse : l'éditorial « did not address the use of prenatal vitamin and mineral supplements ». Même aveu pour la dégénérescence maculaire, où les antioxydants « may delay progression ». Le titre, lui, ne fait pas d'exception.
+
+**3.10j. Une tension à noter.** En décembre, les essais « are not well-suited to identify very small effects ». En juin, les suppléments « are amenable to rigorous evaluation in large-scale clinical trials ».
+
 ## 4. Les effets : ce qui est mesuré
 
 **4a. Le livre français, 2013** (Bezin 2017, doi:10.1016/j.acvd.2016.05.002) [lu en entier, document fourni par Perig]. *La vérité sur le cholestérol* niait l'utilité des statines. Parmi 30 725 utilisateurs réguliers, 11,9 % ont arrêté en neuf mois, contre 8,5 % l'année d'avant et 8,5 % celle d'avant encore. C'est la mesure la plus proche du cas d'une vedette.
@@ -136,9 +144,15 @@ https://skepticalinquirer.org/newsletter/to-be-more-skeptical-about-anti-vaccina
 - **Qui écoute, et qui paie.** Les gens à bas risque arrêtent le plus (19,4 %), et on compte 10 décès chaque année dans ce groupe, trop peu pour conclure. Les gens à haut risque arrêtent le moins (7,4 %), et c'est là que la mortalité paraît monter le plus (1,26, de 0,98 à 1,61, non significatif). Même motif qu'en 4e : un message sans destinataire.
 - **Dire n'est pas faire.** Dans une enquête de mars 2013, 24 % des patients disaient vouloir arrêter. Moins de 12 % l'ont fait.
 - **À dire aussi.** Les auteurs déclarent leur désaccord avec le livre, et leur unité a reçu des fonds de plusieurs fabricants.
-- **Pour nous.** Cette étude nous vise autant que les vedettes, puisque le site critique aussi les statines. Notre page `drugs/statins` passe l'épreuve : elle reconnaît les bénéfices, distingue la maladie établie du risque accru, et renvoie toute modification au prescripteur. À ne jamais perdre en révision.
+- **Pour nous.** Cette étude nous vise autant que les vedettes, puisque le site critique aussi les statines. Notre page `drugs/statins` renvoie toute modification au prescripteur. Mais Perig juge qu'elle concède probablement plus d'efficacité que la science n'en reconnaît aujourd'hui, et que les effets indésirables restent sous-signalés (26 décembre 2026). À reprendre plus tard : `notes/revision/VUE-D-ENSEMBLE.md`.
 
-**4b. Le doute et la peur s'additionnent** (MacFarlane 2021, doi:10.1080/08870446.2020.1774056). Prix que les gens acceptent de payer pour des multivitamines : −22 % quand on leur explique l'absence de bénéfice, −32 % quand on leur dit que c'est dangereux, −50 % avec les deux.
+**4b. Le doute et la peur s'additionnent** (MacFarlane 2021, doi:10.1080/08870446.2020.1774056) [lu en entier, document fourni par Perig]. Prix que les gens acceptent de payer pour dix comprimés de multivitamines : −22 % quand on leur explique l'absence de bénéfice, −32 % quand on leur dit que c'est dangereux, −50 % avec les deux.
+- **Le message de peur était inexact.** On disait aux participants que « 79 clinical trials » et plus de 330 000 personnes montraient un risque de décès accru « compared to placebo » pour les multivitamines, les vitamines A, C, E et B6, l'acide folique et le fer. Les deux sources citées sont une revue de 78 essais (296 707 personnes) et une étude d'observation sans placebo (38 772 femmes). 78 et 1 font 79 [déduction par les nombres, les auteurs ne le disent pas].
+- **Ce que disent ces deux sources** [résumés relus]. La revue porte sur le bêta-carotène, les vitamines A, C, E et le sélénium, et n'y trouve pas d'effet significatif de la vitamine C sur la mortalité (doi:10.1002/14651858.CD007176.pub2). Pour les multivitamines, la B6, l'acide folique et le fer, le risque vient de la seule étude d'observation (doi:10.1001/archinternmed.2011.445). La même étude trouvait moins de décès avec le calcium, ce que le message ne dit pas.
+- **Le premier verrou est dans le message.** « Unless a person has a specific medical deficiency, most modern diets provide ample vitamins. » Rien sur la façon de le savoir.
+- **Le témoin était la position officielle.** Le groupe témoin lisait la phrase tirée du site des NIH : pas assez de preuves « for or against ». Les auteurs la classent parmi les réfutations « tentative ».
+- **Limites.** Des volontaires en ligne et des étudiants, un prix et non une habitude, mesuré aussitôt. Dans la première expérience, l'effet du doute seul n'atteint pas le seuil habituel (p = 0,076).
+- **Le but, dit par les auteurs :** des « more effective levers to reduce demand ». Ils proposent d'essayer le dégoût ensuite.
 
 **4c. La peur éteint plus.** Aux États-Unis, ventes de vitamine E : −33 % en 2005, après une étude qui annonçait un danger. Pour quatre autres suppléments, « ça ne marche pas » a peu ou pas changé les ventes (Tilburt 2008, doi:10.1007/s11606-008-0704-z).
 
@@ -164,7 +178,7 @@ https://skepticalinquirer.org/newsletter/to-be-more-skeptical-about-anti-vaccina
 
 **5b. Vrai, sous une forme étroite.** Attia et Spector sont critiqués pour avoir trop promis. Le reproche d'avoir écarté un nutriment à tort ne se trouve que dans la presse des suppléments, chez des adversaires directs, ou dans une lettre de savants.
 
-**5c. La lettre des savants** [relue en entier]. L'éditorial « Enough Is Enough » (2013) disait le dossier clos pour les adultes « well-nourished ». En 2014, Balz Frei, Bruce Ames, Jeffrey Blumberg et Walter Willett répondent sur ce mot : « most persons in the United States are not "well-nourished" ». Par l'alimentation seule, aliments enrichis compris, plus de 93 % des adultes sont sous le besoin moyen pour la vitamine D, 61 % pour la vitamine E, environ 50 % pour le magnésium. C'est la critique la plus solide de tout le lot, dans la revue même. Elle vise un éditorial, pas une vedette, et l'éditorial seul est resté célèbre (doi:10.7326/L14-5011, texte libre : https://lpi.oregonstate.edu/sites/lpi.oregonstate.edu/files/pdf/letter1.pdf).
+**5c. La lettre des savants** [relue en entier]. L'éditorial « Enough Is Enough » (2013) disait le dossier clos pour les adultes « well-nourished ». En 2014, Balz Frei, Bruce Ames, Jeffrey Blumberg et Walter Willett répondent sur ce mot : « most persons in the United States are not "well-nourished" ». Par l'alimentation seule, aliments enrichis compris, les adultes sous le besoin moyen sont plus de 93 % pour les vitamines D et E, 61 % pour le magnésium, environ 50 % pour la vitamine A et le calcium. [Corrigé le 26 décembre : j'avais mal réparti ces chiffres. Relu dans l'étude citée, doi:10.3945/jn.111.142257.] Réserve qu'on nous fera : un apport sous le besoin moyen n'est pas une carence mesurée, surtout pour la vitamine D, que la peau fabrique. C'est la critique la plus solide de tout le lot, dans la revue même. Elle vise un éditorial, pas une vedette, et l'éditorial seul est resté célèbre (doi:10.7326/L14-5011, texte libre : https://lpi.oregonstate.edu/sites/lpi.oregonstate.edu/files/pdf/letter1.pdf).
 
 **5d. L'instrument ne regarde que d'un côté.** On a mesuré l'exactitude du Dr Oz : 46 % de ses conseils appuyés, 15 % contredits, 39 % sans preuve trouvée (doi:10.1136/bmj.g7346). Je n'ai trouvé aucune étude qui fasse la même chose pour un démystificateur.
 
@@ -208,17 +222,15 @@ https://skepticalinquirer.org/newsletter/to-be-more-skeptical-about-anti-vaccina
 
 ## 10. Suites possibles, à décider par Perig
 
-**10a. Une page « Le double verrou »**, sans vedette dans le titre. Elle partirait de la question de McGill, « et si vous manquez de quelque chose sans le savoir ? », et suivrait les portes l'une après l'autre : le supplément, l'analyse, la recherche.
+**10a. Une page « Le double verrou »**, sans vedette dans le titre. Une version en puces, à commenter, est dans `_inbox/double-verrou-en-puces.md` (demande de Perig, 26 décembre). Elle partirait de la question de McGill, « et si vous manquez de quelque chose sans le savoir ? », et suivrait les portes l'une après l'autre : le supplément, l'analyse, la recherche.
 
-**10b. Deux demandes de correction**, à l'Inserm et à l'Agence Science-Presse, avec le DOI et les deux chiffres. Peut-être une troisième à Andrea Love pour l'unité. Rien n'est envoyé.
+**10b. Deux demandes de correction**, à l'Inserm et à l'Agence Science-Presse, avec le DOI et les deux chiffres. Peut-être une troisième à Andrea Love pour l'unité. Rien n'est envoyé. **Reporté par Perig (26 décembre)** : quand le site et lui seront prêts, de préférence avec des appuis externes.
 
 **10c. L'étude qui manque.** Tirer au sort 80 affirmations négatives sur des nutriments chez des démystificateurs, 80 positives chez des promoteurs, et les faire juger à l'aveugle, comme pour le Dr Oz. Une version réduite est à notre portée.
 
 ## 11. Ce qui manque
 
 **11a. Documents à demander à Perig, s'il les a.**
-- La réponse des auteurs de « Enough Is Enough » aux lettres : doi:10.7326/L14-5011-6
-- MacFarlane 2021, texte entier : doi:10.1080/08870446.2020.1774056
 - Bolland 2014, pour savoir si les fractures sont comptées : PMID 25225760
 
 **11b. À écouter avant toute publication.** Le TikTok de RTL du 10 décembre 2024 (Mohamed). Les vidéos en général : le travail repose sur des textes et des transcriptions.

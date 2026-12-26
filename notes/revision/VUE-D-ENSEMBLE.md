@@ -32,6 +32,7 @@ Trois chantiers tournent en parallèle. Ils se sont entremêlés, d'où l'impres
 5. Page transversale sur la réplétion sûre (sécurité).
 6. Pages d'annonce à remplir : textes juridiques vers Currents, bibliographie générée depuis `_sources/`, recommandations internationales.
 7. Page fondatrice de la médecine fondée sur les droits (après le lot 1 des éditoriaux).
+8. *Statines* (Perig, 26 décembre 2026, « à regarder plus tard ») : la page concède probablement plus d'efficacité que la science n'en reconnaît aujourd'hui, et les effets indésirables restent sous-signalés. À reprendre : « le compte est réel et grand, et cette page ne le conteste pas », appuyé sur la seule revue d'Oxford (Collins 2016). Première piste : Byrne 2022, 21 essais, réductions absolues de 0,8 % pour la mortalité, 1,3 % pour l'infarctus, 0,4 % pour l'AVC, jugées « modest » (doi:10.1001/jamainternmed.2022.0134, résumé lu). Garder le renvoi au prescripteur.
 
 ### Suspendu
 - *The Ferritin Threshold* (B2) : ne pas fondre avant d'avoir revu son rôle dans la réorganisation Jane/John du 15 décembre.
@@ -103,6 +104,8 @@ Plusieurs sont déjà dans la liste « décidé, pas encore fait » du chantier 
 - **Glossaire des concentrations** (`_audit/glossaire-a-faire.md`) : seule la vitamine D a son tableau de référence ; ferritine, magnésium, potassium, folates, B12, homocystéine, testostérone, etc. restent à faire.
 - **KB** : hors ligne. Le corpus Reddit, lui, est de nouveau consultable (posts et commentaires), dans le dépôt privé `physiological-rights-reddit` (`kb/README.md`).
 - **Dossiers juridiques** : brief Jane/John, documents prêts à l'emploi pour juristes (bloc H).
+- **Trouver des appuis** (idée de Perig, 26 décembre 2026) : des universitaires passionnés, pas forcément des sommités du droit. Chercher par les écrits plutôt que par les titres : qui a déjà signé, seul ou à peu de monde, un texte sur le contenu du droit à l'alimentation, l'apport de référence, le besoin individuel, ou les limites de l'essai randomisé en nutrition. Les noms ne vont pas dans ce dépôt public : la liste ira dans `florilege-lab`. Pas commencé.
+- **Demandes de correction** (Inserm, Agence Science-Presse) : reportées par Perig jusqu'à ce que le site et lui soient prêts, si possible avec ces appuis. Matière prête dans `notes/exploration/2026-12-26-demystificateurs-vedettes.md`, 3.3 et 10b.
 - **Lab** (`_lab/`) : articles en préparation, hors révision.
 
 ---

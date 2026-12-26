@@ -90,11 +90,11 @@ Texte de l'extrait du *Guardian*, reproduit par un blogueur **favorable** à Off
 - **Financement de COSMOS** : Mars Edge, comprimés de Pfizer (aujourd'hui Haleon), et NIH. À dire si on s'en sert.
 
 ### 4g. Verdict
-Ils avaient raison sur la direction générale et tort sur la clôture. Le défaut n'est pas « pas de bénéfice prouvé », c'est « the case is closed ». Et l'exception de la phrase, « well-nourished », porte tout le poids : ils n'indiquent pas, dans les passages que j'ai lus, comment une personne sait qu'elle en fait partie. Frei, Ames, Blumberg et Willett ont répondu là-dessus : « most persons in the United States are not "well-nourished" », avec 93 % sous le besoin moyen estimé en vitamine D par l'alimentation et 61 % en vitamine E. [page lue] https://lpi.oregonstate.edu/sites/lpi.oregonstate.edu/files/pdf/letter1.pdf (doi:10.7326/L14-5011)
+Ils avaient raison sur la direction générale et tort sur la clôture. Le défaut n'est pas « pas de bénéfice prouvé », c'est « the case is closed ». Et l'exception de la phrase, « well-nourished », porte tout le poids : ils n'indiquent pas, dans les passages que j'ai lus, comment une personne sait qu'elle en fait partie. Frei, Ames, Blumberg et Willett ont répondu là-dessus : « most persons in the United States are not "well-nourished" », avec plus de 93 % sous le besoin moyen estimé pour les vitamines D et E par l'alimentation, 61 % pour le magnésium. [page lue] https://lpi.oregonstate.edu/sites/lpi.oregonstate.edu/files/pdf/letter1.pdf (doi:10.7326/L14-5011)
 
 ### 4h. Correction, réponse
 - Une correction a paru le 21 janvier 2014 (160(2):143, doi:10.7326/L14-5001-8) : « more than 400 000 » participants, et non 450 000 [extrait de recherche]. Rien sur le fond.
-- Cinq lettres, dont au moins trois critiques (Frei, Mason, Stepp), et une réponse des auteurs (doi:10.7326/L14-5011-6) **que je n'ai pas pu lire**. Aucune prise de position des auteurs après COSMOS trouvée : « non trouvé », pas « inexistant ».
+- Cinq lettres, dont au moins trois critiques (Frei, Mason, Stepp), et une réponse des auteurs (doi:10.7326/L14-5011-6), lue en entier le 26 décembre 2026 (voir 3.10g à 3.10j de la note de synthèse). Aucune prise de position des auteurs après COSMOS trouvée : « non trouvé », pas « inexistant ».
 
 ### 4i. Effet mesuré
 - **Vitamine E, 2005** (Tilburt 2008) [page lue] : « annual sales dropped sharply (down 33%) from previous sales levels and continued to decline at an accelerated pace the following year ». Les auteurs comparent cette chute à celle de l'hormonothérapie après la Women's Health Initiative. 178 articles de presse pour les trois études, le plus fort total des cinq suppléments.
@@ -147,7 +147,7 @@ Ils avaient raison sur la direction générale et tort sur la clôture. Le défa
 ## 10. Ce qui manque
 
 - L'article de *The Atlantic* et l'op-ed du *New York Times* en entier (abonnement). Perig les a peut-être.
-- L'éditorial en entier (doi:10.7326/0003-4819-159-12-201312170-00011) et la réponse des auteurs (doi:10.7326/L14-5011-6).
+- ~~L'éditorial en entier et la réponse des auteurs~~ : lus le 26 décembre 2026.
 - Le livre d'Offit et celui de Pauling (*How to Live Longer and Feel Better*), pour trancher 3g.
 - Le film *Vitamania* et l'épisode de Conover, non vus.
 - Une étude indépendante de l'industrie sur l'usage des multivitamines avant et après décembre 2013 : cherchée, non trouvée.
