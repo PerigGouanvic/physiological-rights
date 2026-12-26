@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-26 09:10 UTC
+# Generated: 2026-12-26 10:51 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -4464,9 +4464,29 @@ title: Physiological Rights
 
 # Physiological Rights: Definition and Scope
 
-**Physiological rights** are the rights of every person to have their essential biological parameters measured, maintained, and restored, regardless of whether those parameters fall within the clinical threshold of recognised disease.
+In 1979 the physiologist Jean Mayer spoke of the [*physiological rights of mankind*](/resources/01f26f96/). Among them he counted clean air, water, clothing and shelter, sleep, protection from excessive physical labour, food sufficient in quantity and in quality, and the chance to exercise. He also called them the rights of man as an organism, and saw in them one of the foundations of civil rights.
 
-They rest on a premise: **the human organism has quantifiable needs**. When those needs are chronically unmet (whether through inaccessible testing, unreimbursed correction, or institutional indifference), a rights violation occurs, not merely a clinical gap.
+This site starts from his list and follows it into what the body makes of it. You have a right to what your body needs for each of its functions, and you are deficient as soon as a single one of them fails for want of it.
+
+## What Is Owed
+
+First, what the body cannot produce: air, water, nutrients, light, and the time to sleep and to move.
+
+Then what it needs to make the rest. The body makes its own hormones, its neurotransmitters, its glutathione, and for that it needs materials, energy and cofactors. An illness, a drug or a toxin can get in the way, and removing that obstacle, when it can be done, is part of what is owed.
+
+Last, the substance itself, when the body can no longer make it, as with insulin in type 1 diabetes. It is given identical to the body's own, at its own level, along with everything else that is lacking. Mayer did not go that far. This site is the one making that claim, and here it meets the right to health.
+
+## Whom to Compare With
+
+Giving an old body back the hormones of its youth is an idea that raises a smile, and it keeps the right question from being asked. The comparison is between me old and you old. If your function holds and mine does not, at the same age, what do you have that I don't?
+
+The average for people my age does not answer, because it mixes the sick with the well and calls normal what many have lost. And when almost everyone lacks the same thing, comparing shows nothing, and only the function is left to go by.
+
+## A Right That Can Be Defended
+
+No State can guarantee health, as General Comment 14 says{% include cite.html id="cescr-gc14" ex="p8,p9" %}, and physiological rights do not ask for that. They ask that what is lacking be looked for, with a test able to see it or, failing that, through the signs and the response, that it be given, and that someone check that the function has come back. Refusing to look, refusing to give and failing to check are breaches that can be established and attributed.
+
+## Relation to Existing Rights Frameworks
 
 <figure style="margin: 2.5rem 0;">
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-labelledby="venn-title venn-desc" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
@@ -4485,43 +4505,13 @@ They rest on a premise: **the human organism has quantifiable needs**. When thos
     <text x="600" y="62" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="13" font-style="italic" fill="#4A4640">obligation of means · care systems</text>
 
     <text x="400" y="278" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="24" font-weight="700" fill="#F5F2EC">Physiological rights</text>
-    <text x="400" y="300" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="13" font-style="italic" fill="#F5F2EC">clinical specificity · obligation of results</text>
+    <text x="400" y="300" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="13" font-style="italic" fill="#F5F2EC">look for what is lacking · give it · check</text>
     <text x="400" y="318" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="13" font-style="italic" fill="#F5F2EC">individual justiciability</text>
   </svg>
   <figcaption style="text-align: center; font-style: italic; color: #4A4640; font-size: 0.9rem; margin-top: 1rem; max-width: 620px; margin-left: auto; margin-right: auto;">
     The right to food and the right to health overlap only in a narrow, abstract lens. Physiological rights cross that lens and extend well beyond it, occupying the space of clinical specificity and individual justiciability that neither parent framework delivers on its own.
   </figcaption>
 </figure>
-
-## What Makes Them Distinct
-
-Physiological rights differ from the right to health in three structural ways:
-
-1. **Object**: The right to health concerns access to care systems. Physiological rights concern the actual biological state of the individual: measurable levels of nutrients, hormones, and vital substrates.
-2. **Standard of obligation**: The right to health imposes an *obligation of means* on States. Physiological rights impose an *obligation of results*: that each person's measurable parameters be brought within a range compatible with full function.
-3. **Threshold**: The right to health is typically triggered by pathology. Physiological rights are triggered by *deviation from physiological integrity*, including deficiencies that cause suffering and functional limitation without meeting the criteria of a classic deficiency disease.
-
-## The Justiciability Argument
-
-For a right to be justiciable (actionable before a court or oversight body), it must be:
-- **Defined**: what exactly is owed?
-- **Measurable**: can compliance be assessed?
-- **Attributable**: can a responsible party be identified?
-
-Physiological rights satisfy all three conditions. A serum ferritin level, a 25-OH vitamin D concentration, a TSH value: these are objective measurements. When an institution systematically refuses to test, correct, or reimburse correction of such parameters, the failure is identifiable, documentable, and attributable.
-
-This is what distinguishes physiological rights from vague aspirational health rights: they are **operationalisable**.
-
-## Scope: What Physiological Rights Cover
-
-Physiological rights apply to any parameter where:
-- Scientific consensus establishes a functional range
-- Deviation from that range produces measurable harm to capacity, cognition, mood, or longevity
-- Correction is technically feasible but systematically withheld or inaccessible
-
-Current documented domains include: essential micronutrients (vitamins, minerals, fatty acids), hormonal balance (thyroid, sex hormones, cortisol rhythms), and substrate availability (glucose regulation, amino acid sufficiency).
-
-## Relation to Existing Rights Frameworks
 
 Physiological rights operate as a **concrete layer** beneath the right to health (ICESCR Art. 12), the right to life (ICCPR Art. 6), and the right to benefit from scientific progress (ICESCR Art. 15){% include cite.html id="icescr-1966" ex="art12,art15" %}. Where those instruments speak in systemic and aspirational terms, physiological rights specify what is owed to the individual body, and when that obligation has been breached.
 
