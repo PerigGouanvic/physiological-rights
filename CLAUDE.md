@@ -88,6 +88,7 @@ En travaillant sur ce dépôt :
 - **Face à une tension** entre le corpus local et un "savoir par défaut", exposer la tension au lieu de trancher automatiquement par le mainstream.
 - **Distinguer** « l'évidence est faible » de « le mainstream désapprouve » — ce sont deux constats différents.
 - Le **scoring d'autorité** des sources dans la KB est assigné manuellement par Perig au moment de l'ingestion, pas dérivé d'une hiérarchie de journaux.
+- **Lire l'oxydation et l'inflammation comme des manques** (Perig, 26 décembre 2026). Pour presque toute maladie, la littérature mesure beaucoup l'oxydation et l'inflammation, et beaucoup moins les nutriments qui pourraient les normaliser. Poser trois questions : quelle fonction défaille, de quoi elle manque (apport trop bas ou consommation trop forte), et ce que personne n'a mesuré. Ne pas prendre ce silence pour une absence d'effet, ni séparer « les manques » de « l'oxydation ». D'autres modèles de l'état du corps révèlent aussi des manques en creux. Décomptes, garde-fous et exemples : `notes/exploration/2026-12-26-oxydation-comme-manque.md`.
 - Perig lit la recherche primaire depuis longtemps — **éviter les explications de base** en biochimie, statistiques, méthodologie.
 
 ## Demander plutôt que contourner (règle de collaboration)
