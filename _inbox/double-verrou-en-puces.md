@@ -45,7 +45,7 @@ created: 2026-12-26
 - **19. Thèse.** Ce n'est pas à la personne de prouver qu'elle manque. C'est à l'institution qui la rassure de dire sur quoi elle s'appuie.
 
 ## I. Ce qu'on concède
-- **20. Fait.** Certains suppléments nuisent : le bêta-carotène chez les fumeurs, la vitamine E à forte dose.
+- **20. Fait.** Certains suppléments peuvent nuire : le bêta-carotène chez les fumeurs. La vitamine E à forte dose est mise en cause (doi:10.1002/14651858.CD007176.pub2), ce que d'autres analyses contestent (Abner 2011, cité dans la lettre de 2014).
 - **21. Thèse.** Le fer demande une analyse avant, parce que l'excès est dangereux. La règle 17 tient : c'est l'analyse qu'il faut offrir.
 - **22. Thèse.** On ne demande pas toutes les analyses pour tout le monde.
 - **23. Fait.** On peut être sceptique et garder une porte ouverte : Steven Novella recommande de mesurer.
