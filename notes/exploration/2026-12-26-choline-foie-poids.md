@@ -302,3 +302,57 @@ Corpus Reddit, recherche par le sens, subs Choline, MTHFR, Supplements, Biohacke
 **20c.** Remplir 17a, la section restée vide de `_lab/02-carnitine-choline/00-fiche.md`, maintenant qu'on a les sources.
 
 **20d.** Documents à demander, en plus de la section 11 : doi:10.1093/jn/133.1.84 (Hongu 2003), doi:10.1093/jn/125.7.1938 (Daily 1995), doi:10.1093/ajcn/63.6.904 (Dodson 1996), doi:10.1210/jc.2018-00953 (Madsen 2018), doi:10.1016/j.ebiom.2019.10.017 (Bruls 2019).
+
+---
+
+# Quatrième partie — Ce que les essais de carnitine ont réellement testé
+
+*Perig : « montrer que toutes les études qui existent sur la carnitine pour la perte de poids […] n'ont simplement trouvé qu'une chose, c'est que faire une supplémentation qui ne marche pas, eh bien ça ne marche pas. » Cette partie vérifie si c'est démontrable. Ça l'est. Tout ce qui suit est au résumé (PubMed).*
+
+## 21. La physiologie de la charge, publiée et ignorée
+
+**21a. La concentration dans le sang ne suffit pas.** Stephens 2006 (doi:10.1096/fj.05-4985fje) : perfusion intraveineuse de L-carnitine, 5 heures, concentration plasmatique portée à **~500 µmol/L** — plus de dix fois la normale. Avec l'insuline à jeun (7,4 mU/L), **la carnitine musculaire ne bouge pas**. Avec l'insuline à 149 mU/L, elle monte de 22,0 à 24,7 mmol/kg de masse sèche, et l'ARNm d'OCTN2 est multiplié par 2,3. Les auteurs ouvrent d'ailleurs sur le constat que toutes les tentatives antérieures d'augmenter la carnitine musculaire chez l'humain sain, par voie orale **ou** intraveineuse, avaient échoué.
+
+**21b. Et le seuil est chiffré.** Stephens 2007 (doi:10.1152/ajpendo.00508.2006) : quatre clamps euglycémiques à 10, 49, 89 et 174 mU/L, sous perfusion de carnitine. **Seules les concentrations d'insuline ≥ 90 mU/L** entraînent l'accumulation musculaire. En dessous, la carnitine reste dans le plasma et part.
+
+**21c. Ce qu'il faut pour charger, dans la vraie vie.** Wall 2011 (doi:10.1113/jphysiol.2010.201343) : **2 g de L-carnitine-L-tartrate plus 80 g de glucides, deux fois par jour, pendant 24 semaines** → carnitine musculaire **+21 %**. Soit 160 g de sucre par jour pendant six mois. À 12 semaines : rien. Avec, à l'arrivée, 55 % de glycogène épargné à l'effort modéré et **+11 % de travail produit**.
+
+**21d. Et quand la charge est réelle, voilà ce qu'elle fait.** Stephens 2013 (doi:10.1113/jphysiol.2013.255364), même protocole, douze hommes : carnitine musculaire **+20 %**, acyl-CoA à longue chaîne **+200 %**, **dépense énergétique totale +6 %**. Et surtout : le groupe témoin, qui reçoit les mêmes 160 g de glucides par jour, prend **1,9 kg de masse corporelle et 1,8 kg de masse grasse** ; **le groupe carnitine ne prend rien**. Soixante-treize gènes du métabolisme des carburants sur 187 régulés à la hausse.
+**C'est la réponse à la question 15c** : oui, il existe une démonstration humaine d'une oxydation des graisses limitée par un nutriment, avec dépense énergétique mesurée. Elle date de 2013.
+
+**21e. Et chez des gens âgés.** Chee 2021 (doi:10.1111/acel.13303) : quatorze hommes de 69 ans, 25 semaines, boisson insulinogène → carnitine musculaire **+20 %**, **oxydation totale des graisses +20 %** à l'effort modéré, surtout par utilisation des lipides intramusculaires. Pas de changement de la sensibilité à l'insuline.
+
+**21f. La fenêtre est encore plus étroite qu'on ne croit.** Shannon 2016 (doi:10.3945/ajcn.115.119826) : remplacer la moitié des glucides par du lactosérum, à insulinémie égale, **annule** le gain de carnitine de l'avant-bras. Ajouter des protéines au repas suffit à bloquer la captation.
+
+## 22. Ce que les méta-analyses ont donc mesuré
+
+**22a.** Pooyandjoo 2016 (doi:10.1111/obr.12436), 9 essais, 911 personnes : **−1,33 kg** (IC 95 % : −2,09 à −0,57). Talenezhad 2020 (doi:10.1016/j.clnesp.2020.03.008), **37 essais, 2292 personnes** : **−1,21 kg**, masse grasse **−2,08 kg**, maximum d'effet vers 2 g/j.
+
+**22b. Aucun de ces essais ne remplit les conditions de 21a–21f.** Ils donnent la carnitine par la bouche, sans charge glucidique massive, sans atteindre le seuil d'insuline, et sur des durées généralement bien inférieures à 24 semaines. La physiologie publiée dit qu'à ces conditions, **la carnitine ne pénètre pas le muscle**. Ces essais n'ont donc pas testé « la carnitine » : ils ont testé une voie d'administration dont il est établi qu'elle ne charge pas sa cible. Et ils trouvent tout de même −1,2 kg.
+
+**22c. Un détail qui confirme la lecture.** Pooyandjoo relève que l'ampleur de la perte **décroît avec la durée** (p = 0,002). Si l'effet venait d'une charge tissulaire, il **croîtrait** avec la durée — chez Wall, rien à 12 semaines et tout à 24. Qu'il décroisse indique que ce qui est mesuré n'est pas une charge tissulaire.
+
+**22d. Le piège, et il est parfait.** Charger le muscle en carnitine exige une insuline ≥ 90 mU/L, soit 160 g de glucides par jour pendant six mois. C'est exactement ce qu'on interdit à quelqu'un qui cherche à perdre du poids. **La condition de la charge et l'objectif du traitement s'excluent.** Un essai de carnitine orale pour la perte de poids est structurellement condamné — non par la biologie de la carnitine, mais par le protocole.
+
+**22e. Sauf qu'il existe une troisième voie, et c'est tout le chantier.** On peut ne pas forcer l'entrée, et empêcher la sortie. C'est ce que fait la choline (18a–18c). Elle n'a besoin d'aucune insuline.
+
+**22f. La conclusion exacte, à ne pas dépasser.** Les méta-analyses ne montrent pas que la carnitine est sans effet sur la masse grasse. Elles montrent qu'**une méthode d'administration dont la physiologie dit qu'elle ne charge rien ne charge rien** — et produit malgré tout une perte faible mais constante. Ce que l'EBM enregistre comme une réfutation est l'évaluation d'une non-intervention.
+
+## 23. Le rein, organe du chantier
+
+**23a.** Rebouche 1995 (doi:10.1016/0026-0495(95)90120-5), déjà dans `_sources/` depuis le 2 décembre : chez le cochon d'Inde carencé en vitamine C, la synthèse de carnitine est **normale, voire supérieure** à la normale ; mais l'excrétion urinaire de carnitine libre et totale est **triple** de celle des témoins. Conclusion des auteurs : « carnitine depletion in vitamin C deficiency likely is due to **excessive urinary excretion** of carnitine and not to a decreased rate of carnitine biosynthesis ».
+
+**23b. Donc la vitamine C agit sur le même levier que la choline : la rétention rénale, pas la synthèse.** C'est l'inverse de l'histoire qu'on raconte (« la vitamine C est cofacteur de la synthèse de carnitine, d'où la fatigue du scorbut »). Rebouche 1991 le disait déjà prudemment : il reste incertain que la carence en C pèse sur le taux global de synthèse.
+
+**23c. Et la coïncidence d'espèces, relevée par Perig.** L'effet de la choline sur la rétention de carnitine existe chez le cochon d'Inde et l'humain, **pas chez le rat** (18b). Or le cochon d'Inde et l'humain sont justement les espèces qui ne synthétisent pas la vitamine C ; le rat la synthétise. Deux leviers distincts, la choline et l'ascorbate, agissent sur la même excrétion rénale de carnitine, et la frontière d'espèce tombe au même endroit.
+**Ce que ça vaut pour l'instant** : deux espèces ne font pas une démonstration, et aucun article ne relie les deux faits. C'est une hypothèse à tester, pas un résultat. **Ce qu'il faudrait** : savoir si la rétention rénale de carnitine sous choline dépend du statut en ascorbate, et si le rat devient « répondeur » quand on lui bloque la synthèse de vitamine C.
+
+**23d.** Trois leviers connus sur le capital carnitine passent donc par le rein : la choline, l'ascorbate, et tout ce qui conjugue et excrète des acyles. C'est une capacité de **rétention**, pas d'apport. Les essais de supplémentation, eux, raisonnent tous en apport.
+
+## 24. Ce que ça ouvre
+
+**24a.** Une page du site, qui n'est pas « la carnitine fait maigrir », mais : **ce qu'un essai mesure quand il administre un nutriment dans des conditions où la physiologie publiée dit qu'il n'atteint pas sa cible**. La carnitine en est le cas le plus net, parce que le seuil est chiffré (21b) et que le protocole de charge exclut la population visée (22d). C'est une critique structurelle des tests, au sens du site, et elle se tient entièrement sur de la littérature de première ligne.
+
+**24b.** À lire en entier avant d'écrire : Stephens 2013 (PMC3784205) et Wall 2011 (PMC3060373), tous deux en accès PMC.
+
+**24c.** À vérifier : combien, parmi les 37 essais de Talenezhad, donnaient la carnitine avec une charge glucidique suffisante. Prédiction : aucun.
