@@ -20,9 +20,29 @@ title: "Les droits physiologiques"
 
 # Les droits physiologiques : définition et portée
 
-Les **droits physiologiques** sont le droit de toute personne à ce que ses paramètres biologiques essentiels soient mesurés, maintenus et rétablis, que ces paramètres franchissent ou non le seuil clinique d'une maladie reconnue.
+En 1979, le physiologiste Jean Mayer a parlé des [*droits physiologiques de l'homme*](/resources/01f26f96/). Il y comptait un air sain, de l'eau, un vêtement et un logement, du sommeil, la protection contre le travail physique excessif, une nourriture suffisante en quantité et en qualité, et la possibilité de faire de l'exercice. Il les appelait aussi les droits de l'homme en tant qu'organisme, et y voyait l'une des fondations des droits civils.
 
-Ils reposent sur une prémisse : **l'organisme humain a des besoins quantifiables**. Quand ces besoins restent insatisfaits de façon chronique (parce que le test n'est pas accessible, que la correction n'est pas remboursée ou que l'institution est indifférente), il y a violation d'un droit, et pas seulement une lacune clinique.
+Ce site part de sa liste et la prolonge jusqu'à ce que le corps en fait. Vous avez droit à ce dont votre corps a besoin pour chacune de ses fonctions, et vous en manquez dès qu'une seule est en défaut faute de l'avoir.
+
+## Ce qui est dû {#what-is-owed}
+
+D'abord ce que le corps ne peut pas produire : l'air, l'eau, les nutriments, la lumière, et le temps de dormir et de bouger.
+
+Ensuite de quoi fabriquer le reste. Le corps fait lui-même ses hormones, ses neurotransmetteurs, son glutathion, et il lui faut pour cela des matériaux, de l'énergie et des cofacteurs. Une maladie, un médicament ou un toxique peut l'en empêcher, et lever cet empêchement, quand on le peut, fait partie de ce qui est dû.
+
+Enfin la substance elle-même, quand le corps n'arrive plus à la faire, comme l'insuline dans le diabète de type 1. On la donne identique à celle du corps, à son propre niveau, avec tout ce qui manque par ailleurs. Mayer n'allait pas jusque-là. C'est ce site qui le soutient, et il rejoint ici le droit à la santé.
+
+## À qui se comparer {#whom-to-compare-with}
+
+Rendre à un vieux corps ses hormones de jeunesse, l'idée fait sourire, et elle empêche de poser la bonne question. La comparaison se fait entre moi vieux et vous vieux. Si votre fonction tient et pas la mienne, au même âge, qu'est-ce que vous avez que je n'ai pas ?
+
+La moyenne des gens de mon âge ne répond pas, parce qu'elle mélange les malades et les bien portants et déclare normal ce que beaucoup ont perdu. Et quand presque tout le monde manque de la même chose, se comparer ne montre rien, et il ne reste que la fonction.
+
+## Un droit qu'on peut défendre {#a-right-that-can-be-defended}
+
+Aucun État ne peut garantir la santé, l'Observation générale no 14 le dit{% include cite.html id="cescr-gc14" ex="p8,p9" %}, et les droits physiologiques ne le demandent pas. Ils demandent qu'on cherche ce qui manque, par un test capable de le voir ou, à défaut, par les signes et la réponse, qu'on le donne, et qu'on vérifie que la fonction est revenue. Refuser de chercher, refuser de donner ou ne pas vérifier sont des manquements qu'on peut constater et imputer.
+
+## Rapport aux cadres de droits existants {#relation-to-existing-rights-frameworks}
 
 <figure style="margin: 2.5rem 0;">
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-labelledby="venn-title venn-desc" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
@@ -41,43 +61,13 @@ Ils reposent sur une prémisse : **l'organisme humain a des besoins quantifiable
     <text x="600" y="62" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="13" font-style="italic" fill="#4A4640">obligation de moyens · systèmes de soins</text>
 
     <text x="400" y="278" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="24" font-weight="700" fill="#F5F2EC">Droits physiologiques</text>
-    <text x="400" y="300" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="13" font-style="italic" fill="#F5F2EC">précision clinique · obligation de résultat</text>
+    <text x="400" y="300" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="13" font-style="italic" fill="#F5F2EC">chercher ce qui manque · donner · vérifier</text>
     <text x="400" y="318" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="13" font-style="italic" fill="#F5F2EC">justiciabilité individuelle</text>
   </svg>
   <figcaption style="text-align: center; font-style: italic; color: #4A4640; font-size: 0.9rem; margin-top: 1rem; max-width: 620px; margin-left: auto; margin-right: auto;">
     Le droit à l'alimentation et le droit à la santé ne se recoupent que dans une lentille étroite et abstraite. Les droits physiologiques traversent cette lentille et s'étendent bien au-delà, dans l'espace de la précision clinique et de la justiciabilité individuelle qu'aucun des deux cadres parents n'apporte à lui seul.
   </figcaption>
 </figure>
-
-## Ce qui les distingue {#what-makes-them-distinct}
-
-Les droits physiologiques diffèrent du droit à la santé par trois traits de structure :
-
-1. **L'objet** : le droit à la santé porte sur l'accès aux systèmes de soins. Les droits physiologiques portent sur l'état biologique réel de la personne, c'est-à-dire des niveaux mesurables de nutriments, d'hormones et de substrats vitaux.
-2. **La norme d'obligation** : le droit à la santé impose aux États une *obligation de moyens*. Les droits physiologiques imposent une *obligation de résultat* : que les paramètres mesurables de chaque personne soient ramenés dans un intervalle compatible avec la pleine fonction.
-3. **Le seuil** : c'est généralement la maladie qui déclenche le droit à la santé. Ce qui déclenche les droits physiologiques, c'est l'*écart par rapport à l'intégrité physiologique*, y compris les carences qui font souffrir et qui limitent la fonction sans répondre aux critères d'une maladie de carence classique.
-
-## L'argument de la justiciabilité {#the-justiciability-argument}
-
-Pour qu'un droit soit justiciable (qu'on puisse l'invoquer devant un tribunal ou un organe de contrôle), il doit être :
-- **Défini** : qu'est-ce qui est dû, au juste ?
-- **Mesurable** : peut-on vérifier qu'il est respecté ?
-- **Imputable** : peut-on désigner un responsable ?
-
-Les droits physiologiques remplissent ces trois conditions. Un taux de ferritine sérique, une concentration de 25-OH-vitamine D, une valeur de TSH : ce sont des mesures objectives. Quand une institution refuse systématiquement de tester ces paramètres, de les corriger ou d'en rembourser la correction, le manquement peut être identifié, documenté et imputé.
-
-C'est ce qui distingue les droits physiologiques des vagues aspirations en matière de santé : ils sont **opérationnalisables**.
-
-## Portée : ce que couvrent les droits physiologiques {#scope-what-physiological-rights-cover}
-
-Les droits physiologiques s'appliquent à tout paramètre pour lequel :
-- un consensus scientifique établit un intervalle fonctionnel ;
-- un écart par rapport à cet intervalle cause un tort mesurable aux capacités, à la cognition, à l'humeur ou à la longévité ;
-- la correction est techniquement possible, mais systématiquement refusée ou inaccessible.
-
-Les domaines documentés à ce jour comprennent les micronutriments essentiels (vitamines, minéraux, acides gras), l'équilibre hormonal (thyroïde, hormones sexuelles, rythmes du cortisol) et la disponibilité des substrats (régulation du glucose, apport suffisant en acides aminés).
-
-## Rapport aux cadres de droits existants {#relation-to-existing-rights-frameworks}
 
 Les droits physiologiques forment une **couche concrète** sous le droit à la santé (PIDESC, art. 12), le droit à la vie (PIDCP, art. 6) et le droit de bénéficier du progrès scientifique (PIDESC, art. 15){% include cite.html id="icescr-1966" ex="art12,art15" %}. Là où ces instruments parlent en termes de systèmes et d'aspirations, les droits physiologiques précisent ce qui est dû au corps de chaque personne, et à quel moment cette obligation est violée.
 
