@@ -1,5 +1,6 @@
 ---
 sid: "sneed-1981"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "The effects of ascorbic acid, vitamin B6, vitamin B12, and folic acid supplementation on the breast milk and maternal nutritional status of low socioeconomic lactating women"
 short: "Sneed et al., 1981"
 authors: ["Sneed SM", "Zane C", "Thomas MR"]

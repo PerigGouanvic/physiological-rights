@@ -1,5 +1,6 @@
 ---
 sid: "hemila-2017"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Vitamin C and Infections"
 short: "Hemilä, 2017"
 authors:

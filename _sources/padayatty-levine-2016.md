@@ -1,5 +1,6 @@
 ---
 sid: "padayatty-levine-2016"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Vitamin C: the known and the unknown and Goldilocks"
 short: "Padayatty & Levine, 2016"
 authors:

@@ -1,5 +1,6 @@
 ---
 sid: "fuchs-1998"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Modulation of UV-light-induced skin inflammation by D-alpha-tocopherol and L-ascorbic acid: a clinical study using solar simulated radiation"
 short: "Fuchs & Kern, 1998"
 authors: ["Fuchs J", "Kern H"]

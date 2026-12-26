@@ -1,5 +1,6 @@
 ---
 sid: "vissers-2011"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Dietary ascorbate intake affects steady state tissue concentrations in vitamin C-deficient mice: tissue deficiency after suboptimal intake and superior bioavailability from a food source (kiwifruit)"
 short: "Vissers et al., 2011"
 authors:

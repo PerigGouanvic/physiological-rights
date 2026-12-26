@@ -1,5 +1,6 @@
 ---
 sid: "byerley-1985"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Effects of different levels of vitamin C intake on the vitamin C concentration in human milk and the vitamin C intakes of breast-fed infants"
 short: "Byerley & Kirksey, 1985"
 authors: ["Byerley LO", "Kirksey A"]

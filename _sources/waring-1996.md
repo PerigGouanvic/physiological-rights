@@ -1,5 +1,6 @@
 ---
 sid: "waring-1996"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Ascorbic acid and total vitamin C concentrations in plasma, gastric juice, and gastrointestinal mucosa: effects of gastritis and oral supplementation"
 short: "Waring et al., 1996"
 authors:

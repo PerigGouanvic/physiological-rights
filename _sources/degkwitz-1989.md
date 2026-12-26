@@ -1,5 +1,6 @@
 ---
 sid: "degkwitz-1989"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Indications for adaptation to differently high vitamin C supplies in guinea pigs. 1. Development of ascorbic acid levels after altered dosing"
 short: "Degkwitz & Bödeker, 1989"
 authors:

@@ -1,5 +1,6 @@
 ---
 sid: "norkus-1979"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Maternal-fetal transfer of ascorbic acid in the guinea pig"
 short: "Norkus et al., 1979"
 authors:

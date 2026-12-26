@@ -1,5 +1,6 @@
 ---
 sid: "senthilkumari-2014"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Polymorphisms in sodium-dependent vitamin C transporter genes and plasma, aqueous humor and lens nucleus ascorbate concentrations in an ascorbate depleted setting"
 short: "Senthilkumari et al., 2014"
 authors: ["Senthilkumari S", "Talwar B", "Dharmalingam K", "Ravindran RD", "Jayanthi R", "Sundaresan P", "Saravanan C", "Young IS", "Dangour AD", "Fletcher AE"]

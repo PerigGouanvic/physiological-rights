@@ -1,5 +1,6 @@
 ---
 sid: "kim-2012-ascorbate"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "The analysis of vitamin C concentration in organs of gulo(-/-) mice upon vitamin C withdrawal"
 short: "Kim et al., 2012"
 authors:

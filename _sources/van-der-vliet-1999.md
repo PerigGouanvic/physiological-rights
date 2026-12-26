@@ -1,5 +1,6 @@
 ---
 sid: "van-der-vliet-1999"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Determination of low-molecular-mass antioxidant concentrations in human respiratory tract lining fluids"
 short: "van der Vliet et al., 1999"
 authors:

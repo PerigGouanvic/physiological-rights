@@ -1,5 +1,6 @@
 ---
 sid: "ginter-1979"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Tissue levels and optimum dosage of vitamin C in guinea pigs"
 short: "Ginter, Bobek & Vargová, 1979"
 authors:

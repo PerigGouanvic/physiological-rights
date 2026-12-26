@@ -1,5 +1,6 @@
 ---
 sid: "shindo-1994"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Enzymic and non-enzymic antioxidants in epidermis and dermis of human skin"
 short: "Shindo et al., 1994"
 authors: ["Shindo Y", "Witt E", "Han D", "Epstein W", "Packer L"]

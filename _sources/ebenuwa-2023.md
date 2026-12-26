@@ -1,5 +1,6 @@
 ---
 sid: "ebenuwa-2023"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Vitamin C Urinary Loss in Fabry Disease: Clinical and Genomic Characteristics of Vitamin C Renal Leak"
 short: "Ebenuwa et al., 2023"
 authors: ["Ebenuwa I", "Violet PC", "Padayatty SJ", "Wang Y", "Tu H", "Wilkins KJ", "Moore DF", "Eck P", "Schiffmann R", "Levine M"]

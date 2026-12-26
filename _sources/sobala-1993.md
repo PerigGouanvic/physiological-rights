@@ -1,5 +1,6 @@
 ---
 sid: "sobala-1993"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Effect of eradication of Helicobacter pylori on gastric juice ascorbic acid concentrations"
 short: "Sobala et al., 1993"
 authors:

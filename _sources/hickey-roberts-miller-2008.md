@@ -1,5 +1,6 @@
 ---
 sid: "hickey-roberts-miller-2008"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Pharmacokinetics of oral vitamin C"
 short: "Hickey, Roberts & Miller, 2008"
 authors:

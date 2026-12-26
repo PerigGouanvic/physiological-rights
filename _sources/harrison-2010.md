@@ -1,5 +1,6 @@
 ---
 sid: "harrison-2010"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Vitamin C distribution and retention in the mouse brain"
 short: "Harrison et al., 2010"
 authors:

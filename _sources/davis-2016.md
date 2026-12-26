@@ -1,5 +1,6 @@
 ---
 sid: "davis-2016"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Liposomal-encapsulated Ascorbic Acid: Influence on Vitamin C Bioavailability and Capacity to Protect Against Ischemia-Reperfusion Injury"
 short: "Davis et al., 2016"
 authors:

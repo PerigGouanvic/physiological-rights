@@ -1,5 +1,6 @@
 ---
 sid: "anderson-1974"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "The effect on winter illness of large doses of vitamin C"
 short: "Anderson et al., 1974"
 authors:

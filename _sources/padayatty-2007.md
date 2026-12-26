@@ -1,5 +1,6 @@
 ---
 sid: "padayatty-2007"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Human adrenal glands secrete vitamin C in response to adrenocorticotrophic hormone"
 short: "Padayatty et al., 2007"
 authors:

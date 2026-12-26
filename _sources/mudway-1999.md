@@ -1,5 +1,6 @@
 ---
 sid: "mudway-1999"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Compromised concentrations of ascorbate in fluid lining the respiratory tract in human subjects after exposure to ozone"
 short: "Mudway et al., 1999"
 authors:

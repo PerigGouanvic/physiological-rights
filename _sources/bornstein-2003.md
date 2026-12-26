@@ -1,5 +1,6 @@
 ---
 sid: "bornstein-2003"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Impaired adrenal catecholamine system function in mice with deficiency of the ascorbic acid transporter (SVCT2)"
 short: "Bornstein et al., 2003"
 authors:

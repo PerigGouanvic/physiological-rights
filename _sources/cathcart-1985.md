@@ -1,5 +1,6 @@
 ---
 sid: "cathcart-1985"
+published: false  # note de travail : réécrire le commentaire pour les lecteurs avant de citer cette fiche
 title: "Vitamin C: the nontoxic, nonrate-limited, antioxidant free radical scavenger"
 short: "Cathcart, 1985"
 authors:
