@@ -250,3 +250,55 @@ Corpus Reddit, recherche par le sens, subs Choline, MTHFR, Supplements, Biohacke
 
 **16c.** La question de 15c, en recherche bibliographique : l'oxydation des acides gras limitée par un cofacteur chez l'humain. C'est la prochaine étape que je recommande, avant toute autre.
 
+
+---
+
+# Troisième partie — La carnitine, et la boucle qui se ferme
+
+*Perig a demandé l'inventaire de ce que les dépôts contiennent déjà sur la carnitine, et ce que ça fait au chantier choline. Les archives privées de 2026 sont citées comme travail antérieur, sans rien en recopier ici : ce dépôt est public.*
+
+## 17. Ce que les dépôts contiennent déjà
+
+**17a. Une thèse, écrite et jamais développée.** `_lab/02-carnitine-choline/00-fiche.md` porte en tête : « On ne peut pas juger ce que fait la carnitine orale tant qu'elle n'a pas été testée avec une co-supplémentation en choline. » La section « À ÉCRIRE PAR VOUS EN PREMIER » est restée vide. La fiche nomme déjà la piste à retrouver — les travaux de Sachan sur l'épargne rénale de la carnitine par la choline — et l'objection à traiter de front : la choline est aussi un précurseur de TMA et de TMAO.
+
+**17b. Vingt-quatre cas publiés.** `resources/terra-incognita/case-reports.md`, section Carnitine : d'Angelini 1976 à Hanington 2023. Cardiomyopathies qui se corrigent, myopathies de l'adulte, morts subites du nourrisson par déficit de la translocase, une insuffisance hépatique aiguë (Jain 2022), un syndrome migraineux carnitino-sensible. Quatre portent la marque **[dosage normal]** : le test sanguin était normal et la personne manquait quand même.
+
+**17c. Vingt fiches de source** dans `_sources/`, dont les trois Rebouche sur la biosynthèse et la vitamine C, Vaz & Wanders 2002 sur la biosynthèse chez les mammifères, Celestino-Soper 2012 (TMLHE, biosynthèse de la carnitine et autisme), Nasser 2012 (Cochrane).
+
+**17d. Un raisonnement déjà construit, en septembre 2026.** Dans les archives privées, trois longues séances de travail portent exactement sur ce chantier. Les questions posées alors tiennent encore, et deux d'entre elles sont la question d'aujourd'hui, posée trois mois plus tôt : « Pourquoi les molécules qui, en manque, causent un déficit d'oxydation, ne sont pas étudiées pour ce problème ? » et « Serait-il possible qu'il y ait un feedback entre carence tissulaire de carnitine et augmentation compensatoire de l'insuline ? » Avec, déjà, le pivot : la capacité du corps à **capter** la carnitine exogène est très limitée, tandis que sa capacité à la **perdre** l'est beaucoup moins. D'où le déplacement vers le rein.
+
+## 18. Les études de Sachan, retrouvées et lues
+
+*Toutes au résumé (PubMed). Aucune n'est lue en texte intégral à ce stade.*
+
+**18a. Dodson & Sachan 1996** (doi:10.1093/ajcn/63.6.904). Deux expériences chez des adultes libres de leurs mouvements. Avec choline (13,5 mmol/j) plus pantothénate, l'excrétion urinaire de carnitine et la clairance rénale baissent, la carnitine non estérifiée de **84 %**. Expérience 2 : la **choline seule** fait baisser l'excrétion urinaire, la clairance rénale et la clairance fractionnelle ; le pantothénate, non. Point à ne pas lisser : dans l'expérience 1, **la carnitine sérique baisse elle aussi, significativement**, alors que la conclusion des auteurs parle de maintien des concentrations sériques. Il faudra le texte intégral pour savoir laquelle des deux lectures tient.
+
+**18b. Daily & Sachan 1995** (doi:10.1093/jn/125.7.1938). Chez de jeunes femmes, **20 mg/kg/jour de choline → excrétion urinaire de carnitine inférieure de 75 %** aux témoins, sans changement du plasma. Chez le cochon d'Inde : excrétion plus basse, **plasma plus haut**, et **carnitine du muscle squelettique plus haute**. Chez le rat : **rien**. L'effet dépend donc de l'espèce, et c'est le cochon d'Inde, pas le rat, qui modélise l'humain. Toute la littérature rongeur sur carnitine et choline est à relire avec ça en tête.
+
+**18c. Hongu & Sachan 2003** (doi:10.1093/jn/133.1.84). **L'essai combiné existe.** Dix-neuf femmes en bonne santé, trois groupes, une semaine de précharge (placebo, choline ou carnitine), puis **choline plus carnitine** deux semaines, exercice léger la troisième. Résultats : la choline seule fait baisser la carnitine sérique **et** urinaire ; **introduire la carnitine rétablit les deux**. β-hydroxybutyrate sérique, acétylcarnitine sérique et urinaire montent. Conclusion des auteurs, et c'est la phrase décisive du chantier : les suppléments « shift tissue partitioning of carnitine that favors **fat mobilization, incomplete oxidation of fatty acids and disposal of their carbons in urine as acylcarnitines** in humans ». Effets encore présents deux semaines après l'arrêt.
+
+**18d. Hongu & Sachan 2000** (doi:10.1093/jn/130.2.152, **rat**). Caféine, carnitine et choline, 28 jours, plan factoriel avec et sans exercice. À apport alimentaire égal, les suppléments réduisent significativement la masse et les lipides totaux des coussinets adipeux épididymaires, inguinaux et périrénaux, et la leptine — **autant que l'exercice léger**. Triglycérides sériques en baisse, **triglycérides du muscle squelettique en hausse**. Encore un déplacement, pas une disparition. Et le rat est l'espèce où la choline ne retient pas la carnitine (18b) : l'effet passe donc ici par autre chose.
+
+**18e. Sachan 2005** (doi:10.1080/07315724.2005.10719462). Dix-neuf femmes, 21 jours, choline et/ou carnitine. **TBARS significativement plus bas** dans tous les groupes supplémentés. Et les **vitamines A et E sériques plus hautes**, à apport alimentaire identique. Autrement dit : donner les transporteurs **épargne les antioxydants**. C'est exactement la lecture de `2026-12-26-oxydation-comme-manque.md`, mesurée à l'envers — on n'a pas donné d'antioxydant, on a réparé le transport, et l'antioxydant est resté.
+
+## 19. Ce que ça fait au chantier
+
+**19a. Une seule carence ferme les deux bouts.** Le manque de choline empêche le foie d'exporter son gras (pas de phosphatidylcholine, pas de VLDL). Et, par le rein, il fait **perdre la carnitine**, donc il entrave l'entrée du gras dans la mitochondrie. Le robinet d'entrée du stockage et la capacité de combustion dépendent, en partie, du **même nutriment**. Ce n'est pas deux chantiers, c'est un.
+
+**19b. Il y a une troisième étape, et personne ne la compte.** Hongu 2003 ne décrit pas seulement une combustion : il décrit une **évacuation**, les carbones sortant dans l'urine sous forme d'acylcarnitines. Noland 2009 dit la même chose par l'autre bout : la carnitine sert aussi d'accepteur de groupes acyle pour **exporter l'excès de carbone hors de la mitochondrie**. Donc le transport est : sortir de l'adipocyte → traverser le foie → entrer dans la mitochondrie → brûler → **évacuer ce qu'on n'a pas fini de brûler**. L'arithmétique du poids ne connaît que la quatrième étape.
+
+**19c. Et ça explique pourquoi les essais de carnitine échouent.** Charger les tissus en carnitine par la bouche se heurte à une captation saturable ; la perdre par le rein, non. Un essai qui donne de la carnitine à des gens dont le rein l'évacue mesure une rétention, pas un effet. C'est la thèse de 17a, et Sachan l'a **testée** en 2003 : la précharge en carnitine tamponne exactement la perte que la choline provoque. Personne n'a repris.
+
+**19d. Ce qui résiste, et qu'il ne faut pas enjoliver.** « Oxydation **incomplète** » n'est pas une bonne nouvelle en soi : perdre des carbones dans l'urine, c'est contourner la combustion, pas la réussir. Chez le rat de 18d, les triglycérides quittent le sang pour le muscle. Chez l'humain de 18c, la carnitine quitte le sang pour les tissus. À chaque fois, la matière se déplace et on n'a pas montré qu'elle disparaît. C'est cohérent avec 12a — la perte de poids est un transport — mais ça interdit de dire que la choline et la carnitine « font maigrir ».
+
+**19e. La contradiction à tenir ouverte.** La choline retient la carnitine (18a, 18b) **et** fait baisser la carnitine sérique (18a, 18c). Les deux sont dans les mêmes articles. Soit la choline déplace la carnitine du sang vers les tissus — ce que suggère le muscle du cochon d'Inde en 18b —, soit elle crée un déficit circulant que seule la carnitine exogène comble. La deuxième lecture rend la co-supplémentation **nécessaire**, pas seulement utile. On ne tranchera pas sans les textes intégraux.
+
+## 20. Suite immédiate
+
+**20a.** Lire en entier Hongu 2003, Daily 1995 et Dodson 1996 : ce sont les trois articles sur lesquels tout repose, et je ne les ai qu'au résumé.
+
+**20b.** Chercher si un seul essai de carnitine dans la stéatose hépatique a contrôlé la choline. Prédiction : aucun.
+
+**20c.** Remplir 17a, la section restée vide de `_lab/02-carnitine-choline/00-fiche.md`, maintenant qu'on a les sources.
+
+**20d.** Documents à demander, en plus de la section 11 : doi:10.1093/jn/133.1.84 (Hongu 2003), doi:10.1093/jn/125.7.1938 (Daily 1995), doi:10.1093/ajcn/63.6.904 (Dodson 1996), doi:10.1210/jc.2018-00953 (Madsen 2018), doi:10.1016/j.ebiom.2019.10.017 (Bruls 2019).
