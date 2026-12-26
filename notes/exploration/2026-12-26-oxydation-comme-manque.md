@@ -87,5 +87,31 @@ Liste de Claude, à compléter par Perig. Seul 5a est déjà documenté sur le s
 
 ## 7. Ouvert
 
-- **7a.** À quels autres modèles Perig pense-t-il (section 5) ?
+- **7a.** ~~À quels autres modèles Perig pense-t-il (section 5) ?~~ Réponse de Perig, le même jour : les modèles hormonaux (section 8).
 - **7b.** Refaire les décomptes en cherchant les articles qui *mesurent* un nutriment, et pas seulement ceux qui le nomment.
+
+## 8. Le modèle hormonal
+
+Réponse de Perig à 7a. Articles lus au résumé. La fiche `_rights/optimal-hormonal-levels.md` traite les hormones comme ce qui est dû. Ici, l'hormone sert de témoin d'un manque qui se trouve ailleurs. Le classement en quatre cas est de Claude.
+
+**8a. L'hormone change pour compenser.**
+- Fer : l'absorption se met à monter quand l'hepcidine passe sous 3 nmol/L, ce qui correspond à une ferritine d'environ 51 µg/L (femmes de 18 à 50 ans, n = 1 058 ; Galetti 2021, doi:10.1016/j.eclinm.2021.101052).
+- Eau : boire plus abaisse la copeptine chez des adultes qui boivent peu et l'ont élevée (Enhörning 2019, doi:10.1210/jc.2018-02195).
+- Vitamine D : la parathormone baisse quand on en donne, mais elle ne fournit pas un seuil fiable (Jorde 2020, doi:10.1530/ec-20-0067).
+
+**8b. L'hormone baisse parce qu'il manque quelque chose.**
+- Énergie : la T3 baisse de 16 % en quatre jours sous un seuil d'énergie disponible (27 femmes ; Loucks 1994, doi:10.1152/ajpregu.1994.266.3.r817). Les pulsations de LH se dérèglent sous 30 kcal par kg de masse maigre par jour (29 femmes ; Loucks 2003, doi:10.1210/jc.2002-020369).
+- Zinc : testostérone de 39,9 à 10,6 nmol/L après 20 semaines de restriction, chez quatre jeunes hommes seulement ; de 8,3 à 16,0 avec du zinc chez neuf hommes âgés qui en manquaient (Prasad 1996, doi:10.1016/s0899-9007(96)80058-x).
+
+**8c. L'hormone est là, mais elle n'est plus obéie.**
+- Magnésium et insuline : après un régime pauvre en magnésium, la sensibilité à l'insuline baisse chez les six personnes testées, d'environ 25 % en moyenne (Nadler 1993, doi:10.1161/01.hyp.21.6.1024).
+- Magnésium et parathormone : la sécrétion est altérée et les organes y répondent mal (Rude 1976, doi:10.1111/j.1365-2265.1976.tb01947.x).
+
+**8d. L'hormone change le besoin lui-même.**
+- Choline : avec un régime pauvre en choline, 73 % des femmes ménopausées sous placebo ont eu une atteinte d'organe, contre 18 % sous œstrogènes (22 femmes ; Fischer 2010, doi:10.3945/ajcn.2010.30064).
+
+**8e. Pièges.**
+- Le signal a lui-même besoin de nutriments. Quand le magnésium manque, la parathormone peut rester basse alors qu'elle devrait monter (Rude 1976). Un signal muet ne prouve pas que rien ne manque.
+- Remplacer l'hormone peut faire taire le témoin sans combler le manque, comme le stimulant avec le sommeil. C'est une déduction de Claude, à chercher à la source.
+
+**8f. Ouvert.** Faut-il une section sur ce sujet dans la fiche des niveaux hormonaux, dans les deux langues ?
