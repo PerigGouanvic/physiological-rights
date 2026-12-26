@@ -15,6 +15,7 @@ critique/ai-mirror-medical-information-zinc | L'IA, miroir du triste état de l'
 critique/balanced-diet-ambiguities | Les ambiguïtés du « régime équilibré »
 critique/behind-every-test-an-industry | Derrière chaque test, une industrie
 critique/calibrated-for-nothing | Calibré pour rien
+critique/cochrane-451 | Cochrane 451
 critique/ferritin-24-a-model-case | Ferritine 24 : un cas modèle
 critique/if-you-trust-the-matrix-trust-all-of-it | Si vous faites confiance à la matrice, faites-lui confiance jusqu'au bout
 critique/john-68-a-model-case | John, 68 ans : un cas modèle
