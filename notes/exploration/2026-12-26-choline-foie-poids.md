@@ -1,0 +1,184 @@
+# Choline, foie gras et poids : premier relevé
+
+*Note de travail du 26 décembre 2026. Rien ici n'est une page du site. Paragraphes numérotés pour que Perig réponde par numéro. Chantier ouvert à sa demande (dictée du 26 décembre) : le manque de choline peut-il expliquer qu'une personne ne perde pas de poids malgré tout ?*
+
+---
+
+## 0. Statut de lecture
+
+**0a. Lu en texte intégral cette session** : Jacobs 2010 (PMC2903412), Wu 2012 (PMC3385711), Trujillo-Gonzalez 2026 (PMC13084590), Perva 2024 (PMC11356300), Heianza 2018 (PMC5829970), Gao 2016 (PMC4863971), Luo 2025 (PMC12052359), O'Dwyer 2020 (PMC7262319), Spencer 2011 (PMC3049827), Dajani 2020 (PMC7674728). Déjà lus auparavant et relus ici : Fischer 2007, Lim 2011.
+
+**0b. Lus en parties, par recherche de mots dans le texte intégral** : les guides EASL-EASD-EASO 2024 (PMC11299976), AASLD 2023 (PMC10735173), ESPEN 2019 (PMC6686849). Ce qui est rapporté en 6 est le résultat de décomptes et de lectures de passages, pas d'une lecture de bout en bout.
+
+**0c. Résumé seulement** : Buchman 1992, 1995, 2001 ; Guerrerio 2012 ; Yu 2014 ; Taesuwan 2025 ; Yiannakou 2025 ; Wu C-H 2023 ; Abdelmalek 2001 et 2009 ; Lim A S 2026 ; Miglio 2000 ; Zöhrer 2017 ; Michailidou 2026 ; da Costa 2006 ; Resseguie 2011 ; Thamer 2007 ; Gepner 2018 ; Joshi 2004 ; Arendt 2013 ; Männistö 2019 ; Raubenheimer 2006 ; Olthof 2005 ; Mol Metab 2026 (PMID 42398652).
+
+**0d. Pas lu, ni au résumé ni autrement** : la limite supérieure de 3,5 g/j et ce sur quoi elle est fixée. La page de l'ODS n'est pas joignable depuis cette session (hôte refusé par le réseau). Rien dans `_sources/ods-choline.md` là-dessus. **À ne citer nulle part tant que ce n'est pas lu** (voir 7c).
+
+**0e. KB hors ligne.** Le corpus Reddit, lui, est accessible (dépôt privé) : voir 8.
+
+---
+
+## 1. Le lien le plus surprenant, à regarder en premier
+
+**1a.** Dans POUNDS Lost (Heianza 2018, doi:10.2337/dc17-2108, **texte intégral**), 510 personnes en surpoids suivies deux ans sous régime hypocalorique. Les gens dont la **choline plasmatique baisse** pendant les six premiers mois sont ceux qui perdent le plus de poids, de tour de taille, de graisse viscérale. Ceux dont elle monte échouent : rapport de cotes **2,35 (1,38–4,00)** pour ne pas avoir perdu 5 % du poids à deux ans, contre le tiers dont elle a le plus baissé. Pour la carnitine, 1,77 (1,06–2,95). Pour la TMAO, rien.
+
+**1b.** Et au départ, avant tout régime, une choline plasmatique plus haute allait avec un IMC plus haut, un tour de taille plus grand, plus de graisse viscérale (tous p < 0,03).
+
+**1c.** C'est l'inverse exact de l'hypothèse naïve (« il en manque, donc il faut en donner »). Deux lectures tiennent, et elles ne s'excluent pas :
+- **La choline du sang n'est pas le statut.** Fischer 2007 l'a montré : les six hommes atteints au régime jugé suffisant n'avaient pas de baisse de la choline sanguine. Trujillo-Gonzalez 2026 nuance : sous alimentation contrôlée, la choline et la bétaïne plasmatiques discriminent bien un apport à 25 % de l'apport suffisant d'un apport à 100 % (aire sous la courbe 0,85 pour les deux réunies). Donc le sang suit l'apport récent, mal le besoin de la personne.
+- **La choline plasmatique monte quand les tissus se défont.** C'est déjà le pivot de `_inbox/choline-tmao/` : la phospholipase D clive la phosphatidylcholine des membranes lors d'un dommage. Une choline plasmatique haute pourrait marquer un corps qui se dégrade, pas un corps bien pourvu.
+
+**1d.** Troisième lecture, plus dérangeante, et c'est le maillon 4 à l'envers : **moins de choline, plus de dépense énergétique** (voir 5c et 5d). Si c'est vrai chez l'humain, la baisse de choline chez ceux qui maigrissent n'est pas un marqueur du régime, elle est une partie du mécanisme. Personne ne l'a testé chez l'humain.
+
+**1e.** Ce qu'il faut retenir pour l'instant : **aucune mesure humaine ne relie « statut en choline » et « capacité à perdre du poids »**. Ce qui existe relie une concentration plasmatique, qui n'est pas le statut, à la perte de poids, et dans le sens contraire à l'intuition.
+
+---
+
+## 2. Maillon 1 — Le manque est répandu, et le besoin varie beaucoup
+
+**2a. Chez l'humain, montré.** Fischer 2007 (doi:10.1093/ajcn/85.5.1275, déjà au dépôt, **lu en entier**) : six hommes sur vingt-six atteints au foie ou aux muscles **avec l'apport jugé suffisant**, sans rien sentir. Rappel de l'erreur du résumé : ne jamais citer « 19 of the subjects », c'est 19 %, soit onze personnes.
+
+**2b. Montré, génétique.** da Costa 2006 (doi:10.1096/fj.06-5734com, résumé) : chez ces mêmes 57 personnes, 18 des 23 porteurs de l'allèle C de **PEMT rs12325817** (78 %) développent une atteinte d'organe sous régime pauvre, rapport de cotes 25, p = 0,002. Deux variantes de CHDH modifient aussi le risque, dans les deux sens. **rs7946 (V175M) n'était pas associé** dans cette étude, alors que c'est la variante que les gens trouvent dans leurs tests grand public (voir 8d). Resseguie 2011 (doi:10.1074/jbc.M110.106922, résumé) donne le mécanisme de rs12325817 : l'allèle à risque est à moins de 1 kb de l'élément de réponse aux œstrogènes et ne fixe ni le récepteur ni FOXA1. La protection œstrogénique tombe.
+
+**2c. Montré, apports.** Wallace & Fulgoni 2016 : 6,6 % des adultes américains atteignent l'apport suffisant. Garde-fou déjà posé au dépôt : **ne pas atteindre un apport suffisant n'est pas une carence démontrée**. Le « ~90 % » qui circule dans les notes de `_inbox/` et jusque dans le résumé d'un article de 2026 (PMID 42398652) est cette statistique d'apport, retournée et durcie.
+
+**2d. Ce que personne n'a mesuré.** Combien de personnes dans la population générale ont une fonction hépatique qui défaille à leur apport réel. Les 57 de Fischer sont le seul échantillon où la question ait été posée de front, et l'étude n'a pas été refaite en plus grand.
+
+---
+
+## 3. Maillon 2 — Le manque engraisse le foie
+
+**3a. Montré chez l'humain, sans ambiguïté, dans un cas particulier** : la nutrition parentérale. Buchman 1992 (PMID 1551541, résumé) : 15 personnes sous parentérale au long cours, choline libre basse, la moitié avec un foie gras ; lécithine contre placebo en double aveugle six semaines, la graisse du foie baisse au scanner (+13,8 ± 3,5 unités Hounsfield à six semaines). Buchman 1995 (PMID 7590654, résumé) : quatre personnes, choline intraveineuse 1 à 4 g/j, **la stéatose disparaît complètement en six semaines**, et **revient** chez une personne dix semaines après l'arrêt. Buchman 2001 (doi:10.1177/0148607101025005260, résumé) : essai contrôlé, 15 personnes, 2 g de chlorure de choline, 24 semaines ; différence sur la densité du foie dès 4 semaines, ALAT en baisse, et **rechute à la semaine 34**, dix semaines après l'arrêt. Le titre dit : « proof of a human choline requirement ».
+
+**3b. Montré chez l'humain par la soustraction** : Fischer 2007 et Spencer 2011 (doi:10.1053/j.gastro.2010.11.049, **texte intégral**). Chez 15 femmes nourries en unité métabolique, la graisse du foie monte quand on retire la choline, et la composition du microbiote (Gammaproteobacteria, Erysipelotrichi) prédit qui développe un foie gras, en plus de la génétique.
+
+**3c. Nuance importante, 2026** : Trujillo-Gonzalez 2026 (doi:10.1016/j.ajcnut.2026.101236, **texte intégral**). Quinze jours à 25 % de l'apport suffisant : **pas de hausse des transaminases**, et au FibroScan, **30 personnes sur 72 (41,6 %)** montrent une hausse d'au moins 10 % de la graisse hépatique, les autres non. Et seulement 12 répondent de la même façon à 50 % et à 25 %. Les auteurs écrivent que la réponse hépatique à une restriction courte est « hautement individualisée ». C'est, à ma connaissance, le chiffre le plus propre dont on dispose sur la proportion de gens dont le foie répond à un manque modéré. Quinze jours seulement.
+
+**3d. Le mécanisme n'est pas que l'export.** Van der Veen 2012 (doi:10.1074/jbc.M112.381723, résumé) : chez la souris, ~65 % des triglycérides du foie viennent de la phosphatidylcholine elle-même, dont la moitié vient des HDL du sang. La phosphatidylcholine n'est pas que l'emballage du VLDL ; c'est aussi une matière première du gras qu'on veut sortir. À vérifier avant tout usage : c'est de la souris, et c'est contre-intuitif pour la thèse.
+
+**3e. Ce que personne n'a mesuré.** Ce que donnent des mois ou des années à 50 % de l'apport suffisant — le régime réel de la plupart des gens. Toutes les études humaines de soustraction durent de 15 jours à 7 semaines, et presque toutes descendent beaucoup plus bas que la vie ordinaire.
+
+---
+
+## 4. Maillon 3 — Donner de la choline vide un foie déjà gras
+
+**4a. Hors parentérale, il n'existe aucun essai de choline seule contre placebo dans le foie gras commun.** Vérifié sur ClinicalTrials.gov le 26 décembre : NCT05200156 (« Impact Of Choline in Patients With NAFLD », 100 personnes, phosphatidylcholine) est en statut *UNKNOWN* depuis 2022 ; NCT04411862 (« Efficacy of Phosphatidylcholine in NAFLD », 100 personnes, 2016) est *COMPLETED* **sans résultats déposés** ; NCT01807910 est retiré avant inclusion. C'est le trou central de ce chantier.
+
+**4b. Ce qui existe est toujours en mélange.** Zöhrer 2017 (doi:10.1139/apnm-2016-0689, résumé) : 40 enfants avec NASH prouvée par biopsie, DHA + choline + vitamine E contre placebo ; la stéatose sévère passe de 50 % à 5 % dans le groupe traité. Perva 2024 (doi:10.3390/medicina60081366, **texte intégral**) : 5-MTHF 800 µg, bétaïne 2 g, ALA 1 g, EPA 700 mg, **choline bitartrate 500 mg**, DHA 280 mg, B12 1000 µg, trois mois, 155 adultes obèses ; CAP −4,0 % contre +5,4 % sous placebo (p = 0,013). **Mais** : seulement 39 personnes ont eu les deux FibroScan, l'âge diffère entre les groupes (p < 0,013), et l'IMC baisse aussi dans le groupe traité — donc l'effet sur le foie n'est pas séparé d'une perte de poids. Michailidou 2026 (doi:10.20524/aog.2026.1019, résumé) : dihydromyricétine + vitamines C et E + choline, 55 personnes, normalisation ALAT/GGT 35 % contre 5 %. Dans les trois, impossible de dire ce que fait la choline.
+
+**4c. Phospholipides « essentiels »** (phosphatidylcholine polyinsaturée) : Dajani 2020 (doi:10.12998/wjcc.v8.i21.5235, **texte intégral**), méta-analyse en réseau, 10 études (n = 22 à 324), durées 4 à 72 semaines. En comparaison directe sur 4 essais randomisés, ALAT −11,3 U/L, triglycérides −49,3 mg/dL, cholestérol total −29,7 mg/dL. **Précautions** : revue financée et écrite dans l'orbite du produit (Essentiale), beaucoup d'études russophones et chinoises anciennes, critères de jugement surtout biochimiques, pas d'imagerie standardisée. Utile comme signal, pas comme preuve.
+
+**4d. Bétaïne — le substitut qui échoue sur le point qui compte.** Abdelmalek 2001 (pilote, 10 personnes, un an, histologie améliorée) a conduit à Abdelmalek 2009 (doi:10.1002/hep.23239, résumé), **randomisé contre placebo, 20 g/j, 12 mois, 55 personnes** : « betaine did not improve hepatic steatosis ». Lim A S 2026 (doi:10.1097/HEP.0000000000001477, résumé) relance à 2, 4 et 8 g : ALAT, AST, CK-18, pro-C3 baissent à 2 g et plus, pas à 1 g — mais ce sont trois essais pilotes **sans bras placebo**. Miglio 2000 (PMID 10994156, résumé) : bétaïne glucuronate en association, 191 personnes, 8 semaines, stéatose −25 % contre placebo — produit composite, revue de pharmacologie industrielle.
+Et Jacobs 2010 (5d) montre chez la souris que **la bétaïne ne remplace pas la choline** pour l'effet métabolique. Deux voies différentes : la bétaïne donne un méthyle, la choline fait la phosphatidylcholine.
+
+**4e. Dose, forme, durée : rien d'établi chez l'humain hors parentérale.** Les seules doses humaines qui ont vidé un foie gras sont celles de Buchman : 1 à 4 g/j de chlorure de choline en intraveineux, ou 2 g/j, six à vingt-quatre semaines, chez des gens dont le foie était gras *faute* de choline. Rien ne dit que ça vaut pour un foie gras d'origine métabolique.
+
+**4f. Et un obstacle mécanique propre au foie gras** : O'Dwyer 2020 (doi:10.1002/hep4.1516, **texte intégral**). Dans des hépatocytes chargés de palmitate et chez des souris obèses, **l'entrée de la choline dans le foie baisse**, avec moins de transporteur CTL1 (traduit moins, bien que l'ARN soit plus abondant). Vérifié chez des cellules hépatiques humaines aussi. Si ça tient chez l'humain, **un foie déjà gras prend moins bien la choline qu'un foie sain** — ce qui argumente pour des doses plus fortes, pas plus faibles, et pour une absence d'effet dans les essais à dose standard. C'est le point qui mérite le plus d'être creusé.
+
+---
+
+## 5. Maillon 4 — Un foie gras empêche-t-il de perdre du poids ?
+
+C'est le maillon le plus faible, et il casse par endroits.
+
+**5a. Un foie gras va avec une moindre réponse à l'intervention.** Thamer 2007 (doi:10.1038/oby.2007.568, résumé) : 112 personnes, environ 9 mois. Une graisse hépatique haute au départ prédit un **moindre gain de sensibilité à l'insuline** (r = −0,38, p < 0,01). Le titre dit « resistance to lifestyle intervention », mais ce qui est mesuré est la sensibilité à l'insuline, **pas le poids perdu**.
+
+**5b. Sur le poids lui-même, un seul résultat direct, et il est faible.** Luo 2025 (doi:10.1159/000543818, **texte intégral**) : 305 personnes obèses avec MASLD contre 103 appariées sans, suivies un an. Les deux groupes plafonnent au sixième mois. Celles qui ont un foie gras **perdent moins** (différence significative à partir du troisième mois) et n'atteignent leur objectif de poids que dans 29,8 % des cas. Mais les groupes diffèrent aussi par l'insuline à jeun, HOMA-IR, les triglycérides, l'acide urique : le foie gras n'est pas isolé du reste du syndrome métabolique. Et les non-MASLD reprennent du poids ensuite, ce que les MASLD ne font pas. Observationnel, un seul centre, Chine.
+
+**5c. Et à l'inverse, la contradiction annoncée, qui tient.** Wu 2012 (doi:10.1155/2012/319172, PMC3385711, **texte intégral**), souris ob/ob, deux mois : le régime sans choline **ralentit la prise de poids**, baisse la masse grasse, augmente la masse maigre, **améliore la tolérance au glucose et à l'insuline**, et baisse la glycémie à jeun — **alors que le foie gras s'aggrave**. Lipolyse adipeuse augmentée, glucagon et récepteur au glucagon en baisse. Déjà vu par Raubenheimer 2006 chez la souris C57Bl/6 (doi:10.2337/db06-0097, résumé), dont le titre dit tout : « A choline-deficient diet exacerbates fatty liver but attenuates insulin resistance and glucose intolerance ». Attention : chez Wu, les souris du groupe sans choline étaient **plus lourdes au départ** (30,4 contre 26,3 g, p = 0,01).
+
+**5d. Et le résultat le plus net, qui est aussi le plus gênant.** Jacobs 2010 (doi:10.1074/jbc.M110.108514, **texte intégral**). Les souris sans PEMT, sous régime gras, ne grossissent pas et restent sensibles à l'insuline, **tout en ayant un foie gras sévère**. Elles consomment plus d'oxygène. **Trois fois plus de choline dans l'alimentation supprime entièrement cette protection** : elles grossissent comme les autres, deviennent insulinorésistantes, et la surconsommation d'oxygène disparaît. **La bétaïne ne fait pas cela.** Et les souris privées de la voie CDP-choline dans le foie (CTα), qui ont aussi un foie gras, **ne sont pas protégées de l'obésité**. Donc ce n'est ni la phosphatidylcholine hépatique ni la stéatose qui règle le poids : c'est **la disponibilité de la choline elle-même**, par un mécanisme de dépense énergétique qui n'est pas identifié.
+
+**5e. Ce que ça impose de dire.** Chez la souris, **la choline ne fait pas maigrir : elle permet de grossir**. Et le foie gras ne suffit pas à empêcher de maigrir, puisque trois modèles différents ont un foie gras et un corps mince. Toute formulation du maillon 4 qui passe par « vider le foie permet de perdre du poids » se heurte à ces trois expériences.
+
+**5f. Ce qui tient quand même.** Les données humaines d'apport vont dans l'autre sens que les données animales. Gao 2016 (doi:10.1371/journal.pone.0155403, **texte intégral**), 3 214 personnes à Terre-Neuve, masse grasse mesurée au DXA : l'apport en choline par kilo est **plus bas de 35,8 % chez les femmes obèses et de 44,2 % chez les hommes obèses** que chez les personnes de poids normal. **Garde-fou majeur** : c'est un apport divisé par le poids, et le poids est au dénominateur — une personne lourde a mécaniquement un apport par kilo plus bas. Les auteurs le disent et donnent l'analyse en mg/jour en annexe : les associations y restent significatives, mais « pas fortes ». **Donc l'écart spectaculaire est en bonne partie un artefact de division.** Gao 2018 (doi:10.1371/journal.pone.0193114, résumé), sur la choline **sérique** cette fois : associée à **moins** de graisse chez les hommes, et à **plus** de poids chez les femmes. Mlodzik-Czyzewska 2022 (doi:10.1111/jhn.13046, résumé) trouve exactement la discordance qui compte : **apport élevé → moins de masse grasse ; choline plasmatique élevée → plus de masse grasse**. La même discordance qu'en 1.
+
+**5g. Ce que personne n'a mesuré.** Le sens de la flèche chez l'humain. Il faudrait : donner de la choline (ou non) à des personnes en surpoids avec foie gras, à apport alimentaire et calories égales, et mesurer la graisse hépatique **et** la dépense énergétique de repos **et** le poids. Cet essai n'existe pas. Heianza 2018 a mesuré la dépense de repos et trouvé qu'elle baisse chez ceux dont la choline baisse — même direction que chez la souris, et jamais relevé comme tel.
+
+---
+
+## 6. Maillon 6 — Que propose-t-on à une personne à qui on trouve un foie gras ?
+
+**6a. Les guides ne nomment pas la choline, ni pour la retenir ni pour l'écarter.** Décompte dans les textes intégraux : **EASL-EASD-EASO 2024** (doi:10.1159/000539371), le mot « choline » apparaît **zéro fois**. **AASLD 2023** (doi:10.1097/HEP.0000000000000323) : **une fois**, dans un tableau de diagnostic différentiel, parmi les causes rares de stéatose (« Nutrient deficiency (eg, carnitine, choline) », en face de « Anorexia, short bowel, bypass surgeries »). Autrement dit : la carence en choline existe pour l'AASLD, mais comme maladie d'un autre, jamais comme question à poser au patient obèse ordinaire. La vitamine E, elle, apparaît 24 fois.
+
+**6b. L'EASL ferme la porte en bloc** : « In adults with MASLD, nutraceuticals cannot be recommended since there is insufficient evidence of their effectiveness […] nor of their safety (LoE 2, open recommendation) », accord 98 %. Une recommandation qui range tous les nutriments dans une seule case et les écarte ensemble.
+
+**6c. Le guide de nutrition en dit plus que les guides d'hépatologie.** ESPEN 2019 (doi:10.1016/j.clnu.2018.12.022) nomme la choline **douze fois**, cite Guerrerio 2012 et l'étude de Shanghai (Yu 2014), et note que les lésions de la carence en choline « resemble NAFLD/NASH ». Il n'en tire aucune recommandation d'apport.
+
+**6d. La palpation.** Joshi 2004 (PMID 15598999, résumé), 180 personnes, échographie comme référence : les rapports de vraisemblance de la palpation sont de 2,2 à 3,0 selon le médecin, ceux de la percussion de 1,1 ; l'accord entre médecins est faible (kappa 0,17–0,53). Conclusion des auteurs : « lacks both accuracy and reliability ». **Et surtout** : la palpation cherche un foie *gros*, pas un foie *gras*. Un foie gras peut être de taille normale. Donc « je vous palpe le foie et vous avez un foie gras » est un énoncé que l'examen ne permet pas de produire. C'est un bon point de départ pour une page.
+
+**6e. Ce que personne n'a mesuré.** Si une mesure du statut en choline, chez les gens à qui on trouve un foie gras, changerait quelque chose. Aucune cohorte ne l'a fait.
+
+---
+
+## 7. Maillon 5 — Qui aurait besoin de beaucoup de choline, en continu ?
+
+**7a. Les plus établis** : les hommes (77 % atteints sous privation chez Fischer, contre 44 % des femmes non ménopausées), **les femmes ménopausées (80 %)**, et les porteurs de PEMT rs12325817 (78 %, rapport de cotes 25). La cohérence est bonne : c'est la voie œstrogénodépendante qui manque dans les trois cas.
+
+**7b. Et c'est ce que confirme la seule donnée clinique dans le foie gras commun** : Guerrerio 2012 (doi:10.3945/ajcn.111.020156, résumé), 664 personnes du réseau NASH CRN avec biopsie. **Chez les femmes ménopausées seulement**, un apport inférieur à la moitié de l'apport suffisant va avec **plus de fibrose** (p = 0,002). Rien chez les hommes, les enfants, les femmes non ménopausées. Une faille de taille : l'apport est estimé par questionnaire alimentaire, et les besoins par catégories de l'Institute of Medicine.
+
+**7c. Contradictions à ne pas cacher.** Taesuwan 2025 (doi:10.1016/j.maturitas.2024.108150, résumé), NHANES 2017-2020 : apport total en choline **non associé** à la présence d'un foie gras, et chez les gens qui en ont un, un apport **plus élevé** va avec **plus de fibrose** (1,15 par 100 mg/j ; chez les hommes 1,23). Wu C-H 2023 (doi:10.3390/nu15143211, résumé), 250 personnes âgées à Taïwan : chez les femmes de génotype GG, plus de 448 mg/j va avec 79 % de risque en moins ; **chez les hommes de génotype GG, plus de 424 mg/j va avec un risque multiplié par 3,7**. Yu 2014 (doi:10.3945/jn.114.197533, résumé), 56 195 Chinois : apport élevé associé à moins de foie gras, mais **l'association disparaît après ajustement sur l'IMC**, et ne subsiste **que chez les femmes de poids normal** (0,72 ; chez les femmes en surpoids ou obèses : 1,05 ; interaction p < 0,0001). Yiannakou 2025 (doi:10.1016/j.tjnut.2024.10.026, résumé), Framingham : apport élevé associé à moins de foie gras incident (0,69), mais les œufs eux-mêmes ne le sont pas. Mazidi 2019 (doi:10.1080/07315724.2018.1507011, résumé) va dans l'autre sens que Yu : l'effet y est **plus marqué** chez les IMC élevés.
+
+**7d. Ce que ça donne.** Chez les femmes ménopausées, le signal est cohérent d'une étude à l'autre : moins de choline, plus de maladie du foie. Chez les hommes, il s'inverse d'une étude à l'autre, parfois dans le même article. Je ne sais pas pourquoi. Deux pistes à tester : la causalité inverse (un foie malade fait manger autrement, ou fait monter la choline du sang), et le fait que les questionnaires alimentaires mesurent la choline très mal — c'est ce que disent les auteurs mêmes de Trujillo-Gonzalez 2026.
+
+**7e. Perte de poids rapide, folate bas, chirurgie bariatrique.** Rien trouvé. La recherche « bariatric surgery choline deficiency » ne rend aucun article sur le sujet. Chez Fischer, l'acide folique ne change rien à la survenue de l'atteinte d'organe.
+
+**7f. La question de Claude du brief, reformulée.** Combien de choline apportait le régime à 600 kcal de Lim 2011 ? J'ai relu le texte intégral (PMC3168743) : Optifast, 2,1 MJ/j, 46,4 % de glucides, 32,5 % de protéines, 20,1 % de lipides, « vitamins, minerals and trace elements », plus trois portions de légumes non féculents. **La choline n'est pas nommée, et elle ne fait pas partie des vitamines et minéraux réglementés d'un substitut de repas.** Donc : un régime qui vide le foie en sept jours, probablement très pauvre en choline, au moment même où le foie doit exporter le plus de graisse. Si la thèse de ce chantier est vraie, cela devrait *limiter* la vidange — et pourtant elle a lieu, et vite. C'est une objection sérieuse au maillon 2, pas un appui.
+
+---
+
+## 8. La voix des gens (pistes, pas preuves)
+
+Corpus Reddit, recherche par le sens, subs Choline, MTHFR, Supplements, Biohackers, keto, ScientificNutrition. Je ne recopie pas les messages en bloc ; ce sont des pistes.
+
+**8a. Ce qu'on leur dit.** Le motif le plus constant est d'une banalité frappante : « lose weight », sans autre chose. Un message de r/keto (bck3b8) : « Mine said lose weight, didn't give any advice about how, and said follow up tests won't be necessary. Also wouldn't tell me the extent of the fatty liver. I feel really lost ». Un autre de r/Biohackers (1jghszl) : « My doctor simply told me to lose 20 lbs. » Un autre de r/keto (3r5g24) raconte trois ans de prises de sang à répétition avant une échographie, puis rien.
+
+**8b. Quand ça marche, c'est par le poids, pas par la choline.** Les récits de foie gras résolu sur r/keto passent tous par une perte de poids importante (37 lb, 40 lb, 100 lb) et une seconde échographie. Ce sont les seuls récits du corpus avec une mesure avant et après.
+
+**8c. La choline y circule comme un savoir d'initiés**, surtout sur r/MTHFR, par le calculateur de Chris Masterjohn et un protocole d'un utilisateur nommé Tawinn. Les gens y arrivent par leur génotype, pas par leur médecin. Un message (1ccyb5p) : rs7946 TT homozygote, presque végane, lécithine de tournesol à très fortes doses sans aucune réaction, et la question « est-ce parce que je suis si vidée ? ».
+
+**8d. Le décalage à relever.** Ce que les gens trouvent dans leurs rapports génétiques, c'est **rs7946**, et c'est la variante que da Costa 2006 **n'a pas** trouvée associée à l'atteinte d'organe. La variante qui l'est, rs12325817, n'apparaît dans aucun des messages lus. Le savoir populaire et le seul essai humain ne parlent pas du même gène.
+
+**8e. L'autre moitié du corpus dit l'inverse** : des gens qui ne supportent pas la choline (dépression, insomnie, rêves trop vifs) et la réduisent. Un message (1ekp6nx) : « Taking choline bitartrate has improved me to the point of being a solid coping mechanism. Unfortunately it did not heal my liver & I seek the medicine that will. »
+
+---
+
+## 9. Ce que ce relevé change à la page `_rights/choline.md`
+
+**9a.** La phrase à faire avancer était : « The extent to which its epidemic is a choline deficit is not settled ». Elle reste vraie, et on peut maintenant dire **pourquoi** elle n'est pas tranchée, ce qui est beaucoup mieux : parce que l'essai qui la trancherait — choline seule contre placebo, foie gras commun, imagerie — **n'a jamais été publié**, alors qu'il a été enregistré deux fois et abandonné les deux fois (4a). C'est le motif du site : pas « les données sont limitées », mais « voici l'essai qui manque, et voici où il s'est arrêté ».
+
+**9b.** Deuxième ajout possible, à la page ou à une page voisine : les guides. Zéro mention dans l'EASL, une mention dans l'AASLD comme maladie des autres, douze dans le guide de nutrition qui ne recommande rien (6a–6c). Vérifié par lecture.
+
+**9c.** Troisième : la palpation (6d). Elle vaut peut-être une page à elle seule, ou une vidéo.
+
+**9d. À ne pas écrire** : que la choline fait perdre du poids, ni que vider le foie permet de maigrir. Les trois expériences de 5c–5e disent le contraire chez la souris, et la seule donnée humaine longitudinale (1a) va dans l'autre sens.
+
+---
+
+## 10. Ce que je recommande comme suite
+
+**10a.** Lire en texte intégral les trois Buchman (1992, 1995, 2001) et Guerrerio 2012. Ce sont les quatre articles sur lesquels repose tout le poids de la thèse, et je ne les ai qu'au résumé. Ils ne sont pas en accès libre (demande en 11).
+
+**10b.** Creuser O'Dwyer 2020 (4f) : le foie gras qui prend moins bien la choline. Si ça vaut chez l'humain, c'est le seul mécanisme connu qui expliquerait à la fois pourquoi des doses ordinaires ne font rien et pourquoi certaines personnes auraient besoin de « doses massives en continu », pour reprendre les mots de Perig. Chercher ce qui a été publié depuis sur CTL1 (SLC44A1) dans le foie humain.
+
+**10c.** Chercher la dépense énergétique. C'est le fil qui relie Jacobs, Wu et Heianza, et personne ne l'a tiré chez l'humain. Question précise : existe-t-il une mesure de calorimétrie indirecte, chez l'humain, en fonction de l'apport ou du statut en choline ?
+
+**10d.** Ne pas ouvrir une page sur « choline et poids » maintenant. La matière solide est ailleurs : ce qu'on ne propose pas à quelqu'un qui a un foie gras, et l'essai qui n'a jamais été fait.
+
+---
+
+## 11. Documents qui manquent (demandés à Perig)
+
+**11a.** Buchman 1995, *Hepatology* 22:1399-1403, PMID 7590654 (pas de DOI retrouvé). La stéatose qui disparaît et qui revient.
+
+**11b.** Buchman 2001, doi:10.1177/0148607101025005260. L'essai contrôlé en parentérale.
+
+**11c.** Buchman 1992, *Gastroenterology* 102:1363-1370, PMID 1551541. Lécithine contre placebo.
+
+**11d.** Guerrerio 2012, doi:10.3945/ajcn.111.020156 (PMC3302364 existe mais n'est pas servi depuis cette session).
+
+**11e.** Taesuwan 2025, doi:10.1016/j.maturitas.2024.108150. La contradiction de 7c mérite d'être lue en entier avant d'être citée.
+
+**11f.** La valeur de la limite supérieure (3,5 g/j) et ce sur quoi elle est fixée : le chapitre choline des *Dietary Reference Intakes* de 1998, ou la fiche de l'ODS. Je ne peux joindre ni l'un ni l'autre d'ici (0d).
+
+**11g.** Abdelmalek 2009, doi:10.1002/hep.23239, s'il l'a : l'essai bétaïne qui échoue sur la stéatose est utile en entier, et il porte une erratum.
