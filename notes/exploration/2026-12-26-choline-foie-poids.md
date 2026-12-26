@@ -182,3 +182,71 @@ Corpus Reddit, recherche par le sens, subs Choline, MTHFR, Supplements, Biohacke
 **11f.** La valeur de la limite supérieure (3,5 g/j) et ce sur quoi elle est fixée : le chapitre choline des *Dietary Reference Intakes* de 1998, ou la fiche de l'ODS. Je ne peux joindre ni l'un ni l'autre d'ici (0d).
 
 **11g.** Abdelmalek 2009, doi:10.1002/hep.23239, s'il l'a : l'essai bétaïne qui échoue sur la stéatose est utile en entier, et il porte une erratum.
+
+**11h.** Andersen 1991, doi:10.1016/0168-8278(91)90942-5. Le plus important de la liste depuis la section 12.
+
+**11i.** Browning 2012, doi:10.1194/jlr.P020867 (PMC3276482 existe mais n'est pas servi depuis cette session).
+
+**11j.** Arner 2011, doi:10.1038/nature10426, et Arner 2019, doi:10.1038/s41591-019-0565-5.
+
+---
+
+# Deuxième partie — Perdre du poids est un transport, pas une soustraction
+
+*Ajout du même jour, après échange avec Perig. Il a reconnu dans le point 6 de ma réponse « le début de quelque chose ». Ce qui suit essaie de nommer cette chose, et de dire ce qui la ferait tomber.*
+
+## 12. La formulation
+
+**12a.** La graisse ne disparaît pas là où elle est. Elle sort de l'adipocyte, circule, traverse le foie, est réemballée, redistribuée, et finalement oxydée dans un autre tissu. **Perdre du poids est un déplacement de matière**, en plusieurs étapes, et chaque étape a des exigences matérielles propres.
+
+**12b.** La médecine du poids est écrite en **arithmétique** : ce qui entre moins ce qui sort. Elle n'a pas de case pour la **capacité de transport**. On compte le stock et on ne compte jamais la logistique. Quand quelqu'un ne perd pas, on relit l'arithmétique à voix plus forte.
+
+**12c.** Conséquence, et c'est la phrase à tenir : **un excès peut être un manque de la capacité à l'évacuer.** L'excès et la carence ne sont pas deux états opposés ; ce sont parfois le même état vu par les deux bouts. C'est la même opération de pensée que `2026-12-26-oxydation-comme-manque.md` (une oxydation qui déborde est une carence de la défense) appliquée à la masse grasse. Et c'est l'autre moitié de `2026-12-21-exces-qui-contrecarrent.md` : là, l'excès bloquait l'intervention ; ici, l'excès **est** le manque.
+
+## 13. Ce qui appuie, article par article
+
+**13a. Le transport a un coût, mesuré à la biopsie, et il suit la vitesse.** Andersen 1991 (doi:10.1016/0168-8278(91)90942-5, **résumé**) : 41 personnes obèses morbides, biopsie du foie avant et après, perte médiane de 34 kg sous régime très basses calories. La stéatose s'améliore (p < 0,001). Mais **24 % développent une inflammation portale** (p = 0,039) ou une fibrose portale (p = 0,063). Et ceux qui font la fibrose sont ceux qui avaient **le plus de graisse au départ** (p = 0,029), ceux dont la graisse **a le plus baissé** (p = 0,014), et **ceux qui ont maigri le plus vite** (p = 0,026). Conclusion des auteurs : les personnes dont le foie est très gras « are at risk of developing portal inflammation and fibrosis when undergoing very fast dietary weight reductions ».
+**Ce que ça dit** : ce n'est pas d'avoir un foie gras qui abîme le foie, c'est de le vider. Le dommage suit la quantité transportée et le débit. Publié en 1991, jamais devenu une question de nutrition.
+
+**13b. Mobiliser remplit le foie, et pas chez tout le monde au même endroit.** Browning 2012 (doi:10.1194/jlr.P020867, **résumé**) : 48 heures de jeûne, spectroscopie, personnes en bonne santé. Les triglycérides s'accumulent **dans le foie chez les hommes** et **dans les muscles chez les femmes**. Les auteurs l'attribuent aux concentrations d'acides gras plasmatiques et ne parlent pas de choline.
+**Précaution** : ne pas en faire un argument choline. Simplement noter que la dimorphie tombe du même côté que le besoin en choline (77 % des hommes et 80 % des femmes ménopausées atteints chez Fischer, contre 44 % des femmes non ménopausées), et que personne n'a mis les deux côte à côte.
+
+**13c. Un foie qui se vide n'est pas un foie apaisé.** Chez Lim 2011 (**texte intégral**, déjà relevé dans `2026-12-21`), l'ALAT **monte** la première semaine (46 → 61 U/L) pendant que la graisse du foie baisse de 30 %. Le signe du transit, pas du dommage installé — ou les deux, on ne peut pas trancher sur une seule valeur.
+
+**13d. Le débit de sortie existe, il se mesure, et il est bas chez les obèses.** Arner 2011 (doi:10.1038/nature10426, **résumé**), datation au carbone 14 des essais nucléaires dans les triglycérides adipeux : pendant les dix ans de vie moyenne d'un adipocyte, **les triglycérides sont renouvelés six fois**. L'âge du lipide est **indépendant de la taille de l'adipocyte**, stable à tous les âges adultes, identique chez les hommes et les femmes. **Dans l'obésité, le taux de retrait des triglycérides (lipolyse puis oxydation) est diminué** et la quantité stockée chaque année augmentée. Le retrait est corrélé à la capacité lipolytique de l'adipocyte et **inversement corrélé à l'insulinorésistance**.
+
+**13e. Le contenant ne bouge pas.** Spalding 2008 (doi:10.1038/nature06902, **résumé**) : environ **10 % des adipocytes renouvelés par an**, nombre **fixé pendant l'enfance et l'adolescence**, et **inchangé après une perte de poids marquée**.
+
+**13f. Et le débit de sortie ne se répare pas en maigrissant.** Arner 2019 (doi:10.1038/s41591-019-0565-5, **résumé**), suivi jusqu'à 16 ans : le taux de retrait baisse avec l'âge sans ajustement réciproque de l'entrée, d'où la prise de poids. **Une perte de poids importante n'est pas due à un changement du retrait, mais au taux d'entrée.** Et les personnes dont le retrait de départ est bas restent plus volontiers stables après une perte.
+**Ce que ça dit** : la capacité de sortie est une propriété individuelle, lente, mesurable, basse chez les obèses, liée à l'insulinorésistance, **et que le régime ne corrige pas**. C'est une capacité de transport, publiée dans *Nature*, traitée comme une curiosité physiologique. Dans ces trois résumés, **aucun nutriment n'est nommé**.
+
+## 14. Les deux moitiés du retrait, et pourquoi l'effort demandé est héroïque
+
+**14a.** Arner définit le retrait comme **lipolyse suivie d'oxydation**. Ce sont deux moitiés, et elles n'obéissent pas aux mêmes contraintes.
+
+**14b. La première moitié — le robinet — est hormonale.** L'insuline ouvre l'entrée (elle active la lipoprotéine lipase de l'adipocyte) et ferme la sortie (elle inhibe les lipases intracellulaires, ATGL et lipase hormonosensible). *Précision à garder en tête : la LPL est l'enzyme de l'**entrée**, pas du retrait ; le retrait d'Arner passe par l'ATGL et la HSL.* C'est le verrou que décrit le discours insulinocentré. [Je ne peux pas vérifier d'ici la formulation exacte de Bikman : le web général n'est pas joignable depuis une session cloud.]
+
+**14c. La seconde moitié — la combustion et l'évacuation — est matérielle.** Oxyder un acide gras demande son entrée dans la mitochondrie, une chaîne respiratoire qui fonctionne, et des cofacteurs. Exporter le gras hors du foie demande de la phosphatidylcholine. Rien de tout cela n'est réglé par l'insuline.
+
+**14d. D'où l'hypothèse, et c'est une conjecture, pas un résultat** : quand la seconde moitié est faible, il faut forcer la première jusqu'à l'extrême pour obtenir un flux. **L'héroïsme exigé par un protocole est la mesure de ce qui manque ailleurs.** Faire descendre l'insuline très bas et très longtemps, c'est compenser une capacité d'évacuation basse en poussant le robinet au maximum. Si la seconde moitié était réparée, le même flux demanderait moins d'héroïsme.
+
+**14e.** Cette hypothèse a l'avantage d'expliquer trois choses d'un coup : pourquoi les protocoles qui marchent sont tous extrêmes ; pourquoi ils ne tiennent pas dans la durée ; et pourquoi Arner trouve que le retrait ne s'améliore pas en maigrissant — on n'a jamais traité la seconde moitié, on a seulement forcé la première.
+
+## 15. Ce qui ferait tomber tout ça
+
+**15a.** Si le dommage hépatique d'Andersen s'explique entièrement par le **débit** d'acides gras arrivant au foie, indépendamment de toute capacité matérielle d'export, alors il n'y a pas de « logistique », seulement un robinet trop ouvert, et la choline n'a rien à y faire.
+
+**15b.** Si le retrait bas d'Arner est **entièrement** la conséquence de l'insulinorésistance (il y est inversement corrélé), alors la capacité de transport n'est pas une propriété séparée : c'est l'insuline sous un autre nom, et le modèle insulinocentré suffit.
+
+**15c.** Si l'oxydation des acides gras n'est jamais limitée par ses cofacteurs chez une personne qui mange, alors la seconde moitié n'est pas un goulot et 14d est faux. **C'est le point le plus faible de l'édifice, et c'est celui à attaquer en premier** : existe-t-il une seule démonstration humaine d'une oxydation des graisses limitée par un nutriment ?
+
+**15d.** Garde-fou de méthode : rien de ce qui précède n'a été mesuré **ensemble** chez les mêmes personnes. Je relie des résultats qui viennent de six équipes, de 1991 à 2019, dont aucune ne cherchait ce que nous cherchons. C'est une hypothèse de travail, pas une synthèse de la littérature.
+
+## 16. Ce qu'il faudrait mesurer
+
+**16a.** Chez des personnes en restriction calorique : graisse hépatique, transaminases **et** statut en choline, en même temps. Est-ce que ceux dont le foie ne se vide pas sont ceux qui en manquent ?
+
+**16b.** Le taux de retrait lipidique d'Arner, mis en face du statut nutritionnel. La méthode existe et elle est fine. Personne ne l'a jamais croisée avec un seul nutriment.
+
+**16c.** La question de 15c, en recherche bibliographique : l'oxydation des acides gras limitée par un cofacteur chez l'humain. C'est la prochaine étape que je recommande, avant toute autre.
+
