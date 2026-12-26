@@ -36,11 +36,13 @@ The last trial that tried to get it to its destination dates from 2003.
 
 In every cell there is a furnace — the mitochondrion — and in front of the furnace a worker with a shovel.
 
-The coal is fat. But coal is not carried by hand: it arrives in buckets, and the buckets do not pass through the door. Those buckets are coenzyme A. There is a fixed number of them inside the furnace, and none can leave. So the worker takes the coal from the bucket outside, passes the door, and tips it into a bucket inside. **This is why carnitine exists**: a long-chain fatty acid does not cross the inner mitochondrial membrane on its own.
+The coal is fat. But coal is not carried bare-handed: each piece arrives hooked to a bucket. There are buckets on both sides of the door, and none of them goes through — those outside stay outside, those inside stay inside, and those inside are fixed in number. Those buckets are coenzyme A.
 
-And there is the second motion, the one almost always forgotten. When the fire does not consume everything, the buckets inside stay occupied by half-burnt pieces. Then nothing moves — not for want of coal, but for want of free buckets. The worker takes those pieces back out so the buckets can be used again. This is what Robert Noland and colleagues describe as carnitine's role as an acyl group acceptor: it also serves to **export excess carbons** out of the mitochondrion.{% include cite.html id="noland-2009" ex="abstract" %}
+So the worker unhooks the piece from the outside bucket, loads it **onto the shovel**, passes the door, and hooks it to a bucket inside. **That shovel is carnitine.** This is why it exists: a long-chain fatty acid does not cross the inner mitochondrial membrane on its own, and its bucket crosses no better.
 
-Here is what is never said: **the worker goes back out with the shovel**. It does not come back empty, and it does not come back. What leaves the furnace is an acylcarnitine; it passes into the blood, is filtered by the kidney, and goes out in the urine. Every shovelful of ash costs a shovel.
+And there is the second motion, the one almost always forgotten. When the fire does not consume everything, the buckets inside stay occupied by half-burnt pieces. Then nothing moves — not for want of coal, but for want of free buckets. The worker takes those pieces back onto the shovel and carries them out. This is what Robert Noland and colleagues describe as carnitine's role as an acyl group acceptor: it also serves to **export excess carbons** out of the mitochondrion.{% include cite.html id="noland-2009" ex="abstract" %}
+
+Here is what is never said: **the shovel leaves with the piece.** It goes out loaded, and it does not come back. What leaves the furnace is an acylcarnitine; it passes into the blood, is filtered by the kidney, and goes out in the urine. Every shovelful of ash costs a shovel.
 
 Two cautions, so the image does not mislead. The shovel burns nothing: it carries. Giving carnitine to a dead fire does not light it. And "ash" is a convenience: what comes back out is half-consumed fuel, not inert waste.
 

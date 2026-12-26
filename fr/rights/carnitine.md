@@ -35,11 +35,13 @@ Le dernier essai qui a cherché à la faire arriver à destination date de 2003.
 
 Dans chaque cellule il y a un fourneau — la mitochondrie — et devant le fourneau un ouvrier avec une pelle.
 
-Le charbon, c'est le gras. Mais le charbon ne se porte pas à la main : il arrive dans des seaux, et les seaux ne franchissent pas la porte. Ces seaux sont le coenzyme A. Il y en a un nombre fixe à l'intérieur du fourneau, et aucun ne peut en sortir. L'ouvrier prend donc le charbon dans le seau du dehors, passe la porte, et le verse dans un seau du dedans. **C'est pour cela que la carnitine existe** : un acide gras à longue chaîne ne franchit pas seul la membrane interne de la mitochondrie.
+Le charbon, c'est le gras. Mais le charbon ne se porte pas à mains nues : chaque morceau arrive accroché à un seau. Il y a des seaux des deux côtés de la porte, et aucun ne la franchit — ceux du dehors restent dehors, ceux du dedans restent dedans, et ceux du dedans sont en nombre fixe. Ces seaux sont le coenzyme A.
 
-Et il y a le second geste, que l'on oublie presque toujours. Quand le feu n'avale pas tout, les seaux du dedans restent occupés par des morceaux à demi brûlés. Alors plus rien n'avance — non pas faute de charbon, mais faute de seaux libres. L'ouvrier ressort ces morceaux pour rendre les seaux. C'est ce que Robert Noland et ses collègues décrivent comme la fonction d'accepteur de groupes acyle : la carnitine sert aussi à **exporter l'excès de carbones** hors de la mitochondrie.{% include cite.html id="noland-2009" ex="abstract" %}
+L'ouvrier décroche donc le morceau du seau extérieur, le charge **sur sa pelle**, passe la porte, et l'accroche à un seau intérieur. **Cette pelle, c'est la carnitine.** C'est pour cela qu'elle existe : un acide gras à longue chaîne ne franchit pas seul la membrane interne de la mitochondrie, et son seau ne la franchit pas davantage.
 
-Voilà ce qu'on ne dit jamais : **l'ouvrier ressort avec sa pelle**. Elle ne revient pas vide, et elle ne revient pas. Ce qui sort du fourneau est une acylcarnitine ; elle passe dans le sang, est filtrée par le rein, et s'en va dans l'urine. Chaque pelletée de cendre coûte une pelle.
+Et il y a le second geste, que l'on oublie presque toujours. Quand le feu n'avale pas tout, les seaux du dedans restent occupés par des morceaux à demi brûlés. Alors plus rien n'avance — non pas faute de charbon, mais faute de seaux libres. L'ouvrier reprend ces morceaux sur sa pelle et les ressort. C'est ce que Robert Noland et ses collègues décrivent comme la fonction d'accepteur de groupes acyle : la carnitine sert aussi à **exporter l'excès de carbones** hors de la mitochondrie.{% include cite.html id="noland-2009" ex="abstract" %}
+
+Voilà ce qu'on ne dit jamais : **la pelle part avec le morceau.** Elle sort chargée, et elle ne revient pas. Ce qui quitte le fourneau est une acylcarnitine ; elle passe dans le sang, est filtrée par le rein, et s'en va dans l'urine. Chaque pelletée de cendre coûte une pelle.
 
 Deux précisions, pour que l'image ne trompe pas. La pelle ne brûle rien : elle transporte. Donner de la carnitine à un fourneau éteint ne l'allume pas. Et « cendres » est une facilité : ce qui ressort est du combustible à demi consommé, pas un déchet inerte.
 
