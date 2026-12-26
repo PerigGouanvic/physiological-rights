@@ -42,7 +42,7 @@ https://zoe.com/learn/tim-spectors-7-health-habits-for-2026
 
 **3.1b.** Même virage sur l'acide folique : « I would've said folic acid, that's a waste of time » [relu]. Ce qui a changé son avis : une prise de sang qui a montré ses propres taux bas, et des essais sur la mémoire. Or l'un des plus connus date de 2007 (FACIT, doi:10.1016/s0140-6736(07)60109-3).
 
-**3.1c.** C'est le cas le plus instructif. Vingt ans de certitude publique ont cédé devant **une analyse**, celle que le double verrou refuse aux autres. À son crédit, la correction est publique, dans le titre d'un épisode. ZOE vend son propre complément, Daily30.
+**3.1c.** C'est le cas le plus instructif. Pour la vitamine D, ce sont des études qui l'ont fait bouger, et Spector reste opposé aux comprimés. Pour le folate, il a fallu aussi **une analyse de sang**, celle que le double verrou refuse aux autres. À son crédit, la correction est publique, dans le titre d'un épisode. ZOE vend son propre complément, Daily30.
 
 **3.1d.** Spector a raison sur les fractures chez les gens qui ne manquent pas de vitamine D (VITAL, doi:10.1056/nejmoa2202106).
 
