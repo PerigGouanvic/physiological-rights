@@ -65,6 +65,23 @@ Lu pour cette note : les pages `physiological-rights`, `beyond-right-to-food`, `
 
 **5c.** Piste de Claude, contraire à la cible actuelle de la fiche (1c) : ce qui est dû se mesure à la fonction qui défaille chez cette personne, pas au taux de la jeunesse.
 
+## 5bis. Réponse de Perig : la bonne comparaison
+
+**5bis-a.** Perig, le même jour : la question est souvent faussée par la moquerie (« tu veux remettre une hormone de jeune dans un vieux corps »). « La comparaison n'a pas à se faire entre moi jeune et moi vieux, mais entre moi vieux et toi vieux. » Le paragraphe 5b, écrit par Claude, reprenait le cadrage de la moquerie.
+
+**5bis-b.** Des études ont comparé des hommes âgés entre eux (résumés lus).
+- Chez 325 hommes de 40 ans et plus qui se disent en très bonne ou excellente santé, la testostérone ne varie pas avec l'âge (P = 0,76). Elle est plus basse avec l'obésité et chez les anciens fumeurs (Sartorius 2012, doi:10.1111/j.1365-2265.2012.04432.x).
+- La limite inférieure de la testostérone totale est presque la même chez les hommes en bonne santé de 20-29 ans (11,7 nmol/L) et de 60-74 ans (11,2). La testostérone libre et la biodisponible sont plus basses chez les plus âgés (Frost 2013, doi:10.1111/cen.12042).
+- Travison 2007 (doi:10.1210/jc.2006-1859) : baisse nette liée à l'âge seul, mais une prise de 4 à 5 points d'IMC ou la perte de la personne avec qui on vit s'accompagne d'une baisse comparable à celle d'environ dix ans.
+
+**5bis-c.** Chez les femmes, la ménopause fait baisser l'hormone chez toutes, et pourtant elles diffèrent entre elles. À 65 ans et plus, sans œstrogènes prescrits, celles dont l'estradiol est indétectable (< 5 pg/mL) ont 2,5 fois le risque de fracture de la hanche et des vertèbres de celles chez qui il se mesure encore (Cummings 1998, doi:10.1056/nejm199809103391104).
+
+**5bis-d. Le piège inverse.** « Toi vieux » ne peut pas être la moyenne des vieux. Une norme par tranche d'âge mélange les malades et les bien portants, et déclare normal ce que beaucoup ont perdu. La comparaison se fait avec les personnes du même âge chez qui la fonction tient.
+
+**5bis-e. Ce que ça change.** La question n'est plus « l'âge est-il un manque ? », mais « qu'a cette personne-là, au même âge, que l'autre n'a pas ? ». Elle mène au deuxième degré (3b) : ce qui manque, ou ce qui empêche.
+
+**5bis-f. Limites.** Ces études sont des associations. Sartorius conclut que la baisse viendrait des maladies accumulées *plutôt que* d'un déficit en androgènes : une hormone basse peut être la suite d'une maladie. Dans le cadre du site, les deux ne s'excluent pas. Se dire en bonne santé est aussi une façon de sélectionner. Et la comparaison entre pairs ne montre rien quand presque tout le monde manque de la même chose : pour la vitamine D ou le magnésium, il faut garder le critère de la fonction.
+
 ## 6. La fiche des hormones
 
 **6a.** Proposition : ne pas la rafistoler ni la retirer avant d'avoir écrit les fondements.
