@@ -24,6 +24,16 @@ Remplace l'ouverture, « Ce qui les distingue », « L'argument de la justiciabi
 
 **[9] Un droit qu'on peut défendre.** Aucun État ne peut garantir la santé, l'Observation générale no 14 le dit, et les droits physiologiques ne le demandent pas. Ils demandent qu'on cherche ce qui manque, par un test capable de le voir ou, à défaut, par les signes et la réponse, qu'on le donne, et qu'on vérifie que la fonction est revenue. Refuser de chercher, refuser de donner ou ne pas vérifier sont des manquements qu'on peut constater et imputer.
 
+## [8], version 2 (26 décembre 2026)
+
+Perig : [8] « me semble pas assez bien travaillé ». Matière : `notes/exploration/2026-12-26-etats-neuraux-comportementaux.md`, section 9.
+
+**[8a] Comment un manque se voit.** Un corps qui manque cherche un autre équilibre, et ce qu'on appelle un symptôme est parfois ce qu'il a trouvé. Des neurologues décrivent ainsi la migraine : une réponse du cerveau quand l'énergie lui manque ou que l'oxydation le déborde, et la crise elle-même aiderait à rétablir l'équilibre.
+
+**[8b]** D'autres signes se lisent presque comme un instrument. Un bébé anémié par manque de fer cligne moins souvent des yeux, et le rythme remonte quand on lui donne du fer. Le réflexe de la cheville se relâche plus lentement quand l'hormone thyroïdienne manque. Une seule dose de thiamine peut rendre en un jour leur mouvement à des yeux paralysés.
+
+**[8c]** La plupart disent seulement quelle fonction est en peine. Une femme enceinte qui ne voit plus la nuit manque peut-être de vitamine A, mais il lui faut aussi du fer et de la riboflavine pour s'en servir. On part de la fonction, et on cherche tout ce dont elle a besoin.
+
 ## Ce que cette version change sur le fond
 
 - « Obligation de résultat » devient : chercher, donner, vérifier ([9]). À trancher par Perig. Si oui, à reprendre dans la figure et dans `inadequacy-of-right-to-health`.

@@ -51,3 +51,27 @@ Fatigue, repli, perte d'intérêt pendant une infection : les cytokines agissent
 ## 8. Ouvert
 
 Croiser Chvostek et magnésium dans l'enquête américaine ; retrouver l'étude sur la glace ; lire Kinsman et Hood ; chercher Shils 1969 (doi:10.1097/00005792-196901000-00003), sans résumé.
+
+## 9. Deuxième tour (même jour)
+
+Perig a trouvé la première moisson trop mince et pensait devoir laisser la piste. Elle était mince parce que Claude n'avait cherché que des signes qu'il connaissait déjà. Second tour plus large, toujours au résumé.
+
+**9a. La migraine, le cas qui dit la thèse.** Gross et ses collègues (2019, doi:10.1038/s41582-019-0255-4) la décrivent comme une réponse adaptative conservée, quand la réserve d'énergie du cerveau ne suit plus le travail demandé. Elle répondrait à un manque d'énergie cérébrale ou à une oxydation qui dépasse la capacité antioxydante, et la crise elle-même aiderait à rétablir l'équilibre. Borkum (2016, doi:10.1111/head.12725) : presque tous les déclencheurs courants peuvent produire de l'oxydation dans le cerveau. Le site a déjà la riboflavine (Schoenen 1998), la coenzyme Q10 (Sándor 2005) et le magnésium. C'est une hypothèse défendue dans des revues, pas un fait établi. Elle relie l'oxydation, l'énergie, le système nerveux et l'adaptation.
+
+**9b. Clignement des yeux et fer.** Bébés de 9-10 mois anémiés par manque de fer : 4,0 clignements par minute contre 5,3, et 2,1 de plus après trois mois de fer. Le clignement renseigne sur la dopamine. Rien chez les bébés qui manquent de fer sans anémie (61 bébés ; Lozoff 2010, doi:10.3945/jn.110.120964).
+
+**9c. Réflexe de la cheville et thyroïde.** Le relâchement est plus lent dans l'hypothyroïdie : 405 et 423 ms (hommes, femmes) contre 279 et 320 chez les témoins (Khurana 1990, PMID 2391297). Dans l'hypothermie, il a donné le bon statut thyroïdien chez 14 personnes sur 18 (Maclean 1973, doi:10.1136/bmj.2.5858.87). Une lecture de l'effet de l'hormone sur les tissus, là où la TSH lit l'hypophyse : à mettre dans la fiche des hormones.
+
+**9d. Spasmes du sanglot et fer.** De jeunes enfants retiennent leur souffle, parfois jusqu'à perdre connaissance. Après trois mois de fer, plus de spasmes chez 96 % des anémiés et 74 % des non-anémiés (100 enfants, sans placebo, et ces spasmes passent souvent avec l'âge ; Arslan 2021, doi:10.1111/ped.14685).
+
+**9e. Yeux et thiamine.** Paralysie des yeux et perte de vision levées en 24 heures par une seule dose de thiamine (un cas ; Longmuir 2007, doi:10.1080/08820530601182733).
+
+**9f. Voir la nuit.** Signe classique du manque de vitamine A. Chez des femmes enceintes du Népal qui manquaient aussi de fer, la vitamine A a mieux agi avec du fer et de la riboflavine (Graham 2007, doi:10.1093/ajcn/85.5.1375). Une fonction, trois nutriments : voilà pourquoi le lien n'est pas univoque.
+
+**9g. Aussi.** Pieds brûlants et riboflavine (un cas, Lai 1970, doi:10.1136/bmj.2.5702.151 ; Gopalan 1946, titre seulement). Envie de terre, d'amidon ou de glace : 2,35 fois plus d'anémie, zinc plus bas (Miao 2015, doi:10.1002/ajhb.22598). Convulsions fébriles et anémie par manque de fer (rapport de cotes 1,98 ; Kwak 2017, doi:10.1016/j.seizure.2017.09.009). Nystagmus dans le manque sévère de magnésium (cas ; Polanco 2024, doi:10.5334/tohm.910). Akathisie sous antipsychotiques et fer plus bas (études de faible qualité ; Schoretsanitis 2020, doi:10.1016/j.euroneuro.2020.04.001).
+
+**9h. Fausse piste utile.** Les crampes nocturnes passent pour un manque de magnésium. Chez des personnes âgées, le magnésium n'a pas fait mieux que le placebo (Kuusipalo 2026, doi:10.1186/s13063-025-09370-z). L'essai donne du magnésium, il ne dit pas qui en manquait.
+
+**9i. Témoignages (r/B12_Deficiency, pistes et non preuves).** Plusieurs personnes disent se souvenir de nouveau de leurs rêves en traitant un manque de B12 (https://reddit.com/r/B12_Deficiency/comments/121hf0r/ et https://reddit.com/r/B12_Deficiency/comments/1b6x4qo/_/kth4dqz/). Une autre dit que ses tressaillements sont venus pendant la guérison (https://reddit.com/r/B12_Deficiency/comments/1exo7ct/_/ljjxs84/). Un signe peut donc accompagner la réparation, comme une excrétion urinaire élevée.
+
+**9j. Rien de cela n'est sur le site**, sauf la migraine et les nutriments. Matière pour une page à part : ce que le corps fait quand il manque (oxydation, hormones, nerfs, comportement).
