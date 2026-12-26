@@ -356,3 +356,83 @@ Corpus Reddit, recherche par le sens, subs Choline, MTHFR, Supplements, Biohacke
 **24b.** À lire en entier avant d'écrire : Stephens 2013 (PMC3784205) et Wall 2011 (PMC3060373), tous deux en accès PMC.
 
 **24c.** À vérifier : combien, parmi les 37 essais de Talenezhad, donnaient la carnitine avec une charge glucidique suffisante. Prédiction : aucun.
+
+---
+
+# Cinquième partie — Ce qui est élevé dans le sang est ce qui n'est pas entré
+
+## 25. Le renversement
+
+**25a. Dans la stéatose, la carnitine plasmatique est haute, pas basse.** Ma 2024 (doi:10.1017/S0007114524000631, **résumé**), 150 paires cas-témoins : L-carnitine plasmatique au tertile supérieur, **OR 1,79** pour la NAFLD ; TMAO, **OR 2,02** ; 14,7 % de l'excès de risque lié à la carnitine est médié par le TMAO. Kalhan 2011 (doi:10.1016/j.metabol.2010.03.006, **résumé**) va dans le même sens : carnitine libre, butyrylcarnitine et méthylbutyrylcarnitine **plus élevées** dans la NASH.
+
+**25b. Et pourtant la carnitine est basse chez la personne obèse.** Celik 2017 (doi:10.1080/01443615.2016.1264375, **résumé**) l'ouvre comme un acquis de la discipline : « it is well-known that plasma L-carnitine concentrations are significantly decreased in obese individuals » ; dans leur série, l'écart attribué au SOPK **disparaît** après ajustement sur l'obésité.
+
+**25c. Les deux ne se contredisent que si l'on croit que le sang mesure le stock.** Il mesure le transit. **Ce qui est élevé dans le plasma est ce qui n'est pas entré.** La carnitine qui n'atteint pas le muscle, faute du seuil d'insuline de 21b, reste dans le plasma, est filtrée, et s'en va. Plasma haut et tissu vide sont le même fait vu à deux endroits.
+
+**25d. La choline obéit à la même règle.** Post 2025 (doi:10.3390/ijms262110525, **résumé**), cohorte PREVEND, 4771 personnes : la choline plasmatique monte avec la TSH, et l'association est **plus forte chez les participants à indice de foie gras élevé** (β 0,08 contre 0,04). Heianza 2018 : dans POUNDS Lost, c'est la **hausse** de la choline plasmatique à six mois qui prédit l'échec de la perte de poids (OR 2,35). O'Dwyer 2020 donne le mécanisme : dans un foie gras, CTL1 est moins traduit, l'entrée de la choline dans l'hépatocyte baisse.
+
+**25e. Conséquence pour le TMAO, et elle est lourde.** Le TMAO n'est pas la preuve que la choline ou la carnitine nuisent : c'est la fraction qui n'a été ni absorbée ni utilisée, laissée au microbiote. **Un marqueur de non-usage lu comme un marqueur de nocivité.** Toute la lecture cardiovasculaire de la choline repose sur cette inversion possible.
+
+**25f. Appui indirect : la bétaïne.** Chen 2016 (doi:10.1038/srep19076) et Ma 2024 la trouvent **protectrice** (OR 0,50 chez Ma). La bétaïne est le produit de la choline. Bétaïne basse pendant que choline et TMAO montent est la signature d'une conversion qui ne se fait pas. **Prudence** : les deux volets de Chen 2016 se contredisent sur le ratio bétaïne/choline, et Chen ne trouve aucune association choline-NAFLD.
+
+**25g. La mesure qui trancherait, et qui n'existe pas.** Doser la carnitine **musculaire par biopsie** chez des personnes obèses à carnitine plasmatique élevée. Si elle est haute aussi, il n'y a pas de tissu vide, pas de goulot d'entrée, et 25c s'effondre. Aucune étude trouvée.
+
+## 26. Maigrir exporte la carnitine — c'est mesuré
+
+**26a.** Schooneman 2016 (doi:10.1016/j.abb.2016.07.013, **résumé**) : soixante personnes obèses, douze semaines d'intervention de perte de poids (régime seul, régime et exercice, régime et médicament). **« Despite amelioration of HOMA-IR, plasma acylcarnitines levels increased during weight loss. »** Les acylcarnitines corrèlent fortement avec les acides gras non estérifiés, au départ comme pendant l'intervention (p < 0,001), et avec aucun paramètre glycémique.
+
+**26b. Ce que les auteurs en concluent** : que le rôle des acylcarnitines dans l'insulinorésistance est à remettre en question. Ils cherchaient un marqueur de résistance à l'insuline ; ils trouvent un marqueur de flux de mobilisation, et le traitent comme une hypothèse déçue.
+
+**26c. Ce que ça dit pour ce chantier.** Les acylcarnitines plasmatiques sont filtrées par le rein. Ce qui monte dans le sang pendant une perte de poids repart en partie dans l'urine. **Mobiliser du gras exporte de la carnitine conjuguée hors du corps.** La donnée est publiée depuis 2016 ; elle n'a jamais été lue comme une perte de capital.
+
+## 27. L'analogie du fourneau, rendue exacte
+
+*Perig explique depuis des années le double rôle de la carnitine par l'ouvrier, sa pelle, le charbon et les cendres. L'analogie est juste et il lui manque une pièce — celle qui la rend à la fois correcte et beaucoup plus grave.*
+
+**27a. Le fourneau** est la mitochondrie. **Le charbon**, les acides gras à longue chaîne.
+
+**27b. Les seaux sont le coenzyme A**, et ils changent tout. Un acide gras ne circule jamais nu : il est toujours attaché à un CoA. Le CoA mitochondrial existe en quantité fixe et **ne traverse pas la membrane interne**. Il n'y a qu'un nombre donné de seaux dans le fourneau, et aucun ne peut en sortir. [Biochimie établie ; pas d'article lu à l'appui dans cette session.]
+
+**27c. La pelle est la carnitine**, et c'est pour cela qu'elle existe : elle prend le charbon du seau extérieur, franchit la porte que le seau ne peut pas franchir, et le redépose dans un seau intérieur. CPT1, translocase, CPT2.
+
+**27d. Le second usage, celui que Perig explique depuis toujours.** Quand le feu n'avale pas tout, les seaux intérieurs restent occupés par des morceaux à demi brûlés, et plus rien ne tourne — faute de seaux libres, pas faute de charbon. La pelle ressort ces morceaux pour rendre les seaux. C'est la carnitine acétyltransférase et l'export des acylcarnitines ; c'est ce que Noland 2009 décrit comme l'export de l'excès de carbones.
+
+**27e. La correction, et c'est elle qui fait l'histoire : la pelle sort avec le morceau.** Elle ne revient pas vide. Ce qui sort est une acylcarnitine ; elle passe dans le sang, est filtrée par le rein, et s'en va dans l'urine. **Chaque pelletée de cendre coûte une pelle.**
+
+**27f. Le rein est le portier** qui ramasse les pelles à la sortie et les rapporte : plus de 90 % de la carnitine filtrée est réabsorbée par OCTN2. **La choline et la vitamine C le rendent plus vigilant** (18a, 18b, 23a). Sans lui, chaque cendre évacuée est une pelle perdue pour de bon.
+
+**27g. Et donc le cercle.** Plus le feu brûle mal, plus on sort de morceaux à demi brûlés, plus on perd de pelles. Et c'est **au moment où l'on jette le plus de charbon dans le feu**, c'est-à-dire pendant la perte de poids, que la perte de pelles est la plus forte — 26a le mesure. Pendant ce temps, l'unique voie connue pour en refaire entrer exige une insuline haute (21b), c'est-à-dire exactement ce qu'on interdit à qui maigrit.
+
+**27h. Ce que l'analogie ne doit pas laisser croire.** La pelle ne brûle rien : elle transporte. Donner de la carnitine à un fourneau éteint ne l'allume pas. Et « cendres » est une facilité : ce qui ressort est du combustible à demi consommé, pas un déchet inerte.
+
+## 28. La poignée commune
+
+**28a.** La choline et la carnitine portent le même groupe : un **ammonium quaternaire triméthylé**, chargé positivement quel que soit le pH. La bétaïne aussi. C'est la **poignée** : ce par quoi les transporteurs de la famille SLC22 les saisissent.
+
+**28b. La poignée n'est pas l'outil.** Sur la carnitine, l'acyle ne s'attache pas au quaternaire mais au groupe hydroxyle en position 3 : c'est le **godet**. La choline a la même poignée et pas de godet — elle ne transporte aucun acyle ; elle devient la tête polaire d'un phospholipide. Même prise, outils différents.
+
+**28c. Pourquoi c'est important, et pas seulement joli.** Les deux se croisent au rein parce que le portier reconnaît la poignée. C'est la piste mécanistique encore ouverte pour l'effet de Sachan : la compétition directe sur OCTN2 est exclue, mais une étape de sécrétion partagée par des cations organiques ne l'est pas.
+
+**28d. Et la pointe.** C'est **cette même poignée** que le microbiote arrache pour en faire de la triméthylamine, donc du TMAO. Ce qui permet d'être reconnu et transporté est exactement ce qui, non absorbé, devient le métabolite incriminé. La molécule est accusée par son organe de préhension.
+
+## 29. Glutarylcarnitine : la question de Perig, et ce qu'on peut en dire
+
+**29a. Réponse directe : non, ce n'était pas mentionné.** La glutarylcarnitine n'apparaît nulle part dans les quatre premières parties.
+
+**29b. Ce qui est établi.** L'excrétion urinaire de glutarylcarnitine est l'outil diagnostique de l'acidurie glutarique de type I (Tortorelli 2005, doi:10.1016/j.ymgme.2004.09.016, **résumé**). L'acide glutarique vient du catabolisme de la lysine, de l'hydroxylysine et du tryptophane ; la conjugaison à la carnitine est sa voie d'évacuation. [Voie métabolique établie.]
+
+**29c. L'inférence, et elle n'est pas vérifiée.** Si le flux de glutaryl-CoA augmente — charge protéique, catabolisme, perte de poids rapide —, la conjugaison à la carnitine augmente, et la carnitine part avec. Chez quelqu'un dont l'enzyme est à demi-dose, la marge est plus mince. **Aucune étude trouvée** ne mesure la glutarylcarnitine chez des personnes non atteintes soumises à une charge cataboliquee. C'est une question ouverte et elle est bonne.
+
+**29d. La distinction qu'il faut tenir.** Une excrétion accrue de glutarylcarnitine n'est pas une acidurie glutarique au sens de la maladie. La neurotoxicité de la GA1 tient à un défaut enzymatique profond **et** au piégeage cérébral : Sauer 2006 (doi non relevé, **titre seul**) décrit l'accumulation intracérébrale des acides glutarique et 3-hydroxyglutarique « secondary to limited flux across the blood-brain barrier ». Autrement dit, encore un problème de compartiment : ce qui se forme dans le cerveau n'en sort pas. L'enjeu de 29c n'est donc pas qu'on se donnerait une maladie neurologique ; c'est qu'on **se viderait de sa carnitine**.
+
+## 30. La forme du droit lésé
+
+**30a.** Ce qui manque à la personne en excès de poids n'est pas la carnitine : elle est partout et ne coûte rien. **C'est l'accès à la condition de son utilisation.**
+
+**30b. Quatre choses jouent ensemble.** Le besoin est augmenté (Noland 2009 : les besoins montent sous stress métabolique soutenu). La perte est augmentée (26a). La synthèse est diminuée (Noland, chez le rongeur : expression hépatique des gènes de biosynthèse abaissée). Et **la seule voie de recharge connue exige l'état métabolique qu'on interdit à la personne** (22d).
+
+**30c. La lésion est là.** Le traitement standard aggrave le manque qui l'empêche de fonctionner, et plus la personne réussit à mobiliser, plus elle perd le véhicule dont la mobilisation dépend.
+
+**30d. Et aucun apport de référence ne peut voir ça.** Il n'existe pas d'apport recommandé pour quelqu'un qui perd sa carnitine plus vite qu'il ne la fabrique. Le besoin est ici **créé par la situation et majoré par le traitement** — exactement l'écart entre droit formel et droit effectif, dans sa version la plus nette.
+
+**30e. Et la carnitine n'est même pas reconnue comme vitamine.** Elle a été expulsée du cercle, et « conditionnellement essentielle » devient une formule creuse quand la condition devient celle d'une fraction croissante de l'humanité. C'est l'angle politique de la future fiche.
