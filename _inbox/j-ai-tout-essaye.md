@@ -3,6 +3,7 @@ title: « J'ai tout essayé »
 status: draft
 kind: page prévue, FR et EN (le français est écrit en premier)
 created: 2026-12-26
+video: notes/exploration/video-style/h15-tried-everything/
 revised: 2026-12-26, deuxième version
 replaces: le plan de `_inbox/double-verrou-en-puces.md`, dont l'argument devient une section
 ---

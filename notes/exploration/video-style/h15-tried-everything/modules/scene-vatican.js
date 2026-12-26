@@ -1,0 +1,17 @@
+const { seg, eo, ei, eio, lerp } = kit;
+kit.scene('vatican', {
+  init(kit) { const R = kit.rng(31), L = (a, b, c, d, w = 4) => W.stroke(W.wob(R, a, b, c, d, 1), w), box = (x, y, w, h, sw = 4.5) => '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" stroke-width="' + sw + '" stroke-linejoin="round" style="fill:var(--card);stroke:var(--main)"/>'; let s = '';
+    // dôme
+    s += box(488, 690, 44, 46) + '<path d="M484 690Q510 650 536 690Z" stroke-width="4.5" stroke-linejoin="round" style="fill:var(--card);stroke:var(--main)"/><circle cx="510" cy="654" r="10" style="fill:var(--main)"/>';
+    s += '<path d="M350 930C350 800 430 736 510 736S670 800 670 930Z" stroke-width="5" stroke-linejoin="round" style="fill:var(--card);stroke:var(--main)"/>'; for (const k of [-120, -78, -38, 0, 38, 78, 120]) s += W.stroke('M510 738Q' + (510 + k * 1.05) + ' 790 ' + (510 + k * 1.22) + ' 928', 3); for (let y = 800; y < 928; y += 11) s += '<path d="M' + (590 + (y - 800) * .22) + ' ' + y + 'H' + (636 + (y - 800) * .22) + '" stroke-width="2" style="stroke:var(--main)" opacity=".7"/>';
+    s += box(334, 928, 352, 26); s += box(352, 954, 316, 70); for (let x = 364; x < 640; x += 45) s += '<path d="M' + x + ' 1018V984a11 11 0 0 1 22 0V1018Z" style="fill:var(--main)"/>';
+    // façade
+    s += box(236, 1040, 548, 60) + box(216, 1024, 588, 20); s += '<path d="M190 1100L510 1046L830 1100Z" stroke-width="4.5" stroke-linejoin="round" style="fill:var(--card);stroke:var(--main)"/>'; s += box(180, 1100, 660, 82) + W.txt('COCHRANE', 510, 1160, 58, 'letter-spacing="14"'); s += box(204, 1182, 612, 190);
+    for (const x of [222, 298, 374, 582, 658, 734]) { s += box(x, 1194, 44, 166, 4) + box(x - 8, 1182, 60, 14, 3.5) + box(x - 8, 1358, 60, 14, 3.5); for (const k of [12, 22, 32]) s += L(x + k, 1202, x + k, 1354, 1.8); }
+    s += '<path d="M452 1372V1262a58 58 0 0 1 116 0V1372Z" style="fill:var(--main)"/>'; s += box(160, 1372, 700, 16) + box(130, 1388, 760, 16);
+    const sheet = '<rect x="-34" y="-44" width="68" height="88" stroke-width="3.5" style="fill:var(--card);stroke:var(--main)"/>' + [-24, -10, 4, 18].map(y => '<path d="M-22 ' + y + 'H22" stroke-width="3" style="stroke:var(--main)" opacity=".7"/>').join('');
+    let p = ''; for (let i = 0; i < 10; i++) p += '<g class="va-p">' + sheet + '</g>'; this.D = W.draw(kit, 'vatican', '', W.floor(kit, 1404) + s + p + '<g class="va-r"><rect x="-62" y="-78" width="124" height="156" rx="4" stroke-width="5" style="fill:var(--second);stroke:var(--main)"/><rect x="-50" y="-66" width="100" height="132" fill="none" stroke-width="2" style="stroke:var(--card)"/>' + W.txt('review', 0, 10, 38).replace('fill:var(--main)', 'fill:var(--card)') + '</g>', W.lab(80, 1456, 860, 'it gathers medical trials and publishes the reviews', 48, 'line-height:1.1')); this.p = this.D.q('va-p'); this.r = this.D.q('va-r')[0];
+    this.s = W.say(kit, [['Cochrane is a bit like the Vatican of evidence-based medicine.', .1]]); },
+  render(t) { this.s(t); this.p.forEach((e, i) => { const a = 1 + i * .24, q = seg(t, a, a + 1.3), u = eio(q), L = i % 2 ? 1 : -1; W.at(e, lerp(510 + L * (470 + (i % 3) * 40), 510, u), lerp(1220 - (i % 4) * 90, 1320, u) - Math.sin(u * Math.PI) * 60, L * 24 * (1 - u), lerp(1, .5, ei(q))); e.style.opacity = Math.min(1, q * 5) * (1 - seg(q, .86, 1)); });
+    const o = eo(seg(t, 4.6, 5.5)); W.at(this.r, 510, lerp(1320, 1296, o), 0, lerp(.3, 1.28, o)); this.r.style.opacity = Math.min(1, o * 3); }
+});

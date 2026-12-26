@@ -1,0 +1,10 @@
+window.W ||= {};
+W.BEAT = 60 / 135; W.U = 32 * W.BEAT; // Caunos, « Herzsprung » : 135 temps par minute, phrases de 14,22 s
+W.rays = (kit, id, cx, cy, r0, r1, a0, a1, n, seed = 3) => { const R = kit.rng(seed); let s = ''; for (let i = 0; i < n; i++) { const a = (a0 + (a1 - a0) * i / (n - 1)) * Math.PI / 180, q = i % 2 ? .8 : 1, c = Math.cos(a), k = Math.sin(a), b = r1 * q * (.94 + R() * .1); s += '<path class="' + id + '" pathLength="1" d="' + W.wob(R, cx + c * r0, cy + k * r0, cx + c * b, cy + k * b, 1) + '" fill="none" stroke-linecap="round" stroke-width="' + (i % 2 ? 2.6 : 4.4) + '" style="stroke:var(--light)"/>'; } return s; };
+W.shine = (E, p, T) => E.forEach((e, i) => { W.ink(e, p); if (p > 0) e.style.opacity = Math.min(1, p * 1.6) * (.62 + .38 * Math.sin(T * 1.25 + i * 1.9)); });
+// a hand lens, centred on 0,0
+W.lens = id => '<g class="' + id + '"><path d="M92 92L188 196" stroke-width="30" stroke-linecap="round" style="stroke:var(--main)"/><path d="M118 122L184 192" stroke-width="13" stroke-linecap="round" style="stroke:var(--card)"/><circle r="128" fill="none" stroke-width="12" style="stroke:var(--main)"/><circle r="118" fill="none" stroke-width="2.6" style="stroke:var(--main)"/><path d="M-84 -58Q-64 -92 -28 -104" fill="none" stroke-width="4" stroke-linecap="round" style="stroke:var(--main)" opacity=".5"/></g>';
+W.pill = (c, dark) => '<g class="' + c + '"><rect x="-52" y="-22" width="104" height="44" rx="22" stroke-width="4" style="fill:var(--card);stroke:var(--main)"/><path d="M0 -22H30a22 22 0 0 1 0 44H0Z" style="fill:var(--' + dark + ')" opacity=".85"/></g>';
+// the dry plants of the trial, five to a row
+W.row = i => [128 + (i % 5) * 178, i < 5 ? 860 : 1270]; W.RS = .43;
+W.trial = (kit, id) => { const P = Array.from({ length: 10 }, (_, i) => W.plant(kit, id + 'p' + i + '_', 1 + i * 2)); return { svg: W.floor(kit, 860 + 176 * W.RS, 8) + W.floor(kit, 1270 + 176 * W.RS, 9) + P.map(p => p.svg).join(''), bind(r) { P.forEach(p => p.bind(r)); return this; }, set(T, i, o) { const [x, y] = W.row(i); P[i].set(T, { x, y, s: W.RS, d: 1, wet: .05, sap: .05, ...o }); } }; };

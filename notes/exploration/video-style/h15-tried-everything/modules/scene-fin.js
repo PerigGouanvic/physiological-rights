@@ -1,0 +1,2 @@
+const { lerp, eio, seg } = kit;
+kit.scene('fin', { init(kit) { const b = this.b = W.beast(kit, 'fnb', 'person', 170, 740, 680, 6); this.K = W.fin(kit, 'I’ve Tried Everything', W.floor(kit, 1402) + b.svg + W.tok('fn-t', 92, 'B12', 66)); b.bind(this.K.root); this.t = this.K.q('fn-t')[0]; }, render(t, kit) { this.K.fin(t); this.b.set(lerp(.1, .97, eio(seg(t, .5, 2.4))), kit.start + t); W.at(this.t, 510, 1090); } });

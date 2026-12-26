@@ -1,6 +1,6 @@
 # Vidéos hebdomadaires : la file de production
 
-Écrit le 23 décembre 2026 pour qu'une autre session de Claude puisse fabriquer tout de suite. Quatorze vidéos courtes, une par semaine après le lancement.
+Écrit le 23 décembre 2026 pour qu'une autre session de Claude puisse fabriquer tout de suite. Quatorze vidéos courtes, une par semaine après le lancement, et une quinzième, plus longue, ajoutée le 26 décembre 2026.
 
 ## A. À lire d'abord, dans l'ordre
 
@@ -315,6 +315,42 @@ Page : `_rights/vitamin-d.md`, l. 67. Sources : `_sources/webb-1988.md`, `_sourc
 7. (3.5) Fin.
 
 Attention : Webb a exposé des échantillons de peau et le précurseur, pas des personnes. Ces travailleurs partaient de haut : ne pas dire que 74 est bas. Pas de conseil de dose.
+
+
+## H15. I've Tried Everything (environ 2 min 20 s) · demandée par Perig le 26 décembre 2026
+
+État : montrée, muette, le 26 décembre 2026. Film : `video-style/h15-tried-everything/`.
+Page : aucune encore. Texte : `_inbox/j-ai-tout-essaye.md`, deuxième version, « Super » de Perig, pas encore validée passage par passage. Sources : `_sources/wieland-2011.md` et `_sources/fischer-2007.md` (textes entiers lus), `_sources/demay-2024.md` (résumé).
+
+Le fil : comment un besoin du corps s'est-il retrouvé parmi les croyances ?
+
+1. (8,4) “I've tried everything.” “One of these is not like the others.”
+   Image : un bloc-notes, quatre lignes barrées une à une, « vitamins » entouré de vert.
+2. (9,2) “You can live a hundred years without a healer.” “No one lives without vitamin B12.”
+   Image : le guérisseur s'efface, la personne reste pleine. Le jeton B12 sort, elle se vide.
+3. (6,2) “How did a need of the body end up among the beliefs?”
+   Image : deux tablettes, la carte B12 glisse des besoins aux croyances.
+4. (14,8) “You can take them. They probably won't do you any harm.” “It is how we speak to someone wearing a Saint Christopher medal.” “Often, no one asks whether anything is missing.”
+   Image : le flacon devient une médaille au cou. Trois questions s'écrivent et pâlissent.
+5. (7) “Cochrane is a bit like the Vatican of evidence-based medicine.”
+   Image : un dôme, les essais entrent, une revue sort.
+6. (10,4) “In 2011, one of its groups listed what counts as alternative medicine.” “Vitamins are on the list.” “So is prayer.”
+   Image : six lignes de la liste, dans l'ordre alphabétique, deux surlignées. Source à l'écran.
+7. (14) “A doctor finds you low in iron and gives you iron.” “You take the same iron on your own.” “Same pill. The difference is that someone looked.”
+   Image : la même gélule, deux tampons, une loupe sur le bulletin.
+8. (16) “One guideline advises healthy adults against extra vitamin D.” “It also advises against routine testing.” “No one looks, so nothing is found.” “The vitamin stays a belief.”
+   Image : une armoire, deux barres, deux cadenas. Source à l'écran.
+9. (19) “If you were short of something, you would feel it.” “57 healthy adults ate only the meals a research centre gave them.” “The meals held the amount of choline judged adequate.” “Within ten days, six of the 26 men had signs of liver or muscle damage.”
+   Image : une personne se vide sans bruit, puis les 57, puis les 26 hommes, dont six se vident. Source à l'écran.
+10. (8,4) “None of them felt a thing.” “They did not need to believe in choline to run short of it.”
+    Image : les six, et leurs bulles « I'm fine ».
+11. (11) “No one says they believe in iron.” “You are short of it, or you are not.” “Vitamins belong on the same shelf.”
+    Image : les deux tablettes, B12 remonte.
+12. (9,4) “Next time someone tells you they have tried everything, ask which vitamins, and whether anyone checked what was missing.”
+    Image : le bloc-notes, la ligne « vitamins » se débarre.
+13. (3,8) Fin.
+
+Attention : le fer de la scène 7 est l'exemple de Claude, l'article donne l'iode et la vitamine A. La phrase du guide vaut pour les adultes en bonne santé de moins de 75 ans, au-delà de l'apport de référence. « I'm fine » résume « At no time did the subjects feel sick or abnormal », ce n'est pas une citation. Ne jamais écrire « 19 personnes » (erreur probable du résumé de Fischer). La réserve du texte sur le bêta-carotène n'est pas dans le film. La phrase « Vitamins belong on the same shelf » est de Claude.
 
 ---
 

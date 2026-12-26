@@ -1,0 +1,127 @@
+{
+ "v": 1,
+ "stage": "final",
+ "prompt": "2",
+ "lang": "en",
+ "look": "Ink engraving on cream paper, one green, gold for light only",
+ "palettes": [
+  [
+   "#F5F2EC",
+   "#1C1A16",
+   "#40916C",
+   "#2D6A4F",
+   "#C9922E"
+  ]
+ ],
+ "theirs": 1,
+ "brand": "given",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "background": "#F5F2EC",
+ "fonts": {
+  "serif": {
+   "family": "Cormorant Garamond",
+   "files": [
+    {
+     "file": "cormorant-500.woff2",
+     "weight": 500
+    },
+    {
+     "file": "cormorant-600.woff2",
+     "weight": 600
+    },
+    {
+     "file": "cormorant-500i.woff2",
+     "weight": 500,
+     "style": "italic"
+    },
+    {
+     "file": "cormorant-600i.woff2",
+     "weight": 600,
+     "style": "italic"
+    }
+   ],
+   "or": "fraunces"
+  }
+ },
+ "scenes": [
+  {
+   "id": "tried",
+   "name": "tried",
+   "dur": 8.4
+  },
+  {
+   "id": "live",
+   "name": "live",
+   "dur": 9.2,
+   "enter": "fade"
+  },
+  {
+   "id": "among",
+   "name": "among",
+   "dur": 6.2,
+   "enter": "fade"
+  },
+  {
+   "id": "polite",
+   "name": "polite",
+   "dur": 14.8,
+   "enter": "fade"
+  },
+  {
+   "id": "vatican",
+   "name": "vatican",
+   "dur": 7,
+   "enter": "fade"
+  },
+  {
+   "id": "list",
+   "name": "list",
+   "dur": 10.4,
+   "enter": "fade"
+  },
+  {
+   "id": "pill",
+   "name": "pill",
+   "dur": 14,
+   "enter": "fade"
+  },
+  {
+   "id": "locks",
+   "name": "locks",
+   "dur": 16,
+   "enter": "fade"
+  },
+  {
+   "id": "six",
+   "name": "six",
+   "dur": 19,
+   "enter": "fade"
+  },
+  {
+   "id": "felt",
+   "name": "felt",
+   "dur": 8.4,
+   "enter": "fade"
+  },
+  {
+   "id": "iron",
+   "name": "iron",
+   "dur": 11,
+   "enter": "fade"
+  },
+  {
+   "id": "ask",
+   "name": "ask",
+   "dur": 9.4,
+   "enter": "fade"
+  },
+  {
+   "id": "fin",
+   "name": "fin",
+   "dur": 3.8,
+   "enter": "fade"
+  }
+ ]
+}
