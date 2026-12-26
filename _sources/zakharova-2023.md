@@ -1,0 +1,36 @@
+---
+sid: "zakharova-2023"
+title: "The efficacy of L-carnitine in patients with nonalcoholic steatohepatitis and concomitant obesity"
+short: "Zakharova et al., 2023"
+authors:
+  - "Natalia Zakharova"
+  - "Chenguang Luo"
+  - "Raisa Aringazina"
+  - "Vadim Samusenkov"
+container: "Lipids in health and disease"
+year: "2023"
+volume: "22"
+issue: "1"
+pages: "101"
+doi: "10.1186/s12944-023-01867-3"
+pmid: "37438785"
+pmcid: "PMC10337194"
+license: "cc by"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, PubMed, 2026-12-26)"
+verified: "2026-12-26"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "2 capsules of essential phospholipids 600 mg three times a day"
+    paras:
+      - "Background"
+      - "In light of the high prevalence of nonalcoholic fatty liver disease and obesity, treatment options for nonalcoholic steatohepatitis are of particular interest. The purpose of the study is to assess the efficacy of L-carnitine and its effects on the functional state of the liver, as well as on lipid and carbohydrate metabolism in patients with nonalcoholic steatohepatitis and concomitant obesity."
+      - "Methods"
+      - "People in the control group followed a hypocaloric diet and received 1 tablet of simvastatin 20 mg once a day and 2 capsules of essential phospholipids 600 mg three times a day for 90 days. People in the experimental group followed a hypocaloric diet and received 1 tablet of simvastatin 20 mg once a day and L-carnitine 10 mL orally two times a day for 90 days."
+      - "Results"
+      - "L-carnitine normalized the blood lipid profile of subjects, as demonstrated by a significant decrease in the blood levels of total cholesterol, triglycerides, low-density lipoproteins, atherogenic index, and insulin resistance. The use of L-carnitine in patients with nonalcoholic steatohepatitis and concomitant obesity contributes to the steady reduction of the main clinical and biochemical symptoms of nonalcoholic steatohepatitis."
+      - "Conclusions"
+      - "L-carnitine produces positive effects on the blood lipid profile and carbohydrate metabolism."
+---

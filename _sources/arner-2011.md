@@ -1,0 +1,38 @@
+---
+sid: "arner-2011"
+title: "Dynamics of human adipose lipid turnover in health and metabolic disease"
+short: "Arner et al., 2011"
+authors:
+  - "Peter Arner"
+  - "Samuel Bernard"
+  - "Mehran Salehpour"
+  - "Göran Possnert"
+  - "Jakob Liebl"
+  - "Peter Steier"
+  - "Bruce A Buchholz"
+  - "Mats Eriksson"
+  - "Erik Arner"
+  - "Hans Hauner"
+  - "Thomas Skurk"
+  - "Mikael Rydén"
+  - "Keith N Frayn"
+  - "Kirsty L Spalding"
+container: "Nature"
+year: "2011"
+volume: "478"
+issue: "7367"
+pages: "110-113"
+doi: "10.1038/nature10426"
+pmid: "21947005"
+pmcid: "PMC3773935"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, PubMed, 2026-12-26)"
+verified: "2026-12-26"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "triglycerides are renewed six times"
+    paras:
+      - "Adipose tissue mass is determined by the storage and removal of triglycerides in adipocytes. Little is known, however, about adipose lipid turnover in humans in health and pathology. To study this in vivo, lipid age was determined by measuring nuclear bomb test-derived 14C in adipocyte lipids. We report that during the average ten year life span of human adipocytes, triglycerides are renewed six times. Lipid age is independent of adipocyte size, is very stable across a wide range of adult ages and does not differ between genders. Adipocyte lipid turnover, however, is strongly related to conditions with disturbed lipid metabolism. In obesity, triglyceride removal rate from fat tissue is decreased and the amount of triglycerides stored each year is increased. In contrast, both lipid removal and storage rates are decreased in non-obese patients diagnosed with the most common hereditary form of dyslipidemia, familial combined hyperlipidemia. Lipid removal rate is positively correlated with the capacity of adipocytes to break down triglycerides, as assessed through lipolysis and is inversely related to insulin resistance. Our data support a mechanism in which adipocyte lipid storage and removal play different roles in health and pathology. High storage but low triglyceride removal promotes fat tissue accumulation and obesity. Reduction of both triglyceride storage and removal decreases lipid shunting through adipose tissue and thus promotes dyslipidemia. We identify adipocyte lipid turnover as a novel target for prevention and treatment of metabolic disease."
+---

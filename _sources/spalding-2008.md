@@ -1,0 +1,38 @@
+---
+sid: "spalding-2008"
+title: "Dynamics of fat cell turnover in humans"
+short: "Spalding et al., 2008"
+authors:
+  - "Kirsty L Spalding"
+  - "Erik Arner"
+  - "Pål O Westermark"
+  - "Samuel Bernard"
+  - "Bruce A Buchholz"
+  - "Olaf Bergmann"
+  - "Lennart Blomqvist"
+  - "Johan Hoffstedt"
+  - "Erik Näslund"
+  - "Tom Britton"
+  - "Hernan Concha"
+  - "Moustapha Hassan"
+  - "Mikael Rydén"
+  - "Jonas Frisén"
+  - "Peter Arner"
+container: "Nature"
+year: "2008"
+volume: "453"
+issue: "7196"
+pages: "783-787"
+doi: "10.1038/nature06902"
+pmid: "18454136"
+access: "abstract (PubMed)"
+status: "no retraction or correction found (Crossref, Europe PMC, PubMed, 2026-12-26)"
+verified: "2026-12-26"
+excerpts:
+  - key: "abstract"
+    where: "Abstract"
+    marks:
+      - "Approximately 10% of fat cells are renewed annually at all adult ages and levels of body mass index."
+    paras:
+      - "Obesity is increasing in an epidemic manner in most countries and constitutes a public health problem by enhancing the risk for cardiovascular disease and metabolic disorders such as type 2 diabetes. Owing to the increase in obesity, life expectancy may start to decrease in developed countries for the first time in recent history. The factors determining fat mass in adult humans are not fully understood, but increased lipid storage in already developed fat cells (adipocytes) is thought to be most important. Here we show that adipocyte number is a major determinant for the fat mass in adults. However, the number of fat cells stays constant in adulthood in lean and obese individuals, even after marked weight loss, indicating that the number of adipocytes is set during childhood and adolescence. To establish the dynamics within the stable population of adipocytes in adults, we have measured adipocyte turnover by analysing the integration of 14C derived from nuclear bomb tests in genomic DNA. Approximately 10% of fat cells are renewed annually at all adult ages and levels of body mass index. Neither adipocyte death nor generation rate is altered in early onset obesity, suggesting a tight regulation of fat cell number in this condition during adulthood. The high turnover of adipocytes establishes a new therapeutic target for pharmacological intervention in obesity."
+---
