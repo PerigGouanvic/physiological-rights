@@ -87,7 +87,7 @@ Liste de Claude, à compléter par Perig. Seul 5a est déjà documenté sur le s
 
 ## 7. Ouvert
 
-- **7a.** ~~À quels autres modèles Perig pense-t-il (section 5) ?~~ Réponse de Perig, le même jour : les modèles hormonaux (section 8).
+- **7a.** ~~À quels autres modèles Perig pense-t-il (section 5) ?~~ Réponse de Perig, le même jour : les modèles hormonaux (section 8). Puis les états neuraux et comportementaux : `2026-12-26-etats-neuraux-comportementaux.md`.
 - **7b.** Refaire les décomptes en cherchant les articles qui *mesurent* un nutriment, et pas seulement ceux qui le nomment.
 
 ## 8. Le modèle hormonal
