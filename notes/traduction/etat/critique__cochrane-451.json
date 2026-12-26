@@ -2,7 +2,7 @@
  "valide": "2026-12-26",
  "en": {
   "fichier": "_critique/cochrane-451.md",
-  "blob": "adef5d469b71fdb197cfea05303058229507bad0",
+  "blob": "8840d2688fb0a0585a074727d3507d8d056656af",
   "blocs": [
    "d6c0d2817270",
    "a2581d064f10",
@@ -37,13 +37,13 @@
    "ec8dd60fef05",
    "2d46213b3896",
    "678ec9401ed2",
-   "460a700fb3a6",
+   "f05b395ca36e",
    "e09633022f4f"
   ]
  },
  "fr": {
   "fichier": "fr/critique/cochrane-451.md",
-  "blob": "5a80e626d659532de03a454b61a92c6181fba684",
+  "blob": "eff966d9e700c9f10b22f41bab784a21d88e21a0",
   "blocs": [
    "645a7de107cb",
    "a2581d064f10",
@@ -78,7 +78,7 @@
    "cadcfe04cf9e",
    "09f5bfd678c0",
    "d06dcdd14c14",
-   "aba0a1ea0350",
+   "71c55d6d85aa",
    "823706816826"
   ]
  },
