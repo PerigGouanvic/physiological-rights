@@ -2,7 +2,6 @@
 lang: fr
 permalink: /fr/editorials/deficiency-as-rights-violation/
 en_url: /editorials/deficiency-as-rights-violation/
-published: false
 description: "Le droit à la santé « ne saurait se comprendre comme le droit d'être en bonne santé », dit l'Observation générale no 14. Pour un déficit qu'on peut mesurer et corriger, il l'est, et l'État doit le résultat."
 last_revised: décembre 2026
 layout: default

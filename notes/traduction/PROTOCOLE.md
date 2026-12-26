@@ -66,7 +66,7 @@ Dans une correction en série sur tout le site, porter les blocs touchés des pa
 3. **Publication** : au fur et à mesure, sans relecture préalable et sans mention « pas encore relue » (tranché par Perig le 25 décembre 2026). Ce que Perig corrige ensuite se porte dans l'autre langue.
 4. **Le cadre** (menus, tiroirs, recherche) est en français depuis le 25 décembre : ses mots sont dans `_data/ui.yml`. Sur une page française, un lien vers une page pas encore traduite porte la marque « (en) », qui disparaît d'elle-même quand la page française est publiée.
 5. **Titres** : `notes/traduction/titres.txt` fixe le titre français de chaque page avant sa traduction, pour que les renvois ne changent pas.
-6. **Retenue** : *La carence, violation de droit* est traduite mais non publiée, en attendant la décision 116 de `notes/revision/A-DECIDER.md` (une phrase attribuée à une personne réelle, à vérifier).
+6. *La carence, violation de droit*, retenue jusqu'au 26 décembre 2026 (décision 116, citation d'Alain Vadeboncoeur), est publiée : la citation est exacte.
 7. **Cas particuliers** :
    - 7a. *Glossaire* : `fr/glossary/<slug>.md`, gabarit `term` ; `kicker`, `short` et `groups` se traduisent dans l'en-tête, et l'outil les compare.
    - 7b. *Allocution de Jean Mayer* (`resources/01f26f96`) : le texte est né en français et s'imprime dans la page anglaise à côté de sa traduction. L'outil compare la page française à cet original, pas à la traduction.

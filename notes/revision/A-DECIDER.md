@@ -477,7 +477,9 @@ La page dit que l'échelle normale vient d'hommes de tous âges, dont le taux a 
 
 > **Proposition :** retirer la phrase « It is drawn from cohorts of mixed ages… » et garder l'écart entre laboratoires.
 
-## 116. Une phrase prêtée à Alain Vadeboncoeur ⚠️ avant le lancement
+## 116. Une phrase prêtée à Alain Vadeboncoeur ✅ réglé le 26 décembre 2026
+
+**Rien à changer dans la page.** L'article lu en entier est une entrevue, et la phrase est la réponse d'Alain Vadeboncoeur à la première question (« Dr Vadeboncoeur, quel mythe souhaiteriez-vous déboulonner? »). L'extrait gardé avait perdu la question ; il est corrigé. La page française est publiée. Pour mémoire, la question d'origine :
 
 `_editorials/deficiency-as-rights-violation.md`
 
