@@ -2,7 +2,7 @@
  "valide": "2026-12-26",
  "en": {
   "fichier": "_definitions/a-litigation-brief.md",
-  "blob": "5ee35fe001e010f792ecf774f387de78a87a9cb6",
+  "blob": "7a152a98f5b43c97da3fc248b8522254abc4ef46",
   "blocs": [
    "01cd825566e4",
    "39704ee7d852",
@@ -32,7 +32,7 @@
    "e4a5f38b68bc",
    "2b1e69489919",
    "801d59f27c4c",
-   "8ecfeaf13660",
+   "da20550247b9",
    "c284e4319959",
    "cb3f91d54eee",
    "b7001a2ddf40",
@@ -93,7 +93,7 @@
  },
  "fr": {
   "fichier": "fr/definitions/a-litigation-brief.md",
-  "blob": "4e90bda47781e3e182386f63ed0a0969adebedaa",
+  "blob": "8d4ca15e8a6458d0c91ec6fa3ca81a20975fcba7",
   "blocs": [
    "70b91c56d808",
    "80d7e0773ca4",
@@ -123,7 +123,7 @@
    "9742c6cbbbe6",
    "f2d71cded80b",
    "d07ebfc8eac7",
-   "593bceac7406",
+   "c462c9aabecd",
    "33468a024647",
    "cb3f91d54eee",
    "f02a076052f8",
