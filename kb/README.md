@@ -142,7 +142,7 @@ Les posts et **tous les commentaires** des subs de la base (`kb/reddit-subs.txt`
 # ne prendre que les subs utiles (quelques secondes ; le dépôt entier pèse plusieurs Go)
 git clone --depth 1 --filter=blob:none --sparse https://github.com/PerigGouanvic/physiological-rights-reddit ../physiological-rights-reddit
 git -C ../physiological-rights-reddit sparse-checkout set scripts modele {posts,comments,index/posts,index/comments}/{Magnesium,VitaminD}
-pip install openvino tokenizers zstandard numpy python-dotenv
+pip install openvino "tokenizers<1" zstandard numpy python-dotenv
 
 # Par le sens : décrire ce qu'on cherche, en anglais, comme l'écrirait la personne
 python3 ../physiological-rights-reddit/scripts/sens.py "my palpitations stopped once I took enough magnesium" --subs Magnesium,VitaminD
