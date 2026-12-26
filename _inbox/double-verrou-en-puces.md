@@ -9,6 +9,8 @@ created: 2026-12-26
 
 *Version de travail pour Perig, 26 décembre 2026. Une puce, une idée. **Fait** : vérifiable dans la source. **Thèse** : c'est nous qui parlons, donc le meilleur endroit pour une objection. Sources à la fin.*
 
+*Objection de fond de Perig (26 décembre 2026) : partir de vedettes donne l'impression d'un choix de cas, et le lecteur ordinaire ne les connaît pas. Piste : partir des phrases que tout le monde répète. Voir `notes/exploration/2026-12-26-idees-sans-source.md`.*
+
 ## A. La question
 - **1. Thèse.** Une personne qui manque d'un nutriment ne le sait pas toujours. Qui le lui dira ?
 - **2. Fait.** Un article de l'université McGill pose la question en 2023 : « what if you are deficient and don't know it? » Il répond que la plupart des gens n'ont pas besoin de multivitamine.
