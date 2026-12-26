@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 12:16 UTC",
+ "updated": "2026-12-26 11:43 UTC",
  "feeds": [
   {
    "who": "Nick Norwitz",
@@ -101,9 +101,9 @@
    "who": "Marty Kendall",
    "kind": "web",
    "source": "https://optimisingnutrition.com/feed/",
-   "ok": true,
-   "count": 5,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   {
    "who": "Marion Nestle",
@@ -134,7 +134,7 @@
    "kind": "web",
    "source": "https://virology.ws/feed/",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "error": ""
   },
   {
@@ -150,7 +150,7 @@
    "kind": "news",
    "source": "Google News: \"Ed Yong\"",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": ""
   },
   {
@@ -174,7 +174,7 @@
    "kind": "news",
    "source": "Google News: \"Guillaume Fond\"",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": ""
   },
   {
@@ -246,7 +246,7 @@
    "kind": "news",
    "source": "Google News: \"patient-led research\"",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": ""
   }
  ]
