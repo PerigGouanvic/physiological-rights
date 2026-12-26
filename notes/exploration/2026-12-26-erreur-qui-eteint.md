@@ -33,9 +33,22 @@ Promettre trop : un nom (charlatan), des victimes visibles, des autorités pour 
 - On critique des phrases datées et citées, avec la source. Pas d'étiquette sur les personnes.
 - Les critiques des influenceurs ont aussi raison sur un point : sur 727 publications d'influenceurs, 97,1 % contenaient de la publicité, et les bienfaits étaient cités dix fois plus que les risques (Engel 2026, doi:10.64898/2026.10.27.26366588). La règle vaut pour les deux camps.
 
+## 5bis. Ce que Perig reproche à Attia et à Norton (26 décembre 2026)
+
+Pas les protéines. Pour Attia : les statines et le VO2max promus sans mesure. Pour les deux : l'hostilité à Nick Norwitz et au modèle glucides-insuline.
+
+- **Attia, statines.** Il veut presque tout le monde sous environ 60 mg/dL d'ApoB, et agir dès la fin de la trentaine, tout en reconnaissant que le risque à dix ans est alors très bas ([page à lire], peterattiamd.com/early-and-aggressive-lowering-of-apob/). En face : les bénéfices absolus des statines sont modestes (infarctus 1,3 %, mortalité 0,8 %, AVC 0,4 %), et aucun lien concluant entre la baisse du LDL obtenue et le résultat pour la personne (Byrne 2022, doi:10.1001/jamainternmed.2022.0134). Attia a répondu à cette étude.
+- **Attia, VO2max.** L'étude la plus citée (Mandsager 2018, doi:10.1001/jamanetworkopen.2018.3605) a mesuré la performance sur tapis, pas le VO2max. Chez 1 124 049 jeunes hommes suédois, les plus en forme meurent moins de maladie, et presque autant moins *d'accident* : une bonne part du lien vient donc d'autre chose (Ballin 2026, doi:10.1093/eurjpc/zwaf267, lu en partie dans le texte intégral). L'exercice garde ses propres preuves ; c'est la promesse attachée au chiffre qui tombe.
+- **Les deux ensemble.** Dans un petit essai (37 personnes), la simvastatine a presque annulé le gain de condition physique apporté par douze semaines d'exercice (Mikus 2013, doi:10.1016/j.jacc.2013.02.074). Une autre étude trouve un gain malgré la statine (Slade 2021, doi:10.1016/j.ahjo.2021.100028). Lien avec la fiche CoQ10.
+- **Modèle glucides-insuline.** Le débat est ouvert dans les revues : Liu 2025 (doi:10.1016/j.cmet.2025.01.015) y voit peu d'appui, Ludwig répond que les mêmes données l'appuient (doi:10.1016/j.cmet.2025.04.010). Le reproche tenable vise ceux qui le disent réglé.
+- **Norton et Norwitz.** Norwitz a écrit sa version de leur querelle (StayCurious Metabolism). Les propos de Norton restent à trouver.
+- **KETO-CTA** : l'histoire de la rétractation est complexe (Perig) ; mise de côté. Ne pas citer l'étude d'ici là.
+
 ## 6. Les protéines : un exemple moyen
 
 Les recommandations américaines de janvier 2026 sont passées à 1,2-1,6 g/kg [recherche web]. Des titres disent encore que la plupart des gens en ont assez. « La plupart » parle d'une moyenne, pas de la personne. Mais les suppléments ont un effet petit chez les gens âgés (Hettiarachchi 2024, doi:10.1016/j.arr.2024.102325) ou non significatif (Zhang 2025, doi:10.1186/s12877-025-05885-x).
+
+**Mieux que des vedettes, pour les protéines** [recherche web, pages à lire] : Christopher Gardner (Stanford), qui dit que rien de neuf dans la science ne justifie la hausse de 2026 ; *Scientific American*, où des chercheurs parlent de « mythe » ; la lettre de nutrition de Tufts, qui juge l'engouement inutile. Des institutions, pas des influenceurs. Leur argument commun est la moyenne : « la plupart des Américains en mangent assez ».
 
 ## 7. Où ça irait
 
