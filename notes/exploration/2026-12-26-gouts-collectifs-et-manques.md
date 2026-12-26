@@ -39,6 +39,14 @@ Un besoin comblé s'éteint : l'envie de sel passe quand le sodium revient. Une 
 - **5d. Le Sud américain.** On le disait paresseux. L'ankylostome y touchait environ 40 % des personnes examinées (Elman 2014, doi:10.2105/ajph.2013.301472), et la pellagre a reculé quand les cultures vivrières sont revenues (Clay 2019, doi:10.1017/s0022050718000700). On parlait du « microbe de la paresse » [mémoire]. Un trait de caractère prêté à un peuple était en partie une anémie et un manque de niacine.
 - **5e. La prison.** Des vitamines, des minéraux et des acides gras ont réduit les infractions de 26 % contre placebo (231 jeunes ; Gesch 2002, doi:10.1192/bjp.181.1.22).
 
+- **5f. L'Inde** (piste de Perig, le même jour : des manques généralisés produiraient des conduites qu'on attribue à tort à « la culture »).
+  - *Le manque est réel et répandu.* B12 : signes métaboliques chez environ 75 % des personnes examinées à Pune, végétariennes ou non, et le régime n'explique qu'une partie (Refsum 2001, doi:10.1093/ajcn/74.2.233). Dans une autre étude, les végétariens ont 4,4 fois plus de risque d'une B12 basse (Yajnik 2006). Anémie : 59 % des adolescents en 2019-2021 (Ibirogba 2024, doi:10.7759/cureus.70733).
+  - *L'essai le plus proche de la question.* Des écoliers indiens qui ont mangé six mois un millet plus riche en fer bougent 22 minutes de plus par jour, et restent moins assis à mesure qu'ils reçoivent du fer (Pompano 2022, doi:10.1017/s000711452100180x). Ce qu'on prendrait pour un tempérament tranquille était en partie du fer.
+  - *La culture rend le manque invisible.* À Mumbai, des femmes enceintes disent de l'anémie que « c'est normal pendant la grossesse » (Chatterjee 2014, doi:10.1016/j.midw.2013.10.012).
+  - *Sens de la flèche.* La culture façonne l'assiette, l'assiette crée le manque, le manque façonne des conduites, et on rend ces conduites à la culture. C'est une boucle.
+  - *Ne pas l'attacher au végétarisme.* Végétarisme et dépression : les méta-analyses se contredisent (risque plus élevé, Iguacel 2021, doi:10.1093/nutrit/nuaa030 ; plus bas, Luque-Martínez 2025, doi:10.3390/nu17050811).
+  - *Précédent à connaître.* Des nutritionnistes coloniaux expliquaient déjà le « caractère » des peuples de l'Inde par leur régime, pour les classer [mémoire]. Même garde-fou qu'en 7a.
+
 ## 6. Le plomb est aussi une affaire de manque
 
 Chez des enfants argentins, un plomb élevé est trois fois plus fréquent quand le fer manque (16,2 % contre 5,8 % ; Disalvo 2025, doi:10.1007/s12011-024-04163-y). Le toxique entre dans le deuxième degré : ce qui empêche.
@@ -52,6 +60,6 @@ Chez des enfants argentins, un plomb élevé est trois fois plus fréquent quand
 
 ## 8. Ce qu'on pourrait chercher
 
-- **8a.** Une étude où l'on rend quelque chose (sommeil, mouvement, fer, compagnie) et où l'on regarde si les *goûts* changent, pas seulement l'humeur. Aucune trouvée pour l'instant.
+- **8a.** Une étude où l'on rend quelque chose (sommeil, mouvement, fer, compagnie) et où l'on regarde si les *goûts* changent, pas seulement l'humeur. Aucune trouvée pour les goûts. Pompano 2022 (5f) le montre pour l'envie de bouger.
 - **8b.** Des villes comparées avant et après le nettoyage de l'air.
 - **8c.** Les témoignages : des gens disent-ils que leurs goûts ont changé en corrigeant un manque ?
