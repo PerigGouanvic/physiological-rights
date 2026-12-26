@@ -164,6 +164,8 @@ Recherche du 26 décembre 2026 : Europe PMC, PubMed, PMC, OpenAlex, quelques pag
 
 **4c. Éteindre, par un livre.** Bezin 2017, doi:10.1016/j.acvd.2016.05.002 [résumé lu]. France, 2013 : un professeur de médecine retraité publie un livre qui nie les bénéfices des statines, et les médias en parlent beaucoup. 30 725 utilisateurs réguliers. Arrêts à neuf mois : 11,9 % contre 8,5 % les deux années précédentes. Effet le plus fort chez les personnes à bas risque (×1,53), encore net à haut risque (×1,25). **Le message était « inutile » : c'est la mesure la plus proche du cas des vedettes.**
 
+**4c bis. Mise à jour, 26 décembre 2026 : Bezin 2017 lu en entier** (document fourni par Perig). Le texte rapporte aussi les décès toutes causes, absents du résumé : 1,7 % contre 1,4 %, risque relatif 1,17 (1,02 à 1,33), sans pouvoir affirmer la causalité. Voir 4a de la note de synthèse.
+
 **4d. Contenu.** Korownyk 2014, doi:10.1136/bmj.g7346 [résumé lu]. Recommandations de l'émission du Dr Oz : 46 % appuyées par des preuves, 15 % contredites, 39 % sans preuve trouvée. Bootsman 2014, doi:10.1177/1715163514521965 [texte intégral lu en partie], rapporte des pics de recherche après ses émissions.
 
 **4e. Mécanisme.** Hoffman et Tan 2013, doi:10.1136/bmj.f7151 [résumé lu] : synthèse des mécanismes, dans les deux sens.

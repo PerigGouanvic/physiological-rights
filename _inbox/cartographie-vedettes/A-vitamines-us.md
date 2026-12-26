@@ -65,6 +65,8 @@ Texte de l'extrait du *Guardian*, reproduit par un blogueur **favorable** à Off
 - **4b. La phrase.** « we believe that the case is closed—supplementing the diet of well-nourished adults with (most) mineral or vitamin supplements has no clear benefit and might even be harmful. These vitamins should not be used for chronic disease prevention. Enough is enough. » [page lue, tiers : trois réponses publiées concordent, dont PMC4684112 et la lettre de Frei]. L'original répond 403.
 - **4c. La nuance, à citer aussi.** L'éditorial vise les adultes « bien nourris » et « la plupart » des suppléments. Il traite la vitamine D à part : études encore utiles, mais « current widespread use is not based on solid evidence that benefits outweigh harms » [extrait de recherche]. **Il ne faut donc pas lui opposer VITAL et l'auto-immunité.**
 
+- **Mise à jour, 26 décembre 2026 : l'éditorial a été lu en entier** (document fourni par Perig). La citation est exacte, mais elle est la seconde moitié d'une phrase qui admet de possibles « large benefits or harms in a small subgroup ». Voir la partie 3.10 de la note de synthèse.
+
 ### 4d. Ce que disaient les trois articles du même numéro
 - **Fortmann**, revue pour l'USPSTF : cancer RR 0,93 (0,87-0,99) chez les hommes sous multivitamines, rien chez les femmes, rien sur le cœur. « Limited evidence », pas « aucune ». Doi:10.7326/0003-4819-159-12-201312170-00729.
 - **Grodstein**, cognition : nul. Les auteurs avertissent : « Doses of vitamins may be too low or the population may be too well-nourished ». Le premier test cognitif a eu lieu en moyenne 2,5 ans après le début. Doi:10.7326/0003-4819-159-12-201312170-00006.

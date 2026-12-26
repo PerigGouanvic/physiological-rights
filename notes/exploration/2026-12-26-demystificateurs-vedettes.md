@@ -31,7 +31,9 @@ https://singjupost.com/dr-mike-the-top-10-lies-health-experts-have-told-you-doac
 
 **2e. L'exception.** Steven Novella, de *Science-Based Medicine*, écrit que mesurer les taux sanguins est la bonne voie [dossier]. On peut donc être sceptique sans fermer la seconde porte.
 
-**2f. Pourquoi c'est notre meilleur argument.** Il ne demande pas de prouver qu'un supplément marche. Il se vérifie dans le texte même de la vedette. Et il rejoint la thèse du site : le droit promet que le besoin sera comblé, et personne ne dit qui le mesure.
+**2f. La troisième porte : la recherche.** L'éditorial « Enough Is Enough » (voir 3.10) écrit que de nouveaux grands essais de prévention « are no longer justified » pour les antioxydants, l'acide folique et les vitamines B, et que ceux sur les multivitamines chez les gens bien nourris seraient « likely to be futile » [lu en entier]. Pas de supplément, pas d'analyse, pas d'essai.
+
+**2g. Pourquoi c'est notre meilleur argument.** Il ne demande pas de prouver qu'un supplément marche. Il se vérifie dans le texte même de la vedette. Et il rejoint la thèse du site : le droit promet que le besoin sera comblé, et personne ne dit qui le mesure.
 
 ## 3. Les vedettes, une par une
 
@@ -111,9 +113,30 @@ https://skepticalinquirer.org/newsletter/to-be-more-skeptical-about-anti-vaccina
 
 **3.9b.** Jimmy Mohamed recommande la vitamine D à tout le monde. Pourtant l'extrait que RTL a mis sur TikTok en décembre 2024 s'intitule « une grosse arnaque » et compte 1,7 million de lectures [dossier, audio non écouté]. **La même personne nuance à l'antenne, et c'est la version sans nuance qui circule.** On retrouve ici ce qu'on a vu dans la presse : le titre éteint, l'article non.
 
+### 3.10. « Enough Is Enough » (*Annals of Internal Medicine*, 17 décembre 2013), le texte que les vedettes citent
+
+*Lu en entier, document fourni par Perig. Doi:10.7326/0003-4819-159-12-201312170-00011.*
+
+**3.10a. La phrase célèbre est une moitié de phrase.** On cite partout « we believe that the case is closed ». La phrase commence ainsi : « Although available evidence does not rule out small benefits or harms **or large benefits or harms in a small subgroup of the population**, we believe that the case is closed ». Les auteurs admettent donc qu'un grand bénéfice reste possible chez certains, et ferment le dossier dans le même souffle. Deux jours plus tard, le blogue de David Gorski reprend la citation à partir de « We believe » [relu].
+
+**3.10b. Un résultat manque.** L'éditorial présente une revue parue dans le même numéro : « no clear evidence of a beneficial effect » sur la mortalité, le cœur et le cancer. Le résumé de cette revue dit : « Two trials found a small, borderline-significant benefit from multivitamin supplements on cancer in men only » (doi:10.7326/0003-4819-159-12-201312170-00729) [résumé relu]. L'éditorial n'en dit rien.
+
+**3.10c. « No clear evidence » de carence.** Le message vaut surtout, disent les auteurs, pour la population « with no clear evidence of micronutrient deficiencies ». Si personne n'a mesuré, il n'y a pas de preuve, et le message s'applique. Les auteurs de l'essai sur la mémoire, dans le même numéro, étaient plus prudents : la population était peut-être « too well-nourished to benefit » (doi:10.7326/0003-4819-159-12-201312170-00006) [résumé relu].
+
+**3.10d. L'essai « futile » a eu lieu.** COSMOS trouve un petit bénéfice des multivitamines sur la cognition après 60 ans : 0,07 écart-type (0,03 à 0,11), que les auteurs comparent à deux ans de vieillissement (Vyas 2024, doi:10.1016/j.ajcnut.2023.12.011) [résumé relu]. À dire aussi : rien sur le cancer ni sur le cœur, et un financement en partie industriel [dossier A].
+
+**3.10e. Ils décrivent eux-mêmes l'effet de la peur.** Le bêta-carotène et la vitamine E ont reculé après des annonces de danger, alors que les multivitamines « have not been affected by major studies with null results ». Leur conclusion : « we should translate null and negative findings into action ». C'est notre 4c, écrit par l'autre camp.
+
+**3.10f. Où ils ont raison.** Le bêta-carotène chez les fumeurs et la vitamine E à forte dose. Et ils laissent la vitamine D ouverte, « particularly in deficient persons » : ne pas leur opposer les essais sur la vitamine D.
+
 ## 4. Les effets : ce qui est mesuré
 
-**4a. Le livre français, 2013** (Bezin 2017, doi:10.1016/j.acvd.2016.05.002). 30 725 utilisateurs réguliers de statines. Arrêts à neuf mois : 11,9 % contre 8,5 %. L'effet est plus fort chez les gens à bas risque (× 1,53) et reste net à haut risque (× 1,25). Le message était « ça ne sert à rien », porté par une personnalité et amplifié par la presse. C'est le modèle le plus proche d'une vedette. Une gêne à assumer : sur les statines, nos propres notes partagent une partie de ces critiques. L'effet d'un « ça ne sert à rien » ne dépend pas de qui a raison.
+**4a. Le livre français, 2013** (Bezin 2017, doi:10.1016/j.acvd.2016.05.002) [lu en entier, document fourni par Perig]. *La vérité sur le cholestérol* niait l'utilité des statines. Parmi 30 725 utilisateurs réguliers, 11,9 % ont arrêté en neuf mois, contre 8,5 % l'année d'avant et 8,5 % celle d'avant encore. C'est la mesure la plus proche du cas d'une vedette.
+- **Un chiffre absent du résumé.** Décès toutes causes : 1,7 % contre 1,4 % (513 contre 423), soit un risque relatif de 1,17 (1,02 à 1,33). Les auteurs précisent que l'étude est écologique : « we cannot affirm causality ».
+- **Qui écoute, et qui paie.** Les gens à bas risque arrêtent le plus (19,4 %), et on compte 10 décès chaque année dans ce groupe, trop peu pour conclure. Les gens à haut risque arrêtent le moins (7,4 %), et c'est là que la mortalité paraît monter le plus (1,26, de 0,98 à 1,61, non significatif). Même motif qu'en 4e : un message sans destinataire.
+- **Dire n'est pas faire.** Dans une enquête de mars 2013, 24 % des patients disaient vouloir arrêter. Moins de 12 % l'ont fait.
+- **À dire aussi.** Les auteurs déclarent leur désaccord avec le livre, et leur unité a reçu des fonds de plusieurs fabricants.
+- **Pour nous.** Cette étude nous vise autant que les vedettes, puisque le site critique aussi les statines. Notre page `drugs/statins` passe l'épreuve : elle reconnaît les bénéfices, distingue la maladie établie du risque accru, et renvoie toute modification au prescripteur. À ne jamais perdre en révision.
 
 **4b. Le doute et la peur s'additionnent** (MacFarlane 2021, doi:10.1080/08870446.2020.1774056). Prix que les gens acceptent de payer pour des multivitamines : −22 % quand on leur explique l'absence de bénéfice, −32 % quand on leur dit que c'est dangereux, −50 % avec les deux.
 
@@ -171,7 +194,7 @@ https://skepticalinquirer.org/newsletter/to-be-more-skeptical-about-anti-vaccina
 
 ## 8. Le lien avec notre travail sur la presse
 
-**8a.** Dans la presse, nous avions trouvé le raccourci : le titre ferme, l'article laisse ouvert (magnésium et sommeil, vitamine D et sommeil, statines). Les vedettes montrent d'où peuvent venir les phrases : le journaliste appelle un expert, l'expert donne la formule, la formule devient le titre. [hypothèse, à vérifier article par article]
+**8a.** Dans la presse, nous avions trouvé le raccourci : le titre ferme, l'article laisse ouvert (magnésium et sommeil, vitamine D et sommeil, statines). Les vedettes montrent d'où peuvent venir les phrases : le journaliste appelle un expert, l'expert donne la formule, la formule devient le titre. [hypothèse, à vérifier article par article] Un cas suivi de bout en bout : l'éditorial « Enough Is Enough » (3.10a), dont la réserve disparaît en deux jours.
 
 **8b.** Le Détecteur de rumeurs et le Canal Détox sont faits pour servir de référence, aux journalistes entre autres. C'est là que la revue Cochrane est lue à l'envers, et c'est donc là qu'une correction porterait le plus.
 
@@ -185,7 +208,7 @@ https://skepticalinquirer.org/newsletter/to-be-more-skeptical-about-anti-vaccina
 
 ## 10. Suites possibles, à décider par Perig
 
-**10a. Une page « Le double verrou »**, sans vedette dans le titre. Elle partirait de la question de McGill, « et si vous manquez de quelque chose sans le savoir ? », et suivrait les deux portes.
+**10a. Une page « Le double verrou »**, sans vedette dans le titre. Elle partirait de la question de McGill, « et si vous manquez de quelque chose sans le savoir ? », et suivrait les portes l'une après l'autre : le supplément, l'analyse, la recherche.
 
 **10b. Deux demandes de correction**, à l'Inserm et à l'Agence Science-Presse, avec le DOI et les deux chiffres. Peut-être une troisième à Andrea Love pour l'unité. Rien n'est envoyé.
 
@@ -194,9 +217,7 @@ https://skepticalinquirer.org/newsletter/to-be-more-skeptical-about-anti-vaccina
 ## 11. Ce qui manque
 
 **11a. Documents à demander à Perig, s'il les a.**
-- L'éditorial « Enough Is Enough » : doi:10.7326/0003-4819-159-12-201312170-00011
-- La réponse de ses auteurs aux lettres : doi:10.7326/L14-5011-6
-- Bezin 2017, texte entier : doi:10.1016/j.acvd.2016.05.002
+- La réponse des auteurs de « Enough Is Enough » aux lettres : doi:10.7326/L14-5011-6
 - MacFarlane 2021, texte entier : doi:10.1080/08870446.2020.1774056
 - Bolland 2014, pour savoir si les fractures sont comptées : PMID 25225760
 
