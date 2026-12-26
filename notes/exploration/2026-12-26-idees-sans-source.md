@@ -44,6 +44,12 @@
 
 4c. La croyance négative n'est donc pas démontrée comme majoritaire. Les deux idées cohabitent : on en prend et on en rit. Rien de trouvé pour le Québec, après une seule recherche.
 
+4d. **Correction de Perig (même jour).** Citer ces sondages tels quels, c'est accepter leur définition du problème : le manque viendrait de l'assiette, et le supplément servirait à soigner l'assiette. Or une personne peut manquer de quelque chose pour des raisons inconnues ou inconnaissables. Les deux sondages ne posent jamais cette question. Ils ne mesurent donc pas la croyance qui nous intéresse, et 4c ne vaut pas grand-chose contre nous. Ils montrent plutôt que les partisans et les adversaires des suppléments partagent la même prémisse.
+
+4e. **Règle de rédaction.** Le site ne dit pas qu'un supplément « compense une mauvaise alimentation ». Ce qui est dû dépend de ce qui manque, peu importe pourquoi.
+
+4f. **Deux appuis.** Fischer 2007 (doi:10.1093/ajcn/85.5.1275, résumé) : sous un même régime qui contient l'apport suffisant de choline, 6 hommes sur 26 ont une atteinte du foie ou des muscles. Guide britannique de 2021 sur l'anémie par manque de fer (doi:10.1136/gutjnl-2021-325210, passages lus) : chez la plupart des gens, l'exploration digestive est négative et le fer corrige l'anémie, et le fer à long terme est « appropriate » quand la cause d'une récidive est inconnue. La médecine applique donc déjà, pour le fer, la règle « le dû avant l'explication ».
+
 ## 5. La règle de travail qui en sort
 
 5a. Trois affirmations, trois sortes de preuve. « Cette phrase se répète partout » se montre par des exemples pris dans des milieux différents. « Cette phrase est fausse ou incomplète » se montre par la science. « Cette phrase vient de telle personne » demande une source, et la page peut s'en passer.
@@ -54,4 +60,6 @@
 
 ## 6. Piste de forme, à valider par Perig
 
-Partir des phrases que tout le monde a entendues : « j'ai tout essayé », « si tu manges bien, tu n'en as pas besoin », « ça fait de l'urine chère », « si ça marchait, ton médecin t'en parlerait ». Pour chacune : ce qu'elle dit, ce qu'elle fait oublier, la question à poser. Le double verrou viendrait ensuite, comme une des explications. Les deux dernières phrases de la liste n'ont pas encore été cherchées dans nos données.
+Partir des phrases que tout le monde a entendues : « j'ai tout essayé », « si tu manges bien, tu n'en as pas besoin », « ça fait de l'urine chère », « si ça marchait, ton médecin t'en parlerait ». Pour chacune : ce qu'elle dit, ce qu'elle fait oublier, la question à poser. Le double verrou viendrait ensuite, comme une des explications. Premier jet : `_inbox/j-ai-tout-essaye.md`.
+
+6a. **Les phrases dans le corpus Reddit** (tri par mots, approximatif) : « expensive urine » et variantes, 790 ; « une bonne alimentation, donc pas besoin », environ 370 ; « ça marcherait, les médecins le prescriraient », 15 repérages dont environ six vrais, par exemple « If supplements worked doctors would tell you to use them » (r/Biohackers, mfcf4g6) et « if they actually worked doctors would recommend them » (r/StackAdvice, d0tbvir). La dernière phrase existe, mais nos forums ne la montrent pas comme courante.

@@ -23,3 +23,9 @@ Ouvert le 20 décembre 2026, à partir d'une idée de Perig. Thèse pas encore p
 - La formule « only prevent the worsening » est trop forte telle quelle : pour certains nutriments et certaines carences légères, un régime riche suffit à remonter (à vérifier nutriment par nutriment). Et quand les pertes dépassent l'apport (médicaments, malabsorption, âge), même le maintien échoue. Formule plus juste à chercher : « au mieux, un régime de maintien ».
 - Cas possibles : Ferritin 24 (fer héminique et pertes menstruelles), John 68 (B12 fonctionnellement carencée malgré un sérum « normal »), vitamine D en hiver.
 - Sources sur la vitesse de réplétion par l'alimentation seule, nutriment par nutriment : à demander.
+
+## Ajout du 26 décembre 2026 : la définition du problème
+
+Perig, devant un sondage qui demandait si les suppléments « compensent une mauvaise alimentation » : on tombe dans la supplémentation pour soigner l'assiette, et on se fiche de la santé de celui qui la mange. À ce niveau, on avalise une définition du problème qui ignore que les gens peuvent manquer de quelque chose pour des raisons inconnues ou inconnaissables.
+
+Appuis trouvés : Fischer 2007 sur la choline et le guide britannique de 2021 sur le fer (détails dans `notes/exploration/2026-12-26-idees-sans-source.md`, 4d à 4f). Un court passage en est tiré dans `_inbox/j-ai-tout-essaye.md`. Cette page-ci garde le sujet entier.
