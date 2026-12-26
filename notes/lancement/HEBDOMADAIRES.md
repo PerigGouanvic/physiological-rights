@@ -369,3 +369,5 @@ Scripts à écrire à partir de l'inventaire (`notes/exploration/2026-12-22-inve
 ## D. Suivi
 
 Noter ici, vidéo par vidéo, les réactions de Perig mot pour mot, et la musique retenue.
+
+- **H15, I've Tried Everything** (26 décembre 2026) : « Absolument magnifique. » Musique à choisir, page à écrire.
