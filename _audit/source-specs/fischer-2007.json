@@ -5,11 +5,46 @@
  "excerpts": [
   {
    "key": "abstract",
-   "where": "Abstract (full text not consulted)",
+   "where": "Abstract",
    "anchor": "abstract",
    "marks": [
     "77% of men and 80% of postmenopausal women developed fatty liver or muscle damage, whereas only 44% of premenopausal women",
     "6 men developed these signs while consuming 550 mg choline x 70 kg(-1) x d(-1), the AI for choline"
+   ]
+  },
+  {
+   "key": "silent",
+   "where": "Results",
+   "anchor": "(PDF fourni par Perig le 26 décembre 2026)",
+   "marks": [
+    "was not felt by the subjects",
+    "At no time did the subjects feel sick or abnormal"
+   ]
+  },
+  {
+   "key": "sixmen",
+   "where": "Presentation of organ dysfunction in response to the 550-mg choline diet",
+   "anchor": "(PDF fourni par Perig le 26 décembre 2026)",
+   "marks": [
+    "Five of these 6 early depleters exhibited muscle dysfunction",
+    "mean serum CPK activity increased by >7000% on day 10 of the 550-mg choline diet"
+   ]
+  },
+  {
+   "key": "plasma",
+   "where": "Discussion",
+   "anchor": "(PDF fourni par Perig le 26 décembre 2026)",
+   "marks": [
+    "Plasma concentrations likely do not fully reflect intracellular concentrations of these metabolites"
+   ]
+  },
+  {
+   "key": "enough",
+   "where": "Discussion",
+   "anchor": "(PDF fourni par Perig le 26 décembre 2026)",
+   "marks": [
+    "the current AI for choline was sufficient to prevent or reverse organ dysfunction associated with choline deficiency in 46 individuals (81%)",
+    "we cannot be sure that the reversal of organ dysfunction observed was solely due to choline restoration"
    ]
   }
  ]

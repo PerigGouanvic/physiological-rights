@@ -63,3 +63,13 @@
 Partir des phrases que tout le monde a entendues : « j'ai tout essayé », « si tu manges bien, tu n'en as pas besoin », « ça fait de l'urine chère », « si ça marchait, ton médecin t'en parlerait ». Pour chacune : ce qu'elle dit, ce qu'elle fait oublier, la question à poser. Le double verrou viendrait ensuite, comme une des explications. Premier jet : `_inbox/j-ai-tout-essaye.md`.
 
 6a. **Les phrases dans le corpus Reddit** (tri par mots, approximatif) : « expensive urine » et variantes, 790 ; « une bonne alimentation, donc pas besoin », environ 370 ; « ça marcherait, les médecins le prescriraient », 15 repérages dont environ six vrais, par exemple « If supplements worked doctors would tell you to use them » (r/Biohackers, mfcf4g6) et « if they actually worked doctors would recommend them » (r/StackAdvice, d0tbvir). La dernière phrase existe, mais nos forums ne la montrent pas comme courante.
+
+## 7. Le fil trouvé (deuxième version, 26 décembre 2026)
+
+7a. Perig ajoute une phrase : « tu peux toujours en prendre, ça ne te fera probablement pas de mal ». Elle est toxique parce qu'on ne prend pas la peine de répondre, comme devant une croyance religieuse à ne pas brimer. C'est le fil du texte : **comment un besoin du corps s'est-il retrouvé parmi les croyances ?**
+
+7b. La phrase existe presque mot pour mot : « well, it probably won't do you any harm but the NHS protocol is every 12 weeks », à une personne traitée pour une carence en B12, qui a l'impression de passer pour hypocondriaque (r/B12_Deficiency, 1cfznao). Aussi : « Whenever I bring it up I get told "they can't hurt" and he moves on » (r/Supplements, mxrf23k). 169 repérages par mots, avec beaucoup de faux.
+
+7c. **Pourquoi l'amalgame ?** Réponse des auteurs de la liste de Cochrane : ces pratiques sont restées « outside the mainstream medical model », et la définition citée vise ce qui n'appartient pas au « politically dominant health system ». Ils ne se moquent pas, ils travaillent dans un centre de médecine intégrative.
+
+7d. **Fischer 2007 lu en entier.** Les six hommes ne sentaient rien, et leur choline sanguine n'avait pas baissé. Ni l'assiette, ni les symptômes, ni le taux sanguin n'annonçaient le manque. Le résumé contient une erreur probable : « 19 of the subjects » pour 19 % (11 personnes sur 57). Détails dans `_inbox/j-ai-tout-essaye.md`, source 8.

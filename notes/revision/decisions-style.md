@@ -19,6 +19,8 @@ Ce fichier note ce que Perig a tranché une fois pour toutes. Une décision n'y 
 - Évidences (24 décembre 2026) : ne pas prémâcher la pensée. Mots de Perig : « Il y a vraiment un truc avec les évidences, qui va plus loin que ces trois points. Le fait qu'on prémâche la pensée, ça a un effet soporifique. »
   Test, accepté le même jour : arrivé à cette phrase, le lecteur l'a-t-il déjà pensée ? Si oui, elle part. Elle reste si un lecteur de bonne foi pourrait la contester, ou s'il lui manque un fait pour y arriver seul.
 - Le prix (26 décembre 2026) : le site n'écrit jamais qu'une chose est due *parce qu'* elle coûte peu. Perig, devant « se corrige à peu de frais » : « où trace-t-on la ligne ? » La ligne est la fonction : là où l'on sait la rendre, le résultat est dû. Le coût décide seulement de ce que l'État peut invoquer, et c'est à lui de le prouver (Observation générale no 14, § 47). Dire qu'une chose coûte peu reste permis comme fait, ou pour écarter une excuse.
+- Le texte et le travail préparatoire restent séparés (26 décembre 2026, sur *J'ai tout essayé*). Perig : « Je t'ai fait une observation et tu l'as transformée en un ordre d'insérer le contenu tel quel. Ça fait plusieurs fois que tu fais ça : tes textes combinent le texte planifié et le texte de planification dans un seul amalgame d'énoncés disjoints. »
+  Une remarque de Perig sert à revoir le raisonnement, elle n'est pas un passage à insérer. Avant d'envoyer un texte neuf : écrire son fil en une question, et vérifier que chaque section répond à ce que la précédente laisse ouvert. Une trouvaille qui n'a pas de place dans ce fil attend dans la note, même si elle est belle. Test : un lecteur qui n'a pas suivi la conversation comprend-il pourquoi ce paragraphe est là ?
 
 ## À trancher
 

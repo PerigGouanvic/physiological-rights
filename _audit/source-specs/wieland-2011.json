@@ -1,0 +1,51 @@
+{
+ "sid": "wieland-2011",
+ "short": "Wieland et al., 2011",
+ "container": "Alternative Therapies in Health and Medicine",
+ "excerpts": [
+  {
+   "key": "outside",
+   "where": "Developing an operational definition of CAM",
+   "anchor": "The set of CAM interventions is comprised of multiple therapies",
+   "marks": [
+    "there remains a group of therapies that are in some sense outside the mainstream medical model"
+   ]
+  },
+  {
+   "key": "definition",
+   "where": "Theoretical definition, quoting the Institute of Medicine (2005)",
+   "anchor": "is a broad domain of healing resources",
+   "marks": [
+    "other than those intrinsic to the politically dominant health system"
+   ]
+  },
+  {
+   "key": "deficiency",
+   "where": "Exclusions",
+   "anchor": "A second category of exclusion was dietary supplementation",
+   "marks": [
+    "medically diagnosed deficiency states and disorders",
+    "generally self-administered and not dependent on medical professionals"
+   ]
+  },
+  {
+   "key": "overinclusive",
+   "where": "Remaining challenges and opportunities",
+   "anchor": "even though some people may consider these not to be CAM-related",
+   "marks": [
+    "over-inclusive rather than under-inclusive"
+   ]
+  },
+  {
+   "key": "list",
+   "where": "Table 1, list of therapies included as CAM (alphabetical)",
+   "anchor": "(tableau 1, copié du XML de PMC)",
+   "marks": [
+    "Dietary supplements (non-herbal) (e.g., vitamins, hormones, amino acids)",
+    "Distant healing",
+    "Reiki therapy",
+    "Spiritual healing (eg, prayer)"
+   ]
+  }
+ ]
+}
