@@ -1,5 +1,5 @@
 ---
-description: The right to health "is not to be understood as a right to be healthy", says General Comment 14. For a deficit that can be measured and cheaply corrected, it is, and the State owes the result.
+description: The right to health "is not to be understood as a right to be healthy", says General Comment 14. For a deficit that can be measured and corrected, it is, and the State owes the result.
 last_revised: December 2026
 layout: default
 related:
@@ -31,7 +31,7 @@ The United Nations committee that interprets the right to health in the Internat
 
 ## Where health can be measured, it is a right to be healthy
 
-The limit holds for what cannot be guaranteed. It does not hold for a measurable parameter that an inexpensive substrate brings back into range. The right to health is one of progressive realisation, bounded by the resources available to the State (Article 2 of the Covenant{% include cite.html id="icescr-1966" ex="art2" %}), but the same General Comment sets, at paragraph 43, **core obligations** from which a State cannot exempt itself even under resource constraint{% include cite.html id="cescr-gc14" ex="p47" %}, among them access to essential drugs as defined under the WHO Action Programme on Essential Drugs and to "minimum essential food which is nutritionally adequate and safe"{% include cite.html id="cescr-gc14" ex="p43" %}, and the correction of a documented deficit, with a substrate that is cheap and available, sits inside this floor. Civil-law doctrine distinguishes an obligation of **means** (do your best with what the standard of care provides) from an obligation of **results** (the essential parameter shall be maintained), and for such a parameter the right to health requires the obligation of results.
+The limit holds for what cannot be guaranteed. It does not hold for a measurable parameter that the right substrate brings back into range. The right to health is one of progressive realisation, bounded by the resources available to the State (Article 2 of the Covenant{% include cite.html id="icescr-1966" ex="art2" %}), but the same General Comment sets, at paragraph 43, **core obligations** from which a State cannot exempt itself even under resource constraint{% include cite.html id="cescr-gc14" ex="p47" %}, among them access to essential drugs as defined under the WHO Action Programme on Essential Drugs and to "minimum essential food which is nutritionally adequate and safe"{% include cite.html id="cescr-gc14" ex="p43" %}, and the correction of a documented deficit, where we know how to correct it, sits inside this floor. Civil-law doctrine distinguishes an obligation of **means** (do your best with what the standard of care provides) from an obligation of **results** (the essential parameter shall be maintained), and for such a parameter the right to health requires the obligation of results.
 
 ## The State owes the result
 

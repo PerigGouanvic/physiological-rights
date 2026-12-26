@@ -182,7 +182,7 @@ The **1978 Alma-Ata Declaration** names, among the components of primary health 
 
 ## The right to know
 
-Where a hormone governs a pathology of civilisational scale; where its measurement is inexpensive, technically mature, and clinically validated; where its exclusion from routine practice cannot be justified by cost, safety, or scientific uncertainty; where the population that would benefit from measurement includes essentially every adult in the industrialised world; there is a right, grounded in the existing instruments of the right to health, to have the measurement offered.
+Where a hormone governs a pathology of civilisational scale; where its measurement is technically mature and clinically validated; where its exclusion from routine practice cannot be justified by cost, safety, or scientific uncertainty; where the population that would benefit from measurement includes essentially every adult in the industrialised world; there is a right, grounded in the existing instruments of the right to health, to have the measurement offered.
 
 That right implies, in the ordinary case, the inclusion of fasting insulin, HOMA-IR, and where appropriate a post-load insulin dynamic in the routine primary-care panel. It implies, in the direct-to-consumer case, the availability of a low-cost home-collected insulin panel comparable to what is now emerging for continuous glucose. It implies, in the research case, that trials of nutritional and lifestyle interventions of plausible insulin-sensitising mechanism should routinely include insulin as an outcome, so that the invisible evidence base becomes visible.
 

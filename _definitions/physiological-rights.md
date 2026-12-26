@@ -39,7 +39,7 @@ The average for people my age does not answer, because it mixes the sick with th
 
 ## A Right That Can Be Defended
 
-No State can guarantee health, as General Comment 14 says{% include cite.html id="cescr-gc14" ex="p8,p9" %}, and physiological rights do not ask for that. They ask that what is lacking be looked for, with a test able to see it or, failing that, through the signs and the response, that it be given, and that someone check that the function has come back. Refusing to look, refusing to give and failing to check are breaches that can be established and attributed.
+No State can guarantee health, as General Comment 14 says{% include cite.html id="cescr-gc14" ex="p8,p9" %}, and physiological rights do not ask for that. They ask that what is lacking be looked for, with a test able to see it or, failing that, through the signs and the response, that it be given, and that someone check that the function has come back. Refusing to look, refusing to give and failing to check are breaches that can be established and attributed. Where we know how to restore a function, the result is owed, whatever it costs. A State that says it lacks the means has to prove it{% include cite.html id="cescr-gc14" ex="p47" %}.
 
 ## Relation to Existing Rights Frameworks
 

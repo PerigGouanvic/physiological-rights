@@ -1,10 +1,10 @@
 {
- "valide": "2026-12-25",
+ "valide": "2026-12-26",
  "en": {
   "fichier": "_editorials/deficiency-as-rights-violation.md",
-  "blob": "b33ae08dc600052cf30ad10a21be37d90cff58a6",
+  "blob": "9f1e91eed179f1fcacdaddc57b7c1a007d8a26bc",
   "blocs": [
-   "e91f31af6de7",
+   "291d8c741307",
    "d3b2bd935450",
    "bbe5ac7fc121",
    "9c57d5eb851f",
@@ -12,7 +12,7 @@
    "840d5c178777",
    "a10458ea3120",
    "ed74e99852ee",
-   "55551d3e8cd7",
+   "326c00dfa4d6",
    "ae9a025a6bdd",
    "a3b98579a436",
    "7475b9611958",
@@ -21,9 +21,9 @@
  },
  "fr": {
   "fichier": "fr/editorials/deficiency-as-rights-violation.md",
-  "blob": "b51d5869f7796682d3a815237b15b1432c5f7ffe",
+  "blob": "d6ba9f6a29674e8b06475a1d4f83b3b00641b379",
   "blocs": [
-   "31b27e813eb5",
+   "d7f95798d00e",
    "7f8de8e91d1b",
    "e463e21df9e3",
    "e20c70cce645",
@@ -31,7 +31,7 @@
    "9388bf5d7ce5",
    "5ad75167e939",
    "69822b587bef",
-   "a1f22e23e4e9",
+   "3e777f8502ed",
    "a401c4c6e65f",
    "4bf2ae7ac1cb",
    "db7f209a3efc",

@@ -2,7 +2,7 @@
  "valide": "2026-12-26",
  "en": {
   "fichier": "_definitions/physiological-rights.md",
-  "blob": "b2d7b23c3aac8ec39552aa51b0f193ea0b53e97a",
+  "blob": "60068a72ada0c4202e0382febc47ee8fd39fc552",
   "blocs": [
    "31209e549cda",
    "c47fa5615c85",
@@ -16,7 +16,7 @@
    "da792d86020f",
    "b2375dbdf850",
    "11a1bc89841f",
-   "e16a826c32f4",
+   "93795d840e77",
    "2bd785fe5e28",
    "f440608e4583",
    "860afe7f9ad5",
@@ -25,7 +25,7 @@
  },
  "fr": {
   "fichier": "fr/definitions/physiological-rights.md",
-  "blob": "3b9ea5857303cfa9c3b44b491cee192d18ad0fcd",
+  "blob": "7b6f36dfb3890b875c29e706d44a021ec5bc3f26",
   "blocs": [
    "2f299c39b3c7",
    "d7e1c1b99745",
@@ -39,7 +39,7 @@
    "382754273d9b",
    "8ee67f3a7df7",
    "4ab12dfb0bfc",
-   "1304c4ac8527",
+   "51309cb63bdb",
    "787ba1224b62",
    "12537d34437c",
    "66f3bf4ac3f3",

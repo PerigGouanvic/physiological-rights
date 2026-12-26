@@ -1,8 +1,8 @@
 {
- "valide": "2026-12-25",
+ "valide": "2026-12-26",
  "en": {
   "fichier": "_rights/insulin.md",
-  "blob": "66d4bafbeb706ac49e1b3ba8ce19899d402693c0",
+  "blob": "6a9701ef1baa4b62d6722dd48246cb28d78969ca",
   "blocs": [
    "73b1d24fb2dd",
    "e799fddcc72d",
@@ -91,7 +91,7 @@
    "bed4c8f6fe7e",
    "cb3f91d54eee",
    "fea23bee2b64",
-   "43d8bac18723",
+   "2746612fd5e7",
    "f364d67ebefa",
    "18c020d09bc5",
    "cb3f91d54eee",
@@ -124,7 +124,7 @@
  },
  "fr": {
   "fichier": "fr/rights/insulin.md",
-  "blob": "25265f025de13987501d44652f34047851a661b0",
+  "blob": "245003460c6086508820f7bd7df6d132732746d0",
   "blocs": [
    "83c029f197a8",
    "fbf502c1d0e7",
@@ -213,7 +213,7 @@
    "8bd72495d9b0",
    "cb3f91d54eee",
    "c0f95a151517",
-   "1cc4ff4919a4",
+   "364510073702",
    "5fd92f5451ae",
    "e769052c809a",
    "cb3f91d54eee",

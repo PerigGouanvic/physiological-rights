@@ -40,7 +40,7 @@ La moyenne des gens de mon âge ne répond pas, parce qu'elle mélange les malad
 
 ## Un droit qu'on peut défendre {#a-right-that-can-be-defended}
 
-Aucun État ne peut garantir la santé, l'Observation générale no 14 le dit{% include cite.html id="cescr-gc14" ex="p8,p9" %}, et les droits physiologiques ne le demandent pas. Ils demandent qu'on cherche ce qui manque, par un test capable de le voir ou, à défaut, par les signes et la réponse, qu'on le donne, et qu'on vérifie que la fonction est revenue. Refuser de chercher, refuser de donner ou ne pas vérifier sont des manquements qu'on peut constater et imputer.
+Aucun État ne peut garantir la santé, l'Observation générale no 14 le dit{% include cite.html id="cescr-gc14" ex="p8,p9" %}, et les droits physiologiques ne le demandent pas. Ils demandent qu'on cherche ce qui manque, par un test capable de le voir ou, à défaut, par les signes et la réponse, qu'on le donne, et qu'on vérifie que la fonction est revenue. Refuser de chercher, refuser de donner ou ne pas vérifier sont des manquements qu'on peut constater et imputer. Là où l'on sait rendre une fonction, le résultat est dû, quel qu'en soit le prix. L'État qui dit ne pas en avoir les moyens doit le prouver{% include cite.html id="cescr-gc14" ex="p47" %}.
 
 ## Rapport aux cadres de droits existants {#relation-to-existing-rights-frameworks}
 

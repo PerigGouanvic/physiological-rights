@@ -3,7 +3,7 @@ lang: fr
 permalink: /fr/editorials/deficiency-as-rights-violation/
 en_url: /editorials/deficiency-as-rights-violation/
 published: false
-description: "Le droit à la santé « ne saurait se comprendre comme le droit d'être en bonne santé », dit l'Observation générale no 14. Pour un déficit qu'on peut mesurer et corriger à peu de frais, il l'est, et l'État doit le résultat."
+description: "Le droit à la santé « ne saurait se comprendre comme le droit d'être en bonne santé », dit l'Observation générale no 14. Pour un déficit qu'on peut mesurer et corriger, il l'est, et l'État doit le résultat."
 last_revised: décembre 2026
 layout: default
 related:
@@ -35,7 +35,7 @@ Le comité des Nations Unies chargé d'interpréter le droit à la santé inscri
 
 ## Là où la santé se mesure, c'est le droit d'être en bonne santé {#where-health-can-be-measured-it-is-a-right-to-be-healthy}
 
-La limite vaut pour ce qui ne peut pas être garanti. Elle ne vaut pas pour un paramètre mesurable qu'un substrat peu coûteux ramène à un niveau suffisant. Le droit à la santé est à réalisation progressive, dans la limite des ressources dont l'État dispose (article 2 du Pacte{% include cite.html id="icescr-1966" ex="art2" %}), mais la même Observation générale fixe, au paragraphe 43, des **obligations fondamentales** auxquelles un État ne peut se soustraire même quand ses ressources sont limitées{% include cite.html id="cescr-gc14" ex="p47" %}, parmi lesquelles l'accès aux médicaments essentiels définis dans le cadre du Programme d'action de l'OMS pour les médicaments essentiels et à « une alimentation essentielle minimale qui soit suffisante et sûre sur le plan nutritionnel »{% include cite.html id="cescr-gc14" ex="p43" %}, et la correction d'une carence documentée, avec un substrat bon marché et disponible, se situe à l'intérieur de ce plancher. La doctrine civiliste distingue une obligation de **moyens** (faire de son mieux avec ce que la norme de soins prévoit) d'une obligation de **résultat** (le paramètre essentiel doit être maintenu), et pour un tel paramètre, le droit à la santé exige l'obligation de résultat.
+La limite vaut pour ce qui ne peut pas être garanti. Elle ne vaut pas pour un paramètre mesurable que le bon substrat ramène à un niveau suffisant. Le droit à la santé est à réalisation progressive, dans la limite des ressources dont l'État dispose (article 2 du Pacte{% include cite.html id="icescr-1966" ex="art2" %}), mais la même Observation générale fixe, au paragraphe 43, des **obligations fondamentales** auxquelles un État ne peut se soustraire même quand ses ressources sont limitées{% include cite.html id="cescr-gc14" ex="p47" %}, parmi lesquelles l'accès aux médicaments essentiels définis dans le cadre du Programme d'action de l'OMS pour les médicaments essentiels et à « une alimentation essentielle minimale qui soit suffisante et sûre sur le plan nutritionnel »{% include cite.html id="cescr-gc14" ex="p43" %}, et la correction d'une carence documentée, quand on sait la corriger, se situe à l'intérieur de ce plancher. La doctrine civiliste distingue une obligation de **moyens** (faire de son mieux avec ce que la norme de soins prévoit) d'une obligation de **résultat** (le paramètre essentiel doit être maintenu), et pour un tel paramètre, le droit à la santé exige l'obligation de résultat.
 
 ## L'État doit le résultat {#the-state-owes-the-result}
 

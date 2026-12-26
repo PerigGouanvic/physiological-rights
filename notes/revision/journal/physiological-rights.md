@@ -1,6 +1,6 @@
 # Journal : `definitions/physiological-rights`
 
-*Ouvert le 26 décembre 2026. Fond ouvert par Perig (travail sur les fondements). Analyse : `notes/exploration/2026-12-26-fondements-hormones-peptides.md`. Rien n'est publié avant validation.*
+*Ouvert le 26 décembre 2026. Fond ouvert par Perig (travail sur les fondements). Analyse : `notes/exploration/2026-12-26-fondements-hormones-peptides.md`. Publié le même jour dans les deux langues, sans [8], qui reste en chantier. Fin du [9] ajoutée après discussion sur le prix (voir `decisions-style.md`). Le libellé de la figure « obligation de résultat » est devenu « chercher ce qui manque · donner · vérifier ».*
 
 ## Version 1, proposée le 26 décembre 2026 (français d'abord, l'anglais suivra)
 
