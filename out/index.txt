@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-26 04:21 UTC
+# Generated: 2026-12-26 09:10 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -5434,7 +5434,7 @@ He was "deep down, sure it was famine oedema",{% include cite.html id="cochrane-
 
 Some of them wrote it down. *The Vitamins in Medicine*, in its edition of 1946, tells of patients in a stupor who recovered within a few days on a high-calorie diet, nicotinic acid and the B vitamins, while patients whose stupor had another known cause did not respond.{% include cite.html id="bicknell-prescott-1946" ex="stupor" %}
 
-This resource asks for what Archie Cochrane asked for in 1979, that what is already known be gathered and sorted,{% include cite.html id="chalmers-1993" ex="charter" %} including the physiology of nutrients and what doctors have observed without making a trial of it. In the meantime, when someone probably lacks a nutrient and it can be given to them safely, it is owed to them.
+This resource asks for what Archie Cochrane asked for in 1979, that what is already known be gathered and sorted,{% include cite.html id="chalmers-1993" ex="charter" %} including the physiology of nutrients and what doctors have observed without making a trial of it. In his book of 1972 he wrote himself that it would be "entirely untrue" to call the randomised trial the only technique of any value in medical research.{% include cite.html id="cochrane-1972" ex="only" %} In the meantime, when someone probably lacks a nutrient and it can be given to them safely, it is owed to them.
 
 Living books have a weakness, which Bradbury does not hide. The man who has learned Plato by heart says of him: "I don't understand a damned word of it. I just say it. It's up to you to understand."{% include cite.html id="bradbury-1951" ex="living" %} A doctor can be wrong about why a patient got better, and even about whether the treatment had anything to do with it, and trials were invented for that reason. But the man who saw his prisoners recover on yeast did not know why either, and he carried that page for forty-three years before he set it down in print. Archie Cochrane was a living book too.
 ====END: _critique/cochrane-451.md====
