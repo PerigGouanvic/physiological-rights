@@ -1,0 +1,40 @@
+{
+ "valide": "2026-12-26",
+ "en": {
+  "fichier": "_glossary/cochrane.md",
+  "blob": "e373067c8077249884cce9657584c4d7220eb2c4",
+  "blocs": [
+   "77a71d2be5b2",
+   "df7497ff02f2",
+   "c590111e4fa8",
+   "1ddd65a24a32",
+   "4f03c2355127",
+   "bdaf56864f1a",
+   "aa6710137685",
+   "6407f714eb83",
+   "320f1049d38c",
+   "aeba71ea1c7a",
+   "37bcaa2f6aff",
+   "c06a1027578a"
+  ]
+ },
+ "fr": {
+  "fichier": "fr/glossary/cochrane.md",
+  "blob": "29fb36ddd4a7ed50274f10a4d8ee35ee47dea735",
+  "blocs": [
+   "f4e43606b62b",
+   "a56b824c9ee2",
+   "28dcc2e750df",
+   "a3fdd65f5527",
+   "fb8c30c84423",
+   "e0cfd16bcbbf",
+   "28b1d42655d5",
+   "94561d750613",
+   "4de7143e7bc4",
+   "aeba71ea1c7a",
+   "9f963b74085c",
+   "bef2598decb7"
+  ]
+ },
+ "motifs": []
+}
