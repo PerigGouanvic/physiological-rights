@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 11:43 UTC",
+ "updated": "2026-12-27 11:50 UTC",
  "feeds": [
   {
    "who": "Nick Norwitz",
@@ -13,9 +13,9 @@
    "who": "Nick Norwitz",
    "kind": "news",
    "source": "Google News: \"Nick Norwitz\"",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Nick Norwitz",
@@ -45,40 +45,40 @@
    "who": "Christopher Palmer",
    "kind": "news",
    "source": "Google News: \"Christopher Palmer\" psychiatrist",
-   "ok": true,
-   "count": 1,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "who": "Georgia Ede",
    "kind": "news",
    "source": "Google News: \"Georgia Ede\"",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Iain Campbell",
    "kind": "news",
    "source": "Google News: \"Iain Campbell\" bipolar",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Julia Rucklidge",
    "kind": "news",
    "source": "Google News: \"Julia Rucklidge\"",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Julia Rucklidge",
    "kind": "paper",
    "source": "PubMed: Rucklidge JJ[au]",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": ""
   },
   {
@@ -93,9 +93,9 @@
    "who": "David Ludwig",
    "kind": "news",
    "source": "Google News: \"David Ludwig\" nutrition",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Marty Kendall",
@@ -117,9 +117,9 @@
    "who": "Jerold Mande",
    "kind": "news",
    "source": "Google News: \"Jerold Mande\"",
-   "ok": true,
-   "count": 2,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Lily Nichols",
@@ -141,17 +141,17 @@
    "who": "Lisa McCorkell and Hannah Davis",
    "kind": "news",
    "source": "Google News: \"Patient-Led Research Collaborative\"",
-   "ok": true,
-   "count": 2,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Ed Yong",
    "kind": "news",
    "source": "Google News: \"Ed Yong\"",
-   "ok": true,
-   "count": 6,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Cort Johnson",
@@ -165,17 +165,17 @@
    "who": "Olivier De Schutter",
    "kind": "news",
    "source": "Google News: \"Olivier De Schutter\"",
-   "ok": true,
-   "count": 5,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Guillaume Fond",
    "kind": "news",
    "source": "Google News: \"Guillaume Fond\"",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Guillaume Fond",
@@ -189,17 +189,17 @@
    "who": "Albert Danan",
    "kind": "news",
    "source": "Google News: \"Albert Danan\"",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Stéphane Horel",
    "kind": "news",
    "source": "Google News: \"Stéphane Horel\"",
-   "ok": true,
-   "count": 2,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Formindep",
@@ -213,41 +213,41 @@
    "who": "Catherine Tourette-Turgis",
    "kind": "news",
    "source": "Google News: \"Tourette-Turgis\"",
-   "ok": true,
-   "count": 1,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "UN Special Rapporteur on the right to food",
    "kind": "news",
    "source": "Google News: \"Special Rapporteur on the right to food\"",
-   "ok": true,
-   "count": 9,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Rapporteur de l'ONU sur le droit à l'alimentation",
    "kind": "news",
    "source": "Google News: \"droit à l'alimentation\" rapporteur",
-   "ok": true,
-   "count": 5,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Nutritional psychiatry",
    "kind": "news",
    "source": "Google News: \"nutritional psychiatry\" OR \"metabolic psychiatry\"",
-   "ok": true,
-   "count": 3,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "who": "Patient-led research",
    "kind": "news",
    "source": "Google News: \"patient-led research\"",
-   "ok": true,
-   "count": 6,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   }
  ]
 }

@@ -10,6 +10,16 @@
   "origin": "The New York Times"
  },
  {
+  "who": "Cort Johnson",
+  "lang": "en",
+  "kind": "web",
+  "title": "Whoa! Small Blood Vessels Are Normal in Long COVID … but Oxygen Extraction is Not (?)",
+  "link": "https://www.healthrising.org/blog/2026/12/26/small-blood-vessels-long-covid/?utm_source=rss&utm_medium=rss&utm_campaign=small-blood-vessels-long-covid",
+  "date": "2026-12-26",
+  "summary": "Major Takeaways Widespread damage or dysfunction of the small blood vessels is not present in long COVID (but could be present in the muscles and brain). Oxygen extraction seems impaired, and the small blood vessels may be inordinately vasoconstricted (narrowed) at rest. While…",
+  "origin": ""
+ },
+ {
   "who": "Patient-led research",
   "lang": "en",
   "kind": "news",
@@ -1587,16 +1597,6 @@
   "link": "https://www.healthrising.org/blog/2026/10/28/pathogen-t-cells-long-covid/?utm_source=rss&utm_medium=rss&utm_campaign=pathogen-t-cells-long-covid",
   "date": "2026-10-28",
   "summary": "Geoff’s Narration The GIST One of the immune system’s premier hunter-killer cells, cytotoxic (killer) T cells (CD8) find infected, cancerous, or damaged cells, and then bore holes into them and trigger their suicide program. We rely on them to mop up infections. If they don’t…",
-  "origin": ""
- },
- {
-  "who": "David Tuller",
-  "lang": "en",
-  "kind": "web",
-  "title": "Trial By Error: Protest at Norwegian Parliament Over Upcoming “Long-Term Fatigue” Guidelines",
-  "link": "https://virology.ws/2026/10/27/trial-by-error-protest-at-norwegian-parliament-over-upcoming-long-term-fatigue-guidelines/",
-  "date": "2026-10-27",
-  "summary": "By David Tuller, DrPH In Norway this week, three major patient advocacy organizations—the Norwegian ME Association, the Norwegian Covid Association, and ME Parents—are planning a demonstration outside the country’s parliament in Oslo, the capital. Their main demand: a separate…",
   "origin": ""
  }
 ]
