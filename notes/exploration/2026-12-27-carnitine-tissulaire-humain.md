@@ -2901,7 +2901,9 @@ l'intensité → faire plus de travail.
 ### La seconde moitié : le raccord aux adaptations
 
 18c. **Shannon 2018 est le test qui existe déjà, et il est négatif. Lu au résumé
-seulement — texte intégral demandé à Perig.** Shannon, Ghasemi, Greenhaff et
+seulement — texte intégral demandé à Perig.** *(Corrigé le 27 au soir après
+lecture intégrale du PDF fourni par Perig : le résumé induit en erreur, et la
+qualification « négatif » ne tient pas telle quelle. Voir section 19.)* Shannon, Ghasemi, Greenhaff et
 Stephens, *Scand J Med Sci Sports*, `10.1111/sms.12885`, PMID 28345160. Le titre
 dit tout : « Increasing skeletal muscle carnitine availability **does not alter
 the adaptations to high-intensity interval training** ». Vingt et un hommes
@@ -2975,3 +2977,112 @@ contradicteur renvoie d'une seule citation. S'ajoute que le mot « vitamine »
 ramène précisément la maladie de carence classique que le site refuse comme
 définition du manque. **La version qui survit à Shannon ne promet pas une
 performance : elle dit que le besoin ne devient visible que sous charge.**
+
+## 19. Shannon 2018 lu en entier : ce n'est pas une réfutation, et le texte contient le meilleur résultat de la journée
+
+19a. **PDF fourni par Perig et lu en entier le 27 au soir.** Shannon, Ghasemi,
+Greenhaff et Stephens, *Scand J Med Sci Sports*, `10.1111/sms.12885`, accepté le
+20 mars 2017. **Quatrième fois de la journée que le résumé déforme le texte**,
+après Mancilla (13e), Costell (10d) et Lee (16g).
+
+19b. **Le protocole, exactement.** Vingt et un hommes sains, **non entraînés**,
+non végétariens, 23 ± 2 ans, IMC 24,2 ± 1,1, VO2max 45 ± 3 mL/kg/min. Deux
+salves de 3 minutes à 100 % de la puissance maximale, séparées par **5 minutes
+de repos passif**, avec quatre biopsies. Puis quatorze d'entre eux, **sept par
+groupe**, tirés au sort : 24 semaines d'entraînement supervisé, trois fois par
+semaine (échauffement 3 min à 25 % puis 3 × 3 min à 100 % de la puissance
+maximale plus une quatrième salve jusqu'à épuisement, durant d'ordinaire moins
+de 5 minutes), avec deux fois par jour 80 g de glucides, ou 80 g de glucides
+plus 2,25 g de L-carnitine L-tartrate (**1,5 g de carnitine**). Soit **3 g de
+carnitine et 160 g de glucides par jour**, le protocole exact de Wall 2011.
+
+19c. **Premier fait caché par le résumé : la charge a presque échoué, et le
+« +30 % » est pour moitié l'effet d'une baisse du témoin.** Carnitine totale
+musculaire du groupe témoin : **17,8 ± 1,0 au départ, 15,7 ± 1,2 à 12 semaines
+(P = 0,04), 16,9 ± 1,0 à 24 semaines**. Groupe carnitine : **19,4 au départ,
+19,5 à 12 semaines (P = 0,9), 20,9 ± 1,8 à 24 semaines — et seulement une
+tendance, P = 0,06**. L'écart significatif est celui des *variations* : +1,5 ± 0,7
+contre −0,9 ± 0,6 mmol/kg sec, P = 0,04. Les auteurs l'écrivent eux-mêmes :
+« the carnitine loading strategy used here was able to **avert the observed
+decline** in muscle carnitine content ». **Le supplément n'a pas chargé le
+muscle : il a empêché une perte.**
+
+19d. **Deuxième fait, et c'est le meilleur résultat de la journée : l'entraînement
+intense vide le muscle de sa carnitine, et le plus fort au moment où il adapte le
+plus.** « Here, we found **12 weeks of HIIT to be associated with a transient 12 %
+decline in skeletal muscle total carnitine content** (in CON), before partial
+restoration after 24 weeks. » Les auteurs disent la cause inconnue et avancent
+deux pistes : la charge de 160 g de glucides, ou « an adaptation to the **highly
+glycolytic nature of the training paradigm during the initial 8-12 weeks of the
+intervention when the gains in work output and VO2max (and presumably metabolic
+adaptations) were greatest** ». Autrement dit, de leur propre main : **la phase
+de plus forte adaptation est la phase de plus forte perte de carnitine.** Ils
+n'en tirent rien. C'est très exactement la lecture de
+`notes/exploration/2026-12-26-oxydation-comme-manque.md` : on mesure l'adaptation,
+on ne mesure pas ce qu'elle consomme.
+
+19e. **Troisième fait, décisif pour le statut de l'étude : l'intervention n'a fait
+effet qu'après la fin de l'adaptation.** « These adaptations occurred **primarily
+between 0 and 12 weeks, with no further improvements observed between 12 and
+24 weeks** » — or à 12 semaines la carnitine musculaire du groupe traité n'avait
+pas bougé (19,4 contre 19,5, P = 0,9). **Tout ce que l'étude voulait influencer
+était déjà acquis quand la carnitine est enfin montée.** Les auteurs relèvent la
+chronologie des adaptations et s'interrogent sur ce qui se passe au-delà de
+12 semaines, mais **ne la rapprochent jamais de la chronologie de leur propre
+intervention**. Observation de ma part, et elle est vérifiable sur deux phrases
+de leur texte.
+
+19f. **Quatrième fait, admis par les auteurs : l'épreuve était trop courte pour
+que le tampon compte.** « It is possible that the **3-minute exercise bouts** were
+of **insufficient duration** to allow the plateau in acetyl-group accumulation
+typically observed within 10 minutes of exercise at 75-90 % VO2max, such that the
+maximal capacity of carnitine to buffer mitochondrial acetyl-group accumulation
+becomes **less critical**. Indeed, carnitine acetylation during bout 2 reached
+only **~35 % of the free + acetylcarnitine pool**. This value is approximately
+**half** that observed following 20 minutes of exercise at 80 % VO2max, whereupon
+increasing skeletal muscle carnitine availability **did indeed influence anaerobic
+energy production**. » **Le tampon n'était rempli qu'à moitié : ils n'ont jamais
+mis le système dans l'état où la carnitine est connue pour agir.**
+
+19g. **Cinquième fait : les auteurs eux-mêmes refusent d'étendre leur résultat
+aux malades du métabolisme.** Section Perspectives : « These observations may
+still be relevant to training paradigms that employ steady-state exercise
+intensities **lower than 100 % Wattmax** and are worthy of further study,
+**particularly in conditions where lipid or carbohydrate metabolism may be
+perturbed**. » Ils désignent exactement la population de l'hypothèse de Perig et
+disent qu'elle reste ouverte.
+
+19h. **Sur la puissance, ce qu'ils disent et ce que ça vaut.** « The previously
+reported adaptations were observed in 7 participants, so it is unlikely that
+differences in the present study were masked by insufficient power. » Argument
+faible : qu'une étude antérieure ait détecté un effet sur **d'autres** variables
+avec sept sujets ne dit rien de la puissance de celle-ci sur le VO2max. Aucun
+calcul de puissance n'est rapporté.
+
+19i. **Un résultat propre à l'étude, à garder pour lui-même.** Contrairement à
+Bangsbo, la dégradation de phosphocréatine a été **2,3 fois plus forte à la
+seconde salve** qu'à la première, avec glycogénolyse doublée et production d'ATP
+non mitochondriale 71 % plus haute : la fourniture mitochondriale était
+**compromise** à la deuxième salve. Et après 24 semaines, ces mêmes indices
+tombent **au-dessous de ceux de la première salve d'avant entraînement**. Le
+glycogène de repos monte de 50 % (témoin) et 40 % (carnitine). **L'entraînement
+règle à lui seul le problème que la carnitine devait régler** — ce qui, avec 19d,
+dit que la place de la carnitine est au début, et pour tenir le pool, pas pour
+le gonfler.
+
+19j. **Verdict révisé.** Shannon 2018 **n'est pas une réfutation de l'hypothèse
+de Perig**. C'est un essai où l'intervention n'a pris effet qu'après la fin de
+l'adaptation (19e), où la charge n'a fait qu'éviter une perte (19c), où l'épreuve
+était trop brève pour solliciter le tampon de l'aveu des auteurs (19f), mené chez
+des hommes de 23 ans à l'IMC de 24, sept par groupe (19b, 19h), et dont les
+auteurs excluent eux-mêmes l'extension aux métabolismes perturbés (19g). **Ce
+qu'il établit solidement est autre chose : l'entraînement intense consomme la
+carnitine du muscle, et la supplémentation empêche cette perte.**
+
+19k. **Ce que cela fait au garde-fou de 18h.** La formule « carnitine – the HIIT
+vitamin » reste à écarter, mais plus pour la raison que j'avais donnée. Elle ne
+se réfute plus par le titre de Shannon. Elle reste mauvaise parce qu'elle promet
+une performance, parce que « vitamine » ramène la maladie de carence classique,
+et parce que l'étude montre que chez un jeune homme sain l'entraînement seul
+suffit. **La formule juste est à l'envers de celle-là : ce n'est pas que la
+carnitine améliore le HIIT, c'est que le HIIT consomme la carnitine.**
