@@ -1834,8 +1834,10 @@ pas : chez leurs témoins la carnitine libre fait 87 % de la totale (39,3 sur
 pas mettre les valeurs d'Anil sur la même échelle que les autres dans un
 tableau du site.**
 
-9ag. **Restent demandés, inchangés** : Lindeboom 2014 (`10.1172/JCI74830`) et
-Costell 1989 (`10.1016/0006-291X(89)91360-0`) en premier, puis Evans 2004,
+9ag. **Mise à jour du 27 au soir, après les deux derniers envois de Perig** :
+Lindeboom 2014 et Costell 1989 ont été fournis et lus en entier (sections 13 et
+10). **Plus aucun document ne bloque une affirmation.** Restent, par ordre
+d'utilité décroissante : Evans 2004,
 Debska-Slizien 2007, Sandstedt 1986, Wächter 2002, Samborowska 2023,
 Melegh 1997, Lennon 1986, Harper 1993 (PMID 8472351), Pooyandjoo 2016,
 Talenezhad 2020, Davis 1990, Sachan 2000 et Sachan 2005. Le détail et les DOI
@@ -2045,6 +2047,14 @@ stock ; quand le flux d'acétyl-CoA augmente, la même quantité de carnitine
 cesse de suffire.** Formulée ainsi, elle est cohérente avec tout ce que le
 dossier contient, et elle n'est contredite par aucune mesure.
 
+**Correction du 27 au soir, après lecture de Lindeboom (13i)** : la stabilité du
+stock est bien le constat du dossier, mais elle repose sur des études
+sous-dimensionnées. Chez Lindeboom, la carnitine totale du muscle est
+numériquement 30 % plus basse chez les obèses et les diabétiques que chez les
+athlètes, sans atteindre le seuil avec cinq à onze sujets par groupe. **Dire
+« le stock ne bouge pas » est trop fort ; dire « personne ne l'a montré
+différent, et les études qui ont essayé étaient trop petites » est exact.**
+
 **Ce qui manque pour la trancher** : aucune mesure tissulaire n'a jamais été
 faite **pendant** une perte de poids, et aucun essai de charge en carnitine n'a
 été fait chez des personnes en excès de poids (7b, 7p). Le décompte des essais
@@ -2107,9 +2117,15 @@ d'ailleurs une illustration du propos général du site.
 2. **On sait pourtant ce que coûte le manque** (4duodecies, 9e à 9n) : le
    modèle pivalate, chiffré, sur volontaires sains, avec des signes d'organe.
    C'est la borne inférieure, et c'est la seule.
-3. **Ce qui baisse n'est pas le stock mais le tampon** (7f, 7g, 10e, 11b) :
-   acétylcarnitine et CrAT, dans le diabète, l'obésité, l'âge et le soléaire.
-   C'est le fil qui relie quatre littératures séparées, et il n'a pas été tiré.
+3. **Ce qui baisse n'est pas le stock mais la machine qui s'en sert** (7f, 7g,
+   10e, 11b, 13k) : l'activité de la CrAT, mesurée sur biopsie, et le signal
+   d'acétylcarnitine en spectroscopie. C'est le fil qui relie quatre
+   littératures séparées, et il n'a pas été tiré. **Révisé le 27 au soir
+   (section 13)** : le pilier est l'enzyme, pas le métabolite — le dosage
+   chimique de l'acétylcarnitine dans le tissu va dans le même sens sans
+   atteindre le seuil, et ne corrèle pas avec le signal spectroscopique chez
+   les mêmes personnes. Et l'âge explique le signal aussi bien que l'obésité
+   partout sauf chez Klepochová.
 4. **Le soléaire comme cas limite** (section 11), posé en hypothèse et en
    protocole, pas en résultat.
 5. **Ce que personne n'a mesuré** : pendant une perte de poids ; dans un
