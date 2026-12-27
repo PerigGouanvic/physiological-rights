@@ -3,6 +3,7 @@
 
 import os
 import glob
+import re
 from datetime import datetime, timezone
 
 COLLECTIONS = [
@@ -111,6 +112,11 @@ def generate_export():
         for filepath in files:
             with open(filepath, 'r', encoding='utf-8') as f:
                 content = f.read()
+            # An unpublished page (published: false) is not on the site, so it
+            # does not belong in the export either: /out.txt would publish it
+            # again. Same test as scripts/traduction.py.
+            if re.search(r'(?m)^(published: false|redirect_to:)', content):
+                continue
             lines.append(f'====FILE: {filepath}====')
             lines.append(content.rstrip('\n'))
             lines.append(f'====END: {filepath}====')
