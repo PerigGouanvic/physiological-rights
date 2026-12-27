@@ -2472,3 +2472,97 @@ minces et des personnes en excès de poids, appariées sur l'âge et la conditio
 physique, avec des effectifs calculés sur une variabilité de 40 à 60 %, c'est-à-
 dire une trentaine de sujets par groupe. Aucune des trois ci-dessus ne remplit
 plus de deux de ces quatre conditions.
+
+## 15. Trois textes intégraux relus le 27 au soir pour écrire le plan, et ce qu'ils déplacent
+
+15a. **Pourquoi cette section.** Avant d'écrire le plan de la page, j'ai rouvert
+sur PMC les trois seuls articles du dossier qui portent le volet
+obésité-diabète-acétylcarnitine : **Mancilla 2023** (PMC9870054),
+**Klepochová 2020** (PMC7497241) et **Bruls 2019** (PMC6945245), tous trois
+**lus en entier**. Les sections 7f, 11b et 13 les tenaient déjà pour lus, mais
+sur des passages. Trois choses en sortent, et toutes trois réduisent ce qu'on
+peut écrire. Elles corrigent les points 0h, 0i, 7g et 13k.
+
+15b. **Le post hoc publié sur la CrAT oppose les athlètes à tout le monde, y
+compris aux minces sédentaires.** Mancilla, qui est du même laboratoire et
+rapporte les résultats de Lindeboom comme siens, écrit mot pour mot : « We
+previously published that skeletal muscle CrAT protein activity was
+significantly lower in patients with T2DM or OB **and UT individuals**, as
+compared with **T volunteers** (P < 0,01), whereas skeletal muscle
+acetylcarnitine content was significantly lower in patients with T2DM as
+compared with T individuals (P = 0,017). » Autrement dit, le seul contraste que
+le post hoc publié établit est **contre les athlètes**. L'écart entre minces
+sédentaires et obèses — 65,4 contre 53,4 — n'y figure pas. Mon recalcul de
+Welch sur les moyennes et erreurs standard publiées (**mes calculs, pas ceux des
+auteurs**, et post hoc) : −18 %, t = 2,32, **p = 0,045 sans aucune correction**,
+contre p = 0,007 pour athlètes contre minces et p < 0,001 pour athlètes contre
+obèses. **Conséquence d'écriture** : la phrase juste est « l'enzyme est plus
+active chez les athlètes que chez tous les autres », et non « elle est basse
+chez les obèses ». Le gradient que 0h présentait comme le pilier du volet
+obésité est d'abord un gradient d'entraînement.
+
+15c. **Et la cohorte est masculine.** Mancilla, méthodes : « As reported
+previously (9), **38 male volunteers**, including 9 older patients with T2DM ;
+8 older individuals with OB ; 9 young, lean, UT volunteers ; and 12 young, lean,
+endurance-trained individuals participated as cohort 1 ». C'est la cohorte de
+Lindeboom. Tout le volet CrAT et spectroscopie de Maastricht porte donc sur des
+hommes ; Klepochová, elle, inclut les deux sexes. À dire sur la page.
+
+15d. **Deuxième chose, et c'est la plus gênante : le seul dispositif où les
+groupes sont appariés sur l'IMC trouve le signal dans l'autre sens.** Bruls
+2019, texte intégral : « skeletal muscle acetylcarnitine concentrations in the
+morning at 7:00 AM were not significantly different between NGT and IGT
+(**0,37 ± 0,09 vs 0,65 ± 0,15 µmol/kg ww** respectively, p = 0,111), and **if
+anything tended to be elevated in IGT**. » Douze tolérants contre onze
+intolérants, même IMC (28,9 contre 29,7), même masse grasse, vaste latéral,
+même méthode que Lindeboom et même laboratoire. Le point 7e ne retenait que les
+dosages de biopsie (C0 p = 0,416 ; C2 p = 0,535) ; le signal spectroscopique de
+repos, lui, est numériquement **plus haut** chez les intolérants. **Conséquence
+d'écriture** : le fil « le tampon baisse quand le métabolisme se dégrade » ne
+survit pas à l'appariement sur l'IMC. Il reste vrai du contraste athlètes
+contre diabétiques, qui est aussi un contraste d'âge et d'entraînement.
+
+15e. **Troisième chose : chez Mancilla, l'association de la CrAT disparaît
+quand on tient compte de la capacité mitochondriale.** « The association between
+CrAT protein activity and PCr on-kinetics halftime **was not significant after
+adjusting for the PCr recovery after exercise (r = −0,17, P = 0,37)** », alors
+que celle de l'acétylcarnitine survit à l'ajustement (r = −0,40, P = 0,034). Le
+point 7f rapportait les deux corrélations brutes (r = −0,56 et r = −0,47) sans
+cet ajustement. **Donc** : l'inertie mitochondriale et la CrAT basse vont
+ensemble, mais elles suivent toutes deux la capacité oxydative du muscle, qui
+est le propre de l'entraînement.
+
+15f. **Ce que Bruls dit aussi, et qu'il faut porter au décompte des essais de
+charge (7d).** Trente-six jours à 2 g/j chez des intolérants : la carnitine
+libre du muscle **ne bouge pas** (p = 0,356), l'acétylcarnitine de biopsie non
+plus (p = 0,371). Ce qui bouge est la capacité à former de l'acétylcarnitine à
+l'exercice (4,23 contre 3,60 mmol/kg ww, p = 0,017), la montée de
+l'acétylcarnitine au fil de la journée, et les acylcarnitines à longue chaîne,
+qui baissent (p = 0,027). La flexibilité métabolique est restaurée, la
+sensibilité à l'insuline ne l'est pas (ΔRd 11,74 contre 13,32, p = 0,512). **À
+ne pas compter comme une charge réussie du pool** : c'est un effet de flux sur
+un pool inchangé, et c'est exactement la distinction que 12b demandait.
+
+15g. **Une précision à porter au point 13e, en défense de Mancilla.** Son
+introduction écrit « acetylcarnitine content in human skeletal muscle », ce qui
+est faux du dosage de biopsie ; mais ses résultats et ses figures disent
+partout « **in vivo** skeletal muscle acetylcarnitine content » et donnent
+n = 35, c'est-à-dire la spectroscopie. L'imprécision est dans la phrase
+d'introduction, pas dans le corps de l'article. La consigne de 13e ne change
+pas.
+
+15h. **Recalculs de puissance faits pour le plan, tous de ma main et post hoc**
+(test de Welch à partir des moyennes et erreurs standard publiées par
+Lindeboom ; effectifs de biopsie 11/6/5/9). Carnitine totale : athlètes contre
+obèses p = 0,119 ; minces contre obèses p = 0,432. Acétylcarnitine LC-MS :
+athlètes contre obèses p = 0,070 ; minces contre obèses p = 0,101. CrAT :
+athlètes contre minces p = 0,007 ; athlètes contre obèses p < 0,001 ; minces
+contre obèses p = 0,045 ; minces contre diabétiques p = 0,054 ; obèses contre
+diabétiques p = 0,894. Corrélations publiées, p recalculés : r = −0,53 à n = 25
+donne p = 0,006 ; r = −0,55 à n = 31 donne p = 0,001 ; r = −0,34 à n = 25 donne
+p = 0,096 ; r = 0,28 à n = 31 donne p = 0,127. **Aucun de ces nombres ne va sur
+la page sans être annoncé comme un recalcul.**
+
+15i. **Le plan de la page, écrit à partir de tout ce qui précède, est dans
+`notes/exploration/2026-12-27-carnitine-plan-de-page.md`.** Rien n'est rédigé
+pour le site.
