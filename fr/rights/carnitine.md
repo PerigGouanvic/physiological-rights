@@ -51,11 +51,11 @@ Deux précisions, pour que l'image ne trompe pas. La pelle ne brûle rien : elle
 
 La carnitine n'est pas classée parmi les vitamines. L'institution américaine qui fait autorité en la matière la dit **« conditionnellement essentielle »**, et le mot qui porte tout le poids de la phrase est *seulement* : les besoins en carnitine dépassent la capacité de l'individu à la synthétiser « **seulement dans certaines conditions** (par exemple la naissance prématurée ou un dysfonctionnement rénal) ».{% include cite.html id="ods-carnitine" ex="conditional" %}
 
-Peggy Borum, en 1986, avait dressé la liste de ces conditions, et elle est plus longue qu'on ne le dit : prématurés, enfants atteints d'acidurie organique — dont le besoin est « grandement augmenté pour que la carnitine serve à l'excrétion des acides organiques qui s'accumulent » —, patients en hémodialyse, traitements par acide valproïque, « et les stress métaboliques tels que traumatisme, sepsis, défaillance d'organe ».{% include cite.html id="borum-1986" ex="abstract" %}
+Peggy Borum, en 1986, avait dressé la liste de ces situations, et elle est plus longue qu'on ne le dit : prématurés, patients en hémodialyse, traitements par acide valproïque, « et les stress métaboliques tels que traumatisme, sepsis, défaillance d'organe », enfants atteints d'aciduries organiques, enfin, dont le besoin est « grandement augmenté pour que la carnitine serve à l'excrétion des acides organiques qui s'accumulent ».{% include cite.html id="borum-1986" ex="abstract" %} Sur ce dernier point, la suite lui a donné raison. En 1993, Charles Stanley et ses collègues suivent des patients atteints de quatre maladies héréditaires, dont deux aciduries organiques. Dès qu'on arrête le supplément, leur carnitine sanguine retombe en deux à quatre jours. Les acylcarnitines perdues dans l'urine n'expliquent pas tout : **le rein laisse aussi filer la carnitine libre**.{% include cite.html id="stanley-1993" ex="abstract" %}
 
-Vingt-trois ans plus tard, Noland ajoutait à cette liste trois états qui ne sont ni rares ni aigus : **le vieillissement, le diabète et l'obésité alimentaire**, où « la diminution de la carnitine corporelle totale » est un trait commun. Et il formulait la règle qui change la portée du mot : **les besoins en carnitine augmentent sous stress métabolique soutenu**.{% include cite.html id="noland-2009" ex="abstract" %}
+Vingt-trois ans plus tard, l'équipe de Noland décrit une baisse de la carnitine corporelle totale dans trois autres états, qui ne sont ni rares ni aigus : **l'âge avancé, le diabète génétique et l'obésité causée par l'alimentation**. Ses expériences portent sur des rongeurs et sur des cellules musculaires humaines en culture. Elle s'appuie sur des données alors récentes, qui suggèrent que **les besoins en carnitine augmentent sous stress métabolique soutenu**.{% include cite.html id="noland-2009" ex="abstract" %} Chez l'humain, on trouve aussi une carnitine sanguine plus basse dans le diabète de type 1 : chez 47 enfants et adolescents, elle est d'autant plus basse que la maladie est ancienne.{% include cite.html id="mamoulakis-2004" ex="abstract" %}
 
-Une condition qui touche une fraction croissante de l'humanité n'est plus une exception. Le mot « conditionnellement » {% include term.html id="conditionally-essential" %} ne décrit alors plus une circonstance : il décrit une politique.
+Si cela se confirme chez l'humain, le besoin accru de carnitine n'a plus rien d'exceptionnel. Le mot « conditionnellement » {% include term.html id="conditionally-essential" %} laisse entendre que ce besoin tient à une circonstance particulière de l'organisme. Mais quand cette circonstance s'appelle l'âge, le diabète ou l'obésité, continuer à la traiter comme une exception n'est plus un constat de physiologie : c'est un choix de politique de santé.
 
 ---
 
@@ -84,8 +84,6 @@ Et c'est cette même poignée que le microbiote intestinal arrache pour en faire
 C'est le point que la littérature répète sans jamais en tirer la conséquence.
 
 Deux adultes souffrant de douleurs musculaires et de fatigue à l'effort : la biopsie montre une carnitine musculaire réduite à **15 % et 21 % des valeurs normales**, tandis que « les taux sériques de carnitine étaient soit normaux, soit diminués ». Quatre mois de carnitine orale ont fait disparaître les symptômes, et une seconde biopsie l'a confirmé.{% include cite.html id="vielhaber-2004" ex="abstract" %}
-
-Dans l'acidurie glutarique de type I, le même phénomène : sur dix patients dont le plasma était disponible, **neuf avaient une concentration plasmatique de glutarylcarnitine normale**, alors que l'excrétion urinaire était élevée chez tous.{% include cite.html id="tortorelli-2005" ex="abstract" %}
 
 Et le renversement, qui achève de disqualifier la lecture naïve : dans la stéatose hépatique, la carnitine plasmatique n'est pas basse, **elle est haute**. Une carnitine plasmatique au tertile supérieur s'accompagne d'un risque de stéatose multiplié par 1,79 ; la bétaïne, elle, est protectrice.{% include cite.html id="ma-2024" ex="abstract" %} Dans la stéatohépatite, la carnitine libre et plusieurs acylcarnitines sont plus élevées que chez les témoins.{% include cite.html id="kalhan-2011" ex="abstract" %} Pourtant, la même discipline tient pour acquis que « les concentrations plasmatiques de L-carnitine sont significativement diminuées chez les personnes obèses ».{% include cite.html id="celik-2017" ex="abstract" %}
 
@@ -172,7 +170,7 @@ La carnitine est un droit au sens où [cette ressource emploie le mot](/fr/defin
 | Aciduries organiques | Besoin « grandement augmenté » pour l'excrétion des acides accumulés{% include cite.html id="borum-1986" ex="abstract" %} |
 | Hémodialyse | Perte par le traitement, non compensable par l'alimentation{% include cite.html id="borum-1986" ex="abstract" %} |
 | Acide valproïque | Besoin exogène créé par le médicament{% include cite.html id="borum-1986" ex="abstract" %} |
-| Vieillissement, diabète, obésité | Diminution de la carnitine corporelle totale{% include cite.html id="noland-2009" ex="abstract" %} |
+| Vieillissement, diabète, obésité | Diminution de la carnitine corporelle totale, étudiée surtout chez le rongeur{% include cite.html id="noland-2009" ex="abstract" %} |
 | Stéatose et stéatohépatite | Carnitine et acylcarnitines plasmatiques élevées{% include cite.html id="kalhan-2011" ex="abstract" %}{% include cite.html id="ma-2024" ex="abstract" %} |
 | Perte de poids en cours | Acylcarnitines plasmatiques en hausse{% include cite.html id="schooneman-2016" ex="abstract" %} |
 | Carence en vitamine C | Excrétion urinaire triplée{% include cite.html id="rebouche-1995" ex="abstract" %} |
@@ -183,7 +181,7 @@ La carnitine est un droit au sens où [cette ressource emploie le mot](/fr/defin
 
 | Année | Événement | Suite donnée |
 |---|---|---|
-| 1986 | Borum dresse la liste des conditions qui créent un besoin{% include cite.html id="borum-1986" ex="abstract" %} | La liste reste « exceptionnelle » |
+| 1986 | Borum dresse la liste des situations qui créent un besoin{% include cite.html id="borum-1986" ex="abstract" %} | La liste reste « exceptionnelle » |
 | 1995 | 20 mg/kg/j de choline : −75 % d'excrétion urinaire de carnitine{% include cite.html id="daily-1995" ex="abstract" %} | Jamais appliqué en clinique |
 | 1995 | La carence en vitamine C vide la carnitine par le rein, pas par la synthèse{% include cite.html id="rebouche-1995" ex="abstract" %} | L'enseignement n'a pas changé |
 | 1996 | La choline seule suffit ; le pantothénate ne fait rien{% include cite.html id="dodson-1996" ex="abstract" %} | Aucune suite |
