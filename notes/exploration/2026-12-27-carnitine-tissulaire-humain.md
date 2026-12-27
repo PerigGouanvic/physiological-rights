@@ -2870,3 +2870,108 @@ l'effet du lipoate sur l'activité CrAT ou sur l'acétylprotéome.
 - « Plus de graisse brûlée » n'est pas un bénéfice (17g).
 - Et il reste vrai que **personne n'a mesuré la carnitine d'un muscle humain
   après avoir combiné un apport et un entraînement** (16g5).
+
+## 18. Les deux acquis du 27 au soir, et la question du HIIT
+
+### Les deux acquis, validés par Perig
+
+18a. **Acquis 1 : le manque de carnitine ne se voit pas au repos, il se voit à
+l'épreuve.** Quatre appuis indépendants, tous lus en entier. Abrahamsson 1996 :
+ATP et phosphocréatine **inchangés** — le muscle ne manque pas d'énergie au
+repos — et pourtant VO2max et fréquence cardiaque maximale réduites, cinq sujets
+sur sept incapables de monter une côte. Abrahamsson 1994 : à douze jours, muscle
+intact, et c'est le **jeûne** qui révèle la cétogenèse défaillante. Seiler 2015 :
+les souris sans CrAT sont normales au repos et leur acétyl-CoA s'effondre à
+l'effort. Et Brass 2002 écrit « asymptomatic » pour un à deux mois de traitement
+parce qu'il regarde des gens au repos, pendant que les auteurs primaires
+décrivent des gens qui ne montent plus une côte. **L'écart entre ces deux
+descriptions est la thèse.** C'est la forme carnitine de la règle générale du
+site : le manque se définit fonction par fonction, et il faut solliciter la
+fonction pour le voir.
+
+18b. **Acquis 2 : la carnitine tient l'intensité, elle ne brûle pas la graisse.**
+Les souris sans CrAT de Seiler oxydent **mieux** les acides gras — respiration
+sur palmitoylcarnitine +38 %, gènes de la β-oxydation ×1,5 à 2 — et sont
+**moins** endurantes. « An atypical physiologic phenotype wherein enhanced
+capacity for fat oxidation was accompanied by reduced exercise tolerance. » La
+chaîne vendue partout (carnitine → brûler plus de gras → maigrir) est fausse en
+son milieu. La chaîne soutenue par les textes est : carnitine → tenir
+l'intensité → faire plus de travail.
+
+### La seconde moitié : le raccord aux adaptations
+
+18c. **Shannon 2018 est le test qui existe déjà, et il est négatif. Lu au résumé
+seulement — texte intégral demandé à Perig.** Shannon, Ghasemi, Greenhaff et
+Stephens, *Scand J Med Sci Sports*, `10.1111/sms.12885`, PMID 28345160. Le titre
+dit tout : « Increasing skeletal muscle carnitine availability **does not alter
+the adaptations to high-intensity interval training** ». Vingt et un hommes
+sains, 23 ± 2 ans, **IMC 24,2 ± 1,1** ; 2 × 3 min de bicyclette à 100 % de la
+puissance maximale, séparées par **5 minutes de repos** ; quatorze refont le
+protocole après **24 semaines** de HIIT avec, deux fois par jour, 80 g de
+glucides ou 80 g de glucides plus 3 g de L-carnitine. Résultats : carnitine
+libre musculaire **+30 % au repos et +40 % avant la deuxième salve** ; et après
+cette salve, carnitine libre, dégradation de la phosphocréatine, glycogénolyse,
+lactate et activation du complexe pyruvate déshydrogénase **tous semblables
+entre les deux groupes**. VO2max +9 %, puissance maximale +15 %, travail produit
++23 %, **également dans les deux groupes**. Le dépôt d'Exeter qui héberge le
+manuscrit refuse les récupérations automatiques depuis cette session. **Aucune
+affirmation ne reposera sur ce résumé** (règle 16k).
+
+18d. **Ce que Shannon teste, et ce qu'il ne teste pas.** Il teste : la carnitine
+améliore-t-elle l'adaptation de gens **qui font déjà le HIIT** ? Réponse : non.
+Il ne teste pas : la carnitine permet-elle de faire le HIIT à qui ne peut pas
+l'atteindre ni le répéter ? Ses sujets sont jeunes, minces (IMC 24,2), sains, et
+**les quatorze ont tous accompli les vingt-quatre semaines**. Détail à vérifier
+au texte intégral, mais visible dans le résumé : après l'entraînement, toutes
+les variables de stress sont « markedly lower than before HIIT ». **L'adaptation
+elle-même a supprimé la contrainte que la carnitine devait tamponner.** Si la
+carnitine a une place, elle est **avant** l'entraînement, pas pendant.
+
+18e. **La tension interne de la chaîne, et c'est l'objection la plus sérieuse —
+observation de ma part, à partir de Seiler lu en entier.** Figure 4G-H : chez
+des muscles témoins, l'acétylcarnitine apportée de l'extérieur **abaisse les
+rapports AMP/ATP et IMP/ATP** et **relève le rapport PCr/créatine** après
+contraction, et ne fait rien sans CrAT. Or ce sont exactement les signaux qui
+commandent l'adaptation : l'AMP est le ligand de l'AMPK, et la chute du rapport
+PCr/créatine comme l'activation de l'AMPK conduisent à PGC-1α — lequel, chez
+Seiler même, induit la CrAT. **Donc la carnitine, en améliorant l'économie
+énergétique, abaisse le signal adaptatif à charge égale.** Elle rend le même
+travail moins coûteux, et c'est le coût qui entraîne. La chaîne se contredit :
+moins de stress par unité de travail, mais plus de travail possible. Lequel
+l'emporte est une question empirique, et Shannon 2018 y répond, chez des hommes
+jeunes et minces, par : ni l'un ni l'autre, c'est un match nul. **Ce résultat
+cesse alors d'être une déception et devient cohérent.**
+- Précédent célèbre de même forme, **connaissance générale, non lu ici** : les
+  essais où la vitamine C et la vitamine E émoussent les adaptations à
+  l'entraînement en supprimant le signal oxydatif (Ristow 2009, Gomez-Cabrera
+  2008). À lire avant d'écrire quoi que ce soit là-dessus.
+
+18f. **Le maillon le plus faible n'est pas celui de la carnitine.** La chaîne
+complète est : carnitine → intensité → adaptations → perte de poids. Les deux
+premiers raccords se défendent. Le troisième est celui où toute la littérature
+de l'exercice déçoit, indépendamment de la carnitine. Et le corps de travail le
+plus visible sur ce terrain — le modèle de la **dépense énergétique totale
+contrainte** (Pontzer, *Current Biology* 2016 ; revue de la preuve dans la même
+revue en 2026) — soutient que la dépense totale **plafonne** au-delà d'une
+activité modérée, le corps compensant ailleurs. **Titres lus, textes non lus.**
+C'est un modèle de compensation, pas de seuil.
+
+18g. **Ce qui survit, et qui est modeste et défendable.** Non pas « la carnitine
+fait maigrir », mais : **la carnitine pourrait être une condition d'entrée dans
+le régime d'entraînement**. Appui chiffré, texte intégral : Wall 2011 trouve
+l'**effort perçu plus bas à 80 % de VO2max** après charge. Chez une personne en
+obésité, l'effort perçu à haute intensité *est* la barrière — avant l'adaptation,
+avant le métabolisme. Et l'axe de la CrAT basse n'est pas obèse/mince mais
+**entraîné/non entraîné** (post hoc de Mancilla, 15a) : le non-entraîné est au
+point du cercle où le tampon est le plus faible et où la demande est la plus
+brusque, et il faut l'enzyme pour faire le travail qui fabrique l'enzyme.
+
+18h. **Garde-fou de formulation, à ajouter à ceux du 20 décembre.** La formule
+« **carnitine – the HIIT vitamin** » (Perig, 27 décembre) est réfutable en une
+ligne, par le **titre même** de Shannon 2018 : « does not alter the adaptations
+to high-intensity interval training ». C'est la même structure d'échec que « le
+droit se réduit à des calories et des protéines » : une formule qu'un
+contradicteur renvoie d'une seule citation. S'ajoute que le mot « vitamine »
+ramène précisément la maladie de carence classique que le site refuse comme
+définition du manque. **La version qui survit à Shannon ne promet pas une
+performance : elle dit que le besoin ne devient visible que sous charge.**
