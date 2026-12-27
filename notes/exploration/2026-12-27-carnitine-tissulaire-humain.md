@@ -781,6 +781,97 @@ dix-neuf femmes que Hongu 2003**, même protocole de 21 jours, placebo contrôl�
   marqueur d'oxydation qui baisse pendant que deux antioxydants circulants
   montent, à consommation constante.
 
+## 4undecies. Les trois textes intégraux lus sur PMC
+
+4bd. **Fischer et al. 2007**, Am J Clin Nutr 85:1275-1285,
+`10.1093/ajcn/85.5.1275` (PMC2435503), **lu en entier**. C'est le dispositif le
+plus propre de tout ce dossier, et il mérite d'être décrit pour lui-même.
+- Cinquante-sept adultes : 26 hommes, 16 femmes préménopausées, 15
+  postménopausées (dernières règles spontanées de plus de 12 mois et FSH
+  > 30 UI/L).
+- *Référence*, 10 jours : 550 mg de choline/70 kg/j — l'apport de référence —
+  plus 50 mg de bétaïne et environ 400 équivalents folate.
+- *Déplétion* : moins de 50 mg de choline/70 kg/j, jusqu'à 42 jours **ou jusqu'à
+  dysfonction d'organe**. Randomisation en double insu sur le folate : 100
+  équivalents seuls contre 768 avec 400 µg d'acide folique.
+- *Repletion par paliers de 10 jours* : 137,5 mg (25 % de l'apport de
+  référence), puis 275 (50 %), 412,5 (75 %), 550 (100 %), jusqu'à disparition
+  des signes.
+- **Le critère est fonctionnel, chiffré et réversible.** Dysfonction d'organe =
+  créatine phosphokinase multipliée par plus de 5 ; **ou** ASAT, ALAT, GGT ou
+  LDH multipliées par plus de 1,5 ; **ou** graisse hépatique en hausse de plus
+  de 28 % à l'IRM ; **et** résolution au retour de la choline. Seuil de 28 %
+  choisi entre les 25 et 30 % des travaux antérieurs ; graisse hépatique
+  normalisée sur celle de la rate.
+- Règles d'arrêt : CPK ≥ 10 000 U/L, ou plus de cinq fois la limite haute pour
+  ALAT, ASAT, GGT ou LDH.
+- *Résultats* : privés de choline, **77 % des hommes et 80 % des femmes
+  ménopausées** développent un foie gras ou une **lésion musculaire**, contre
+  **44 %** des préménopausées. **Six hommes développent ces signes en consommant
+  550 mg**, c'est-à-dire l'apport de référence lui-même, pendant la phase de
+  référence. L'acide folique ne change rien.
+- Conclusion des auteurs : « a daily intake at the current AI was not sufficient
+  to prevent organ dysfunction in **19 of the subjects** ». Dix-neuf sur
+  cinquante-sept.
+- **Pourquoi ce dispositif compte pour le projet.** Déplétion, apparition d'un
+  signe d'organe chiffré, retour du nutriment, disparition du signe : c'est un
+  test du besoin **individuel**, et non une moyenne de population. C'est
+  exactement ce que les apports de référence ne font pas.
+
+4be. **Seiler et al. 2014**, J Lipid Res 55:635-644, `10.1194/jlr.M043448`
+(PMC3966698), **lu en entier**. **Aucune donnée humaine in vivo** : des rongeurs,
+et des myocytes squelettiques humains primaires en culture.
+- Chez les rongeurs obèses et diabétiques, l'**activité spécifique** de la
+  carnitine acétyltransférase est diminuée **alors que l'abondance de la protéine
+  est augmentée**. Elle s'accompagne d'une accumulation d'acylcarnitines à
+  longue chaîne et d'acyl-CoA, et d'une chute du rapport
+  acétylcarnitine/acétyl-CoA.
+- Le palmitoyl-CoA est un **inhibiteur mixte direct** de l'enzyme, démontré
+  in vitro.
+- Dans les myocytes humains, toute manipulation nutritionnelle ou génétique qui
+  pousse des acides gras vers la mitochondrie fait monter les acylcarnitines
+  longues et **chuter** les courtes, issues de la CrAT.
+- Détail à ne pas perdre : **surexprimer la CrAT dans des myocytes humains
+  augmente l'efflux d'acétylcarnitine et abaisse l'oxydation des graisses.** Le
+  déversement d'acétyle n'est donc pas, en soi, le signe d'une combustion accrue.
+- Ce que cela apporte au dossier : un tissu peut contenir l'enzyme en quantité
+  normale ou accrue et ne pas fonctionner, parce qu'un métabolite l'inhibe.
+  Mesurer le stock ne dit rien de la fonction. C'est aussi la lecture la plus
+  simple de l'essai 2025 : l'acétylcarnitine qui remonte sous carnitine est une
+  CrAT qui refonctionne.
+
+4bf. **Remie et al. 2020**, Am J Clin Nutr 112:413-426, `10.1093/ajcn/nqaa072`
+(PMC7398770), **lu en entier**. Ce n'est pas de la carnitine mais du nicotinamide
+riboside, et il appartient au même groupe de Maastricht. Il est ici pour un
+motif précis.
+- Treize hommes et femmes en surpoids ou obésité, **croisé, randomisé, double
+  insu**, 6 semaines de NR à 1000 mg/j contre placebo, NCT02835664. Phénotypage
+  large : clamp à deux paliers, spectroscopie, biopsies, chambre respiratoire.
+- **Masse grasse 37,35 % ± 2,49 contre 38,68 % ± 2,58, p = 0,02** ; masse maigre
+  l'inverse, 62,65 contre 61,32. **Et le poids total ne change pas, p = 0,55.**
+- Métabolisme de sommeil 6,68 ± 0,30 contre 6,49 ± 0,31 MJ/j, p = 0,05.
+- **Acétylcarnitine du muscle 4558 ± 749 contre 3025 ± 316 pmol/mg de poids sec,
+  p = 0,04** ; capacité à en former à l'exercice 2,99 ± 0,30 contre 2,40 ± 0,33
+  mmol/kg de poids humide, p = 0,01.
+- **Et rien d'autre** : ni sensibilité à l'insuline, ni fonction mitochondriale,
+  ni lipides hépatiques ou intramyocellulaires, ni cœur, ni tension, ni
+  inflammation, ni métabolisme énergétique global.
+
+4bg. **Le motif que Remie partage avec Daily 1998, chez l'humain cette fois.** La
+composition corporelle change, le poids ne change pas, et l'acétylcarnitine du
+muscle monte. Dans un essai croisé en double insu chez des personnes en excès de
+poids. Réserve à garder : les valeurs publiées sont des **pourcentages**, et les
+masses absolues ne figurent pas dans ce qui a été lu — mais ici, contrairement à
+Daily 1998, le poids total est mesuré et explicitement inchangé, ce qui rend
+l'échange difficile à expliquer par le seul dénominateur.
+
+4bh. **Et une dissociation de plus.** Chez Remie, l'acétylcarnitine musculaire
+monte de moitié sans que la sensibilité à l'insuline bouge. Chez Op den Kamp
+2025, elle monte et la sensibilité à l'insuline s'améliore de 31 %. Chez
+Stephens 2013, la carnitine musculaire monte et la masse grasse ne bouge pas
+alors que le témoin en prend. Les trois effets — carnitine ou acétylcarnitine du
+muscle, sensibilité à l'insuline, composition corporelle — ne vont pas ensemble.
+
 ## 5. Ce qu'on peut dire, et ce qu'on ne peut pas
 
 5a. **On ne peut pas dire** que les personnes en excès de poids manquent de
@@ -834,6 +925,8 @@ de Sousa 1988, Noland 2009, Stephens 2006 et 2007, Wall 2011, Stephens 2013,
 Op den Kamp-Bruls 2025, Daily 1995, Dodson 1996, Daily 1998, Hongu 2000,
 Hongu 2003, Meerman et Brown 2014.
 
+**Également lus en entier** : Fischer 2007, Seiler 2014, Remie 2020.
+
 **Lus au résumé seulement, corps non disponible** : Sachan 2000
 (`10.1016/S0955-2863(00)00119-4`) et Sachan 2005
 (`10.1080/07315724.2005.10719462`). Les captures fournies ne contiennent que le
@@ -847,10 +940,8 @@ rein (4au). Jamais lue ; elle nuance le « le rat ne répond pas » de Daily 199
 6b. **Daily, Hongu, Mynatt et Sachan 1998**, J Med Sci 2:59-64 — référence 18 de
 Hongu 2003. Revue obscure, sans DOI trouvable. À abandonner si rien ne vient.
 
-6c. **Textes intégraux accessibles depuis une session cloud, toujours pas lus**
-— à faire sans rien demander à Perig : Seiler 2014 (`10.1194/jlr.M043448`,
-PMC3966698), Remie 2020 (`10.1093/ajcn/nqaa072`, PMC7398770), Fischer 2007
-(`10.1093/ajcn/85.5.1275`, PMC2435503).
+6c. Seiler 2014, Remie 2020 et Fischer 2007 ont été **lus en entier** le
+27 décembre, récupérés sur PMC depuis cette session (4bd à 4bf).
 
 6d. **Question ouverte, à chercher et non à demander** : existe-t-il, depuis
 2013, une étude de charge en carnitine chez des personnes obèses ? Les auteurs
