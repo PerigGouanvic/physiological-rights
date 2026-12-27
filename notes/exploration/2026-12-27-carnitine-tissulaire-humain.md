@@ -12,8 +12,172 @@ conclut pas : les sections 5 et 6 disent ce qui reste ouvert et ce qui manque,
 la section 7 ce que la recherche du 27 au soir a trouvé, la section 8 ce qui a
 été demandé à Perig, et la section 9 ce que les neuf documents qu'il a fournis
 le soir même règlent.
-Pour reprendre dans une session neuve, la lire en entier, puis `_audit/carnitine-a-reprendre.md`
-pour l'état de la fiche dépubliée.
+**Pour reprendre dans une session neuve : lire la section 0 ci-dessous, puis les
+sections 12 et 14, et seulement ensuite ce qui est pointé.** La note fait plus
+de deux mille lignes, écrites par couches au fil du 27 décembre, avec des
+corrections en route ; la section 0 dit l'état d'arrivée et renvoie au détail.
+Ensuite, `_audit/carnitine-a-reprendre.md` pour l'état de la fiche dépubliée.
+
+## 0. État au soir du 27 décembre : ce qui tient, ce qui ne tient pas, ce qui manque
+
+**Une trentaine de documents lus en entier** au cours de cette journée, dont
+huit fournis par Perig le soir même, plus la fiche du NIH, puis Costell 1989 et
+Lindeboom 2014 en fin de soirée. **Plus aucun document ne bloque une
+affirmation.**
+
+### 0.1 Ce qui tient, avec sa source et sa réserve
+
+0a. **Il n'existe aucun apport de référence pour la carnitine.** Le Food and
+Nutrition Board a conclu en 1989 qu'elle n'est pas un nutriment essentiel et
+n'a fixé aucun DRI ; la fiche du NIH le reconduit sans le rouvrir. Source lue :
+fiche ODS, citation mot pour mot en 9b. *Sans réserve.*
+
+0b. **Il n'existe aucun test fonctionnel du statut en carnitine chez l'humain.**
+« At present, there is no test that assesses functional carnitine deficiency in
+humans » (Linus Pauling Institute, 7m), et le débit d'excrétion urinaire n'est
+pas un indicateur utile. *Sans réserve.*
+
+0c. **Le sang ne dit pas le muscle.** Aucune corrélation entre carnitine
+sérique et musculaire chez les sujets normaux (Cederblad 1974, repris par
+Abrahamsson 1994 en 9j, et par Cederblad 1977 en 3v : le sérum vaut un millième
+du pool musculaire). Le sérum ne devient prédictif qu'en dessous de 10 µmol/L,
+c'est-à-dire en déplétion déjà franche (9i). *Sans réserve.*
+
+0d. **On sait vider un muscle humain de sa carnitine, et on l'a fait, avec des
+conséquences chiffrées.** Pivmécillinam 1200 mg/j, 54 jours, volontaires
+sains : carnitine musculaire totale de 17,0 à 7,8 µmol/g de protéine (médianes,
+Br Heart J 1995, 4bk) ; VO2max, fréquence cardiaque maximale et ventilation en
+baisse, corrélés à cette chute ; ventricule gauche −10 % de masse sans atteinte
+fonctionnelle ; cinq sujets sur sept ne montent plus une côte, six sur sept ont
+mal aux jambes (Metabolism 1996, 9n). *Réserve : treize volontaires en tout,
+une seule équipe, Göteborg.*
+
+0e. **À douze jours, le foie flanche avant le muscle — chez deux sujets sur
+six.** Sérum à 27 % de sa valeur, muscle inchangé, cétogenèse de jeûne altérée
+chez deux des six, qui étaient les moins actifs physiquement et avaient la
+carnitine de départ la plus basse (Abrahamsson 1994, 9e à 9i). *Réserve posée
+par les auteurs eux-mêmes : deux autres sujets ne répondaient pas au jeûne même
+avant traitement.*
+
+0f. **La perte est stœchiométrique de la dose, et la biosynthèse ne suit pas.**
+Une mole de carnitine par mole de pivalate (Brass 2002, 9o) ; biosynthèse
+≈ 0,07 mmol/j et apport alimentaire ≈ 0,28 mmol/j pour un pool d'environ
+100 mmol, dont 92 à 97 % dans le muscle (9p, 9j). *Réserve : les deux chiffres
+de flux viennent de Lombard 1989, non lu ici.*
+
+0g. **Le type de fibre n'explique pas les différences de carnitine entre
+muscles.** Au repos, carnitine libre identique en fibres I et II :
+20,36 ± 1,25 contre 20,51 ± 1,16 mmol/kg de muscle sec (Constantin-Teodosiu
+1996, 9u). *Réserve de dénominateur : par kilo de poids sec, là où les autres
+séries sont par gramme de protéine.*
+
+0h. **L'activité de la CrAT est basse chez les obèses et les diabétiques, et
+elle suit la sensibilité à l'insuline.** 91,9 / 65,4 / 53,4 / 52,6 nmol/mg de
+protéine par minute (athlètes, minces, obèses, diabétiques), P < 0,01 ;
+corrélation avec la sensibilité à l'insuline r = 0,74 (Lindeboom 2014, biopsie
+du vaste latéral, 13d). **C'est le pilier de tout le volet obésité-diabète, et
+c'est une enzyme, pas un métabolite.** *Réserve : trente-et-un sujets, et
+trente-sept ans d'écart d'âge entre les deux moitiés de l'étude (13g).*
+
+0i. **Le signal spectroscopique d'acétylcarnitine est abaissé dans le diabète,
+dans trois laboratoires.** Lindeboom 2014 (vaste latéral, 1,58 / 1,28 / 0,70 /
+0,42 mmol/kg humide), Klepochová 2020 (soléaire, P = 0,001), Mancilla 2023
+(corrélé à l'inertie mitochondriale). *Réserve majeure, voir 0q.*
+
+0j. **Le soléaire est le muscle où ce signal est le plus net et le moins
+confondu.** Klepochová 2020 : acétylcarnitine significativement plus basse dans
+le soléaire des diabétiques, et c'est le soléaire et non le jambier qui
+discrimine sur cette grandeur ; et sa population ne montre aucune relation
+interne entre acétylcarnitine et IMC ou âge, donc le signal n'est pas un effet
+d'âge déguisé (11b, 13j). Le soléaire part déjà plus bas que le vaste latéral
+chez les sujets sains (11c). *Réserve : spectroscopie seulement ; personne n'a
+jamais biopsié un soléaire humain pour la carnitine (11g).*
+
+0k. **L'acétylcarnitine musculaire baisse avec l'âge, et c'est le résultat le
+mieux répliqué du dossier.** Costell 1989, biopsie et dosage chimique, r = −0,53
+(10d) ; Lindeboom 2014, spectroscopie, r = −0,55 (13g). Deux populations, deux
+méthodes, vingt-cinq ans d'écart, le même coefficient. *Réserve : les deux sont
+des corrélations transversales, et chez Lindeboom l'âge est colinéaire à l'IMC
+et au VO2max.*
+
+0l. **La carnitine libre du muscle, elle, ne bouge pas avec l'âge.** Trois
+études négatives (Starling 1995, Cederblad 1974, Cederblad 1977 en 3t) ; la
+quatrième, Costell, ne l'obtient pas non plus pour la fraction libre (r = −0,34,
+p ≈ 0,10, 10d). *Sans réserve : le décompte est net.*
+
+0m. **La charge en carnitine du muscle humain ne prend qu'avec beaucoup de
+glucides.** Quatre essais réussis contre trois échecs, et le partage suit la
+présence de glucides ou d'insuline élevée (7c, 7d). *Conséquence déduite, non
+mesurée : le moment où le besoin serait le plus grand, la perte de poids, est
+aussi celui où l'on sait le moins charger (12b).*
+
+0n. **La choline, chez le rat, charge le foie mais ne touche ni le muscle ni
+l'excrétion urinaire.** Rein 1997, valeurs en 9ad. *Cela contredit les deux
+piliers de l'explication de Knoxville, dont les essais humains viennent d'un
+seul laboratoire, jamais répliqué en trente ans (9ae, 12d).*
+
+### 0.2 Ce qu'il ne faut pas écrire, et pourquoi
+
+0o. **Ne pas écrire « l'acétylcarnitine du muscle est abaissée dans l'obésité »
+en citant Lindeboom.** Le dosage chimique du tissu donne P = 0,129 ; seul le
+signal spectroscopique et l'activité de la CrAT atteignent le seuil. La
+citation de Mancilla, qui dit le contraire, est fausse sur ce point (13e).
+
+0p. **Ne pas écrire « le stock de carnitine musculaire ne bouge pas ».** Trois
+comparaisons humaines directes existent et elles sont incompatibles :
+Cederblad 1977, bien dimensionnée, ne trouve rien ; Harper 1995 trouve plus
+haut ; Lindeboom 2014 trouve 31 % plus bas sans atteindre le seuil (14d). La
+formule exacte est : **personne n'a mesuré la même chose deux fois de la même
+façon** (14e).
+
+0q. **Ne pas traiter le signal spectroscopique comme une mesure du contenu
+tissulaire.** Chez les mêmes personnes, spectroscopie et LC-MS ne corrèlent pas
+(r = 0,28, P = 0,131), ni la spectroscopie avec la carnitine totale de la
+biopsie (r = 0,101) ; les auteurs invoquent l'heure du prélèvement sans le
+démontrer (13f).
+
+0r. **Ne pas mettre toutes les valeurs absolues sur la même échelle.** Göteborg
+donne 7,1-19 et 7,4-26 µmol/g de protéine non collagénique (9af, 9g) ; Anil
+2009 est deux à trois fois au-dessus avec un dosage BCA (9af) ; Costell 1989
+trois à dix fois en dessous avec une protéine totale (10f). Trois laboratoires,
+trois échelles.
+
+0s. **Ne pas recopier l'inventaire de Brass 2002 des tissus « preserved ».** Il
+y range de Sousa 1988, qui trouve presque le double, et attribue l'absence
+d'effet de l'âge à une référence qui ne porte pas sur l'âge (9q, 9r).
+
+0t. **Ne pas réduire la thèse à « le droit se limite aux calories et aux
+protéines ».** Garde-fou général du projet, rappelé dans `CLAUDE.md`.
+
+### 0.3 Ce qui manque, par ordre d'utilité
+
+0u. **La mesure qui manque vraiment** (14f) : un muscle locomoteur comparé entre
+personnes minces et personnes en excès de poids, **appariées sur l'âge et la
+condition physique**, avec une trentaine de sujets par groupe au vu d'une
+variabilité de 40 à 60 %. Aucune des trois études existantes ne remplit plus de
+deux de ces quatre conditions.
+
+0v. **Les deux autres trous nommés** : aucune mesure tissulaire **pendant** une
+perte de poids ; aucun essai de charge en carnitine chez des personnes en excès
+de poids (7b, 7p). Et, propre à l'hypothèse du soléaire : aucune biopsie de
+soléaire humain pour la carnitine (11g), alors que la mesure non invasive
+existe déjà (11h).
+
+0w. **Les documents encore souhaitables**, aucun bloquant : liste au point 9ag,
+complétée en 9ah.
+
+### 0.4 Pour la prochaine séance
+
+0x. **Rien n'est rédigé pour le site, et rien ne doit l'être** avant que Perig
+ait vu le plan et les affirmations une par une (consigne du 27 décembre,
+réitérée). L'ordre proposé pour ce plan est au point 12e, et la thèse de Perig
+est évaluée proposition par proposition en section 12.
+
+0y. **État de la fiche** : `_rights/carnitine.md` et `fr/rights/carnitine.md`
+sont dépubliées (`published: false`), les deux entrées de glossaire
+`carnitine-blood-levels` attendent, et l'index de `/ask/`
+(`assets/ask/passages.json`) contient encore quinze passages de l'ancienne
+fiche. Détail dans `_audit/carnitine-a-reprendre.md`.
 
 **La question.** Que sait-on, par mesure directe dans le tissu humain, de la
 carnitine du muscle et du foie dans l'obésité, le diabète et le vieillissement ?

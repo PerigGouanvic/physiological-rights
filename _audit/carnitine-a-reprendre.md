@@ -1,4 +1,14 @@
 ---
+
+> **Mise à jour du 27 décembre au soir.** Cet audit date du 18 décembre et une
+> journée entière de lecture l'a largement dépassé. **Commencer par la
+> section 0 de `notes/exploration/2026-12-27-carnitine-tissulaire-humain.md`** :
+> elle dit en une page ce qui tient, ce qu'il ne faut pas écrire et ce qui
+> manque, et renvoie au détail. Les points 2n, 2p et 3i ci-dessous sont réglés
+> et annotés ; le reste des écarts relevés sur l'ancienne page reste valable.
+> La fiche et ses deux versions restent dépubliées, et rien ne se rédige avant
+> que Perig ait vu le plan.
+
 title: "Fiche carnitine : à reprendre sur la forme et sur le fond"
 ---
 
