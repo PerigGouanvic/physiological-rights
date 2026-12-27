@@ -872,6 +872,100 @@ Stephens 2013, la carnitine musculaire monte et la masse grasse ne bouge pas
 alors que le témoin en prend. Les trois effets — carnitine ou acétylcarnitine du
 muscle, sensibilité à l'insuline, composition corporelle — ne vont pas ensemble.
 
+## 4duodecies. On sait vider un muscle humain de sa carnitine, et on l'a fait
+
+**Correction d'une erreur commise ici le 27 décembre.** J'avais écrit qu'on ne
+savait pas faire baisser volontairement la carnitine chez l'humain, et que le
+protocole de Fischer n'était donc pas transposable. C'est faux. Perig l'a
+relevé. Le modèle existe depuis les années 1990, il a été appliqué à des
+volontaires sains, et il donne des signes d'organe chiffrés. Tout ce qui suit
+est lu **au résumé** : les textes intégraux restent à obtenir.
+
+4bi. **Le mécanisme : le pivalate.** Les promédicaments qui libèrent de l'acide
+pivalique — pivmécillinam et autres antibiotiques pivaloylés — sont éliminés
+chez l'humain principalement sous forme de **pivaloylcarnitine urinaire**. Chaque
+molécule de pivalate emporte donc une molécule de carnitine. Brass 2002,
+Pharmacol Rev, `10.1124/pr.54.4.589` : les pertes sont **stœchiométriques** de
+la dose, et le pool corporel, limité, ne se reconstitue que lentement par
+l'alimentation ou la biosynthèse. Même revue, mise en garde utile ici : une
+carnitine plasmatique basse après pivalate **ne reflète pas forcément** le
+contenu tissulaire.
+
+4bj. **Abrahamsson et al. 1996**, Metabolism, `10.1016/s0026-0495(96)90179-1` —
+sujets sains, **54 jours** de pivaloyl-antibiotique.
+- Carnitine sérique moyenne **35,0 → 3,5 µmol/L**.
+- **Carnitine musculaire 10 → 4,3 µmol/g de protéine non collagénique.** Le
+  muscle humain perd plus de la moitié de sa carnitine.
+- À l'exercice sous-maximal : 3-hydroxybutyrate sérique légèrement augmenté, que
+  les auteurs attribuent à une oxydation hépatique des acides gras diminuée ;
+  **consommation de glycogène musculaire diminuée**, indiquant une glycolyse
+  réduite ; ATP et phosphocréatine inchangés, donc le muscle ne manque pas
+  d'énergie.
+- **VO2max et fréquence cardiaque maximale réduites.** Les auteurs en concluent
+  que la déplétion touche la fonction cardiaque.
+
+4bk. **Abrahamsson et al. 1995**, Br Heart J 74:656, `10.1136/hrt.74.6.656`
+(PMC484124, corps non disponible en texte) — **sept volontaires adultes sains**,
+1200 mg de pivmécillinam par jour pendant **7 à 8 semaines**, échocardiographie
+avant, après, et à **15 mois**.
+- Carnitine libre sérique réduite à **7 %** de la valeur initiale ; carnitine
+  musculaire totale à **46 %**.
+- **Épaisseur diastolique du septum interventriculaire : −14 % en médiane,
+  −26 % en moyenne, p = 0,028.**
+- **Masse ventriculaire gauche : −10 % en médiane, −20 % en moyenne, p = 0,018.**
+- **À quinze mois, ces dimensions ont remonté sans être revenues aux valeurs
+  initiales.**
+
+4bl. **Abrahamsson et al. 1994**, Biochem Med Metab Biol,
+`10.1006/bmmb.1994.1028` — six hommes sains, **12 jours** seulement.
+- Carnitine libre sérique 42,8 (31-48) → 11,6 µmol/L (7,0-24).
+- **La carnitine musculaire n'est pas réduite.**
+- Test de jeûne de 36 heures avant et après : les **deux** sujets dont la
+  carnitine sérique libre est la plus basse en fin de jeûne ont une
+  **cétogenèse altérée**. Les auteurs concluent à un déficit **hépatique**, le
+  muscle ayant servi de réserve.
+
+4bm. **Le muscle tamponne le foie, et on le voit en direct.** À 12 jours le sérum
+s'effondre, le muscle tient, et c'est le foie qui flanche. À 54 jours et à 7-8
+semaines le muscle a perdu la moitié de sa carnitine et le cœur se remodèle. La
+séquence est donc : foie d'abord, muscle ensuite. C'est le sens inverse du
+déplacement muscle → foie que Harper proposait chez les femmes en obésité
+massive (point 3), et c'est le même axe.
+
+4bn. **Blancquaert et al. 2018**, Br J Nutr, `10.1017/S000711451800017X` —
+quarante femmes omnivores réparties au hasard : régime omnivore poursuivi
+(n = 10), régime végétarien sans supplément (n = 15), régime végétarien avec
+β-alanine et créatine (n = 15). Trois et six mois, biopsies musculaires à 0 et
+3 mois.
+- Le pool de créatine baisse (plasma p = 0,013, muscle total p = 0,009).
+- **Aucun composé lié à la carnitine, dans le plasma comme dans le muscle, ne
+  montre d'interaction temps × groupe significative.** La carnitine reste stable
+  sur trois mois de régime végétarien.
+- Donc : chez des femmes en bonne santé, l'apport alimentaire n'est **pas**
+  limitant, et la biosynthèse compense. Ce qui déplète, ce n'est pas l'absence
+  d'apport, c'est une **perte forcée** — le pivalate ici, et ailleurs la dialyse
+  ou le valproate.
+
+4bo. **Ce que ce bloc change pour le chantier.**
+- Il existe bien, pour la carnitine, l'équivalent du protocole de Fischer :
+  déplétion, signe d'organe chiffré, suivi de la réversibilité. Il a été fait sur
+  des volontaires sains, et il donne un remodelage cardiaque.
+- Le point 4bk est, à ce jour, le résultat le plus fort de tout le dossier sur le
+  **droit** : une déplétion iatrogène d'un nutriment conditionnellement essentiel
+  fait perdre 10 à 20 % de masse ventriculaire gauche à des gens sains en sept
+  semaines, et le retour n'est pas complet quinze mois plus tard.
+- Et il donne une borne : **on sait vider le muscle humain de moitié en sept
+  semaines**, alors qu'il faut vingt-quatre semaines et 160 g de glucides par
+  jour pour le remplir de 21 % (4aj). Vider est rapide, remplir est lent.
+
+4bp. **Incohérence de valeurs à élucider, non résolue.** Abrahamsson 1996 donne
+une carnitine musculaire de départ de **10 µmol/g de protéine non collagénique**
+chez des sujets sains. Harper 1995 donne **18,3** chez ses témoins et **23,3**
+chez les femmes en obésité massive, dans la **même unité**. Un facteur deux
+sépare les deux séries de témoins, et l'écart entre muscles (Cederblad 1974,
+point 4av) va dans le mauvais sens pour l'expliquer. À reprendre sur les textes
+intégraux.
+
 ## 5. Ce qu'on peut dire, et ce qu'on ne peut pas
 
 5a. **On ne peut pas dire** que les personnes en excès de poids manquent de
@@ -932,6 +1026,24 @@ Hongu 2003, Meerman et Brown 2014.
 (`10.1080/07315724.2005.10719462`). Les captures fournies ne contiennent que le
 résumé. Pour Sachan 2000, il manque les **valeurs absolues** d'excrétion urinaire
 d'acylcarnitines, nécessaires pour refaire le calcul du point 4as.
+
+6a0. **La série Abrahamsson, en priorité** — tous lus au résumé seulement, et
+ce sont les seuls essais de déplétion humaine du dossier (4bi à 4bp) :
+```
+10.1136/hrt.74.6.656
+```
+```
+10.1016/s0026-0495(96)90179-1
+```
+```
+10.1006/bmmb.1994.1028
+```
+Et la revue de Brass, pour la stœchiométrie et les réserves :
+```
+10.1124/pr.54.4.589
+```
+Chercher aussi s'il existe d'autres modèles de déplétion humaine mesurés au
+tissu : dialyse, valproate.
 
 6a. **Rein, Krasin et Sheard 1997**, J Nutr Biochem 8:68-73 — la choline
 augmente la carnitine hépatique du rat tout en abaissant celle du plasma et du
