@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-26 23:15 UTC
+# Generated: 2026-12-27 00:22 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -130,11 +130,11 @@ Two cautions, so the image does not mislead. The shovel burns nothing: it carrie
 
 Carnitine is not classed among the vitamins. The American body that holds authority on the matter calls it **"conditionally essential"**, and the word carrying the weight of the sentence is *only*: requirements for carnitine exceed an individual's ability to synthesize it "**only under certain conditions** (e.g., premature birth or kidney disfunction)".{% include cite.html id="ods-carnitine" ex="conditional" %}
 
-Peggy Borum, in 1986, had already drawn up the list of those conditions, and it is longer than it is made to sound: preterm infants; children with organic aciduria, whose need is "greatly increased for carnitine to function in the excretion of the accumulating organic acids"; patients on chronic hemodialysis; treatment with valproic acid; and "metabolic stresses such as trauma, sepsis, organ failure".{% include cite.html id="borum-1986" ex="abstract" %}
+Peggy Borum, in 1986, had already drawn up the list of those situations, and it is longer than it is made to sound: preterm infants; patients on chronic hemodialysis; treatment with valproic acid; "metabolic stresses such as trauma, sepsis, organ failure"; and children with organic acidurias, whose need is "greatly increased for carnitine to function in the excretion of the accumulating organic acids".{% include cite.html id="borum-1986" ex="abstract" %} On that last point, later work proved her right. In 1993, Charles Stanley and colleagues followed patients with four inherited disorders, two of them organic acidurias. Once the supplement stops, their blood carnitine falls back within two to four days. The acylcarnitines lost in urine do not explain it all: **the kidney also lets free carnitine escape**.{% include cite.html id="stanley-1993" ex="abstract" %}
 
-Twenty-three years later, Noland added three states to that list that are neither rare nor acute: **ageing, diabetes and diet-induced obesity**, where "whole body carnitine diminution" is a common feature. And he stated the rule that changes what the word can cover: **carnitine requirements increase under conditions of sustained metabolic stress**.{% include cite.html id="noland-2009" ex="abstract" %}
+Twenty-three years later, Noland's team described a fall in whole body carnitine in three other states that are neither rare nor acute: **advanced age, genetic diabetes and diet-induced obesity**. Its experiments were done in rodents and in cultured human muscle cells. It built on then-recent evidence suggesting that **carnitine requirements increase under conditions of sustained metabolic stress**.{% include cite.html id="noland-2009" ex="abstract" %} In humans, blood carnitine is also lower in type 1 diabetes: in 47 children and adolescents, the longer the disease had lasted, the lower it was.{% include cite.html id="mamoulakis-2004" ex="abstract" %}
 
-A condition that holds for a growing share of humanity is no longer an exception. The word "conditionally" {% include term.html id="conditionally-essential" %} then no longer describes a circumstance: it describes a policy.
+If this is confirmed in humans, a raised need for carnitine is no longer exceptional. The word "conditionally" {% include term.html id="conditionally-essential" %} suggests that the need depends on some particular circumstance of the body. But when that circumstance is called age, diabetes or obesity, to go on treating it as an exception is no longer a finding of physiology: it is a choice of health policy.
 
 ---
 
@@ -163,8 +163,6 @@ And it is this same handle that the gut microbiota strips off to make trimethyla
 This is the point the literature repeats without ever drawing the consequence.
 
 Two adults with myalgia and muscular fatigability on exercise: biopsy shows skeletal muscle carnitine reduced to **15% and 21% of normal mean values**, while "serum carnitine levels were either normal or decreased". Four months of oral carnitine resolved the symptoms completely, and a second biopsy confirmed it.{% include cite.html id="vielhaber-2004" ex="abstract" %}
-
-In glutaric acidemia type I, the same pattern: of ten patients with plasma available, **nine had a normal plasma glutarylcarnitine concentration**, while urinary excretion was elevated in every one.{% include cite.html id="tortorelli-2005" ex="abstract" %}
 
 And then the reversal, which finishes off the naive reading: in fatty liver disease, plasma carnitine is not low, **it is high**. Plasma carnitine in the top tertile carries a 1.79-fold risk of NAFLD; betaine, by contrast, is protective.{% include cite.html id="ma-2024" ex="abstract" %} In steatohepatitis, free carnitine and several acylcarnitines are higher than in controls.{% include cite.html id="kalhan-2011" ex="abstract" %} Yet the same discipline takes as settled that "plasma L-carnitine concentrations are significantly decreased in obese individuals".{% include cite.html id="celik-2017" ex="abstract" %}
 
@@ -251,7 +249,7 @@ Carnitine is a right in the sense [this resource uses the word](/definitions/phy
 | Organic acidurias | "Greatly increased" need for excretion of accumulating acids{% include cite.html id="borum-1986" ex="abstract" %} |
 | Hemodialysis | Loss through treatment, not repletable by diet{% include cite.html id="borum-1986" ex="abstract" %} |
 | Valproic acid | Exogenous requirement created by the drug{% include cite.html id="borum-1986" ex="abstract" %} |
-| Ageing, diabetes, obesity | Whole body carnitine diminution{% include cite.html id="noland-2009" ex="abstract" %} |
+| Ageing, diabetes, obesity | Whole body carnitine diminution, studied mostly in rodents{% include cite.html id="noland-2009" ex="abstract" %} |
 | Steatosis and steatohepatitis | Plasma carnitine and acylcarnitines elevated{% include cite.html id="kalhan-2011" ex="abstract" %}{% include cite.html id="ma-2024" ex="abstract" %} |
 | Weight loss in progress | Plasma acylcarnitines rising{% include cite.html id="schooneman-2016" ex="abstract" %} |
 | Vitamin C deficiency | Urinary excretion tripled{% include cite.html id="rebouche-1995" ex="abstract" %} |
@@ -262,7 +260,7 @@ Carnitine is a right in the sense [this resource uses the word](/definitions/phy
 
 | Year | Event | Outcome |
 |---|---|---|
-| 1986 | Borum lists the conditions that create a requirement{% include cite.html id="borum-1986" ex="abstract" %} | The list stays "exceptional" |
+| 1986 | Borum lists the situations that create a requirement{% include cite.html id="borum-1986" ex="abstract" %} | The list stays "exceptional" |
 | 1995 | 20 mg/kg/d choline: −75% urinary carnitine excretion{% include cite.html id="daily-1995" ex="abstract" %} | Never applied clinically |
 | 1995 | Vitamin C deficiency drains carnitine through the kidney, not through synthesis{% include cite.html id="rebouche-1995" ex="abstract" %} | Teaching unchanged |
 | 1996 | Choline alone suffices; pantothenate does nothing{% include cite.html id="dodson-1996" ex="abstract" %} | No follow-up |
