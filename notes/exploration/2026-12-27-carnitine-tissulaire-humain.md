@@ -236,6 +236,81 @@ jamais été examinée dans ce dépôt.**
 acylcarnitines à chaîne courte, le muscle à l'effort surtout les moyennes, et
 les longues viennent d'ailleurs. Utile pour savoir ce que le plasma mesure.
 
+## 4bis. L'essai de 2025 lu en entier : ce qu'il mesure, et ce qu'il ne mesure pas
+
+4d. **Il ne mesure pas la carnitine musculaire.** Une biopsie du vaste latéral a
+bien été prise, mais pour autre chose. Ni carnitine libre, ni carnitine totale
+du muscle, ni comparaison avec des sujets sains. La question « ces diabétiques
+avaient-ils une carnitine musculaire basse ? » reste donc sans réponse, et
+**personne ne l'a mesurée chez des diabétiques depuis Cederblad 1977.**
+
+4e. **Leur substitut, qui mérite d'être retenu.** Après 30 min à 70 % de la
+puissance maximale, le pool de carnitine est « presque entièrement acétylé » ;
+dans ces conditions, l'acétylcarnitine post-exercice reflète la carnitine libre
+disponible. Mesurée *in vivo* par spectroscopie : 3,70 ± 0,22 avant,
+4,53 ± 0,30 mmol/kg de poids humide après. Au repos : 1,18 puis 1,54.
+
+4f. **Pas de bras placebo**, et les auteurs le mettent en limite. Leur défense :
+dans les bras témoins d'essais comparables chez des diabétiques de type 2,
+l'effet placebo sur la sensibilité à l'insuline plafonne à +8 %, contre +31 %
+ici. L'argument tient, mais ce n'est pas un essai contrôlé.
+
+4g. **2970 mg/jour, en comprimés à mâcher, douze semaines, sans aucune charge
+glucidique.** C'est le troisième essai, après Chee 2021 et Bruls 2019, à obtenir
+un effet sans le protocole des 160 g que la fiche présentait comme la condition
+d'entrée. Les auteurs signalent eux-mêmes le TMAO comme réserve d'un usage
+prolongé.
+
+## 4ter. La choline, qu'on a laissée de côté (Perig, 27 décembre)
+
+4h. **Fischer 2007**, `10.1093/ajcn/85.5.1275` (PMC2435503) — **la pièce
+maîtresse, et pas seulement pour la carnitine.** 57 adultes en diète contrôlée :
+550 mg de choline/70 kg/j pendant 10 jours, puis moins de 50 mg jusqu'à 42
+jours. Privés de choline, **77 % des hommes et 80 % des femmes ménopausées**
+développent un foie gras ou une **lésion musculaire**, contre 44 % des femmes
+non ménopausées — l'œstrogène active la synthèse de phosphatidylcholine. Et
+surtout : **six hommes ont développé ces signes en consommant 550 mg, c'est-à-dire
+l'apport de référence lui-même.** Conclusion des auteurs : un apport à l'AI
+actuel « n'était pas suffisant pour prévenir un dysfonctionnement d'organe chez
+19 des sujets ». Dix-neuf sur cinquante-sept. **C'est la démonstration, en diète
+contrôlée et avec critères d'organe, que l'apport de référence ne couvre pas le
+besoin d'un tiers des gens.** Lu au résumé ; texte intégral sur PMC, à lire.
+
+4i. **Sheard 1994**, `10.1093/jn/124.5.738` — chez le rat, la carence en choline
+donne **exactement le motif que la fiche postulait sans le trouver** : carnitine
+plasmatique élevée, excrétion urinaire élevée, et carnitine du **foie, du cœur
+et du muscle plus basse** que chez les témoins. Plasma haut, tissu bas, et la
+cause est un autre nutriment. Lu au résumé.
+
+4j. **Carter 1978**, `10.1093/jn/108.11.1748` — le mécanisme est précis. Chez le
+rat carencé, la carnitine hépatique est ramenée à la normale **en une heure et
+demie** par une seule injection de choline, et **par aucun autre donneur de
+méthyle**. Les auteurs concluent que la hausse vient d'un **transport et d'une
+captation accrus vers le foie**, non d'une synthèse. C'est donc la choline comme
+telle, pas le méthyle, et c'est un effet de transport.
+
+4k. **Et la choline manque dans la population.** Zeisel 2009 : les apports moyens
+des enfants plus âgés, des hommes, des femmes et des femmes enceintes
+d'Amérique du Nord sont « bien en dessous » de l'AI, avec une variation
+importante du besoin expliquée par des polymorphismes communs. Vennemann 2015,
+pour l'Europe : dans la plupart des groupes, l'apport moyen est sous l'AI.
+
+4l. **La tension à ne pas effacer.** Le rat carencé en choline a un foie gras
+**et** une carnitine hépatique basse (Sheard, Carter). Les femmes en obésité
+massive de Harper ont un foie gras **et** une carnitine hépatique haute. Deux
+stéatoses, deux profils de carnitine opposés. Elles ne sont donc pas, au foie,
+dans le motif de la carence en choline — ou bien la stéatose de l'obésité et
+celle de la carence en choline ne sont pas la même maladie.
+
+4m. **Un détail qui pourrait compter.** Les femmes de Harper ont 49 ± 9 ans et
+les témoins 45 ± 11 : de part et d'autre de la ménopause, précisément le facteur
+dont Fischer montre qu'il double le risque de dysfonction sous privation de
+choline. Le statut ménopausique n'est pas rapporté dans Harper.
+
+4n. **Le trou, précis.** Personne n'a mesuré le statut en choline et la carnitine
+tissulaire chez les mêmes humains. C'est la question que ce chantier posait au
+départ, et elle n'a jamais été posée dans la littérature.
+
 ## 5. Ce qu'on peut dire, et ce qu'on ne peut pas
 
 5a. **On ne peut pas dire** que les personnes en excès de poids manquent de
