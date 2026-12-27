@@ -2117,3 +2117,111 @@ d'ailleurs une illustration du propos général du site.
    nommés, datés, et à portée de main technique.
 
 La proposition 4 de Perig (la choline) n'entre pas dans cette liste en l'état.
+
+## 13. Lindeboom 2014 lu en entier : ce qu'il mesure vraiment, et ce qu'on lui fait dire
+
+13a. **Fourni par Perig le 27 décembre au soir, lu en entier** (11 pages,
+J Clin Invest 124:4915-4925, `10.1172/JCI74830`). **Demande 8a close, et c'était
+la dernière qui bloquait une affirmation.** C'est un *Technical Advance* :
+Maastricht (Schrauwen, Hesselink, Schrauwen-Hinderling) avec Duke (Muoio,
+Koves, Stevens). L'objet déclaré est la méthode — valider la spectroscopie du
+proton à long temps d'écho à 3 T — et les quatre groupes servent à l'éprouver.
+
+13b. **Le dispositif.** Quatre groupes : athlètes d'endurance, sédentaires
+minces, sédentaires obèses, diabétiques de type 2. Clamp hyperinsulinémique
+euglycémique, 31P-MRS pour la fonction mitochondriale, 1H-MRS à long temps
+d'écho pour l'acétylcarnitine du vaste latéral, **et biopsie du vaste latéral**
+chez 11 athlètes, 6 minces, 5 obèses et 9 diabétiques, à jeun, le matin.
+Toutes les valeurs ci-dessous sont des **moyennes ± erreur standard** (les
+caractéristiques des sujets sont en écart-type).
+
+13c. **Par spectroscopie** : athlètes **1,58 ± 0,30** ; minces **1,28 ± 0,22** ;
+obèses **0,70 ± 0,22** ; diabétiques **0,42 ± 0,19** mmol/kg de poids humide,
+P < 0,01 pour l'ensemble. **Mais l'analyse post-hoc n'atteint la significativité
+qu'entre diabétiques et athlètes** (P = 0,01) — pas entre obèses et minces.
+
+13d. **Et voici ce que la biopsie donne, qui est la réponse au point 7g.**
+- *Acétylcarnitine par LC-MS* : athlètes 593,4 ± 106,3 ; minces 585,1 ± 111,4 ;
+  obèses 336,0 ± 76,7 ; diabétiques 341,0 ± 73,2 pmol/mg de tissu (l'article
+  écrit « pmol/kg », ce qui est un lapsus : rapporté au kilo, ce serait un
+  million de fois trop bas, et converti au milligramme on retombe exactement
+  sur l'échelle de la spectroscopie). **P = 0,129, non significatif.**
+- *Carnitine totale* : athlètes 3758,2 ± 487,8 ; minces 3311,0 ± 727,8 ;
+  obèses 2584,0 ± 496,0 ; diabétiques 2587,0 ± 555,3. **P = 0,355, non
+  significatif.**
+- *Activité de la CrAT* : athlètes **91,9 ± 7,5** ; minces **65,4 ± 3,8** ;
+  obèses **53,4 ± 3,5** ; diabétiques **52,6 ± 4,7** nmol/mg de protéine par
+  minute. **P < 0,01.** Et la CrAT est corrélée à la sensibilité à l'insuline,
+  **r = 0,74, R² = 0,55, P < 0,01**.
+- Phrase des auteurs sur les deux premiers : « which were not significantly
+  different among groups, although in both cases, a pattern of increased
+  concentrations in endurance-trained athletes was found ».
+
+13e. **La citation de Mancilla 2023 est donc juste pour moitié.** Mancilla écrit
+« CrAT protein activity **and acetylcarnitine content in human skeletal muscle**
+were significantly lower in patients with T2DM and individuals with obesity as
+compared with endurance-trained people » en renvoyant à Lindeboom. Pour la
+CrAT, c'est exact. Pour le contenu en acétylcarnitine **du tissu**, c'est faux :
+P = 0,129. Ce n'est vrai que du signal de spectroscopie. **Ne jamais écrire
+« l'acétylcarnitine du muscle est abaissée dans l'obésité » en citant
+Lindeboom** : écrire que l'enzyme qui la fabrique est moins active, que le
+signal spectroscopique est plus bas, et que le dosage chimique du tissu va dans
+le même sens sans atteindre le seuil.
+
+13f. **Les deux mesures de la même molécule ne concordent pas.** « Acetylcarnitine
+as measured with 1H-MRS did not significantly correlate with LC-MS–based
+acetylcarnitine concentrations (Pearson's r = 0,28, R² = 0,08, P = 0,131) nor
+with the total carnitine concentrations as measured in the biopsies (r = 0,101,
+P = 0,587). » L'explication des auteurs : biopsies le matin, spectroscopie en
+fin d'après-midi, et l'acétylcarnitine varie beaucoup dans la journée. C'est
+plausible et ce n'est pas démontré. **Réserve lourde à porter sur toute la
+littérature spectroscopique qui suit** (Klepochová, Mancilla) : la grandeur
+qu'elle mesure n'a jamais été calée sur un dosage chimique chez les mêmes
+personnes.
+
+13g. **Le confusionnement par l'âge, que l'article ne discute pas.** Athlètes
+25 ± 4 ans, minces 22 ± 4, obèses **59 ± 7**, diabétiques **64 ± 7**. Les
+auteurs écrivent que les groupes sont appariés — ils le sont **deux à deux**
+(athlètes avec minces, obèses avec diabétiques), pas entre les paires. Il y a
+donc trente-sept ans d'écart entre les deux moitiés de l'étude. Et les
+corrélations individuelles de l'acétylcarnitine sont : IMC r = −0,56 ; **âge
+r = −0,55** ; VO2max r = +0,57 ; pourcentage de graisse r = −0,45, toutes à
+P < 0,01 — quatre variables colinéaires par construction. **Cette étude ne peut
+pas séparer l'obésité de l'âge ni de la condition physique.**
+
+13h. **Et cela rapproche deux résultats qu'on tenait pour séparés.** Costell
+1989 trouve l'acétylcarnitine musculaire en baisse avec l'âge, r = −0,53, sur
+25 biopsies dosées chimiquement (10d). Lindeboom trouve r = −0,55 avec l'âge, sur
+31 personnes mesurées par spectroscopie. **Deux populations, deux méthodes, deux
+décennies, le même coefficient.** C'est, à ce jour, le résultat le mieux étayé
+de tout le dossier acétylcarnitine — et il porte sur l'**âge**, pas sur
+l'obésité.
+
+13i. **Les « non significatifs » de 13d sont des manques de puissance, pas des
+réfutations.** Les écarts de point estimé sont de 30 % (carnitine totale,
+3758 contre 2584) et de 43 % (acétylcarnitine LC-MS, 593 contre 336), avec des
+effectifs de 5 à 11 et des erreurs standard qui correspondent à des
+coefficients de variation de 40 à 45 %. Il faudrait de l'ordre de trente sujets
+par groupe. **Donc : on ne peut pas dire que la carnitine totale du muscle est
+identique entre obèses et athlètes ; on peut dire que personne ne l'a montrée
+différente, et que l'étude qui a essayé était trop petite.** C'est une nuance
+qui corrige le point 12b : la stabilité du stock est bien le constat du dossier,
+mais elle repose sur des études sous-dimensionnées, pas sur des équivalences
+démontrées.
+
+13j. **Klepochová 2020 devient, par contraste, la meilleure étude sur l'obésité
+et le diabète** (11b), parce qu'elle est la seule où le confusionnement est
+écarté par les données elles-mêmes : « we could not find any two-variable
+relationship between BMI or age and acetylcarnitine or IMCL in our population ».
+Son signal de soléaire tient donc indépendamment de l'âge, là où celui de
+Lindeboom ne le peut pas.
+
+13k. **Ce qui reste debout après cette lecture, et ce qui bouge.** Debout :
+l'activité de la CrAT, mesurée sur biopsie, basse chez les obèses et les
+diabétiques, corrélée à la sensibilité à l'insuline (r = 0,74) — c'est le
+pilier, et c'est une enzyme, pas un métabolite. Debout aussi : le signal
+spectroscopique, reproduit par trois équipes. Bouge : l'idée que le
+« tampon » soit mesuré directement dans le tissu — il ne l'est pas, ou pas de
+façon concluante. Et bouge : l'attribution à l'obésité plutôt qu'à l'âge ou à
+la condition physique, qui n'est pas départagée chez Lindeboom et ne l'est que
+chez Klepochová.
