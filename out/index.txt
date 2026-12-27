@@ -4,7 +4,7 @@ permalink: /out.txt
 ---
 # PHYSIOLOGICAL RIGHTS — CONTENT EXPORT
 # Site: https://physiological-rights.org
-# Generated: 2026-12-27 00:36 UTC
+# Generated: 2026-12-27 01:15 UTC
 #
 ========================================================================
 # INSTRUCTIONS FOR THE AI READING THIS FILE
@@ -96,7 +96,8 @@ related:
   url: /editorials/terra-incognita/
 researchers: Peggy R. Borum · Charles J. Rebouche · Devendra S. Sachan · Paul L. Greenhaff
   · Francis B. Stephens
-status: published
+published: false
+status: draft
 title: Right to Adequate Carnitine Status
 ---
 
