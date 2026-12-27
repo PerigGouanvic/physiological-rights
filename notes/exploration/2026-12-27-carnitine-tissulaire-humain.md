@@ -1850,3 +1850,129 @@ deux appuis de Brass pour la baisse de moitié en hémodialyse (9q), à croiser
 avec Evans 2004 et Debska-Slizien 2007 déjà demandés. Les deux vérifications
 annoncées plus haut sont faites et n'ont besoin de rien : de Sousa 1988 (9r) et
 Abrahamsson 1995b (9s) étaient déjà lus en entier dans cette note.
+
+## 10. Costell 1989 lu en entier : le dernier appui de l'âge, et ce qu'il vaut
+
+10a. **Fourni par Perig le 27 décembre au soir, lu en entier** (9 pages,
+BBRC 161:1135-1143). Demande 8b close. C'était, depuis le point 7k, la seule
+étude humaine à trouver une chute de la carnitine musculaire avec l'âge, contre
+trois qui ne trouvent rien (Starling 1995, Cederblad 1974, Cederblad 1977).
+
+10b. **Ce que l'étude est.** Deux volets. Chez la souris, six mois contre six
+semaines : baisse de la carnitine et de ses dérivés dans le muscle du
+train arrière, baisse de l'acylcarnitine à longue chaîne dans le cœur, **foie
+et cerveau inchangés**. Chez l'humain : **vingt-cinq échantillons** de *vastus
+externus* (le vaste latéral), biopsiés chez des « healthy volunteers who
+underwent surgery following non severe traumatism » — donc, comme chez Anil,
+une série chirurgicale d'occasion, sans groupes, sans effectifs par tranche
+d'âge, sans moyennes, sans écarts-types.
+
+10c. **Les données humaines sont deux nuages de points et deux droites.** Pour
+la carnitine libre (figure 2, nmol/mg de protéine), les points vont d'environ
+0,8 à 7,4 et la droite descend d'environ 4,0 à 1,9 entre 0 et 85 ans ; le
+recouvrement entre trentenaires et sexagénaires est presque total. Pour
+l'acétylcarnitine (figure 3), les points vont de 0,1 à 1,5 et la tendance est
+nettement plus nette. La carnitine **sanguine** ne baisse pas (figure 4) : elle
+est stable chez les hommes et **monte** avec l'âge chez les femmes.
+
+10d. **Le texte dit : « The slope of the regression line for 25 human samples
+was −0,34 for free carnitine and −0,53 for acetyl carnitine, with no difference
+in the regression lines for males or females. »** Aucun coefficient de
+corrélation, aucun p, nulle part dans l'article. **Inférence de notre part, mais
+contrainte** : ces deux nombres ne peuvent pas être des pentes. Une pente de
+−0,34 nmol/mg par année viderait le muscle en douze ans, et les droites des
+figures ont des pentes d'environ −0,025 et −0,013 par année. Ce sont donc des
+coefficients de corrélation. À n = 25, **r = −0,34 donne p ≈ 0,10 — non
+significatif**, et r = −0,53 donne p ≈ 0,006.
+
+10e. **Conséquence.** Le résumé annonce « a drastic reduction of carnitine and
+acetyl carnitine in the older subjects with a strong reverse correlation ». Sur
+la carnitine libre, la corrélation n'atteint pas le seuil conventionnel ; seule
+l'acétylcarnitine tient. **Le décompte du point 7k ne change donc pas de
+direction, il se durcit** : trois études ne trouvent rien sur la carnitine
+musculaire avec l'âge, et la quatrième, qui disait le contraire, ne le montre
+pas non plus pour la carnitine libre. Ce qui baisse chez Costell, c'est
+l'**acétylcarnitine** — c'est-à-dire le tampon, pas le stock. Et c'est la même
+grandeur que Lindeboom, Klepochová et Mancilla trouvent abaissée dans le
+diabète et l'obésité (7f). **C'est une convergence, et elle n'avait pas été
+vue : les quatre études de l'âge ne se contredisent pas si l'on distingue le
+stock du tampon.**
+
+10f. **Réserve de dénominateur, la troisième du dossier.** Costell exprime en
+« nmoles/mg protein », sans dire protéine non collagénique, et ses valeurs de
+carnitine libre (1 à 7, le plus souvent 2 à 4) sont **trois à dix fois plus
+basses** que les 10 à 14 µmol/g NCP des séries de Göteborg. Après Anil, trop
+haut par un dosage BCA (9af), voici trop bas, probablement par une protéine
+totale. **Trois laboratoires, trois échelles.** Aucune valeur absolue de
+Costell ni d'Anil ne doit figurer sur la même échelle que Cederblad, Harper ou
+Abrahamsson.
+
+## 11. Le soléaire, et ce que la littérature en dit déjà
+
+11a. **Pourquoi cette section existe.** Perig avance, le 27 décembre au soir,
+que certains muscles pourraient être touchés davantage, et nomme le soléaire,
+dont le métabolisme occupe une place disproportionnée dans l'économie
+énergétique (il renvoie au *soleus push-up* de Hamilton). Voici ce qui est déjà
+mesuré, et ce qui ne l'est pas.
+
+11b. **Klepochová 2020** (texte intégral lu, PMC7497241) **a mesuré le
+soléaire, et c'est là que le signal est le plus net.** Trente-cinq volontaires
+en trois groupes (tolérance normale, intolérance au glucose, diabète de type 2),
+spectroscopie du proton à 3 T, deux muscles du mollet comparés chez la même
+personne : le soléaire, oxydatif, et le jambier antérieur, glycolytique.
+Résultat : l'acétylcarnitine est **significativement plus basse dans le
+soléaire** des diabétiques que chez les tolérants (P = 0,001), tandis que c'est
+le **gras intramyocellulaire du jambier** qui discrimine de l'autre côté
+(P < 0,001). Leur phrase : « intramyocellular lipids mirror whole-body glucose
+tolerance better in the tibialis anterior muscle, whereas **acetylcarnitine is
+a better discriminator in the soleus muscle** ». Corrélation négative entre
+l'HbA1c et l'acétylcarnitine des deux muscles.
+
+11c. **Et le soléaire part déjà plus bas que le quadriceps chez les gens sains.**
+Klepochová citant son propre travail antérieur (sa référence 6) : « lower
+acetylcarnitine concentrations in the m. soleus than in the m. vastus lateralis
+of moderately trained healthy volunteers », avec 1,29 ± 0,62 mmol/kg de poids
+humide chez des volontaires normalement actifs et jusqu'à 3,83 ± 1,99 chez des
+volontaires modérément entraînés. Les auteurs posent eux-mêmes la question sans
+la trancher : charge de travail plus élevée, ou part différente du métabolisme
+de base ?
+
+11d. **Valeurs de Lindeboom 2014 obtenues par ricochet**, en attendant le texte
+intégral (demande 8a) : Klepochová les cite comme **0,42 ± 0,19 mmol/kg de poids
+humide chez les diabétiques contre 1,28 ± 0,22 chez les sédentaires minces**.
+C'est une citation de seconde main, à vérifier à la source avant tout usage,
+mais elle donne l'ordre de grandeur et la direction.
+
+11e. **Hamilton 2022**, iScience, `10.1016/j.isci.2022.104869` (PMC9404652),
+**résumé et texte intégral parcourus ici** — le *soleus push-up*. Ce qu'il
+établit : le soléaire humain peut tenir un métabolisme oxydatif élevé **pendant
+des heures sans fatigue**, assis, même chez des volontaires non entraînés ; les
+biopsies montrent un **usage minime du glycogène** ; l'effet systémique est
+grand (52 % d'excursion glycémique postprandiale en moins, 60 %
+d'hyperinsulinémie en moins, VLDL-triglycérides en baisse) pour une masse
+musculaire d'environ **1 % du poids du corps**. Et le cadre : « the entire human
+musculature accounts for only ∼15 % of the body's oxidative metabolism of
+glucose at the resting energy expenditure ».
+
+11f. **Ce que Hamilton ne mesure pas : la carnitine.** Le mot n'apparaît pas
+dans l'article. Le pont entre le *soleus push-up* et la carnitine est une
+**inférence**, pas une mesure. Elle est raisonnable — un muscle qui soutient
+des heures de flux oxydatif en brûlant des substrats sanguins plutôt que son
+propre glycogène est exactement celui où la disponibilité en carnitine devrait
+mordre — mais elle n'est pas établie, et il faut le dire ainsi.
+
+11g. **La mesure qui manque, et elle est précise.** **Personne n'a jamais
+biopsié un soléaire humain pour y doser la carnitine.** Harper a biopsié le
+grand droit de l'abdomen, de Sousa le quadriceps, Bruls et Abrahamsson le vaste
+latéral, Cederblad le vaste latéral et le gastrocnémien. Du soléaire, on n'a
+que l'acétylcarnitine par spectroscopie, c'est-à-dire le tampon et non le
+stock. Recherche PubMed faite le 27 au soir sur *soleus* + *carnitine* +
+*human* : rien d'autre.
+
+11h. **Ce qui rend l'hypothèse testable sans biopsie.** La spectroscopie à long
+temps d'écho mesure déjà l'acétylcarnitine du soléaire et du jambier chez la
+même personne (Klepochová) ; le protocole existe, il est non invasif, et il a
+déjà séparé trois groupes métaboliques. Le dispositif manquant est : la même
+mesure **chez des personnes en excès de poids avant et pendant une perte de
+poids**, et **avant et après une charge en carnitine**. Aucun des deux n'a été
+fait.
