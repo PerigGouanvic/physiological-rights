@@ -2725,3 +2725,148 @@ Lee 2007, le sens s'est inversé : « l'effort charge le muscle » est devenu
 la journée, après la citation de Mancilla (13e) et les pentes de Costell (10d).
 **Aucune affirmation de la page ne reposera sur un résumé seul.** Le statut de
 lecture n'est pas une formalité : c'est ce qui a attrapé les trois.
+
+## 17. Seiler 2015 et Davies 2016 lus en entier : l'hypothèse de Perig est démontrée chez la souris, et elle déplace la question du chantier
+
+17a. **Les deux textes intégraux** (PMC4754082 et PMC4754083, manuscrits
+d'auteur). Même laboratoire que Lindeboom et Mancilla : Muoio à Duke, avec
+Schrauwen et Schrauwen-Hinderling à Maastricht. Ce sont les deux articles qui
+fondent tout le volet CrAT, et aucun n'était au dossier avant ce soir.
+
+### Seiler 2015 : le nutriment n'agit que par l'enzyme
+
+17b. **Le modèle.** Souris sans CrAT dans le muscle squelettique seulement
+(Cre sous promoteur myogénine/MEF2C, cœur épargné) : 80 à 90 % de l'activité
+perdue, l'activité résiduelle la plus haute **dans le soléaire et le quadriceps
+rouge**. Acétyl-CoA musculaire multiplié par 1,8 au repos ; pool
+d'acétylcarnitine seulement 27 % plus bas.
+
+17c. **Le résultat décisif pour 16b.** Après deux et quatre semaines de
+L-carnitine dans l'eau de boisson (1 mg/mL), la distance jusqu'à l'épuisement
+augmente de **30 % et 27 % chez les souris témoins**, et **cet effet est absent
+chez les souris sans CrAT**. Carnitine libre sanguine +30 %, acétylcarnitine
++20 %, dans les deux génotypes. **Donner le nutriment ne fait rien si l'enzyme
+n'est pas là.** C'est la démonstration causale que l'effet de la carnitine est
+conditionnel à l'état de la machine qui s'en sert.
+
+17d. **Et voici ce qui déplace tout le chantier.** Figure 5F : « carnitine
+supplementation **did not alter intramuscular levels of free, esterified or
+total carnitine** measured 10 min after exercise ». Trente pour cent
+d'endurance en plus, **sans aucun changement du pool musculaire**. Les auteurs
+l'expliquent par une rééquilibration rapide après l'effort. **Conséquence pour
+nous : la question qui a occupé toute la journée du 27 — comment charger le
+muscle humain — n'est peut-être pas la bonne question.** Le bénéfice mesuré ici
+ne passe pas par le stock.
+
+17e. **L'exercice fabrique l'enzyme, et par PGC-1α.** L'ARN messager de *Crat*
+est multiplié par **quatre** après une seule séance de 90 minutes à intensité
+moyenne, immédiatement et jusqu'à 24 h après, en même temps que *Pgc1α* ; les
+souris transgéniques MCK-Pgc1α ont plus de *Crat* ; et la surexpression de
+PGC-1α dans des **myocytes humains primaires en culture** fait la même chose.
+C'est le chaînon mécanique de l'hypothèse de Perig : entraînement → PGC-1α →
+CrAT → la carnitine peut travailler.
+
+17f. **Mais l'enzyme n'est pas un simple décalque de la masse mitochondriale.**
+« This expression pattern was only partly attributable to total mitochondrial
+content, as CrAT abundance was also dissimilar among isolated mitochondria
+preparations harvested from different rat muscles. » Dans les mitochondries
+isolées, l'abondance de CrAT suit surtout l'enrichissement en fibres **IIa**.
+Donc : corrélée à la capacité oxydative, pas réductible à elle. Cela nuance
+l'ajustement de Mancilla (15e) sans l'annuler.
+
+17g. **Le résultat qui renverse le discours commun sur la carnitine.** Les
+souris sans CrAT oxydent **mieux** les graisses — respiration sur
+palmitoylcarnitine +38 %, gènes de la β-oxydation ×1,5 à 2 — et elles sont
+**moins** endurantes : −18 % de temps et −29 % de distance au protocole
+d'endurance, et 66 % seulement de la distance des témoins au protocole intense.
+Phrase des auteurs : « an atypical physiologic phenotype wherein **enhanced
+capacity for fat oxidation was accompanied by reduced exercise tolerance** ».
+**Brûler plus de graisse n'est pas en soi un bénéfice**, et c'est exactement ce
+que la publicité de la carnitine promet. À garder pour le site.
+
+17h. **Le mécanisme, chiffré.** À l'effort, le flux d'acétylcarnitine s'inverse :
+production et sortie au repos, **capture et consommation pendant la
+contraction** (muscle isolé, traceur 13C). Chez les témoins, acétylcarnitine et
+acétyl-CoA restent remarquablement stables avant et après l'effort ; chez les
+déficients, l'acétyl-CoA est deux fois trop haut au repos puis **s'effondre** à
+l'effort, le glycogène est consommé 3,5 fois plus, et la phosphocréatine ne se
+reconstitue plus pendant la récupération. Ex vivo, 5 mM d'acétylcarnitine
+**retarde la fatigue de 50 %** (temps à mi-force) dans un muscle témoin et ne
+fait **rien** dans un muscle sans CrAT ; elle défend le rapport PCr/créatine et
+abaisse AMP/ATP et IMP/ATP.
+
+17i. **Le volet humain, petit mais nouveau.** Protéine CrAT plus abondante chez
+des athlètes que chez des non-entraînés **appariés sur l'âge**, et tendance à la
+baisse chez des diabétiques de type 2 plus âgés (n = 6 à 11) ; abondance
+corrélée à l'activité, et activité corrélée à la récupération de
+phosphocréatine. Puis une étude pilote (**n = 4 à 5**), entraînés contre
+non-entraînés, 30 min de bicyclette à 50 % de la puissance maximale :
+l'acétylcarnitine monte dans les deux groupes, mais **le pic après effort est
+nettement plus bas chez les entraînés** (donc davantage consommée), et pendant
+les 40 minutes de récupération le signal **retombe vite chez les entraînés et
+continue de monter chez les non-entraînés**. **Ce qui sépare les deux groupes
+est une cinétique, pas un niveau.** Réserve lourde à porter : toute la
+littérature spectroscopique, Lindeboom et Klepochová compris, mesure **un seul
+point au repos** d'une grandeur dont c'est la dynamique qui distingue les gens.
+
+### Davies 2016 : le tampon qui déborde modifie chimiquement la machine
+
+17j. **In vitro, la carnitine protège les protéines.** Sur des mitochondries
+musculaires perméabilisées, porter l'acétyl-CoA de 0 à 2,5 mM acétyle les
+lysines ; ajouter **5 mM de L-carnitine bloque presque complètement** cette
+acétylation — et ne la bloque **pas** dans des mitochondries sans CrAT. La
+carnitine protège donc la machine, et seulement par l'enzyme.
+
+17k. **In vivo.** Douze semaines de régime gras **doublent** l'acétylprotéome du
+muscle (911 sites au total, 542 propres au régime gras), et **63 %** des
+protéines acétylées propres au régime gras sont mitochondriales, contre 32 %
+dans le groupe maigre. Chez les souris sans CrAT, parmi les peptides plus
+acétylés, **96 % appartiennent au compartiment mitochondrial et 88 % à la
+matrice** ; et ce qui **baisse** appartient à 97 % au cytosol — les carbones
+restent piégés dans la matrice. Chez l'humain : neuf personnes en surpoids
+(IMC ≥ 29), biopsies de quadriceps, même biais de matrice (163 des 198 peptides
+mitochondriaux).
+
+17l. **La réserve que les auteurs ne posent pas, et qui est lourde.** Le volet
+glycémique — HOMA plus haut, tolérance au glucose dégradée, réponse à l'insuline
+émoussée chez les souris sans CrAT — est confondu par le poids. Leurs propres
+méthodes : « At time of the glucose tolerance test, animals weighed **27,5 g**
+(n = 5) for CrATfl/fl and **37,5 g** (n = 8) for CrATskm−/− ». Dix grammes
+d'écart, soit 36 %. Les auteurs ne le discutent pas. **Ne pas reprendre
+« l'absence de CrAT cause l'insulinorésistance » : les deux groupes ne pesaient
+pas la même chose.** (Au moment des biopsies pour la protéomique, l'écart était
+bien plus petit : 38,6 contre 41,1 g.)
+
+17m. **La spéculation finale des auteurs, qui est la piste la plus intéressante
+du lot.** « These results prompt speculation that the therapeutic benefits of
+L-carnitine supplementation might stem from its actions to **combat
+stress-induced acetylation of mitochondrial proteins, including CrAT itself**. »
+Avec Seiler 2014 (le palmitoyl-CoA inhibe directement la CrAT), cela fait un
+**cercle** : la charge lipidique inhibe et acétyle l'enzyme du tampon, le tampon
+dégradé laisse monter l'acétyl-CoA, et l'acétyl-CoA acétyle davantage. Un cercle
+dont la carnitine est le point d'entrée. C'est, mot pour mot, la lecture de
+`notes/exploration/2026-12-26-oxydation-comme-manque.md` appliquée à une
+modification chimique plutôt qu'à l'oxydation.
+
+17n. **Une observation de ma part, non vérifiée, à traiter comme une piste.**
+Parmi les protéines dont Davies modélise les sites d'acétylation figure
+**Dld, la dihydrolipoamide déshydrogénase**, sous-unité E3 commune à la
+pyruvate déshydrogénase, à l'α-cétoglutarate déshydrogénase et à la BCKD —
+c'est-à-dire l'enzyme qui travaille avec le **lipoate**. Si l'acétylation touche
+la machinerie lipoamide, le couple acétyl-L-carnitine + acide alpha-lipoïque
+(16h) cesse d'être une association empirique. **Ce n'est pas démontré, personne
+ne l'a écrit, et je ne l'ai pas vérifié** : aucun travail trouvé ne mesure
+l'effet du lipoate sur l'activité CrAT ou sur l'acétylprotéome.
+
+17o. **Ce que ces deux lectures changent pour le chantier.**
+- L'hypothèse de 16b est **démontrée chez la souris** et plausible chez
+  l'humain : le nutriment agit par l'enzyme, et l'exercice fabrique l'enzyme.
+- La question « comment charger le muscle humain » perd son statut de question
+  centrale (17d), et avec elle une bonne part du travail du 27 — les 160 g de
+  glucides, les vingt-quatre semaines, les +21 %.
+- La grandeur qui sépare les gens est une **cinétique** d'acétylcarnitine, pas
+  un niveau (17i) ; aucune des études humaines du dossier, Lindeboom et
+  Klepochová compris, ne mesure autre chose qu'un point au repos.
+- « Plus de graisse brûlée » n'est pas un bénéfice (17g).
+- Et il reste vrai que **personne n'a mesuré la carnitine d'un muscle humain
+  après avoir combiné un apport et un entraînement** (16g5).
