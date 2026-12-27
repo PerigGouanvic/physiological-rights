@@ -2624,22 +2624,69 @@ un mécanisme nommé. À rapprocher de la théorie du triage d'Ames
 (`10.1073/pnas.0608757103`, citée dans `CLAUDE.md`) et de
 `notes/exploration/2026-12-26-oxydation-comme-manque.md`.
 
-16g. **Le test humain direct de l'hypothèse existe, et il paraît unique.**
-**Lee 2007**, Eur J Appl Physiol 99(2):193-9, `10.1007/s00421-006-0333-3`,
-**résumé lu** — vingt-huit hommes non entraînés, **quatre groupes de sept** :
-témoin, entraînement seul (40 min, cinq fois par semaine, 60 % de VO2max),
-carnitine seule (4 g/j), entraînement **et** carnitine ; six semaines ; biopsies
-du vaste latéral avant et après. Deux résultats. (i) « Nonesterified carnitine
-and acid-soluble acylcarnitine concentrations were increased in CT (P < 0,05) »
-— **seulement dans le groupe combiné**, donc l'effort charge là où 4 g/j seuls
-échouent (Wächter 2002), et **sans charge glucidique**. (ii) Aucun effet
-interactif sur la FABPc ni sur la β-HAD, et les auteurs concluent contre un
-bénéfice de performance. **Réserve de lecture, essentielle** : le résumé ne dit
-pas explicitement si ces concentrations sont musculaires ou sériques ; la phrase
-suivante parle de « serum triacylglycerol », ce qui suggère le muscle par
-contraste, mais ce n'est pas établi. **Document à obtenir en priorité** : s'il
-s'agit bien du muscle, il déplace le décompte des essais de charge (7d) et
-l'explication insulinique (3l, 3u).
+16g. **Lee 2007, fourni par Perig et lu en entier dans l'heure : c'est du
+sérum, et l'espoir tombe.** Eur J Appl Physiol 99(2):193-9,
+`10.1007/s00421-006-0333-3`. J'avais écrit, sur le seul résumé, que l'effort
+chargeait le muscle là où la carnitine seule échoue. **C'est faux, et la
+réserve de lecture que j'avais posée était la bonne.** Le tableau 2 s'intitule
+« **Serum** carnitine concentration after 6 weeks training », et la discussion
+le confirme : « **Free serum L-carnitine (NEC) and ASAC** were increased in CSG
+and/or CTG ». **La carnitine musculaire n'a jamais été mesurée dans cette
+étude** : les biopsies du vaste latéral ont servi au typage des fibres, à la
+FABPc et à la β-HAD, pas au dosage de la carnitine. Le résumé induit en erreur
+parce qu'il enchaîne « muscle biopsy samples were taken from the vastus
+lateralis » et « nonesterified carnitine […] concentrations were increased in
+CT » sans dire sérum.
+
+16g1. **Ce que l'étude contient vraiment.** Vingt-huit hommes non entraînés,
+quatre groupes de sept : témoin, entraînement seul (bicyclette, 40 min, cinq
+fois par semaine, 60 % de VO2max), carnitine seule (4 g/j de L-carnitine-
+tartrate), entraînement **et** carnitine ; six semaines. Sérum, en µmol/L
+(l'article écrit « mM ml⁻¹ », qui n'a pas de sens) : carnitine libre, groupe
+combiné 55,2 → **74,9** (P < 0,05), groupe carnitine seule 56,3 → 68,3 (non
+significatif) ; acylcarnitines acido-solubles en hausse dans les deux groupes
+supplémentés. Composition en fibres : le groupe entraîné gagne des fibres de
+type I, le groupe combiné des IIa au détriment des IIx, avec une section
+transverse accrue des IIa et IIx. FABPc et β-HAD : **rien nulle part**.
+
+16g2. **Et l'étude ne peut pas tester l'hypothèse, pour quatre raisons.**
+(i) Elle ne mesure pas le muscle. (ii) **L'entraînement n'a pas marché** : la
+β-HAD ne bouge pas dans le groupe entraîné (2,71 → 2,90 µmol/g/min) et les
+auteurs écrivent « there was no increase in VO2max, a marker of aerobic
+capacity (**data is not presented**) ». Six semaines à 60 % de VO2max chez des
+non-entraînés sans gain de capacité aérobie, c'est un contrôle de manipulation
+en échec : l'étage 3 de 16f n'a pas bougé, donc rien ne pouvait en dépendre.
+(iii) La randomisation a échoué sur la composition en fibres — type I au
+départ : témoin 51,9 %, carnitine 49,7 %, entraîné 35,3 %, combiné **30,1 %** —
+et les quatre groupes partent aussi de carnitines sériques très différentes
+(47,5 à 65,2), sans test de ces écarts. (iv) **Le groupe témoin bouge autant que
+les traités** : ses fibres de type I passent de 51,9 à 38,6 % en six semaines,
+avec une étoile de significativité, sans aucune intervention. Un témoin qui se
+déplace de treize points dit le bruit de la mesure, et il invalide les
+conclusions tirées des autres groupes.
+
+16g3. **Deux détails sur le soin apporté.** L'article cite Wächter 2002 — notre
+essai de 4 g/j sur trois mois, point 7c — sous « Sandra et al. 2002 », en
+prenant les prénoms des auteurs pour leurs noms, et il fait figurer Brass et
+Hoppel 1994 deux fois dans sa bibliographie, même titre, mêmes pages. **À ne
+pas citer sur le site**, sinon comme exemple de ce que la littérature de
+supplémentation sportive produit.
+
+16g4. **Ce que ce document laisse debout.** Le confirmation que la carnitine
+sérique monte et que personne ne regarde le muscle, pour la cinquième fois du
+dossier. Et une piste, chez le rat, du même laboratoire : **Kim, Park et
+Cha 2004**, J Nutr Sci Vitaminol 50:335-343, « Exercise training and
+supplementation with carnitine and antioxidants increases carnitine stores,
+triglyceride utilization, and endurance in exercising rats » — **titre seul,
+non lu**. C'est, à ce jour, le seul endroit où la combinaison effort + carnitine
+est dite augmenter les réserves, et c'est du rat.
+
+16g5. **Conclusion, qui est un trou de plus et non une réponse** : **personne
+n'a jamais mesuré la carnitine d'un muscle humain après avoir combiné un apport
+de carnitine et un entraînement.** L'hypothèse de 16b reste entière et
+non testée chez l'humain. Recherche PubMed du 27 décembre 2026 (carnitine
+croisée avec *exercise training*, *endurance training* et *supplementation*,
+quinze titres) : Lee 2007 était le seul candidat, et il ne dose pas le muscle.
 
 16h. **Ce qui existe sur ALCAR et acide alpha-lipoïque, et ce que je n'ai pas
 lu.** Le dépôt ne contient rien. Recherche PubMed du 27 décembre 2026 :
@@ -2668,5 +2715,13 @@ nutriment déplace des marqueurs de flux et de récupération, pas les adaptatio
 de fond.**
 
 16j. **Ce qui est demandé, par ordre** : Seiler 2015 et Davies 2016 en texte
-intégral (PMC, accessibles) ; Lee 2007 (payant, à demander) ; les deux PNAS de
-2002 si Perig les a.
+intégral (PMC, accessibles, à lire moi-même) ; Kim, Park et Cha 2004, la piste
+du rat de 16g4 ; les deux PNAS de 2002 si Perig les a. **Lee 2007 est clos** :
+fourni et lu, il ne dose pas le muscle (16g).
+
+16k. **Leçon de méthode, à garder.** Entre le résumé et le texte intégral de
+Lee 2007, le sens s'est inversé : « l'effort charge le muscle » est devenu
+« le sérum monte et le muscle n'a pas été mesuré ». C'est le troisième cas de
+la journée, après la citation de Mancilla (13e) et les pentes de Costell (10d).
+**Aucune affirmation de la page ne reposera sur un résumé seul.** Le statut de
+lecture n'est pas une formalité : c'est ce qui a attrapé les trois.
