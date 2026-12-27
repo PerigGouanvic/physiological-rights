@@ -9,8 +9,9 @@ question **avant** d'écrire, pour qu'aucune étude ne resurgisse à la fin.
 Elle rassemble tout ce qui a été lu, avec les chiffres et leurs réserves, et
 sépare ce que les auteurs écrivent de ce qui serait une inférence. Elle ne
 conclut pas : les sections 5 et 6 disent ce qui reste ouvert et ce qui manque,
-la section 7 ce que la recherche du 27 au soir a trouvé, et la section 8 ce qui
-est demandé à Perig.
+la section 7 ce que la recherche du 27 au soir a trouvé, la section 8 ce qui a
+été demandé à Perig, et la section 9 ce que les neuf documents qu'il a fournis
+le soir même règlent.
 Pour reprendre dans une session neuve, la lire en entier, puis `_audit/carnitine-a-reprendre.md`
 pour l'état de la fiche dépubliée.
 
@@ -1093,7 +1094,9 @@ humain après une intervention quelconque, depuis Harper 1995.
 
 **Mise à jour du 27 décembre au soir** : la section 7 répond, point par point, à ce
 qui est demandé ici ; la liste des documents à obtenir est reprise, complétée et
-classée en section 8.
+classée en section 8 ; la section 9 lit les neuf documents que Perig a fournis
+le soir même, et dit ce que chacun règle. Les points 6a, 6a0 et 6e sont clos
+par cette section 9.
 
 **Obtenus et lus en entier** : Harper 1995, Cederblad 1974, Cederblad 1977,
 de Sousa 1988, Noland 2009, Stephens 2006 et 2007, Wall 2011, Stephens 2013,
@@ -1108,9 +1111,10 @@ Hongu 2003, Meerman et Brown 2014.
 résumé. Pour Sachan 2000, il manque les **valeurs absolues** d'excrétion urinaire
 d'acylcarnitines, nécessaires pour refaire le calcul du point 4as.
 
-6a0. **La série Abrahamsson** — les seuls essais de déplétion humaine du
-dossier (4bi à 4bp). Le Br Heart J 1995 a été **lu en entier** le 27 décembre
-sur les pages scannées de PMC. Restent à obtenir, lus au résumé seulement :
+6a0. **Clos par 9e à 9t.** La série Abrahamsson — les seuls essais de déplétion
+humaine du dossier (4bi à 4bp). Le Br Heart J 1995 a été **lu en entier** le
+27 décembre sur les pages scannées de PMC ; Abrahamsson 1994, Abrahamsson 1996
+et la revue de Brass l'ont été le soir même, fournis par Perig :
 ```
 10.1016/s0026-0495(96)90179-1
 ```
@@ -1124,9 +1128,10 @@ Et la revue de Brass, pour la stœchiométrie et les réserves :
 Chercher aussi s'il existe d'autres modèles de déplétion humaine mesurés au
 tissu : dialyse, valproate.
 
-6a. **Rein, Krasin et Sheard 1997**, J Nutr Biochem 8:68-73 — la choline
-augmente la carnitine hépatique du rat tout en abaissant celle du plasma et du
-rein (4au). Jamais lue ; elle nuance le « le rat ne répond pas » de Daily 1995.
+6a. **Clos par 9ac à 9ae.** Rein, Krasin et Sheard 1997, J Nutr Biochem 8:68-73
+— la choline augmente la carnitine hépatique du rat tout en abaissant celle du
+plasma et du rein (4au). **Lue en entier** le 27 décembre au soir, fournie par
+Perig : le muscle ne bouge pas, et l'excrétion urinaire non plus.
 
 6b. **Daily, Hongu, Mynatt et Sachan 1998**, J Med Sci 2:59-64 — référence 18 de
 Hongu 2003. Revue obscure, sans DOI trouvable. À abandonner si rien ne vient.
@@ -1141,9 +1146,12 @@ mesure de carnitine d'un muscle **locomoteur** chez des personnes en excès de
 poids, du côté des groupes qui biopsient le vaste latéral (Maastricht,
 Nottingham, East Carolina).
 
-6e. **Vérification à faire sur les études humaines à carnitine musculaire
-élevée** : aucune ne corrige la composition en fibres, que de Sousa désigne
-lui-même comme l'explication la plus probable de son propre résultat (4az).
+6e. **Clos par 9u à 9w.** Vérification à faire sur les études humaines à
+carnitine musculaire élevée : aucune ne corrige la composition en fibres, que de
+Sousa désigne lui-même comme l'explication la plus probable de son propre
+résultat (4az). Constantin-Teodosiu 1996, fourni par Perig et lu en entier,
+mesure la carnitine fibre par fibre chez l'humain : elle est la même dans les
+deux types. La piste est fermée.
 
 ## 7. Recherche du 27 décembre au soir : réponses à la section 6
 
@@ -1380,6 +1388,13 @@ d'une carnitine musculaire (3p). Pour les trois, « non trouvé », pas
 Par ordre de ce qu'ils décident. Les six premiers sont ceux qui bloquent une
 affirmation ; les suivants referment des réserves déjà écrites.
 
+**Fournis par Perig le soir même, et lus en entier** : Abrahamsson 1994,
+Abrahamsson 1996, Brass 2002, Constantin-Teodosiu 1996, Cederblad 1976,
+Jacob et Pianalto 1997, Rein 1997, Anil 2009, et la fiche carnitine du NIH
+(demandes 8c, 8d, 8t et points 6a, 6a0, 6e). Ce qu'ils règlent est en
+section 9. **Ce qui reste demandé est repris au point 9ag**, et quatre
+documents s'ajoutent à la liste au point 9ah.
+
 8a. **Lindeboom 2014**, J Clin Invest — en libre accès, mais ni Europe PMC ni
 PMC ne le servent depuis ce conteneur. Décide le point 7g : y a-t-il un dosage
 de l'activité CrAT sur biopsie, et des valeurs par groupe (athlètes, minces,
@@ -1477,3 +1492,352 @@ pour la carnitine ?
 ```
 https://ods.od.nih.gov/factsheets/Carnitine-HealthProfessional/
 ```
+
+## 9. Les neuf documents fournis par Perig, lus le 27 décembre au soir
+
+9a. **Ce qui est arrivé.** Neuf fichiers, huit documents distincts : la capture
+Sci-Hub de Brass 2002 et le PDF de Brass 2002 sont le même texte
+(`10.1124/pr.54.4.589`). Tous ont été **lus en entier** : Abrahamsson 1994 sur
+les pages scannées (pas de couche texte), les autres par extraction. Perig
+écrit « il en manque je sais » : la liste de ce qui manque encore est reprise
+aux points 9ag et 9ah.
+
+### La fiche du NIH : il n'existe aucun apport de référence pour la carnitine
+
+9b. **Demande 8t réglée.** La fiche de l'Office of Dietary Supplements, version
+pour professionnels, écrit mot pour mot :
+
+> Healthy children and adults do not need to consume carnitine from food or
+> supplements because the liver and kidneys synthesize sufficient amounts to
+> meet daily needs. In 1989, the Food and Nutrition Board (FNB) of the National
+> Academies of Sciences, Engineering, and Medicine concluded that carnitine is
+> not an essential nutrient. **Therefore, the FNB did not establish Dietary
+> Reference Intakes (DRIs) for carnitine.**
+
+9c. **Ce que ça décide.** Le point 2n de `_audit/carnitine-a-reprendre.md`
+supposait qu'un apport de référence existait et que la fiche pouvait le
+critiquer. Il n'en existe aucun. L'instrument n'est pas mal réglé : il est
+absent. La phrase du site doit changer de forme — non pas « l'apport de
+référence est fixé sur la maladie de carence », mais « il n'y a pas d'apport de
+référence du tout, et la raison donnée est que le corps en fabrique assez ».
+
+9d. **La date est l'argument.** Le verdict de non-essentialité est de 1989
+(*Recommended Dietary Allowances*, 10e édition), et la fiche de 2023 le
+reconduit sans le rouvrir. Or tout ce que la section 4duodecies rassemble est
+postérieur ou contemporain : Holme 1992, Abrahamsson 1994, 1995, 1996. Entre
+1989 et aujourd'hui, on a montré qu'un adulte sain à qui on retire sa carnitine
+perd la moitié de son muscle en carnitine en huit semaines, voit son VO2max
+baisser, son ventricule gauche perdre 10 % de masse, et ne peut plus monter une
+côte. Le dossier n'a pas été rouvert. **C'est un fait vérifiable et daté, pas
+une interprétation.** Réserve : il faudrait vérifier si le FNB a réexaminé la
+question ailleurs qu'en 1989 et en 2005 (les deux seules références citées par
+la fiche sur ce point).
+
+### Abrahamsson 1994 : le foie flanche quand le muscle ne bouge pas, mais dans deux cas sur six
+
+9e. **Le dispositif.** Six hommes sains de 23 à 28 ans, pivmécillinam
+1200 mg/j pendant douze jours, un jeûne de 36 h avant et après, chacun son
+propre témoin. Biopsie de la partie latérale du vaste latéral.
+
+9f. **Les valeurs individuelles** (tableau 1, carnitine totale musculaire en
+µmol/g de protéine non collagénique, avant → après) : 17 → 18 ; 21 → 15 ;
+27 → 17 ; 11 → 8,5 ; 19 → 18 ; 16 → 17. « There were no significant changes in
+muscle-carnitine concentrations. » Le sérum, lui, s'effondre : carnitine libre
+à 27 % de la valeur de départ (intervalle 15-60 %), carnitine totale à 43 %
+(37-52 %).
+
+9g. **Les valeurs de référence du laboratoire de Göteborg, imprimées sous le
+tableau** : carnitine totale musculaire **7,4 à 26 µmol/g NCP** ; carnitine
+totale sérique 23 à 60 µmol/L ; acylcarnitine sérique en dessous de 20 % de la
+carnitine totale sérique. À rapprocher de l'intervalle du même laboratoire cité
+dans Abrahamsson 1996 : **7,1 à 19 µmol/g NCP**. Deux intervalles voisins mais
+non identiques, publiés à deux ans d'écart par la même équipe.
+
+9h. **La cétogenèse, avec la réserve que les auteurs posent eux-mêmes.** Sur
+six sujets, deux (II et III) n'ont produit aucune montée nette des acides gras
+libres ni des corps cétoniques **ni avant ni après** le traitement : ils ne
+répondaient pas au jeûne, point. Des quatre qui répondaient avant, deux (I, V)
+ont répondu pareil après, et deux (IV, VI) ont eu une production de corps
+cétoniques « markedly reduced », avec un rapport
+3-hydroxybutyrate/acétoacétate tombant d'environ 2 à environ 0,5. Les auteurs
+notent que ces deux-là étaient aussi ceux dont la carnitine libre sérique était
+la plus basse en fin de jeûne, et qu'ils étaient « considerably less active in
+sports and may thus have had a lower caloric and carnitine intake than the
+others » — IV faisait du badminton une fois par semaine, VI ne faisait rien, et
+IV avait la plus basse carnitine musculaire de départ (11) comme la plus basse
+carnitine sérique (34). **Donc : deux sur six, et les deux les moins entraînés.**
+
+9i. **Les deux phrases à retenir, mot pour mot.** « A compromised hepatic
+mitochondrial fatty acid oxidation was found when the serum free carnitine
+concentration was around 10 µmol/liter. Low serum carnitine should thus be
+taken as a predictor of a compromised liver mitochondrial metabolism
+irrespective of the muscle carnitine concentration. » Et, sur le muscle : « one
+can use serum carnitine as a predictor of muscle depletion only when its
+concentration is below 10 µmol/liter ». Enfin, l'estimation quantitative qui
+borne l'essai : douze jours « could not have reduced muscle carnitine by more
+than 10-15 % ».
+
+9j. **Les compartiments, chiffrés dans l'introduction** : le muscle contient
+environ 97 % de la carnitine du corps, les autres tissus — surtout foie et rein
+— 1,6 %, la matrice extracellulaire 0,6 %. Le temps de renouvellement est court
+dans les deux petits compartiments, « considerably longer » dans le muscle. Et :
+« in normal individuals there is no correlation between the concentration of
+carnitine in serum and in muscle » (renvoi à Cederblad 1974), mais le sérum
+devient un bon prédicteur du muscle **en déplétion chronique**.
+
+9k. **Détail utile, jamais vu ailleurs** : « we have found that 7 of 20 women
+given 600 mg of pivmecillinam for 7 days had serum free carnitine
+concentrations of 5,7-10,9 µmol/liter at the end of the treatment ». Une semaine
+à demi-dose suffit à mettre un tiers des femmes traitées sous le seuil que les
+mêmes auteurs associent à une oxydation hépatique compromise.
+
+### Abrahamsson 1996 : le 10 contre 17 n'était pas une divergence
+
+9l. **Question 4bp réglée.** Le résumé de 1996 dit « in muscle from 10 to
+4,3 µmol/g NCP », et Abrahamsson 1995 donnait une médiane de 17,0. Ce n'est pas
+la même grandeur : le tableau 1 de 1996 donne, pour le groupe 2 (n = 7, les
+54 jours), carnitine **libre** 10,0 → 10,0 → 4,3 et carnitine **totale**
+15,8 → 15,7 → 8,3 (jour 0, jour 16, jour 54 ; `*` pour p < 0,05 contre le
+jour 0). Le résumé cite la libre, l'article de 1995 citait la totale. Les deux
+jeux de valeurs sont cohérents entre eux (1995 : totale 17,0, libre 10,8 en
+médiane). **Il n'y a aucun écart à élucider ; il y avait un dénominateur mal lu
+de notre côté.**
+
+9m. **Le groupe 1 (n = 6, dix jours)** : muscle total 18,0 → 15,6, libre
+13,6 → 9,1, aucun significatif. Sérum total 42,0 → 23,0, libre 37,0 → 13,7
+(significatifs). Même dissociation qu'en 1994.
+
+9n. **Ce que le site peut dire de neuf.** À 54 jours, outre la baisse de la
+carnitine musculaire de moitié : « At 54 days, five of seven subjects
+spontaneously reported that they had difficulty walking uphill due to fatigue.
+Despite the lower absolute workload at the submaximal test, six of seven
+complained of pain in the legs and had difficulty completing 60 minutes on the
+bicycle. » Le VO2max, la fréquence cardiaque maximale et la ventilation
+baissent à 54 jours et sont **corrélés à la baisse de la carnitine
+musculaire**. Treize volontaires sains en tout, deux groupes.
+
+### Brass 2002 : la stœchiométrie, et l'inventaire de ce qui épargne le muscle
+
+9o. **La stœchiométrie demandée au point 6a0, mot pour mot** : « for each mole
+of pivalate or pivalate-generating prodrug administered, there is the potential
+to lose one mole of carnitine as pivaloylcarnitine in the urine ». Brass pose
+aussitôt les compensations possibles — baisse de l'excrétion de carnitine ou
+d'autres acylcarnitines, hausse de la synthèse ou de l'apport alimentaire,
+élimination du pivalate par une autre voie — et qualifie le calcul de
+« worst-case estimate ».
+
+9p. **L'exemple chiffré** : 500 mg de pivampicilline = 1,08 mmol ; un patient de
+70 kg à 2 g/j risque de perdre 4,32 mmol de carnitine par jour, soit **environ
+3,5 % des réserves du corps par jour**. Et le chiffre qui manquait au dossier :
+« Daily carnitine biosynthesis is approximately **0,07 mmol**, and dietary
+intake may be estimated as **0,28 mmol per day** » (d'après Lombard 1989). La
+biosynthèse quotidienne est donc de l'ordre d'un soixantième de la perte dans
+cet exemple.
+
+9q. **L'inventaire, qui est l'ossature de la fiche à venir** : « Muscle
+carnitine stores (per gram of muscle) have been shown to be preserved in
+diabetes (Cederblad et al., 1977), alcohol abuse (de Sousa et al., 1988),
+patients with protein-calorie malnutrition (Wennberg et al., 1992), liver
+disease (Wennberg et al., 1992), and in woman compared with men (Lennon et al.,
+1986; Opalka et al., 2001). Muscle skeletal content has been reported to be
+unaffected by aging (Cederblad et al., 1976), or to be unaffected in women with
+men showing a small decline with aging (Opalka et al., 2001). » En face, ce qui
+abaisse : l'insuffisance rénale terminale en hémodialyse prolongée, « muscle
+carnitine stores 50 % lower then healthy controls » (Moorthy 1983, Hiatt 1992).
+
+9r. **Deux réserves sur ce paragraphe.** Primo, Brass range de Sousa 1988 du
+côté de « preserved ». De Sousa a été lu en entier (4ay) : la carnitine
+musculaire y est de **30,4 ± 11,7 contre 16,5 ± 5,5 nmol/mg de protéine,
+p < 0,02**, soit presque le double. « Preserved » au sens de « pas abaissée »
+est exact ; rangé dans une liste de tissus épargnés, c'est un écrasement. **Ne
+pas reprendre la liste de Brass telle quelle** : la vérifier source par source,
+comme ce cas le montre. Secundo, Brass
+attribue l'absence d'effet de l'âge à « Cederblad et al., 1976 », alors que
+l'article de 1976 lu ici porte sur les enzymes et non sur l'âge ; la référence
+visée est probablement Cederblad 1974 ou 1977. Ne pas recopier cette citation
+sans la vérifier.
+
+9s. **La gradation dose-durée, telle que Brass la résume** : moins de deux
+semaines et moins de 10 à 20 % des réserves → hypocarnitinémie, pas de baisse
+musculaire, pas de signes ; un à deux mois → la carnitine musculaire baisse,
+« but subjects remain asymptomatic due to the extent of body carnitine
+stores » ; plus de six mois → déplétion massive et signes de carence. **Tension
+à signaler, et utile au site** : Brass appuie le palier « un à deux mois » sur
+Abrahamsson 1995b (sept adultes, baisse de 55 %), et écrit « asymptomatic ». Or
+Abrahamsson 1996, sur ce qui est très probablement le même groupe de sept
+sujets à 54 jours, rapporte que cinq sur sept ne pouvaient plus monter une côte
+et six sur sept avaient mal aux jambes (9n). **L'identité des deux groupes est
+une inférence de notre part** (même équipe, même durée, même effectif), à
+confirmer en relisant 1995b ; mais la revue de référence du domaine conclut à
+l'absence de symptômes là où les auteurs primaires en décrivent.
+
+9t. **Et, directement sur la question du chantier** : « Carnitine stores will
+also be relatively reduced if muscle mass is decreased. [...] reduction in
+muscle mass per body weight will not affect total carnitine stores dramatically
+except in conditions such as **morbid obesity**, where pivalate-containing
+prodrugs might be best dosed on a lean body mass basis to yield equivalent
+pivalate exposures. » Brass raisonne en réserve rapportée au poids du corps,
+pas en concentration tissulaire : ça ne dit rien sur la carnitine par gramme de
+muscle chez les personnes en excès de poids, mais ça montre qu'un
+pharmacologue, en 2002, tenait déjà l'obésité pour le cas où la réserve
+corporelle de carnitine décroche. Enfin : « Data on tissue carnitine contents
+during valproate therapy are not available » — vrai en 2002, et Anil 2009 est
+la réponse tardive.
+
+### Constantin-Teodosiu 1996 : le type de fibre n'explique rien
+
+9u. **Point 6e tranché, et contre l'objection de de Sousa.** Six sujets,
+biopsie à l'aiguille du vaste latéral, fibres séparées et typées par
+l'ATPase, dosage sur des pools de fibres. Au repos, dans la jambe non exercée :
+carnitine libre **20,36 ± 1,25** mmol/kg de muscle sec en fibres de type I
+contre **20,51 ± 1,16** en type II — identiques, « despite the greater
+potential for fat oxidation in type I fibers ». L'acétylcarnitine est
+légèrement plus haute en type I (P < 0,01), et la **somme** carnitine libre +
+acétylcarnitine est la même dans les deux types au repos, et inchangée par
+l'exercice.
+
+9v. **Conséquence.** L'explication que de Sousa donnait de son propre résultat
+— une composition en fibres différente — ne peut pas produire un écart de
+concentration, puisque les deux types de fibres contiennent la même carnitine.
+Avec Starling 1995 (aucune corrélation entre carnitine musculaire et pourcentage
+de fibres de type I, r = −0,16 ; point 7k), cela fait deux mesures
+indépendantes qui ferment la piste. **Réserve de dénominateur** : ces valeurs
+sont par kilo de muscle sec, celles de de Sousa et de Harper par gramme de
+protéine ; un glissement de composition pourrait théoriquement jouer sur le
+rapport protéine/poids sec. La mesure directe reste le meilleur argument.
+
+9w. **À l'exercice**, l'acétylcarnitine s'accumule dans les deux types mais
+davantage en type I (P < 0,005), et la carnitine libre y tombe plus bas
+(P < 0,001) : le tampon d'acétyl-CoA fonctionne dans les deux types, et d'autant
+plus que la fibre est riche en mitochondries. C'est l'appui humain direct du
+mécanisme décrit en section 4.
+
+### Cederblad 1976 : l'appui du couplage, et ce qu'il vaut
+
+9x. **Ce que l'étude est vraiment.** Dix-huit sujets, âge moyen 50 ans
+(35-77), et **pas une série de volontaires sains** : onze « presumably
+metabolically healthy » biopsiés au vaste latéral, un porteur d'une fistule
+artérioveineuse à l'aine, six biopsiés au chef médial du gastrocnémien dont
+quatre pour claudication intermittente et deux pour varices. Les auteurs
+assument : « This heterogeneity of the group was chosen in order to get a wide
+range of distribution of the variables. » Deux muscles différents, donc, et une
+population vasculaire. À dire si la page s'appuie dessus.
+
+9y. **Les corrélations** (rang de Spearman) : carnitine contre
+3-OH-acyl-CoA déshydrogénase 2P < 0,05 ; contre citrate synthase 2P < 0,02 ;
+contre incorporation du carbone du palmitate en CO₂ 2P < 0,005 ; contre
+incorporation du carbone du glucose en lactate 2P < 0,01 ; et contre le
+**glycogène** 2P < 0,001, qui est la plus forte de toutes (t = 4,59). La
+régression multiple pas à pas retient d'abord la citrate synthase (r = 0,55),
+puis la cytochrome-c-oxydase et le glycogène (r = 0,62), « indicating that these
+variables accounted for about 40 % of the total carnitine variation ». Les
+auteurs ajoutent : « However, there is probably not a simple direct relationship
+between these variables. » **Donc** : le couplage carnitine ↔ capacité
+d'oxydation des acides gras longs est réel et mesuré chez l'humain, mais il
+explique 40 % de la variance, le corrélat le plus serré est le glycogène, et la
+population est hétéroclite. La page peut s'y appuyer en le disant ainsi, pas
+autrement. Confirmation incidente, déjà au dossier : les muscles de la jambe
+ont une carnitine plus haute que le grand droit de l'abdomen (renvoi à
+Cederblad 1974).
+
+### Jacob et Pianalto 1997 : la vitamine C, tranchée du côté du rein
+
+9z. **Point 7n et demande 8c réglés.** Deux études de déplétion-réplétion en
+vitamine C en unité métabolique, 1984 et 1989, treize semaines, neuf puis huit
+hommes de 19 à 43 ans, régime sans fruits ni légumes complété de 5 à 605 mg/j
+d'acide ascorbique, poids tenu à ±3 %. Résultats : la carnitine **plasmatique**
+ne bouge pas (60,9 / 60,0 / 66,0 / 60,7 µmol/L dans la première étude ;
+50,8 / 53,6 / 53,2 / 51,1 dans la seconde) ; l'excrétion **urinaire** monte en
+déplétion (580 / 568 / 581 / 777 µmol/j ; 314 / 564 / 641 / 526 µmol/j), avec
+une régression inverse contre l'ascorbate leucocytaire r = −0,727, P < 0,05
+(r = −0,789 en retirant le point de départ) et contre l'ascorbate plasmatique
+r = −0,746 ; corrélations intra-individuelles moyennes −0,58 et −0,65. Les
+triglycérides sériques ne bougent pas.
+
+9aa. **La conclusion des auteurs, mot pour mot** : « urinary carnitine excretion
+increases in healthy men after tissue ascorbate depletion, but the increased
+carnitine excretion has no substantial effect on carnitine status over a period
+of 9 weeks » et « plasma carnitine would not be a useful functional measure of
+human vitamin C status ». Ils rangent explicitement leur résultat du côté du
+rein — « decreased efficiency of renal reabsorption of carnitine rather than
+compromised biosynthesis » — c'est-à-dire du côté de Rebouche 1995, et non du
+côté du cofacteur de biosynthèse. Ils signalent eux-mêmes deux contradictions
+non résolues : Johnston 1996 (corrélation inverse plasma-ascorbate / carnitine
+libre) et Davies 1987 (corrélation **positive** urine/leucocytes chez des femmes
+âgées hospitalisées) ; « a convincing explanation for these differences is not
+apparent ». Réserve des auteurs : neuf semaines peuvent être trop courtes.
+
+9ab. **Chiffre à reprendre ailleurs dans la note** : le régime de la seconde
+étude contenait **397 µmol de carnitine par jour** (valeurs journalières 424,
+122, 602, 438). Et les excrétions urinaires mesurées ici, 314 à 777 µmol/j,
+sont **trois à quinze fois** celles que le point 4ae attribue à Hongu (50 à
+200 µmol/j). À vérifier : Hongu mesurait-il seulement certaines fractions ? Le
+calcul du carbone du point 4ae ne change pas de conclusion pour autant — même à
+777 µmol/j entièrement en acylcarnitine à seize carbones, on est à environ
+150 mg de carbone par jour, toujours deux à trois ordres de grandeur sous ce
+qu'exigerait une perte de graisse mesurable — mais le chiffre de départ doit
+être corrigé.
+
+### Rein, Krasin et Sheard 1997 : la choline chez le rat, et ce qu'elle ne fait pas
+
+9ac. **Point 6a réglé.** Huit groupes de six rats mâles Sprague-Dawley, quatre
+temps (1, 3, 21, 42 jours), deux régimes : 10 g de chlorure de choline par kilo
+d'aliment contre 1 g. Apport de choline sept à dix fois supérieur chez les
+supplémentés (4,0-4,5 contre 0,406 mmol/kg de poids corporel par jour). Dosage
+radioenzymatique dans le plasma, l'urine, le foie, le cœur, le rein et le
+gastrocnémien.
+
+9ad. **Les valeurs** (tableau 5, nmol/g de poids humide, témoin contre
+supplémenté, SEM groupée entre parenthèses). Foie (25,1) : jour 3, 272 contre
+270 ; jour 21, 300 contre 367 ; jour 42, 257 contre 348 — effet du régime
+P = 0,016. Rein (41,3) : 612 contre 362 ; 401 contre 413 ; 626 contre 560 —
+régime P = 0,006, temps P = 0,0004. Cœur (68,0) : 741 contre 856 ; 749 contre
+806 ; 900 contre 1063 — effet du temps seul, P = 0,006. **Muscle (34,9) : 778
+contre 769 ; 762 contre 739 ; 761 contre 825 — ni le temps ni le régime ne
+changent rien.** Le plasma baisse chez les supplémentés tout en restant dans
+l'intervalle normal. Un repas unique de trois heures ne change rien à trois
+heures.
+
+9ae. **Ce que ça règle et ce que ça complique.** Ça règle : la choline
+redistribue bien la carnitine chez le rat, vers le foie et au détriment du
+plasma et du rein. Ça complique : **le muscle ne bouge pas**, alors que le
+programme de Knoxville (section 4quater) fait de la rétention musculaire le
+pivot de son explication ; et « we observed no effect of either diet or time on
+urinary carnitine excretion », que les auteurs qualifient eux-mêmes de
+« somewhat paradoxical », puisque la baisse de l'excrétion urinaire est
+justement ce que Sachan rapporte chez l'humain et chez le cobaye. Les auteurs
+proposent le transport hépatique plutôt que la biosynthèse, en notant que la
+biosynthèse exigerait une hausse du renouvellement protéique.
+
+### Ce que ce lot change, et ce qui manque encore
+
+9af. **Les intervalles de référence sont maintenant en main**, et ils se
+tiennent : Göteborg donne 7,4-26 µmol/g NCP en 1994 et 7,1-19 en 1996 ; les
+valeurs mesurées par Harper, Cederblad et Abrahamsson tombent dedans. **Anil
+2009 reste seul dehors** (témoins 45,3 ± 5,9, étendue 37,4-55,0), et on sait
+maintenant pourquoi c'est suspect sans pouvoir trancher : dix enfants témoins
+seulement, biopsiés à l'occasion d'une chirurgie aiguë (appendicite, fractures),
+prélevés **au vaste latéral ou au biceps brachial** sans distinction, et surtout
+une protéine non collagénique dosée « by the bicinchoninic acid protein assay »
+— un dosage protéique total, sans l'étape de digestion alcaline qui définit la
+protéine non collagénique chez Cederblad et Harper. Un dénominateur plus petit
+donne une concentration plus grande. Autre indice d'un dosage qui ne se compare
+pas : chez leurs témoins la carnitine libre fait 87 % de la totale (39,3 sur
+45,3), contre 63 % chez les adultes d'Abrahamsson. **Conclusion pratique : ne
+pas mettre les valeurs d'Anil sur la même échelle que les autres dans un
+tableau du site.**
+
+9ag. **Restent demandés, inchangés** : Lindeboom 2014 (`10.1172/JCI74830`) et
+Costell 1989 (`10.1016/0006-291X(89)91360-0`) en premier, puis Evans 2004,
+Debska-Slizien 2007, Sandstedt 1986, Wächter 2002, Samborowska 2023,
+Melegh 1997, Lennon 1986, Harper 1993 (PMID 8472351), Pooyandjoo 2016,
+Talenezhad 2020, Davis 1990, Sachan 2000 et Sachan 2005. Le détail et les DOI
+sont en section 8, aux points 8a, 8b et 8e à 8s.
+
+9ah. **S'ajoutent à la liste, nés de ces lectures** : Abrahamsson 1995b en
+entier, pour vérifier si ses sept adultes sont bien le groupe 2 de 1996 (9s) ;
+de Sousa 1988 en entier, pour savoir si sa carnitine musculaire est « preserved »
+comme l'écrit Brass ou plus haute comme le retient le point 4decies (9r) ;
+Opalka 2001, cité par Brass pour le sexe et pour l'âge, jamais vu ici ; et
+Lombard 1989, d'où viennent les 0,07 mmol/j de biosynthèse et les 0,28 mmol/j
+d'apport alimentaire (9p).

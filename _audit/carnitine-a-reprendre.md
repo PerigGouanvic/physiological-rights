@@ -174,7 +174,13 @@ trouvé ».
 réabsorbée » : aucune source sur la page, aucune trouvée, et Noland cite la
 réabsorption rénale sans chiffre. Et « l'instrument qui prétend mesurer ce
 besoin » suppose qu'il existe un apport de référence pour la carnitine ; à
-vérifier, il n'en existe peut-être aucun.
+vérifier, il n'en existe peut-être aucun. — **Vérifié le 27 décembre au soir :
+il n'en existe aucun.** La fiche du NIH écrit que le Food and Nutrition Board a
+conclu en 1989 que la carnitine n'est pas un nutriment essentiel et n'a donc
+fixé aucun apport de référence. La phrase de la page doit changer de forme, pas
+seulement de source : il n'y a pas d'instrument mal réglé, il n'y a pas
+d'instrument. Détail et citation : points 9b à 9d de
+`notes/exploration/2026-12-27-carnitine-tissulaire-humain.md`.
 
 2o. **Le paragraphe sur le rein est incomplet.** Noland donne un chiffre qui le
 complique : chez l'omnivore, les produits animaux fournissent environ **75 %**
@@ -189,7 +195,13 @@ convaincantes, et en 1995 il écrit « probablement ». Il **ajoute** une cause
 rénale. Surtout, la littérature ne l'a pas suivi : Noland, en 2009, cite encore
 le fer, la vitamine C et l'alpha-cétoglutarate comme cofacteurs dont la
 déplétion compromet les réserves. La page présente la question comme réglée en
-1995 ; cette tension vaut mieux que son effacement.
+1995 ; cette tension vaut mieux que son effacement. — **Complété le
+27 décembre au soir** : Jacob et Pianalto 1997 apportent la seule donnée humaine
+expérimentale sur la question, deux déplétions contrôlées en unité métabolique.
+L'excrétion urinaire de carnitine monte en déplétion d'ascorbate, le plasma ne
+bouge pas, et les auteurs rangent eux aussi le résultat du côté du rein. La
+tension avec Noland reste entière, et la page doit l'exposer avec cette donnée
+en main. Points 9z à 9ab de la note d'exploration.
 
 2q. **Daily 1995, détail d'exactitude.** Chez le cochon d'Inde, le plasma est
 aussi **plus élevé**, pas seulement le muscle. La page ne garde que le muscle,
@@ -218,9 +230,15 @@ oxydation des graisses limitée par un nutriment. « Cette ressource » est opaq
 « La poignée » est une image de Claude, et « les transporteurs les saisissent
 par là » n'est sourcé nulle part.
 
-## 3. Documents qui manquent (aucun n'a pu être lu en entier)
+## 3. Documents qui manquent
 
-Stephens 2013 et Bruls 2019 ont été trouvés et lus en entier. Restent :
+**Mise à jour du 27 décembre au soir.** Cette liste date du 18 décembre et a
+été largement dépassée. Ont été lus en entier depuis : Stephens 2013,
+Bruls 2019, Harper 1995 (3d), Wall 2011 (3e), Hongu 2003 (3a), Daily 1995 (3b),
+Dodson 1996 (3c), et la fiche du NIH (3i). **L'état à jour de ce qui manque est
+aux points 9ag et 9ah de
+`notes/exploration/2026-12-27-carnitine-tissulaire-humain.md`** ; ce qui suit
+est conservé tel quel pour mémoire.
 
 3a. Hongu & Sachan 2003 — `10.1093/jn/133.1.84` — doses, formes, régime
 d'exercice.
@@ -244,6 +262,6 @@ section sur le poids, et elle n'est lue qu'au résumé.
 
 3h. Davis 1990 — `10.1080/07315724.1990.10720378` — l'ampleur de la baisse.
 
-3i. La fiche carnitine du NIH (Office of Dietary Supplements, version pour
-professionnels) : dit-elle qu'aucun apport de référence n'existe ? L'accès a été
-refusé depuis le conteneur.
+3i. ~~La fiche carnitine du NIH~~ — **obtenue et lue le 27 décembre au soir**
+(Perig l'a fournie en capture). Réponse : aucun apport de référence n'existe.
+Voir 2n et les points 9b à 9d de la note d'exploration.
