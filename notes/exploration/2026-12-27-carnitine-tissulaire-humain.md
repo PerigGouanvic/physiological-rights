@@ -472,8 +472,9 @@ graisses), Op den Kamp-Bruls 2025 (37,20 → 36,88 %, p = 0,517), Hongu 2003
 ## 4sexies. L'ordre de grandeur du carbone
 
 4ad. **Meerman et Brown 2014**, BMJ, `10.1136/bmj.g7257` : sur 10 kg de graisse
-oxydée, 8,4 kg sortiraient en gaz carbonique par les poumons et 1,6 kg en eau.
-**Non lu** — trouvé par recherche, à vérifier à la source avant tout usage.
+oxydée, 8,4 kg sortent en gaz carbonique par les poumons et 1,6 kg en eau.
+**Lu en entier le 27 décembre** ; détail et chiffres au point 4ar, qui confirment
+et précisent ce qui suit.
 
 4ae. **Calcul fait ici le 27 décembre, à refaire avant usage.** Un
 triacylglycérol moyen (C55H104O6, masse molaire 861) est à environ 77 % de
@@ -604,6 +605,93 @@ l'absence d'une prise que l'essai provoque lui-même en ajoutant 160 g de glucid
 par jour à des hommes jeunes et minces. Aucun des deux articles ne porte sur des
 personnes en excès de poids, et aucun ne mesure une perte.
 
+## 4novies. Le « fatty acid dumping », et ce qu'il pèse
+
+4ao. **Hongu et Sachan 2000**, J Nutr 130:152-157, lu en entier le 27 décembre
+sur le PDF fourni par Perig. Vingt rats Sprague-Dawley mâles de 7 semaines,
+régime non purifié avec ou sans **caféine 0,1 + carnitine 5 + choline 11,5 g/kg
+de régime**. Plan factoriel 2 × 2 : moitié exercés, moitié sédentaires, 28 jours.
+- Prise alimentaire identique entre groupes.
+- **Le poids n'est réduit que par l'exercice**, pas par les suppléments.
+- Masses et lipides totaux des coussinets adipeux épididymaire, inguinal et
+  périrénal réduits **par les suppléments comme par l'exercice**, sans
+  interaction significative entre les deux. Réduction de la masse grasse totale :
+  25 % par l'exercice seul, 44 % chez les supplémentés exercés, par rapport aux
+  témoins sédentaires non supplémentés.
+- Triglycérides sériques abaissés, mais **augmentés dans le muscle squelettique**.
+- Leptine abaissée également par les suppléments et par l'exercice ; corrélée au
+  poids (r = 0,55), à la masse des coussinets (r = 0,82) et à la glycémie
+  (r = 0,51).
+- **Aucun tissu n'est dosé pour la carnitine dans cet article.**
+- Même motif que Daily 1998 : la graisse baisse, le poids non.
+
+4ap. **Sachan, Hongu et al. 2000**, J Nutr Biochem,
+`10.1016/S0955-2863(00)00119-4`. **Lu au résumé seulement** : la capture
+ScienceDirect fournie ne contient que le résumé et les premières phrases de
+chaque section, sans chiffres ni tableaux. Mêmes animaux et mêmes doses que
+ci-dessus ; 20 rats de 210-230 g ; tapis roulant 3 semaines, VO2max au 18e jour.
+- VO2max augmentée (p < 0,05) dans le groupe supplémenté et exercé ; **quotient
+  respiratoire inchangé**.
+- Triglycérides sériques abaissés après exercice ; β-hydroxybutyrate,
+  acylcarnitine et acétylcarnitine augmentés.
+- **L'excrétion urinaire d'acylcarnitines est multipliée par 34 à 45**, ce que
+  les auteurs tiennent pour un effet propre à cette combinaison.
+- Et c'est ici que le terme naît : « enhanced β-oxidation of fatty acids without
+  a change in the RQ because acetyl units were excreted in urine as
+  acetylcarnitine and not oxidized to carbon dioxide. For this phenomenon, we
+  propose the term **“fatty acid dumping.”** »
+
+4aq. **Les doses de ces deux articles sont pharmacologiques et non
+transposables.** Estimation faite ici, la consommation alimentaire n'étant pas
+dans ce qui a été lu : un rat de 220 g mangeant 15 à 20 g par jour reçoit
+environ 75 à 100 mg de carnitine et 170 à 230 mg de choline, soit 340 à
+450 mg/kg et 780 à 1050 mg/kg de poids. Transposé à 70 kg, cela donnerait 24 à
+32 g de carnitine et 55 à 73 g de choline par jour. Les essais humains du même
+groupe emploient 0,68 g et 0,94 g.
+
+4ar. **Meerman et Brown 2014**, BMJ 2014;349:g7257 — **lu en entier** le
+27 décembre sur la capture fournie par Perig. Numéro de Noël du BMJ, avec un
+erratum publié le 19 décembre 2014.
+- Triglycéride moyen C55H104O6, 861 Da, déduit de la composition en acides gras
+  (Hirsch 1960, confirmé depuis).
+- Oxydation complète : C55H104O6 + 78 O2 → 55 CO2 + 52 H2O. Dix kilos de graisse
+  humaine demandent 29 kg d'oxygène et produisent 28 kg de CO2 et 11 kg d'eau.
+- Répartition de la **masse du triglycéride** : (661 Da de carbone + 64 Da de
+  quatre oxygènes) / 861 = **84 % exhalés en CO2** ; (105 Da d'hydrogène + 32 Da
+  de deux oxygènes) / 861 = **16 % en eau**. Les six oxygènes se partagent 2:1
+  entre CO2 et eau, selon l'échange par l'acide carbonique démontré par Lifson
+  en 1949.
+- Débit : un adulte de 70 kg au repos, puis en activité légère, perd environ
+  **203 g de carbone par jour** ; une heure de course porte le total à 240 g.
+- **Les auteurs excluent explicitement la voie cétonique de leur calcul** :
+  « This calculation ignores fat that may be excreted as ketone bodies under
+  particular (patho)physiological conditions ». Ils ne la quantifient donc pas.
+
+4as. **Correction du calcul du point 4ae, avec le facteur maximal des auteurs
+eux-mêmes.** Mon estimation partait d'un triplement de l'excrétion (Hongu 2003).
+Sachan 2000 rapporte un facteur 34 à 45 chez le rat. En reprenant la borne
+haute : une excrétion urinaire humaine de 200 µmol/j multipliée par 40 donnerait
+8 mmol/j ; entièrement sous forme d'acétylcarnitine, cela fait 16 mmol de
+carbone acétyle, soit environ **190 mg de carbone par jour**. À comparer aux
+**203 000 mg** qui sortent chaque jour par les poumons. Le déversement urinaire
+représente donc, dans cette borne haute, de l'ordre de **un millième** de la
+sortie de carbone, et il faudrait environ neuf ans pour évacuer par cette voie
+le carbone d'un kilo de graisse. Calcul à refaire : les valeurs absolues
+d'excrétion de Sachan 2000 n'ont pas été lues, et le facteur 40 vient du rat à
+doses pharmacologiques.
+
+4at. **Ce que cela laisse au « fatty acid dumping ».** Le phénomène est réel et
+mesuré ; il porte un nom depuis 2000 ; il explique qu'un quotient respiratoire
+puisse rester stable alors que la bêta-oxydation augmente. Mais il n'évacue pas
+de masse. La question de savoir où va le carbone chez Daily 1998 et Hongu 2000
+reste donc entière (voir 4af).
+
+4au. **Référence nouvelle, jamais lue** : Rein, Krasin et Sheard 1997, J Nutr
+Biochem 8:68-73, « Dietary choline supplementation in rats increases carnitine
+concentration in **liver**, but decreases plasma and kidney carnitine
+concentrations ». Elle nuance le « le rat ne répond pas » de Daily 1995 : le rat
+ne répond pas pour l'urine ni le plasma, mais son **foie** se charge. À obtenir.
+
 ## 5. Ce qu'on peut dire, et ce qu'on ne peut pas
 
 5a. **On ne peut pas dire** que les personnes en excès de poids manquent de
@@ -660,12 +748,16 @@ Daily 1998, Dodson 1996.
 s'il existe, depuis 2013, une étude de charge en carnitine chez des personnes
 obèses — les auteurs l'appelaient eux-mêmes de leurs vœux (4ak).
 
-6a. **Meerman et Brown 2014** — `10.1136/bmj.g7257` — à lire à la source avant
-tout usage du chiffre des 84 % (voir 4ad).
+6a. **Rein, Krasin et Sheard 1997**, J Nutr Biochem 8:68-73 — la choline
+augmente la carnitine hépatique du rat tout en abaissant celle du plasma et du
+rein (voir 4au). Jamais lue, et elle nuance le « le rat ne répond pas ».
 
-6b. **Hongu et Sachan 2000**, J Nutr 130:152-157 — caféine, carnitine et choline
-chez le rat : masse grasse et leptine sériques abaissées. Référence 20 de
-Hongu 2003, jamais lue.
+6a1. **Sachan 2000**, `10.1016/S0955-2863(00)00119-4` — seul le résumé a été lu
+(capture ScienceDirect sans corps d'article). Il faut les **valeurs absolues**
+d'excrétion urinaire d'acylcarnitines pour refaire le calcul du point 4as.
+
+**Obtenus et lus depuis** : Stephens 2013, Meerman et Brown 2014,
+Hongu et Sachan 2000. Sachan 2000 n'est lu qu'au résumé (6a1).
 
 6c. **Daily, Hongu, Mynatt et Sachan 1998**, J Med Sci 2:59-64 — référence 18 de
 Hongu 2003, « supplemented with carnitine, choline and caffeine regardless of
