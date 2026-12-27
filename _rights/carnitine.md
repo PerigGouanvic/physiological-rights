@@ -18,7 +18,8 @@ related:
   url: /editorials/terra-incognita/
 researchers: Peggy R. Borum · Charles J. Rebouche · Devendra S. Sachan · Paul L. Greenhaff
   · Francis B. Stephens
-status: published
+published: false
+status: draft
 title: Right to Adequate Carnitine Status
 ---
 

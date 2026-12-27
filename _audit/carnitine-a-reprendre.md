@@ -15,7 +15,19 @@ Repartir des sources, qui sont déjà dans `_sources/` (une trentaine, construit
 par `make_source.py`, extraits ancrés), et reconstruire le plan à partir de ce
 qu'elles établissent. Lire ce fichier en entier avant de toucher à la page.
 
-**État.** Page publiée, dans les deux langues, 105 blocs en accord
+**État au 27 décembre 2026 : la page est dépubliée** (`published: false`,
+`status: draft`) dans les deux langues, à la demande de Perig. Jekyll ne la
+génère plus : elle a disparu du site, de l'index des droits et du plan du site.
+Les deux fichiers restent dans le dépôt, et les fiches de `_sources/` aussi.
+Pour la remettre en ligne une fois reprise : retirer `published: false` et
+remettre `status: published` dans **les deux** fichiers.
+
+**Reste à faire après la remise en ligne.** L'index de la page `/ask/`
+(`assets/ask/passages.json`) contient encore quinze passages de la fiche : c'est
+une photo du site, à refaire par `scripts/ask_index.py` (marche à suivre en tête
+du fichier, hors de ce conteneur).
+
+**Accord des langues.** Les deux langues sont à jour, 105 blocs en accord
 (`scripts/traduction.py`). Le site se construit. Toute correction va dans les
 deux langues et dans le même commit.
 
