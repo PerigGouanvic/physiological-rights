@@ -1,7 +1,7 @@
 {
  "sid": "chee-2021",
  "short": "Chee et al., 2021",
- "access": "abstract (PubMed)",
+ "access": "full text (PMC), read in full",
  "excerpts": [
   {
    "key": "abstract",
@@ -9,6 +9,14 @@
    "anchor": "abstract",
    "marks": [
     "a 20% increase in total fat oxidation"
+   ]
+  },
+  {
+   "key": "fatmass",
+   "where": "Results",
+   "anchor": "Whole‐body fat mass remained similar over 24 weeks",
+   "marks": [
+    "Whole‐body fat mass remained similar over 24 weeks of supplementation in both Control and Carnitine"
    ]
   }
  ]

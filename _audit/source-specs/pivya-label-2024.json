@@ -1,0 +1,40 @@
+{
+ "sid": "pivya-label-2024",
+ "short": "Pivya label (FDA), 2024",
+ "title": "Pivya (pivmecillinam) tablets: prescribing information",
+ "authors": [
+  "US Food and Drug Administration"
+ ],
+ "year": "2024",
+ "access": "passages of the full text (PDF)",
+ "excerpts": [
+  {
+   "key": "approval",
+   "where": "Highlights",
+   "anchor": "Initial U.S. Approval",
+   "marks": [
+    "Initial U.S. Approval: 2024"
+   ],
+   "from": "Initial U.S. Approval: 2024",
+   "to": "Initial U.S. Approval: 2024"
+  },
+  {
+   "key": "warning",
+   "where": "Warnings and precautions, 5.3",
+   "anchor": "Clinical manifestations of carnitine depletion may occur",
+   "marks": [
+    "No clinical effects of decreased carnitine have been associated with short-term treatment of PIVYA.",
+    "PIVYA is not recommended when prolonged antibacterial treatment is necessary.",
+    "Avoid concurrent treatment with valproic acid"
+   ]
+  },
+  {
+   "key": "mechanism",
+   "where": "Drug interactions, 7.1",
+   "anchor": "Pivmecillinam is a pivalate-generating prodrug",
+   "marks": [
+    "which is further converted to pivaloylcarnitine and excreted in urine"
+   ]
+  }
+ ]
+}

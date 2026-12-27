@@ -1,14 +1,15 @@
 {
  "sid": "noland-2009",
  "short": "Noland et al., 2009",
- "access": "full text (PMC, lu en entier)",
+ "access": "full text (PMC), read in full",
  "excerpts": [
   {
    "key": "abstract",
    "where": "Abstract",
-   "anchor": "carnitine also functions as an acyl group acceptor",
+   "anchor": "abstract",
    "marks": [
-    "carnitine requirements increase under conditions of sustained metabolic stress"
+    "carnitine requirements increase under conditions of sustained metabolic stress",
+    "facilitates mitochondrial export of excess carbons in the form of acylcarnitines"
    ]
   },
   {
@@ -17,9 +18,31 @@
    "anchor": "Because skeletal muscle sequesters",
    "marks": [
     "skeletal muscle sequesters an estimated 95% of whole body carnitine reserves",
-    "including ZDF rats",
-    "carnitine homeostasis is compromised in several rodent models of metabolic dysregulation"
-   ]
+    "free carnitine levels in mixed gastrocnemius were diminished in multiple rat models of insulin resistance"
+   ],
+   "from": "Because skeletal muscle sequesters",
+   "to": "aging ( Fig. 1 e )."
+  },
+  {
+   "key": "tissues",
+   "where": "Results",
+   "anchor": "levels fell in each of the tissues analyzed",
+   "marks": [
+    "although concentrations in plasma were unchanged",
+    "Neither aging nor the HF diet affected urinary carnitine excretion"
+   ],
+   "from": "During development from adolescence",
+   "to": "impairment in renal reabsorption."
+  },
+  {
+   "key": "diet",
+   "where": "Discussion",
+   "anchor": "animal products provide an estimated 75%",
+   "marks": [
+    "In omnivorous humans, animal products provide an estimated 75% of whole body carnitine reserves"
+   ],
+   "from": "Whole body carnitine homeostasis is regulated",
+   "to": "naturally lessens carnitine requirements."
   },
   {
    "key": "cofactors",
@@ -27,7 +50,19 @@
    "anchor": "Early studies suggested that carnitine biosynthesis",
    "marks": [
     "depletion of essential micronutrients and/or metabolites, such as iron, vitamin C"
-   ]
+   ],
+   "from": "Early studies suggested that carnitine biosynthesis",
+   "to": "carnitine biosynthetic enzymes."
+  },
+  {
+   "key": "coa",
+   "where": "Discussion",
+   "anchor": "the carnitine shuttle system is thought to maintain",
+   "marks": [
+    "lowering intramitochondrial acyl-CoA content and/or recycling free CoA"
+   ],
+   "from": "In addition to regulating the activities of CPT1",
+   "to": "in the face of excess substrate."
   }
  ]
 }

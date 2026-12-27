@@ -3,202 +3,167 @@ lang: fr
 permalink: /fr/rights/carnitine/
 en_url: /rights/carnitine/
 category: conditionally-essential
-description: "Le droit à un statut suffisant en carnitine : la molécule qui porte les graisses jusqu'au feu, que le corps perd par les reins, que le sang ne sait pas mesurer, et dont un quart de siècle d'essais a testé une voie d'administration dont on savait qu'elle n'atteignait pas sa cible."
+description: "Le droit à un statut suffisant en carnitine : ce que le corps en fait, ce qui défaille quand on la lui retire, qui la perd, souvent à cause d'un traitement, et pourquoi un résultat sanguin situé dans l'intervalle de référence peut cacher la perte."
 last_revised: décembre 2026
 layout: default
 name: Carnitine
 related:
+- title: "La carence, fonction par fonction"
+  url: /definitions/deficiency-function-by-function/
 - title: "Droit à un statut suffisant en choline"
   url: /rights/choline/
 - title: "Droit à un statut suffisant en vitamine C"
   url: /rights/vitamin-c/
-- title: "La carence, fonction par fonction"
-  url: /definitions/deficiency-function-by-function/
 - title: "Terra incognita"
   url: /editorials/terra-incognita/
-researchers: Peggy R. Borum · Charles J. Rebouche · Devendra S. Sachan · Paul L. Greenhaff · Francis B. Stephens
+researchers: Peggy R. Borum · Charles J. Rebouche · Elisabeth Holme · Kate Abrahamsson · Paul L. Greenhaff · Francis B. Stephens
 published: false
 status: draft
 title: "Droit à un statut suffisant en carnitine"
+levels: carnitine-blood-levels
 ---
 
 # Droit à un statut suffisant en carnitine
 
-Il existe dans le corps une sorte de pelle qui prend le gras en trop et le porte au feu. On sait que les personnes en excès de poids en ont moins — moins, là où le feu brûle. On sait aussi qu'il est très difficile de la leur rendre, non pas qu'elle manque ou qu'elle coûte cher, mais parce qu'on ne sait pas l'acheminer jusqu'au foyer. Tout cela est établi, publié, et depuis longtemps.
+En Allemagne, un garçon a eu trois mesures de carnitine dans les premières semaines de sa vie. Le premier dépistage néonatal en trouvait 3 µmol/L dans son sang séché, là où le laboratoire attendait de 6 à 65 µmol/L, et le deuxième, 2 µmol/L. À trois semaines, un hôpital en a mesuré 12 µmol/L dans son sérum, pour un intervalle de référence qui allait de 12 à 46 µmol/L. On ne l'a pas adressé à un centre des maladies métaboliques.{% include cite.html id="grunert-2020" ex="table,fulltext" %} À quatre ans, il est arrivé à l'hôpital le cœur défaillant. Il a passé près de dix mois sous cœur mécanique, puis il a reçu une greffe.{% include cite.html id="grunert-2020" ex="case" %}
 
-On s'attendrait à un champ de recherche en pleine ébullition.
+Il avait sept ans quand sa petite sœur a été dépistée pour la même chose dans une étude pilote, et le reste de la famille après elle. Aux deux enfants il manque un transporteur qui fonctionne, celui qui fait entrer la carnitine dans les cellules et qui la reprend à l'urine. Les médecins qui racontent l'histoire écrivent que la carnitine « aurait bien pu réussir même chez notre patient », et qu'elle aurait pu rendre la greffe inutile s'il n'avait pas déjà eu besoin du cœur mécanique.{% include cite.html id="grunert-2020" ex="fulltext" %}
 
-Le dernier essai qui a cherché à la faire arriver à destination date de 2003.
+Comment sait-on qu'une personne manque de carnitine, et qui décide où commence le manque ? La maladie de ce garçon est rare. La question revient pour un patient en dialyse, pour un enfant sous valproate, pour quelqu'un qui prend un antibiotique pendant des mois.
 
 ---
 
 ## Le fourneau, la pelle et les seaux {#the-furnace-the-shovel-and-the-buckets}
 
-Dans chaque cellule il y a un fourneau — la mitochondrie — et devant le fourneau un ouvrier avec une pelle.
+Imaginez le fourneau d'une cellule, la mitochondrie, et devant sa porte un ouvrier avec une pelle. Le charbon, c'est le gras. Chaque morceau arrive accroché à un seau, et il y a des seaux des deux côtés de la porte, mais aucun ne la franchit. L'ouvrier décroche le morceau, l'entre sur sa pelle, l'accroche à un seau de l'intérieur et revient avec la pelle vide chercher le suivant. La pelle, c'est la carnitine, et les seaux sont la coenzyme A. Les acides gras longs de nos graisses n'ont pas d'autre entrée.{% include cite.html id="vaz-wanders-2002" ex="abstract" %}{% include cite.html id="stephens-2013" ex="entry" %}
 
-Le charbon, c'est le gras. Mais le charbon ne se porte pas à mains nues : chaque morceau arrive accroché à un seau. Il y a des seaux des deux côtés de la porte, et aucun ne la franchit — ceux du dehors restent dehors, ceux du dedans restent dedans, et ceux du dedans sont en nombre fixe. Ces seaux sont le coenzyme A.
+La pelle a un second usage. Quand il entre plus de gras que le feu ne peut en finir, des morceaux à moitié brûlés restent accrochés aux seaux de l'intérieur, et un fourneau qui n'a plus de seaux libres s'arrête alors qu'il reste du charbon à la porte. L'ouvrier reprend ces morceaux sur sa pelle et les ressort.{% include cite.html id="noland-2009" ex="abstract,coa" %} Une partie des pelles chargées quitte la cellule, passe dans le sang et finit dans l'urine,{% include cite.html id="hoppel-1980" ex="abstract" %} si bien que désencombrer le fourneau coûte chaque fois au corps un peu de sa carnitine.
 
-L'ouvrier décroche donc le morceau du seau extérieur, le charge **sur sa pelle**, passe la porte, et l'accroche à un seau intérieur. **Cette pelle, c'est la carnitine.** C'est pour cela qu'elle existe : un acide gras à longue chaîne ne franchit pas seul la membrane interne de la mitochondrie, et son seau ne la franchit pas davantage.
+## Assez pour lequel des deux ? {#enough-for-which-of-the-two}
 
-Et il y a le second geste, que l'on oublie presque toujours. Quand le feu n'avale pas tout, les seaux du dedans restent occupés par des morceaux à demi brûlés. Alors plus rien n'avance — non pas faute de charbon, mais faute de seaux libres. L'ouvrier reprend ces morceaux sur sa pelle et les ressort. C'est ce que Robert Noland et ses collègues décrivent comme la fonction d'accepteur de groupes acyle : la carnitine sert aussi à **exporter l'excès de carbones** hors de la mitochondrie.{% include cite.html id="noland-2009" ex="abstract" %}
+Les deux usages ne manquent pas au même moment. Le muscle contient bien plus de carnitine que l'enzyme de la porte, la CPT1, n'en demande dans un tube à essai, et pour cette raison elle « n'est en général pas tenue pour limitante ».{% include cite.html id="bruls-2019" ex="limiting" %} Pendant un effort intense, le second usage la prend presque toute. La réserve de carnitine libre est alors « presque entièrement acétylée »,{% include cite.html id="opdenkamp-2025" ex="pool" %} ce qui veut dire que presque toutes les pelles portent déjà un morceau à moitié brûlé. Une équipe de Nottingham conclut de ses propres expériences que, dans un muscle qui travaille, « la disponibilité de la carnitine libre limite la réaction de la CPT1 in vivo ».{% include cite.html id="stephens-2013" ex="limiting" %}
 
-Voilà ce qu'on ne dit jamais : **la pelle part avec le morceau.** Elle sort chargée, et elle ne revient pas. Ce qui quitte le fourneau est une acylcarnitine ; elle passe dans le sang, est filtrée par le rein, et s'en va dans l'urine. Chaque pelletée de cendre coûte une pelle.
-
-Deux précisions, pour que l'image ne trompe pas. La pelle ne brûle rien : elle transporte. Donner de la carnitine à un fourneau éteint ne l'allume pas. Et « cendres » est une facilité : ce qui ressort est du combustible à demi consommé, pas un déchet inerte.
+Le même muscle peut être largement pourvu dans un fauteuil et à court sur un vélo. Pour dire qu'il a assez de carnitine, il faut dire pour quoi, puisque [chaque fonction vient à manquer à son propre niveau](/definitions/deficiency-function-by-function/).
 
 ---
 
-## Une molécule qu'on a renvoyée du cercle {#a-molecule-shown-the-door}
+## Ce qui a défailli quand on a retiré la carnitine {#what-failed-when-carnitine-was-taken-away}
 
-La carnitine n'est pas classée parmi les vitamines. L'institution américaine qui fait autorité en la matière la dit **« conditionnellement essentielle »**, et le mot qui porte tout le poids de la phrase est *seulement* : les besoins en carnitine dépassent la capacité de l'individu à la synthétiser « **seulement dans certaines conditions** (par exemple la naissance prématurée ou un dysfonctionnement rénal) ».{% include cite.html id="ods-carnitine" ex="conditional" %}
+La preuve la plus claire chez l'humain vient d'un antibiotique. Le pivmécillinam, qui sert dans les infections urinaires, libère de l'acide pivalique, et le corps se débarrasse de cet acide en l'attachant à la carnitine et en envoyant les deux dans l'urine.{% include cite.html id="pivya-label-2024" ex="mechanism" %} En 1989, une équipe de Göteborg a décrit sept filles traitées longtemps par ce médicament et un médicament apparenté. Leur carnitine sérique était tombée à 15 % de son niveau de départ, et chez deux d'entre elles, traitées pendant 22 et 30 mois, le muscle n'en contenait plus que 10 % de la quantité habituelle.{% include cite.html id="holme-1989-lancet" ex="abstract" %}
 
-Peggy Borum, en 1986, avait dressé la liste de ces situations, et elle est plus longue qu'on ne le dit : prématurés, patients en hémodialyse, traitements par acide valproïque, « et les stress métaboliques tels que traumatisme, sepsis, défaillance d'organe », enfants atteints d'aciduries organiques, enfin, dont le besoin est « grandement augmenté pour que la carnitine serve à l'excrétion des acides organiques qui s'accumulent ».{% include cite.html id="borum-1986" ex="abstract" %} Sur ce dernier point, la suite lui a donné raison. En 1993, Charles Stanley et ses collègues suivent des patients atteints de quatre maladies héréditaires, dont deux aciduries organiques. Dès qu'on arrête le supplément, leur carnitine sanguine retombe en deux à quatre jours. Les acylcarnitines perdues dans l'urine n'expliquent pas tout : **le rein laisse aussi filer la carnitine libre**.{% include cite.html id="stanley-1993" ex="abstract" %}
+La même équipe a ensuite suivi 17 enfants traités pendant plus d'un an. Six d'entre eux, dont la carnitine libre se situait entre 0,7 et 2,6 µmol/L, ont jeûné pendant 24 heures. Les corps cétoniques, qui doivent prendre le relais quand la nourriture manque, n'ont pas monté comme ils l'auraient dû, et trois enfants ont fini le jeûne avec des nausées, des vomissements ou de la fatigue. Une fois leur taux sérique redevenu normal, ils jeûnaient normalement. Pendant tous ces mois, leur corps n'avait pas compensé la perte : « il n'y a pas d'augmentation de la synthèse endogène de carnitine en réponse à une demande accrue ».{% include cite.html id="holme-1992" ex="abstract" %} On dit que les gens en bonne santé fabriquent assez de carnitine pour prévenir la carence.{% include cite.html id="lpi-carnitine" ex="synthesis" %} Ce que ces enfants fabriquaient couvrait une perte ordinaire, et n'a pas augmenté quand la perte a augmenté.
 
-Vingt-trois ans plus tard, l'équipe de Noland décrit une baisse de la carnitine corporelle totale dans trois autres états, qui ne sont ni rares ni aigus : **l'âge avancé, le diabète de type 2 et l'obésité causée par l'alimentation**. Ses mesures portent sur des rats — dont le rat ZDF, modèle génétique de diabète de type 2 — et sur des cellules musculaires humaines en culture. Elle s'appuie sur des données alors récentes, qui suggèrent que **les besoins en carnitine augmentent sous stress métabolique soutenu**.{% include cite.html id="noland-2009" ex="abstract" %} Chez l'humain, la démonstration est venue après : en 2025, trente-deux patients diabétiques de type 2 ont reçu de la carnitine pendant douze semaines, et leur sensibilité à l'insuline s'est améliorée.{% include cite.html id="opdenkamp-2025" ex="abstract" %}
+Une cure ordinaire suffit à faire bouger le sang. Chez des adultes qui ont pris du pivmécillinam pendant sept jours, la carnitine libre est passée de 44,6 à 12,9 µmol/L, alors qu'un autre antibiotique la laissait où elle était. Les auteurs situent autour de 10 µmol/L le taux où la production de corps cétoniques peut commencer à faiblir.{% include cite.html id="abrahamsson-1995b" ex="abstract" %}
 
-Si cela se confirme chez l'humain, le besoin accru de carnitine n'a plus rien d'exceptionnel. Le mot « conditionnellement » {% include term.html id="conditionally-essential" %} laisse entendre que ce besoin tient à une circonstance particulière de l'organisme. Mais quand cette circonstance s'appelle l'âge, le diabète ou l'obésité, continuer à la traiter comme une exception n'est plus un constat de physiologie : c'est un choix de politique de santé.
+À Oslo, cinq adultes et un enfant avaient pris ces médicaments pendant 6 à 24 mois, et tous avaient les muscles faibles et douloureux. Chez deux d'entre eux, on a mesuré le muscle, et il contenait 0,3 à 0,7 µmol par gramme, là où la normale est de 3 à 5. Les symptômes ont disparu après l'arrêt du médicament, avec une alimentation ordinaire, et le sérum a mis 6 à 12 mois à se rétablir.{% include cite.html id="diep-1993" ex="abstract" %}
 
----
+Des volontaires en bonne santé ont ensuite pris exprès des médicaments de ce type. Après 54 jours, leur carnitine sérique était passée de 35,0 à 3,5 µmol/L et leur muscle avait perdu plus de la moitié de la sienne. Le muscle gardait ses réserves d'énergie pendant l'exercice, mais à l'effort maximal les volontaires fournissaient moins de travail et leur cœur battait moins vite.{% include cite.html id="abrahamsson-1996" ex="abstract" %} Chez 7 volontaires en bonne santé suivis par échographie, le ventricule gauche avait perdu 10 % de sa masse après sept à huit semaines, et la cloison entre les deux ventricules s'était amincie de 14 %. Quinze mois après le traitement, le cœur n'avait pas tout à fait retrouvé ses dimensions. Les muscles de ces volontaires contenaient encore 46 % de leur carnitine.{% include cite.html id="abrahamsson-1995" ex="abstract" %}
 
-## Le rein est l'organe du capital carnitine {#the-kidney-is-the-organ-of-carnitine-capital}
-
-On raisonne sur les nutriments en termes d'apport. Pour la carnitine, c'est une erreur de point de vue : **plus de 90 % de la carnitine filtrée par le rein est réabsorbée**, par un transporteur dédié, OCTN2. Le capital ne dépend pas d'abord de ce qu'on avale, mais de ce qu'on retient.
-
-Deux leviers connus agissent sur cette rétention, et aucun des deux n'est un apport de carnitine.
-
-**La choline.** En 1995, chez de jeunes femmes, une supplémentation quotidienne de 20 mg par kilo de poids corporel a produit **une excrétion urinaire de carnitine inférieure de 75 %** à celle des témoins, sans modifier les concentrations plasmatiques.{% include cite.html id="daily-1995" ex="abstract" %} L'année suivante, la même équipe montrait que c'est bien la choline, et non le pantothénate associé, qui fait baisser l'excrétion urinaire, la clairance rénale et la clairance fractionnelle.{% include cite.html id="dodson-1996" ex="abstract" %} Chez le cochon d'Inde, l'effet s'accompagne d'une carnitine musculaire plus élevée ; chez le rat, il n'existe pas.{% include cite.html id="daily-1995" ex="abstract" %}
-
-**La vitamine C.** On enseigne que l'ascorbate est cofacteur de deux enzymes de la biosynthèse de la carnitine, et que la fatigue du scorbut en découlerait. Rebouche lui-même avait noté qu'il restait incertain que la carence en vitamine C pèse sur le taux global de synthèse.{% include cite.html id="rebouche-1991" ex="abstract" %} En 1995, il a tranché dans l'autre sens : les cochons d'Inde carencés synthétisent la carnitine à un rythme normal, voire supérieur, mais leur excrétion urinaire est **triple** de celle des témoins. Sa conclusion : la déplétion en carnitine de la carence en vitamine C « est probablement due à une excrétion urinaire excessive de carnitine, et non à une baisse du taux de biosynthèse ».{% include cite.html id="rebouche-1995" ex="abstract" %}
-
-Deux nutriments différents, un même organe, une même fonction : **retenir**. Et une coïncidence que personne n'a examinée — la choline retient la carnitine chez le cochon d'Inde et chez l'humain, pas chez le rat, et ce sont précisément les deux premières espèces qui ne synthétisent pas leur vitamine C. Deux espèces ne font pas une démonstration ; cela fait une question.
-
-### La poignée commune {#the-shared-handle}
-
-La choline et la carnitine portent le même groupe chimique : un ammonium quaternaire triméthylé, chargé positivement quel que soit le pH. C'est la **poignée** — ce par quoi les transporteurs de cations organiques les saisissent. Ce n'est pas l'outil : sur la carnitine, le gras s'attache ailleurs, sur le groupe hydroxyle. La choline a la même poignée et pas de godet ; elle ne transporte aucun acide gras, elle devient la tête polaire d'un phospholipide.
-
-Et c'est cette même poignée que le microbiote intestinal arrache pour en faire de la triméthylamine, donc du TMAO. **Ce qui permet d'être reconnu et transporté est exactement ce qui, faute d'avoir été absorbé, devient le métabolite qu'on incrimine.**
+Les groupes sont petits, 7 filles, 17 enfants, 6 patients et 7 volontaires. Le pivmécillinam est toujours en usage. Les États-Unis l'ont approuvé en 2024,{% include cite.html id="pivya-label-2024" ex="approval" %} avec une notice qui avertit d'une déplétion en carnitine, déconseille le traitement prolongé et l'association avec le valproate, et indique qu'aucun effet clinique n'a été associé à un traitement court.{% include cite.html id="pivya-label-2024" ex="warning" %}
 
 ---
 
-## Pourquoi le dosage sanguin ne dit presque rien {#why-the-blood-test-says-almost-nothing}
+## Une réserve qui se vide par le rein {#a-store-that-empties-through-the-kidney}
 
-C'est le point que la littérature répète sans jamais en tirer la conséquence. Le muscle squelettique détient, selon Noland, « environ 95 % des réserves de carnitine du corps ».{% include cite.html id="noland-2009" ex="models" %} Le sang n'en voit donc qu'une fraction minime.
+Environ 95 % de la carnitine du corps se trouve dans les muscles.{% include cite.html id="noland-2009" ex="models" %} Les aliments d'origine animale en apportent, le corps en fabrique, et le rein garde le tout en reprenant 90 à 99 % de ce qu'il filtre.{% include cite.html id="rebouche-2004" ex="abstract" %} Il a peu de marge. Le taux au-dessus duquel il commence à laisser filer la carnitine est d'environ 40 à 60 µmol/L, proche de ce que contient un sang ordinaire.{% include cite.html id="evans-fornasini-2003" ex="abstract" %}
 
-Deux adultes souffrant de douleurs musculaires et de fatigue à l'effort : la biopsie montre une carnitine musculaire réduite à **15 % et 21 % des valeurs normales**, tandis que « les taux sériques de carnitine étaient soit normaux, soit diminués ». Quatre mois de carnitine orale ont fait disparaître les symptômes, et une seconde biopsie l'a confirmé.{% include cite.html id="vielhaber-2004" ex="abstract" %}
+Les gens qui ne mangent presque pas de carnitine montrent à quel point tout dépend de cette retenue. Dans une étude, les muscles des végétariens en contiennent autant que ceux des omnivores,{% include cite.html id="novakova-2016" ex="abstract" %} et dans une autre 17 % de moins, alors qu'ils en perdaient aussi 58 % de moins dans l'urine.{% include cite.html id="stephens-2011" ex="abstract" %} Une alimentation sans viande abaisse la réserve d'une fraction. Une fuite, comme l'ont montré les enfants sous ces antibiotiques, peut la réduire au dixième.
 
-Et le renversement, qui achève de disqualifier la lecture naïve : dans la stéatose hépatique, la carnitine plasmatique n'est pas basse, **elle est haute**. Une carnitine plasmatique au tertile supérieur s'accompagne d'un risque de stéatose multiplié par 1,79 ; la bétaïne, elle, est protectrice.{% include cite.html id="ma-2024" ex="abstract" %} Dans la stéatohépatite, la carnitine libre et plusieurs acylcarnitines sont plus élevées que chez les témoins.{% include cite.html id="kalhan-2011" ex="abstract" %} Pourtant, la même discipline tient pour acquis que « les concentrations plasmatiques de L-carnitine sont significativement diminuées chez les personnes obèses ».{% include cite.html id="celik-2017" ex="abstract" %}
-
-Les deux énoncés ne se contredisent que si l'on croit que le sang mesure un stock. Il mesure un transit. **Ce qui est élevé dans le plasma est ce qui n'est pas entré** {% include term.html id="blood-compartments" %}, et ce qui n'est pas entré est filtré, puis perdu.
+D'autres nutriments agissent sur la fuite. Chez de jeunes femmes, un supplément quotidien de choline a amené la carnitine urinaire 75 % sous celle du groupe témoin, sans changer le taux dans le sang.{% include cite.html id="daily-1995" ex="abstract" %} Une deuxième étude a rattaché l'effet à la choline plutôt qu'au pantothénate donné avec elle. Dans sa première expérience, et dans un essai ultérieur du même laboratoire, le taux sanguin baissait aussi.{% include cite.html id="dodson-1996" ex="abstract" %}{% include cite.html id="hongu-2003" ex="abstract" %} Aucun des trois résumés ne rapporte de mesure dans le muscle de ces volontaires. Chez des cochons d'Inde qui recevaient de la choline, la carnitine du muscle montait, et chez le rat la choline ne changeait ni le sang ni l'urine.{% include cite.html id="daily-1995" ex="abstract" %} La vitamine C agit aussi sur la fuite, du moins chez le cochon d'Inde. Privé de vitamine C, il perdait trois fois plus de carnitine dans l'urine tout en continuant d'en fabriquer à un rythme normal, et Charles Rebouche en a conclu que le rein était la cause probable de la déplétion.{% include cite.html id="rebouche-1995" ex="abstract" %} Des auteurs plus récents comptent toujours la vitamine C, avec le fer, parmi les cofacteurs de la synthèse dont le manque peut abaisser la réserve.{% include cite.html id="noland-2009" ex="cofactors" %} Un manque de carnitine peut donc commencer par le manque d'autre chose, qu'un dosage de carnitine ne nommera pas.
 
 ---
 
-## L'essai qui ne pouvait pas réussir {#the-trial-that-could-not-succeed}
+## Qui la perd {#who-loses-it}
 
-Voici la partie qu'il faut lire lentement, parce qu'elle a été publiée, puis rangée.
+Dans plusieurs de ces situations, la perte est {% include term.html id="iatrogenic" text="iatrogène" %}, puisqu'elle vient du traitement.
 
-**2006.** Perfusion intraveineuse de L-carnitine portant la concentration plasmatique à <span class="no-level">environ 500 µmol/L</span>, soit plus de dix fois la normale. Avec l'insuline à jeun, **la carnitine musculaire ne bouge pas**. Avec l'insuline élevée, elle monte, et l'expression de l'ARNm d'OCTN2 est multipliée par 2,3. Les auteurs ouvrent d'ailleurs leur article en constatant que toutes les tentatives antérieures d'augmenter la carnitine musculaire chez l'humain sain, par voie orale **ou** intraveineuse, avaient échoué.{% include cite.html id="stephens-2006" ex="abstract" %}
+| Situation | Comment la carnitine se perd | Ce qui a été mesuré |
+|---|---|---|
+| Transporteur absent (déficit primaire en carnitine) | Elle n'entre pas dans les cellules, et le rein ne la reprend pas | Aux îles Féroé, 1 personne sur 300. Sur 53 personnes mortes subitement avant 45 ans, 6 avaient la maladie sans être traitées (11,3 %, contre 0,23 % de la population).{% include cite.html id="rasmussen-2020" ex="abstract" %} Chez 139 patients trouvés et traités, aucun signe de complication cardiaque de la maladie après dix ans.{% include cite.html id="abrahamsen-2023" ex="abstract" %} |
+| Défauts légers du transport ou de la synthèse | Le transporteur, ou la synthèse, ne marche qu'en partie | Deux adultes aux muscles douloureux et vite fatigués avaient 15 % et 21 % de la carnitine habituelle dans le muscle. Quatre mois de carnitine, 3 g par jour, ont fait disparaître les symptômes.{% include cite.html id="vielhaber-2004" ex="abstract" %} |
+| Maladies héréditaires de la dégradation des acides gras ou des acides organiques | Les acides partent attachés à la carnitine, et le rein laisse aussi filer la carnitine libre | Une fois le traitement arrêté, le taux sanguin est retombé en 2 à 4 jours.{% include cite.html id="stanley-1993" ex="abstract" %} |
+| Cystinose | Le rein abîmé ne la reprend pas | Six enfants traités perdaient encore 55 à 108 % de la carnitine libre qu'ils filtraient.{% include cite.html id="gahl-1993" ex="abstract" %} |
+| Hémodialyse | Par le dialyseur, sans limite{% include cite.html id="evans-fornasini-2003" ex="abstract" %} | Un patient dans le coma, dont la carnitine totale était normale et la libre basse, avait retrouvé son état mental trois heures après une seule injection de 2 g.{% include cite.html id="davanzo-2002" ex="abstract" %} |
+| Dialyse continue en soins intensifs | De même, jour et nuit | Sur 42 enfants, tous ceux qui étaient encore dialysés après trois semaines étaient carencés.{% include cite.html id="sgambat-2016" ex="abstract" %} |
+| Acide valproïque | Le médicament crée un besoin de carnitine venue du dehors{% include cite.html id="borum-1986" ex="abstract" %} | Dans l'intoxication grave du foie par ce médicament, 48 % des 42 patients qui ont reçu de la carnitine ont survécu, contre 10 % des 50 qui n'ont eu que des soins de soutien. C'est une association et non un essai randomisé.{% include cite.html id="bohan-2001" ex="abstract" %} |
+| Antibiotiques qui libèrent de l'acide pivalique | Attachée à l'acide pivalique, dans l'urine | Le muscle à 10 % de la quantité habituelle après deux ans{% include cite.html id="holme-1989-lancet" ex="abstract" %} |
+| Naissance prématurée | Réserves basses, et une synthèse qui n'est pas encore mûre | Des troubles du métabolisme de la carnitine documentés chez les nourrissons qui n'en reçoivent pas{% include cite.html id="borum-1986" ex="abstract" %}{% include cite.html id="ods-carnitine" ex="preterm" %} |
+| Jeûne complet | Chargée de gras à moitié brûlé, dans l'urine | Jusqu'à 4,6 fois la perte habituelle pendant un jeûne de cinq jours{% include cite.html id="suzuki-1976" ex="abstract" %} |
 
-**2007.** Quatre clamps euglycémiques sous perfusion de carnitine, produisant des insulinémies de <span class="no-level">10, 49, 89 et 174 mU/L</span>. Conclusion : « seules des concentrations sériques d'insuline élevées (≥ 90 mU/L) sont capables de stimuler l'accumulation de carnitine dans le muscle squelettique ».{% include cite.html id="stephens-2007" ex="abstract" %} **Le seuil est chiffré depuis dix-neuf ans.**
-
-**2011.** Ce qu'il faut donc, dans la vie réelle : 2 g de carnitine **plus 80 g de glucides, deux fois par jour, pendant 24 semaines**. Résultat : carnitine musculaire **+21 %**, glycogène épargné à l'effort modéré, et 11 % de travail produit en plus. À 12 semaines : rien.{% include cite.html id="wall-2011" ex="abstract" %}
-
-**2016.** La fenêtre est plus étroite encore : remplacer la moitié des glucides par des protéines, à insulinémie égale, **annule** le gain.{% include cite.html id="shannon-2016" ex="abstract" %}
-
-Et maintenant les essais sur le poids. Neuf essais, 911 personnes : −1,33 kg, et une perte dont l'ampleur **décroît avec la durée** du traitement.{% include cite.html id="pooyandjoo-2016" ex="abstract" %} Trente-sept essais, 2292 personnes : −1,21 kg, masse grasse −2,08 kg, « un effet réducteur modeste ».{% include cite.html id="talenezhad-2020" ex="abstract" %}
-
-**Aucun de ces essais ne remplit les conditions établies en 2006, 2007, 2011 et 2016.** Pas la charge glucidique, pas le seuil d'insuline, et rarement la durée. La physiologie publiée dit qu'à ces conditions la carnitine ne pénètre pas le muscle. Ces essais n'ont donc pas testé la carnitine : ils ont testé une voie d'administration dont il était établi qu'elle n'atteint pas sa cible. Et ils trouvent tout de même une perte faible et constante.
-
-Un détail confirme la lecture : si l'effet venait d'une charge tissulaire, il **croîtrait** avec la durée — chez Wall, rien à douze semaines et tout à vingt-quatre. Qu'il décroisse indique que ce qui a été mesuré n'est pas une charge tissulaire.
-
-### Le piège, et il est parfait {#the-trap-and-it-is-perfect}
-
-Charger le muscle en carnitine exige une insuline au-dessus de 90 mU/L, c'est-à-dire environ 160 g de glucides par jour pendant six mois. C'est exactement ce que l'on interdit à une personne qui cherche à perdre du poids. **La condition de la charge et l'objectif du traitement s'excluent.**
-
-L'essai de carnitine orale pour la perte de poids n'a pas échoué à cause de la biologie de la carnitine. Il a échoué à cause de son protocole. Ce que la médecine fondée sur les faits a enregistré comme une réfutation {% include term.html id="evidence-based-medicine" %} est l'évaluation d'une non-intervention.
+Peggy Borum avait dressé une bonne part de cette liste dès 1986. Elle finissait sur la difficulté qui demeure : « Évaluer avec justesse le statut en carnitine des patients à risque de carence est fondamental pour reconnaître ceux qui ont besoin de carnitine ».{% include cite.html id="borum-1986" ex="abstract" %}
 
 ---
 
-## Ce que fait une charge réelle {#what-a-real-load-does}
+## Ce que le test sanguin peut dire {#what-the-blood-test-can-say}
 
-La question n'est donc pas de savoir si la carnitine « fait maigrir ». C'est de savoir ce qui se produit quand elle arrive à destination. La réponse existe.
+Tout en bas de l'échelle, il parle clairement. Chez les enfants sous antibiotiques à l'acide pivalique et chez des enfants atteints de maladies héréditaires, le sérum et le muscle baissaient ensemble, et l'équipe de Göteborg appelait la carnitine sérique « un bon indicateur des réserves de carnitine du corps ».{% include cite.html id="holme-1992" ex="abstract" %} Plus près de l'intervalle habituel, il a laissé passer le manque de plusieurs façons.
 
-**Dépense énergétique.** Douze semaines de charge réussie : carnitine musculaire +20 %, acyl-CoA à longue chaîne **+200 %**, dépense énergétique totale **+6 %**. Le groupe témoin, qui recevait la même charge glucidique, a pris **1,9 kg de masse corporelle et 1,8 kg de masse grasse** ; le groupe carnitine n'a rien pris. Soixante-treize gènes du métabolisme des carburants sur 187 étaient régulés à la hausse.{% include cite.html id="stephens-2013" ex="abstract" %}
+- Les deux adultes dont le muscle contenait 15 % et 21 % de la quantité habituelle avaient une carnitine sérique « soit normale, soit diminuée ».{% include cite.html id="vielhaber-2004" ex="abstract" %}
+- Chez neuf hommes, la carnitine du sérum et celle du muscle n'avaient pas de lien significatif, et la tendance allait dans le mauvais sens (r = −0,44).{% include cite.html id="starling-1995" ex="abstract" %}
+- Chez des enfants atteints de cystinose, jusqu'à 18 mois de traitement avaient ramené le plasma à la normale et laissé le muscle bas. Six enfants traités pendant 62 mois en moyenne avaient à la fin des taux normaux dans le muscle.{% include cite.html id="gahl-1993" ex="abstract" %}
+- Une fillette de six ans atteinte d'une dystrophie musculaire avait 29,0 µmol/L avant un antibiotique de la même famille. Au bout de trois jours elle a perdu connaissance, le sucre sanguin très bas et la carnitine à 6,2 µmol/L. Ses médecins pensent que ses muscles atrophiés avaient peu de réserves, derrière un taux sérique qui peut paraître « trompeusement normal ».{% include cite.html id="ito-2017" ex="abstract" %}
+- Des rats vieillissants nourris au gras perdaient de la carnitine dans le muscle, le foie et le rein sans que leur plasma change.{% include cite.html id="noland-2009" ex="tissues" %}
 
-**Oxydation des graisses.** Chez des hommes de 69 ans, vingt-cinq semaines : carnitine musculaire +20 %, **oxydation totale des graisses +20 %** à l'effort modéré, principalement par utilisation des lipides intramusculaires.{% include cite.html id="chee-2021" ex="abstract" %}
+L'intervalle lui-même se déplace. Dans un hôpital universitaire de l'Utah, la carence commence sous 36 µmol/L, et les auteurs d'une étude faite là notent que d'autres centres la placent sous 20 µmol/L.{% include cite.html id="gordon-2026" ex="cutoff,range" %} Un résultat de 30 µmol/L est une carence en Utah et une valeur normale dans ces centres. Pour le garçon d'Allemagne, le plancher était à 12 µmol/L, et c'est là qu'il se trouvait. Un {% include term.html id="reference-range" text="intervalle de référence" %} décrit les gens qu'on a mesurés pour l'établir.
 
-**Flexibilité métabolique.** Chez des personnes à tolérance au glucose altérée, 2 g par jour pendant 36 jours : la flexibilité métabolique est **entièrement rétablie** vers les valeurs des témoins sains, et les acylcarnitines à longue chaîne baissent — signe d'une oxydation plus complète. La sensibilité à l'insuline globale, elle, ne bouge pas.{% include cite.html id="bruls-2019" ex="abstract" %}
-
-**Et à l'autre extrémité du spectre.** Chez des adultes porteurs d'un déficit primaire en carnitine, quatre jours sans traitement font tomber l'oxydation des acides gras à l'effort de 12,3 à 8,5 µmol/kg/min ; les témoins sains sont à 29,5.{% include cite.html id="madsen-2018" ex="abstract" %} La pièce manquante fixe le débit, et la remettre l'améliore sans le rétablir.
-
-La question « existe-t-il une démonstration humaine d'une oxydation des graisses limitée par un nutriment ? » a donc une réponse. Elle date de 2013.
-
----
-
-## La troisième voie : ne pas forcer l'entrée, fermer la fuite {#the-third-route-do-not-force-entry-close-the-leak}
-
-Si l'on ne peut pas faire entrer la carnitine sans une insuline élevée, et si l'insuline élevée est exclue chez la personne qu'on veut traiter, il reste une sortie : **cesser d'en perdre**. C'est ce que fait la choline, et elle n'a besoin d'aucune insuline.
-
-Cela a été testé **une fois**. Dix-neuf femmes, une semaine de précharge, puis choline **plus** carnitine pendant deux semaines, exercice léger la troisième. La choline seule fait baisser la carnitine sérique et urinaire ; **introduire la carnitine rétablit les deux**. Le β-hydroxybutyrate monte, l'acétylcarnitine sérique et urinaire aussi. Conclusion des auteurs : ces suppléments « déplacent la répartition tissulaire de la carnitine en faveur de la mobilisation du gras, d'une oxydation incomplète des acides gras, et de l'évacuation de leurs carbones dans l'urine sous forme d'acylcarnitines ».{% include cite.html id="hongu-2003" ex="abstract" %} Les effets étaient encore présents deux semaines après l'arrêt.
-
-Chez le rat, la même combinaison, avec caféine, réduit la masse et les lipides des coussinets adipeux **autant que l'exercice léger**, à apport alimentaire égal.{% include cite.html id="hongu-2000" ex="abstract" %}
-
-Et il y a ceci, qui parle à toutes les pages de ce site : chez des femmes recevant choline, carnitine ou les deux pendant 21 jours, la peroxydation lipidique **baisse**, et les vitamines A et E sériques **montent** à apport alimentaire identique.{% include cite.html id="sachan-2005" ex="abstract" %} On n'a pas donné d'antioxydant. On a réparé le transport, et l'antioxydant est resté.
-
-Depuis 2003, personne n'a repris. Le seul essai moderne qui ait réuni les deux molécules chez des personnes atteintes de stéatohépatite et d'obésité les a mises **en compétition l'une contre l'autre** : le groupe témoin recevait des phospholipides essentiels, le groupe expérimental de la L-carnitine.{% include cite.html id="zakharova-2023" ex="abstract" %}
+Les études de Göteborg sont parties de l'autre bout. Elles ont demandé à quel taux une fonction défaille, et pour la production de corps cétoniques pendant un jeûne elles ont proposé environ 10 µmol/L.{% include cite.html id="abrahamsson-1995b" ex="abstract" %} Les sources réunies pour cette page ne donnent pas de chiffre semblable pour le cœur, ni pour un muscle au travail.
 
 ---
 
-## Maigrir consomme la pelle {#losing-weight-consumes-the-shovel}
+## Jusqu'où va un supplément {#what-a-supplement-reaches}
 
-Soixante personnes obèses, douze semaines d'intervention de perte de poids — régime seul, régime et exercice, régime et médicament. Résultat : « **malgré l'amélioration du HOMA-IR, les taux plasmatiques d'acylcarnitines ont augmenté pendant la perte de poids** », en corrélation étroite avec les acides gras non estérifiés et avec aucun paramètre glycémique.{% include cite.html id="schooneman-2016" ex="abstract" %}
+La carnitine prise par la bouche fait monter le taux dans le sang. Le muscle est plus difficile à atteindre. Des volontaires en ont pris 4 g par jour pendant deux semaines,{% include cite.html id="barnett-1994" ex="abstract" %} 6 g pendant une ou deux semaines{% include cite.html id="vukovich-1994" ex="abstract" %} et 4 g pendant trois mois,{% include cite.html id="wachter-2002" ex="abstract" %} et la carnitine de leurs biopsies n'a pas changé de façon significative. De telles doses ne sont absorbées qu'à 5 à 18 %, contre jusqu'à 75 % pour la carnitine des aliments,{% include cite.html id="evans-fornasini-2003" ex="abstract" %} et ce qui dépasse le seuil du rein part en grande partie dans l'urine. Le muscle prend la carnitine quand l'insuline est haute,{% include cite.html id="stephens-2006" ex="abstract" %} au-dessus d'environ 90 mU/L.{% include cite.html id="stephens-2007" ex="abstract" %} Deux boissons par jour, chacune avec de la carnitine et 80 g de glucides, l'ont augmentée de 21 % en 24 semaines.{% include cite.html id="wall-2011" ex="abstract" %}
 
-Les auteurs cherchaient un marqueur de résistance à l'insuline. Ils ont trouvé un marqueur de flux de mobilisation, et l'ont traité comme une hypothèse déçue. Les acylcarnitines plasmatiques sont filtrées par le rein : **ce qui monte dans le sang pendant une perte de poids repart en partie dans l'urine**.
-
-Le cercle se referme ici. Plus le feu brûle mal, plus il sort de morceaux à demi brûlés, plus il se perd de pelles. Et c'est au moment précis où l'on jette le plus de charbon dans le feu — quand on cherche à maigrir — que la perte est la plus forte. Pendant ce temps, la seule manière connue d'en faire entrer de nouvelles exige exactement ce qu'on vient d'interdire à cette personne.
-
-Il n'existe aucun apport de référence {% include term.html id="dietary-reference-values" %} pour quelqu'un qui perd sa carnitine plus vite qu'il ne la fabrique. Le besoin est ici **créé par la situation et majoré par le traitement**. C'est le droit à l'alimentation tel qu'il est écrit — tous les nutriments dont la personne a besoin — confronté à l'instrument qui prétend mesurer ce besoin, et qui est une moyenne de population en bonne santé.
-
-La carnitine est un droit au sens où [cette ressource emploie le mot](/fr/definitions/physiological-rights/).
+Ces volontaires n'avaient pas été choisis pour un manque de carnitine, et ce que trouve un essai dépend de {% include term.html id="baseline-status" text="l'état de départ des participants" %}. Onze personnes intolérantes au glucose ont pris 2 g par jour pendant 36 jours et ont retrouvé la capacité de passer de la combustion du gras à celle du sucre, alors que le contenu moyen de leur muscle n'avait pas changé, ni leur sensibilité à l'insuline. Ceux dont le muscle avait gagné le plus de carnitine libre étaient aussi ceux qui brûlaient le plus de gras supplémentaire au repos.{% include cite.html id="bruls-2019" ex="abstract,biopsies" %} Chez 32 personnes diabétiques de type 2, la sensibilité à l'insuline s'est améliorée après douze semaines,{% include cite.html id="opdenkamp-2025" ex="abstract" %} dans une étude sans groupe placebo.{% include cite.html id="opdenkamp-2025" ex="placebo" %} Et les enfants atteints de cystinose, dont les muscles contiennent environ la moitié de la carnitine habituelle ou moins quand ils n'en reçoivent pas, y avaient des taux normaux après environ cinq ans.{% include cite.html id="gahl-1993" ex="abstract" %} Une dose qui n'ajoute rien à un muscle plein en dit peu sur ce qu'elle fait à un muscle vide.
 
 ---
 
-## Maladies et situations où le besoin est documenté {#diseases-and-situations-where-the-requirement-is-documented}
+## L'excès de poids et la pelle manquante {#excess-weight-and-the-missing-shovel}
 
-| Situation | Ce qui est établi |
-|---|---|
-| Déficit primaire (OCTN2) | Cardiomyopathie, myopathie, hypoglycémie ; régression sous traitement{% include cite.html id="vielhaber-2004" ex="abstract" %} |
-| Prématurité | Capacité de biosynthèse incomplète{% include cite.html id="borum-1986" ex="abstract" %} |
-| Aciduries organiques | Besoin « grandement augmenté » pour l'excrétion des acides accumulés{% include cite.html id="borum-1986" ex="abstract" %} |
-| Hémodialyse | Perte par le traitement, non compensable par l'alimentation{% include cite.html id="borum-1986" ex="abstract" %} |
-| Acide valproïque | Besoin exogène créé par le médicament{% include cite.html id="borum-1986" ex="abstract" %} |
-| Vieillissement, diabète, obésité | Diminution de la carnitine corporelle totale, étudiée surtout chez le rongeur{% include cite.html id="noland-2009" ex="abstract" %} |
-| Stéatose et stéatohépatite | Carnitine et acylcarnitines plasmatiques élevées{% include cite.html id="kalhan-2011" ex="abstract" %}{% include cite.html id="ma-2024" ex="abstract" %} |
-| Perte de poids en cours | Acylcarnitines plasmatiques en hausse{% include cite.html id="schooneman-2016" ex="abstract" %} |
-| Carence en vitamine C | Excrétion urinaire triplée{% include cite.html id="rebouche-1995" ex="abstract" %} |
+L'excès de poids ne figure pas dans le tableau ci-dessus, bien qu'on vende beaucoup la carnitine pour lui, sur l'idée que les gens qui portent trop de gras manquent de pelles. En 1995, une équipe suédoise a prélevé du foie et du muscle chez des femmes atteintes d'obésité sévère, et elle a trouvé plus de carnitine dans les deux que chez des personnes minces.{% include cite.html id="harper-1995" ex="abstract" %} La baisse de la carnitine musculaire avec l'obésité a été mesurée chez le rat.{% include cite.html id="noland-2009" ex="models" %} Avec l'âge, les données humaines se partagent. Une étude trouve une chute marquée dans les muscles des gens plus âgés en bonne santé,{% include cite.html id="costell-1989" ex="abstract" %} une autre aucune différence entre des hommes d'environ 27 ans et des hommes d'environ 49 ans.{% include cite.html id="starling-1995" ex="abstract" %}
+
+Les essais trouvent un petit effet, 1,33 kg perdu de plus que dans les groupes témoins sur 9 essais{% include cite.html id="pooyandjoo-2016" ex="abstract" %} et 1,21 kg sur 37.{% include cite.html id="talenezhad-2020" ex="abstract" %} Deux essais sont allés plus loin et ont chargé le muscle lui-même. Parmi douze jeunes hommes qui buvaient 160 g de glucides par jour en plus de leur alimentation, les six qui n'avaient pas de carnitine ont pris 1,8 kg de gras en douze semaines, et les six qui en avaient n'en ont pas pris et dépensaient 6 % d'énergie de plus pendant un exercice léger.{% include cite.html id="stephens-2013" ex="abstract,sametrial" %} Dans un essai chez quatorze hommes d'environ 69 ans, les sept dont on a chargé les muscles brûlaient 20 % de gras de plus pendant l'exercice après 25 semaines,{% include cite.html id="chee-2021" ex="abstract" %} et leur masse grasse n'a pas bougé.{% include cite.html id="chee-2021" ex="fatmass" %} Les 32 personnes diabétiques de type 2, toutes en surpoids, pesaient le même poids après leurs douze semaines de carnitine.{% include cite.html id="opdenkamp-2025" ex="weight" %}
+
+Ce qu'un régime fait à la carnitine dépend du régime. Chez dix femmes atteintes d'obésité, deux mois à 420 à 600 kcal par jour ont abaissé la carnitine libre du plasma.{% include cite.html id="davis-1990" ex="abstract" %} Chez 60 personnes qui suivaient un programme de perte de poids de douze semaines, elle avait monté à la fin.{% include cite.html id="schooneman-2016" ex="free" %} Rien de ce qui a été lu pour cette page ne dit ce qui s'est passé dans leurs muscles. Des recherches dans PubMed, le 27 décembre 2026, n'ont trouvé aucun essai qui ait chargé les muscles de personnes atteintes d'obésité en donnant la carnitine avec des glucides, ni aucun qui leur ait donné de la choline avec la carnitine.
+
+## Ce que la carnitine peut coûter {#what-carnitine-can-cost}
+
+La carnitine qui n'est pas absorbée est en grande partie dégradée par les bactéries de l'intestin.{% include cite.html id="rebouche-2004" ex="abstract" %} Une part devient du TMAO, qu'une équipe de Cleveland décrit comme un promoteur de l'athérosclérose et de la thrombose. Avec la même dose, les gens qui mangent de la viande en produisent plus de vingt fois plus que les végétariens, et prendre de la carnitine pendant des mois augmente la conversion.{% include cite.html id="koeth-2019" ex="abstract" %} Une seule dose de 1,5 g a fait passer la médiane du plasma de 2,2 à 54,9 µM en un jour.{% include cite.html id="krims-davis-2025" ex="tmao" %} Les patients des îles Féroé, qui prennent de la carnitine chaque jour, rapportent surtout une odeur de poisson, des douleurs au ventre et de la diarrhée.{% include cite.html id="abrahamsen-2023" ex="abstract" %} Pour eux, l'autre plateau de la balance porte un cœur. Pour quelqu'un dont les muscles sont pleins, il ne porte pas grand-chose.
+
+---
+
+## Ce qui est dû {#what-is-owed}
+
+Les [droits physiologiques](/definitions/physiological-rights/) demandent qu'on cherche ce qui manque par un test capable de le voir, qu'on le donne, et qu'on vérifie que la fonction est revenue.
+
+**Chercher.** Au garçon d'Allemagne, il fallait une mesure de ce que son rein laissait partir, et on ne l'a pas faite. Chez sa sœur, le rein reprenait 72 % de la carnitine qu'il filtrait, là où la normale dépasse 98 %.{% include cite.html id="grunert-2020" ex="table" %} Les auteurs demandent maintenant qu'on cherche ce défaut chez tout patient atteint d'une cardiomyopathie, même quand le dépistage néonatal n'avait rien de remarquable.{% include cite.html id="grunert-2020" ex="abstract" %} Quand c'est un traitement qui cause la perte, personne n'a besoin d'attendre un symptôme pour chercher. Quiconque prescrit la dialyse, le valproate ou des mois d'un antibiotique à l'acide pivalique peut savoir dès le premier jour que la carnitine s'en va.
+
+**Donner.** Il faut que cela dure autant que la perte. Dans les maladies héréditaires, le taux est retombé quelques jours après l'arrêt,{% include cite.html id="stanley-1993" ex="abstract" %} et dans la cystinose le sang est revenu à la normale bien avant le muscle.{% include cite.html id="gahl-1993" ex="abstract" %}
+
+**Vérifier.** C'est la fonction qui compte, un cœur à l'échographie, un enfant qui peut passer la nuit à jeun, un muscle qui ne fait plus mal. Chez six enfants sans transporteur, décrits par une autre équipe, le ventricule gauche se contractait normalement après un mois de carnitine.{% include cite.html id="grunert-2020" ex="fulltext" %}
+
+Les National Institutes of Health américains disent la carnitine {% include term.html id="conditionally-essential" text="conditionnellement essentielle" %}, parce que le besoin dépasse ce que le corps fabrique « seulement dans certaines situations ».{% include cite.html id="ods-carnitine" ex="conditional" %} C'est exact du point de vue d'un adulte en bonne santé. Le droit à l'alimentation promet à chacun une nourriture propre à satisfaire « les besoins alimentaires de l'individu »,{% include cite.html id="cescr-gc12" ex="p8" %} et il ne dit pas qui les mesure. Pour la carnitine, la réponse est souvent à portée de main, parce que le besoin arrive avec un diagnostic ou une ordonnance, et que la personne qui les signe est la première à pouvoir le voir.
 
 ---
 
 ## Chronologie {#timeline}
 
-| Année | Événement | Suite donnée |
-|---|---|---|
-| 1986 | Borum dresse la liste des situations qui créent un besoin{% include cite.html id="borum-1986" ex="abstract" %} | La liste reste « exceptionnelle » |
-| 1995 | 20 mg/kg/j de choline : −75 % d'excrétion urinaire de carnitine{% include cite.html id="daily-1995" ex="abstract" %} | Jamais appliqué en clinique |
-| 1995 | La carence en vitamine C vide la carnitine par le rein, pas par la synthèse{% include cite.html id="rebouche-1995" ex="abstract" %} | L'enseignement n'a pas changé |
-| 1996 | La choline seule suffit ; le pantothénate ne fait rien{% include cite.html id="dodson-1996" ex="abstract" %} | Aucune suite |
-| 2000 | Chez le rat, carnitine et choline réduisent la graisse autant que l'exercice{% include cite.html id="hongu-2000" ex="abstract" %} | Aucune réplication humaine |
-| 2003 | **L'essai combiné choline + carnitine chez l'humain**{% include cite.html id="hongu-2003" ex="abstract" %} | Jamais repris |
-| 2005 | Choline et carnitine épargnent les vitamines A et E{% include cite.html id="sachan-2005" ex="abstract" %} | Aucune suite |
-| 2006 | Sans insuline élevée, la carnitine n'entre pas dans le muscle{% include cite.html id="stephens-2006" ex="abstract" %} | Les essais sur le poids continuent sans en tenir compte |
-| 2007 | Le seuil est chiffré : ≥ 90 mU/L{% include cite.html id="stephens-2007" ex="abstract" %} | Aucun essai de perte de poids ne l'atteint |
-| 2009 | Les besoins augmentent sous stress métabolique soutenu{% include cite.html id="noland-2009" ex="abstract" %} | Pas de révision des apports de référence |
-| 2011 | 24 semaines et 160 g de glucides par jour pour +21 %{% include cite.html id="wall-2011" ex="abstract" %} | Protocole incompatible avec la perte de poids |
-| 2013 | Charge réelle : +6 % de dépense, aucune prise de gras{% include cite.html id="stephens-2013" ex="abstract" %} | Aucun programme de recherche |
-| 2016 | Les acylcarnitines montent pendant la perte de poids{% include cite.html id="schooneman-2016" ex="abstract" %} | Lu comme une hypothèse déçue |
-| 2016–2020 | Méta-analyses : « effet modeste »{% include cite.html id="pooyandjoo-2016" ex="abstract" %}{% include cite.html id="talenezhad-2020" ex="abstract" %} | Dossier considéré comme clos |
-| 2021 | Charge réelle chez des hommes âgés : +20 % d'oxydation des graisses{% include cite.html id="chee-2021" ex="abstract" %} | Aucune suite clinique |
-| 2023 | Le seul essai moderne met carnitine et phosphatidylcholine en compétition{% include cite.html id="zakharova-2023" ex="abstract" %} | La combinaison reste non testée |
+| Année | Ce qui a été établi |
+|---|---|
+| 1905 | La carnitine est isolée de la viande{% include cite.html id="lpi-carnitine" ex="history" %} |
+| 1973 | Première carence reconnue dans un muscle humain, par biopsie{% include cite.html id="engel-1973" ex="abstract" %} |
+| 1986 | Borum dresse la liste des gens dont le besoin dépasse ce qu'ils fabriquent{% include cite.html id="borum-1986" ex="abstract" %} |
+| 1989 | Un long traitement par des antibiotiques à l'acide pivalique laisse 10 % de la carnitine habituelle dans le muscle{% include cite.html id="holme-1989-lancet" ex="abstract" %} |
+| 1992 | Le corps n'en fabrique pas plus quand il en perd plus{% include cite.html id="holme-1992" ex="abstract" %} |
+| 1995 | Chez des volontaires en bonne santé, la déplétion réduit la masse du cœur{% include cite.html id="abrahamsson-1995" ex="abstract" %} |
+| 1995 | Chez des femmes atteintes d'obésité sévère, le foie et le muscle contiennent plus de carnitine que chez des personnes minces{% include cite.html id="harper-1995" ex="abstract" %} |
+| 2001 | La carnitine est associée à une meilleure survie dans l'intoxication du foie par le valproate{% include cite.html id="bohan-2001" ex="abstract" %} |
+| 2006 | Un muscle sain prend la carnitine quand l'insuline est haute{% include cite.html id="stephens-2006" ex="abstract" %} |
+| 2011 | La carnitine du muscle est augmentée par la bouche, avec des glucides, en 24 semaines{% include cite.html id="wall-2011" ex="abstract" %} |
+| 2020 | Aux îles Féroé, la carence non traitée est associée à la mort subite des jeunes{% include cite.html id="rasmussen-2020" ex="abstract" %} |
+| 2020 | On décrit un garçon dont le défaut du transporteur a été trouvé deux ans après sa greffe du cœur{% include cite.html id="grunert-2020" ex="abstract" %} |
+| 2024 | Le pivmécillinam est approuvé aux États-Unis, avec un avertissement sur la carnitine{% include cite.html id="pivya-label-2024" ex="approval,warning" %} |
 
 ---
 
-*Chaque numéro de cette page ouvre sa source : la référence complète, de longs passages dans les mots mêmes des auteurs avec la phrase pertinente surlignée, et une note qui dit quelle part du texte a été lue. Les sources de cette page ont été lues au résumé, sauf mention contraire dans leur fiche.*
+*Chaque numéro de cette page ouvre sa source : la référence complète, des passages dans les mots des auteurs avec la phrase utile surlignée, et une note qui dit ce qui a été lu du texte. Le cas du garçon d'Allemagne, l'étude sur le rat de 2009 et les essais de 2013, 2019, 2021 et 2025 où l'on a mesuré le muscle ont été lus en entier. La plupart des autres, dont les études sur les antibiotiques à l'acide pivalique et les biopsies de femmes atteintes d'obésité, ont été lues au résumé.*

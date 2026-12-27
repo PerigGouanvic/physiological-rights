@@ -1,14 +1,39 @@
 {
  "sid": "bruls-2019",
  "short": "Bruls et al., 2019",
- "access": "abstract (PubMed)",
+ "access": "full text (PMC), read in full",
  "excerpts": [
   {
    "key": "abstract",
    "where": "Abstract",
    "anchor": "abstract",
    "marks": [
-    "completely restored towards NGT control values upon carnitine supplementation"
+    "completely restored towards NGT control values upon carnitine supplementation",
+    "Whole-body insulin sensitivity was not affected."
+   ]
+  },
+  {
+   "key": "biopsies",
+   "where": "Results",
+   "anchor": "unaffected by carnitine supplementation (for C0",
+   "marks": [
+    "unaffected by carnitine supplementation"
+   ]
+  },
+  {
+   "key": "plasma",
+   "where": "Results",
+   "anchor": "C0 from 40.8",
+   "marks": [
+    "C0 from 40.8 ± 1.6 to 50.5 ± 1.7 µmol/L"
+   ]
+  },
+  {
+   "key": "limiting",
+   "where": "Discussion",
+   "anchor": "far excess of the in vitro",
+   "marks": [
+    "as muscle carnitine concentrations are in far excess of the in vitro Michaelis Menten constant of CPTI in human muscle, carnitine is generally not assumed to be limiting to CPTI flux"
    ]
   }
  ]

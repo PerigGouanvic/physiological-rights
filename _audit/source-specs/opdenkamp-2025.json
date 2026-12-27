@@ -1,7 +1,7 @@
 {
  "sid": "opdenkamp-2025",
  "short": "Op den Kamp-Bruls et al., 2025",
- "access": "abstract (PubMed)",
+ "access": "full text (PMC), read in full",
  "excerpts": [
   {
    "key": "abstract",
@@ -9,6 +9,30 @@
    "anchor": "abstract",
    "marks": [
     "Carnitine supplementation improved insulin sensitivity and tended to lower IHL"
+   ]
+  },
+  {
+   "key": "pool",
+   "where": "Results",
+   "anchor": "almost completely acetylated",
+   "marks": [
+    "at high exercise intensity, acetylcarnitine concentration strongly increases, and the total pool of free carnitine is almost completely acetylated"
+   ]
+  },
+  {
+   "key": "placebo",
+   "where": "Discussion",
+   "anchor": "absence of a placebo‐controlled group",
+   "marks": [
+    "A limitation of our study is the absence of a placebo‐controlled group."
+   ]
+  },
+  {
+   "key": "weight",
+   "where": "Results",
+   "anchor": "no differences were observed in physical activity level",
+   "marks": [
+    "body mass (p = 0.248) and composition (fat mass p = 0.909"
    ]
   }
  ]

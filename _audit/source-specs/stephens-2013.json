@@ -1,14 +1,47 @@
 {
  "sid": "stephens-2013",
  "short": "Stephens et al., 2013",
- "access": "abstract (PubMed)",
+ "access": "full text (PMC), read in full",
  "excerpts": [
   {
    "key": "abstract",
    "where": "Abstract",
    "anchor": "abstract",
    "marks": [
-    "increased over 12 weeks in Control by 1.9 and 1.8 kg, respectively (P<0.05), but did not change in Carnitine"
+    "increased over 12 weeks in Control by 1.9 and 1.8 kg, respectively",
+    "but did not change in Carnitine"
+   ]
+  },
+  {
+   "key": "sametrial",
+   "where": "Methods",
+   "anchor": "This study forms part of a chronic",
+   "marks": [
+    "This study forms part of a chronic l-carnitine feeding study described by Wall et al. (2011)."
+   ]
+  },
+  {
+   "key": "limiting",
+   "where": "Discussion",
+   "anchor": "provides further support to the suggestion that free carnitine availability is limiting",
+   "marks": [
+    "free carnitine availability is limiting to the CPT1 reaction in vivo"
+   ]
+  },
+  {
+   "key": "limits",
+   "where": "Discussion",
+   "anchor": "we are unaware of any studies that have reported weight loss",
+   "marks": [
+    "we are unaware of any studies that have reported weight loss following l-carnitine supplementation without carbohydrate"
+   ]
+  },
+  {
+   "key": "entry",
+   "where": "Introduction",
+   "anchor": "carnitine translocates long-chain acyl groups",
+   "marks": [
+    "carnitine translocates long-chain acyl groups across the otherwise impermeable inner mitochondrial membrane"
    ]
   }
  ]

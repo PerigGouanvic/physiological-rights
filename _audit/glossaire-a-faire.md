@@ -8,6 +8,8 @@ Règle (voir CLAUDE.md) : chaque valeur de concentration ouvre le tableau de ré
 
 **Fait le 24 décembre 2026** : ferritine, magnésium, potassium, B12, folate sérique, folate érythrocytaire, homocystéine, testostérone et vitamine E s'ajoutent à la vitamine D. Le choix du marqueur sur les pages mixtes marche et a été vérifié valeur par valeur sur 26 pages.
 
+**Fait le 27 décembre 2026** : carnitine (hors ligne avec la fiche, tant que Perig n'a pas donné son accord).
+
 **Sans tableau**, une page ou deux chacun : acide méthylmalonique (en partie dans le tableau B12), glutathion, coenzyme Q10, sodium, glucose, calcium, LDL, CRP, fT3.
 
 **À savoir** : presque toutes les études des tableaux sont lues au résumé seulement. Pas de comparaison entre laboratoires trouvée pour la vitamine E, ni de taux sanguins pour les Aché et les Tsimane (testostérone).

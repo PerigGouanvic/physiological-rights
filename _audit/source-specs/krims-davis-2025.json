@@ -1,0 +1,23 @@
+{
+ "sid": "krims-davis-2025",
+ "short": "Krims-Davis et al., 2025",
+ "access": "full text (PMC); passages on TMAO read",
+ "excerpts": [
+  {
+   "key": "abstract",
+   "where": "Abstract",
+   "anchor": "abstract",
+   "marks": [
+    "Approximately 90% of both supplements were metabolized to TMAO"
+   ]
+  },
+  {
+   "key": "tmao",
+   "where": "Results",
+   "anchor": "A 1.5 g dose of carnitine increased the TMAO concentration",
+   "marks": [
+    "A 1.5 g dose of carnitine increased the TMAO concentration from a median of 2.2 µM (IQR: 1.9–3.2) to a median of 54.9 µM"
+   ]
+  }
+ ]
+}

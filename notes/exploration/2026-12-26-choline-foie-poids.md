@@ -4,6 +4,13 @@
 
 ---
 
+> **Corrections du 27 décembre 2026**, après lecture des sources (`2026-12-27-carnitine-sources.md`). Le texte plus bas est laissé tel quel.
+>
+> - **21d** : les +6 % de Stephens 2013 sont mesurés pendant un exercice léger, et non sur la dépense totale.
+> - **22d** : le « piège » tombe. Chee 2021 obtient +20 % de carnitine musculaire avec 44,4 g de glucides et 13,8 g de protéines par jour. L'équivalence entre 90 mU/L et 160 g de glucides n'a pas de source.
+> - **25b, 25c** : Harper 1995 (doi:10.1093/ajcn/61.1.18, résumé) a mesuré le foie et le muscle de femmes atteintes d'obésité sévère et y trouve **plus** de carnitine que chez les minces. La mesure de 25g existe donc en partie depuis 1995.
+> - **26, 27g, 30b, 30c** : Schooneman 2016 trouve la carnitine **libre montée** après douze semaines d'amaigrissement. Rien ne montre que maigrir vide la réserve. Davis 1990 trouve une baisse, mais à 420 à 600 kcal par jour.
+
 ## 0. Statut de lecture
 
 **0a. Lu en texte intégral cette session** : Jacobs 2010 (PMC2903412), Wu 2012 (PMC3385711), Trujillo-Gonzalez 2026 (PMC13084590), Perva 2024 (PMC11356300), Heianza 2018 (PMC5829970), Gao 2016 (PMC4863971), Luo 2025 (PMC12052359), O'Dwyer 2020 (PMC7262319), Spencer 2011 (PMC3049827), Dajani 2020 (PMC7674728). Déjà lus auparavant et relus ici : Fischer 2007, Lim 2011.

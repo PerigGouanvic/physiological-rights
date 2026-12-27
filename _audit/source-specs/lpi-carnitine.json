@@ -1,0 +1,29 @@
+{
+ "sid": "lpi-carnitine",
+ "short": "Linus Pauling Institute (carnitine)",
+ "title": "L-Carnitine",
+ "authors": [
+  "Linus Pauling Institute, Oregon State University"
+ ],
+ "access": "passages of the full text (web page)",
+ "excerpts": [
+  {
+   "key": "history",
+   "where": "Introduction",
+   "anchor": "It was first isolated from meat",
+   "marks": [
+    "It was first isolated from meat (carnus in Latin) in 1905."
+   ],
+   "from": "L-Carnitine (",
+   "to": "(see Metabolism and Bioavailability)."
+  },
+  {
+   "key": "synthesis",
+   "where": "Summary",
+   "anchor": "Our body produces L-carnitine from the essential amino acid lysine",
+   "marks": [
+    "Healthy individuals, including strict vegetarians, generally synthesize enough L-carnitine to prevent deficiency."
+   ]
+  }
+ ]
+}

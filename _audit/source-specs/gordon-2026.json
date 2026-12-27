@@ -1,0 +1,23 @@
+{
+ "sid": "gordon-2026",
+ "short": "Gordon et al., 2026",
+ "access": "full text (PMC); passages on the threshold read",
+ "excerpts": [
+  {
+   "key": "cutoff",
+   "where": "Results and discussion",
+   "anchor": "Of the sample, 41.7% had carnitine deficiency",
+   "marks": [
+    "46.5% were within the normal reference range of 36–74 µmol/L"
+   ]
+  },
+  {
+   "key": "range",
+   "where": "Discussion",
+   "anchor": "the free carnitine level at which deficiency is defined can vary",
+   "marks": [
+    "the free carnitine level at which deficiency is defined can vary by treatment facility and reference range used, with some cutoff ranges at <20 µmol/L"
+   ]
+  }
+ ]
+}

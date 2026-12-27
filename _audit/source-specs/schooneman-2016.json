@@ -1,7 +1,7 @@
 {
  "sid": "schooneman-2016",
  "short": "Schooneman et al., 2016",
- "access": "abstract (PubMed)",
+ "access": "abstract (PubMed); results and discussion of the accepted manuscript (University of Bristol repository)",
  "excerpts": [
   {
    "key": "abstract",
@@ -10,6 +10,16 @@
    "marks": [
     "plasma acylcarnitines levels increased during weight loss"
    ]
+  },
+  {
+   "key": "free",
+   "where": "Results, accepted manuscript",
+   "anchor": "resulted in an increase in free carnitine levels after 84 days",
+   "marks": [
+    "The weight loss intervention resulted in an increase in free carnitine levels after 84 days."
+   ],
+   "from": "Whole group plasma acylcarnitine levels for days",
+   "to": "compared with day 0."
   }
  ]
 }

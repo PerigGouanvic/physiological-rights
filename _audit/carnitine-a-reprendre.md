@@ -15,21 +15,46 @@ Repartir des sources, qui sont déjà dans `_sources/` (une trentaine, construit
 par `make_source.py`, extraits ancrés), et reconstruire le plan à partir de ce
 qu'elles établissent. Lire ce fichier en entier avant de toucher à la page.
 
-**État au 27 décembre 2026 : la page est dépubliée** (`published: false`,
-`status: draft`) dans les deux langues, à la demande de Perig. Jekyll ne la
-génère plus : elle a disparu du site, de l'index des droits et du plan du site.
-Les deux fichiers restent dans le dépôt, et les fiches de `_sources/` aussi.
-Pour la remettre en ligne une fois reprise : retirer `published: false` et
-remettre `status: published` dans **les deux** fichiers.
+**État au 27 décembre 2026 : les deux pages sont réécrites, et toujours hors
+ligne** (`published: false`, `status: draft`), parce que Perig a demandé de les
+retirer pendant la reprise. La remise en ligne attend son accord. Pour la faire :
+retirer `published: false` et remettre `status: published` dans les deux fiches,
+et retirer `published: false` des deux entrées de glossaire
+`carnitine-blood-levels`, qui n'ont pas de `status`.
 
 **Reste à faire après la remise en ligne.** L'index de la page `/ask/`
-(`assets/ask/passages.json`) contient encore quinze passages de la fiche : c'est
-une photo du site, à refaire par `scripts/ask_index.py` (marche à suivre en tête
-du fichier, hors de ce conteneur).
+(`assets/ask/passages.json`) contient encore quinze passages de l'ancienne
+fiche : il se refait par `scripts/ask_index.py` (marche à suivre en tête du
+fichier, hors de ce conteneur).
 
-**Accord des langues.** Les deux langues sont à jour, 105 blocs en accord
-(`scripts/traduction.py`). Le site se construit. Toute correction va dans les
-deux langues et dans le même commit.
+**Accord des langues.** 88 blocs pour la fiche, 15 pour le tableau de référence,
+en accord. Le site se construit avec `--unpublished`, et les 17 valeurs
+sanguines de la fiche ouvrent toutes le tableau.
+
+**Sources et statut de lecture** : `notes/exploration/2026-12-27-carnitine-sources.md`.
+
+## 0. Ce que la réécriture fait de chaque point de la section 2
+
+0a. **Réglés par une source** : 2a (Harper 1995 trouve l'inverse), 2b, 2e
+(retiré), 2g (Wall et Stephens 2013 sont le même essai ; la dose de Wall n'est
+plus citée), 2h (lu en entier ; la carnitine musculaire a été mesurée par
+biopsie, sans changement moyen), 2i (effectifs donnés), 2j (tableau refait,
+les trois lignes retirées, Vielhaber ramené à ce que dit son résumé), 2k
+(retiré ; Davis et Schooneman se contredisent, la page le dit), 2n (90 à 99 %,
+Rebouche 2004), 2p (la tension est exposée), 2q, 2s, 2t.
+
+0b. **Réglés en retirant l'affirmation** : 2c, 2d, 2f, 2l (iii et iv), 2m, 2r,
+2u. Les absences qui restent
+disent où l'on a cherché : PubMed à la date du 27 décembre 2026, ou les textes
+lus pour la page.
+
+0c. **2o, en partie.** L'apport animal est dit sans le chiffre de 75 % des
+réserves de Noland, parce que les deux études de végétariens mesurent moins
+d'écart que ce chiffre n'en laisse attendre.
+
+0d. **2l (ii), toujours ouvert.** La page dit que le sérum baisse dans la
+première expérience de Dodson. La contradiction avec sa conclusion ne se lève
+qu'avec l'article.
 
 ## 1. Ce qui a été corrigé le 27 décembre (ne pas refaire)
 
@@ -61,7 +86,7 @@ le dosage sanguin.
 1g. L'acidurie glutarique de type I est retirée : incidence 1 sur 40 000, hors
 sujet dans un article généraliste (Perig).
 
-## 2. Écarts en suspens, du plus lourd au plus léger
+## 2. Écarts relevés dans l'ancienne page (voir la section 0 pour leur sort)
 
 2a. **La prémisse de l'ouverture n'est pas établie.** « Les personnes en excès
 de poids en ont moins, là où le feu brûle. » Aucune mesure de carnitine
@@ -193,25 +218,32 @@ oxydation des graisses limitée par un nutriment. « Cette ressource » est opaq
 « La poignée » est une image de Claude, et « les transporteurs les saisissent
 par là » n'est sourcé nulle part.
 
-## 3. Documents qui manquent (aucun n'est en accès libre)
+## 3. Documents qui manquent (aucun n'a pu être lu en entier)
 
-3a. Hongu & Sachan 2003 — `10.1093/jn/133.1.84` — doses exactes, formes,
-fractionnement, régime d'exercice. L'unique essai combiné chez l'humain.
+Stephens 2013 et Bruls 2019 ont été trouvés et lus en entier. Restent :
+
+3a. Hongu & Sachan 2003 — `10.1093/jn/133.1.84` — doses, formes, régime
+d'exercice.
 
 3b. Daily & Sachan 1995 — `10.1093/jn/125.7.1938` — forme de la choline et
-fractionnement sur la journée.
+fractionnement.
 
 3c. Dodson & Sachan 1996 — `10.1093/ajcn/63.6.904` — pour lever la contradiction
 du point 2l (ii).
 
-3d. Stephens 2013 — `10.1113/jphysiol.2013.255364` — les +6 % et la composition
-corporelle.
+3d. Harper 1995 — `10.1093/ajcn/61.1.18` — effectifs, valeurs, et ce que
+mangeaient les femmes avant l'opération. C'est la source la plus lourde de la
+section sur le poids, et elle n'est lue qu'au résumé.
 
-3e. Wall 2011 — `10.1113/jphysiol.2010.201343` — le protocole de charge complet,
-et pourquoi rien à douze semaines.
+3e. Wall 2011 — `10.1113/jphysiol.2010.201343` — pourquoi rien à douze semaines.
 
-3f. Bruls 2019 — `10.1016/j.abb.2016.07.013` pour Schooneman, et pour Bruls
-`10.1016/j.molmet.2018.11.002` à confirmer — voir point 2h.
+3f. Costell 1989 — `10.1016/0006-291X(89)91360-0` — âges et effectifs humains.
 
-La liste plus large est en sections 11 et 20d de
-`notes/exploration/2026-12-26-choline-foie-poids.md`.
+3g. Pooyandjoo 2016 — `10.1111/obr.12436` — et Talenezhad 2020 —
+`10.1016/j.clnesp.2020.03.008` — pour savoir si un essai donnait des glucides.
+
+3h. Davis 1990 — `10.1080/07315724.1990.10720378` — l'ampleur de la baisse.
+
+3i. La fiche carnitine du NIH (Office of Dietary Supplements, version pour
+professionnels) : dit-elle qu'aucun apport de référence n'existe ? L'accès a été
+refusé depuis le conteneur.

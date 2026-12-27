@@ -167,6 +167,7 @@ glossary/toll-like-receptors | Récepteurs de type Toll
 glossary/units-of-measurement | Unités : nmol/L, ng/mL, µg, mg, UI
 glossary/vitamin-k-carboxylation | Vitamine K et carboxylation
 glossary/b12-blood-levels | Taux sanguins de vitamine B12, et ce que veut dire une valeur basse
+glossary/carnitine-blood-levels | Taux sanguins de carnitine, du sang ordinaire à la déplétion
 glossary/ferritin-blood-levels | Taux sanguins de ferritine, des adolescentes aux chasseurs inuits
 glossary/folate-blood-levels | Taux de folate sérique, avant et après l'enrichissement
 glossary/homocysteine-blood-levels | Taux sanguins d'homocystéine, selon le sexe, l'alimentation et le statut vitaminique
