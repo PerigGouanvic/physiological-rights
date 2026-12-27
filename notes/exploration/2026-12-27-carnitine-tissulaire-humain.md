@@ -2566,3 +2566,107 @@ la page sans être annoncé comme un recalcul.**
 15i. **Le plan de la page, écrit à partir de tout ce qui précède, est dans
 `notes/exploration/2026-12-27-carnitine-plan-de-page.md`.** Rien n'est rédigé
 pour le site.
+
+## 16. L'hypothèse de Perig du 27 au soir : l'effet du nutriment est conditionnel à l'état de la machine
+
+16a. **Consigne, d'abord.** Perig, le 27 au soir : « Il faut que tu arrêtes
+d'essayer d'écrire une page. L'expérience d'aujourd'hui montre qu'on n'arrive
+jamais au bon angle. » Le plan de page (`2026-12-27-carnitine-plan-de-page.md`)
+reste au dossier, mais il n'est plus ce qu'on cherche. **On travaille la
+question, pas la page.**
+
+16b. **Son énoncé.** Si la CrAT est ce qui détermine réellement la fonction,
+alors toute intervention avec la carnitine doit nécessairement passer par une
+augmentation de la capacité mitochondriale — ce qui s'accorde avec ce qu'on sait
+des interventions associant acétyl-L-carnitine et acide alpha-lipoïque. Il part
+du point 15e, où l'association de la CrAT disparaît après ajustement sur la
+capacité mitochondriale.
+
+16c. **Deux énoncés à ne pas confondre.** (a) *L'effet de la carnitine est
+conditionnel à l'état de la machine.* (b) *La carnitine agit en augmentant la
+capacité mitochondriale.* Les données séparent les deux : (b) est contredit par
+Mancilla lui-même, où l'acétylcarnitine prédit l'inertie **après** ajustement sur
+la capacité (r = −0,40, P = 0,034) — le tampon fait donc quelque chose que la
+capacité n'explique pas. (a), en revanche, a un appui causal direct, trouvé ce
+soir et absent du dossier jusqu'ici.
+
+16d. **Seiler 2015**, Cell Metab 22(1):65-76, `10.1016/j.cmet.2015.06.003`
+(PMC4754082), **résumé lu** — souris à déficience de CrAT **spécifique du
+muscle** : déficit d'acétyl-CoA, charge énergétique perturbée, tolérance à
+l'effort diminuée ; et la phrase décisive, « acetylcarnitine supplementation
+produced opposite outcomes **in a CrAT-dependent manner** ». **Donner le
+nutriment ne fait rien si l'enzyme n'est pas là.** Même article, volet humain :
+chez des entraînés comparés à des non-entraînés, la vitesse de récupération de
+la phosphocréatine après effort est **positivement associée à l'activité CrAT**.
+C'est l'article que Mancilla cite comme sa référence 15. Muoio (Duke) avec
+Lindeboom, Schrauwen et Schrauwen-Hinderling (Maastricht) : c'est le même
+collectif que Lindeboom 2014. **À lire en entier.**
+
+16e. **Davies 2016**, Cell Rep 14(2):243-54, `10.1016/j.celrep.2015.12.030`
+(PMC4754083), **résumé lu** — même modèle de souris : la déficience en CrAT
+augmente l'acétyl-CoA tissulaire et l'acétylation des lysines d'un large
+éventail de protéines mitochondriales, avec dégradation du contrôle glycémique ;
+sur-représentation des protéines de la matrice chez les souris obèses **et chez
+l'humain obèse**. Modèle dit « non-enzymatic carbon pressure ». Conséquence : le
+tampon qui déborde ne perturbe pas qu'un flux, il modifie chimiquement la
+machine. **À lire en entier.**
+
+16f. **Les trois étages, qui est l'image à éprouver.** Le stock (la carnitine),
+l'enzyme (la CrAT), la machine (la capacité mitochondriale). L'intervention
+nutritionnelle ne fournit que l'étage 1. L'étage 2 est inhibé par la charge
+lipidique elle-même (Seiler 2014 : l'activité baisse **malgré** une abondance
+protéique accrue, le palmitoyl-CoA inhibe directement) et suit l'entraînement.
+L'étage 3 se construit par l'effort. **Le nutriment n'apparaît dans un résultat
+que lorsque 2 et 3 ne sont pas le maillon faible.** C'est la raison structurelle
+pour laquelle un essai de carnitine sur population tout-venant rend une moyenne
+vide — et c'est la critique de l'EBM du site, à l'échelle d'un nutriment, avec
+un mécanisme nommé. À rapprocher de la théorie du triage d'Ames
+(`10.1073/pnas.0608757103`, citée dans `CLAUDE.md`) et de
+`notes/exploration/2026-12-26-oxydation-comme-manque.md`.
+
+16g. **Le test humain direct de l'hypothèse existe, et il paraît unique.**
+**Lee 2007**, Eur J Appl Physiol 99(2):193-9, `10.1007/s00421-006-0333-3`,
+**résumé lu** — vingt-huit hommes non entraînés, **quatre groupes de sept** :
+témoin, entraînement seul (40 min, cinq fois par semaine, 60 % de VO2max),
+carnitine seule (4 g/j), entraînement **et** carnitine ; six semaines ; biopsies
+du vaste latéral avant et après. Deux résultats. (i) « Nonesterified carnitine
+and acid-soluble acylcarnitine concentrations were increased in CT (P < 0,05) »
+— **seulement dans le groupe combiné**, donc l'effort charge là où 4 g/j seuls
+échouent (Wächter 2002), et **sans charge glucidique**. (ii) Aucun effet
+interactif sur la FABPc ni sur la β-HAD, et les auteurs concluent contre un
+bénéfice de performance. **Réserve de lecture, essentielle** : le résumé ne dit
+pas explicitement si ces concentrations sont musculaires ou sériques ; la phrase
+suivante parle de « serum triacylglycerol », ce qui suggère le muscle par
+contraste, mais ce n'est pas établi. **Document à obtenir en priorité** : s'il
+s'agit bien du muscle, il déplace le décompte des essais de charge (7d) et
+l'explication insulinique (3l, 3u).
+
+16h. **Ce qui existe sur ALCAR et acide alpha-lipoïque, et ce que je n'ai pas
+lu.** Le dépôt ne contient rien. Recherche PubMed du 27 décembre 2026 :
+cinquante-trois titres associant les deux et la mitochondrie. Chez l'animal âgé,
+Hagen 2002 (`10.1073/pnas.261709599`) et Liu 2002 (`10.1073/pnas.032092509`),
+même numéro de PNAS, plus Hagen 2002 sur le cœur vieillissant (Ann N Y Acad
+Sci), et Milgram 2007 chez le chien âgé. **Chez l'humain, une seule pièce
+trouvée** : McMackin 2007, J Clin Hypertens 9(4):249-55,
+`10.1111/j.1524-6175.2007.06052.x` (PMC2734271) — trente-six coronariens,
+croisé en double insu, huit semaines : diamètre de l'artère brachiale +2,3 %
+(P = 0,008), pression systolique abaissée seulement dans les sous-groupes
+(au-dessus de la médiane, 151 → 142 mmHg, P = 0,03 ; syndrome métabolique,
+139 → 130, P = 0,03). **Tous au résumé.** C'est vasculaire, pas musculaire, et
+c'est mince.
+
+16i. **Trois autres essais vus au passage, qui vont dans le sens de 16f.**
+Sawicka 2022 (`10.1007/s12603-022-1848-y`) : 1 g de carnitine avec leucine,
+vingt-quatre semaines de renforcement chez des femmes de 60 à 75 ans — la
+force et le volume musculaire montent avec l'entraînement, **sans aucune
+interaction de groupe**, et le TMAO plasmatique monte dans le groupe supplémenté.
+Shannon 2018, déjà au dossier (7c) : +30 % de carnitine libre musculaire, et
+l'entraînement fractionné ne s'en trouve pas mieux adapté. Stefan 2021
+(`10.3390/nu13103432`) : cinq semaines de L-carnitine-tartrate, récupération et
+créatine kinase améliorées — financé par Lonza, qui vend le produit. **Le
+nutriment déplace des marqueurs de flux et de récupération, pas les adaptations
+de fond.**
+
+16j. **Ce qui est demandé, par ordre** : Seiler 2015 et Davies 2016 en texte
+intégral (PMC, accessibles) ; Lee 2007 (payant, à demander) ; les deux PNAS de
+2002 si Perig les a.
