@@ -904,17 +904,85 @@ sujets sains, **54 jours** de pivaloyl-antibiotique.
 - **VO2max et fréquence cardiaque maximale réduites.** Les auteurs en concluent
   que la déplétion touche la fonction cardiaque.
 
-4bk. **Abrahamsson et al. 1995**, Br Heart J 74:656, `10.1136/hrt.74.6.656`
-(PMC484124, corps non disponible en texte) — **sept volontaires adultes sains**,
-1200 mg de pivmécillinam par jour pendant **7 à 8 semaines**, échocardiographie
-avant, après, et à **15 mois**.
-- Carnitine libre sérique réduite à **7 %** de la valeur initiale ; carnitine
-  musculaire totale à **46 %**.
-- **Épaisseur diastolique du septum interventriculaire : −14 % en médiane,
-  −26 % en moyenne, p = 0,028.**
-- **Masse ventriculaire gauche : −10 % en médiane, −20 % en moyenne, p = 0,018.**
-- **À quinze mois, ces dimensions ont remonté sans être revenues aux valeurs
-  initiales.**
+4bk. **Abrahamsson, Mellander, Eriksson, Holme, Jodal, Jönsson et Lindstedt
+1995**, Br Heart J 74:656-659, `10.1136/hrt.74.6.656` — **lu en entier** le
+27 décembre, sur les quatre pages scannées de PMC484124.
+- **Sept volontaires sains : cinq femmes et deux hommes, 17 à 54 ans.**
+  Antécédents, examen physique et électrocardiogramme normaux exigés ;
+  hémoglobine et vitesse de sédimentation normales ; ni albuminurie, ni
+  glycosurie, ni hématurie ; aucun hypertendu ; fréquence cardiaque de repos
+  normale et inchangée pendant l'étude.
+- **1200 mg de pivmécillinam par jour, soit 2,7 mmol, pendant 7 à 8 semaines**
+  (moyenne 54 jours, étendue 49-56). Aucun autre médicament autorisé. Observance
+  vérifiée par un prélèvement d'urine congelé tous les deux jours. Régime varié,
+  sans repas très riches en graisses ni en glucides, consigné trois jours avant
+  chaque examen ; ni alcool ni exercice dans les 24 heures précédentes.
+- **La biopsie est celle du vaste latéral**, partie latérale, au conchotome sous
+  carbocaïne à 1 %, 50 à 80 mg, congelée à −70 °C. C'est donc une mesure de
+  carnitine d'un **muscle locomoteur** humain.
+- *Carnitine, médianes et étendues, avant puis après* :
+  sérum totale **42,0 (24,0-50,0) → 12,0 (6,3-17,0) µmol/L**, p = 0,018 ;
+  sérum libre **38,4 (22,6-46,6) → 2,7 (2,0-7,0)**, p = 0,018 ;
+  sérum acyl 3,6 (0,9-5,4) → 7,8 (4,3-10,0), p = 0,018, donc **en hausse** ;
+  **muscle totale 17,0 (9,8-19,0) → 7,8 (6,7-10,0) µmol/g de protéine**,
+  p = 0,028 ; muscle libre 10,8 (1,9-13,8) → 3,9 (2,1-6,5), p = 0,042 ;
+  muscle acyl 6,9 → 3,9, non significatif ;
+  urine totale 18,0 (11,0-41,0) → 91,0 (82,0-114,0) mmol/mol de créatinine,
+  p = 0,018, dont la quasi-totalité en acyl, la fraction libre tombant de 7,0 à
+  **0,0**.
+- *Échocardiographie en mode M, médianes* : masse ventriculaire gauche
+  **135,1 (99,0-297,2) → 121,9 (73,5-237,3) g**, p = 0,018 ; septum
+  interventriculaire en diastole **8,1 → 7,0 mm**, p = 0,028.
+- **La fonction, elle, ne baisse pas** : fraction d'éjection 61,7 → 67,0 %,
+  fraction de raccourcissement 33,0 → 37,3 %, volume d'éjection 62,8 → 70,2 mL,
+  débit 3,58 → 4,20 L/min, dimension interne en diastole 45,3 → 48,3 mm — **tous
+  non significatifs**, et tous numériquement en hausse. Six sujets sur sept ont
+  une paroi postérieure amincie **et** une dimension interne augmentée :
+  amincissement avec dilatation.
+- En excluant le sujet n° 6, dont la baisse était très marquée, les différences
+  restent significatives (septum p = 0,046, masse p = 0,028).
+- *Suivi à quinze mois*, chez **cinq** des sept (deux vivaient à l'étranger) :
+  masse ventriculaire gauche **185,1 → 156,2 → 180,8 g** ; septum
+  **10,9 → 7,3 → 9,8 mm**. **La restauration est donc presque complète**, et les
+  auteurs écrivent que « l'effet sur la fonction myocardique était réversible sur
+  une période d'environ quinze mois ».
+- *Ce qui surprend les auteurs eux-mêmes* : la carence en carnitine est
+  classiquement associée à une cardiomyopathie **hypertrophique**, et ils
+  trouvent l'inverse. Ils supposent que la réponse initiale du myocarde diffère
+  de celle du stade établi.
+- *Pourquoi le cœur plutôt que le muscle* : Diep, Behmer et Skrede 1995
+  (Biochim Biophys Acta 1243:65-70) montrent chez le rat traité au pivampicilline
+  que la pivaloylcarnitine est la plus concentrée dans le tissu adipeux brun et
+  le **muscle cardiaque**, et que son rapport à la carnitine libre est **six fois
+  plus élevé dans le cœur que dans le muscle squelettique**.
+- *Portée clinique énoncée par les auteurs* : les fabricants recommandent 7 à 10
+  jours de traitement, mais les infections compliquées en reçoivent plusieurs
+  semaines et les récidives des cures répétées, dont les intervalles sont trop
+  courts pour reconstituer les réserves. Ces patients « pourraient être exposés
+  au risque de développer des modifications cardiaques », ce qui compterait
+  surtout « si la fonction myocardique est déjà diminuée pour une autre cause,
+  comme une insuffisance coronarienne ».
+- Financement : Conseil suédois de la recherche médicale et fondations
+  hospitalières. Aucun financement industriel.
+
+4bk1. **Trois chiffres de l'introduction, à retenir.**
+- La carnitine du corps est **à 92-97 % dans le muscle** (référence : Rebouche).
+- **Pool corporel d'environ 100 mmol chez un adulte de 70 kg** (Rebouche et Engel
+  1984, J Clin Invest 73:857) ; les auteurs calculent qu'il faut **environ
+  cinquante jours** pour ramener la carnitine musculaire à 50 %. La déplétion du
+  sérum, elle, est à 50 % en un à deux jours et à 25 % en sept jours.
+- Les végétariens stricts excrètent **environ 25 %** de la carnitine urinaire
+  totale des régimes mixtes (Lombard, Olson, Nelson et Rebouche 1989, Am J Clin
+  Nutr 50:301), et « les travaux antérieurs sur le taux de reconstitution
+  indiquent qu'il n'y a **pas d'augmentation compensatoire significative** » de
+  la synthèse endogène en cas de demande accrue.
+
+4bk2. **Tension avec Blancquaert 2018, à ne pas effacer.** Abrahamsson rapporte
+qu'il n'y a pas de compensation significative par la synthèse endogène ;
+Blancquaert trouve que trois mois de régime végétarien ne font bouger ni la
+carnitine plasmatique ni la carnitine musculaire chez quarante femmes. Les deux
+peuvent tenir ensemble — un apport réduit n'est pas une perte forcée, et le pool
+est grand — mais le point n'est pas tranché ici.
 
 4bl. **Abrahamsson et al. 1994**, Biochem Med Metab Biol,
 `10.1006/bmmb.1994.1028` — six hommes sains, **12 jours** seulement.
@@ -953,18 +1021,23 @@ quarante femmes omnivores réparties au hasard : régime omnivore poursuivi
 - Le point 4bk est, à ce jour, le résultat le plus fort de tout le dossier sur le
   **droit** : une déplétion iatrogène d'un nutriment conditionnellement essentiel
   fait perdre 10 à 20 % de masse ventriculaire gauche à des gens sains en sept
-  semaines, et le retour n'est pas complet quinze mois plus tard.
+  semaines. **Correction d'une formulation trop forte employée plus tôt le même
+  jour** : le retour est presque complet à quinze mois (185,1 → 156,2 → 180,8 g
+  chez les cinq réexaminés), et les auteurs parlent d'un effet réversible. Ce qui
+  reste remarquable n'est pas l'irréversibilité, c'est qu'un organe se remodèle
+  en sept semaines, et qu'il lui faille plus d'un an pour revenir.
 - Et il donne une borne : **on sait vider le muscle humain de moitié en sept
   semaines**, alors qu'il faut vingt-quatre semaines et 160 g de glucides par
   jour pour le remplir de 21 % (4aj). Vider est rapide, remplir est lent.
 
-4bp. **Incohérence de valeurs à élucider, non résolue.** Abrahamsson 1996 donne
-une carnitine musculaire de départ de **10 µmol/g de protéine non collagénique**
-chez des sujets sains. Harper 1995 donne **18,3** chez ses témoins et **23,3**
-chez les femmes en obésité massive, dans la **même unité**. Un facteur deux
-sépare les deux séries de témoins, et l'écart entre muscles (Cederblad 1974,
-point 4av) va dans le mauvais sens pour l'expliquer. À reprendre sur les textes
-intégraux.
+4bp. **L'écart de valeurs se referme en partie, et une question reste.** Le
+texte intégral d'Abrahamsson 1995 donne une carnitine musculaire de départ de
+**17,0 µmol/g de protéine** dans le vaste latéral de sujets sains, ce qui est
+cohérent avec les **18,3** de Harper 1995 chez ses témoins et pas très loin de
+ses **23,3** chez les femmes en obésité massive. Reste l'écart avec le résumé
+d'Abrahamsson 1996, qui annonce **10** dans la même unité : à vérifier sur son
+texte intégral, non obtenu. Les deux séries suédoises sortent du même
+laboratoire et du même dosage (Cederblad et Lindstedt 1972).
 
 ## 5. Ce qu'on peut dire, et ce qu'on ne peut pas
 
@@ -1027,11 +1100,9 @@ Hongu 2003, Meerman et Brown 2014.
 résumé. Pour Sachan 2000, il manque les **valeurs absolues** d'excrétion urinaire
 d'acylcarnitines, nécessaires pour refaire le calcul du point 4as.
 
-6a0. **La série Abrahamsson, en priorité** — tous lus au résumé seulement, et
-ce sont les seuls essais de déplétion humaine du dossier (4bi à 4bp) :
-```
-10.1136/hrt.74.6.656
-```
+6a0. **La série Abrahamsson** — les seuls essais de déplétion humaine du
+dossier (4bi à 4bp). Le Br Heart J 1995 a été **lu en entier** le 27 décembre
+sur les pages scannées de PMC. Restent à obtenir, lus au résumé seulement :
 ```
 10.1016/s0026-0495(96)90179-1
 ```
