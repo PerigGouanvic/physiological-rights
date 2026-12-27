@@ -126,6 +126,47 @@ lisent leur hausse comme la signature d'un renouvellement accru des acides gras.
 3j. **Postérité : treize citations en trente ans**, et aucune ne refait la
 mesure tissulaire. L'étude n'a jamais été répliquée, ni confirmée, ni réfutée.
 
+## 3bis. L'objection de Perig, et ce que le tableau 1 en dit
+
+3k. **L'objection.** La fiche soutenait qu'il est très difficile de charger un
+muscle en carnitine : 24 semaines, 160 g de glucides par jour, insuline
+≥ 90 mU/L, pour +21 % (Wall 2011). Or Harper trouve, sans aucune intervention,
+une carnitine libre musculaire **plus haute de 36 %** chez les obèses (21,0
+contre 15,4 µmol/g de protéine). Comment un compartiment réputé verrouillé se
+retrouve-t-il spontanément au-delà de ce qu'un protocole de six mois obtient ?
+
+3l. **L'hypothèse qu'elle appelle.** Les personnes en obésité massive sont
+hyperinsuliniques en permanence. L'hyperinsulinisme chronique serait alors
+exactement la condition que Stephens et Wall ont dû fabriquer de force. Autrement
+dit : **l'obésité serait elle-même le protocole de charge**, étalé sur des
+décennies au lieu de 24 semaines. Et cela expliquerait pourquoi supplémenter ces
+personnes en carnitine ne donne presque rien — leur muscle est déjà chargé.
+
+3m. **Ce que le tableau 1 donne, et ce qu'il ne donne pas.** Insuline **à jeun** :
+143 ± 93 pmol/L, soit **20 ± 13 µU/mL**, étendue 9 à 58, pour une référence
+inférieure à 19. Élevée, donc, mais **très loin des 90 mU/L** de Stephens. Le
+seuil de Stephens vaut cependant pour une concentration *maintenue* ; l'insuline
+**postprandiale** de ces femmes n'a pas été mesurée, et c'est elle qui franchirait
+le seuil, plusieurs fois par jour, pendant des années. L'hypothèse reste donc
+ouverte et non tranchée par cet article.
+
+3n. **Le glucagon est le chiffre le plus frappant du tableau** : 191 ± 117 pmol/L
+pour une référence inférieure à 66,6. Presque le triple. Harper bâtit tout son
+raisonnement sur le rapport insuline/glucagon, et un glucagon de cet ordre place
+ces femmes, de ce point de vue, dans un état proche du jeûne — ce qui est
+précisément l'état où la carnitine hépatique monte chez l'animal.
+
+3o. **Et un résultat qui coupe l'hypothèse en deux.** Dans cet article,
+l'insuline plasmatique est **négativement** corrélée à la carnitine du **foie**.
+Pour le foie, l'insuline n'accompagne donc pas la charge, elle l'accompagne en
+sens inverse. Le muscle et le foie ne suivent pas la même règle, et il faut
+cesser de parler de « la carnitine » comme d'un pool unique.
+
+3p. **À vérifier pour trancher** : existe-t-il une mesure d'insuline
+postprandiale, ou de HOMA, chez des personnes en obésité massive, mise en regard
+d'une carnitine musculaire ? Et le seuil de Stephens vaut-il pour une exposition
+intermittente répétée, ou seulement pour une perfusion maintenue ?
+
 ## 4. Le mécanisme, qui déplace la question
 
 4a. **Seiler 2014**, `10.1194/jlr.M043448` (PMC3966698) — l'activité spécifique
