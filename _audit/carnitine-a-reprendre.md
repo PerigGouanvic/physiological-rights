@@ -1,14 +1,4 @@
 ---
-
-> **Mise à jour du 27 décembre au soir.** Cet audit date du 18 décembre et une
-> journée entière de lecture l'a largement dépassé. **Commencer par la
-> section 0 de `notes/exploration/2026-12-27-carnitine-tissulaire-humain.md`** :
-> elle dit en une page ce qui tient, ce qu'il ne faut pas écrire et ce qui
-> manque, et renvoie au détail. Les points 2n, 2p et 3i ci-dessous sont réglés
-> et annotés ; le reste des écarts relevés sur l'ancienne page reste valable.
-> La fiche et ses deux versions restent dépubliées, et rien ne se rédige avant
-> que Perig ait vu le plan.
-
 title: "Fiche carnitine : à reprendre sur la forme et sur le fond"
 ---
 
@@ -19,6 +9,15 @@ jumelle `fr/rights/carnitine.md` sont à reprendre entièrement, dans une sessio
 neuve. Motif : elle est née d'une conversation longue et tortueuse, et non d'un
 travail de sources. Trop d'écarts entre ce que la page affirme et ce que les
 sources disent. Forme et fond.
+> **Mise à jour du 27 décembre au soir.** Cet audit date du 18 décembre et une
+> journée entière de lecture l'a largement dépassé. **Commencer par la
+> section 0 de `notes/exploration/2026-12-27-carnitine-tissulaire-humain.md`** :
+> elle dit en une page ce qui tient, ce qu'il ne faut pas écrire et ce qui
+> manque, et renvoie au détail. Les points 2n, 2p et 3i ci-dessous sont réglés
+> et annotés ; le reste des écarts relevés sur l'ancienne page reste valable.
+> La fiche et ses deux versions restent dépubliées, et rien ne se rédige avant
+> que Perig ait vu le plan.
+
 
 **Consigne pour la session qui reprendra.** Ne pas repartir de cette page.
 Repartir des sources, qui sont déjà dans `_sources/` (une trentaine, construites
