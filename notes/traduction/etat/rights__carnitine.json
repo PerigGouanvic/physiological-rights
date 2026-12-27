@@ -2,7 +2,7 @@
  "valide": "2026-12-27",
  "en": {
   "fichier": "_rights/carnitine.md",
-  "blob": "25ba5329bd874fe8ab5d255997647b79b483d941",
+  "blob": "e218ecc1b07416e92d7301edf426bf0c2dabb379",
   "blocs": [
    "39b291704a1a",
    "496f5bd8b62f",
@@ -21,7 +21,7 @@
    "b17fa5739e34",
    "dba2d8edeaeb",
    "4812a74fa74f",
-   "513d411aec6c",
+   "9c563571f49b",
    "3d0bd8aafd22",
    "cb3f91d54eee",
    "a69781223534",
@@ -35,7 +35,7 @@
    "5901e06dccfa",
    "cb3f91d54eee",
    "f28a66aff3a2",
-   "4ec97d3b2cc9",
+   "ba46d9a38a92",
    "94adebfdf305",
    "2d5d560d0981",
    "c548d1969258",
@@ -113,7 +113,7 @@
  },
  "fr": {
   "fichier": "fr/rights/carnitine.md",
-  "blob": "a8d8f1e6ef8073247233437669695f3beeefdff7",
+  "blob": "c1bde975520ca15bc21c0efe714375f4a0991955",
   "blocs": [
    "91a4b3161e10",
    "05e38d1fb888",
@@ -132,7 +132,7 @@
    "335e8816f072",
    "c1f684a87a20",
    "cc0883e8a191",
-   "8b6adce6c69f",
+   "a0787e572c15",
    "7d77f8e4b4b8",
    "cb3f91d54eee",
    "f0998b54d332",
@@ -146,7 +146,7 @@
    "26d3a3f553e4",
    "cb3f91d54eee",
    "f344d59692dd",
-   "814f5b291021",
+   "fc1c922f6938",
    "14604a9f6b9d",
    "e0820505ea52",
    "a82d48a82aea",

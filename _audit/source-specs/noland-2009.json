@@ -1,14 +1,32 @@
 {
  "sid": "noland-2009",
  "short": "Noland et al., 2009",
- "access": "abstract (PubMed)",
+ "access": "full text (PMC, lu en entier)",
  "excerpts": [
   {
    "key": "abstract",
    "where": "Abstract",
-   "anchor": "abstract",
+   "anchor": "carnitine also functions as an acyl group acceptor",
    "marks": [
     "carnitine requirements increase under conditions of sustained metabolic stress"
+   ]
+  },
+  {
+   "key": "models",
+   "where": "Results",
+   "anchor": "Because skeletal muscle sequesters",
+   "marks": [
+    "skeletal muscle sequesters an estimated 95% of whole body carnitine reserves",
+    "including ZDF rats",
+    "carnitine homeostasis is compromised in several rodent models of metabolic dysregulation"
+   ]
+  },
+  {
+   "key": "cofactors",
+   "where": "Discussion",
+   "anchor": "Early studies suggested that carnitine biosynthesis",
+   "marks": [
+    "depletion of essential micronutrients and/or metabolites, such as iron, vitamin C"
    ]
   }
  ]
