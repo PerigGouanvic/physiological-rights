@@ -8,7 +8,9 @@ question **avant** d'écrire, pour qu'aucune étude ne resurgisse à la fin.
 **Point d'entrée.** Cette note est le seul document de travail du chantier.
 Elle rassemble tout ce qui a été lu, avec les chiffres et leurs réserves, et
 sépare ce que les auteurs écrivent de ce qui serait une inférence. Elle ne
-conclut pas : les sections 5 et 6 disent ce qui reste ouvert et ce qui manque.
+conclut pas : les sections 5 et 6 disent ce qui reste ouvert et ce qui manque,
+la section 7 ce que la recherche du 27 au soir a trouvé, et la section 8 ce qui
+est demandé à Perig.
 Pour reprendre dans une session neuve, la lire en entier, puis `_audit/carnitine-a-reprendre.md`
 pour l'état de la fiche dépubliée.
 
@@ -1058,7 +1060,9 @@ Chee 2021) ; le foie des femmes en obésité massive en contient plus
 
 5d. **Ce qui reste entièrement ouvert** : la carnitine d'un muscle **locomoteur**
 chez des personnes en excès de poids. Personne ne l'a mesurée. C'est le trou, et
-il est précis.
+il est précis. — *Corrigé le 27 décembre au soir, voir 7e : Bruls 2019 l'a
+mesurée au vaste latéral chez vingt-trois personnes en surpoids, mais ses deux
+groupes ont le même IMC. Ce qui manque est le groupe mince, pas la mesure.*
 
 5e. **Une intervention humaine a bien touché le muscle.** Op den Kamp-Bruls
 2025 : 3 g/j de L-carnitine à mâcher, 12 semaines, **sans aucune charge
@@ -1086,6 +1090,10 @@ maximum, et ses auteurs le disent trop court) ; doser la carnitine d'un tissu
 humain après une intervention quelconque, depuis Harper 1995.
 
 ## 6. À obtenir ou à lire
+
+**Mise à jour du 27 décembre au soir** : la section 7 répond, point par point, à ce
+qui est demandé ici ; la liste des documents à obtenir est reprise, complétée et
+classée en section 8.
 
 **Obtenus et lus en entier** : Harper 1995, Cederblad 1974, Cederblad 1977,
 de Sousa 1988, Noland 2009, Stephens 2006 et 2007, Wall 2011, Stephens 2013,
@@ -1136,3 +1144,336 @@ Nottingham, East Carolina).
 6e. **Vérification à faire sur les études humaines à carnitine musculaire
 élevée** : aucune ne corrige la composition en fibres, que de Sousa désigne
 lui-même comme l'explication la plus probable de son propre résultat (4az).
+
+## 7. Recherche du 27 décembre au soir : réponses à la section 6
+
+7a. **Ce qui a été fait, et comment.** Interrogations de PubMed (API eutils),
+d'Europe PMC, d'OpenAlex, de Crossref et du registre clinicaltrials.gov, en
+cherchant par **tissu**, par **auteur** et par **modèle de déplétion** plutôt
+que par maladie — la leçon du point 1c. Les textes intégraux de Mancilla 2023,
+Klepochová 2020, Baker 2015 et Bruls 2019 ont été récupérés et lus ici. **Tout
+le reste de cette section est lu au résumé**, et dit quand il ne l'est pas.
+
+7b. **6d, première moitié : toujours aucune étude de charge en carnitine chez
+des personnes en excès de poids.** Cherché le 27 décembre 2026 dans PubMed
+(carnitine croisée avec obèse, surpoids, biopsie musculaire, contenu en
+carnitine ; puis carnitine en titre avec essai et muscle, 2013-2026) et dans
+clinicaltrials.gov (intervention « carnitine », condition « obesity OR
+diabetes », soixante enregistrements parcourus) : rien. L'appel des auteurs de
+Stephens 2013 (4ak) est resté sans réponse pendant treize ans. Ce n'est pas
+« cela n'existe pas » : c'est « non trouvé par ces chemins, à cette date ».
+
+7c. **Deux essais de charge négatifs qui n'étaient pas au dossier.** La fiche ne
+connaissait qu'un échec (Wall à 12 semaines) ; il y en a trois.
+- *Wächter 2002*, Clin Chim Acta, `10.1016/s0009-8981(01)00804-x` — huit hommes
+  sains, **2 × 2 g de L-carnitine par jour pendant trois mois**, biopsies avant,
+  juste après, et deux mois après. Carnitine musculaire totale 4,10 ± 0,82 →
+  4,79 ± 1,19 → 4,19 ± 0,61 µmol/g de poids **humide** : aucune différence
+  significative. Ni VO2max, ni composition en fibres, ni citrate synthase ne
+  bougent. Conclusion des auteurs : un bénéfice éventuel sur la performance
+  « ne peut pas s'expliquer par une augmentation des réserves musculaires ».
+- *Samborowska 2023*, Ann Nutr Metab, `10.1159/000529333` — quatorze sujets
+  actifs, **24 semaines**, 1 g de L-carnitine L-tartrate plus 3 g de leucine par
+  jour contre 4 g de leucine seule. Le plasma monte (p = 0,003 et 0,010), **le
+  muscle ne bouge pas**, ni la masse ni la force. Le pari de l'étude était
+  d'obtenir l'insuline par la leucine au lieu des glucides ; il échoue.
+- *Shannon 2018*, Scand J Med Sci Sports, `10.1111/sms.12885` — 3 g de carnitine
+  avec 80 g de glucides deux fois par jour, 24 semaines, pendant un entraînement
+  fractionné : la carnitine libre musculaire est bien **30 % plus haute** au
+  repos, mais l'entraînement ne s'en trouve pas mieux adapté.
+
+7d. **Le décompte des essais de charge, à ce jour.** Réussites : Stephens 2013
+(+21 %, six sujets, 160 g de glucides par jour, 12 semaines), Wall 2011 à 24
+semaines (+21 %, sept sujets, même protocole), Chee 2021 (+20 %, sept sujets,
+personnes âgées, une boisson par jour), Shannon 2018 (+30 % de carnitine libre).
+Échecs : Wall 2011 à 12 semaines, Wächter 2002 (4 g/j, sans glucides),
+Samborowska 2023 (1 g, avec leucine). **Charger le muscle humain réussit avec
+beaucoup de glucides et échoue sans** — ce qui soutient la thèse insulinique.
+Mais aucun de ces essais ne porte sur des personnes en excès de poids, et
+l'essai de 2025 obtient un effet sans aucune charge glucidique (4g). Les deux
+énoncés ne tiennent ensemble que si ce qui change sans glucides est le **flux**
+et non le **pool** ; c'est une hypothèse à écrire comme telle.
+
+7e. **6d, seconde moitié, et correction du point 5d : la carnitine d'un muscle
+locomoteur de personnes en excès de poids a bien été mesurée.** Bruls 2019,
+déjà au dossier, relu ici sur ce point (texte intégral, PMC6945245) : biopsie du
+**vaste latéral** par technique de Bergström chez **douze personnes à tolérance
+normale au glucose et onze à tolérance altérée**, IMC 28,9 ± 0,7 et 29,7 ± 0,5,
+masse grasse 26,8 et 27,0 kg, profil complet d'acylcarnitines du muscle. Texte :
+« concentrations of free carnitine (C0), acetylcarnitine (C2) and other
+short-chain acylcarnitine species were **similar in muscle biopsies from NGT and
+IGT subjects** » (C0 : p = 0,416 ; C2 : p = 0,535). **Ce qui manque n'est donc
+plus la mesure, c'est le groupe mince** : les deux groupes de Bruls ont le même
+IMC et la même masse grasse. La comparaison excès de poids contre minceur, dans
+un muscle locomoteur, reste à faire. Le trou se rétrécit et se déplace.
+
+7f. **Depuis 2014, ce qu'on mesure chez l'obèse et le diabétique, c'est
+l'acétylcarnitine, in vivo, sans biopsie.** Trois pièces, toutes humaines.
+- *Lindeboom 2014*, J Clin Invest 124(11):4915-4925, `10.1172/JCI74830` — mise
+  au point de la spectroscopie du proton à temps d'écho long sur un appareil
+  clinique à 3 T, appliquée à **des athlètes d'endurance, des sédentaires
+  minces, des sédentaires obèses et des diabétiques de type 2**. L'acétyl-
+  carnitine musculaire se distribue à l'inverse de la sensibilité à l'insuline :
+  la plus haute chez les athlètes, la plus basse chez les diabétiques. Lu au
+  résumé ; **le texte intégral n'est pas accessible depuis le conteneur**
+  (Europe PMC répond 500, PMC oppose un test anti-robot).
+- *Klepochová 2020*, Obesity, `10.1002/oby.22846` (PMC7497241), **texte intégral
+  lu** — 35 personnes en trois groupes selon la tolérance au glucose, deux
+  muscles mesurés chez chacune. Acétylcarnitine **abaissée dans le soléaire** des
+  diabétiques ; lipides intramyocellulaires **augmentés dans le jambier
+  antérieur** ; corrélation négative entre HbA1c et acétylcarnitine des deux
+  muscles. Les auteurs attribuent l'écart entre muscles à leur composition en
+  fibres. Troisième avertissement, après Cederblad 1977 (3q) et de Sousa 1988
+  (4az), que **le muscle prélevé décide du chiffre**.
+- *Mancilla 2023*, JCI Insight 8(2):e163855, `10.1172/jci.insight.163855`
+  (PMC9870054), **texte intégral lu** — quatre groupes : diabétiques de type 2,
+  personnes obèses normoglycémiques, minces non entraînés, minces entraînés ;
+  puis une seconde cohorte de jeunes, d'âgés et d'âgés entraînés. Leur résultat
+  propre : la cinétique de la phosphocréatine au début de l'effort (« inertie
+  mitochondriale ») est plus lente chez les métaboliquement atteints et chez les
+  âgés, **indépendamment de la capacité oxydative du muscle**, et elle corrèle à
+  une activité CrAT basse (n = 31, r = −0,56, p = 0,001) et à une acétylcarnitine
+  basse (n = 35, r = −0,47).
+
+7g. **Ce que cela fait à la section 4, et la réserve à tenir.** Mancilla écrit de
+ses propres travaux antérieurs : « we previously reported that **CrAT protein
+activity and acetylcarnitine content in human skeletal muscle were significantly
+lower in patients with T2DM and individuals with obesity as compared with
+endurance-trained people** », en renvoyant à Lindeboom 2014 (sa référence 9,
+vérifiée dans sa bibliographie). Si c'est exact, le mécanisme de Seiler 2014 —
+l'enzyme inhibée plutôt que le stock manquant (4a, 4b) — n'est plus seulement du
+rongeur et du myocyte en culture : **l'activité de la CrAT aurait été mesurée
+dans le muscle d'humains obèses et diabétiques, et elle y est basse.** Mais le
+résumé de Lindeboom ne mentionne que la spectroscopie, pas de dosage
+enzymatique. Deux possibilités : son texte intégral contient un volet biopsie,
+ou l'attribution de Mancilla est approximative. **Ne rien écrire là-dessus avant
+d'avoir lu Lindeboom 2014 en entier** (demande 1 de la section 8).
+
+7h. **6a0 : il existe d'autres modèles de déplétion humaine que le pivalate, et
+ils sont mesurés au tissu.**
+- *Dialyse.* **Evans 2004**, Kidney Int, `10.1111/j.1523-1755.2004.00916.x` —
+  21 patients suivis dès le début de l'hémodialyse, muscle prélevé chez cinq
+  d'entre eux à 0, 6 et 12 mois, plus 20 patients dialysés depuis 5,1 ans en
+  moyenne. Carnitine plasmatique 50,6 ± 20,0 µmol/L avant la dialyse,
+  29,7 ± 10,5 à douze mois, 22,0 ± 5,4 au-delà ; relation inverse entre
+  ancienneté de la dialyse et carnitine **musculaire** ; l'essentiel de la chute
+  plasmatique se fait dans les premiers mois, **alors que le muscle continue de
+  baisser après douze mois**. **Debska-Slizien 2007**, J Ren Nutr,
+  `10.1053/j.jrn.2007.05.002` — 37 puis 28 patients, deux muscles
+  (brachio-radial, grand droit de l'abdomen), avec témoins : carnitine
+  musculaire libre abaissée, corrélée négativement à la durée de dialyse,
+  **aucune corrélation entre muscle et sérum**, et brachio-radial
+  significativement plus riche que grand droit **chez les patients comme chez
+  les témoins**.
+- *Valproate.* **Anil 2009**, J Child Neurol, `10.1177/0883073808321060` —
+  50 enfants épileptiques sous valproate seul, sans autre anomalie, contre 30
+  témoins sains : carnitine musculaire totale **12,1 ± 1,8 contre 45,3 ± 5,9
+  µmol/g de protéine non collagénique**, libre 5,6 ± 1,6 contre 39,3 ± 6,0.
+  **Réserve lourde : la valeur témoin est hors de tout ce que le dossier
+  contient** — médiane 20,7 chez Cederblad 1977, 18,3 chez les témoins de
+  Harper, 17,0 chez Abrahamsson, dans la même unité. Deux fois et demie.
+  N'en reprendre aucun chiffre avant le texte intégral. **Shapira 1991**,
+  J Pediatr, `10.1016/s0022-3476(05)83396-7`, va dans le même sens ; pas de
+  résumé déposé.
+- *La borne du modèle, chez le rat.* **Nelson, Krasin et Sheard 2001**,
+  J Nutr Biochem, `10.1016/s0955-2863(00)00160-1` — le pivalate alimentaire
+  abaisse la carnitine de tous les tissus **sans produire les signes classiques
+  de la carence** (oxydation des acides gras et cétogenèse conservées), et au-delà
+  de 0,3 % du régime on n'abaisse plus rien. À garder contre une lecture trop
+  simple du modèle pivalate.
+
+7i. **Un contre-exemple direct à « maigrir consomme la pelle » (2k de l'audit).**
+**Sandstedt 1986**, Clin Nutr, `10.1016/0261-5614(86)90031-2` — huit patientes
+en anorexie mentale ayant perdu **32,4 ± 1,8 %** de leur poids et six opérés
+digestifs en ayant perdu 15,2 ± 2,7 %, fonctions rénale et hépatique normales.
+Carnitine musculaire à l'admission : 20,8 ± 5,0 et 16,9 ± 4,0 µmol/g de poids
+sec, c'est-à-dire **les valeurs des sujets sains**, et inchangée après deux à
+cinq semaines de nutrition parentérale. Une perte de poids massive et prolongée
+ne vide donc pas le muscle de sa carnitine.
+
+7j. **L'apport alimentaire fait le plasma, pas le muscle.** **Lennon 1986**,
+Am J Clin Nutr, `10.1093/ajcn/43.2.234` — 14 hommes et 14 femmes, rappel
+alimentaire de 24 heures, biopsie du vaste latéral : aucune relation entre
+l'apport en carnitine (ni en protéines) et la carnitine **musculaire** ;
+relation significative entre l'apport et la carnitine **plasmatique** (r = 0,50,
+p < 0,01). Converge avec Blancquaert 2018 (4bn). **Cederblad 1976**, « Plasma
+carnitine and body composition », Clin Chim Acta, `10.1016/0009-8981(76)90261-8`
+— 16 hommes (57,3 ± 12,8 µmol/L) et 45 femmes (46,5 ± 12,4), écart significatif
+entre sexes, relation positive avec l'âge, et **aucune relation entre la
+carnitine plasmatique et les variables de composition corporelle**, masse
+cellulaire comprise.
+
+7k. **L'âge : trois séries sur quatre ne trouvent rien, et celle qui trouve est
+la seule qui n'a pas été lue.** **Starling 1995**, Eur J Appl Physiol,
+`10.1007/BF00854971` — 31 hommes de 27 ± 5 ans et 27 de 49 ± 8 ans, biopsie du
+gastrocnémien latéral ou du vaste latéral : carnitine libre 21,6 contre 20,3 et
+totale 26,4 contre 26,1 µmol/g sec, **aucune différence**. Deux résultats de cet
+article servent ailleurs : **aucune corrélation entre la carnitine musculaire
+totale et le pourcentage de fibres de type I** (r = −0,16), ni avec la citrate
+synthase (r = −0,36) ou la succinate déshydrogénase (r = −0,26) ; et relation
+faible, négative et non significative entre sérum et muscle (r = −0,44).
+Cederblad 1974 et 1977 ne trouvent pas non plus d'effet de l'âge (4av, 3t).
+Reste **Costell 1989** (`10.1016/0006-291X(89)91360-0`), qui annonce « a drastic
+reduction » et « a strong reverse correlation » sans donner, dans son résumé, ni
+effectif, ni âges, ni valeurs. C'est la pièce isolée du dossier, et elle est
+demandée depuis le début (3f de l'audit).
+
+7l. **Le point 6e se complique au lieu de se résoudre.** De Sousa explique sa
+carnitine musculaire doublée par un enrichissement en fibres de type I (4az).
+Starling 1995 ne trouve aucune corrélation entre le pourcentage de fibres de
+type I et la carnitine musculaire chez 28 hommes. Klepochová 2020 attribue aux
+fibres l'écart d'acétylcarnitine entre soléaire et jambier antérieur. La pièce
+qui trancherait est **Constantin-Teodosiu 1996**, « Carnitine metabolism in
+human muscle fiber types during submaximal dynamic exercise »,
+`10.1152/jappl.1996.80.3.1061` — jamais lue.
+
+7m. **L'apport de référence : le NIH reste inaccessible, et une autre source
+institutionnelle dit déjà beaucoup.** Trois adresses de l'Office of Dietary
+Supplements refusées depuis le conteneur (403), et l'archive du web ne répond
+pas. La page carnitine du **Linus Pauling Institute**, relue aujourd'hui, ne
+donne aucun apport de référence et écrit : « **At present, there is no test that
+assesses functional carnitine deficiency in humans** » ; et, sur l'urine : « The
+rate of carnitine excretion is not a useful indicator of carnitine status
+because it can vary with dietary carnitine intake and other physiologic
+parameters. » Elle donne aussi la biosynthèse estimée chez les végétariens
+stricts, **1,2 µmol/kg/j**, et des seuils d'anormalité (carnitine libre
+plasmatique ≤ 20 µmol/L, rapport acylcarnitine/carnitine libre ≥ 0,4). La page
+attribue les deux citations à sa référence 6, non identifiée ici. Reste à savoir
+si le NIH écrit explicitement qu'aucun apport de référence n'existe.
+
+7n. **Trois articles de 1997 trouvés par Crossref et invisibles dans PubMed.**
+Le *Journal of Nutritional Biochemistry* n'y est pas indexé pour ces années : les
+recherches par auteur ne rendaient donc rien, et le point 6a paraissait
+introuvable.
+- **Rein, Krasin et Sheard 1997**, 8:68-73, `10.1016/s0955-2863(96)00175-1` — la
+  référence demandée en 6a existe bien. Jamais lue.
+- **Jacob et Pianalto 1997**, 8:265-269, `10.1016/s0955-2863(97)89663-5`,
+  « Urinary carnitine excretion increases during experimental vitamin C
+  depletion of healthy men ». **Une déplétion expérimentale en vitamine C chez
+  des hommes sains, avec mesure de la carnitine urinaire.** Le dossier discute le
+  rôle de la vitamine C depuis le début (2p de l'audit : Rebouche 1995 tranche
+  pour le rein, Noland 2009 compte toujours l'ascorbate parmi les cofacteurs)
+  sans aucune donnée humaine expérimentale. En voici une. Jamais lue.
+- **Melegh et al. 1997**, 8:147-151, `10.1016/s0955-2863(97)00013-2`, « No
+  replenishment of carnitine from trimethyllysine during pivalate-induced
+  carnitine loss in humans » — complète la série pivalate et l'affirmation
+  d'Abrahamsson sur l'absence de compensation par la synthèse (4bk1, 4bk2).
+
+7o. **Deux pièces mineures, pour mémoire.** **Hoppel 1980**,
+`10.1152/ajpendo.1980.238.5.E409` — carnitine chez des sujets de poids normal et
+des obèses à jeun : plasma et urine seulement, aucun tissu ; les obèses
+développent la cétose plus lentement mais varient dans le même sens.
+**Baker 2015**, Obesity, `10.1002/oby.21046` (texte intégral lu) — métabolomique
+du muscle chez des minces et des obèses avant et après cinq jours de régime
+riche en graisses : les acylcarnitines **moyennes** du muscle montent chez les
+obèses et baissent chez les minces, ce que les auteurs lisent comme une limite
+de la bêta-oxydation. Ce n'est pas une mesure du pool de carnitine.
+
+7p. **Ce qui a été cherché le 27 décembre et n'a rien donné** : une mesure de
+carnitine hépatique humaine dans la stéatose non alcoolique ; un essai de charge
+chez des personnes obèses ; une mesure d'insuline postprandiale mise en regard
+d'une carnitine musculaire (3p). Pour les trois, « non trouvé », pas
+« n'existe pas ».
+
+## 8. Documents demandés à Perig le 27 décembre au soir
+
+Par ordre de ce qu'ils décident. Les six premiers sont ceux qui bloquent une
+affirmation ; les suivants referment des réserves déjà écrites.
+
+8a. **Lindeboom 2014**, J Clin Invest — en libre accès, mais ni Europe PMC ni
+PMC ne le servent depuis ce conteneur. Décide le point 7g : y a-t-il un dosage
+de l'activité CrAT sur biopsie, et des valeurs par groupe (athlètes, minces,
+obèses, diabétiques) ?
+```
+10.1172/JCI74830
+```
+8b. **Costell 1989** — la seule étude humaine qui trouve une chute de la
+carnitine musculaire avec l'âge, contre trois qui ne trouvent rien (7k).
+```
+10.1016/0006-291X(89)91360-0
+```
+8c. **Jacob et Pianalto 1997** — déplétion expérimentale en vitamine C chez des
+hommes sains, carnitine urinaire (7n).
+```
+10.1016/s0955-2863(97)89663-5
+```
+8d. **Cederblad 1976** — l'appui humain direct du couplage carnitine-oxydation
+des acides gras longs (2b), porté par la page et lu au seul résumé.
+```
+10.3109/00365517609054477
+```
+8e. **Abrahamsson 1996** — les 54 jours, et l'écart de valeurs à élucider : 10
+contre 17,0 µmol/g de protéine dans le même laboratoire (4bp).
+```
+10.1016/s0026-0495(96)90179-1
+```
+8f. **Constantin-Teodosiu 1996** — la carnitine par type de fibre chez l'humain ;
+tranche l'objection de de Sousa (6e, 7l).
+```
+10.1152/jappl.1996.80.3.1061
+```
+8g. **Rein, Krasin et Sheard 1997** — la choline charge le foie du rat et vide
+son plasma et son rein (6a, 7n).
+```
+10.1016/s0955-2863(96)00175-1
+```
+8h. **Anil 2009** — vérifier la valeur témoin de 45,3 µmol/g de protéine, hors
+norme (7h).
+```
+10.1177/0883073808321060
+```
+8i. **Abrahamsson 1994** — les 12 jours, le foie qui flanche avant le muscle
+(4bl, 4bm).
+```
+10.1006/bmmb.1994.1028
+```
+8j. **Brass 2002** — la stœchiométrie du pivalate et ses réserves (6a0).
+```
+10.1124/pr.54.4.589
+```
+8k. **Evans 2004** — valeurs musculaires au fil de la dialyse (7h).
+```
+10.1111/j.1523-1755.2004.00916.x
+```
+8l. **Debska-Slizien 2007** — deux muscles chez les mêmes personnes (7h).
+```
+10.1053/j.jrn.2007.05.002
+```
+8m. **Sandstedt 1986** — perte de poids de 32 % et muscle normal (7i).
+```
+10.1016/0261-5614(86)90031-2
+```
+8n. **Wächter 2002** — essai de charge négatif, trois mois (7c).
+```
+10.1016/s0009-8981(01)00804-x
+```
+8o. **Samborowska 2023** — essai de charge négatif, 24 semaines (7c).
+```
+10.1159/000529333
+```
+8p. **Melegh 1997** — pas de reconstitution par la triméthyllysine (7n).
+```
+10.1016/s0955-2863(97)00013-2
+```
+8q. **Lennon 1986** — apport alimentaire contre carnitine musculaire (7j).
+```
+10.1093/ajcn/43.2.234
+```
+8r. **Harper 1993** — les valeurs de référence du laboratoire de Harper 1995,
+sans DOI ; identifiant PubMed.
+```
+PMID 8472351
+```
+8s. **Toujours demandés, inchangés depuis la section 6** : Pooyandjoo 2016
+(`10.1111/obr.12436`), Talenezhad 2020 (`10.1016/j.clnesp.2020.03.008`),
+Davis 1990 (`10.1080/07315724.1990.10720378`), Sachan 2000
+(`10.1016/S0955-2863(00)00119-4`) et Sachan 2005
+(`10.1080/07315724.2005.10719462`).
+
+8t. **La fiche carnitine du NIH** (Office of Dietary Supplements, version pour
+professionnels) : refusée depuis le conteneur, trois adresses essayées. La
+question est précise : la page dit-elle qu'aucun apport de référence n'existe
+pour la carnitine ?
+```
+https://ods.od.nih.gov/factsheets/Carnitine-HealthProfessional/
+```
