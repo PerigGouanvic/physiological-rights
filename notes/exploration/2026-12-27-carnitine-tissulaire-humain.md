@@ -5,6 +5,13 @@ Harper 1995 était apparu en fin de rédaction, après que la fiche carnitine eu
 été écrite et publiée sur une prémisse inverse. Le but ici est d'épuiser la
 question **avant** d'écrire, pour qu'aucune étude ne resurgisse à la fin.
 
+**Point d'entrée.** Cette note est le seul document de travail du chantier.
+Elle rassemble tout ce qui a été lu, avec les chiffres et leurs réserves, et
+sépare ce que les auteurs écrivent de ce qui serait une inférence. Elle ne
+conclut pas : les sections 5 et 6 disent ce qui reste ouvert et ce qui manque.
+Pour reprendre dans une session neuve, la lire en entier, puis `_audit/carnitine-a-reprendre.md`
+pour l'état de la fiche dépubliée.
+
 **La question.** Que sait-on, par mesure directe dans le tissu humain, de la
 carnitine du muscle et du foie dans l'obésité, le diabète et le vieillissement ?
 
@@ -311,6 +318,203 @@ choline. Le statut ménopausique n'est pas rapporté dans Harper.
 tissulaire chez les mêmes humains. C'est la question que ce chantier posait au
 départ, et elle n'a jamais été posée dans la littérature.
 
+## 4quater. Le programme de Knoxville (1995-2003), lu en entier
+
+Toute la littérature sur l'interaction choline-carnitine vient d'une seule
+équipe : Sachan, Department of Nutrition, University of Tennessee à Knoxville.
+Quatre articles de 1995 à 2003. Rien après. Les quatre ont été lus en entier
+ici le 27 décembre, à partir des PDF fournis par Perig.
+
+4o. **Dodson et Sachan 1996**, Am J Clin Nutr 63:904-910. Deux expériences chez
+des adultes libres de 23 à 52 ans, recrutés dans le corps enseignant et les
+étudiants de deuxième cycle. Expérience 1 : 10 témoins et 20 supplémentés,
+autant d'hommes que de femmes, recevant 13,5 mmol de choline (environ 1,4 g)
+plus 1,4 mmol de pantothénate par jour. Résultat : déclin significatif de
+l'excrétion urinaire de carnitine et de la clairance rénale, la carnitine non
+estérifiée baissant le plus, de 84 %. Et, dans la même expérience, la carnitine
+non estérifiée et totale **du sérum baissent significativement**. Aucun
+changement des lipides sériques. Expérience 2 : 0,20 mmol/kg de choline ou
+0,02 mmol/kg de pantothénate. La choline, et non le pantothénate, fait baisser
+l'excrétion urinaire, la clairance rénale et la clairance fractionnelle de la
+carnitine non estérifiée.
+
+4p. **Contradiction interne à signaler, non tranchée.** L'expérience 1 trouve le
+sérum en baisse significative, et la conclusion de l'article énonce que « la
+choline supplémentaire a maintenu les concentrations sériques de carnitine en
+conservant la carnitine urinaire ». Les deux phrases sont dans le même résumé.
+La différence tient peut-être au pantothénate, présent dans l'expérience 1 et
+isolé dans l'expérience 2, mais l'article ne le formule pas ainsi.
+
+4q. **Daily et Sachan 1995**, J Nutr 125:1938-1944. Trois espèces dans un seul
+article.
+- *Humain* : 6 étudiantes supplémentées, 8 témoins, 19 à 35 ans, 63,3 ± 4,0 kg,
+  5 jours, 20 mg de choline par kilo sous forme de chlorure de choline
+  (comprimés de 300 mg), soit environ 1,5 fois l'apport alimentaire américain
+  typique. Excrétion urinaire de carnitine à **27 % de celle des témoins**.
+  Plasma non significativement différent.
+- *Rat Sprague-Dawley* : 2,5 g de choline par kilo de régime, 20 jours.
+  **Aucun effet**, ni urinaire ni plasmatique. Les auteurs l'attribuent à une
+  activité choline oxydase environ trois fois celle de l'humain.
+- *Cochon d'Inde Hartley* : 3 g/kg de régime, 5 à 10 jours. Excrétion urinaire
+  plus basse, carnitine plasmatique totale **plus haute** (54,4 contre 74,0
+  µmol/L), et carnitine du **gastrocnémien** significativement plus haute. Cœur,
+  cerveau, rein et foie ne montent pas significativement.
+
+4r. **Le calcul des auteurs, qui n'est dans aucun résumé.** En supposant que tout
+le muscle ait augmenté comme le gastrocnémien et que le muscle représente 40 %
+du poids, l'augmentation du pool musculaire serait de 37,5 µmol. Or la
+conservation urinaire sur les dix jours ne représente que 13 µmol en moyenne,
+soit un tiers. L'absorption alimentaire est exclue : le régime du cochon d'Inde
+ne contient pas de carnitine détectable par leur dosage. Les auteurs écrivent
+qu'une **augmentation de la biosynthèse** serait « une explication logique »
+pour la plus grande partie du reste.
+
+4s. **Tension avec Carter 1978, à ne pas effacer.** Carter conclut à un transport
+et une captation accrus, non à une synthèse. Daily conclut qu'il faut une
+synthèse accrue en plus de la conservation. Les deux portent sur des espèces
+différentes (rat carencé contre cochon d'Inde supplémenté) et sur des organes
+différents (foie contre muscle).
+
+4t. **Daily, Hongu, Mynatt et Sachan 1998**, J Nutr Biochem 9:464-470. Vingt
+cochons d'Inde mâles Hartley, 514 ± 14 g au départ, 9,7 ± 1,2 semaines, traités
+par paires appariées. Régime commercial à 1,85 g de choline par kilo, contre le
+même régime additionné de 3 g (4,85 g au total), en libre accès.
+- *Composition corporelle, en pourcentage de masse* : graisse 26,34 ± 1,47
+  contre 20,66 ± 1,57, p = 0,006 ; protéine 16,17 ± 0,68 contre 18,76 ± 1,19,
+  p = 0,03 ; cendres 3,86 ± 0,08 contre 4,62 ± 0,22, p = 0,002 ; humidité non
+  significative.
+- *Carnitine musculaire totale* : 722,6 ± 54,9 contre 894,1 ± 90,7, significatif.
+- *Carnitine plasmatique totale*, animaux nourris : 41,6 ± 3,9 contre 41,3 ± 5,1,
+  non significatif.
+- *Quotient respiratoire* : aucune différence entre groupes, au repos, à
+  l'exercice sur tapis ni après huit heures de jeûne.
+- *Poids* : « aucun effet significatif de la supplémentation en choline sur la
+  prise alimentaire ou le poids pendant les périodes d'étude ».
+
+4u. **Ce que Daily 1998 ne publie pas.** Aucun poids absolu en dehors de celui du
+départ (514 g, valeur unique pour les vingt animaux avant répartition), et
+aucune masse absolue de graisse, de protéine ou de cendres. Le tableau 4 ne
+contient que des pourcentages de masse corporelle. L'affirmation des auteurs
+d'une « accrétion sélective d'azote et déplétion de graisse » repose donc sur un
+poids vif qu'ils disent inchangé sans le chiffrer. Sans les grammes, un
+pourcentage de protéine plus élevé est aussi compatible avec une simple baisse
+du terme « graisse » au dénominateur.
+
+4v. **L'hypothèse des auteurs** pour réconcilier graisse en baisse et quotient
+respiratoire stable : les acétates issus de la bêta-oxydation sont transférés à
+la carnitine au lieu d'être oxydés en gaz carbonique.
+
+4w. **Hongu et Sachan 2003**, J Nutr 133:84-89. Dix-neuf femmes saines, 18 à 54
+ans, IMC 18,9 à 35,9, masse grasse 17,9 à 37,8 %. Randomisé, contrôlé par
+placebo (acide citrique, 1 g/j), 35 jours. Sept au placebo ; six reçoivent la
+choline seule en semaine 1 puis choline plus carnitine en semaines 2 et 3 ; six
+reçoivent la carnitine seule en semaine 1 puis les deux. Semaine 3 : exercice
+pour les trois groupes. Semaines 4 et 5 : arrêt complet.
+- *Doses* : bitartrate de choline apportant 0,94 g de choline par jour
+  (7,8 mmol) ; L-carnitine L-tartrate apportant 0,68 g de carnitine par jour
+  (4,2 mmol). Dissous dans l'eau distillée, pris avec les repas. Les auteurs
+  précisent que ce sont **la moitié aux deux tiers** des doses de leur étude
+  humaine antérieure, pour limiter l'haleine de poisson et préserver l'observance.
+- *Exercice* : plus de 20 minutes d'aérobie (marche, course, escaliers), 3 à 5
+  jours par semaine, en plus de l'activité habituelle, avec podomètre Yamax en
+  semaines 2 et 3. « Aucune tentative de mesurer l'intensité. »
+- *Carnitine sérique totale* (µmol/L), aux jours 0 / 7 / 14 / 21 / 35 :
+  placebo 37,2 / 35,9 / 39,6 / 39,2 / 37,6 ; groupe choline d'abord
+  40,3 / 33,3 / 44,1 / 48,6 / 43,2 ; groupe carnitine d'abord
+  44,6 / 56,9 / 43,9 / 56,4 / 47,4.
+- *Excrétion urinaire de carnitine totale* (µmol/j), mêmes jours :
+  placebo 142,1 / 132,5 / 144,3 / 66,2 / 55,9 ; groupe choline d'abord
+  100,6 / 53,1 / 195,1 / 170,6 / 200,7.
+- *Masse grasse* : les auteurs écrivent qu'elle est « inchangée dans ce court
+  essai » et que la portée pratique des perturbations biochimiques « reste à
+  établir par une étude à plus long terme ». Baisses de 0,7 et 1,3 point par pli
+  cutané dans les deux groupes supplémentés, rien au placebo.
+- *Poids* : baisse de 0,6 à 1,2 kg dans **les trois groupes**, entre les jours 21
+  et 35.
+- *Leptine* : baisse de 53, 52 et 59 % après la période d'exercice, dans les
+  trois groupes.
+- *Biais d'activité signalé par les auteurs* : les groupes supplémentés ont
+  augmenté leurs pas de 55 à 120 %. Le groupe carnitine partait sous 5 000 pas
+  par jour, soit 51 à 53 % de moins que les deux autres.
+
+4x. **L'explication des auteurs** pour le plasma qui ne monte pas malgré la
+conservation urinaire : « un déplacement significatif de la carnitine **vers les
+tissus** » chez les animaux supplémentés en choline, d'où ils jugent raisonnable
+d'attendre le même partage préférentiel chez l'humain. **Aucun tissu humain
+n'est mesuré dans cet essai.**
+
+4y. **Les doses humaines du programme sont toutes voisines de 1,4 g de choline
+par jour** : 20 mg/kg chez Daily 1995 et dans l'expérience 2 de Dodson,
+13,5 mmol dans l'expérience 1 de Dodson, et 0,94 g chez Hongu, délibérément
+abaissée.
+
+## 4quinquies. Ce que les essais humains mesurent de la masse grasse
+
+4z. **Askarpour 2020**, `10.1016/j.phrs.2019.104554`, 43 essais randomisés :
+masse grasse −1,158 kg (IC 95 % : −1,763 à −0,554), I² = 15,5 % ; pourcentage de
+masse grasse −0,874 % (IC : −1,890 à +0,142), I² = 98,2 % ; tour de taille non
+significatif ; poids −1,129 kg. L'analyse de sous-groupes limite l'effet aux
+personnes en surpoids et en obésité. Lu au résumé.
+
+4aa. **Pooyandjoo 2016**, `10.1111/obr.12436`, 9 essais, n = 911 : poids
+−1,33 kg, IMC −0,47 kg/m². La méta-régression montre que l'ampleur de la perte
+« diminue significativement avec la durée de la consommation », p = 0,002. Lu au
+résumé.
+
+4ab. **Aucun de ces essais n'administre de choline**, aucun n'emploie le
+protocole de charge glucidique de Stephens, et aucun ne mesure de tissu.
+
+4ac. Les essais individuels à mesure soignée ne trouvent pas de changement de
+composition : Chee 2021 (masse grasse inchangée malgré +20 % d'oxydation des
+graisses), Op den Kamp-Bruls 2025 (37,20 → 36,88 %, p = 0,517), Hongu 2003
+(inchangée, selon les auteurs eux-mêmes).
+
+## 4sexies. L'ordre de grandeur du carbone
+
+4ad. **Meerman et Brown 2014**, BMJ, `10.1136/bmj.g7257` : sur 10 kg de graisse
+oxydée, 8,4 kg sortiraient en gaz carbonique par les poumons et 1,6 kg en eau.
+**Non lu** — trouvé par recherche, à vérifier à la source avant tout usage.
+
+4ae. **Calcul fait ici le 27 décembre, à refaire avant usage.** Un
+triacylglycérol moyen (C55H104O6, masse molaire 861) est à environ 77 % de
+carbone en masse ; un kilo de graisse correspond donc à environ 770 g de
+carbone. Les excrétions urinaires mesurées par Hongu sont de 50 à 200 µmol/j
+toutes fractions confondues. En supposant, en borne haute très généreuse, que
+200 µmol/j sortent entièrement sous forme d'acylcarnitine à seize carbones, cela
+donne 3,2 mmol de carbone, soit environ **38 mg par jour** — deux à trois ordres
+de grandeur sous ce qu'exigerait une perte de graisse mesurable.
+
+4af. **Conséquence pour l'hypothèse de Daily 1998** (point 4v) : le transfert
+d'acétates à la carnitine peut expliquer l'absence de changement du quotient
+respiratoire seulement si ces acétates restent dans le corps ou sont oxydés
+ailleurs. L'excrétion urinaire d'acylcarnitines ne peut pas évacuer la masse de
+carbone correspondant à la graisse perdue. **Point non résolu par la littérature
+lue ici.** Trois issues restent ouvertes et ne sont pas départagées : le
+quotient respiratoire n'est pas assez sensible (c'est ce que les auteurs
+avancent) ; la prise alimentaire ou la dépense ont varié sans être détectées ;
+ou la graisse n'a pas baissé en masse absolue (voir 4u).
+
+## 4septies. Ce que la mesure manquante coûterait
+
+4ag. **L'essai de 2025 avait le tissu.** Biopsie du vaste latéral par technique
+de Bergström, sous lidocaïne à 1 % sans épinéphrine, prise au début de chaque
+clamp — donc **avant et après** l'intervention, chez les 32 patients. La
+carnitine n'y a pas été dosée.
+
+4ah. **Tarifs américains 2026, relevés sur des agrégateurs et non sur les
+fichiers CMS, donc à confirmer.** Dosage de carnitine libre et totale,
+CPT 82379 : limite nationale Medicare 16,87 $ US ; un document Medicaid de
+Virginie-Occidentale donne 15,18 $ pour le même code et la même période ; le
+catalogue 2026 du Children's Hospital Colorado facture le même dosage 275 $.
+Biopsie musculaire percutanée à l'aiguille, CPT 20206 : 6,28 RVU totales pour un
+facteur de conversion 2026 de 33,40 $, soit environ 210 $ ; une grille de
+l'Arkansas affiche 439,60 $ sans intitulé de colonne lisible.
+
+4ai. **Ordres de grandeur qui en découlent**, aux mêmes réserves : environ 227 $
+par point de mesure en partant de rien ; environ 14 500 $ pour mesurer avant et
+après chez 32 patients ; environ 1 080 $ pour doser les 64 biopsies déjà
+prélevées et congelées à Maastricht.
+
 ## 5. Ce qu'on peut dire, et ce qu'on ne peut pas
 
 5a. **On ne peut pas dire** que les personnes en excès de poids manquent de
@@ -332,19 +536,63 @@ Chee 2021) ; le foie des femmes en obésité massive en contient plus
 chez des personnes en excès de poids. Personne ne l'a mesurée. C'est le trou, et
 il est précis.
 
+5e. **Une intervention humaine a bien touché le muscle.** Op den Kamp-Bruls
+2025 : 3 g/j de L-carnitine à mâcher, 12 semaines, **sans aucune charge
+glucidique**, et l'acétylcarnitine du vaste latéral monte au repos
+(1,18 ± 0,13 → 1,54 ± 0,17 mmol/kg ww) comme après exercice
+(3,70 ± 0,22 → 4,53 ± 0,30, p < 0,001), avec +31 % de sensibilité périphérique à
+l'insuline et +22 % de suppression hépatique, et une composition corporelle
+inchangée. **Mais l'acétylcarnitine est un métabolite** : sa hausse est
+compatible avec un pool de carnitine accru comme avec un flux accru sur un pool
+identique. Le pool n'est pas mesuré, alors que la biopsie était prise (4ag).
+
+5f. **Le seuil insulinique de Stephens porte sur l'aigu.** Stephens 2006 et 2007
+sont des perfusions de cinq heures sous clamp. Rien dans ces travaux ne porte
+sur un apport oral répété pendant des semaines, et l'essai de 2025 obtient un
+effet musculaire sans charge glucidique sur 12 semaines. Ne pas transporter ce
+seuil tel quel vers les essais chroniques.
+
+5g. **Le seul endroit où carnitine tissulaire accrue et composition corporelle
+modifiée sont observées ensemble est Daily 1998** — cochon d'Inde, choline comme
+agent, et sous la réserve du point 4u.
+
+5h. **Ce qui n'a jamais été fait chez l'humain** : administrer de la choline et
+mesurer la composition corporelle au-delà de trois semaines (Hongu 2003 est le
+maximum, et ses auteurs le disent trop court) ; doser la carnitine d'un tissu
+humain après une intervention quelconque, depuis Harper 1995.
+
 ## 6. À obtenir ou à lire
 
-6a. Cederblad et Lindstedt 1977 — `10.1111/j.0954-6820.1977.tb16832.x` —
-le plus important : 66 témoins, deux muscles, chez des diabétiques.
+**Obtenus et lus en entier depuis** : Harper 1995, Cederblad 1977, Noland 2009,
+Stephens 2006 et 2007, Op den Kamp-Bruls 2025, Hongu 2003, Daily 1995,
+Daily 1998, Dodson 1996.
 
-6b. Cederblad 1974 — `10.1016/0009-8981(74)90270-8` — pas de résumé en ligne.
+6a. **Meerman et Brown 2014** — `10.1136/bmj.g7257` — à lire à la source avant
+tout usage du chiffre des 84 % (voir 4ad).
 
-6c. de Sousa 1988 — `10.1042/cs0750437` — foie et muscle chez des alcooliques.
+6b. **Hongu et Sachan 2000**, J Nutr 130:152-157 — caféine, carnitine et choline
+chez le rat : masse grasse et leptine sériques abaissées. Référence 20 de
+Hongu 2003, jamais lue.
 
-6d. Seiler 2014 — `10.1194/jlr.M043448` — texte intégral sur PMC, à lire ici.
+6c. **Daily, Hongu, Mynatt et Sachan 1998**, J Med Sci 2:59-64 — référence 18 de
+Hongu 2003, « supplemented with carnitine, choline and caffeine regardless of
+exercise ». Revue obscure, à localiser.
 
-6e. Remie 2020 — `10.1093/ajcn/nqaa072` — texte intégral sur PMC, à lire ici.
+6d. **Sachan 2005** — vérifier s'il porte sur les mêmes 19 femmes que Hongu 2003
+ou sur une cohorte distincte.
 
-6f. Vérifier s'il existe une mesure de carnitine du vaste latéral chez des
+6e. Cederblad 1974 — `10.1016/0009-8981(74)90270-8` — pas de résumé en ligne.
+
+6f. de Sousa 1988 — `10.1042/cs0750437` — foie et muscle chez des alcooliques.
+
+6g. Stephens 2013 — `10.1113/jphysiol.2013.255364` — et Wall 2011 —
+`10.1113/jphysiol.2010.201343` — les deux essais de charge de Nottingham, cités
+de seconde main jusqu'ici.
+
+6h. Seiler 2014 — `10.1194/jlr.M043448` — et Remie 2020 —
+`10.1093/ajcn/nqaa072` — textes intégraux sur PMC, lisibles depuis une session
+cloud, toujours pas lus en entier.
+
+6i. Vérifier s'il existe une mesure de carnitine du vaste latéral chez des
 personnes obèses, par une recherche sur les groupes qui biopsient ce muscle
 (Maastricht, Nottingham, East Carolina).
