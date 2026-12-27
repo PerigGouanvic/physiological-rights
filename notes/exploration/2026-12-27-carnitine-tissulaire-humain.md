@@ -2241,3 +2241,70 @@ spectroscopique, reproduit par trois équipes. Bouge : l'idée que le
 façon concluante. Et bouge : l'attribution à l'obésité plutôt qu'à l'âge ou à
 la condition physique, qui n'est pas départagée chez Lindeboom et ne l'est que
 chez Klepochová.
+
+## 14. Question de Perig : le résultat de Lindeboom est-il le seul de ce type, et rate-t-il vraiment le seuil ?
+
+14a. **Sur le seuil : oui, et voici de combien.** Le test publié est une analyse
+de variance à un facteur sur les quatre groupes, **P = 0,355** pour la
+carnitine totale. Recalculs faits ici le 27 au soir à partir des moyennes et
+des erreurs standard publiées (test de Welch ; **ce sont mes calculs, pas ceux
+des auteurs**) :
+- athlètes contre obèses : écart 31 %, t = 1,69, p = 0,119 ;
+- athlètes contre diabétiques : écart 31 %, t = 1,58, p = 0,131 ;
+- minces contre obèses : écart 22 %, t = 0,83, p = 0,432 ;
+- en regroupant les deux groupes jeunes et sportifs (n = 17) contre les deux
+  groupes âgés (n = 14) : écart 28 %, t = 1,78, **p = 0,086**. Ce regroupement
+  est le mien, et il concentre aussi le confusionnement par l'âge (13g).
+
+14b. **La raison du non-significatif est la variance, pas la petitesse de
+l'écart.** Écarts-types reconstitués à partir des erreurs standard :
+coefficients de variation de **43 %** chez les athlètes, 54 % chez les minces,
+43 % chez les obèses, **64 %** chez les diabétiques. La taille d'effet entre
+les deux moitiés est d = 0,64, ce qui demanderait environ **38 sujets par
+groupe** pour une puissance de 80 %. Lindeboom en avait cinq à onze. C'est un
+manque de puissance, pas une équivalence démontrée.
+
+14c. **Détail qui mérite d'être signalé** : sur l'acétylcarnitine dosée par
+LC-MS, le même regroupement donne 590 contre 339 pmol/mg, écart 43 %,
+**p = 0,014**. L'analyse de variance publiée à quatre groupes donnait P = 0,129.
+Autrement dit, le dosage chimique de l'acétylcarnitine dans le tissu est
+**plus près d'un vrai écart que le test publié ne le laisse croire** — mais ce
+regroupement est le mien, il est post-hoc, et il confond obésité, diabète, âge
+et sédentarité en un seul contraste. À ne pas présenter comme un résultat.
+
+14d. **Sur « est-ce le seul de ce type » : non, et c'est plus intéressant que
+ça.** Le dossier contient trois comparaisons humaines directes de la carnitine
+musculaire entre des gens métaboliquement chargés et des témoins, et elles ne
+vont pas dans le même sens.
+- **Cederblad 1977** (3s) : quinze diabétiques de type 2 contre **soixante-six
+  témoins**, deux muscles chez les mêmes personnes. Médianes, µmol/g de protéine
+  non collagénique : diabétiques abdomen 20,2 et jambe 27,5 ; témoins abdomen
+  20,7 et jambe 25,0. **Aucune différence, dans aucun des deux muscles**, alors
+  que les diabétiques avaient vingt-huit ans de plus (71 ± 9 contre 43 ± 18) et
+  étaient très atteints (sept gangrènes sur quinze). C'est, et de loin, **l'étude
+  la mieux dimensionnée du dossier sur cette question**, et elle est négative.
+- **Harper 1995** (section 3) : femmes en obésité massive contre témoins, grand
+  droit de l'abdomen — carnitine **plus haute** chez les obèses, 23,3 contre
+  18,3 µmol/g de protéine, et foie plus haut aussi.
+- **Lindeboom 2014** (13d) : vaste latéral, quatre groupes de l'athlète au
+  diabétique — **plus basse de 31 %**, sans atteindre le seuil.
+- À côté, **Bruls 2019** (7e) ne tranche pas la question : ses deux groupes ont
+  le même IMC, il n'y a pas de comparateur mince.
+
+14e. **Ce que ce décompte dit, et c'est une correction de ce que j'ai écrit à
+Perig juste avant.** Lindeboom n'est pas le seul résultat, c'est **le seul qui
+descende**. En face, la seule étude bien dimensionnée ne trouve rien, et la
+troisième trouve le contraire. Le dossier ne montre donc pas un signal faible
+qu'il faudrait confirmer : il montre **trois résultats incompatibles entre eux**,
+sur trois muscles différents, chez trois populations différentes, avec trois
+méthodes différentes. **Le constat exact n'est ni « le stock baisse » ni « le
+stock ne bouge pas », mais : personne n'a mesuré la même chose deux fois de la
+même façon.** C'est, pour le site, un meilleur argument que les deux autres —
+c'est l'absence d'instrument, montrée par ses conséquences.
+
+14f. **Et ça déplace le trou à combler.** Ce qui manque n'est pas une étude de
+plus : c'est une étude qui compare un **muscle locomoteur** entre des personnes
+minces et des personnes en excès de poids, appariées sur l'âge et la condition
+physique, avec des effectifs calculés sur une variabilité de 40 à 60 %, c'est-à-
+dire une trentaine de sujets par groupe. Aucune des trois ci-dessus ne remplit
+plus de deux de ces quatre conditions.
