@@ -1976,3 +1976,144 @@ déjà séparé trois groupes métaboliques. Le dispositif manquant est : la mê
 mesure **chez des personnes en excès de poids avant et pendant une perte de
 poids**, et **avant et après une charge en carnitine**. Aucun des deux n'a été
 fait.
+
+## 12. La thèse de Perig du 27 décembre au soir, proposition par proposition
+
+**Énoncé, tel qu'il l'écrit** : « le besoin en carnitine musculaire n'est pas
+connu, il est plus important quand le but est de perdre du poids, certains
+muscles (notamment le soléaire, dont le métabolisme occupe une place
+disproportionnée dans l'économie énergétique, cf. Hamilton, soleus push-up)
+pourraient être touchés davantage, et la choline pourrait être un chaînon
+manquant. » Quatre propositions, de solidité très inégale.
+
+### 12a. « Le besoin en carnitine musculaire n'est pas connu » — tient, et c'est la plus forte
+
+Cinq appuis indépendants, tous de première main dans cette note :
+- **Aucun apport de référence n'existe.** Le Food and Nutrition Board a conclu
+  en 1989 que la carnitine n'est pas essentielle et n'a fixé aucun DRI (9b).
+- **Aucun test fonctionnel n'existe.** Linus Pauling Institute, lu le 27 : « At
+  present, there is no test that assesses functional carnitine deficiency in
+  humans » ; et le débit d'excrétion n'est pas un indicateur utile (7m).
+- **Le sang ne dit pas le muscle.** « In normal individuals there is no
+  correlation between the concentration of carnitine in serum and in muscle »
+  (Abrahamsson 1994, 9j) ; le sérum ne devient prédictif qu'en dessous de
+  10 µmol/L, c'est-à-dire en déplétion franche (9i).
+- **L'échelle de mesure elle-même n'est pas stabilisée.** Göteborg donne deux
+  intervalles de référence à deux ans d'écart (7,4-26 puis 7,1-19 µmol/g NCP) ;
+  Anil est deux à trois fois au-dessus avec un dosage BCA (9af), Costell trois à
+  dix fois en dessous avec une protéine totale (10f). Trois laboratoires, trois
+  échelles.
+- **Le seul chiffre qui fonde le « pas essentiel » est une biosynthèse
+  moyenne** : environ 0,07 mmol par jour (Brass d'après Lombard 1989, 9p), pour
+  un pool musculaire d'environ 100 mmol. Un quatorze-centième du stock par jour.
+  Une réserve qui se renouvelle à cette vitesse ne peut pas être défendue par la
+  biosynthèse contre une fuite soutenue, et c'est exactement ce que le pivalate
+  montre.
+
+**Et le besoin a une borne inférieure mesurée, une seule.** Quand on retire la
+moitié de la carnitine du muscle d'adultes sains (pivmécillinam, 54 jours), le
+VO2max baisse, le ventricule gauche perd 10 % de masse, cinq sur sept ne
+montent plus une côte (9n, 4bk). Personne n'a jamais fait l'inverse : titrer
+vers le haut pour voir où le besoin est saturé. **Le besoin n'est pas inconnu
+par manque d'intérêt : il est inconnu parce que l'instrument n'existe pas, et
+l'instrument n'existe pas parce qu'en 1989 on a décidé qu'il était inutile.**
+C'est la thèse du site, appliquée à un nutriment précis, avec une date.
+
+### 12b. « Il est plus important quand le but est de perdre du poids » — pas établi, et les mesures existantes vont plutôt contre
+
+Ce qui est mesuré chez l'humain va dans l'autre sens, ou nulle part :
+- Harper 1995 : obésité massive, carnitine **hépatique plus haute**, carnitine
+  libre du grand droit **plus haute**.
+- Bruls 2019 : vaste latéral, vingt-trois personnes en surpoids, carnitine libre
+  et acétylcarnitine **identiques** entre tolérants et intolérants (7e).
+- Brass 2002 : muscle « preserved » dans le diabète, l'alcoolisme, la
+  dénutrition protéino-calorique, la maladie du foie (9q) — avec la réserve de
+  lecture du point 9r.
+- Sandstedt 1986 : anorexie mentale, 32 % du poids perdu, carnitine musculaire
+  **normale** et inchangée après renutrition (7i).
+- Lennon 1986 : **aucune relation** entre l'apport alimentaire et la carnitine
+  musculaire (7j).
+
+**Mais la proposition peut se reformuler de façon défendable, et c'est
+important.** « Le pool est normal » n'est pas « le besoin est couvert ». Ce qui
+est abaissé dans le diabète et l'obésité n'est pas la carnitine libre, c'est
+l'**acétylcarnitine** et l'activité de la CrAT (Lindeboom, Klepochová, Mancilla,
+7f et 7g) — le tampon, pas le stock. Et le point 10e vient d'ajouter que c'est
+aussi l'acétylcarnitine, et elle seule, qui baisse avec l'âge chez Costell. La
+forme testable de la thèse de Perig est donc : **le besoin suit le flux, pas le
+stock ; quand le flux d'acétyl-CoA augmente, la même quantité de carnitine
+cesse de suffire.** Formulée ainsi, elle est cohérente avec tout ce que le
+dossier contient, et elle n'est contredite par aucune mesure.
+
+**Ce qui manque pour la trancher** : aucune mesure tissulaire n'a jamais été
+faite **pendant** une perte de poids, et aucun essai de charge en carnitine n'a
+été fait chez des personnes en excès de poids (7b, 7p). Le décompte des essais
+de charge (7d) dit par ailleurs que la charge ne prend qu'avec beaucoup de
+glucides — ce qui est précisément ce qu'on retire en perte de poids. **Si la
+thèse est vraie, le moment où l'on en aurait le plus besoin est aussi celui où
+l'on sait le moins le fournir.** Cette phrase-là est une conséquence logique du
+dossier, pas une mesure.
+
+### 12c. « Certains muscles pourraient être touchés davantage, notamment le soléaire » — hypothèse précise, un appui réel, et une mesure qui manque
+
+Appuis (section 11) :
+- Klepochová 2020 : l'acétylcarnitine du **soléaire** est significativement plus
+  basse chez les diabétiques (P = 0,001), et c'est le soléaire, pas le jambier,
+  qui discrimine sur cette grandeur (11b).
+- Le soléaire part déjà plus bas que le vaste latéral chez des volontaires sains
+  (11c).
+- Les muscles diffèrent, c'était déjà au dossier : jambe contre grand droit chez
+  Cederblad 1974 (9y).
+- Constantin-Teodosiu 1996 **renforce** l'hypothèse au lieu de l'affaiblir : si
+  les fibres I et II contiennent la même carnitine au repos (9u), alors une
+  différence entre muscles ne s'explique pas par leur composition, mais par leur
+  usage. L'argument par le type de fibre est fermé des deux côtés.
+- Hamilton 2022 donne la raison physiologique : des heures de flux oxydatif sans
+  fatigue, **sans puiser dans le glycogène**, sur substrats sanguins, pour 1 %
+  de la masse corporelle (11e).
+
+Réserves, à tenir fermement : **Hamilton ne mesure pas la carnitine** (11f), et
+**personne n'a jamais biopsié un soléaire humain pour la carnitine** (11g). On
+n'a du soléaire que le tampon, par spectroscopie, jamais le stock. La thèse de
+Perig est donc, à ce stade, **une hypothèse bien posée avec un appui indirect**,
+et non un fait. Elle a l'avantage rare d'être testable sans biopsie (11h).
+
+### 12d. « La choline pourrait être un chaînon manquant » — la plus faible des quatre, et la lecture de ce soir l'affaiblit encore
+
+Rein 1997, lu ce soir, était censé appuyer le programme de Knoxville. Il fait
+l'inverse sur les deux points qui comptent (9ac à 9ae) : chez le rat, la choline
+charge bien le foie, mais **le muscle ne bouge pas** — alors que la rétention
+musculaire est le pivot de l'explication de Sachan — et **l'excrétion urinaire
+de carnitine ne baisse pas**, ce que les auteurs qualifient eux-mêmes de
+paradoxal, puisque sa baisse est le résultat humain central de Knoxville.
+S'ajoutent deux choses déjà au dossier : le calcul du carbone (4ae, corrigé en
+9ab) montre que l'excrétion d'acylcarnitines ne peut pas évacuer la masse de
+graisse perdue ; et les essais humains viennent tous d'un seul groupe, jamais
+répliqué ailleurs.
+
+**Ce qui reste défendable** : choline et carnitine interagissent dans le foie,
+la direction de l'effet hépatique est reproduite chez le rat, et la question
+n'a jamais été reprise par personne d'autre. **Ce qui ne l'est pas** : en faire
+le chaînon manquant d'une explication de la perte de graisse. Si Perig veut la
+garder, elle doit être présentée comme une piste orpheline — une série de
+résultats d'un seul laboratoire, non répliquée en trente ans — ce qui est
+d'ailleurs une illustration du propos général du site.
+
+### 12e. Ce que je proposerais d'écrire, dans cet ordre
+
+1. **Le besoin n'a pas d'instrument** (12a) : aucun apport de référence, aucun
+   test fonctionnel, un sang qui ne dit pas le tissu, trois laboratoires et
+   trois échelles, et une décision de 1989 jamais rouverte.
+2. **On sait pourtant ce que coûte le manque** (4duodecies, 9e à 9n) : le
+   modèle pivalate, chiffré, sur volontaires sains, avec des signes d'organe.
+   C'est la borne inférieure, et c'est la seule.
+3. **Ce qui baisse n'est pas le stock mais le tampon** (7f, 7g, 10e, 11b) :
+   acétylcarnitine et CrAT, dans le diabète, l'obésité, l'âge et le soléaire.
+   C'est le fil qui relie quatre littératures séparées, et il n'a pas été tiré.
+4. **Le soléaire comme cas limite** (section 11), posé en hypothèse et en
+   protocole, pas en résultat.
+5. **Ce que personne n'a mesuré** : pendant une perte de poids ; dans un
+   soléaire ; chez des personnes en excès de poids sous charge. Trois trous
+   nommés, datés, et à portée de main technique.
+
+La proposition 4 de Perig (la choline) n'entre pas dans cette liste en l'état.
