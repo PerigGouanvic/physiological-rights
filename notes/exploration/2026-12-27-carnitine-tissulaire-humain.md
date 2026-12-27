@@ -515,6 +515,71 @@ par point de mesure en partant de rien ; environ 14 500 $ pour mesurer avant et
 après chez 32 patients ; environ 1 080 $ pour doser les 64 biopsies déjà
 prélevées et congelées à Maastricht.
 
+## 4octies. Wall 2011 et Stephens 2013, et la contradiction entre les deux
+
+4aj. **Wall et al. 2011**, J Physiol, `10.1113/jphysiol.2010.201343` (PMC3060373),
+lu en entier ici. Quatorze hommes sains, 25,9 ± 2,1 ans, IMC 23,0 ± 0,8, sept par
+groupe. Trois visites espacées de 12 semaines, soit 24 semaines en tout.
+Supplément : 80 g de glucides (Vitargo), ou 80 g de glucides plus 2 g de
+L-carnitine L-tartrate, **deux fois par jour**, en double insu.
+- **La carnitine musculaire ne bouge pas à 12 semaines** : « There was no
+  difference between or within groups before or after 12 weeks of
+  supplementation. » Ce n'est **qu'à 24 semaines** qu'elle est 30 % plus haute
+  que le témoin (p < 0,05), soit +21 % par rapport au départ.
+- Masse corporelle : le groupe témoin prend **2,4 kg** dès 12 semaines
+  (p < 0,01), et reste au-dessus à 24 semaines. Le groupe carnitine ne change pas.
+- Carnitine plasmatique plus haute dans le groupe carnitine dès 12 semaines.
+- Effets sur l'exercice, tous à 24 semaines : 55 % de glycogène musculaire en
+  moins à 50 % de VO2max, PDCa 31 % plus basse à 50 % et 38 % plus haute à 80 %,
+  effort perçu plus bas à 80 %.
+- Le raisonnement initial des auteurs : les perfusions aiguës montrent une
+  rétention d'environ 0,1 % du pool musculaire par jour, d'où un calcul
+  annonçant qu'**environ 24 semaines** seraient nécessaires pour égaler l'effet
+  d'une perfusion.
+
+4ak. **Stephens et al. 2013**, J Physiol, `10.1113/jphysiol.2013.255364`
+(PMC3784205), lu par un agent le 27 décembre : résumé, méthodes et résultats
+verbatim ; **discussion et limites non atteintes**, figures non lues.
+- Douze hommes, six par groupe, **sous-ensemble de la cohorte de Wall 2011**,
+  la carnitine musculaire étant la seule donnée partagée entre les deux articles.
+- Groupes non appariés au départ et l'écart n'est pas testé : témoin 25,3 ± 2,1
+  ans et IMC 22,1 ± 0,9 ; carnitine 28,5 ± 2,1 ans et IMC 24,4 ± 0,8.
+- Même supplément que Wall, deux fois par jour, soit **160 g de glucides par
+  jour en plus d'une alimentation à volonté** : l'essai est explicitement en
+  bilan énergétique positif.
+- Composition par DEXA (Lunar Prodigy). Témoin : masse corporelle 75,1 ± 4,2 →
+  77,0 ± 4,1 kg (p < 0,05), **masse grasse +1,8 ± 0,7 kg** (p < 0,05), dont
+  +1,0 ± 0,4 au tronc et +0,7 ± 0,2 aux jambes. Groupe carnitine : « did not
+  change », **sans chiffre ni p**. Les valeurs absolues de masse grasse ne sont
+  que dans la figure 2.
+- Masse maigre inchangée dans les deux groupes.
+- Carnitine musculaire : +21 % dans le groupe carnitine, variation 4,5 ± 0,9
+  contre −1,5 ± 2,3 mmol/kg dm (p < 0,05).
+- Dépense énergétique à 50 % de VO2max : +6 % (p < 0,05) ; variation 36,0 ± 12,0
+  contre −26,9 ± 12,6 J/min/kg de masse maigre (p < 0,01). Oxydation des graisses
+  en tendance seulement (+10 %, p = 0,09) ; RER en tendance d'interaction
+  (p = 0,08) ; CPT1 maximale inchangée. Acyl-CoA à longue chaîne au repos
+  multiplié par environ quatre dans le groupe carnitine (le résumé dit 200 %,
+  le texte quatre fois : incohérence interne).
+
+4al. **Contradiction à élucider avant tout usage.** L'agent rapporte Stephens 2013
+comme une étude de **12 semaines**, avec deux visites espacées de 12 semaines.
+Or le +21 % de carnitine musculaire qu'il rapporte est, chez Wall, le résultat
+**à 24 semaines**, et Wall écrit explicitement qu'à 12 semaines il n'y a aucune
+différence. Les chiffres de masse corporelle ne concordent pas non plus (+2,4 kg
+chez Wall à 12 semaines, +1,9 kg chez Stephens), ni les effectifs (sept contre
+six par groupe). Trois lectures restent possibles : l'agent a mal lu la durée ;
+Stephens compare en réalité les visites 1 et 3 de Wall, séparées de 24 semaines ;
+ou les deux articles analysent des sous-ensembles différents. **Ne rien écrire
+sur Stephens 2013 avant d'avoir lu le PDF.**
+
+4am. **Ce que ces deux articles établissent quand même, et qui compte ici.**
+Charger le muscle humain en carnitine par voie orale demande **24 semaines et
+160 g de glucides par jour**, et ne produit, au mieux, qu'une prévention de la
+prise de gras chez des hommes jeunes et minces délibérément suralimentés. Aucun
+des deux ne porte sur des personnes en excès de poids, et aucun ne mesure une
+perte.
+
 ## 5. Ce qu'on peut dire, et ce qu'on ne peut pas
 
 5a. **On ne peut pas dire** que les personnes en excès de poids manquent de
