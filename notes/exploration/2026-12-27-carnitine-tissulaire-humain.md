@@ -537,48 +537,72 @@ L-carnitine L-tartrate, **deux fois par jour**, en double insu.
   annonçant qu'**environ 24 semaines** seraient nécessaires pour égaler l'effet
   d'une perfusion.
 
-4ak. **Stephens et al. 2013**, J Physiol, `10.1113/jphysiol.2013.255364`
-(PMC3784205), lu par un agent le 27 décembre : résumé, méthodes et résultats
-verbatim ; **discussion et limites non atteintes**, figures non lues.
-- Douze hommes, six par groupe, **sous-ensemble de la cohorte de Wall 2011**,
-  la carnitine musculaire étant la seule donnée partagée entre les deux articles.
-- Groupes non appariés au départ et l'écart n'est pas testé : témoin 25,3 ± 2,1
-  ans et IMC 22,1 ± 0,9 ; carnitine 28,5 ± 2,1 ans et IMC 24,4 ± 0,8.
-- Même supplément que Wall, deux fois par jour, soit **160 g de glucides par
-  jour en plus d'une alimentation à volonté** : l'essai est explicitement en
-  bilan énergétique positif.
-- Composition par DEXA (Lunar Prodigy). Témoin : masse corporelle 75,1 ± 4,2 →
-  77,0 ± 4,1 kg (p < 0,05), **masse grasse +1,8 ± 0,7 kg** (p < 0,05), dont
-  +1,0 ± 0,4 au tronc et +0,7 ± 0,2 aux jambes. Groupe carnitine : « did not
-  change », **sans chiffre ni p**. Les valeurs absolues de masse grasse ne sont
-  que dans la figure 2.
-- Masse maigre inchangée dans les deux groupes.
-- Carnitine musculaire : +21 % dans le groupe carnitine, variation 4,5 ± 0,9
-  contre −1,5 ± 2,3 mmol/kg dm (p < 0,05).
+4ak. **Stephens et al. 2013**, J Physiol 591(18):4655-4666,
+`10.1113/jphysiol.2013.255364`, **lu en entier le 27 décembre sur le PDF fourni
+par Perig.** C'est bien une étude à **12 semaines**, et non à 24.
+- Douze hommes, six par groupe, sous-ensemble de la cohorte de Wall 2011 ; la
+  carnitine musculaire au repos est la seule donnée commune aux deux articles.
+- Groupes non appariés au départ, écart non testé : témoin 25,3 ± 2,1 ans,
+  IMC 22,1 ± 0,9 ; carnitine 28,5 ± 2,1 ans, IMC 24,4 ± 0,8.
+- Boisson de 700 mL deux fois par jour pendant 12 semaines : 80 g de glucides
+  (Vitargo), ou 80 g de glucides plus 2 g de L-carnitine L-tartrate (1,36 g de
+  carnitine, Carnipure, Lonza). Soit **160 g de glucides par jour** en plus d'une
+  alimentation à volonté. Les auteurs écrivent eux-mêmes « in positive energy
+  balance » et, en conclusion, « 12 weeks of carbohydrate **overfeeding** ».
+- Carnitine musculaire : hausse **chez chaque sujet**, moyenne +21 % (p < 0,01) ;
+  variation 4,5 ± 0,9 contre −1,5 ± 2,3 mmol/kg dm (p < 0,05). Aucun effet des
+  glucides seuls.
+- Composition par DEXA (Lunar Prodigy, enCORE 2005 v9.1), scans analysés par une
+  seule opératrice. Témoin : masse corporelle 75,1 ± 4,2 → 77,0 ± 4,1 kg
+  (p < 0,05), **augmentée chez chaque sujet** ; masse grasse **+1,8 ± 0,7 kg**
+  (p < 0,05), dont +1,0 ± 0,4 au tronc et +0,7 ± 0,2 aux jambes, **augmentée chez
+  chaque sujet** aux trois sites. L'encadré « Key points » chiffre cette prise à
+  **+18 % de masse grasse**. Groupe carnitine : masse corporelle 76,6 ± 2,3 →
+  76,7 ± 2,2 kg ; **la masse grasse est dite inchangée sans aucun chiffre ni
+  valeur de p dans le texte** — seulement la figure 2.
+- Masse maigre inchangée dans les deux groupes (témoin 60,3 ± 2,8 → 60,1 ± 2,6 ;
+  carnitine 61,5 ± 1,2 → 61,9 ± 1,4).
 - Dépense énergétique à 50 % de VO2max : +6 % (p < 0,05) ; variation 36,0 ± 12,0
-  contre −26,9 ± 12,6 J/min/kg de masse maigre (p < 0,01). Oxydation des graisses
-  en tendance seulement (+10 %, p = 0,09) ; RER en tendance d'interaction
-  (p = 0,08) ; CPT1 maximale inchangée. Acyl-CoA à longue chaîne au repos
-  multiplié par environ quatre dans le groupe carnitine (le résumé dit 200 %,
-  le texte quatre fois : incohérence interne).
+  contre −26,9 ± 12,6 J/min/kg de masse maigre (p < 0,01). Oxydation des glucides
+  inchangée dans les deux groupes. Oxydation des graisses : interaction p < 0,05,
+  mais +10 % en tendance seulement dans le groupe carnitine (p = 0,09). RER :
+  tendance d'interaction, p = 0,08.
+- Acyl-CoA à longue chaîne au repos multiplié par quatre (p < 0,05). Soixante-
+  treize gènes sur 187 surexprimés, voies « insulin signalling », « PPAR
+  signalling », « fatty acid metabolism ».
+- **La CPT1 maximale ne change pas**, et les auteurs écrivent que ce résultat
+  « does not support » leur propre mécanisme ; ils avancent trois échappatoires
+  (le flux compte plus que la quantité, PPARα n'est pas le seul contrôleur, le
+  dosage in vitro ne reflète pas l'in vivo) et concluent que d'autres travaux
+  sont nécessaires.
+- **Les auteurs appellent eux-mêmes à l'étude chez les personnes obèses** :
+  « Implications to health warrant further investigation, particularly in obese
+  individuals who have a reduced reliance on muscle fat oxidation during
+  exercise. » C'était en 2013.
+- Financement déclaré « None », avec remerciements à QinetiQ et à l'University
+  of Nottingham pour le parrainage de la recherche.
 
-4al. **Contradiction à élucider avant tout usage.** L'agent rapporte Stephens 2013
-comme une étude de **12 semaines**, avec deux visites espacées de 12 semaines.
-Or le +21 % de carnitine musculaire qu'il rapporte est, chez Wall, le résultat
-**à 24 semaines**, et Wall écrit explicitement qu'à 12 semaines il n'y a aucune
-différence. Les chiffres de masse corporelle ne concordent pas non plus (+2,4 kg
-chez Wall à 12 semaines, +1,9 kg chez Stephens), ni les effectifs (sept contre
-six par groupe). Trois lectures restent possibles : l'agent a mal lu la durée ;
-Stephens compare en réalité les visites 1 et 3 de Wall, séparées de 24 semaines ;
-ou les deux articles analysent des sous-ensembles différents. **Ne rien écrire
-sur Stephens 2013 avant d'avoir lu le PDF.**
+4al. **La contradiction entre les deux articles, tranchée, et ce qu'elle révèle.**
+Elle ne porte pas sur la durée : Stephens est bien à 12 semaines. Elle porte sur
+le résultat. Wall écrit qu'à 12 semaines **il n'y a aucune différence**, ni entre
+groupes ni dans le temps, et que le gain n'apparaît qu'à 24 semaines. Stephens,
+sur les **mêmes mesures**, trouve à 12 semaines une hausse **chez chacun des six
+sujets**, p < 0,01. La seule différence déclarée est l'effectif : « due to tissue
+availability for the analysis of the present study, only 12 of the original 14
+subjects have been included, and so total carnitine values **differ slightly** ».
+Retirer deux sujets sur quatorze fait donc passer ce résultat de rien du tout à
+p < 0,01. C'est la fragilité d'un essai à six par groupe, et elle n'est signalée
+nulle part comme telle.
 
-4am. **Ce que ces deux articles établissent quand même, et qui compte ici.**
-Charger le muscle humain en carnitine par voie orale demande **24 semaines et
-160 g de glucides par jour**, et ne produit, au mieux, qu'une prévention de la
-prise de gras chez des hommes jeunes et minces délibérément suralimentés. Aucun
-des deux ne porte sur des personnes en excès de poids, et aucun ne mesure une
-perte.
+4am. **Deuxième conséquence, moins visible.** Chez Wall, le groupe témoin prend
+2,4 kg dès 12 semaines alors que, selon ce même article, la carnitine musculaire
+n'a pas encore bougé. La « prévention » de la prise de poids y précède donc
+l'effet tissulaire censé l'expliquer.
+
+4an. **Ce que l'essai mesure réellement.** Pas une perte de graisse, mais
+l'absence d'une prise que l'essai provoque lui-même en ajoutant 160 g de glucides
+par jour à des hommes jeunes et minces. Aucun des deux articles ne porte sur des
+personnes en excès de poids, et aucun ne mesure une perte.
 
 ## 5. Ce qu'on peut dire, et ce qu'on ne peut pas
 
@@ -631,6 +655,10 @@ humain après une intervention quelconque, depuis Harper 1995.
 **Obtenus et lus en entier depuis** : Harper 1995, Cederblad 1977, Noland 2009,
 Stephens 2006 et 2007, Op den Kamp-Bruls 2025, Hongu 2003, Daily 1995,
 Daily 1998, Dodson 1996.
+
+6a0. **Stephens 2013 : obtenu et lu en entier le 27 décembre.** Reste à vérifier
+s'il existe, depuis 2013, une étude de charge en carnitine chez des personnes
+obèses — les auteurs l'appelaient eux-mêmes de leurs vœux (4ak).
 
 6a. **Meerman et Brown 2014** — `10.1136/bmj.g7257` — à lire à la source avant
 tout usage du chiffre des 84 % (voir 4ad).
