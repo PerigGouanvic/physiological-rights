@@ -167,6 +167,56 @@ postprandiale, ou de HOMA, chez des personnes en obésité massive, mise en rega
 d'une carnitine musculaire ? Et le seuil de Stephens vaut-il pour une exposition
 intermittente répétée, ou seulement pour une perfusion maintenue ?
 
+## 3ter. Cederblad 1977 lu en entier : ce qu'il règle
+
+3q. **Les deux muscles chez les mêmes personnes, enfin.** Médianes, en µmol/g de
+protéine non collagénique. Diabétiques : abdomen 20,2, jambe 27,5. Témoins :
+abdomen 20,7, jambe 25,0. Le muscle de la jambe contient donc environ **20 à
+25 % de plus** que le muscle abdominal — pas le double. Ma lecture précédente,
+qui opposait les 12,3 mmol/kg sec de Harper aux 22,0 de Stephens comme un
+écart entre muscles, était fausse : l'écart entre muscles est modeste, et le
+reste vient d'ailleurs (méthode, équipe, unité). À élucider avant d'écrire.
+
+3r. **Les témoins de Harper tiennent la route.** 18,3 µmol/g de protéine dans
+l'abdomen, contre une médiane de 20,7 chez les 66 témoins de Cederblad. Et les
+obèses de Harper, à 23,3, dépassent cette médiane normale.
+
+3s. **Le diabète ne touche pas la carnitine musculaire humaine, et c'est du
+type 2.** 15 patients « of the maturity onset type », neuf sous régime et
+antidiabétiques oraux, six sous insuline, contre 66 témoins. Aucune différence,
+dans aucun des deux muscles, et aucune différence entre traités à l'insuline et
+traités par comprimés. Un même homme biopsié deux fois, une fois bien équilibré
+et une fois mal régulé : 15,4 puis 18,7 — la valeur **monte** quand le diabète
+se dérègle.
+
+3t. **L'âge non plus.** Les diabétiques ont 71 ± 9 ans, les témoins 43 ± 18 : un
+écart de vingt-huit ans, et pas de différence. Les auteurs renvoient en outre à
+leur série de 1974, où aucun changement de la carnitine musculaire lié à l'âge
+n'a été trouvé. **Deux des trois états de Noland — le vieillissement et le
+diabète — ont donc été cherchés chez l'humain et n'ont pas été trouvés.** Noland
+les voit chez le rat ; Cederblad écrit explicitement que les chutes du rat
+alloxanique ne sont pas observées chez l'humain.
+
+3u. **Et la conclusion qui vise directement l'hypothèse de l'hyperinsulinisme.**
+« It also seems unlikely that insulin is an important regulator of the body pool
+of carnitine in man. » Ce n'est pas une contradiction formelle avec Stephens,
+qui travaille sous clamp à plus de 90 mU/L et carnitine plasmatique à
+500 µmol/l, très loin du physiologique. Mais aux concentrations ordinaires,
+l'insuline ne paraît pas régler le pool — ce qui **affaiblit** l'idée que
+l'hyperinsulinisme chronique de l'obésité chargerait le muscle.
+
+3v. **Le chiffre pour la section sur le dosage sanguin.** « The serum carnitine
+in man has been estimated to be only 1/1 000 of the skeletal muscle pool and no
+correlation has been found between carnitine concentration in plasma and
+skeletal muscle tissue in normal subjects. » Un millième, et aucune corrélation.
+Daté de 1977, renvoyant à leur série de 1974.
+
+3w. **Un détail de méthode à ne pas perdre.** Chez les diabétiques, les biopsies
+de jambe ont été prises « toujours à distance de la région à débit sanguin
+altéré » : sept des quinze avaient une gangrène des membres inférieurs, quatre
+une claudication intermittente. Population très atteinte, donc, et le résultat
+négatif n'en est que plus net.
+
 ## 4. Le mécanisme, qui déplace la question
 
 4a. **Seiler 2014**, `10.1194/jlr.M043448` (PMC3966698) — l'activité spécifique

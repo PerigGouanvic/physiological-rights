@@ -1,15 +1,52 @@
 {
  "sid": "cederblad-1977",
- "short": "Cederblad et Lindstedt, 1977",
- "access": "abstract (PubMed)",
+ "short": "Cederblad et al., 1977",
+ "access": "texte intégral (fac-similé fourni par Perig, lu en entier ; scan sans couche texte, passages transcrits à la main)",
  "excerpts": [
   {
    "key": "abstract",
    "where": "Abstract",
-   "anchor": "abstract",
+   "anchor": "L-Carnitine concentration was determined in vastus lateralis",
    "marks": [
     "The concentration in muscle tissue did not differ significantly between patients and controls",
     "are not observed in skeletal muscle of diabetic humans"
+   ]
+  },
+  {
+   "key": "valeurs",
+   "where": "Results and discussion",
+   "anchor": "The carnitine concentration in leg muscle tissue or",
+   "marks": [
+    "was 20.2 and 27.5",
+    "The corresponding values for the controls were 20.7 and 25.0"
+   ]
+  },
+  {
+   "key": "muscles",
+   "where": "Results and discussion",
+   "anchor": "Since the carnitine concentration is lower in the abdominal muscles",
+   "marks": [
+    "no difference in leg muscles and no",
+    "age-correlated change in carnitine concentration have been found"
+   ]
+  },
+  {
+   "key": "sang",
+   "where": "Introduction",
+   "anchor": "The serum carnitine in man has been estimated",
+   "marks": [
+    "only 1/1 000",
+    "no correlation has been found between carnitine",
+    "concentration in plasma and skeletal muscle tissue in normal subjects"
+   ]
+  },
+  {
+   "key": "insuline",
+   "where": "Results and discussion",
+   "anchor": "The fact that the carnitine concentration in muscles was unchanged",
+   "marks": [
+    "unlikely that insulin is an important regulator of the body pool of carnitine in man",
+    "15.4 and 18.7"
    ]
   }
  ]
