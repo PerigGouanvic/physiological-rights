@@ -692,6 +692,95 @@ concentration in **liver**, but decreases plasma and kidney carnitine
 concentrations ». Elle nuance le « le rat ne répond pas » de Daily 1995 : le rat
 ne répond pas pour l'urine ni le plasma, mais son **foie** se charge. À obtenir.
 
+## 4decies. Les normales de 1974, et le foie gras alcoolique
+
+4av. **Cederblad, Lindstedt et Lundholm 1974**, Clin Chim Acta 53:311-321,
+`10.1016/0009-8981(74)90270-8`, **lu en entier** le 27 décembre sur le PDF fourni
+par Perig. C'est l'article de référence des valeurs normales.
+- Deux groupes et **deux techniques** : grand droit de l'abdomen prélevé en
+  chirurgie sous anesthésie générale, chez des patients opérés surtout d'une
+  lithiase vésiculaire ou de varices ; muscle de jambe prélevé par aiguille de
+  Bergström chez des **étudiants sains de 21 à 30 ans**.
+- **Grand droit : médiane 13,7 µmol/g de poids sec** (étendue 7,7-32,5).
+  **Jambe : médiane 17,9** (6,5-24,1). Soit environ 30 % de plus à la jambe.
+- Hommes 15,4 contre femmes 12,9 dans le grand droit.
+- **Aucune corrélation entre l'âge et la carnitine musculaire.**
+- Cœur : 4,2 et 4,8 µmol/g sec, sur **deux** biopsies seulement.
+- Plasma : médiane 46,2 µmol/L (17,0-74,7), **non corrélé** à la concentration
+  musculaire.
+- Homogénéité du tissu : des faisceaux de gastrocnémien et de sartorius de 4 et
+  5 cm, découpés en huit et dix morceaux, ne montrent aucune variation le long
+  des fibres, ni entre couche superficielle et profonde.
+- Reproductibilité dans le temps : deux sujets rebiopsiés à 91 et 42 jours
+  donnent 16,7 puis 17,6, et 23,4 puis 25,0 µmol/g sec.
+
+4aw. **Réserve sur la comparaison abdomen/jambe.** Elle est confondue avec la
+population et la technique : patients opérés d'un côté, étudiants jeunes et
+sains de l'autre. L'écart de 30 % n'est donc pas purement anatomique.
+
+4ax. **Ce que ces normales règlent.** L'écart d'échelle entre Harper (12,3
+mmol/kg de poids sec au grand droit) et Nottingham (environ 22 mmol/kg dm au
+vaste latéral) s'explique par le muscle prélevé : 12,3 µmol/g sec tombe au cœur
+de la fourchette abdominale de Cederblad, et les valeurs de jambe sont
+structurellement plus hautes. Ce n'est pas une divergence de méthode.
+
+4ay. **de Sousa, Leung, Chalmers et Peters 1988**, Clin Sci 75:437-440,
+`10.1042/cs0750437`, **lu en entier**. Vingt alcooliques (16 hommes, 4 femmes),
+plus de 100 g d'alcool par jour depuis plus de trois ans, **non sevrés**, 45 ans
+en moyenne (24-62), avec stéatose de degré variable et **sans cirrhose**.
+- *Plasma et urine* (20 patients, 12 témoins) : aucune différence significative,
+  mais une étendue bien plus large chez les alcooliques. Carnitine totale
+  plasmatique 48,1 ± 11,9 contre 41,7 ± 5,9 µmol/L.
+- *Foie* (7 contre 7, biopsie percutanée) : carnitine totale **4,3 ± 1,3 contre
+  6,1 ± 2,8 nmol/mg de protéine**, libre 2,3 ± 0,7 contre 3,5 ± 2,1. **Aucune
+  différence significative**, et **aucune corrélation entre la carnitine
+  hépatique et le degré d'infiltration graisseuse**. Les auteurs concluent qu'un
+  manque de carnitine ne contribue pas à la stéatose alcoolique sans cirrhose.
+- *Muscle* (quadriceps, aiguille, 8 contre 7) : carnitine totale **30,4 ± 11,7
+  contre 16,5 ± 5,5** et libre **24,3 ± 9,3 contre 13,3 ± 5,2 nmol/mg de
+  protéine**, p < 0,02 pour les deux. Presque le double.
+- Témoins hépatiques et musculaires plus âgés que les patients (62 et 58 ans
+  contre 48 et 46), et prélevés pour des raisons diagnostiques diverses.
+
+4az. **L'objection que de Sousa formule contre lui-même, et qui vise aussi
+Harper.** Les auteurs n'interprètent pas leur carnitine musculaire doublée comme
+une surcharge. Ils écrivent qu'elle reflète probablement **« un enrichissement
+sélectif de l'échantillon de biopsie en fibres de type I riches en carnitine, dû
+à l'atrophie des fibres de type II trouvée chez environ la moitié des
+patients »**. Autrement dit : quand la composition en fibres change, la
+concentration par milligramme de protéine change sans qu'aucune molécule de
+carnitine se soit ajoutée. C'est le même genre de piège que le dénominateur de
+Harper (point 3), et il n'est corrigé dans aucune des deux études.
+
+4ba. **Trois foies gras humains, trois résultats.** Obésité massive (Harper
+1995) : carnitine hépatique **plus haute**, 7,8 contre 4,5 µmol/g de protéine non
+collagénique, p < 0,01. Alcoolisme (de Sousa 1988) : **pas de différence**, et
+numériquement plus basse, 4,3 contre 6,1 nmol/mg de protéine. Rat carencé en
+choline (Sheard 1994, Carter 1978) : **plus basse**. Les ordres de grandeur des
+deux séries humaines sont comparables ; les directions ne le sont pas. Il n'y a
+donc pas de profil de carnitine propre à la stéatose.
+
+4bb. **Deux muscles humains élevés, et une seule explication proposée.** La
+carnitine musculaire est plus haute chez les femmes en obésité massive (Harper,
+grand droit, pour la fraction libre) et chez les alcooliques (de Sousa,
+quadriceps, totale et libre). Chez les diabétiques de type 2, elle ne bouge pas
+(Cederblad 1977). Dans le seul cas où les auteurs cherchent une explication, ils
+retiennent la composition en fibres, pas un état de la carnitine.
+
+4bc. **Sachan et al. 2005**, J Am Coll Nutr 24(3):172-176,
+`10.1080/07315724.2005.10719462`. **Lu au résumé seulement** (capture
+Taylor & Francis sans corps d'article). Point réglé : ce sont bien **les mêmes
+dix-neuf femmes que Hongu 2003**, même protocole de 21 jours, placebo contrôlé.
+- Les TBARS sont **significativement plus bas** dans les groupes recevant la
+  choline, la carnitine ou les deux, et la marche légère n'y fait pas obstacle.
+- Vitamines A et E sériques **plus hautes** dans les groupes supplémentés, alors
+  que leur consommation alimentaire ne diffère pas entre groupes.
+- Conclusion des auteurs : la supplémentation abaisse la peroxydation lipidique
+  et **épargne le rétinol et l'α-tocophérol**.
+- À rapprocher de `notes/exploration/2026-12-26-oxydation-comme-manque.md` : un
+  marqueur d'oxydation qui baisse pendant que deux antioxydants circulants
+  montent, à consommation constante.
+
 ## 5. Ce qu'on peut dire, et ce qu'on ne peut pas
 
 5a. **On ne peut pas dire** que les personnes en excès de poids manquent de
@@ -740,44 +829,36 @@ humain après une intervention quelconque, depuis Harper 1995.
 
 ## 6. À obtenir ou à lire
 
-**Obtenus et lus en entier depuis** : Harper 1995, Cederblad 1977, Noland 2009,
-Stephens 2006 et 2007, Op den Kamp-Bruls 2025, Hongu 2003, Daily 1995,
-Daily 1998, Dodson 1996.
+**Obtenus et lus en entier** : Harper 1995, Cederblad 1974, Cederblad 1977,
+de Sousa 1988, Noland 2009, Stephens 2006 et 2007, Wall 2011, Stephens 2013,
+Op den Kamp-Bruls 2025, Daily 1995, Dodson 1996, Daily 1998, Hongu 2000,
+Hongu 2003, Meerman et Brown 2014.
 
-6a0. **Stephens 2013 : obtenu et lu en entier le 27 décembre.** Reste à vérifier
-s'il existe, depuis 2013, une étude de charge en carnitine chez des personnes
-obèses — les auteurs l'appelaient eux-mêmes de leurs vœux (4ak).
+**Lus au résumé seulement, corps non disponible** : Sachan 2000
+(`10.1016/S0955-2863(00)00119-4`) et Sachan 2005
+(`10.1080/07315724.2005.10719462`). Les captures fournies ne contiennent que le
+résumé. Pour Sachan 2000, il manque les **valeurs absolues** d'excrétion urinaire
+d'acylcarnitines, nécessaires pour refaire le calcul du point 4as.
 
 6a. **Rein, Krasin et Sheard 1997**, J Nutr Biochem 8:68-73 — la choline
 augmente la carnitine hépatique du rat tout en abaissant celle du plasma et du
-rein (voir 4au). Jamais lue, et elle nuance le « le rat ne répond pas ».
+rein (4au). Jamais lue ; elle nuance le « le rat ne répond pas » de Daily 1995.
 
-6a1. **Sachan 2000**, `10.1016/S0955-2863(00)00119-4` — seul le résumé a été lu
-(capture ScienceDirect sans corps d'article). Il faut les **valeurs absolues**
-d'excrétion urinaire d'acylcarnitines pour refaire le calcul du point 4as.
+6b. **Daily, Hongu, Mynatt et Sachan 1998**, J Med Sci 2:59-64 — référence 18 de
+Hongu 2003. Revue obscure, sans DOI trouvable. À abandonner si rien ne vient.
 
-**Obtenus et lus depuis** : Stephens 2013, Meerman et Brown 2014,
-Hongu et Sachan 2000. Sachan 2000 n'est lu qu'au résumé (6a1).
+6c. **Textes intégraux accessibles depuis une session cloud, toujours pas lus**
+— à faire sans rien demander à Perig : Seiler 2014 (`10.1194/jlr.M043448`,
+PMC3966698), Remie 2020 (`10.1093/ajcn/nqaa072`, PMC7398770), Fischer 2007
+(`10.1093/ajcn/85.5.1275`, PMC2435503).
 
-6c. **Daily, Hongu, Mynatt et Sachan 1998**, J Med Sci 2:59-64 — référence 18 de
-Hongu 2003, « supplemented with carnitine, choline and caffeine regardless of
-exercise ». Revue obscure, à localiser.
+6d. **Question ouverte, à chercher et non à demander** : existe-t-il, depuis
+2013, une étude de charge en carnitine chez des personnes obèses ? Les auteurs
+de Stephens 2013 l'appelaient eux-mêmes de leurs vœux (4ak). Chercher aussi une
+mesure de carnitine d'un muscle **locomoteur** chez des personnes en excès de
+poids, du côté des groupes qui biopsient le vaste latéral (Maastricht,
+Nottingham, East Carolina).
 
-6d. **Sachan 2005** — vérifier s'il porte sur les mêmes 19 femmes que Hongu 2003
-ou sur une cohorte distincte.
-
-6e. Cederblad 1974 — `10.1016/0009-8981(74)90270-8` — pas de résumé en ligne.
-
-6f. de Sousa 1988 — `10.1042/cs0750437` — foie et muscle chez des alcooliques.
-
-6g. Stephens 2013 — `10.1113/jphysiol.2013.255364` — et Wall 2011 —
-`10.1113/jphysiol.2010.201343` — les deux essais de charge de Nottingham, cités
-de seconde main jusqu'ici.
-
-6h. Seiler 2014 — `10.1194/jlr.M043448` — et Remie 2020 —
-`10.1093/ajcn/nqaa072` — textes intégraux sur PMC, lisibles depuis une session
-cloud, toujours pas lus en entier.
-
-6i. Vérifier s'il existe une mesure de carnitine du vaste latéral chez des
-personnes obèses, par une recherche sur les groupes qui biopsient ce muscle
-(Maastricht, Nottingham, East Carolina).
+6e. **Vérification à faire sur les études humaines à carnitine musculaire
+élevée** : aucune ne corrige la composition en fibres, que de Sousa désigne
+lui-même comme l'explication la plus probable de son propre résultat (4az).
