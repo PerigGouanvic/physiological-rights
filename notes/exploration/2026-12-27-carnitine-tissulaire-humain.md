@@ -1664,12 +1664,19 @@ musculaire, pas de signes ; un à deux mois → la carnitine musculaire baisse,
 stores » ; plus de six mois → déplétion massive et signes de carence. **Tension
 à signaler, et utile au site** : Brass appuie le palier « un à deux mois » sur
 Abrahamsson 1995b (sept adultes, baisse de 55 %), et écrit « asymptomatic ». Or
-Abrahamsson 1996, sur ce qui est très probablement le même groupe de sept
-sujets à 54 jours, rapporte que cinq sur sept ne pouvaient plus monter une côte
-et six sur sept avaient mal aux jambes (9n). **L'identité des deux groupes est
-une inférence de notre part** (même équipe, même durée, même effectif), à
-confirmer en relisant 1995b ; mais la revue de référence du domaine conclut à
-l'absence de symptômes là où les auteurs primaires en décrivent.
+Abrahamsson 1996, sur ce qui est le même groupe de sept sujets à 54 jours,
+rapporte que cinq sur sept ne pouvaient plus monter une côte et six sur sept
+avaient mal aux jambes (9n). **Les deux descriptions concordent sur tout ce qui
+est vérifiable** : le Br Heart J 1995, lu en entier au point 4bk, porte sur sept
+volontaires sains, 1200 mg/j de pivmécillinam pendant 7 à 8 semaines (moyenne
+54 jours), biopsie du vaste latéral, carnitine musculaire totale de 17,0 à 7,8
+en médiane, soit −54 % ; le groupe 2 de 1996 compte sept sujets, 54 jours, même
+laboratoire, même muscle, 15,8 à 8,3 en moyenne. Que ce soit le même groupe
+reste une inférence — aucun des deux articles ne renvoie à l'autre sur ce point
+— mais elle ne tient pas à grand-chose près. **Ce qui est sûr sans elle** : la
+revue de référence du domaine écrit « asymptomatic » pour un à deux mois de
+traitement, alors que les auteurs primaires décrivent, à 54 jours, des sujets
+qui ne montent plus une côte.
 
 9t. **Et, directement sur la question du chantier** : « Carnitine stores will
 also be relatively reduced if muscle mass is decreased. [...] reduction in
@@ -1834,10 +1841,12 @@ Melegh 1997, Lennon 1986, Harper 1993 (PMID 8472351), Pooyandjoo 2016,
 Talenezhad 2020, Davis 1990, Sachan 2000 et Sachan 2005. Le détail et les DOI
 sont en section 8, aux points 8a, 8b et 8e à 8s.
 
-9ah. **S'ajoutent à la liste, nés de ces lectures** : Abrahamsson 1995b en
-entier, pour vérifier si ses sept adultes sont bien le groupe 2 de 1996 (9s) ;
-de Sousa 1988 en entier, pour savoir si sa carnitine musculaire est « preserved »
-comme l'écrit Brass ou plus haute comme le retient le point 4decies (9r) ;
-Opalka 2001, cité par Brass pour le sexe et pour l'âge, jamais vu ici ; et
-Lombard 1989, d'où viennent les 0,07 mmol/j de biosynthèse et les 0,28 mmol/j
-d'apport alimentaire (9p).
+9ah. **S'ajoutent à la liste, nés de ces lectures** : **Opalka 2001**, cité par
+Brass à la fois pour la différence entre les sexes et pour l'âge, jamais vu ici
+(`10.1016/s0009-8981(01)00804-x`, déjà demandé en 8n) ; **Lombard 1989**, d'où
+viennent les 0,07 mmol/j de biosynthèse et les 0,28 mmol/j d'apport alimentaire
+(9p), à chercher avant de demander ; **Moorthy 1983** et **Hiatt 1992**, les
+deux appuis de Brass pour la baisse de moitié en hémodialyse (9q), à croiser
+avec Evans 2004 et Debska-Slizien 2007 déjà demandés. Les deux vérifications
+annoncées plus haut sont faites et n'ont besoin de rien : de Sousa 1988 (9r) et
+Abrahamsson 1995b (9s) étaient déjà lus en entier dans cette note.
