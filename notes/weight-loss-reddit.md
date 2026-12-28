@@ -2,7 +2,7 @@
 
 *Note de travail du 28 décembre 2026, réécrite le même jour. Rien ici n'est une page du site. Paragraphes numérotés pour que Perig réponde par numéro.*
 
-> **Règle de cette note** (Perig, 28 décembre 2026) : **respecter les humains avant mes opinions.** La première version triait les témoignages selon qu'ils servaient ou non l'explication que j'avais construite : 43 trouvailles sur 85 avaient disparu, dont la plus grosse perte du corpus, le seul cas reliant la température au poids, et la critique de l'apport de référence formulée par un lecteur de forum. Ici, ce que les gens rapportent vient en premier et au complet. Les mécanismes viennent après, comme une tentative de réponse à ce qu'ils décrivent, et là où je n'ai pas de mécanisme je le dis sans retirer le témoignage.
+> **Règle de cette note** (Perig, 28 décembre 2026) : **respecter les humains avant mes opinions**, et donc : **ce sont les déclarations qui jugent les mécanismes, et non l'inverse** (voir 2w-ter, où un mécanisme avait survécu à sa propre réfutation). La première version triait les témoignages selon qu'ils servaient ou non l'explication que j'avais construite : 43 trouvailles sur 85 avaient disparu, dont la plus grosse perte du corpus, le seul cas reliant la température au poids, et la critique de l'apport de référence formulée par un lecteur de forum. Ici, ce que les gens rapportent vient en premier et au complet. Les mécanismes viennent après, comme une tentative de réponse à ce qu'ils décrivent, et là où je n'ai pas de mécanisme je le dis sans retirer le témoignage.
 
 ---
 
@@ -60,7 +60,9 @@
 
 **2j. `ebycost`** : taux critiquement bas, 15 000 UI/semaine, brouillard et fatigue levés, « I felt manic compared to before », motivation, **20 livres** après.
 
-**2k. Le plafond, décrit deux fois.** `1jnshsq` : « I lost my appetite and dropped 20 pounds in about 2 months. After that my appetite has came back and now I'm eating just like I was before and **the weight loss completely stopped**. » `mgk8cdx` : 18 livres puis stagnation.
+**2k. Deux personnes sur quinze décrivent un arrêt.** `1jnshsq` : « I lost my appetite and dropped 20 pounds in about 2 months. After that my appetite has came back and now I'm eating just like I was before and **the weight loss completely stopped**. » `mgk8cdx` : 18 livres puis stagnation. `mut3lg8` ralentit sans s'arrêter (« The weight loss has slowed down but I am still slowly losing »), et chez `1ita58w` l'arrêt vient du médecin, pas du corps.
+
+**2k-bis. Et la distribution dit le contraire d'un plafond.** Pertes chiffrées dans ces récits, dans l'ordre : **110 livres (50 kg), 88 livres (40 kg), 75 livres, 60 livres**, 30, 30, 25, 23, 20, 20, 18, 15, 14, 10+10, 10, 9, 9. Il n'y a pas de seuil autour de 15 à 20 livres : il y a une dispersion sans borne haute, et les quatre plus grosses pertes ne mentionnent aucun ralentissement — `n9rse89` est encore en route vers son objectif, `i9ki184` reprend sa perte après une interruption.
 
 **2l. Arrêt-reprise, deux autres.** `1j4jtza` : 10 livres à la première recharge ; arrêt de plusieurs mois, les symptômes reviennent **mais pas le poids** ; reprise, 10 livres de plus. `1ita58w` (137 pts) : D3+K2, 30 livres en 5 mois, le médecin fait arrêter pour taux « trop haut », rechute décrite en trois semaines.
 
@@ -90,7 +92,11 @@
 
 **2v-ter. Et une contradiction qu'il faut laisser ouverte.** McCarty et Thomas 2003 (Med Hypotheses, doi:10.1016/s0306-9877(03)00227-5, **résumé**) soutiennent l'inverse sur la PTH : elle augmenterait le calcium intracellulaire de l'adipocyte, lequel active la **phosphodiestérase 3B** — l'enzyme même par laquelle l'insuline bloque la lipolyse — et **émousserait donc la réponse lipolytique aux catécholamines** ; un bon statut en vitamine D, en abaissant la PTH, serait alors bénéfique. C'est un article d'hypothèse, pas une expérience. Lecture possible, et elle est **de moi, pas publiée** : le PTH1R est couplé à la fois à Gs (AMPc, PKA, lipolyse) et à Gq (phospholipase C, calcium, antilipolyse), et la résultante dépendrait du contexte et de la durée. Personne n'a tranché chez l'humain obèse.
 
-**2w. Donc recharger en D3 supprime la PTH, ce qui fait baisser le calcitriol.** La réserve monte, l'hormone baisse. Le supplément ne pousse pas l'adipocyte, il retire un frein. Et comme le frein ne peut être retiré qu'une fois, l'effet **doit** s'arrêter à la réplétion — ce que 2k décrit, et ce qu'un coupe-faim ne ferait pas.
+**2w. Donc recharger en D3 supprime la PTH, ce qui fait baisser le calcitriol.** La réserve monte, l'hormone baisse. Le supplément ne pousse pas l'adipocyte, il retire un frein.
+
+**2w-bis. Et ici mon raisonnement est réfuté par les témoignages.** J'en tirais que le frein ne pouvant être retiré qu'une fois, l'effet **devait** plafonner à la réplétion, autour de 30 à 40 ng/ml — et j'ai écrit « plafond » en titre de 2k sur la foi de deux récits. **La distribution de 2k-bis dit non** : 110, 88, 75 et 60 livres ne sont pas des plafonds à 15-20 livres. La suppression de la PTH, à elle seule, ne rend donc pas compte de ce que les gens décrivent. Ce qui survit : la voie qui n'a pas de butée par la PTH, c'est-à-dire la signalisation locale par le récepteur membranaire (2t), dont la concentration dépend du calcitriol que l'adipocyte fabrique lui-même et qui n'a aucune raison de s'arrêter à un seuil sérique.
+
+**2w-ter. Comment l'erreur s'est produite, parce qu'elle est instructive.** Les quatre récits qui réfutent le plafond — `i9ki184`/`i9kht0w`, `m9iomcw`, `n9rse89`, `ikocrr9` — **sont exactement quatre des 43 que j'avais supprimés** de la première version. La censure et la théorie étaient le même geste : j'ai retiré les données qui contredisaient le mécanisme que je construisais, puis, quand Perig m'a fait les réintroduire, je les ai remises sans corriger le mécanisme. La règle de cette note n'est donc pas seulement de tout garder : c'est que **ce sont les déclarations qui jugent les mécanismes, et non l'inverse**.
 
 **2x. Pourquoi les essais ne verraient pas cela.** Ils randomisent une dose sur des populations majoritairement replètes, sans ajuster au poids, mesurent le poids et non l'appétit, et ne rapportent ni PTH ni calcitriol. Les récits ci-dessus partent tous d'un taux bas. **Je n'ai pas lu ces essais** (0c) : je parle de leur construction, pas de leurs résultats.
 
