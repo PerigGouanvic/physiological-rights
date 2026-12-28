@@ -20,7 +20,7 @@
 
 ## 1. Vitamine D : relevé complet
 
-**1a. Volume.** 304 messages, **258 auteurs distincts** mentionnant vitamine D et changement de poids ; 55 messages avec attribution causale explicite ; 51 messages de 37 auteurs pour les pertes survenues **après** le début de la supplémentation.
+**1a. Volume.** 304 messages, **258 auteurs distincts** (le comptage par auteur, et non par message, est fait partout dans cette partie : voir 1b-bis et 1h) mentionnant vitamine D et changement de poids ; 55 messages avec attribution causale explicite ; 51 messages de 37 auteurs pour les pertes survenues **après** le début de la supplémentation.
 
 **1b. Pertes chiffrées, toutes celles du relevé, par ordre de grandeur.**
 
@@ -42,17 +42,26 @@
 - **`m9i22cm`** — taux 13, 50 000 UI/semaine, **9 livres en 5 semaines**.
 - **`g9te4jx`** — 4000 UI/j, taux 129, **9 livres** sans essayer.
 
+**1b-bis. Déduplication par auteur, et elle va dans un sens inattendu.** Les 19 récits du point 1b proviennent d'environ **quatorze personnes**, pas dix-neuf. Trois regroupements :
+- **`i9ki184` et `i9kht0w`** sont un seul auteur (même récit, 50 kg).
+- **`2cf345dc70`** écrit `1j4jtza` **et** `1iaxfl3`.
+- **`a57a90f17d`** écrit **quatre** des récits : `mut3lg8`, `1jnshsq`, `mgk8cdx` et `m9i22cm`.
+
+**Conséquence à retenir pour qui lira ce brief** : les deux récits d'arrêt de la perte (`1jnshsq`, 20 livres puis plus rien ; `mgk8cdx`, 18 livres puis stagnation) et celui du ralentissement (`mut3lg8`) **sont la même personne**. L'observation « la perte s'arrête » repose donc sur **un seul témoin**, et non sur trois. Les grandes pertes (50 kg, 40 kg, 75 livres, 60 livres) viennent, elles, de **quatre auteurs différents**.
+
 **1c. Taux de départ cités** : 7, 9, 12, 13, 13, 14, 15, 20, 21 ng/ml.
 
 **1d. Arrêts et reprises rapportés** : `i9ki184` (arrêt → reprise de poids → reprise du supplément → reperte), `1j4jtza` (arrêt → symptômes revenus, poids non repris → reprise → nouvelle perte), `1ita58w` (arrêt imposé par le médecin → rechute).
 
-**1e. Arrêts de la perte** : deux auteurs sur les dix-sept ci-dessus (`1jnshsq`, `mgk8cdx`). Un ralentit sans s'arrêter (`mut3lg8`). Un arrêt est dû au médecin (`1ita58w`).
+**1e. Arrêts de la perte** : `1jnshsq` et `mgk8cdx`, plus `mut3lg8` qui ralentit sans s'arrêter — **un seul et même auteur pour les trois** (voir 1b-bis), soit **un témoin sur les quatorze**. Un quatrième arrêt (`1ita58w`) est imposé par le médecin.
 
 **1f. Ordre des changements, tel qu'ils le racontent.** Dans tous les récits où plusieurs changements sont mentionnés, l'énergie, l'humeur, le brouillard ou la motivation viennent **avant** le poids : `i9kht0w` (dépression et absence d'énergie d'abord), `n9rse89` (phase dépressive levée, « night and day », puis la perte), `ebycost` (brouillard et fatigue, puis motivation, puis poids), `h5m89b4` (vivacité d'esprit, puis poids), `ikocrr9` (énergie et motivation, arrêt de l'antidépresseur, puis poids).
 
 **1g. Contre-exemples.** `jspnf3z` : vitamine D qui **baisse** malgré 60 livres perdues.
 
-**1h. Le médecin de r/VitaminD.** Un auteur (pseudonyme haché `a9d814a889`, **3611 messages** dans r/VitaminD et 392 dans r/Supplements ; second compte `ea89e52bf6`, 41 messages) se présente comme médecin, dit suivre « close to 5,000 patients » et avoir écrit un livre. Ce qu'il écrit : 30 000 UI/j, cible 100–140 ng/ml, seuil de 50 ng/ml pour « activer les effets autocrines », magnésium autant que toléré ; analogie de l'ours — la baisse de l'angle solaire ferait chuter la vitamine D, ce qui augmenterait l'appétit, ralentirait le métabolisme et augmenterait l'absorption des graisses pour l'hiver. Chiffres avancés : 8 à 10 livres par mois ; « a dozen men lost 75 lbs in three months » (`lwy9pnk`) ; « one woman lost 200 lbs over two years ». **Source unique, non vérifiée, avec un livre à vendre, et qui augmente à elle seule le nombre de récits de perte sous vitamine D dans le corpus.**
+**1h. Le médecin de r/VitaminD.** Un auteur (pseudonyme haché `a9d814a889`, **3611 messages** dans r/VitaminD et 392 dans r/Supplements ; second compte `ea89e52bf6`, 41 messages) se présente comme médecin, dit suivre « close to 5,000 patients » et avoir écrit un livre. Ce qu'il écrit : 30 000 UI/j, cible 100–140 ng/ml, seuil de 50 ng/ml pour « activer les effets autocrines », magnésium autant que toléré ; analogie de l'ours — la baisse de l'angle solaire ferait chuter la vitamine D, ce qui augmenterait l'appétit, ralentirait le métabolisme et augmenterait l'absorption des graisses pour l'hiver. Chiffres avancés : 8 à 10 livres par mois ; « a dozen men lost 75 lbs in three months » (`lwy9pnk`) ; « one woman lost 200 lbs over two years ». **Ce qu'il pèse réellement dans ce relevé, mesuré** : **19 messages sur 304 (6,2 %)**, **2 auteurs sur 258**, et **zéro des 19 récits chiffrés du point 1b** — aucun des cas rapportés ici n'est de lui. Dans le sous-ensemble plus étroit des pertes survenues après le début du traitement (51 messages, 37 auteurs), il pèse 12 messages et 2 auteurs. Sa source est unique et non vérifiée, et il vend un livre ; **il ne porte en revanche aucun des résultats présentés ici**.
+
+*(Une version antérieure de ce brief écrivait qu'il « augmente à lui seul le nombre de récits de perte sous vitamine D ». C'était faux, et non mesuré : cette phrase aurait conduit le lecteur à escompter les résultats de la partie I, qui ne lui doivent rien.)*
 
 ## 2. Calcium : le relevé, et son absence
 
