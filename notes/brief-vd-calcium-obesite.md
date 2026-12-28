@@ -6,11 +6,25 @@
 
 ---
 
+## 0bis. Correction du 28 décembre 2026 — comptage par auteur
+
+**Règle.** On compte les **auteurs**, jamais les messages : une même personne écrit souvent plusieurs messages et plusieurs fils, et le relevé initial comptait les messages.
+
+**Ce que la vérification du champ d'auteur a changé**, corpus `physiological-rights-reddit` en main :
+
+1. Les dix-sept récits chiffrés de la section 1b sont **treize personnes**, dont onze attribuent la perte à la vitamine D (deux écartés : l'un n'attribue rien à la vitamine D, l'autre est en régime carnivore simultané).
+2. Les trois observations « la perte s'arrête ou plafonne » sont **un seul auteur compté trois fois**, et son dernier message dément son propre arrêt. L'idée d'un plafond ne repose sur rien dans ce corpus.
+3. Les plus grandes pertes viennent d'auteurs distincts, mais deux d'entre eux ne sont pas des témoins ordinaires : l'un déclare une co-intervention (régime et sport), l'autre a 790 messages dans le corpus.
+4. Le médecin de r/VitaminD ne porte **aucun** des récits comptés (détail en 1h). L'avoir invoqué pour faire douter du relevé était une erreur : il n'affecte aucun chiffre.
+5. Les 258 auteurs de la partie I sont ceux qui mentionnent vitamine D et poids dans un même message, **pas** ceux qui rapportent une perte. Toute phrase qui leur attribue un récit est fausse (corrigé en 14f et 14g).
+
+---
+
 ## 0. Statut de lecture
 
 **0a.** Aucun texte intégral d'article lu. Tout ce qui est cité en partie II est lu **au résumé** sur PubMed, sauf mention contraire.
 
-**0b.** Reddit : corpus privé `physiological-rights-reddit`, 21 subs, posts et commentaires. Lu par extraits produits par scripts (fenêtres de 600 à 1800 caractères), pas les fils entiers. Les récits suivis sur plusieurs messages d'un même auteur sont signalés.
+**0b.** Reddit : corpus privé `physiological-rights-reddit`, 21 subs, posts et commentaires. Le 28 décembre 2026, le champ d'auteur de chaque récit cité a été vérifié dans le corpus, et tous les messages des auteurs clés ont été lus en entier (voir 0bis). Le reste est lu par extraits produits par scripts (fenêtres de 600 à 1800 caractères), pas les fils entiers. Les récits suivis sur plusieurs messages d'un même auteur sont signalés.
 
 **0c.** Non consulté : le blog et le livre du médecin de r/VitaminD (sites en JavaScript seul, archive.org indisponible).
 
@@ -20,48 +34,40 @@
 
 ## 1. Vitamine D : relevé complet
 
-**1a. Volume.** 304 messages, **258 auteurs distincts** (le comptage par auteur, et non par message, est fait partout dans cette partie : voir 1b-bis et 1h) mentionnant vitamine D et changement de poids ; 55 messages avec attribution causale explicite ; 51 messages de 37 auteurs pour les pertes survenues **après** le début de la supplémentation.
+**1a. Volume, et ce que ces nombres comptent.** 304 messages mentionnent vitamine D et changement de poids, écrits par **258 auteurs distincts** ; 55 messages portent une attribution causale explicite ; 51 messages de 37 auteurs concernent les pertes survenues **après** le début de la supplémentation. Ces 258 auteurs sont ceux qui parlent des deux sujets dans un même message. **Ce n'est pas le nombre de personnes rapportant une perte**, qui est beaucoup plus petit et donné en 1b.
 
-**1b. Pertes chiffrées, toutes celles du relevé, par ordre de grandeur.**
+**1b. Pertes chiffrées, par auteur, toutes celles du relevé.** Le relevé citait dix-sept récits ; la vérification du champ d'auteur dans le corpus (28 décembre 2026, correction en tête de brief) les ramène à **treize personnes**, dont **onze** attribuent la perte à la vitamine D. Chaque entrée est une personne.
 
-- **`i9ki184` + `i9kht0w`** (r/Supplements, même auteur) — **50 kg** depuis 120 kg, environ un an. Carence diagnostiquée par son médecin. Arrêt — « thinking I'm probably fine now » — reprise de 10 kg **en comptant les calories**, puis reprise du supplément et perte qui redémarre. « I basically have far better control of my appetite now, for some reason before it I was severly severly depressed with no energy. »
-- **`n9rse89`** (r/Biohackers, 22 pts) — **125 → 85 kg**, objectif 80 kg et 15 % de masse grasse. D3 à « 7 or something », 50 000 UI/semaine pendant 4 semaines, « Massive difference. Literally night and day. » Il précise : « I made a ton of changes to get here but it all started with that Vit D3. »
-- **`m9iomcw`** (r/VitaminD) — **250+ → 175 livres** en six mois. « without me even realizing it until people started commenting on it ».
-- **`ikocrr9`** (r/Supplements) — taux à 12, 50 000 UI/semaine de D2 puis 2000 UI/j de D3 avec K2 100 mg et magnésium chélaté 270 mg, taux à 50 après six mois, **60 livres**. Il était venu consulter pour reprendre la sertraline ; il a pu l'arrêter.
-- **`1ita58w`** (137 pts) — D3 + K2, **30 livres en 5 mois**. Le médecin lui fait arrêter au motif que le taux est trop haut ; rechute décrite en trois semaines.
-- **`h5m89b4`** (r/VitaminD) — 20 000 UI/j pendant trois mois. Décrit d'abord le gain cognitif (« I couldnt ever crack a joke that makes people laugh but now i can make 3-4 people laugh or smile at my joke everyday »), puis **30 livres**.
-- **`1gc6phy`** (r/Biohackers, 24 pts) — **25 livres**, sans exercice conventionnel ni régime restrictif ; balance rangée depuis un an, ressortie pour un bilan de vitamine D.
-- **`mut3lg8`** (r/VitaminD) — 50 000 UI, **18 livres en quelques mois** puis **23 livres à six mois**, appétit « reduce significantly ». « The weight loss has slowed down but I am still slowly losing. » Et : « People tend to say on this Reddit page that starting vitamin d when ur low won't help u lose weight, but in my experience, it does, especially if u were overweight bc of the low vitamin d. »
-- **`1jnshsq`** — « I lost my appetite and dropped 20 pounds in about 2 months. After that my appetite has came back and now I'm eating just like I was before and **the weight loss completely stopped**. »
-- **`ebycost`** — taux critiquement bas, 15 000 UI/semaine. Brouillard et fatigue levés, « I felt manic compared to before », motivation ; **20 livres** ensuite.
-- **`mgk8cdx`** — **18 livres** puis stagnation.
-- **`jm006m3`** — 14 → 97 ng/ml sous 10 000 UI + K2, **15 livres en 5 mois « without trying »**, anémie corrigée.
-- **`lp29tr`** — 9 → 23 ng/ml, 50 000 UI/semaine, **14 livres en trois mois et demi**, sans changer régime ni exercice.
-- **`1j4jtza`** — **10 livres** à la première recharge ; arrêt de plusieurs mois, symptômes revenus **mais pas le poids** ; reprise, **10 livres** de plus.
-- **`1iaxfl3`** (r/VitaminD, 13 pts) — **10 livres** inexpliquées, reliées après coup. Titre : « Is it true people start losing weight when taking Vitamin D and bringing their levels up? »
-- **`m9i22cm`** — taux 13, 50 000 UI/semaine, **9 livres en 5 semaines**.
-- **`g9te4jx`** — 4000 UI/j, taux 129, **9 livres** sans essayer.
+- **`9525835363`** (r/Supplements, messages `i9ki184` et `i9kht0w`) — **50 kg** depuis 120 kg, environ un an. Carence diagnostiquée par son médecin. Arrêt — « thinking I'm probably fine now » — reprise de 10 kg **en comptant les calories**, puis reprise du supplément et perte qui redémarre. « I basically have far better control of my appetite now, for some reason before it I was severly severly depressed with no energy. »
+- **`cc822c26e8`** (r/Biohackers, `n9rse89`, 22 pts) — **125 → 85 kg** en 18 mois, objectif 80 kg et 15 % de masse grasse. D3 à « 7 or something », 50 000 UI/semaine pendant 4 semaines puis 10 000 UI/jour, taux remonté à 55. « Massive difference. Literally night and day. » **Co-intervention déclarée par lui-même** : régime hypocalorique pauvre en glucides, tennis et musculation deux à trois fois par semaine. « I made a ton of changes to get here but it all started with that Vit D3. »
+- **`62a79dcae6`** (r/VitaminD, `m9iomcw`) — **250+ → 175 livres** en six mois. « without me even realizing it until people started commenting on it ». **Posteur très prolifique** : 790 messages dans le corpus, surtout r/VitaminD et r/Magnesium, sur un ton de prosélyte, avec deux cycles personnels de correction puis rechute du taux. Ce n'est pas un témoin de passage.
+- **`7099c71181`** (r/Supplements, `ikocrr9`) — taux à 12, 50 000 UI/semaine de D2 pendant 12 semaines puis 2000 UI/j de D3 avec K2 100 mg et magnésium chélaté 270 mg, taux à 50 après six mois, **60 livres**. Il était venu consulter pour reprendre la sertraline ; il a pu l'arrêter. Il rapporte la médiation : « lost 60 lbs since **because of desire to exercise** ».
+- **`7619e6ff3f`** (r/Biohackers, `1ita58w`, 137 pts) — D3 + K2, **30 livres en 5 mois**. Le médecin lui fait arrêter au motif que le taux est trop haut ; rechute décrite en trois semaines.
+- **`b818258ded`** (r/VitaminD, `h5m89b4`) — 20 000 UI/j pendant trois mois. Décrit d'abord le gain cognitif (« I couldnt ever crack a joke that makes people laugh but now i can make 3-4 people laugh or smile at my joke everyday »), puis **30 livres**.
+- **`a57a90f17d`** (r/VitaminD, sept messages de janvier à mai 2025 : `m9i22cm`, `me8t1xo`, `mgk8cdx`, `mi78ebj`, `1jnshsq`, `mky3ito`, `mut3lg8`) — **une seule trajectoire**, que le relevé comptait quatre fois. Femme, post-partum après 18 mois d'allaitement, taux 13, 50 000 UI/semaine. 9 livres à 5 semaines ; 18 livres à deux mois avec « kinda stagnant since hitting -15lbs » ; le 31 mars, « I lost my appetite and dropped 20 pounds in about 2 months. After that my appetite has came back… and the weight loss completely stopped », et elle demande si arrêter un mois puis reprendre ramènerait la coupe-faim ; **le 29 mai, 23 livres au total, « The weight loss has slowed down but I am still slowly losing »**. Appétit : « I eat half of what I used to before. » Et : « People tend to say on this Reddit page that starting vitamin d when ur low won't help u lose weight, but in my experience, it does. » Elle signale aussi une aménorrhée d'un mois au début.
+- **`564315ab22`** (r/Nootropics, `ebycost`, 109 pts) — taux critiquement bas, 15 000 UI/semaine. Brouillard et fatigue levés, « I felt manic compared to before », motivation ; **20 livres** ensuite.
+- **`8956515937`** (r/VitaminD, `lp29tr`) — 9 → 23 ng/ml, 50 000 UI/semaine, **14 livres en trois mois et demi**, sans changer régime ni exercice.
+- **`2cf345dc70`** (r/VitaminD, `1j4jtza` et `1iaxfl3`) — **10 livres** à la première recharge, reliées après coup à la vitamine D ; arrêt de plusieurs mois, symptômes revenus **mais pas le poids** ; reprise, **10 livres** de plus.
+- **`b6deb65a9c`** (r/Supplements, `g9te4jx`) — 4000 UI/j, taux 129, **9 livres** sans essayer, avec arrêt d'une chute de cheveux.
 
-**1b-bis. Déduplication par auteur, et elle va dans un sens inattendu.** Les 19 récits du point 1b proviennent d'environ **quatorze personnes**, pas dix-neuf. Trois regroupements :
-- **`i9ki184` et `i9kht0w`** sont un seul auteur (même récit, 50 kg).
-- **`2cf345dc70`** écrit `1j4jtza` **et** `1iaxfl3`.
-- **`a57a90f17d`** écrit **quatre** des récits : `mut3lg8`, `1jnshsq`, `mgk8cdx` et `m9i22cm`.
+**Deux récits du relevé initial sont écartés du décompte**, et dits ici pour qu'on sache pourquoi :
 
-**Conséquence à retenir pour qui lira ce brief** : les deux récits d'arrêt de la perte (`1jnshsq`, 20 livres puis plus rien ; `mgk8cdx`, 18 livres puis stagnation) et celui du ralentissement (`mut3lg8`) **sont la même personne**. L'observation « la perte s'arrête » repose donc sur **un seul témoin**, et non sur trois. Les grandes pertes (50 kg, 40 kg, 75 livres, 60 livres) viennent, elles, de **quatre auteurs différents**.
+- `66555f7fdb` (`1gc6phy`, r/Biohackers, 24 pts) — 25 livres. **N'attribue rien à la vitamine D** : sa liste de ce qui a marché est « ne pas y penser, relâchement myofascial, libération émotionnelle, poissons gras, respiration ». La vitamine D n'est que la raison pour laquelle il a ressorti sa balance ce jour-là.
+- `2a1cdc8b53` (`jm006m3`, r/Supplements, 23 pts) — 14 → 97 ng/ml sous 10 000 UI + K2, 15 livres en 5 mois « without trying », anémie corrigée — mais **en régime carnivore simultané**, qu'il mentionne dans la même phrase.
 
-**1c. Taux de départ cités** : 7, 9, 12, 13, 13, 14, 15, 20, 21 ng/ml.
+**1c. Taux de départ cités** par les onze auteurs retenus : 7, 9, 12, 13 ng/ml, et « critically low » sans chiffre. Les autres ne donnent pas de taux de départ ; le 129 de `b6deb65a9c` et le 97 de l'auteur écarté sont des taux atteints, pas de départ. (La liste de neuf valeurs du relevé initial mêlait des récits écartés et des taux d'arrivée.)
 
-**1d. Arrêts et reprises rapportés** : `i9ki184` (arrêt → reprise de poids → reprise du supplément → reperte), `1j4jtza` (arrêt → symptômes revenus, poids non repris → reprise → nouvelle perte), `1ita58w` (arrêt imposé par le médecin → rechute).
+**1d. Arrêts et reprises rapportés** : `9525835363` (arrêt → reprise de poids → reprise du supplément → reperte), `2cf345dc70` (arrêt → symptômes revenus, poids non repris → reprise → nouvelle perte), `7619e6ff3f` (arrêt imposé par le médecin → rechute).
 
-**1e. Arrêts de la perte** : `1jnshsq` et `mgk8cdx`, plus `mut3lg8` qui ralentit sans s'arrêter — **un seul et même auteur pour les trois** (voir 1b-bis), soit **un témoin sur les quatorze**. Un quatrième arrêt (`1ita58w`) est imposé par le médecin.
+**1e. Arrêts de la perte : un seul auteur, qui s'est ensuite démenti.** Le relevé initial comptait trois observations de plafond (`1jnshsq`, `mgk8cdx`, `mut3lg8`). Ce sont **les trois mêmes messages d'une seule personne**, `a57a90f17d`, et son dernier message, deux mois après celui qui annonçait l'arrêt complet, dit 23 livres et une perte qui continue lentement. **Aucun autre auteur du relevé ne décrit de plafond.** Un quatrième arrêt, chez `7619e6ff3f`, est imposé par son médecin et non par le corps.
 
-**1f. Ordre des changements, tel qu'ils le racontent.** Dans tous les récits où plusieurs changements sont mentionnés, l'énergie, l'humeur, le brouillard ou la motivation viennent **avant** le poids : `i9kht0w` (dépression et absence d'énergie d'abord), `n9rse89` (phase dépressive levée, « night and day », puis la perte), `ebycost` (brouillard et fatigue, puis motivation, puis poids), `h5m89b4` (vivacité d'esprit, puis poids), `ikocrr9` (énergie et motivation, arrêt de l'antidépresseur, puis poids).
+**1f. Ordre des changements, tel qu'ils le racontent.** Dans les cinq récits où plusieurs changements sont mentionnés, l'énergie, l'humeur, le brouillard ou la motivation viennent **avant** le poids : `9525835363` (dépression et absence d'énergie d'abord), `cc822c26e8` (phase dépressive levée, « night and day », puis la perte), `564315ab22` (brouillard et fatigue, puis motivation, puis poids), `b818258ded` (vivacité d'esprit, puis poids), `7099c71181` (énergie et motivation, arrêt de l'antidépresseur, puis désir d'exercice, puis poids). S'y ajoute l'appétit, dit explicitement par `9525835363`, `a57a90f17d` et `564315ab22`.
 
-**1g. Contre-exemples.** `jspnf3z` : vitamine D qui **baisse** malgré 60 livres perdues.
+**1g. Contre-exemples.** `ec0a16aaaa` (`jspnf3z`) : vitamine D qui **baisse de 4 points** sous supplément malgré 60 livres perdues — il l'attribue à la restriction alimentaire.
 
-**1h. Le médecin de r/VitaminD.** Un auteur (pseudonyme haché `a9d814a889`, **3611 messages** dans r/VitaminD et 392 dans r/Supplements ; second compte `ea89e52bf6`, 41 messages) se présente comme médecin, dit suivre « close to 5,000 patients » et avoir écrit un livre. Ce qu'il écrit : 30 000 UI/j, cible 100–140 ng/ml, seuil de 50 ng/ml pour « activer les effets autocrines », magnésium autant que toléré ; analogie de l'ours — la baisse de l'angle solaire ferait chuter la vitamine D, ce qui augmenterait l'appétit, ralentirait le métabolisme et augmenterait l'absorption des graisses pour l'hiver. Chiffres avancés : 8 à 10 livres par mois ; « a dozen men lost 75 lbs in three months » (`lwy9pnk`) ; « one woman lost 200 lbs over two years ». **Ce qu'il pèse réellement dans ce relevé, mesuré** : **19 messages sur 304 (6,2 %)**, **2 auteurs sur 258**, et **zéro des 19 récits chiffrés du point 1b** — aucun des cas rapportés ici n'est de lui. Dans le sous-ensemble plus étroit des pertes survenues après le début du traitement (51 messages, 37 auteurs), il pèse 12 messages et 2 auteurs. Sa source est unique et non vérifiée, et il vend un livre ; **il ne porte en revanche aucun des résultats présentés ici**.
+**1h. Le médecin de r/VitaminD, et son poids réel.** Un auteur (pseudonyme haché `a9d814a889`, **3611 messages** dans r/VitaminD et 392 dans r/Supplements ; second compte `ea89e52bf6`, 41 messages) se présente comme médecin, dit suivre « close to 5,000 patients » et avoir écrit un livre. Ce qu'il écrit : 30 000 UI/j, cible 100–140 ng/ml, seuil de 50 ng/ml pour « activer les effets autocrines », magnésium autant que toléré ; analogie de l'ours — la baisse de l'angle solaire ferait chuter la vitamine D, ce qui augmenterait l'appétit, ralentirait le métabolisme et augmenterait l'absorption des graisses pour l'hiver. Chiffres avancés : 8 à 10 livres par mois ; « a dozen men lost 75 lbs in three months » (`lwy9pnk`) ; « one woman lost 200 lbs over two years ».
 
-*(Une version antérieure de ce brief écrivait qu'il « augmente à lui seul le nombre de récits de perte sous vitamine D ». C'était faux, et non mesuré : cette phrase aurait conduit le lecteur à escompter les résultats de la partie I, qui ne lui doivent rien.)*
+**Il ne porte aucun des récits de la section 1b** : les onze auteurs retenus et les deux écartés sont tous d'autres personnes. Dans le relevé, il pèse 19 messages sur 304 et 2 auteurs sur 258. Un comptage indépendant sur les 21 subs, avec un filtre plus large (mention de vitamine D **et** d'un mot de poids, d'appétit ou de faim), donne 13 164 messages de 8 530 auteurs, dont 276 de lui ; dans le sous-ensemble qui contient une perte chiffrée, 1 964 messages de 1 661 auteurs, dont 40 de lui — **2 % des messages, 1 auteur sur 8 530**. Sa source reste unique, non vérifiée, et il vend un livre : **cela n'affecte aucun chiffre de ce brief et ne justifie pas d'escompter les récits.** Une seule conséquence réelle : il est le plus gros contributeur identifié de messages de perte dans r/VitaminD, donc les témoins ultérieurs du sub ont lu son protocole, et les 50 000 UI par semaine qui reviennent dans plusieurs récits ne sont pas des choix indépendants les uns des autres.
 
 ## 2. Calcium : le relevé, et son absence
 
@@ -69,7 +75,7 @@
 
 **2b. Aucun n'est un récit de changement de poids attribué au calcium.** Les mieux notés portent sur l'os et les fractures (`12b6sdp`, `nhpzfy`), sur les électrolytes en régime cétogène ou carnivore (`11wl0zf`, `1dl02hr`, `1rfb4ee`), sur des piles de suppléments (`16rh1j`, `1goj08e`), ou relaient une étude de mortalité (`3swqts`, `3t8jvt`). Un seul conseil de dosage apparaît et il déconseille le supplément : « you need to take the magnesium with a source of calcium, aim for at least a 1 to 1 ratio… **Don't supplement calcium.** » (`n7vo94t`).
 
-**2c. C'est le résultat Reddit le plus net sur le calcium** : dans un corpus où la vitamine D produit **258 auteurs distincts** rapportant un changement de poids, le calcium en produit **zéro**. Les gens ne l'essaient pas, ne le relient pas au poids, et n'en parlent qu'à propos de l'os et des crampes.
+**2c. C'est le résultat Reddit le plus net sur le calcium** : dans un corpus où la vitamine D produit 258 auteurs qui parlent des deux sujets et onze qui attribuent une perte, le calcium en produit **zéro** des deux. Les gens ne l'essaient pas, ne le relient pas au poids, et n'en parlent qu'à propos de l'os et des crampes.
 
 **2d. Produits laitiers.** 4063 passages associent un mot laitier à une perte de poids, mais ils sont presque entièrement produits par r/keto et r/CarnivoreDiet, où le fromage est un aliment du régime et non une intervention : la perte y est attribuée au retrait des glucides. Aucun récit n'attribue une perte à l'apport calcique.
 
@@ -203,6 +209,6 @@
 
 **14e.** Le récepteur membranaire est-il une cible ? Un agoniste et un antagoniste spécifiques existaient en 2001, l'expérience n'a pas été poursuivie (13e).
 
-**14f.** Les 258 auteurs de la partie I décrivent une séquence constante : fonction d'abord (énergie, humeur, brouillard, motivation, température), poids ensuite. **Aucun des travaux de la partie II ne mesure cette séquence.**
+**14f.** Les onze auteurs retenus en 1b décrivent une séquence constante, explicite chez cinq d'entre eux : fonction d'abord (énergie, humeur, brouillard, motivation, appétit), poids ensuite. **Aucun des travaux de la partie II ne mesure cette séquence.** (Les 258 auteurs du relevé sont ceux qui mentionnent vitamine D et poids dans un même message ; ils ne rapportent pas tous une perte.)
 
-**14g.** Pourquoi le calcium, déficitaire chez 66 % de l'humanité, sans test de statut, et associé par Heaney à 8 kg pour 1000 mg/jour, n'apparaît-il **dans aucun des 258 récits** ?
+**14g.** Pourquoi le calcium, déficitaire chez 66 % de l'humanité, sans test de statut, et associé par Heaney à 8 kg pour 1000 mg/jour, n'apparaît-il **dans aucun récit de perte du corpus**, quand la vitamine D en produit onze rien que dans ce relevé ?
