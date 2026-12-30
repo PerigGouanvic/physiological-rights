@@ -64,6 +64,7 @@ C'est le seul vrai blocage du lancement.
 - 4c1. **File de production prête le 23 décembre 2026** : `notes/lancement/HEBDOMADAIRES.md`, quatorze vidéos courtes avec scripts, sources et précautions. Une autre session les fabrique. L'état de chacune se lit dans la file.
 - 4c1a. **Les quatorze sont fabriquées et montrées à Perig, muettes, le 24 décembre 2026.** Restent ses réactions, la musique et la validation.
 - 4c1b. **Une quinzième, *I've Tried Everything* (H15)**, demandée par Perig et montrée muette le 26 décembre 2026. À 2 min 20 s, elle est plus près des sept grandes que des courtes : sa place est à décider. Il lui faut une page.
+- 4c1c. **Versions françaises** (30 décembre 2026) : les quinze hebdomadaires et *The Textbook Body* (*Le corps du manuel*, avec les chiffres corrigés) sont fabriqués en français, muets, et montrés à Perig. Les textes sont dans `fr.json`, dossier de chaque film (README de la fabrique, partie 13). Restent en anglais seulement : Magnésium, Vitamine C, *Where Did the Study Look?*, *God Does Not Fund Research*, *Where Is the List?*, *Who Waters the Plant?*, dont les images d'articles ne sont pas dans le dépôt. À décider par Perig : lancer dans une langue ou dans les deux.
 - 4c2. Perig n'a encore vu ni les scripts ni l'ordre : il tranche en regardant les vidéos. Les quatre courtes proposées plus tôt sont dans la file (H1, H3, H6, H7), ainsi que le rat de Burns (H2).
 - 4c3. La vidéo « La carence, fonction par fonction » (V17) porte tout le site. Ne pas la proposer avant que Perig se dise prêt.
 

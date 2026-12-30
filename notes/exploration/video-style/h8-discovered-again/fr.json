@@ -1,0 +1,25 @@
+{
+ "textes": [
+  ["['MAGNESIUM', 'OMEGA-3', 'CHOLINE', 'VITAMIN D']", "['LE MAGNÉSIUM', 'L’OMÉGA-3', 'LA CHOLINE', 'LA VITAMINE D']"],
+  ["['HEART FAILURE', 'DEMENTIA', 'DEPRESSION', 'FALLS']", "['MALADIE CARDIAQUE', 'DÉMENCE', 'DÉPRESSION', 'CHUTES']"],
+  ["W.NU, 620, 124, 88)", "W.NU, 700, 124, 84)"],
+  ["W.DI, 700, 124, 88)", "W.DI, 780, 124, 70)"],
+  ["W.NU, 700, 150, 104)", "W.NU, 700, 150, 84)"],
+  ["W.DI, 780, 150, 104)", "W.DI, 780, 150, 70)"],
+  ["The Usual Paper", "Le Journal habituel"],
+  [">HEALTH<", ">SANTÉ<"],
+  ["New Study Finds", "Selon une étude,"],
+  ["May Lower Your Risk of", "réduirait le risque de"],
+  ["'and '", "'et '"],
+  ["A template, not a real article", "Un modèle, pas un vrai article"],
+  ["“We were struck by the strength of the association.”", "« Nous avons été frappés par la force de l’association. »"],
+  ["<h2 class=\"line\" style=\"line-height:1.12\">“Most people can get<br>all the ", "<h2 class=\"line\" style=\"line-height:1.12;font-size:72px\">« La plupart des gens trouvent<br>"],
+  ["W.reel('di-r', W.NU, 540, 104, 80)", "W.reel('di-r', W.NU, 640, 104, 78)"],
+  ["<br>they need from<br>a balanced diet.”</h2>", "<br>qu’il leur faut dans une<br>alimentation équilibrée. »</h2>"],
+  ["'MORE RESEARCH IS NEEDED', 730, 44", "'RECHERCHES À POURSUIVRE', 730, 41"],
+  ["“More research is needed.”", "« D’autres recherches sont nécessaires. »"],
+  ["The article survives every substitution.", "L’article survit à toutes les substitutions."],
+  ["It can be written before the study is published.", "On peut l’écrire avant la parution de l’étude."],
+  ["Researchers Have Discovered, Again", "Des chercheurs ont découvert, encore une fois"]
+ ]
+}

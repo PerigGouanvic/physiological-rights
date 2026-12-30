@@ -105,3 +105,20 @@ Il est public. Ni musique, ni MP4, ni page d'article sous droits, ni PDF fourni 
 ## 12. Notes sur les anciens outils
 
 `stills.mjs` et `export-mp4.mjs`, dans les dossiers des films, demandaient un lecteur qui n'est pas dans le dépôt. Ils ne marchent plus seuls. `outils/fab.mjs` les remplace et redessine les sept films à l'identique (comparés image par image le 23 décembre 2026). Pour ceux qui montrent des pages d'articles ou des guides alimentaires, il faut les images, absentes du dépôt.
+
+## 13. La version française
+
+Ajoutée le 30 décembre 2026. Un film garde un seul dossier et un seul dessin. Sa version française est un fichier de textes, `<film>/fr.json`, et toutes les commandes acceptent `<film>:fr` :
+
+```bash
+node outils/fab.mjs textes h1-same-blood:fr
+node outils/fab.mjs images h1-same-blood:fr /tmp/essai 0
+node outils/fab.mjs film h1-same-blood:fr h1-vf.mp4
+```
+
+1. `fr.json` est une liste de paires, le texte anglais tel qu'il est dans le code, puis le français. Un mot court qui sert aussi d'identifiant se donne avec un peu de code autour. Une paire peut aussi régler une taille ou une position.
+2. Si un texte anglais change, la fabrique s'arrête et dit lequel : la version française se met à jour dans la même séance, comme pour les pages.
+3. Une scène dure plus longtemps quand il y a plus à lire (0,35 s par mot). Tout le dessin ralentit d'autant. Les durées françaises : `durees-fr`. **La musique se coupe donc sur la durée de chaque version**, pas une fois pour les deux.
+4. `textes` donne tout ce qui est écrit à l'écran et signale ce qui sort du cadre. Regarder quand même la planche : il ne voit pas un mot trop long pour son étiquette.
+5. Les citations reprennent la traduction des pages `fr/`. Le film finit sur `physiological-rights.org/fr`.
+6. Faits : H1 à H15 et *The Textbook Body*. Les six autres grands films attendent les images des articles et des guides, absentes du dépôt.

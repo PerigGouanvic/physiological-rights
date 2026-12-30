@@ -1,0 +1,31 @@
+{
+ "textes": [
+  ["Meléndez-Hevia and others, 2009", "Meléndez-Hevia et coll., 2009"],
+  ["W.WORD = 'COLLAGEN'; W.WX = i => 139 + i * 106;", "W.WORD = 'COLLAGENE'; W.WX = i => 134 + i * 94;"],
+  ["(kit, c, l, s = 96, green)", "(kit, c, l, s = 88, green)"],
+  ["L = 'NLCEOAL', TO = [7, 2, 0, 6, 1, 4, 3];", "L = 'NLCEOALE', TO = [7, 2, 0, 6, 1, 4, 3, 8];"],
+  ["510 + (i - 3) * 112", "510 + (i - 3.5) * 104"],
+  ["N = [4, 5, 6, 3, 5, 0, 6, 4]", "N = [4, 5, 6, 3, 5, 0, 6, 4, 5]"],
+  ["You have a full rack of letters.", "Votre chevalet est plein de lettres."],
+  ["You need one more.", "Il vous en manque une."],
+  ["You have the others in double, in triple.", "Les autres, vous les avez en double, en triple."],
+  ["The word stays unfinished.", "Le mot reste inachevé."],
+  ["Your tissues write proteins this way,", "Vos tissus écrivent les protéines ainsi,"],
+  ["with twenty letters called amino acids.", "avec vingt lettres qu’on appelle acides aminés."],
+  ["'glycine'", "'glycine'"],
+  ["In that alphabet, G is glycine.", "Dans cet alphabet, G est la glycine."],
+  ["Collagen takes a great deal of it.", "Le collagène en demande beaucoup."],
+  ["about 3 grams", "environ 3 g"],
+  ["made by the body", "fabriqués par le corps"],
+  ["1.5 to 3 grams", "1,5 à 3 g"],
+  ["eaten", "mangés"],
+  ["about 10 grams", "environ 10 g"],
+  ["could be missing", "pourraient manquer"],
+  ["One team did the count for an adult of 70 kilos.", "Une équipe a fait le compte pour un adulte de 70 kilos."],
+  ["About ten grams a day could be missing.", "Il pourrait manquer environ dix grammes par jour."],
+  ["Dietary advice counts protein in grams.", "Les recommandations comptent les protéines en grammes."],
+  ["The tissue counts letters.", "Le tissu compte les lettres."],
+  ["200, 'grams'", "200, 'grammes'"],
+  ["The Missing Letter", "La lettre manquante"]
+ ]
+}

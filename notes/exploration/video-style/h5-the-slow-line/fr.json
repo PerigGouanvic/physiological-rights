@@ -1,0 +1,14 @@
+{
+ "textes": [
+  ["A diagram, not data", "Un schéma, pas des données"],
+  [">the threshold<", ">le seuil<"],
+  ["One line crosses the threshold.", "Une courbe franchit le seuil."],
+  ["The alarm rings.", "L’alarme sonne."],
+  ["Another stays just above it,", "Une autre reste juste au-dessus,"],
+  ["for twenty years.", "pendant vingt ans."],
+  ["year 0", "an 0"],
+  ["'year '", "'an '"],
+  ["Nobody built an alarm for this one.", "Personne n’a prévu d’alarme pour celle-là."],
+  ["The Slow Line", "La courbe lente"]
+ ]
+}

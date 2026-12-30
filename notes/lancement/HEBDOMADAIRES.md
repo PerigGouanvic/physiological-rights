@@ -368,6 +368,8 @@ Scripts à écrire à partir de l'inventaire (`notes/exploration/2026-12-22-inve
 
 ## D. Suivi
 
+**Versions françaises** : H1 à H15 fabriquées et envoyées à Perig, muettes, le 30 décembre 2026. Écarts voulus avec l'anglais : H3, le mot est COLLAGENE (neuf tuiles) ; H8, « insuffisance cardiaque » devient « maladie cardiaque » (place dans la bobine) et le titre du faux journal est tourné autrement ; H10, « heart rate » devient « pouls » ; H15, les phrases viennent de `_inbox/j-ai-tout-essaye.md`, l'étiquette de l'Endocrine Society dit seulement « avant 75 ans » (la phrase dit « adultes en bonne santé »).
+
 Noter ici, vidéo par vidéo, les réactions de Perig mot pour mot, et la musique retenue.
 
 - **H15, I've Tried Everything** (26 décembre 2026) : « Absolument magnifique. » Musique à choisir, page à écrire.

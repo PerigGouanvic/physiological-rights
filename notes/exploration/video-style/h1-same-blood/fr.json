@@ -1,0 +1,25 @@
+{
+ "textes": [
+  ["Binkley and others, 2004", "Binkley et coll., 2004"],
+  ["Ten healthy adults give blood.", "Dix adultes en bonne santé donnent du sang."],
+  ["The same blood goes to six laboratories.", "Le même sang part vers six laboratoires."],
+  ["Laboratory ", "Laboratoire "],
+  ["laboratory ", "laboratoire "],
+  ["['Vitamin D', v]", "['Vitamine D', v]"],
+  ["['Vitamin D', '17.1' + u]", "['Vitamine D', '17,1' + u]"],
+  ["['Vitamin D', '35.6' + u]", "['Vitamine D', '35,6' + u]"],
+  ["2, '17.1')", "2, '17,1')"],
+  ["5, '35.6')", "5, '35,6')"],
+  ["' + V[i] + '</span>", "' + String(V[i]).replace('.', ',') + '</span>"],
+  ["ng/mL, mean of the ten", "ng/mL, moyenne des dix"],
+  ["Vitamin D, says one laboratory: 17 on average.", "Vitamine D, dit un laboratoire : 17 en moyenne."],
+  ["Says another: 36.", "Un autre dit : 36."],
+  ["The study drew its line at 32.", "L’étude a tracé sa ligne à 32."],
+  ["One result falls below it, the other above.", "Un résultat tombe en dessous, l’autre au-dessus."],
+  ["['low', 'normal']", "['bas', 'normal']"],
+  ["Whether you are found low or normal", "Qu’on vous trouve un taux bas ou normal"],
+  ["“is a function of the laboratory used.”", "« est fonction du laboratoire employé. »"],
+  ["Keep the name of the laboratory with the number.", "Gardez le nom du laboratoire avec le chiffre."],
+  ["Same Blood, Six Laboratories", "Un même sang, six laboratoires"]
+ ]
+}
