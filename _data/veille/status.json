@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 13:35 UTC",
+ "updated": "2026-12-30 12:52 UTC",
  "feeds": [
   {
    "who": "Nick Norwitz",
@@ -134,7 +134,7 @@
    "kind": "web",
    "source": "https://virology.ws/feed/",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "error": ""
   },
   {
@@ -166,7 +166,7 @@
    "kind": "news",
    "source": "Google News: \"Olivier De Schutter\"",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
