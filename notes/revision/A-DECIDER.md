@@ -375,13 +375,9 @@ La page reproche à VITAL d'avoir recruté des gens déjà pourvus, sans dire qu
 >
 > **Après :** Effects did not vary by baseline level either, though the authors add that a trial in people far below 20 ng/mL might show more, and that keeping participants deficient for five years "would be neither ethical nor feasible". A null primary result in a largely replete population is a statement about that change in status, in those people, on those endpoints.
 
-## 105. Currents : des notes de travail en public ⚠️ avant le lancement
+## 105. Currents : des notes de travail en public
 
-`currents/index.md`, sections *Candidates for a focused pivot*, *Reading list to acquire in libraries* et *Notes on method for the coming weeks*
-
-La page publique dit quelles personnes approcher, avec le pour et le contre de chacune, le courriel de l'une d'elles, et parle de toi à la troisième personne (« positions Perig as a bridge-builder »). Les personnes nommées peuvent la lire.
-
-> **Proposition :** déplacer ces trois sections dans le dépôt privé `florilege-lab`. La lecture de la Déclaration de Vienne, la liste des textes en ligne et les trois blocs restent en public. L'ancien texte resterait visible dans l'historique du dépôt.
+✅ Accepté par Perig le 30 décembre 2026 et appliqué dans les deux langues. Les trois sections sont dans le dépôt privé `florilege-lab`. L'ancien texte reste visible dans l'historique de ce dépôt.
 
 ## 106. FAQ : « Can I supplement without a doctor? Yes. »
 
