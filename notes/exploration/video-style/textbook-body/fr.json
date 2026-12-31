@@ -53,5 +53,6 @@
   ["It is evidence of adaptation.", "Cela prouve qu’on s’est adapté."],
   ["You have the right to be measured as the body you are.", "Vous avez le droit d’être mesuré comme le corps que vous êtes."],
   ["The Textbook Body", "Le corps du manuel"]
- ]
+ ],
+ "cale": true
 }

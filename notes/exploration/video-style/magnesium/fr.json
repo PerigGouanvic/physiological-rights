@@ -1,0 +1,27 @@
+{
+ "textes": [
+  ["physiological-rights.org</p>", "physiological-rights.org/fr</p>"],
+  ["LABORATORY REPORT", "BILAN SANGUIN"],
+  [">Magnesium<", ">Magnésium<"],
+  ["Your magnesium test came back normal.", "Votre test de magnésium est normal."],
+  ["Picture an enormous pool and a tiny tap.", "Imaginez une immense piscine et un tout petit robinet."],
+  ["The pool is your cells, bones, and muscles.", "La piscine : cellules, os, muscles."],
+  ["The tap is your blood.", "Le robinet : votre sang."],
+  ["['bones', 800], ['muscles', 912], ['cells', 1024]", "['os', 800], ['muscles', 912], ['cellules', 1024]"],
+  ["'blood'", "'sang'"],
+  ["Less than 1% of your magnesium is in the blood.", "Moins de 1 % de votre magnésium est dans le sang."],
+  ["less than 1%", "moins de 1 %"],
+  ["99%", "99 %"],
+  ["The standard test only measures the water from the tap.", "Le test courant ne mesure que l’eau du robinet."],
+  ["serum magnesium", "magnésium sérique"],
+  ["When it runs low, the body draws on bone and muscle to refill the tap.", "S’il en manque, l’os et le muscle alimentent le robinet."],
+  ["You can be profoundly deficient and still test normal.", "On peut en manquer gravement et avoir un test normal."],
+  ["For example, in a study of 104 cardiac care patients,", "Par exemple, chez 104 patients en soins intensifs cardiaques,"],
+  ["53% were low inside their blood cells.", "53 % en manquaient dans leurs cellules sanguines."],
+  ["The standard test found 7.7%.", "Le test courant en a trouvé 7,7 %."],
+  [" of 104</div>", " sur 104</div>"],
+  ["The tap is open, the pool is empty.", "Le robinet coule, la piscine est vide."],
+  ["Right to Adequate Magnesium Levels", "Droit à un statut suffisant en magnésium"]
+ ],
+ "cale": true
+}

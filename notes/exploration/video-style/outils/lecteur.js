@@ -23,7 +23,7 @@ window.film = {
       const def = SCENES[s.id]; if (!def) throw new Error('scène absente : ' + s.id);
       const box = document.createElement('div'); box.className = 'scene'; stage.append(box);
       const kit = { ...base, stage: box, start, dur: s.dur }; let k = 1;
-      if (FILM.fr) { const say = W.say; W.say = (c, list) => { k = Math.max(k, lire(list, s.dur)); const f = say(c, list); for (const e of box.querySelectorAll('.words > .line:not([style])')) for (let z = 92; e.offsetHeight > z * 1.04 * 3.2 && z > 70;) e.style.fontSize = (z -= 2) + 'px'; return f; }; await def.init(kit); W.say = say; k = Math.ceil(k * s.dur * 2) / 2 / s.dur; } else await def.init(kit);
+      if (FILM.fr) { const say = W.say; W.say = (c, list) => { if (!FILM.cale) k = Math.max(k, lire(list, s.dur)); else for (const [h, a, b] of list) { const n = h.replace(/<[^>]*>/g, ' ').trim().split(/ +/).length, v = ((b ?? s.dur) - a) / n; if (v < .34) (window.VITE ||= []).push(s.id + ' : ' + v.toFixed(2) + ' s par mot : ' + h); } const f = say(c, list); for (const e of box.querySelectorAll('.words > .line:not([style])')) for (let z = 92; e.offsetHeight > z * 1.04 * 3.2 && z > 70;) e.style.fontSize = (z -= 2) + 'px'; return f; }; await def.init(kit); W.say = say; k = FILM.cale ? 1 : Math.ceil(k * s.dur * 2) / 2 / s.dur; } else await def.init(kit);
       this.list.push({ ...s, dur: s.dur * k, k, def, box, kit, start }); start += s.dur * k;
     }
     await Promise.all([...document.images].map(i => i.decode())); this.duration = start; return start;
