@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 13:10 UTC",
+ "updated": "2027-01-01 13:42 UTC",
  "feeds": [
   {
    "who": "Nick Norwitz",
@@ -54,7 +54,7 @@
    "kind": "news",
    "source": "Google News: \"Georgia Ede\"",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
@@ -134,7 +134,7 @@
    "kind": "web",
    "source": "https://virology.ws/feed/",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "error": ""
   },
   {
@@ -142,7 +142,7 @@
    "kind": "news",
    "source": "Google News: \"Patient-Led Research Collaborative\"",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": ""
   },
   {
@@ -150,7 +150,7 @@
    "kind": "news",
    "source": "Google News: \"Ed Yong\"",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "error": ""
   },
   {
@@ -238,7 +238,7 @@
    "kind": "news",
    "source": "Google News: \"nutritional psychiatry\" OR \"metabolic psychiatry\"",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": ""
   },
   {
@@ -246,7 +246,7 @@
    "kind": "news",
    "source": "Google News: \"patient-led research\"",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "error": ""
   }
  ]
