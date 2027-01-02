@@ -102,6 +102,24 @@
 
 **7g.** Dettori 2023, *J Pers Med* (PMID 37240884) : le système PTH/PTHrP/PTH1R est exprimé dans l'hippocampe, l'amygdale, l'hypothalamus, le noyau caudé, le thalamus, la substance noire, le cervelet. Mais le PTHrP cérébral est produit sur place par les neurones (Weir 1990, *PNAS*, PMID 2153281) : action paracrine, qui ne dit rien de la PTH circulante.
 
+## 7bis. Le dossier parathyroïdectomie et qualité de vie, ouvert le 2 janvier 2027
+
+*C'était la question ouverte la plus utilisable au site. Résumés lus ce jour ; textes intégraux non lus.*
+
+**7bis-a. Ce que montrent les études avant-après, non contrôlées.** Deux méta-analyses récentes, du même groupe (Walter Reed et Uniformed Services University), aux auteurs qui se recoupent. Caraway 2024, *Otolaryngol Head Neck Surg* (PMID 38415869), six études, 1 105 participants : score PHQ-9 significativement plus élevé avant l'opération que chez les témoins, baisse significative et **durable** après, « a dramatic decrease in the percentage of patients with PHQ-9 scores ≥10 ». Et la proposition, en toutes lettres : « We propose that a PHQ-9 score ≥10 could potentially be used as an **indication for parathyroidectomy in patients with asymptomatic primary hyperparathyroidism**. » Chitnis 2025, *Head Neck* (PMID 39601197), neuf études, même conclusion sur l'inventaire de dépression de Beck, avec un seuil proposé à BDI-II ≥ 14. **Des chirurgiens proposent qu'un score de dépression devienne le critère opératoire d'une maladie officiellement sans symptômes.**
+
+**7bis-b. Mais ce sont des avant-après sans témoin.** Régression vers la moyenne et effet placebo de la chirurgie ne sont pas écartés. Il faut les essais randomisés, et ils disent autre chose.
+
+**7bis-c. Rao 2004, *JCEM* (PMID 15531491), 53 patients.** Bénéfice modeste mais mesurable sur le rôle social et émotionnel (p = 0,007 et 0,012), et « a significant decline in anxiety (P = 0.003) and phobia (P = 0.024) in patients who had surgery in comparison with those who did not ». Petit effectif.
+
+**7bis-d. SIPH, Bollerslev 2007, *JCEM* (PMID 17284629), 191 patients**, l'essai de référence. À deux ans : « No benefit of operative treatment, compared with medical observation, was found on these measures so far. » **Et dans la même conclusion, la phrase qui compte pour nous : « Asymptomatic patients with mild pHPT have decreased QoL and more psychological symptoms than normal controls. »**
+
+**7bis-e. SIPH à dix ans, Pretorius 2021, *J Bone Miner Res* (PMID 33125769).** Le groupe opéré fait mieux sur la **vitalité** (65,1 ± 20,2 contre 57,4 ± 22,7 ; p = 0,017), sans différence sur les échelles physiques. À l'échelle psychopathologique CPRS, **les deux groupes s'améliorent**, sans différence entre eux. Conclusion des auteurs : « the treatment effects between the groups were subtle with uncertain clinical significance », et « it may be safe to observe patients with mild PHPT for a decade ».
+
+**7bis-f. L'asymétrie, et c'est elle qui est imparable.** L'essai SIPH établit **deux** choses : que les patients étiquetés asymptomatiques vont mesurablement moins bien que des témoins appariés, et que les opérer ne les améliore guère. **Le champ a retenu la seconde et gardé le mot « asymptomatique ».** Il aurait pu retenir la première et abandonner le mot. Le constat de départ — ces gens ne vont pas bien — n'a rien coûté à la catégorie qui dit qu'ils n'ont pas de symptômes.
+
+**7bis-g. Ce qu'on peut et ne peut pas dire, pour le site.** Le **déficit** est établi, et par l'essai même qui refuse le bénéfice : c'est solide, c'est cité, ça ne demande pas d'y croire. La **réversibilité par la chirurgie** est contestée : les avant-après la montrent large, les randomisés ne la retrouvent pas, sauf la vitalité à dix ans. **Ne jamais présenter la seconde comme acquise.** Et noter l'amélioration du groupe observé, qui est un fait gênant pour un récit simple et qu'il faut porter avec le reste.
+
 ## 8. Ce que le relevé Reddit apporte
 
 *Détail et texte intégral : `physiological-rights-reddit`, `releves/pth-vecu.md`. Ci-dessous, seulement ce qui s'énonce sans recopier personne.*
@@ -120,17 +138,21 @@
 
 **9c.** Quelqu'un a-t-il jamais dosé la PTH à la minute pendant une attaque de panique, ou comparé un trouble panique à des témoins ? Recherche du 2 janvier : « panic disorder calcium parathyroid hormone » ne rend rien sur PubMed.
 
-**9d.** Les attaques de panique nocturnes, mal expliquées par le modèle de la boucle cognitive puisqu'elles précèdent toute interprétation, ont-elles été rapprochées du pic nocturne de PTH (2d) ?
+**9d. Répondu le 2 janvier 2027 : non, et personne n'a posé la question.** Décomptes PubMed du jour : « nocturnal panic AND parathyroid » → **0** ; « nocturnal panic AND calcium » → **0** ; « anxiety AND pulsatile parathyroid hormone » → **0** ; « panic AND parathyroid hormone » → **1** ; « panic disorder AND ionized calcium » → **3**. Les attaques nocturnes ont par ailleurs leur propre littérature de polysomnographie, où le calcium ne figure pas. Ce n'est pas « on a cherché et on n'a rien trouvé », c'est **on n'a pas cherché**.
 
 **9e.** Qu'est-ce que ça fait de vivre avec la pulsatilité désaccouplée de 2f ?
 
-**9f.** La littérature de parathyroïdectomie et qualité de vie chez les « asymptomatiques » : repérée (7b, 7c), **jamais lue en texte intégral**. C'est le fil le plus directement utilisable pour le site.
+**9f. Ouverte le 2 janvier 2027, section 7bis.** Reste à lire en texte intégral : SIPH à dix ans (PMID 33125769) pour les chiffres psychiatriques détaillés, et les deux méta-analyses (PMID 38415869, 39601197) pour savoir quelles études elles poolent et si les essais randomisés y sont inclus ou non.
+
+**9g.** Pourquoi le groupe observé de SIPH s'améliore-t-il aussi à l'échelle CPRS sur dix ans (7bis-e) ? Effet de l'attention clinique, régression vers la moyenne, ou maladie qui ne progresse pas ? Le fait est gênant pour un récit simple et doit être porté.
 
 ## 10. Ce qui est utilisable tout de suite sur le site
 
 **10a.** La thèse de la section 1, qui ne demande aucune connaissance technique.
 
 **10b.** La citation de Cipriani (7c), qui dit l'exclusion en une phrase.
+
+**10b-bis. La plus forte de toutes, et elle est neuve : l'asymétrie de SIPH (7bis-f).** L'essai randomisé qui sert à justifier qu'on n'opère pas les « asymptomatiques » écrit dans sa propre conclusion qu'ils ont une qualité de vie diminuée et plus de symptômes psychologiques que des témoins appariés. Le champ a gardé le résultat qui l'arrangeait et le mot qui allait avec. À présenter toujours avec son revers (7bis-g) : la chirurgie ne répare pas ce déficit dans les essais randomisés.
 
 **10c.** Morton 1989 (5c), la reclassification en fonctionnel d'un mécanisme identifié dans le même article.
 
