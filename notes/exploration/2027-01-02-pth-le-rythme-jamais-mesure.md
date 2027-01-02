@@ -130,6 +130,20 @@
 
 **8c. Sur le poids, il n'y a presque rien** : deux témoins seulement font un lien, ce qui ne fait pas un signal. Noté parce que ça laisse ouverte la contradiction avec la cachexie par le PTH1R (*Cell Metabolism* 2016, PMID 26669699, « PTH/PTHrP Receptor Mediates Cachexia in Models of Kidney Failure and Cancer »), qui va en sens inverse.
 
+**8d. Le tri à l'œil, fait le 2 janvier 2027.** Le relèvement mécanique a été pré-trié par vraisemblance de récit, puis 789 messages ont été lus en entier, un par un. **757 retenus, de 556 auteurs distincts, dont 447 n'écrivent qu'une seule fois.** La concentration qui abîmait le relévé brut a disparu : le pré-tri excluait les plumes prolixes, et cela a marché. Moitié de r/VitaminD, ce qui est un biais de recrutement, pas un fait du monde : ce corpus atteint la PTH surtout par la vitamine D.
+
+**8e. Réserve sur ce tri, à porter avec lui.** La consigne donnée aux lecteurs disait « dans le doute, retenir ». Elle a bien séparé le conseil donné à autrui du récit de soi, et mal écarté les messages où la PTH ne passe qu'en coup de vent dans un bilan. 757 sur 789 est donc un plafond, pas une mesure. Un second passage plus sévère reste à faire.
+
+**8f. Et la réponse à la question qui a lancé cette note est négative.** Trois lecteurs ont cherché séparément, dans leur tiers, une crise brusque montant et retombant en quelques minutes. Sur 556 personnes, **une seule** la décrit sans ambiguïté : une crise en voiture à quatorze ans, souffle court, fourmillements, mains bloquées avec le signe de Trousseau, parole brouillée, tout rentré dans l'ordre en quelques minutes ; la personne se demande elle-même si c'était une attaque de panique. Une autre décrit une oppression thoracique **par vagues toutes les trois à quatre minutes pendant une heure**, bilans normaux, tétanie finalement diagnostiquée : c'est la seule cadence du corpus. Tout le reste se compte en quinze à vingt minutes, pas en deux ou trois.
+
+**8g. Ce qu'il faut en conclure, et ne pas en conclure.** Le corpus n'a pas été construit pour cette question, et personne n'écrit sur un forum pour minuter une crise : l'absence ne réfute rien (règle du dépôt : « non trouvé » n'est pas « n'existe pas »). Mais elle n'appuie rien non plus. **Ne pas écrire que les témoignages soutiennent la forme en quelques minutes.** L'enveloppe cinétique du point 6 reste un argument de méthode valable — une crise de quelques minutes demande un agent de quelques minutes ; elle ne reçoit pas d'appui vécu ici.
+
+**8h. Ce que le tri donne à la place, et qui vaut mieux pour le site.** Les étiquettes reçues, relevées sur 556 personnes, sont la récolte : dépression, anxiété généralisée, TDAH, TOC, TSPT, hypocondrie, fibromyalgie, syndrome de fatigue chronique, POTS, MCAS, migraine vestibulaire, dysautonomie, Covid long, Lyme, lupus, syndrome de l'intestin irritable, déshydratation, grincement des dents, apnée du sommeil, « l'âge », « la personnalité », « trop jeune », « perdez du poids », « la paresse », « c'est dans votre tête », « tout est normal ». Trois pièces se détachent : une patiente opérée après un an de report, à qui on avait dit « asymptomatique », son âge et son caractère, et qui écrit avoir perdu la tête sans s'en apercevoir — c'est mot pour mot le reproche du point 7bis ; une personne chez qui l'électromyogramme trouve une tétanie latente, et à qui trois médecins sur quatre proposent des psychotropes ; et une soixantaine de cas d'analyses déclarées normales pendant que la personne allait mal, dont une calcémie normale avec tous les symptômes de l'hypercalcémie. Le cœur du site, en somme, et le corpus en déborde.
+
+**8i. Et les cas qui ne vont pas dans notre sens, gardés exprès.** Plusieurs personnes opérées gardent leur hypercalcémie ; une rechute après trois bons mois ; une autre, aux taux corrigés et au corps transformé, écrit que sa dépression et ses idées suicidaires n'ont guère bougé ; une dernière garde ses paniques un an après une surdose de vitamine D, avec calcémie et IRM normales. La correction ne règle pas tout. Toute page qui s'appuiera sur ce relevé porte cette phrase-là aussi.
+
+*Le détail par numéro, les fiches et les citations mot pour mot sont dans le dépôt privé : `releves/tri/SYNTHESE.md` et les trois rapports de lot à côté. Rien n'est recopié ici.*
+
 ## 9. Questions ouvertes
 
 **9a.** Le PTH1R ou le PTH2R est-il exprimé aux organes circumventriculaires, au plexus choroïde, sur l'endothélium cérébral ?
@@ -157,3 +171,9 @@
 **10c.** Morton 1989 (5c), la reclassification en fonctionnel d'un mécanisme identifié dans le même article.
 
 **10d.** L'échelle FDA de l'hypoparathyroïdie (7d) : le brouillard cérébral en tête, chez des gens dont le calcium est corrigé.
+
+**10e. Les étiquettes reçues, relevées sur 556 personnes (8h).** C'est la pièce éditoriale la plus immédiatement utilisable du relevé : pas un décompte, une liste de ce qu'on a proposé aux gens à la place. Elle se passe de commentaire et ne demande de recopier personne.
+
+**10f. Le signe objectif contre l'étiquette psychiatrique (8h).** Une tétanie latente trouvée à l'électromyogramme, et trois médecins sur quatre qui proposent des psychotropes. C'est la démonstration en un cas de ce que la section 5 argumente en général.
+
+**10g. Ce qu'il ne faut pas écrire.** Que les témoignages appuient la crise qui monte et retombe en quelques minutes : ils ne l'appuient pas (8f, 8g). Et que la chirurgie répare le déficit psychique : les essais randomisés ne le montrent pas (7bis-g).
