@@ -84,7 +84,7 @@
 
 **6e. Donc l'enveloppe ne désigne pas la PTH.** Six candidats, pas trois.
 
-**6f. Ce qui survit, et c'est le seul argument qui reste.** Parmi ces six, cinq ont été regardés : l'adrénaline, le glucose, le CCK, le CO₂ et le lactate ont tous leur littérature de provocation expérimentale. **La PTH est la seule qu'on n'ait jamais dosée pendant une crise**, et la seule dont on sache par ailleurs que le rythme porte le sens. L'argument n'est pas « la forme désigne la PTH » ; il est : *voilà le seul membre de la liste que personne n'a essayé, et c'est aussi celui dont on sait déjà que la moyenne efface l'information.*
+**6f. Ce qui survit, et c'est le seul argument qui reste.** Parmi ces six, cinq ont été regardés : l'adrénaline, le glucose, le CCK, le CO₂ et le lactate ont tous leur littérature de provocation expérimentale. *(Vérifié le 2 janvier 2027 : Eser 2005, Neuropsychopharmacology, PMID 15467707 — « CCK-4 elicited a strong panic response as assessed by the Acute Panic Inventory » chez dix volontaires sains. La panique se déclenche chimiquement, chez des gens qui n'en ont jamais eu. C'est l'appui expérimental de 5a : la crise peut naître du corps, sans pensée préalable.)* **La PTH est la seule qu'on n'ait jamais dosée pendant une crise**, et la seule dont on sache par ailleurs que le rythme porte le sens. L'argument n'est pas « la forme désigne la PTH » ; il est : *voilà le seul membre de la liste que personne n'a essayé, et c'est aussi celui dont on sait déjà que la moyenne efface l'information.*
 
 ## 7. Le versant psychiatrique, et la catégorie « asymptomatique »
 
