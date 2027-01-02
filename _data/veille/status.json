@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 13:42 UTC",
+ "updated": "2027-01-02 12:17 UTC",
  "feeds": [
   {
    "who": "Nick Norwitz",
@@ -54,7 +54,7 @@
    "kind": "news",
    "source": "Google News: \"Georgia Ede\"",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": ""
   },
   {
@@ -150,7 +150,7 @@
    "kind": "news",
    "source": "Google News: \"Ed Yong\"",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "error": ""
   },
   {
@@ -198,7 +198,7 @@
    "kind": "news",
    "source": "Google News: \"Stéphane Horel\"",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": ""
   },
   {
@@ -238,7 +238,7 @@
    "kind": "news",
    "source": "Google News: \"nutritional psychiatry\" OR \"metabolic psychiatry\"",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": ""
   },
   {
